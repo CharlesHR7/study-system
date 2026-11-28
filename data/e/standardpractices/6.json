@@ -1,1 +1,860 @@
-[]
+[
+ {
+  "id": "AV-SP-06-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A load connected to a 28 volt DC bus has a resistance of 14 ohms. How much current does it draw?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.5 amperes."
+   },
+   {
+    "id": "B",
+    "text": "2 amperes."
+   },
+   {
+    "id": "C",
+    "text": "4 amperes."
+   },
+   {
+    "id": "D",
+    "text": "392 amperes."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "By Ohm's law, I = V ÷ R = 28 ÷ 14 = 2 amperes.",
+   "whyOthersAreWrong": {
+    "A": "0.5 A is R ÷ V, the inverted calculation.",
+    "C": "4 A would need a resistance of 7 ohms.",
+    "D": "392 is V × R, a multiplication instead of the division Ohm's law requires."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two resistors of 100 ohms each are connected in parallel. What is their total resistance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "200 ohms."
+   },
+   {
+    "id": "B",
+    "text": "100 ohms."
+   },
+   {
+    "id": "C",
+    "text": "50 ohms."
+   },
+   {
+    "id": "D",
+    "text": "25 ohms."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Equal resistors in parallel: total = value ÷ number = 100 ÷ 2 = 50 ohms. Parallel resistance is always less than the smallest branch.",
+   "whyOthersAreWrong": {
+    "A": "200 ohms is the series total, not the parallel total.",
+    "B": "100 ohms would be the value of a single resistor alone.",
+    "D": "25 ohms would be the result for four 100-ohm resistors in parallel."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An AC voltage has a peak value of approximately 163 volts. What is its RMS (effective) value?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Approximately 115 volts."
+   },
+   {
+    "id": "B",
+    "text": "Approximately 163 volts."
+   },
+   {
+    "id": "C",
+    "text": "Approximately 230 volts."
+   },
+   {
+    "id": "D",
+    "text": "Approximately 82 volts."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For a sine wave, RMS = 0.707 × peak: 0.707 × 163 ≈ 115 volts — the standard aircraft AC voltage.",
+   "whyOthersAreWrong": {
+    "B": "163 volts is the peak value itself, not the RMS value.",
+    "C": "230 volts is peak × 1.414 applied in the wrong direction (that converts RMS to peak).",
+    "D": "82 volts is roughly half the peak, which has no relation to the RMS factor."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The frequency of an AC generator is given by f = (number of poles ÷ 2) × (RPM ÷ 60). At what speed must an eight-pole alternator turn to produce 400 Hz?",
+  "options": [
+   {
+    "id": "A",
+    "text": "3,000 RPM."
+   },
+   {
+    "id": "B",
+    "text": "12,000 RPM."
+   },
+   {
+    "id": "C",
+    "text": "1,500 RPM."
+   },
+   {
+    "id": "D",
+    "text": "6,000 RPM."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   },
+   {
+    "doc": "TCA_AME_POWERPLANT_OTHERS (user study cards)",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "Card id 53",
+    "note": "Converted and rewritten from the user's own flashcards; not copied."
+   }
+  ],
+  "explanation": {
+   "correct": "400 = (8 ÷ 2) × (RPM ÷ 60) = 4 × RPM ÷ 60, so RPM = 400 × 60 ÷ 4 = 6,000 RPM.",
+   "whyOthersAreWrong": {
+    "A": "3,000 RPM would give 4 × 50 = 200 Hz.",
+    "B": "12,000 RPM would give 4 × 200 = 800 Hz.",
+    "C": "1,500 RPM would give 4 × 25 = 100 Hz."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the rotor of a typical aircraft AC alternator excited?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By permanent magnets only, with no electrical excitation."
+   },
+   {
+    "id": "B",
+    "text": "By the 400 Hz AC output fed back into the rotor."
+   },
+   {
+    "id": "C",
+    "text": "By a variable direct current supplied to the rotor windings, controlled by the voltage regulator."
+   },
+   {
+    "id": "D",
+    "text": "By the aircraft battery connected directly across the stator."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   },
+   {
+    "doc": "TCA_AME_POWERPLANT_OTHERS (user study cards)",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "Card id 54",
+    "note": "Converted and rewritten from the user's own flashcards; not copied."
+   }
+  ],
+  "explanation": {
+   "correct": "Alternator output is controlled through its field: a variable DC excitation in the rotor (directly or through a brushless exciter) lets the regulator hold the output voltage constant.",
+   "whyOthersAreWrong": {
+    "A": "Small machines may use permanent magnets, but regulated aircraft alternators use controlled electromagnetic excitation.",
+    "B": "Feeding the AC output back would be uncontrolled and is not how excitation works.",
+    "D": "The battery supplies the DC system; excitation is a controlled DC derived through the regulator/exciter, applied to the rotor, not across the stator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.2",
+  "tcTopicTitle": "Sources of electrical energy – Basic theory",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.2",
+    "title": "Sources of electrical energy – Basic theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the most effective method of regulating the output of an aircraft DC generator according to load requirements?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Varying the speed of the generator drive."
+   },
+   {
+    "id": "B",
+    "text": "Varying the strength of the stationary field, by controlling the field current."
+   },
+   {
+    "id": "C",
+    "text": "Varying the number of armature windings in use."
+   },
+   {
+    "id": "D",
+    "text": "Varying the resistance of the battery cables."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.2",
+    "locator": "TP 14038E SPE 23.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.2",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   },
+   {
+    "doc": "TCA_AME_POWERPLANT_OTHERS (user study cards)",
+    "area": "Standard Practices",
+    "topic": "23.2",
+    "locator": "Card id 51",
+    "note": "Converted and rewritten from the user's own flashcards; not copied."
+   }
+  ],
+  "explanation": {
+   "correct": "Generator voltage depends on field strength: the regulator varies field current, strengthening or weakening the field to match output to the load at any engine speed.",
+   "whyOthersAreWrong": {
+    "A": "Drive speed varies with the engine and cannot be used as the regulating method.",
+    "C": "The armature winding arrangement is fixed by construction.",
+    "D": "Cable resistance is a loss to be minimized, not a control method."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.3",
+  "tcTopicTitle": "Batteries, primary cells and secondary cells – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.3",
+    "title": "Batteries, primary cells and secondary cells – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an aircraft generating system normally charge the battery?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At constant current, with the voltage varying without limit."
+   },
+   {
+    "id": "B",
+    "text": "At constant power, with both voltage and current fixed."
+   },
+   {
+    "id": "C",
+    "text": "Only when the battery is completely discharged."
+   },
+   {
+    "id": "D",
+    "text": "At constant voltage, with the charge current varying according to the battery's state of charge."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.3",
+    "locator": "TP 14038E SPE 23.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   },
+   {
+    "doc": "TCA_AME_POWERPLANT_OTHERS (user study cards)",
+    "area": "Standard Practices",
+    "topic": "23.3",
+    "locator": "Card id 52",
+    "note": "Converted and rewritten from the user's own flashcards; not copied."
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft systems hold the bus at a regulated constant voltage; a discharged battery draws a high current that tapers off naturally as the battery approaches full charge.",
+   "whyOthersAreWrong": {
+    "A": "Constant-current charging is a bench/shop method for some batteries, not the aircraft system method.",
+    "B": "Constant power with both values fixed is a contradiction and is not used.",
+    "C": "The battery is float-charged continuously in normal operation, not only from full discharge."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A short circuit develops between the positive field lead and the positive armature lead of a DC generator while the engine is running at cruising RPM. What will happen to the generator output?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The generator voltage will rise to a high value, because the field receives full, unregulated excitation."
+   },
+   {
+    "id": "B",
+    "text": "The generator voltage will fall to zero immediately."
+   },
+   {
+    "id": "C",
+    "text": "The generator output will stay normal, because the regulator compensates."
+   },
+   {
+    "id": "D",
+    "text": "The generator will motor and drive the engine."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   },
+   {
+    "doc": "TCA_AME_POWERPLANT_OTHERS (user study cards)",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "Card id 46",
+    "note": "Converted and rewritten from the user's own flashcards; not copied."
+   }
+  ],
+  "explanation": {
+   "correct": "The short bypasses the regulator and applies full voltage to the field: maximum excitation at cruise speed produces maximum — excessive — voltage, which is why field circuit faults are serious overvoltage hazards.",
+   "whyOthersAreWrong": {
+    "B": "Output does not collapse; the fault adds excitation instead of removing it.",
+    "C": "The regulator cannot compensate because the short is in parallel with its control path.",
+    "D": "Motoring occurs when a generator is fed from the bus with the engine stopped, not from a field short at cruise RPM."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.2",
+  "tcTopicTitle": "Sources of electrical energy – Basic theory",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.2",
+    "title": "Sources of electrical energy – Basic theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A generator is malfunctioning in flight. What happens to its output when its field circuit is switched off (generator/master switch)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The output rises to maximum voltage."
+   },
+   {
+    "id": "B",
+    "text": "The output stays at the regulated value."
+   },
+   {
+    "id": "C",
+    "text": "The output falls to the small residual voltage produced by the residual magnetism of the field poles."
+   },
+   {
+    "id": "D",
+    "text": "The generator begins to charge the battery in reverse."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.2",
+    "locator": "TP 14038E SPE 23.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.2",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   },
+   {
+    "doc": "TCA_AME_POWERPLANT_OTHERS (user study cards)",
+    "area": "Standard Practices",
+    "topic": "23.2",
+    "locator": "Card id 47",
+    "note": "Converted and rewritten from the user's own flashcards; not copied."
+   }
+  ],
+  "explanation": {
+   "correct": "Without field current, only the weak residual magnetism remains, so the generator can produce only a small residual voltage — effectively removing it as a power source.",
+   "whyOthersAreWrong": {
+    "A": "Removing excitation reduces output; it cannot increase it.",
+    "B": "Regulated output requires an active field controlled by the regulator.",
+    "D": "Reverse charging is prevented by the reverse-current cutout and is unrelated to switching the field off."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.14",
+  "tcTopicTitle": "Fuses and circuit breakers – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.14",
+    "title": "Fuses and circuit breakers – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A circuit breaker protecting a wire run keeps tripping. A technician proposes installing a higher-rated breaker to stop the nuisance trips. Why is this dangerous?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A larger breaker would reduce the voltage available to the load."
+   },
+   {
+    "id": "B",
+    "text": "A larger breaker would make the wire carry less current."
+   },
+   {
+    "id": "C",
+    "text": "It is not dangerous, provided the load still works."
+   },
+   {
+    "id": "D",
+    "text": "Circuit protection is sized to protect the wire: a larger breaker would let the wire overheat and its insulation fail before the breaker opens."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.14",
+    "locator": "TP 14038E SPE 23.14",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "23.14",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The protective device is matched to the wire's current capacity, not to the load's appetite. Uprating the breaker removes the wire's protection and creates a fire risk; the correct action is to find the fault causing the trips.",
+   "whyOthersAreWrong": {
+    "A": "Breaker rating does not reduce the voltage delivered to the load.",
+    "B": "The wire would carry more current, not less — that is precisely the hazard.",
+    "C": "A working load does not make the installation safe; the unprotected wire is the danger."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.4",
+  "tcTopicTitle": "Magnetism/electromagnetism – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.4",
+    "title": "Magnetism/electromagnetism – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How can the strength of an electromagnet be increased?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By decreasing the current and removing the iron core."
+   },
+   {
+    "id": "B",
+    "text": "By increasing the current through the coil or increasing the number of turns of the coil."
+   },
+   {
+    "id": "C",
+    "text": "By connecting the coil to AC instead of DC."
+   },
+   {
+    "id": "D",
+    "text": "By painting the core with insulating paint."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.4",
+    "locator": "TP 14038E SPE 23.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.4",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electromagnet strength depends on ampere-turns: more current or more turns produce a stronger field, and a soft iron core concentrates it.",
+   "whyOthersAreWrong": {
+    "A": "Less current and no core both weaken the magnet.",
+    "C": "The type of supply does not by itself increase strength; the ampere-turns do.",
+    "D": "Paint is surface protection and has no magnetic strengthening effect."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.13",
+  "tcTopicTitle": "Switches and relays – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.13",
+    "title": "Switches and relays – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the main advantage of using a relay to control a heavy electrical load, such as a starter or a landing light motor?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A small control current through the relay coil switches a much larger load current, so heavy wiring and large switches are not needed at the control panel."
+   },
+   {
+    "id": "B",
+    "text": "A relay increases the voltage available to the load."
+   },
+   {
+    "id": "C",
+    "text": "A relay converts DC into AC for the load."
+   },
+   {
+    "id": "D",
+    "text": "A relay eliminates the need for circuit protection."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.13",
+    "locator": "TP 14038E SPE 23.13",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.13",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The relay is an electrically operated switch: light-gauge control wiring runs to the cockpit switch, while the short heavy cables run between the power source, relay contacts and load.",
+   "whyOthersAreWrong": {
+    "B": "A relay does not change the voltage; it only switches the circuit.",
+    "C": "Conversion of DC to AC is done by an inverter, not a relay.",
+    "D": "The load circuit still requires its fuse or circuit breaker; the relay is not a protective device."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

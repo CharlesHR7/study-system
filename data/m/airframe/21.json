@@ -1,1 +1,917 @@
- [] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Ice detection systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.1",
+    "title": "Ice detection systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (ice detection systems)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-210-001",
+  "stem": "The purpose of an ice detection system is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "remove ice from the wings automatically whenever it forms"
+   },
+   {
+    "id": "B",
+    "text": "heat the pitot tube so airspeed indications remain correct"
+   },
+   {
+    "id": "C",
+    "text": "measure the outside air temperature for the cabin display"
+   },
+   {
+    "id": "D",
+    "text": "sense ice accretion and alert the flight crew (and on some aircraft, automatically activate the ice protection systems)"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "An ice detector senses that ice is building up and gives a signal — a cockpit indication to the crew, and on some installations a signal that turns the anti-ice or de-ice systems on. Detection itself does not remove or prevent ice.",
+   "whyOthersAreWrong": {
+    "A": "Removing ice is the job of de-ice systems such as pneumatic boots; the detector only senses and signals.",
+    "B": "Pitot heating is a separate anti-ice function for the pitot-static system, not ice detection.",
+    "C": "Temperature sensing is done by temperature probes; an ice detector senses actual ice accretion."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Ice detection systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.1",
+    "title": "Ice detection systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (ice detectors — vibrating probe type)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-210-002",
+  "stem": "A vibrating-probe ice detector works on the principle that",
+  "options": [
+   {
+    "id": "A",
+    "text": "ice bridging across two electrical contacts completes a circuit"
+   },
+   {
+    "id": "B",
+    "text": "a camera compares pictures of the probe with stored images"
+   },
+   {
+    "id": "C",
+    "text": "ice collecting on the probe changes its mass and lowers its natural vibrating frequency; at a set frequency change the system signals ice and heats the probe to shed the ice so the cycle can repeat"
+   },
+   {
+    "id": "D",
+    "text": "the probe bends under the weight of ice and closes a microswitch"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The probe vibrates at a known frequency. Ice adds mass to the probe, so the frequency drops. When the change reaches the set point, the detector signals icing and the probe heater melts the ice off, restoring the frequency so the detector is ready to sense again.",
+   "whyOthersAreWrong": {
+    "A": "Contact-bridging describes simple electrical sensors, not the vibrating-probe detector.",
+    "B": "No camera or image comparison is used in this detector type.",
+    "D": "The sensing element is frequency change from added mass, not mechanical bending onto a switch."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Ice detection systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.1",
+    "title": "Ice detection systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (ice detection — visual inspection aids)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-210-003",
+  "stem": "Ice inspection lights installed on the fuselage or engine nacelles are used to",
+  "options": [
+   {
+    "id": "A",
+    "text": "heat the wing leading edges with infrared energy"
+   },
+   {
+    "id": "B",
+    "text": "illuminate the wing leading edges so the crew can visually check for ice build-up at night"
+   },
+   {
+    "id": "C",
+    "text": "signal to ground personnel that the de-ice boots are cycling"
+   },
+   {
+    "id": "D",
+    "text": "dry the windshield after rain"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Ice lights shine on the leading edges so that, in darkness, the crew can see whether ice is forming and whether the protection systems are keeping the surfaces clear.",
+   "whyOthersAreWrong": {
+    "A": "The lights produce illumination only; they do not heat the surface.",
+    "C": "Boot operation is shown by system controls and indications, not by the ice lights.",
+    "D": "Windshield clearing is done by wipers, heated panels or rain repellent — not by ice lights."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Anti ice systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.2",
+    "title": "Anti ice systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (anti-icing systems — operating principle)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-210-004",
+  "stem": "An anti-ice system differs from a de-ice system in that an anti-ice system",
+  "options": [
+   {
+    "id": "A",
+    "text": "removes ice after a thick layer has been allowed to form"
+   },
+   {
+    "id": "B",
+    "text": "is only used on the ground before takeoff"
+   },
+   {
+    "id": "C",
+    "text": "prevents ice from forming, and is turned on before entering icing conditions"
+   },
+   {
+    "id": "D",
+    "text": "works only on propeller blades"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Anti-ice equipment keeps ice from forming at all — for example heated leading edges or fluid systems — so it must be operating before and during flight in icing conditions. De-ice equipment, by contrast, removes ice after it has formed.",
+   "whyOthersAreWrong": {
+    "A": "Allowing ice to form and then removing it is the de-ice principle, not anti-ice.",
+    "B": "Anti-ice systems are in-flight systems; ground de-icing of a parked aircraft is a separate servicing operation.",
+    "D": "Anti-ice is used on wings, tail surfaces, windshields, pitot tubes and other areas, not only propellers."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Anti ice systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.2",
+    "title": "Anti ice systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (thermal anti-icing systems)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-210-005",
+  "stem": "On a turbine-powered aircraft, a thermal (hot-air) anti-ice system for the wing leading edges normally uses",
+  "options": [
+   {
+    "id": "A",
+    "text": "hot engine bleed air ducted through the leading-edge structure and exhausted overboard"
+   },
+   {
+    "id": "B",
+    "text": "electric resistance mats bonded inside the cabin floor"
+   },
+   {
+    "id": "C",
+    "text": "heated hydraulic fluid circulated through the flap tracks"
+   },
+   {
+    "id": "D",
+    "text": "exhaust gas piped directly into the fuel tanks"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Thermal anti-icing heats the leading-edge skin with hot air tapped from the engine compressor (bleed air). The air flows inside the leading edge and is then discharged overboard, keeping the surface too warm for ice to form.",
+   "whyOthersAreWrong": {
+    "B": "Cabin floor heating has nothing to do with wing anti-icing.",
+    "C": "Hydraulic fluid is not used as a heating medium for leading edges, and the flap tracks are not the protected area.",
+    "D": "Exhaust gas is never routed into fuel tanks; on reciprocating aircraft a heat exchanger warms air for anti-icing, it does not put exhaust into the tanks."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Anti ice systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.2",
+    "title": "Anti ice systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (thermal anti-icing — runback ice)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-210-006",
+  "stem": "'Runback ice' is ice that forms",
+  "options": [
+   {
+    "id": "A",
+    "text": "on the nose radome before the anti-ice system is turned on"
+   },
+   {
+    "id": "B",
+    "text": "inside the bleed-air ducts of a thermal anti-ice system"
+   },
+   {
+    "id": "C",
+    "text": "behind the protected leading-edge area, when water melted or kept liquid on the heated surface runs back and freezes on the unprotected surface aft of it"
+   },
+   {
+    "id": "D",
+    "text": "on the runway behind a departing aircraft"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A thermal anti-ice system keeps the leading edge above freezing, so water stays liquid there — but it can flow aft beyond the heated area and freeze where the surface is no longer protected. That aft formation is runback ice, a known limitation of thermal systems.",
+   "whyOthersAreWrong": {
+    "A": "Ice on an unprotected radome is simply unprotected-surface icing, not runback.",
+    "B": "Ice does not form inside hot bleed-air ducts.",
+    "D": "The term describes an in-flight airfoil phenomenon, not anything on the runway."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "De-ice systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.3",
+    "title": "De-ice systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (pneumatic de-icing boots)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-210-007",
+  "stem": "Pneumatic de-ice boots remove ice by",
+  "options": [
+   {
+    "id": "A",
+    "text": "inflating rubber tubes on the leading edge so the ice layer cracks, after which the airstream blows the fragments away"
+   },
+   {
+    "id": "B",
+    "text": "heating the leading edge until the ice melts and evaporates"
+   },
+   {
+    "id": "C",
+    "text": "spraying alcohol on the leading edge to dissolve the ice"
+   },
+   {
+    "id": "D",
+    "text": "vibrating the wing skin at high frequency"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Boots are rubber covers with inflatable tubes bonded to the leading edges. When air pressure inflates the tubes, the surface changes shape and the brittle ice cracks; the slipstream then carries the pieces away. The boots are then deflated flat again.",
+   "whyOthersAreWrong": {
+    "B": "Melting by heat is thermal anti-icing/de-icing, not the pneumatic boot method.",
+    "C": "Fluid spraying describes chemical (weeping-wing or alcohol) systems, not boots.",
+    "D": "Boots work by pneumatic inflation, not by vibration."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "De-ice systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.3",
+    "title": "De-ice systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (pneumatic de-icing boot system operation)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-210-008",
+  "stem": "Between de-ice cycles, pneumatic boots are held tightly against the leading edge by",
+  "options": [
+   {
+    "id": "A",
+    "text": "springs inside the boot tubes"
+   },
+   {
+    "id": "B",
+    "text": "the weight of the rubber boot itself"
+   },
+   {
+    "id": "C",
+    "text": "vacuum (suction) applied to the boot tubes, with pressure used only during the inflation part of the cycle"
+   },
+   {
+    "id": "D",
+    "text": "leaving the boots partly inflated at all times"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The system applies pressure to inflate the boots for the de-ice pulse, then applies vacuum to pull them flat and hold them against the airfoil so they do not disturb the airflow while ice is re-accumulating. A timer/distributor valve controls the sequence.",
+   "whyOthersAreWrong": {
+    "A": "No springs are used; air pressure and vacuum do the work.",
+    "B": "The boot's weight cannot hold it flat against aerodynamic forces; vacuum is applied for that purpose.",
+    "D": "Boots left partly inflated would add drag and disturb airflow; they are held deflated by vacuum."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "De-ice systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.3",
+    "title": "De-ice systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (propeller de-icing systems)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-210-009",
+  "stem": "On an electrically de-iced propeller, electrical power reaches the rotating blade heating elements through",
+  "options": [
+   {
+    "id": "A",
+    "text": "a flexible cable that twists with the propeller"
+   },
+   {
+    "id": "B",
+    "text": "brushes riding on slip rings mounted on the propeller hub or shaft"
+   },
+   {
+    "id": "C",
+    "text": "induction coils in the engine crankcase only"
+   },
+   {
+    "id": "D",
+    "text": "the propeller governor oil supply"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Power from the airframe electrical system is transferred to the rotating propeller by carbon brushes bearing on slip rings. A timer then cycles the power between blade heater elements so ice is shed evenly and electrical load is controlled.",
+   "whyOthersAreWrong": {
+    "A": "A cable cannot connect a fixed airframe to a continuously rotating propeller; it would wind up and fail.",
+    "C": "The transfer device is the brush/slip-ring assembly on the hub, not crankcase induction coils.",
+    "D": "Governor oil controls blade pitch; it carries no electrical power."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.4",
+  "tcTopicTitle": "Windshield wiper systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.4",
+    "title": "Windshield wiper systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (windshield wiper systems — converter unit)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-210-010",
+  "stem": "In an electrically driven windshield wiper system, the converter unit's function is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "convert AC electrical power to DC for the wiper motor"
+   },
+   {
+    "id": "B",
+    "text": "convert wiper speed into an electrical signal for the instrument panel"
+   },
+   {
+    "id": "C",
+    "text": "heat the wiper blade so it does not freeze to the glass"
+   },
+   {
+    "id": "D",
+    "text": "change the rotary motion of the motor into the oscillating (back-and-forth) motion of the wiper arm"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The wiper motor turns continuously in one direction. The converter (gear/crank mechanism) changes that rotary output into the oscillating sweep of the wiper arm across the windshield.",
+   "whyOthersAreWrong": {
+    "A": "Power conversion is done by the aircraft electrical system, not by the wiper converter unit.",
+    "B": "The converter is a mechanical drive unit; it does not generate panel signals.",
+    "C": "Blade heating is not a converter function; windshield anti-icing is provided by heated panels or fluid systems."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.4",
+  "tcTopicTitle": "Windshield wiper systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.4",
+    "title": "Windshield wiper systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (windshield wiper system operation)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-210-011",
+  "stem": "Operating windshield wipers on a dry windshield should be avoided because",
+  "options": [
+   {
+    "id": "A",
+    "text": "dry operation gives no benefit and can scratch the windshield and accelerate blade wear, since the water film normally lubricates and cleans the surface"
+   },
+   {
+    "id": "B",
+    "text": "the wiper motor will overheat within a few seconds"
+   },
+   {
+    "id": "C",
+    "text": "the wipers only work when the rain sensor is wet"
+   },
+   {
+    "id": "D",
+    "text": "it will discharge the aircraft battery immediately"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Wipers are designed to sweep a wet surface. Run dry, the blade drags dirt across the panel, which can scratch the windshield and wears the blade; maintenance practice is to operate wipers only on a wet windshield (or wet it first during ground checks).",
+   "whyOthersAreWrong": {
+    "B": "Short dry operation does not overheat the motor in seconds; the concern is surface and blade damage.",
+    "C": "Most aircraft wiper systems are switched manually and do not depend on a rain sensor to run.",
+    "D": "Wiper motors draw modest current; they do not instantly discharge the battery."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.4",
+  "tcTopicTitle": "Windshield wiper systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.4",
+    "title": "Windshield wiper systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (windshield wiper systems — parking circuit)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-210-012",
+  "stem": "When a windshield wiper control is switched OFF, the blades do not stop wherever they happen to be, because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the motor coasts to a stop by friction alone"
+   },
+   {
+    "id": "B",
+    "text": "a park circuit keeps the motor running until a cam-operated park switch stops it with the blades in the parked position at the edge of the windshield, out of the crew's line of sight"
+   },
+   {
+    "id": "C",
+    "text": "the pilot must move the blades to the parked position by hand"
+   },
+   {
+    "id": "D",
+    "text": "the converter reverses the motor until the blades reach the centre of the windshield"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Wiper systems include a parking feature: switching OFF does not cut power immediately. The park circuit runs the motor until the blades reach the park position, where a cam and switch stop the motor, stowing the blades where they do not obstruct vision.",
+   "whyOthersAreWrong": {
+    "A": "Friction coasting would leave blades at random positions, possibly in the line of sight — the park circuit exists to prevent that.",
+    "C": "Parking is automatic; manual positioning is not part of normal operation.",
+    "D": "Blades park at the edge of the panel, not the centre, and the motor is not reversed to park them."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.5",
+  "tcTopicTitle": "Rain repellent systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.5",
+    "title": "Rain repellent systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (rain repellent systems)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-210-013",
+  "stem": "A rain repellent system improves visibility in rain by",
+  "options": [
+   {
+    "id": "A",
+    "text": "heating the windshield so rain evaporates on contact"
+   },
+   {
+    "id": "B",
+    "text": "increasing wiper speed automatically as rain increases"
+   },
+   {
+    "id": "C",
+    "text": "pressurizing the cockpit so rain cannot reach the glass"
+   },
+   {
+    "id": "D",
+    "text": "applying a chemical that makes rain form beads on the glass that the airflow blows clear, instead of a vision-distorting water layer"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Rain repellent changes how water behaves on the windshield: instead of spreading into a smeared film, the water beads and is stripped off by the airstream, keeping the panel clear enough to see through in heavy rain.",
+   "whyOthersAreWrong": {
+    "A": "Evaporation by heat describes electrically heated windshield anti-icing, not rain repellent.",
+    "B": "Repellent is a chemical treatment; it does not control wiper speed.",
+    "C": "Cockpit pressurization has no effect on rain on the outside of the windshield."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.5",
+  "tcTopicTitle": "Rain repellent systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.5",
+    "title": "Rain repellent systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (rain repellent system components and operation)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-210-014",
+  "stem": "The in-flight type of rain repellent system applies the chemical",
+  "options": [
+   {
+    "id": "A",
+    "text": "from a pressurized container through nozzles aimed at the windshield, when the pilot operates the control during rain"
+   },
+   {
+    "id": "B",
+    "text": "only on the ground, by a technician with a spray bottle"
+   },
+   {
+    "id": "C",
+    "text": "continuously whenever the aircraft is in cloud, whether raining or not"
+   },
+   {
+    "id": "D",
+    "text": "through the windshield washer system used for cleaning on the ground"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The airborne rain repellent system stores the fluid in a pressurized container. When the pilot presses the control, measured amounts are sprayed through nozzles onto each windshield panel, where the airflow spreads it. It is used in rain, when its effect is needed.",
+   "whyOthersAreWrong": {
+    "B": "Ground-applied coatings exist, but the in-flight system described here is applied from the cockpit in flight.",
+    "C": "The fluid supply is limited and is applied in shots when needed in rain, not continuously in cloud.",
+    "D": "The repellent system is separate from any ground cleaning/washer arrangement and uses its own container and nozzles."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Ice and Rain Protection",
+  "tcTopicCode": "21.5",
+  "tcTopicTitle": "Rain repellent systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Ice and Rain Protection"
+   },
+   {
+    "code": "21.5",
+    "title": "Rain repellent systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ice and Rain Control Systems chapter (rain repellent systems — use limitations)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-210-015",
+  "stem": "Misuse of rain repellent — for example applying it when there is no rain, or applying too much — can result in",
+  "options": [
+   {
+    "id": "A",
+    "text": "the windshield becoming stronger and clearer"
+   },
+   {
+    "id": "B",
+    "text": "damage to the wing de-ice boots"
+   },
+   {
+    "id": "C",
+    "text": "the wipers stopping automatically"
+   },
+   {
+    "id": "D",
+    "text": "a smeared, distorted view through the windshield that is worse than untreated rain"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Rain repellent needs rain and airflow to work as intended. Applied on a dry panel or in excess, the chemical film itself smears and distorts vision until rain and wiper action clear it, so it must be used sparingly and only in rain.",
+   "whyOthersAreWrong": {
+    "A": "The chemical does not strengthen the panel, and misuse degrades rather than improves clarity.",
+    "B": "The repellent system is confined to the windshield area and does not affect the wing boots.",
+    "C": "Repellent application has no connection to wiper motor control."
+   }
+  }
+ }
+]

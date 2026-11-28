@@ -9,12 +9,14 @@ import { ROUTES } from '@/lib/routes';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 import LogoutButton from '@/components/auth/LogoutButton';
+import { LanguageSwitcher, useLang } from '@/lib/i18n';
 
 export default function AppLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const { t } = useLang();
   return (
     <div className="min-h-screen ame-bg relative">
       {/* Extra overlay (helps readability on busy backgrounds) */}
@@ -37,7 +39,7 @@ export default function AppLayout({
             <div className="leading-tight">
               <div className="text-sm font-semibold text-white">AME ONE</div>
               <div className="text-[11px] text-white/60">
-                AME Study Platform
+                {t('platformTagline')}
               </div>
             </div>
           </Link>
@@ -52,7 +54,7 @@ export default function AppLayout({
             >
               <Link href={ROUTES.student}>
                 <User className="h-4 w-4 mr-1" />
-                Student Area
+                {t('studentArea')}
               </Link>
             </Button>
 
@@ -64,9 +66,11 @@ export default function AppLayout({
             >
               <Link href={ROUTES.account}>
                 <CreditCard className="h-4 w-4 mr-1" />
-                My Account
+                {t('myAccount')}
               </Link>
             </Button>
+
+            <LanguageSwitcher />
 
             <LogoutButton />
           </div>

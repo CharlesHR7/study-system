@@ -1,1 +1,917 @@
-[]
+[
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Sheet metal materials",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.1",
+    "title": "Sheet metal materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "Rivet and sheet tables are based on alloys such as 2024-T3 sheet; 2117-T4 AD rivets are the standard repair rivet."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-100-001",
+  "stem": "Which rivet alloy and temper is the most commonly used for riveting aluminum alloy aircraft structures and may be driven in the condition received?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2017-T3"
+   },
+   {
+    "id": "B",
+    "text": "2117-T4"
+   },
+   {
+    "id": "C",
+    "text": "2024-T4"
+   },
+   {
+    "id": "D",
+    "text": "1100"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Rivets made with 2117-T4 are the most commonly used in aluminum alloy structures, and their main advantage is that they may be used in the condition received without further treatment.",
+   "whyOthersAreWrong": {
+    "A": "2017-T3 is used where higher strength than 2117-T4 is needed, and larger sizes need special handling before driving.",
+    "C": "2024-T4 rivets are higher-strength rivets that must be kept refrigerated in the quenched condition or reheat treated before driving.",
+    "D": "1100 rivets are pure aluminum and are used only for nonstructural parts made from softer alloys."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Sheet metal materials",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.1",
+    "title": "Sheet metal materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 4",
+    "note": "Minimum bend radius depends on composition, temper, and thickness; harder material and greater thickness require larger radii."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-002",
+  "stem": "Two sheets have the same thickness. One is soft 2024-O and the other is hard 2024-T6. Which statement about minimum bend radius is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The harder 2024-T6 sheet requires a larger minimum bend radius than the soft 2024-O sheet"
+   },
+   {
+    "id": "B",
+    "text": "Both sheets have exactly the same minimum bend radius because thickness is equal"
+   },
+   {
+    "id": "C",
+    "text": "The harder sheet can be bent over a smaller radius without cracking"
+   },
+   {
+    "id": "D",
+    "text": "Bend radius depends only on the brake machine, not on the alloy or temper"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The minimum bend radius is determined by the composition of the metal, its temper, and its thickness. As material hardness increases, the recommended bend radius increases, so hard 2024-T6 needs a larger radius than annealed 2024-O.",
+   "whyOthersAreWrong": {
+    "B": "Temper changes the required radius even when thickness is the same.",
+    "C": "Bending hard material over too small a radius causes cracking, not a safer bend.",
+    "D": "The brake forms the bend, but the allowable radius comes from the material properties in the bend radius table."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Sheet metal materials",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.1",
+    "title": "Sheet metal materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 4",
+    "note": "For a 90-degree bend, setback equals bend radius plus metal thickness."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-003",
+  "stem": "A 90-degree bend is made in sheet with a bend radius of 0.250 inch and a metal thickness of 0.064 inch. What is the setback?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.186 inch"
+   },
+   {
+    "id": "B",
+    "text": "0.250 inch"
+   },
+   {
+    "id": "C",
+    "text": "0.314 inch"
+   },
+   {
+    "id": "D",
+    "text": "0.628 inch"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "For a 90-degree bend, setback = bend radius + metal thickness = 0.250 + 0.064 = 0.314 inch. Setback is the distance the brake jaws are set back from the mold line.",
+   "whyOthersAreWrong": {
+    "A": "0.186 inch is the radius minus the thickness, which is not the setback formula.",
+    "B": "0.250 inch is only the bend radius and ignores the metal thickness.",
+    "D": "0.628 inch is double the correct setback; the formula adds radius and thickness once."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Aircraft fabrics",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.2",
+    "title": "Aircraft fabrics"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 2, Section 1",
+    "note": "Polyester fabric deteriorates only by exposure to ultraviolet radiation in an aircraft covering environment; fully protected fabric has an effectively infinite service life."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-100-004",
+  "stem": "What is the only cause of deterioration of polyester aircraft fabric in service, according to AC 43.13-1B?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Contact with aircraft dope"
+   },
+   {
+    "id": "B",
+    "text": "Normal changes in temperature"
+   },
+   {
+    "id": "C",
+    "text": "Moisture absorbed from the air"
+   },
+   {
+    "id": "D",
+    "text": "Exposure to ultraviolet radiation"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Polyester fabric deteriorates only by exposure to ultraviolet radiation as used in an aircraft covering environment. When coatings completely protect the fabric, its service life is infinite, so complete UV protection from the coating system is essential.",
+   "whyOthersAreWrong": {
+    "A": "Approved dopes and coatings protect polyester fabric; they do not deteriorate it.",
+    "B": "Temperature changes in service do not deteriorate protected polyester fabric.",
+    "C": "Unlike natural fibres, polyester is not deteriorated by ordinary moisture exposure in this application."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Aircraft fabrics",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.2",
+    "title": "Aircraft fabrics"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 2, Section 1",
+    "note": "Lacing cord shall have a minimum breaking strength of 40 lb; reinforcing tape also requires 40 lb resistance in the specified tests."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-005",
+  "stem": "What minimum breaking strength is required for rib lacing cord used in fabric covering?",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 pounds"
+   },
+   {
+    "id": "B",
+    "text": "40 pounds"
+   },
+   {
+    "id": "C",
+    "text": "14 pounds"
+   },
+   {
+    "id": "D",
+    "text": "80 pounds"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Lacing cord shall have a minimum breaking strength of 40 lb. The cord should also have an approved wax coating to prevent wearing and fraying when pulled through the structure.",
+   "whyOthersAreWrong": {
+    "A": "5 lb is the minimum breaking strength for machine sewing thread, not lacing cord.",
+    "C": "14 lb is the minimum breaking strength for hand-sewing thread, not lacing cord.",
+    "D": "80 pounds per inch is a fabric tensile strength value for Grade A cloth, not a cord breaking strength."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Wood structures",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.3",
+    "title": "Wood structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 1, Section 1",
+    "note": "Sitka spruce is the standard at 100 percent; maximum permissible grain deviation for spruce is 1:15."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-100-006",
+  "stem": "In aircraft wood selection, which species is treated as the standard (100 percent) for strength comparison, and what is its maximum permissible grain deviation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Spruce, with a maximum grain deviation of 1:15"
+   },
+   {
+    "id": "B",
+    "text": "Douglas fir, with a maximum grain deviation of 1:5"
+   },
+   {
+    "id": "C",
+    "text": "Northern white pine, with no grain deviation limit"
+   },
+   {
+    "id": "D",
+    "text": "Yellow poplar, with a maximum grain deviation of 1:25"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Spruce (Sitka, red, or white) is listed at 100 percent and is considered the standard for the table, described as excellent for all uses. Its maximum permissible grain deviation (slope of grain) is 1:15.",
+   "whyOthersAreWrong": {
+    "B": "Douglas fir exceeds spruce in strength and is a substitute, not the standard; its listed deviation is also 1:15.",
+    "C": "Northern white pine has properties below spruce and a 1:15 limit applies in the table.",
+    "D": "Yellow poplar is slightly weaker than spruce in some properties and is not the standard species."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Wood structures",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.3",
+    "title": "Wood structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 1, Section 1",
+    "note": "Shrinkage is greatest tangentially, somewhat less radially, and negligible longitudinally."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-007",
+  "stem": "When a wooden aircraft part dries and its moisture content falls, in which direction is shrinkage greatest?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Longitudinally, parallel to the fibres"
+   },
+   {
+    "id": "B",
+    "text": "Radially, perpendicular to the growth rings"
+   },
+   {
+    "id": "C",
+    "text": "Tangentially, parallel to the growth rings"
+   },
+   {
+    "id": "D",
+    "text": "Equally in all directions"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Shrinkage is greatest in a tangential direction (across the fibres and parallel to the growth rings), somewhat less radially, and negligible longitudinally. Unequal shrinkage can loosen fittings and affect the completed structure.",
+   "whyOthersAreWrong": {
+    "A": "Longitudinal shrinkage, parallel to the fibres, is negligible.",
+    "B": "Radial shrinkage is real but is less than tangential shrinkage.",
+    "D": "Wood shrinkage is not equal in all directions; that inequality is why it must be considered in repairs."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Plastics, fiberglass and composites",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.4",
+    "title": "Plastics, fiberglass and composites"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 3, Section 1",
+    "note": "Before fiberglass laminate repair, remove paint by normal dry sanding; chemical paint strippers must not be used."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-100-008",
+  "stem": "Before repairing a fiberglass laminate fairing, how must the paint be removed from the repair area?",
+  "options": [
+   {
+    "id": "A",
+    "text": "With a chemical paint stripper"
+   },
+   {
+    "id": "B",
+    "text": "With a torch to burn the paint off"
+   },
+   {
+    "id": "C",
+    "text": "By soaking the part in solvent"
+   },
+   {
+    "id": "D",
+    "text": "By normal dry sanding methods"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "AC 43.13-1B directs that paint be removed by normal dry sanding methods before fiberglass laminate repair, and states that chemical paint strippers must not be used. Bead blasting may be used with caution not to abrade the surface excessively.",
+   "whyOthersAreWrong": {
+    "A": "Chemical paint strippers are expressly prohibited on these laminate repairs.",
+    "B": "Torch heat would damage the resin and fibres of the laminate.",
+    "C": "Soaking in solvent can attack the laminate resin and is not the specified method."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Plastics, fiberglass and composites",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.4",
+    "title": "Plastics, fiberglass and composites"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 3, Section 1",
+    "note": "Scarf back the edges of the hole about 50 times the thickness of the face ply; each patch overlaps the one below by at least 1/2 inch."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-009",
+  "stem": "In a scarf repair to a fiberglass facing, how far should the edges of the hole be scarfed back, and how much must each successive patch overlap the patch below it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Scarf 10 times the face ply thickness; overlap at least 2 inches"
+   },
+   {
+    "id": "B",
+    "text": "Scarf about 50 times the thickness of the face ply; overlap at least 1/2 inch"
+   },
+   {
+    "id": "C",
+    "text": "Scarf 5 times the face ply thickness; no overlap is required"
+   },
+   {
+    "id": "D",
+    "text": "No scarf is needed; overlap at least 1/2 inch"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The scarf method calls for scarfing back the edges of the hole about 50 times the thickness of the face ply, then laying patches so each larger patch overlaps the one below by at least one-half inch, plus an extra ply to restore original strength.",
+   "whyOthersAreWrong": {
+    "A": "10 times the thickness gives too shallow a scarf for this repair, and 2 inches is not the stated patch overlap.",
+    "C": "5 times the thickness is too steep a scarf, and patches must overlap to build a sound stepped joint.",
+    "D": "A scarf is required for this method; a butt edge would create an abrupt change and a stress concentration."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Plastics, fiberglass and composites",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.4",
+    "title": "Plastics, fiberglass and composites"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 3, Section 2",
+    "note": "At the first sign of cracking in transparent plastic, drill a small hole with a #30 or 1/8-inch drill at the extreme ends of the cracks."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-100-010",
+  "stem": "A crack is found starting in an aircraft transparent plastic panel, outside the pilot's line of vision. What is the correct first action to stop it spreading until a permanent repair or replacement can be made?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Drill a small hole with a #30 or 1/8-inch drill at the extreme ends of the crack"
+   },
+   {
+    "id": "B",
+    "text": "Fill the crack with plastic cement under pressure"
+   },
+   {
+    "id": "C",
+    "text": "Sand along the full length of the crack with coarse paper"
+   },
+   {
+    "id": "D",
+    "text": "Heat the panel until the crack closes"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "At the first sign of crack development, a small hole is drilled with a #30 or a 1/8-inch drill at the extreme ends of the cracks. This localizes the crack and prevents further splitting by distributing the strain over a larger area.",
+   "whyOthersAreWrong": {
+    "B": "Cementing over a running crack does not remove the stress concentration at the crack tips, so it can continue to spread.",
+    "C": "Sanding along the crack thins the panel and does not stop the crack tips from advancing.",
+    "D": "Heating can distort the thermoplastic panel and does not provide the stress relief of a stop-drilled hole."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.5",
+  "tcTopicTitle": "Basic welding",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.5",
+    "title": "Basic welding"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "Welding melts the edges of the base metal; brazing heats the base metal only enough to melt the lower-melting brazing rod; brazing materials melt above 425 degrees C (800 degrees F), solders considerably lower."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-100-011",
+  "stem": "What is the fundamental difference between welding and brazing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Welding uses electricity and brazing always uses a torch"
+   },
+   {
+    "id": "B",
+    "text": "In welding the filler melts first; in brazing the base metal melts first"
+   },
+   {
+    "id": "C",
+    "text": "In welding the edges of the base metal melt and flow together; in brazing only the lower-melting brazing rod melts and bonds the heated pieces"
+   },
+   {
+    "id": "D",
+    "text": "There is no difference; the terms describe the same process"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Welding joins metal by melting the edges of the two pieces so the molten material flows together and becomes one piece. In brazing, the base metal is heated only enough to melt a brazing rod with a much lower melting point, which wets the surfaces and bonds them on cooling.",
+   "whyOthersAreWrong": {
+    "A": "Welding includes oxyacetylene gas welding as well as electric processes, so the heat source does not define the difference.",
+    "B": "This reverses the processes: welding melts the base metal edges, brazing does not.",
+    "D": "The processes differ in whether the base metal melts, which affects joint strength and application."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.5",
+  "tcTopicTitle": "Basic welding",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.5",
+    "title": "Basic welding"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "Do not file or grind welds for appearance; do not weld over an old weld or a previously brazed joint; remove all old weld material before rewelding."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-100-012",
+  "stem": "A tubular joint was previously brazed, and a weld repair is now proposed over the same joint. The welder also plans to grind the finished weld smooth for appearance. Why must both plans be rejected?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Brazed joints are stronger than welds, so welding is unnecessary"
+   },
+   {
+    "id": "B",
+    "text": "Grinding is permitted, but only with a brass brush"
+   },
+   {
+    "id": "C",
+    "text": "Old weld material may be left in place if the new weld fully covers it"
+   },
+   {
+    "id": "D",
+    "text": "A joint that has been previously brazed must never be welded, and filing or grinding a weld to create a smooth appearance causes a loss of strength"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "AC 43.13-1B states: never weld a joint which has been previously brazed, avoid welding over a weld because reheating can make the material lose strength and become brittle, and do not file or grind welds to create a smooth appearance because that treatment causes a loss of strength.",
+   "whyOthersAreWrong": {
+    "A": "Strength comparison is not the issue; welding over brazing metal contaminates the weld and is prohibited.",
+    "B": "Cleaning with a wire brush is allowed to remove scale, but grinding a weld smooth for appearance is prohibited.",
+    "C": "When rewelding a previously welded joint, all old weld material must be removed first."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.6",
+  "tcTopicTitle": "Rivet layout patterns and installation",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.6",
+    "title": "Rivet layout patterns and installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "Rivet edge distance is the distance from the centre of the rivet hole to the nearest edge of the sheet; rivet spacing is centre-to-centre between adjacent holes."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-100-013",
+  "stem": "How is rivet edge distance defined?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The distance between the centres of two adjacent rivet holes"
+   },
+   {
+    "id": "B",
+    "text": "The distance from the centre of the rivet hole to the nearest edge of the sheet"
+   },
+   {
+    "id": "C",
+    "text": "The distance from the edge of the rivet head to the edge of the sheet"
+   },
+   {
+    "id": "D",
+    "text": "The distance from the rivet hole to the bend line of the sheet"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Rivet edge distance is defined as the distance from the center of the rivet hole to the nearest edge of the sheet.",
+   "whyOthersAreWrong": {
+    "A": "Centre-to-centre distance between adjacent holes is rivet spacing, not edge distance.",
+    "C": "Edge distance is measured from the hole centre, not from the edge of the formed head.",
+    "D": "Distance to a bend line is a layout consideration, but it is not the definition of edge distance."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.6",
+  "tcTopicTitle": "Rivet layout patterns and installation",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.6",
+    "title": "Rivet layout patterns and installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "For single-row rivets, minimum edge distance is 2 times rivet diameter and minimum spacing is 3 times rivet diameter."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-100-014",
+  "stem": "A single-row rivet pattern uses 1/8-inch diameter rivets. What are the minimum edge distance and minimum rivet spacing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Edge distance 1/4 inch and spacing 3/8 inch"
+   },
+   {
+    "id": "B",
+    "text": "Edge distance 3/8 inch and spacing 1/4 inch"
+   },
+   {
+    "id": "C",
+    "text": "Edge distance 1/8 inch and spacing 1/8 inch"
+   },
+   {
+    "id": "D",
+    "text": "Edge distance 1/2 inch and spacing 3/4 inch"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "For single-row rivets, edge distance should not be less than 2 times the rivet diameter (2 x 1/8 = 1/4 inch) and spacing should not be less than 3 times the diameter (3 x 1/8 = 3/8 inch).",
+   "whyOthersAreWrong": {
+    "B": "This swaps the two minimums; spacing (3D) is larger than edge distance (2D).",
+    "C": "1/8 inch is only 1D, below both minimums, and risks the rivet tearing out of the edge.",
+    "D": "These values are 4D and 6D; they are safe but are not the stated minimums asked for."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures",
+  "tcTopicCode": "10.6",
+  "tcTopicTitle": "Rivet layout patterns and installation",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Aircraft Sheet Metal, Tubular, Wood and Composite Structures"
+   },
+   {
+    "code": "10.6",
+    "title": "Rivet layout patterns and installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "Blind rivets shall not be used on control surfaces, hinges, hinge brackets, flight control actuating systems, wing attachment fittings, landing gear fittings, or in fluid-tight areas; airframe use must be authorized by the manufacturer or approved by the FAA."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-100-015",
+  "stem": "During a sheet metal repair, a technician wants to use blind rivets on a flight control hinge bracket because there is access to only one side. What is the correct conclusion?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Blind rivets are acceptable there if one extra rivet is added"
+   },
+   {
+    "id": "B",
+    "text": "Blind rivets are acceptable there if they are the same diameter as the original rivets"
+   },
+   {
+    "id": "C",
+    "text": "Blind rivets must not be used on hinges or hinge brackets, and any blind rivet use in an airframe metal repair must be specifically authorized by the manufacturer or approved by the FAA"
+   },
+   {
+    "id": "D",
+    "text": "Blind rivets are acceptable there if safety wire is added after installation"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Blind rivets are normally used only where there is access to one side, but AC 43.13-1B lists locations where they shall not be used, including control surfaces, hinges, hinge brackets, and flight control actuating systems. For metal airframe repairs, blind rivet use must be specifically authorized by the airframe manufacturer or approved by an FAA representative.",
+   "whyOthersAreWrong": {
+    "A": "Adding a rivet does not remove the prohibition for hinge brackets or the need for authorization.",
+    "B": "Matching diameter does not change the locking characteristics that make blind rivets unsuitable for this location.",
+    "D": "Safety wire is not a substitute for a driven rivet in a prohibited blind-rivet location."
+   }
+  }
+ }
+]

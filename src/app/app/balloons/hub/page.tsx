@@ -1,11 +1,7 @@
-'use client';
+import { redirect } from 'next/navigation';
 
-import React from 'react';
-
-import BalloonsHubPage from '../hub/page';
-
-// Legacy route kept for backward compatibility.
-// This page simply renders the new Balloons Hub.
-export default function BalloonsStudyLegacyPage() {
-  return <BalloonsHubPage />;
+// O hub de Balões é o próprio menu de Balões (/app/balloons).
+// (A versão anterior importava a si mesma e travava a construção do site.)
+export default function BalloonsHubPage() {
+  redirect('/app/balloons');
 }

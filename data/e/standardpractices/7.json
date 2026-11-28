@@ -1,1 +1,682 @@
-[]
+[
+ {
+  "id": "AV-SP-07-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the basic electrical property of a diode?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It amplifies small signals."
+   },
+   {
+    "id": "B",
+    "text": "It allows current to flow in one direction only."
+   },
+   {
+    "id": "C",
+    "text": "It stores electrical energy like a small battery."
+   },
+   {
+    "id": "D",
+    "text": "It allows current to flow equally in both directions."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electronics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A diode is a one-way device: forward biased it conducts, reverse biased it blocks (until breakdown), which is why diodes are used as rectifiers.",
+   "whyOthersAreWrong": {
+    "A": "Amplification is the function of transistors, not of a simple diode.",
+    "C": "Energy storage describes capacitors and batteries, not diodes.",
+    "D": "Equal conduction both ways describes a resistor, not a diode."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For what purpose is a zener diode normally used in an electronic circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rectifying the main AC supply of the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "Amplifying audio signals from the microphone."
+   },
+   {
+    "id": "C",
+    "text": "Voltage regulation, operating in its reverse breakdown (zener) region."
+   },
+   {
+    "id": "D",
+    "text": "Storing the charge that operates a relay."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electronics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A zener diode is designed to break down at a precise reverse voltage and hold that voltage nearly constant, making it a simple voltage reference/regulator.",
+   "whyOthersAreWrong": {
+    "A": "Main rectification uses ordinary rectifier diodes rated for the current, not zeners.",
+    "B": "Audio amplification is a transistor function.",
+    "D": "Charge storage is the role of a capacitor."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.11",
+  "tcTopicTitle": "Basic semiconductor circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.11",
+    "title": "Basic semiconductor circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with a half-wave rectifier fed from the same AC source, a full-wave rectifier produces a pulsating DC output that",
+  "options": [
+   {
+    "id": "A",
+    "text": "has pulses at twice the input frequency and a higher average value, so it is easier to filter."
+   },
+   {
+    "id": "B",
+    "text": "has pulses at half the input frequency and a lower average value."
+   },
+   {
+    "id": "C",
+    "text": "is pure DC with no ripple at all."
+   },
+   {
+    "id": "D",
+    "text": "has the same frequency and the same average value."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.11",
+    "locator": "TP 14038E SPE 23.11",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.11",
+    "locator": "FAA-H-8083-30B – Basic Electronics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A full-wave rectifier uses both halves of the AC cycle: output pulses occur twice per cycle (double frequency) and the average DC is higher, so a smaller filter gives a smooth output.",
+   "whyOthersAreWrong": {
+    "B": "Using both half-cycles increases, not decreases, the pulse frequency and average value.",
+    "C": "Rectifier output is pulsating DC; filtering is still required to approach pure DC.",
+    "D": "Both the frequency and the average differ from the half-wave circuit."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.18",
+  "tcTopicTitle": "Boolean expressions, logic gates and truth tables – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.18",
+    "title": "Boolean expressions, logic gates and truth tables – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When is the output of a two-input AND gate HIGH (logic 1)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "When at least one input is HIGH."
+   },
+   {
+    "id": "B",
+    "text": "Only when both inputs are LOW."
+   },
+   {
+    "id": "C",
+    "text": "Whenever the inputs are different from each other."
+   },
+   {
+    "id": "D",
+    "text": "Only when both inputs are HIGH."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.18",
+    "locator": "TP 14038E SPE 23.18",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.18",
+    "locator": "FAA-H-8083-30B – Digital Logic",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AND logic requires all conditions true: output 1 only for input combination 1-1.",
+   "whyOthersAreWrong": {
+    "A": "\"At least one\" describes the OR gate.",
+    "B": "Both inputs LOW gives output 0 for an AND gate.",
+    "C": "Different inputs (1-0 or 0-1) give output 0; that pattern belongs to XOR-type behaviour."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.16",
+  "tcTopicTitle": "Decimal, binary, hexadecimal and octal number systems – Computation and conversion",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.16",
+    "title": "Decimal, binary, hexadecimal and octal number systems – Computation and conversion"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The binary number 1111 is equal to which hexadecimal digit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "9."
+   },
+   {
+    "id": "B",
+    "text": "A."
+   },
+   {
+    "id": "C",
+    "text": "F."
+   },
+   {
+    "id": "D",
+    "text": "E."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.16",
+    "locator": "TP 14038E SPE 23.16",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.16",
+    "locator": "FAA-H-8083-30B – Digital Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Binary 1111 = 8 + 4 + 2 + 1 = 15 decimal, and 15 in hexadecimal is written F.",
+   "whyOthersAreWrong": {
+    "A": "9 is binary 1001.",
+    "B": "A is decimal 10, binary 1010.",
+    "D": "E is decimal 14, binary 1110."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the three terminals (elements) of a bipolar transistor?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Anode, cathode and gate."
+   },
+   {
+    "id": "B",
+    "text": "Emitter, base and collector."
+   },
+   {
+    "id": "C",
+    "text": "Source, gate and drain only, with no other type existing."
+   },
+   {
+    "id": "D",
+    "text": "Plate, grid and cathode."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electronics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A bipolar transistor has an emitter, a base and a collector; a small base current controls the larger collector-emitter current.",
+   "whyOthersAreWrong": {
+    "A": "Anode/cathode/gate describes a thyristor (SCR) arrangement, not a bipolar transistor.",
+    "C": "Source, gate and drain are the terminals of a field-effect transistor, a different device family.",
+    "D": "Plate, grid and cathode are vacuum tube elements."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.15",
+  "tcTopicTitle": "Synchros – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.15",
+    "title": "Synchros – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a synchro system used for in an aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To synchronize the speed of two engines."
+   },
+   {
+    "id": "B",
+    "text": "To convert AC power into DC power."
+   },
+   {
+    "id": "C",
+    "text": "To measure the torque produced by an engine."
+   },
+   {
+    "id": "D",
+    "text": "To transmit the angular position of a shaft (for example a flap, a valve or a compass card) electrically to a remote indicator."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.15",
+    "locator": "TP 14038E SPE 23.15",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.15",
+    "locator": "FAA-H-8083-30B – Basic Electronics / Instruments",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Synchros are matched transmitter/receiver units: the receiver rotor follows the transmitter rotor angle, giving remote position indication without a mechanical linkage.",
+   "whyOthersAreWrong": {
+    "A": "Engine synchronization is a propeller/engine control function, not a synchro data system.",
+    "B": "Power conversion is done by rectifiers and inverters.",
+    "C": "Torque is measured by torquemeters (which may use synchro-type pickups for indication, but the synchro itself transmits position)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.17",
+  "tcTopicTitle": "Digital data display – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.17",
+    "title": "Digital data display – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When does a light-emitting diode (LED) produce light?",
+  "options": [
+   {
+    "id": "A",
+    "text": "When current flows through it in the forward direction."
+   },
+   {
+    "id": "B",
+    "text": "When it is reverse biased to its breakdown voltage."
+   },
+   {
+    "id": "C",
+    "text": "When it is heated by a nearby resistor."
+   },
+   {
+    "id": "D",
+    "text": "When a magnetic field is applied to it."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.17",
+    "locator": "TP 14038E SPE 23.17",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.17",
+    "locator": "FAA-H-8083-30B – Basic Electronics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An LED is a diode that emits light as a result of forward current flow; reverse biasing produces no light and can damage it.",
+   "whyOthersAreWrong": {
+    "B": "Reverse breakdown is the operating region of a zener diode, not of an LED.",
+    "C": "Heat is a by-product to be limited, not the light-producing mechanism.",
+    "D": "Magnetic fields do not make an LED emit light."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.18",
+  "tcTopicTitle": "Boolean expressions, logic gates and truth tables – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.18",
+    "title": "Boolean expressions, logic gates and truth tables – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A NOR gate has two inputs. One input is HIGH (1) and the other is LOW (0). What is the output?",
+  "options": [
+   {
+    "id": "A",
+    "text": "HIGH (1)."
+   },
+   {
+    "id": "B",
+    "text": "It depends on the supply voltage."
+   },
+   {
+    "id": "C",
+    "text": "LOW (0)."
+   },
+   {
+    "id": "D",
+    "text": "The output is not defined for mixed inputs."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.18",
+    "locator": "TP 14038E SPE 23.18",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.18",
+    "locator": "FAA-H-8083-30B – Digital Logic",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A NOR is an OR followed by inversion: with any input HIGH the OR output is HIGH, so the NOR output is LOW. NOR output is HIGH only when both inputs are LOW.",
+   "whyOthersAreWrong": {
+    "A": "HIGH would be the output of the OR gate before inversion, or of the NOR only with both inputs LOW.",
+    "B": "Logic levels, not the exact supply voltage, determine the output state.",
+    "D": "Mixed inputs are a normal, defined case in the truth table."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.9",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.9",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What characterizes a digital integrated circuit, as opposed to an analogue circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It works with continuously variable voltages only."
+   },
+   {
+    "id": "B",
+    "text": "It contains no transistors."
+   },
+   {
+    "id": "C",
+    "text": "It can only be used for audio amplification."
+   },
+   {
+    "id": "D",
+    "text": "It works with two discrete logic states (HIGH and LOW), representing binary 1 and 0."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.9",
+    "locator": "TP 14038E SPE 23.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.9",
+    "locator": "FAA-H-8083-30B – Digital Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Digital ICs process information as binary states; whole logic families (TTL, CMOS) are built on the two-level HIGH/LOW convention.",
+   "whyOthersAreWrong": {
+    "A": "Continuously variable signals are the domain of analogue circuits.",
+    "B": "Digital ICs contain large numbers of transistors integrated on one chip.",
+    "C": "Digital ICs perform logic, counting, memory and processing functions far beyond audio."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

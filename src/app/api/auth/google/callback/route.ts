@@ -1,0 +1,81 @@
+import { NextRequest, NextResponse } from 'next/server';
+import crypto from 'crypto';
+import { prisma } from '@/lib/prisma';
+import { hashPassword, signSessionId } from '@/lib/auth';
+
+export async function GET(req: NextRequest) {
+  const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? req.nextUrl.origin;
+  const fail = () => NextResponse.redirect(`${appUrl}/auth/login?error=google`);
+
+  const code = req.nextUrl.searchParams.get('code');
+  const state = req.nextUrl.searchParams.get('state');
+  const savedState = req.cookies.get('google_oauth_state')?.value;
+  const clientId = process.env.GOOGLE_CLIENT_ID;
+  const clientSecret = process.env.GOOGLE_CLIENT_SECRET;
+  if (!code || !state || !savedState || state !== savedState || !clientId || !clientSecret) {
+    return fail();
+  }
+
+  // Troca o código pelo token
+  const tokenRes = await fetch('https://oauth2.googleapis.com/token', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({
+      code,
+      client_id: clientId,
+      client_secret: clientSecret,
+      redirect_uri: `${appUrl}/api/auth/google/callback`,
+      grant_type: 'authorization_code',
+    }),
+  });
+  if (!tokenRes.ok) return fail();
+  const tokens = await tokenRes.json();
+
+  // Dados do usuário no Google
+  const infoRes = await fetch('https://openidconnect.googleapis.com/v1/userinfo', {
+    headers: { Authorization: `Bearer ${tokens.access_token}` },
+  });
+  if (!infoRes.ok) return fail();
+  const info = await infoRes.json();
+  const email = String(info?.email ?? '').trim().toLowerCase();
+  if (!email || info?.email_verified === false) return fail();
+
+  // Acha ou cria a conta (mesmo pacote de boas-vindas do cadastro por e-mail)
+  let user = await prisma.user.findUnique({ where: { email } });
+  if (!user) {
+    user = await prisma.user.create({
+      data: {
+        email,
+        username: String(info?.name ?? email.split('@')[0]).slice(0, 60),
+        passwordHash: hashPassword(crypto.randomBytes(24).toString('hex')),
+        creditAccount: { create: { balance: 10 } },
+        creditLedger: { create: { delta: 10, reason: 'Welcome credits' } },
+        licenseEntitlements: {
+          createMany: {
+            data: [
+              { licenseId: 'regs', plan: 'basic' },
+              { licenseId: 'm', plan: 'basic' },
+              { licenseId: 'e', plan: 'basic' },
+              { licenseId: 's', plan: 'basic' },
+              { licenseId: 'balloons', plan: 'basic' },
+            ],
+          },
+        },
+      },
+    });
+  }
+
+  // Sessão igual à do login normal (12h, cookie assinado)
+  const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 12);
+  const session = await prisma.session.create({ data: { userId: user.id, expiresAt } });
+  const res = NextResponse.redirect(`${appUrl}/app/hub`);
+  res.cookies.set('ameone_session', signSessionId(session.id), {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'lax',
+    path: '/',
+    expires: expiresAt,
+  });
+  res.cookies.delete('google_oauth_state');
+  return res;
+}

@@ -1,1 +1,1226 @@
- [] 
+[
+ {
+  "id": "AV-271-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a cockpit voice recorder record?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Engine parameters such as N1, EGT and fuel flow."
+   },
+   {
+    "id": "B",
+    "text": "The position of the flight controls and control surfaces."
+   },
+   {
+    "id": "C",
+    "text": "Passenger cabin announcements only."
+   },
+   {
+    "id": "D",
+    "text": "Crew conversations, radio transmissions, and aural warnings and sounds in the cockpit, picked up by the cockpit area microphone and the audio panels."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "TP 14038E AV 27.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CVR is an audio recorder: it captures the flight crew's voices, communications and cockpit sounds (including warnings) on multiple channels.",
+   "whyOthersAreWrong": {
+    "A": "Engine parameters are recorded by the flight data recorder, not the CVR.",
+    "B": "Control positions are FDR parameters, not CVR audio.",
+    "C": "The CVR records the cockpit, not the passenger cabin."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-271-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a CVR manage its recording time so that it is always capturing the most recent cockpit audio?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It records continuously in an endless loop, overwriting the oldest audio as new audio is recorded."
+   },
+   {
+    "id": "B",
+    "text": "It records only when the captain presses the record button."
+   },
+   {
+    "id": "C",
+    "text": "It stores all audio from the last 30 days of operation."
+   },
+   {
+    "id": "D",
+    "text": "It starts recording only when a warning is generated."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "TP 14038E AV 27.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CVR runs whenever its power logic is active and continuously overwrites the oldest material, so the recording always contains the most recent period before power is lost.",
+   "whyOthersAreWrong": {
+    "B": "Recording is automatic; there is no record button for the crew to press.",
+    "C": "The loop holds a limited recent period (not weeks of audio); older material is overwritten.",
+    "D": "Warnings do not trigger recording; the recorder runs continuously."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-271-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why can the CVR bulk erase function normally be operated only when the aircraft is on the ground?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The erase head only works when the engines are shut down for electrical reasons."
+   },
+   {
+    "id": "B",
+    "text": "Bulk erase is disabled on the ground and enabled in flight."
+   },
+   {
+    "id": "C",
+    "text": "An interlock (such as weight-on-wheels and/or parking brake logic) prevents erasure in flight, so evidence cannot be destroyed during operation."
+   },
+   {
+    "id": "D",
+    "text": "The erase function requires ground power equipment to operate."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "TP 14038E AV 27.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Regulations and design protect the recording: the erase circuit is inhibited in flight so the CVR content survives until investigators can download it after an event.",
+   "whyOthersAreWrong": {
+    "A": "The interlock is a logic function, not an engine electrical limitation.",
+    "B": "It is the opposite: erase is permitted on the ground and inhibited in flight.",
+    "D": "Bulk erase is an internal function of the recorder; it does not need ground equipment."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-271-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What device fitted to the CVR (and FDR) helps locate the recorder if the aircraft is submerged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A GPS transmitter that sends the position by satellite."
+   },
+   {
+    "id": "B",
+    "text": "A flashing strobe light activated by water pressure."
+   },
+   {
+    "id": "C",
+    "text": "A dye marker pack released by a hydrostatic switch."
+   },
+   {
+    "id": "D",
+    "text": "An underwater locator beacon that transmits an acoustic pulse at 37.5 kHz when immersed in water."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "TP 14038E AV 27.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each recorder carries a battery-powered underwater locator beacon (pinger): on immersion it emits 37.5 kHz acoustic pulses that search vessels detect with listening equipment.",
+   "whyOthersAreWrong": {
+    "A": "The beacon is acoustic, not a satellite GPS transmitter; GPS signals do not travel through water.",
+    "B": "A strobe would be useless at depth in dark water; the standard device is acoustic.",
+    "C": "Dye markers are sea survival equipment, not recorder location devices."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-271-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Cockpit Voice Recorder (CVR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a CVR operational test, the TEST switch is pressed and a tone is heard in the headset connected to the CVR test panel. What does this confirm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "That the cockpit area microphone is correctly positioned above the captain's seat."
+   },
+   {
+    "id": "B",
+    "text": "That the test tone was recorded and played back on the recorder channels, confirming the record/playback paths are functional."
+   },
+   {
+    "id": "C",
+    "text": "That the underwater locator beacon battery is fully charged."
+   },
+   {
+    "id": "D",
+    "text": "That the flight data recorder parameters are within limits."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "TP 14038E AV 27.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CVR test injects a tone that is recorded on the channels and monitored on playback; hearing it proves the recording chain works. It does not test the beacon or the FDR.",
+   "whyOthersAreWrong": {
+    "A": "The test does not verify microphone position; that is checked by installation and voice checks.",
+    "C": "The beacon battery state is checked by its own label date and voltage checks, not by the CVR audio test.",
+    "D": "FDR parameter checks are a separate FDR/readout function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-272-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "Flight Data Recorder (FDR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "Flight Data Recorder (FDR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What kind of information does a flight data recorder store?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mandatory flight parameters such as altitude, airspeed, heading, vertical acceleration and control positions, recorded in crash-protected memory."
+   },
+   {
+    "id": "B",
+    "text": "Cockpit conversations and radio calls."
+   },
+   {
+    "id": "C",
+    "text": "Passenger seat belt sign usage only."
+   },
+   {
+    "id": "D",
+    "text": "Maintenance messages generated by the crew."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "TP 14038E AV 27.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FDR records digital flight parameters over time in a crash-survivable memory module, so investigators can reconstruct the flight.",
+   "whyOthersAreWrong": {
+    "B": "Conversations are recorded by the CVR, not the FDR.",
+    "C": "The FDR records a defined list of flight parameters, not a single cabin sign state.",
+    "D": "Maintenance messages belong to the aircraft condition monitoring/ACARS functions, not the mandatory FDR."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-272-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "Flight Data Recorder (FDR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "Flight Data Recorder (FDR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For how long must a flight data recorder retain recorded data?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At least the last 30 minutes of operation."
+   },
+   {
+    "id": "B",
+    "text": "At least the last 25 hours of aircraft operation."
+   },
+   {
+    "id": "C",
+    "text": "At least the last 2 hours of operation."
+   },
+   {
+    "id": "D",
+    "text": "At least the last 100 hours of operation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "TP 14038E AV 27.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The long-standing requirement is that the FDR preserve the last 25 hours of recorded parameters, continuously overwriting older data.",
+   "whyOthersAreWrong": {
+    "A": "Thirty minutes was the classic CVR duration, not the FDR requirement.",
+    "C": "Two hours is associated with modern CVR requirements, not the FDR.",
+    "D": "One hundred hours exceeds the standard FDR retention requirement."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-272-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "Flight Data Recorder (FDR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "Flight Data Recorder (FDR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is FDR recording normally started and stopped?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Manually, by a record switch that the captain must select before takeoff."
+   },
+   {
+    "id": "B",
+    "text": "By ATC, through a datalink command before departure."
+   },
+   {
+    "id": "C",
+    "text": "Automatically, by system logic such as engine oil pressure, beacon or weight-on-wheels signals, without crew action."
+   },
+   {
+    "id": "D",
+    "text": "By the ground crew, through the external power panel."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "TP 14038E AV 27.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FDR is wired to record automatically whenever the aircraft is operating (typically from first engine start until shutdown), so recording cannot be forgotten.",
+   "whyOthersAreWrong": {
+    "A": "There is no crew record switch; the system is deliberately automatic.",
+    "B": "ATC has no control over the aircraft's FDR.",
+    "D": "Ground crew action is not required; recording follows aircraft operating logic."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-272-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "Flight Data Recorder (FDR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "Flight Data Recorder (FDR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the flight data acquisition unit (FDAU/DFDAU) in an FDR system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It collects and conditions the aircraft sensor signals and formats them into the data stream recorded by the FDR."
+   },
+   {
+    "id": "B",
+    "text": "It protects the FDR memory module against crash impact and fire."
+   },
+   {
+    "id": "C",
+    "text": "It converts the recorded data into voice announcements for the crew."
+   },
+   {
+    "id": "D",
+    "text": "It transmits the recorded data to the airline by satellite in real time."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "TP 14038E AV 27.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Sensors around the aircraft feed the acquisition unit, which samples, conditions and arranges the parameters in the required format for the recorder.",
+   "whyOthersAreWrong": {
+    "B": "Crash and fire protection is provided by the recorder's armoured memory module itself.",
+    "C": "The acquisition unit works with data, not voice announcements.",
+    "D": "Real-time transmission is an ACARS/telemetry function on some aircraft, not the FDAU's role in the FDR system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-272-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "Flight Data Recorder (FDR) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "Flight Data Recorder (FDR) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A readout of the FDR shows one parameter missing while all others record normally. What is the most logical first area to investigate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The crash-protected memory module, which must be replaced immediately."
+   },
+   {
+    "id": "B",
+    "text": "The underwater locator beacon, which has probably failed."
+   },
+   {
+    "id": "C",
+    "text": "The cockpit voice recorder, which shares the same memory."
+   },
+   {
+    "id": "D",
+    "text": "The source sensor and the wiring/input channel of that parameter at the data acquisition unit, before condemning the recorder."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "TP 14038E AV 27.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A single missing parameter with all others present points to that parameter's chain — sensor, wiring or acquisition input. The recorder is demonstrably working because it records everything else.",
+   "whyOthersAreWrong": {
+    "A": "Replacing the memory module is unjustified: the module is recording the other parameters correctly.",
+    "B": "The beacon only helps locate the recorder; it has no role in parameter recording.",
+    "C": "The CVR is a separate recorder with its own memory; it does not share the FDR memory."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On which frequencies does a modern 406 MHz emergency locator transmitter (ELT) transmit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A voice signal on 121.5 MHz only."
+   },
+   {
+    "id": "B",
+    "text": "A digital signal on 243 MHz only, for military satellites."
+   },
+   {
+    "id": "C",
+    "text": "A digital distress signal on 406 MHz for satellite detection, plus a homing signal on 121.5 MHz."
+   },
+   {
+    "id": "D",
+    "text": "A distress signal on the VHF communication frequency selected by the crew."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Modern ELTs transmit a registered digital burst on 406 MHz, detected by the COSPAS-SARSAT satellite system, and a low-power 121.5 MHz signal that search aircraft use for final homing.",
+   "whyOthersAreWrong": {
+    "A": "121.5 MHz alone describes the older ELT generation; the modern unit adds the 406 MHz satellite signal, and it is data, not voice.",
+    "B": "243 MHz is the military guard frequency monitored by some older equipment, not the ELT's satellite channel.",
+    "D": "The ELT transmits on fixed distress frequencies; it is not tuned by the crew."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is an ELT normally activated in a crash?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By a barometric switch that senses the loss of cabin pressure."
+   },
+   {
+    "id": "B",
+    "text": "Automatically, by an inertia (G) switch that senses the impact deceleration along the aircraft's longitudinal axis."
+   },
+   {
+    "id": "C",
+    "text": "By the pilot pressing the ELT button within 10 seconds of impact."
+   },
+   {
+    "id": "D",
+    "text": "By a water-activated switch when the aircraft ditches."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ELT's G-switch triggers on crash deceleration in the flight direction, which is why the unit must be mounted with its orientation arrow aligned correctly.",
+   "whyOthersAreWrong": {
+    "A": "Cabin pressure loss does not activate the ELT.",
+    "C": "Manual activation from the cockpit remote switch is a backup; automatic activation is by the G-switch.",
+    "D": "Water activation is a feature of recorder locator beacons, not the standard ELT trigger."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At what maximum interval must an ELT be inspected for proper installation, battery condition and operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Within the previous 30 days."
+   },
+   {
+    "id": "B",
+    "text": "Within the previous 24 calendar months."
+   },
+   {
+    "id": "C",
+    "text": "Only when the battery expiry date is reached."
+   },
+   {
+    "id": "D",
+    "text": "Within the previous 12 calendar months."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ELT inspection is required at intervals not exceeding 12 calendar months, covering installation, battery corrosion/charge state, and proper signal operation.",
+   "whyOthersAreWrong": {
+    "A": "A 30-day interval applies to certain operational checks, not to the ELT inspection requirement.",
+    "B": "Twenty-four months would exceed the required 12-month inspection interval.",
+    "C": "The inspection is calendar-based and is required regardless of the battery date."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When must an ELT battery be replaced or recharged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "After the ELT has been used for more than one cumulative hour, or when 50 percent of its useful life (charge) has expired."
+   },
+   {
+    "id": "B",
+    "text": "Only after the ELT has transmitted in a real emergency."
+   },
+   {
+    "id": "C",
+    "text": "Every 90 days, regardless of use."
+   },
+   {
+    "id": "D",
+    "text": "Never; ELT batteries last for the life of the unit."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The classic ELT battery rule: replace/recharge after more than one hour of cumulative use, or at the 50 percent point of its useful life, and always by the date marked on the battery.",
+   "whyOthersAreWrong": {
+    "B": "Any use counts, including tests and accidental activations; one cumulative hour is the limit.",
+    "C": "Ninety days is not the ELT battery interval.",
+    "D": "ELT batteries have a finite, marked life and must be replaced."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An ELT repeatedly activates in normal flight with no impact. Which checks are most appropriate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Replace the ELT battery and return the aircraft to service without further checks."
+   },
+   {
+    "id": "B",
+    "text": "Reprogram the ELT with a new aircraft registration code."
+   },
+   {
+    "id": "C",
+    "text": "Inspect the G-switch and its mounting orientation, and check the remote switch and wiring for faults or shorts."
+   },
+   {
+    "id": "D",
+    "text": "Disable the G-switch so the ELT can only work manually."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "False activations come from the activation chain: a defective or incorrectly oriented G-switch, or a short in the remote panel wiring. The cause must be found; simply changing the battery does not fix the trigger fault.",
+   "whyOthersAreWrong": {
+    "A": "The battery powers the transmitter but does not cause activation; replacing it ignores the fault.",
+    "B": "The registration code identifies the aircraft in the 406 MHz message; it has no effect on activation.",
+    "D": "Disabling the G-switch defeats the required automatic activation and is not permitted."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-274-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.4",
+  "tcTopicTitle": "Underwater Location Device (ULD) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.4",
+    "title": "Underwater Location Device (ULD) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the underwater location device fitted to flight recorders?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To float the recorder to the surface after a ditching."
+   },
+   {
+    "id": "B",
+    "text": "To transmit the recorder position by satellite after immersion."
+   },
+   {
+    "id": "C",
+    "text": "To keep the recorder memory powered for 30 days after a crash."
+   },
+   {
+    "id": "D",
+    "text": "To emit acoustic pulses in water so the submerged recorder can be located with listening equipment."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.4",
+    "locator": "TP 14038E AV 27.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.4",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ULD (locator beacon) is an acoustic pinger: once wet it pulses at 37.5 kHz, and search teams home on the pulses to recover the recorder.",
+   "whyOthersAreWrong": {
+    "A": "The beacon does not float the recorder; recorders are fixed in the aircraft and located by the acoustic signal.",
+    "B": "Satellite signals do not propagate underwater; location is acoustic.",
+    "C": "The beacon's battery powers the pinger, not the recorder memory."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-274-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.4",
+  "tcTopicTitle": "Underwater Location Device (ULD) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.4",
+    "title": "Underwater Location Device (ULD) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the underwater locator beacon activated, and how long must it be capable of operating once activated?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is activated by the crash G-switch and must operate for at least 24 hours."
+   },
+   {
+    "id": "B",
+    "text": "It is activated by immersion in water (water switch) and must operate for at least 30 days."
+   },
+   {
+    "id": "C",
+    "text": "It is activated manually by the crew and must operate for at least 7 days."
+   },
+   {
+    "id": "D",
+    "text": "It is activated by loss of aircraft electrical power and must operate for at least 90 days."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.4",
+    "locator": "TP 14038E AV 27.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.4",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The beacon's water switch starts transmission on immersion, and the certification standard requires a minimum operating life of 30 days on its own battery.",
+   "whyOthersAreWrong": {
+    "A": "Activation is by water contact, not by the G-switch, and 24 hours would be far too short for a search.",
+    "C": "There is no crew control for the beacon; it is fully automatic.",
+    "D": "Loss of aircraft power does not activate it; only immersion does."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-274-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.4",
+  "tcTopicTitle": "Underwater Location Device (ULD) – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.4",
+    "title": "Underwater Location Device (ULD) – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a recorder inspection, what must be checked on the underwater locator beacon?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The battery expiry date marked on the beacon, replacing the battery (or beacon) before that date, and the condition of the water switch and mounting."
+   },
+   {
+    "id": "B",
+    "text": "The colour of the beacon case, which changes when the battery is weak."
+   },
+   {
+    "id": "C",
+    "text": "The GPS position stored in the beacon memory."
+   },
+   {
+    "id": "D",
+    "text": "The tightness of the recorder's data connector only."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.4",
+    "locator": "TP 14038E AV 27.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.4",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The beacon is only useful if its battery is alive when needed: inspectors verify the marked expiry date, the water switch condition and secure mounting at each recorder inspection.",
+   "whyOthersAreWrong": {
+    "B": "The case colour does not indicate battery state; the expiry date does.",
+    "C": "The beacon stores no GPS position; it simply transmits an acoustic pulse.",
+    "D": "Connector condition matters for the recorder, but the beacon-specific checks are its battery date, switch and mounting."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

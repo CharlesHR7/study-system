@@ -1,1 +1,612 @@
- [] 
+[
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 1, Paragraph 10-2f — Datum",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-060-001",
+  "stem": "In weight and balance work, the datum is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The point at which the aircraft is suspended during weighing"
+   },
+   {
+    "id": "B",
+    "text": "An imaginary vertical plane from which all horizontal measurements are taken for balance purposes"
+   },
+   {
+    "id": "C",
+    "text": "The leading edge of the mean aerodynamic chord"
+   },
+   {
+    "id": "D",
+    "text": "The centerline of the main landing gear axle"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The datum is an imaginary vertical plane from which all horizontal measurements are taken for balance purposes, with the aircraft in level flight attitude. It is given in the Aircraft Specifications or TCDS.",
+   "whyOthersAreWrong": {
+    "A": "The aircraft balances at its center of gravity, not at the datum; the datum is only a reference plane for measurement.",
+    "C": "The MAC leading edge is expressed in inches from the datum; it is not the datum itself.",
+    "D": "The axle centerline defines a weighing point, not the datum."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 1, Paragraph 10-2h — Moment",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-060-002",
+  "stem": "The moment of an item about the datum is obtained by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dividing the weight of the item by its arm"
+   },
+   {
+    "id": "B",
+    "text": "Adding the weight of the item to its arm"
+   },
+   {
+    "id": "C",
+    "text": "Multiplying the weight of the item by its horizontal distance from the datum"
+   },
+   {
+    "id": "D",
+    "text": "Dividing the total aircraft weight by the item's arm"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Moment is the product of a weight multiplied by its arm: moment = weight × horizontal distance from the datum.",
+   "whyOthersAreWrong": {
+    "A": "Division is used to find the c.g. (total moment ÷ total weight), not to find an item's moment.",
+    "B": "Weight and arm have different units and are multiplied, never added, to get a moment.",
+    "D": "An item's moment depends on its own weight and arm, not on the total aircraft weight."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 1, Paragraph 10-2g — Arm (Moment Arm)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-060-003",
+  "stem": "An item is installed forward of the datum. In the weight and balance computation, its arm is recorded as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Plus (+), because all installed items are positive"
+   },
+   {
+    "id": "B",
+    "text": "Zero, because it is on the datum side of the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Plus (+) if the aircraft is a nosewheel type, minus (−) if it is a tailwheel type"
+   },
+   {
+    "id": "D",
+    "text": "Minus (−), because it is measured forward of the datum"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The algebraic sign of an arm is plus (+) if measured aft of the datum and minus (−) if measured forward of the datum.",
+   "whyOthersAreWrong": {
+    "A": "The sign of the arm depends on position relative to the datum, not on the fact that the item is installed; weight added is plus, but a forward arm is minus.",
+    "B": "Only an item located exactly at the datum has a zero arm.",
+    "C": "The sign convention is the same for both landing gear configurations."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 1, Paragraph 10-2c — Negligible Weight Change",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-060-004",
+  "stem": "For an aircraft whose empty weight is less than 5,000 pounds, a negligible weight change is any change of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "One pound or less"
+   },
+   {
+    "id": "B",
+    "text": "Two pounds or less"
+   },
+   {
+    "id": "C",
+    "text": "Five pounds or less"
+   },
+   {
+    "id": "D",
+    "text": "Ten pounds or less"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A negligible weight change is one pound or less for aircraft with an empty weight under 5,000 pounds; the limits are two pounds up to 50,000 pounds empty weight and five pounds above that.",
+   "whyOthersAreWrong": {
+    "B": "Two pounds or less applies to aircraft whose empty weight is more than 5,000 and up to 50,000 pounds.",
+    "C": "Five pounds or less applies only to aircraft whose empty weight is more than 50,000 pounds.",
+    "D": "Ten pounds exceeds every negligible-change limit given in the advisory circular."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 2, Paragraph 10-15a — Repairs and Alterations",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-060-005",
+  "stem": "A mechanic completes a structural repair that adds material to the airframe. Regarding weight and balance, the mechanic is responsible to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only record the repair in the airframe logbook; weight changes from repairs are always negligible"
+   },
+   {
+    "id": "B",
+    "text": "Know the weight and location of the change, compute the new c.g., and record the new empty weight and empty weight c.g. data in the aircraft flight manual"
+   },
+   {
+    "id": "C",
+    "text": "Weigh the complete aircraft after every repair, regardless of size"
+   },
+   {
+    "id": "D",
+    "text": "Leave all weight and balance entries to the pilot, who computes them before flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Repairs and alterations are the major sources of weight changes. The mechanic making the repair or alteration must know the weight and location of the changes, compute the new c.g., and record the new empty weight and EWCG data in the aircraft flight manual.",
+   "whyOthersAreWrong": {
+    "A": "Added repair material can exceed negligible limits, and its effect must be computed and recorded, not assumed away.",
+    "C": "A complete reweighing is not required after every repair; computation from the known weight and location of the change is the accepted method.",
+    "D": "The responsibility for recording the change rests with the mechanic who makes the repair, not the pilot."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 2, Paragraph 10-15 — Weighing Procedures",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-060-006",
+  "stem": "Which of the following is an accepted procedure when weighing an aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Weigh the aircraft outdoors on a calm morning to save hangar time"
+   },
+   {
+    "id": "B",
+    "text": "Set the parking brake firmly while taking the scale readings"
+   },
+   {
+    "id": "C",
+    "text": "Weigh the aircraft inside a closed building to prevent error in scale readings due to wind, using scales with a current calibration"
+   },
+   {
+    "id": "D",
+    "text": "Remove all equipment listed on the empty weight report before weighing"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Accepted weighing procedures include weighing inside a closed building to prevent wind errors, and using scales that have a current calibration, zeroed and used per the scale manufacturer's instructions.",
+   "whyOthersAreWrong": {
+    "A": "Weighing must be done inside a closed building; even light wind causes scale reading errors.",
+    "B": "The brakes must NOT be set while taking scale readings.",
+    "D": "All equipment included in the certificated empty weight report must be installed in the aircraft when weighing, not removed."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 1, Paragraph 10-2r — Tare",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-060-007",
+  "stem": "In aircraft weighing, 'tare' is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The weight of the chocks, blocks, and stands used when weighing, which is deducted from the scale readings"
+   },
+   {
+    "id": "B",
+    "text": "The weight of residual fuel left in the tanks and lines"
+   },
+   {
+    "id": "C",
+    "text": "The difference between maximum weight and empty weight"
+   },
+   {
+    "id": "D",
+    "text": "The weight of the scales themselves, which is added to the readings"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Tare is the weight of chocks, blocks, stands, etc., used when weighing the aircraft. It is included in the scale readings and is deducted at each weighing point to obtain the actual aircraft weight.",
+   "whyOthersAreWrong": {
+    "B": "Fuel remaining in the tanks, lines, and engine after draining is called residual fuel, not tare.",
+    "C": "Maximum weight minus empty weight is the useful load, not tare.",
+    "D": "Tare is deducted from the readings, not added, and it refers to the support items, not the scales."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 2, Paragraph 10-16 — Weight and Balance Computations",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-060-008",
+  "stem": "An aircraft has an empty weight of 1,169 lb and an empty weight moment of 12,391 in-lb. A repair adds a 10 lb doubler installation at an arm of +40 inches. What is the new empty weight c.g.?",
+  "options": [
+   {
+    "id": "A",
+    "text": "About +10.6 inches — added weight does not change the c.g."
+   },
+   {
+    "id": "B",
+    "text": "About +12.8 inches"
+   },
+   {
+    "id": "C",
+    "text": "About +9.8 inches"
+   },
+   {
+    "id": "D",
+    "text": "About +10.8 inches"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The added moment is 10 lb × +40 in = +400 in-lb. New totals: weight 1,179 lb, moment 12,791 in-lb. New c.g. = 12,791 ÷ 1,179 ≈ +10.8 inches — the c.g. moves slightly aft, toward the added weight.",
+   "whyOthersAreWrong": {
+    "A": "The c.g. always moves toward added weight; it cannot stay at +10.6 inches.",
+    "B": "+12.8 inches would require a much larger added moment than 400 in-lb.",
+    "C": "Weight added aft of the existing c.g. moves the c.g. aft (a larger arm), not forward."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 2, Paragraph 10-22 — Installation of Ballast",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-060-009",
+  "stem": "Permanent ballast installed to bring the c.g. within limits must be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Placarded 'Permanent ballast — do not remove'"
+   },
+   {
+    "id": "B",
+    "text": "Installed as close to the existing c.g. as possible"
+   },
+   {
+    "id": "C",
+    "text": "Made only of poured lead inside the tail-post"
+   },
+   {
+    "id": "D",
+    "text": "Removed and reweighed at each annual inspection"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Permanent ballast is placarded 'Permanent ballast — do not remove.' It is usually located as far aft or as far forward as possible so the c.g. correction is achieved with a minimum of added weight.",
+   "whyOthersAreWrong": {
+    "B": "Ballast is placed as far from the c.g. as practical, not close to it, to get the greatest moment from the least weight.",
+    "C": "Lead plate bolted to primary structure is a common form; pouring melted lead into the tail-post or longerons is specifically not desirable because of later welding repair difficulties.",
+    "D": "Permanent ballast is a fixed installation that becomes part of the empty weight; it is not removed at inspections."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Weight & Balance (Structures)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Weight & Balance (Structures)",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Weight & Balance (Structures)"
+   },
+   {
+    "code": "6.1",
+    "title": "Weight & Balance (Structures)"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "6.0",
+    "locator": "AC 43.13-1B, Chapter 10, Section 2, Paragraph 10-20 — Equipment Change",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-060-010",
+  "stem": "A structures technician installs an additional baggage compartment aft in the fuselage. Which weight and balance actions are required for this equipment change?",
+  "options": [
+   {
+    "id": "A",
+    "text": "None — baggage compartments are standard parts of negligible weight"
+   },
+   {
+    "id": "B",
+    "text": "Only a note in the journey log, since the pilot checks loading before each flight"
+   },
+   {
+    "id": "C",
+    "text": "An entry on the equipment list showing the item added with the date accomplished, signed with the technician's name and certificate number, and a computation of the effect on the aircraft's balance"
+   },
+   {
+    "id": "D",
+    "text": "A complete reweighing of the aircraft is the only acceptable method"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The person making an equipment change is obligated to enter the items added, removed, or relocated on the equipment list, with the date accomplished and his or her name and certificate number in the aircraft records. The installation of extra baggage compartments is specifically given as an example, and its effect on balance must be computed.",
+   "whyOthersAreWrong": {
+    "A": "An added compartment is an equipment change with a real weight and arm; it is not a negligible standard part like a nut or rivet.",
+    "B": "The equipment list and weight and balance record — not just the journey log — must be updated by the person making the change.",
+    "D": "Reweighing is one option, but computation from the known weight and arm of the change is the accepted and required record action."
+   }
+  }
+ }
+]

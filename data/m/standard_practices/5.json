@@ -1,1 +1,917 @@
- [] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2f",
+    "note": "Datum is an imaginary vertical plane from which all horizontal measurements are taken for balance purposes, with the aircraft in level flight attitude."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-050-001",
+  "stem": "In weight and balance work, what is the datum?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The point where the total weight of the aircraft is assumed to be concentrated"
+   },
+   {
+    "id": "B",
+    "text": "An imaginary vertical plane from which all horizontal measurements are taken for balance purposes"
+   },
+   {
+    "id": "C",
+    "text": "The horizontal distance from the centre of gravity to the main wheels"
+   },
+   {
+    "id": "D",
+    "text": "The maximum authorized weight of the aircraft and its contents"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The datum is the reference plane for all horizontal balance measurements. Arms and the CG range are measured from it.",
+   "whyOthersAreWrong": {
+    "A": "That describes the centre of gravity, not the datum.",
+    "C": "A distance to a wheel is an arm or a weighing measurement, not the reference plane itself.",
+    "D": "That is the definition of maximum weight, not the datum."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2g",
+    "note": "Arm is plus (+) if measured aft of the datum and minus (-) if measured forward of the datum."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-050-002",
+  "stem": "An item is located forward of the datum. What sign is given to its arm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Plus (+)"
+   },
+   {
+    "id": "B",
+    "text": "No sign; arms forward of the datum are recorded as zero"
+   },
+   {
+    "id": "C",
+    "text": "Minus (-)"
+   },
+   {
+    "id": "D",
+    "text": "The sign depends on whether the item was added or removed"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Arms aft of the datum are plus and arms forward of the datum are minus. The sign must be kept through all balance calculations.",
+   "whyOthersAreWrong": {
+    "A": "Plus is used for arms aft of the datum, not forward of it.",
+    "B": "A forward arm is a real negative distance from the datum, not zero.",
+    "D": "Added or removed changes the sign of the weight in a change calculation; the arm sign itself comes from position relative to the datum."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2i",
+    "note": "The CG is a point about which nose-heavy and tail-heavy moments are exactly equal; if suspended from the CG the aircraft has no tendency to pitch either way."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-050-003",
+  "stem": "What is the centre of gravity (CG) of an aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The point about which the nose-heavy and tail-heavy moments are exactly equal, so the weight may be assumed to be concentrated there"
+   },
+   {
+    "id": "B",
+    "text": "The midpoint of the wing chord at the root"
+   },
+   {
+    "id": "C",
+    "text": "The average of the forward and rearward CG limits"
+   },
+   {
+    "id": "D",
+    "text": "The point midway between the nose and tail wheels"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "At the CG the nose-heavy and tail-heavy moments balance. Suspended from that point, the aircraft would not tend to pitch nose up or nose down.",
+   "whyOthersAreWrong": {
+    "B": "The CG is a balance point for the whole aircraft, not a fixed point on the wing root chord.",
+    "C": "The middle of the CG range is only a number between two limits; the actual CG depends on how the aircraft is loaded.",
+    "D": "Wheel positions are weighing points; the CG is found from weights and moments, not from the midpoint between wheels."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2l",
+    "note": "The operating CG range is between the forward and rearward CG limits in the specifications or TCDS; the CG of the loaded aircraft must be within these limits at all times."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-050-004",
+  "stem": "When must the CG of the loaded aircraft be within the operating CG range given in the specifications or TCDS?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only at takeoff"
+   },
+   {
+    "id": "B",
+    "text": "Only in the empty weight condition"
+   },
+   {
+    "id": "C",
+    "text": "Only when the aircraft is at maximum weight"
+   },
+   {
+    "id": "D",
+    "text": "At all times"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The loaded CG must stay between the forward and rearward limits at all times, not only in one loading condition.",
+   "whyOthersAreWrong": {
+    "A": "Takeoff is only one condition; fuel burn and load changes in flight must also keep the CG in range.",
+    "B": "The empty weight CG is a separate record item; the operating range applies to the loaded aircraft.",
+    "C": "The limits apply at any weight, not only at maximum weight."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2d",
+    "note": "Useful load = maximum weight minus empty weight."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-050-005",
+  "stem": "An aircraft has a maximum weight of 2,400 lb and an empty weight of 1,450 lb. What is its useful load?",
+  "options": [
+   {
+    "id": "A",
+    "text": "3,850 lb"
+   },
+   {
+    "id": "B",
+    "text": "950 lb"
+   },
+   {
+    "id": "C",
+    "text": "1,450 lb"
+   },
+   {
+    "id": "D",
+    "text": "550 lb"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Useful load = maximum weight - empty weight = 2,400 - 1,450 = 950 lb.",
+   "whyOthersAreWrong": {
+    "A": "3,850 lb adds the two weights instead of subtracting.",
+    "C": "1,450 lb is the empty weight itself, not the useful load.",
+    "D": "550 lb does not follow from 2,400 - 1,450, which is 950 lb."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2c",
+    "note": "Negligible weight change is 1 lb or less for aircraft with empty weight less than 5,000 lb; 2 lb or less for 5,000 to 50,000 lb; 5 lb or less over 50,000 lb. Negligible CG change is less than 0.05% MAC for fixed-wing aircraft."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-050-006",
+  "stem": "For a fixed-wing aircraft with an empty weight of 4,000 lb, a weight change is negligible if it is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 lb or less"
+   },
+   {
+    "id": "B",
+    "text": "2 lb or less"
+   },
+   {
+    "id": "C",
+    "text": "1 lb or less"
+   },
+   {
+    "id": "D",
+    "text": "10 lb or less"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "For empty weight less than 5,000 lb, a negligible weight change is 1 lb or less. This aircraft weighs 4,000 lb empty, so the 1 lb value applies.",
+   "whyOthersAreWrong": {
+    "A": "5 lb or less applies only to aircraft with empty weight over 50,000 lb.",
+    "B": "2 lb or less applies to aircraft with empty weight from 5,000 to 50,000 lb.",
+    "D": "10 lb is not a negligible-change value given for any of these weight classes."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2h",
+    "note": "Moment = weight x arm."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-050-007",
+  "stem": "What is the moment of an 85 lb item located at an arm of 48 inches?",
+  "options": [
+   {
+    "id": "A",
+    "text": "4,080 inch-pounds"
+   },
+   {
+    "id": "B",
+    "text": "133 inch-pounds"
+   },
+   {
+    "id": "C",
+    "text": "1.77 inch-pounds"
+   },
+   {
+    "id": "D",
+    "text": "408 inch-pounds"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Moment = weight x arm = 85 x 48 = 4,080 inch-pounds.",
+   "whyOthersAreWrong": {
+    "B": "133 adds weight and arm instead of multiplying.",
+    "C": "1.77 divides weight by arm instead of multiplying.",
+    "D": "408 is ten times too small; it comes from a decimal-place slip in 85 x 48."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, paras. 10-2h and 10-2i, Figure 10-3",
+    "note": "CG = total moment / total weight."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-050-008",
+  "stem": "An aircraft is loaded as follows: 1,000 lb at 30 inches, 200 lb at 50 inches, and 100 lb at 80 inches. What is the CG?",
+  "options": [
+   {
+    "id": "A",
+    "text": "53.33 inches"
+   },
+   {
+    "id": "B",
+    "text": "48.00 inches"
+   },
+   {
+    "id": "C",
+    "text": "30.00 inches"
+   },
+   {
+    "id": "D",
+    "text": "36.92 inches"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Moments: 1,000 x 30 = 30,000; 200 x 50 = 10,000; 100 x 80 = 8,000. Total moment = 48,000 and total weight = 1,300 lb. CG = 48,000 / 1,300 = 36.92 inches.",
+   "whyOthersAreWrong": {
+    "A": "53.33 inches is the simple average of the three arms, (30 + 50 + 80) / 3; arms must be weighted by weight, not averaged directly.",
+    "B": "48.00 inches confuses the total moment figure, 48,000, with the CG position.",
+    "C": "30.00 inches is only the arm of the heaviest item; the other items also affect the CG."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2r",
+    "note": "Tare is the weight of chocks, blocks, stands, etc., used when weighing; it is deducted from the scale reading at each weighing point."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-050-009",
+  "stem": "Scale readings are 600 lb, 620 lb, and 80 lb. Tare at those points is 10 lb, 10 lb, and 5 lb. What is the net weight of the aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1,325 lb"
+   },
+   {
+    "id": "B",
+    "text": "1,275 lb"
+   },
+   {
+    "id": "C",
+    "text": "1,300 lb"
+   },
+   {
+    "id": "D",
+    "text": "1,250 lb"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Gross scale total = 600 + 620 + 80 = 1,300 lb. Total tare = 10 + 10 + 5 = 25 lb. Net weight = 1,300 - 25 = 1,275 lb.",
+   "whyOthersAreWrong": {
+    "A": "1,325 lb adds the tare instead of deducting it.",
+    "C": "1,300 lb is the gross scale total with no tare deducted.",
+    "D": "1,250 lb deducts 50 lb of tare, twice the actual 25 lb."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, paras. 10-15g and 10-16",
+    "note": "Lubricating oil weighs 7.5 lb per US gallon for weight and balance purposes."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-050-010",
+  "stem": "An oil tank holds 12 quarts of oil. Using 7.5 lb per US gallon for lubricating oil, what is the weight of the oil?",
+  "options": [
+   {
+    "id": "A",
+    "text": "90.0 lb"
+   },
+   {
+    "id": "B",
+    "text": "12.0 lb"
+   },
+   {
+    "id": "C",
+    "text": "22.5 lb"
+   },
+   {
+    "id": "D",
+    "text": "7.5 lb"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "12 quarts = 3 US gallons. Oil weight = 3 x 7.5 = 22.5 lb.",
+   "whyOthersAreWrong": {
+    "A": "90.0 lb treats 12 quarts as 12 gallons: 12 x 7.5.",
+    "B": "12.0 lb uses the number of quarts as if it were the weight in pounds.",
+    "D": "7.5 lb is the weight of only 1 gallon of oil."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-16",
+    "note": "Unit weights for weight and balance: gasoline 6 lb per US gal, turbine fuel 6.7 lb per US gal, lubricating oil 7.5 lb per US gal."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-050-011",
+  "stem": "How much do 30 US gallons of turbine fuel weigh for weight and balance purposes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "180 lb"
+   },
+   {
+    "id": "B",
+    "text": "225 lb"
+   },
+   {
+    "id": "C",
+    "text": "36.7 lb"
+   },
+   {
+    "id": "D",
+    "text": "201 lb"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Turbine fuel weighs 6.7 lb per US gallon, so 30 x 6.7 = 201 lb.",
+   "whyOthersAreWrong": {
+    "A": "180 lb uses the gasoline weight, 6 lb per gallon: 30 x 6.",
+    "B": "225 lb uses the oil weight, 7.5 lb per gallon: 30 x 7.5.",
+    "C": "36.7 lb adds 30 and 6.7 instead of multiplying."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, paras. 10-2h and 10-16",
+    "note": "Moving a weight changes total moment by weight x distance moved; CG shift = weight moved x distance moved / total weight."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-050-012",
+  "stem": "In an aircraft with a total weight of 2,500 lb, a 100 lb item is moved 30 inches aft. By how much does the CG move, and in which direction?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1.2 inches aft"
+   },
+   {
+    "id": "B",
+    "text": "1.2 inches forward"
+   },
+   {
+    "id": "C",
+    "text": "12.0 inches aft"
+   },
+   {
+    "id": "D",
+    "text": "0.12 inch aft"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "CG shift = weight moved x distance moved / total weight = 100 x 30 / 2,500 = 1.2 inches. The item moved aft, so the CG moves aft.",
+   "whyOthersAreWrong": {
+    "B": "The size is right, but the direction is wrong: moving weight aft moves the CG aft, not forward.",
+    "C": "12.0 inches is ten times too large; it comes from a decimal-place slip.",
+    "D": "0.12 inch is ten times too small; 100 x 30 / 2,500 = 1.2, not 0.12."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, paras. 10-16 and 10-20, Figure 10-16",
+    "note": "After an equipment change, new CG = new total moment / new total weight, keeping algebraic signs."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-050-013",
+  "stem": "An aircraft weighs 1,600 lb with a CG at 40.0 inches. A 40 lb item is installed at an arm of 90 inches. What is the new CG?",
+  "options": [
+   {
+    "id": "A",
+    "text": "40.00 inches"
+   },
+   {
+    "id": "B",
+    "text": "41.22 inches"
+   },
+   {
+    "id": "C",
+    "text": "42.25 inches"
+   },
+   {
+    "id": "D",
+    "text": "65.00 inches"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Old moment = 1,600 x 40.0 = 64,000. Added moment = 40 x 90 = 3,600. New CG = (64,000 + 3,600) / (1,600 + 40) = 67,600 / 1,640 = 41.22 inches.",
+   "whyOthersAreWrong": {
+    "A": "40.00 inches is the old CG; adding weight aft of it must move the CG aft.",
+    "C": "42.25 inches divides the new moment by the old weight, 1,600, and forgets to add the 40 lb to the total weight.",
+    "D": "65.00 inches is the simple average of 40 and 90; the CG must be weighted by the weights involved."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, paras. 10-16 and 10-20, Figure 10-16",
+    "note": "For a removed item, subtract its weight and its moment, then divide new total moment by new total weight."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-050-014",
+  "stem": "An aircraft weighs 1,500 lb with a CG at 38.0 inches. A 30 lb item at an arm of 20 inches is removed. What is the new CG?",
+  "options": [
+   {
+    "id": "A",
+    "text": "37.60 inches"
+   },
+   {
+    "id": "B",
+    "text": "38.00 inches"
+   },
+   {
+    "id": "C",
+    "text": "38.37 inches"
+   },
+   {
+    "id": "D",
+    "text": "29.00 inches"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Old moment = 1,500 x 38.0 = 57,000. Removed moment = 30 x 20 = 600. New CG = (57,000 - 600) / (1,500 - 30) = 56,400 / 1,470 = 38.37 inches. Removing weight forward of the CG moves the CG aft.",
+   "whyOthersAreWrong": {
+    "A": "37.60 inches moves the CG forward, but removing a forward item moves the CG aft.",
+    "B": "38.00 inches is the old CG; removing the item changes both weight and moment, so the CG changes.",
+    "D": "29.00 inches is the simple average of 38 and 20; a CG change must be calculated from weights and moments."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "Chapter 10, para. 10-2m",
+    "note": "MAC is defined by the manufacturer by its leading and trailing edges in inches from the datum; CG position in %MAC = (CG - leading edge of MAC) / MAC length x 100."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-050-015",
+  "stem": "The leading edge of the mean aerodynamic chord (MAC) is at 120 inches from the datum and the MAC is 50 inches long. The CG is at 135 inches. What is the CG position in percent MAC?",
+  "options": [
+   {
+    "id": "A",
+    "text": "15%"
+   },
+   {
+    "id": "B",
+    "text": "27%"
+   },
+   {
+    "id": "C",
+    "text": "135%"
+   },
+   {
+    "id": "D",
+    "text": "30%"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Distance of CG behind the leading edge of MAC = 135 - 120 = 15 inches. Percent MAC = 15 / 50 x 100 = 30%.",
+   "whyOthersAreWrong": {
+    "A": "15% uses the 15-inch distance as if it were already a percentage, without dividing by the MAC length.",
+    "B": "27% divides 135 by 5-type values and does not subtract the leading-edge position first.",
+    "C": "135% uses the CG arm itself as a percentage; percent MAC is measured from the leading edge of the MAC, not from the datum."
+   }
+  }
+ }
+]

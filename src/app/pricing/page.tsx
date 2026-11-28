@@ -1,3 +1,5 @@
+'use client';
+
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -10,6 +12,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -60,6 +63,7 @@ function Plan({
 }
 
 export default function PricingPage() {
+  const { t } = useLang();
   return (
     <div className="min-h-screen">
       <div className="mx-auto max-w-6xl px-4 py-10 space-y-6">
@@ -68,25 +72,24 @@ export default function PricingPage() {
             <div className="space-y-3">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
                 <ShieldCheck className="h-4 w-4" />
-                Licence-first pricing (Transport Canada mindset)
+                {t('prBadge')}
               </div>
               <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-white">
-                Pay per licence, not for stuff you don&apos;t use.
+                {t('prH1')}
               </h1>
               <p className="text-white/75 max-w-2xl">
-                AME ONE sells <span className="text-white">licences</span> (M, E, S, Balloons) — each one is its own product.
-                REGS is global: unlock once and share CARs + Standards across all licences.
+                {t('prHero')}
               </p>
             </div>
 
             <div className="flex gap-2">
               <Button asChild className="rounded-2xl">
                 <Link href={ROUTES.register}>
-                  Create account <ArrowRight className="h-4 w-4 ml-2" />
+                  {t('prCreate')} <ArrowRight className="h-4 w-4 ml-2" />
                 </Link>
               </Button>
               <Button asChild variant="outline" className="rounded-2xl border-white/15 bg-white/10 text-white hover:bg-white/15">
-                <Link href={ROUTES.login}>Sign in</Link>
+                <Link href={ROUTES.login}>{t('prSignIn')}</Link>
               </Button>
             </div>
           </div>
@@ -102,60 +105,89 @@ export default function PricingPage() {
                 Global
               </Badge>
             </div>
-            <p className="text-sm text-white/70 mt-2">CARs + Standards. Unlock once.</p>
+            <p className="text-sm text-white/70 mt-2">{t('prRegsTile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
             <div className="flex items-center gap-2 text-white"><Plane className="h-4 w-4" /><span className="font-semibold">M</span></div>
-            <p className="text-sm text-white/70 mt-2">Std Practices • Airframe • Powerplant</p>
+            <p className="text-sm text-white/70 mt-2">{t('prMTile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
             <div className="flex items-center gap-2 text-white"><Radio className="h-4 w-4" /><span className="font-semibold">E</span></div>
-            <p className="text-sm text-white/70 mt-2">Std Practices • Avionics</p>
+            <p className="text-sm text-white/70 mt-2">{t('prETile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
             <div className="flex items-center gap-2 text-white"><Wrench className="h-4 w-4" /><span className="font-semibold">S</span></div>
-            <p className="text-sm text-white/70 mt-2">Std Practices • Structures</p>
+            <p className="text-sm text-white/70 mt-2">{t('prSTile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
             <div className="flex items-center gap-2 text-white"><Wind className="h-4 w-4" /><span className="font-semibold">Balloons</span></div>
-            <p className="text-sm text-white/70 mt-2">BREGS • ops/maintenance</p>
+            <p className="text-sm text-white/70 mt-2">{t('prBTile')}</p>
           </GlassCard>
         </div>
 
         {/* Plans */}
         <div className="grid gap-4 lg:grid-cols-3">
           <Plan
-            title="BASIC"
-            price="~USD 10 / licence"
-            subtitle="Explore & Start"
+            title="Licence Pass — M, E or S"
+            price="C$129"
+            subtitle={t('prSub99')}
             features={[
-              'Flashcards: daily limit (ex: 20/day)',
-              'Practice: cooldown (ex: 2 sessions/day)',
-              'Test: weekly limit (ex: 1/week)',
-              'No Logbook',
+              t('prF1'),
+              t('prF2'),
+              t('prF3'),
+              t('prF4'),
             ]}
           />
           <Plan
-            title="STANDARD"
-            price="~USD 20 / licence"
-            subtitle="Serious Study (most popular)"
+            title="All Licences Bundle"
+            price="C$249"
+            subtitle={t('prSub199')}
             highlight
             features={[
-              'Flashcards: unlimited',
-              'Practice: unlimited',
-              'Test: weekly limit (ex: 3/week)',
-              'No Logbook',
+              t('prF5'),
+              t('prF6'),
+              t('prF7'),
+              t('prF8'),
             ]}
           />
           <Plan
-            title="PREMIUM"
-            price="~USD 30 / licence"
-            subtitle="Exam & Career"
+            title="REGS Pass"
+            price="C$49"
+            subtitle={t('prSub39')}
             features={[
-              'Everything unlimited',
-              'Test: unlimited',
-              'Logbook included (professional tool)',
-              'Priority access to new modules for that licence',
+              t('prF9'),
+              t('prF10'),
+              t('prF11'),
+            ]}
+          />
+          <Plan
+            title="Balloons Pass"
+            price="C$49"
+            subtitle={t('prSub39')}
+            features={[
+              t('prF12'),
+              t('prF2'),
+              t('prF11'),
+            ]}
+          />
+          <Plan
+            title="Logbook (standalone)"
+            price={`C$49 ${t('prPerYear')}`}
+            subtitle={t('prSubLogbook')}
+            features={[
+              t('prF13'),
+              t('prF14'),
+              t('prF15'),
+            ]}
+          />
+          <Plan
+            title={t('prFreeTitle')}
+            price="C$0"
+            subtitle={t('prSubFree')}
+            features={[
+              t('prF16'),
+              t('prF17'),
+              t('prF18'),
             ]}
           />
         </div>
@@ -163,17 +195,15 @@ export default function PricingPage() {
         <GlassPanel className="p-6">
           <div className="grid gap-4 md:grid-cols-2">
             <div className="space-y-2">
-              <div className="text-white font-semibold">Why this is fair (and sells better)</div>
+              <div className="text-white font-semibold">{t('prWhyTitle')}</div>
               <p className="text-sm text-white/75">
-                Competitors charging one flat price make people pay for modules they don&apos;t need. Here you buy only the licence
-                you&apos;re targeting — exactly how Transport Canada structures the exams.
+                {t('prWhyBody')}
               </p>
             </div>
             <div className="space-y-2">
-              <div className="text-white font-semibold">REGS is separate on purpose</div>
+              <div className="text-white font-semibold">{t('prRegsTitle')}</div>
               <p className="text-sm text-white/75">
-                REGS (CARs + Standards) is shared knowledge across ratings. Unlock once and it follows you no matter which licence
-                you focus on.
+                {t('prRegsBody')}
               </p>
             </div>
           </div>
@@ -181,11 +211,11 @@ export default function PricingPage() {
 
         <div className="flex items-center justify-between text-sm text-white/70">
           <Link className="hover:text-white" href={ROUTES.landing}>
-            ← Back to home
+            {t('prBack')}
           </Link>
           <div className="flex items-center gap-4">
-            <Link className="hover:text-white" href={ROUTES.terms}>Terms</Link>
-            <Link className="hover:text-white" href={ROUTES.privacy}>Privacy</Link>
+            <Link className="hover:text-white" href={ROUTES.terms}>{t('prTerms')}</Link>
+            <Link className="hover:text-white" href={ROUTES.privacy}>{t('prPrivacy')}</Link>
           </div>
         </div>
       </div>

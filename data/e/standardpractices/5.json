@@ -1,1 +1,682 @@
-[]
+[
+ {
+  "id": "AV-SP-05-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Types – Identification",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.1",
+    "title": "Types – Identification"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the pitot-static system supply to the air data instruments?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hydraulic pressure and vacuum."
+   },
+   {
+    "id": "B",
+    "text": "Electrical power and gyro erection signals."
+   },
+   {
+    "id": "C",
+    "text": "Total (pitot) pressure and static (ambient) pressure."
+   },
+   {
+    "id": "D",
+    "text": "Fuel pressure and oil pressure."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.1",
+    "locator": "TP 14038E SPE 6.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air data instruments work purely from air pressures: ram/total pressure from the pitot source and undisturbed ambient pressure from the static ports.",
+   "whyOthersAreWrong": {
+    "A": "Hydraulics and vacuum belong to other systems (vacuum drives some gyros, but it is not part of the pitot-static system).",
+    "B": "Electrical power and gyro signals are not supplied by air pressure lines.",
+    "D": "Engine pressures are sensed by their own senders, not by the pitot-static system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes – Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When leak-checking a pitot-static system with a test set, why must pressure and vacuum be applied slowly and within the specified limits?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The test set battery would be discharged too quickly."
+   },
+   {
+    "id": "B",
+    "text": "Rapid or excessive pressure changes can rupture the delicate diaphragms and capsules in the airspeed indicator, altimeter and VSI."
+   },
+   {
+    "id": "C",
+    "text": "The static ports would become permanently enlarged."
+   },
+   {
+    "id": "D",
+    "text": "The aircraft paint could be damaged by the airflow."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air data instruments contain thin aneroid capsules and diaphragms designed for tiny pressure differences; a test set can easily exceed them if operated carelessly.",
+   "whyOthersAreWrong": {
+    "A": "Battery drain is not a damage mechanism for the instruments.",
+    "C": "Pressure testing does not change the size of the static ports.",
+    "D": "The risk is internal instrument damage, not paint damage."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Sources and common application – Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.1",
+    "title": "Sources and common application – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which components are found in a basic hydraulic power system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A compressor, a condenser and an evaporator."
+   },
+   {
+    "id": "B",
+    "text": "A magnetron, a waveguide and an antenna."
+   },
+   {
+    "id": "C",
+    "text": "A boiler, a turbine and a condenser."
+   },
+   {
+    "id": "D",
+    "text": "A reservoir, a pump, selector valves, actuators and usually an accumulator."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.1",
+    "locator": "TP 14038E SPE 16.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "16.1",
+    "locator": "FAA-H-8083-30B – Aircraft Hydraulic Systems (fundamentals)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hydraulic power is generated by a pump drawing fluid from a reservoir and is directed by valves to actuators that do the work; the accumulator smooths pressure and stores energy.",
+   "whyOthersAreWrong": {
+    "A": "Those are air conditioning/vapour cycle components.",
+    "B": "Those are radar transmitter components.",
+    "C": "Those are steam plant components, not aircraft hydraulics."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "Operation and components – Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.2",
+    "title": "Operation and components – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On what principle does a hydraulic system transmit force?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pascal's law: pressure applied to a confined fluid is transmitted equally in all directions."
+   },
+   {
+    "id": "B",
+    "text": "Bernoulli's principle: pressure decreases where velocity increases."
+   },
+   {
+    "id": "C",
+    "text": "Boyle's law: gas volume varies inversely with pressure."
+   },
+   {
+    "id": "D",
+    "text": "Ohm's law: current is proportional to voltage."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.2",
+    "locator": "TP 14038E SPE 16.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "16.2",
+    "locator": "FAA-H-8083-30B – Physics / Hydraulic fundamentals",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pascal's law is the foundation of hydraulics: it allows a force applied at a pump or actuator to be transmitted through the fluid, and multiplied by piston area ratios.",
+   "whyOthersAreWrong": {
+    "B": "Bernoulli's principle concerns moving fluids and lift, not force transmission in a confined hydraulic system.",
+    "C": "Boyle's law is about gases; hydraulic fluid is treated as incompressible.",
+    "D": "Ohm's law is electrical, not hydraulic."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution – Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a capacitance-type fuel quantity indicating system measure fuel level?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A float moves a potentiometer wiper as the fuel level changes."
+   },
+   {
+    "id": "B",
+    "text": "The system weighs the fuel tanks with load cells."
+   },
+   {
+    "id": "C",
+    "text": "Tank probes form capacitors whose capacitance changes with the amount of fuel between the probe plates, because fuel and air have different dielectric constants."
+   },
+   {
+    "id": "D",
+    "text": "The system counts the revolutions of the fuel pump."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B – Engine Fuel Systems / Indicating",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Capacitance probes are standard on larger aircraft: the fuel/air ratio inside the probe changes its capacitance, and the indicator converts this into quantity, compensating for fuel density characteristics.",
+   "whyOthersAreWrong": {
+    "A": "Float-and-potentiometer systems exist on small aircraft, but they are not capacitance systems.",
+    "B": "Fuel is measured by volume/density in the tanks, not by weighing the tanks.",
+    "D": "Pump revolutions measure flow in some systems, not tank quantity."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression – Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a continuous-loop fire detection system differ from spot detectors?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The continuous loop detects smoke, while spot detectors detect only light."
+   },
+   {
+    "id": "B",
+    "text": "The continuous loop is used only in the cabin, while spot detectors are used only in cargo bays."
+   },
+   {
+    "id": "C",
+    "text": "There is no difference; the two names describe the same device."
+   },
+   {
+    "id": "D",
+    "text": "The continuous loop senses heat along its entire length, while a spot detector senses temperature only at its own location."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B – Fire Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Continuous-loop (and continuous-element) systems run a sensing element around the protected zone, so a fire anywhere along the loop is detected; spot detectors cover single points.",
+   "whyOthersAreWrong": {
+    "A": "Both types are heat/temperature detectors in engine zones; the difference is coverage, not smoke versus light.",
+    "B": "Continuous loops are used mainly in engine and APU zones, not only in the cabin.",
+    "C": "They are distinct designs with different coverage characteristics."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.4",
+  "tcTopicTitle": "Oxygen – Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.4",
+    "title": "Oxygen – Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is gaseous oxygen for aircraft crew systems normally stored?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In low-pressure bags behind the cabin panels."
+   },
+   {
+    "id": "B",
+    "text": "In high-pressure cylinders (painted green), charged with aviator's breathing oxygen."
+   },
+   {
+    "id": "C",
+    "text": "As a liquid in insulated Dewar flasks on all aircraft."
+   },
+   {
+    "id": "D",
+    "text": "Dissolved in water tanks in the cargo compartment."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.4",
+    "locator": "TP 14038E SPE 19.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.4",
+    "locator": "FAA-H-8083-31B – Cabin Atmosphere Control / Oxygen Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Gaseous systems store oxygen compressed in high-pressure bottles, conventionally green, and only aviator's breathing oxygen (low moisture content) may be used.",
+   "whyOthersAreWrong": {
+    "A": "Oxygen is not stored in bags; the pressures involved require pressure vessels.",
+    "C": "Liquid oxygen converters exist on some military types but are not the normal civil aircraft storage.",
+    "D": "Oxygen is never stored dissolved in water tanks."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.3",
+  "tcTopicTitle": "Indication systems – Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.3",
+    "title": "Indication systems – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a typical landing gear indicating system, what do three green lights indicate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each gear is down and locked."
+   },
+   {
+    "id": "B",
+    "text": "Each gear is up and locked."
+   },
+   {
+    "id": "C",
+    "text": "The gear is in transit."
+   },
+   {
+    "id": "D",
+    "text": "The gear doors are open."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.3",
+    "locator": "TP 14038E SPE 20.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.3",
+    "locator": "FAA-H-8083-31B – Landing Gear Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standard indication is one green light per gear for down-and-locked; red or amber indications warn of transit or disagreement with the selected position.",
+   "whyOthersAreWrong": {
+    "B": "Up-and-locked is usually shown by the absence of lights (or dedicated up indications), not by green lights.",
+    "C": "In transit is shown by red/amber lights or flashing indications, not steady green.",
+    "D": "Door position is not what the three green gear lights mean."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.1",
+  "tcTopicTitle": "Pressurization – Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.1",
+    "title": "Pressurization – Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a pressurization system control cabin altitude in flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By varying the speed of the engines to change the bleed air supply."
+   },
+   {
+    "id": "B",
+    "text": "Primarily by regulating the outflow valve, which controls how much air is allowed to escape from the cabin."
+   },
+   {
+    "id": "C",
+    "text": "By opening the safety valve whenever the cabin is too low."
+   },
+   {
+    "id": "D",
+    "text": "By sealing the cabin completely so no air can escape."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.1",
+    "locator": "TP 14038E SPE 19.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.1",
+    "locator": "FAA-H-8083-31B – Cabin Atmosphere Control Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air is supplied at a roughly constant rate and the outflow valve meters it out; modulating the outflow is how cabin pressure/altitude is controlled.",
+   "whyOthersAreWrong": {
+    "A": "Engine speed is set for flight, not for cabin pressure control.",
+    "C": "The safety valve is a protective device against excessive differential, not the normal controller.",
+    "D": "A completely sealed cabin could not be controlled or ventilated; controlled leakage through the outflow valve is the method."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes – Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After pitot-static maintenance, the altimeters show a significant error during the system test while the airspeed indications are normal. What is the most probable area of the fault?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pitot side of the system: a blocked pitot tube."
+   },
+   {
+    "id": "B",
+    "text": "The electrical power supply to the instruments."
+   },
+   {
+    "id": "C",
+    "text": "The static side of the system: a leak, a kinked static line or an incorrectly connected static port."
+   },
+   {
+    "id": "D",
+    "text": "The gyro erection system."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Altimeters work on static pressure alone. Normal airspeed (which uses pitot minus static and still responds) with wrong altitude points first to the static plumbing disturbed during the maintenance: leaks, kinks or cross-connections.",
+   "whyOthersAreWrong": {
+    "A": "A blocked pitot tube would corrupt the airspeed indication, which is normal here.",
+    "B": "These are pneumatic instruments; their power supply does not create a pressure error of this kind.",
+    "D": "Gyro erection has no connection with altimeter pressure errors."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

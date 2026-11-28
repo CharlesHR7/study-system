@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
+import { hashToken } from '@/lib/token';
 
 function isProbablySvg(svg: string) {
   const s = svg.trim();
@@ -21,10 +22,15 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'signatureSvg must be SVG' }, { status: 400 });
   }
 
-  const reqRow = await prisma.signatoryVerificationRequest.findUnique({
-    where: { token },
-    include: { signatory: true },
-  });
+  const reqRow =
+    (await prisma.signatoryVerificationRequest.findUnique({
+      where: { token },
+      include: { signatory: true },
+    })) ??
+    (await prisma.signatoryVerificationRequest.findUnique({
+      where: { tokenHash: hashToken(token) },
+      include: { signatory: true },
+    }));
 
   if (!reqRow) return NextResponse.json({ error: 'Invalid token' }, { status: 404 });
   if (reqRow.status !== 'SENT') return NextResponse.json({ error: 'Token already used/expired' }, { status: 400 });
@@ -43,7 +49,7 @@ export async function POST(req: Request) {
 
   await prisma.signatoryVerificationRequest.update({
     where: { id: reqRow.id },
-    data: { status: 'USED' },
+    data: { status: 'USED', usedAt: new Date() },
   });
 
   await prisma.auditEvent.create({

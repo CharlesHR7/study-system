@@ -1,1 +1,917 @@
- [] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Specifications and standards",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.1",
+    "title": "Specifications and standards"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 3",
+    "note": "Only hardware with traceability to an approved manufacturing process or source should be used."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-030-001",
+  "stem": "Why should only aircraft hardware with traceability to an approved manufacturing process or source be installed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Traceable hardware is always the lowest-cost hardware available"
+   },
+   {
+    "id": "B",
+    "text": "Traceability ensures the hardware is at least equal to the original or properly altered condition"
+   },
+   {
+    "id": "C",
+    "text": "Traceability allows the hardware to be installed without inspection"
+   },
+   {
+    "id": "D",
+    "text": "Traceable hardware never needs a part number"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "AC 43.13-1B states that traceability ensures hardware is at least equal to the original or properly altered condition. Untraceable hardware may be substandard or counterfeit because its physical properties cannot be substantiated.",
+   "whyOthersAreWrong": {
+    "A": "Cost is not the reason given; approved hardware is chosen for verified properties, not price.",
+    "C": "Traceability does not remove the need to inspect hardware before and during installation.",
+    "D": "Approved hardware is identified by applicable AN, NAS, or MS specifications and part numbers."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Rivets",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Rivets"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "2117-T rivet is designated AD and has a dimple on the head."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-030-002",
+  "stem": "A solid rivet has a small dimple in the centre of its head. What does this marking identify?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1100 pure aluminum, designated A"
+   },
+   {
+    "id": "B",
+    "text": "2024-T alloy, designated DD"
+   },
+   {
+    "id": "C",
+    "text": "2117-T aluminum alloy, designated AD"
+   },
+   {
+    "id": "D",
+    "text": "5056 alloy, designated B"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The 2117-T rivet is designated AD and is identified by a dimple on the head. It is the most commonly used rivet in aluminum alloy structures.",
+   "whyOthersAreWrong": {
+    "A": "1100 rivets are designated A and have no head marking.",
+    "B": "2024-T rivets are designated DD and have two raised dashes on the head.",
+    "D": "5056 rivets are designated B and have a raised cross on the head."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Rivets",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Rivets"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 4, Section 5",
+    "note": "Example MS20470AD3-5: 3 is 3/32 inch diameter and 5 is 5/16 inch length."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-030-003",
+  "stem": "In the rivet part number MS20470AD3-5, what do the final numbers 3 and 5 indicate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "3/32 inch diameter and 5/16 inch length"
+   },
+   {
+    "id": "B",
+    "text": "3/16 inch diameter and 5/32 inch length"
+   },
+   {
+    "id": "C",
+    "text": "3 threads per inch and 5 washers required"
+   },
+   {
+    "id": "D",
+    "text": "Grade 3 material and grade 5 temper"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "In the AC 43.13-1B example, MS20470 is the universal head rivet, AD is 2117-T alloy, 3 is the diameter in 32nds of an inch (3/32), and 5 is the length in 16ths of an inch (5/16).",
+   "whyOthersAreWrong": {
+    "B": "The diameter number is in 32nds and the length number is in 16ths, not the reverse.",
+    "C": "Rivet part numbers do not encode thread count or washer quantity; rivets are not threaded fasteners.",
+    "D": "Material and temper are shown by the AD code, not by the size numbers."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Threaded fasteners",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Threaded fasteners"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 3",
+    "note": "AN standard steel bolts are marked with a raised dash or asterisk; corrosion-resistant steel by a single dash; aluminum alloy by two raised dashes."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-030-004",
+  "stem": "How is an AN aluminum-alloy bolt identified by its head marking?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It has no marking at all"
+   },
+   {
+    "id": "B",
+    "text": "It has a raised triangle"
+   },
+   {
+    "id": "C",
+    "text": "It has a single raised dash"
+   },
+   {
+    "id": "D",
+    "text": "It has two raised dashes"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "AN aluminum-alloy bolts are marked with two raised dashes on the head.",
+   "whyOthersAreWrong": {
+    "A": "Bolts with no markings are low-strength bolts, not AN aluminum-alloy bolts.",
+    "B": "A raised or recessed triangle identifies close-tolerance NAS bolts.",
+    "C": "A single dash identifies corrosion-resistant steel; standard AN steel uses a raised dash or asterisk."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Threaded fasteners",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Threaded fasteners"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 3",
+    "note": "Maximum combined washer height to compensate for grip is 1/8 inch; at least one thread should protrude through the nut."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-030-005",
+  "stem": "A bolt is slightly longer in grip than ideal for the stack being joined. What is the correct practice?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stack washers up to 1/4 inch high under the nut"
+   },
+   {
+    "id": "B",
+    "text": "Use washers under the nut or bolt head, with combined washer height not over 1/8 inch, and keep at least one thread protruding through the nut"
+   },
+   {
+    "id": "C",
+    "text": "Cut the bolt shank to length with a torch"
+   },
+   {
+    "id": "D",
+    "text": "Install it with no thread protruding so the nut sits flush"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A bolt of slightly greater grip length may be used if washers are placed under the nut or bolt head, but the maximum combined washer height is 1/8 inch. Installations with self-locking or plain nuts should have at least one thread protruding through the nut.",
+   "whyOthersAreWrong": {
+    "A": "1/4 inch of washers exceeds the 1/8 inch maximum stated in AC 43.13-1B.",
+    "C": "Bolts must not be shortened by torch cutting; select the correct grip length instead.",
+    "D": "At least one thread must protrude through the nut; a flush installation is not acceptable."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Threaded fasteners",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Threaded fasteners"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 3",
+    "note": "Add friction drag torque to desired torque; for a castle nut start at minimum torque and never exceed maximum torque to align the cotter hole - change washer or nut instead."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-030-006",
+  "stem": "While torquing a castle nut, the cotter pin hole does not align when the maximum recommended torque plus friction drag is reached. What should the technician do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Back off, change the washer or nut, and try again without exceeding maximum torque"
+   },
+   {
+    "id": "B",
+    "text": "Continue tightening past maximum torque until the hole aligns"
+   },
+   {
+    "id": "C",
+    "text": "Loosen the nut well below minimum torque until the hole aligns"
+   },
+   {
+    "id": "D",
+    "text": "Drill a new hole through the nut castellations"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "AC 43.13-1B directs the technician to start castle nut alignment at minimum recommended torque plus friction drag, and states that exceeding maximum torque is not recommended. If the hole and castellation do not align, change the washer or nut and try again.",
+   "whyOthersAreWrong": {
+    "B": "Exceeding maximum torque can overstress the threaded areas and cause bolt or nut failure.",
+    "C": "Torquing below the minimum leaves the joint undertorqued, causing wear of the nut, bolt, and secured parts.",
+    "D": "Drilling the nut alters approved hardware and destroys its substantiated properties."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Special fasteners",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.4",
+    "title": "Special fasteners"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 1",
+    "note": "Hi-Shear rivets are restricted to connections where shear loads are primary and must not be used for control surface hinges and hinge brackets."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-030-007",
+  "stem": "A technician proposes Hi-Shear rivets to attach a control surface hinge bracket because shear loads are present. Why is this proposal wrong?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hi-Shear rivets can only be used on wooden structures"
+   },
+   {
+    "id": "B",
+    "text": "Hi-Shear rivets must always be painted before assembly"
+   },
+   {
+    "id": "C",
+    "text": "Hi-Shear rivets must not be used for the installation of control surface hinges and hinge brackets"
+   },
+   {
+    "id": "D",
+    "text": "Hi-Shear rivets are only approved for nonstructural interior panels"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "AC 43.13-1B restricts Hi-Shear rivets to connections where shearing loads are the primary design consideration and specifically states they are not to be used for control surface hinges and hinge brackets.",
+   "whyOthersAreWrong": {
+    "A": "Hi-Shear rivets are metal structural fasteners; the restriction is about the application, not wood.",
+    "B": "The AC states the opposite: do not paint Hi-Shear rivets before assembly.",
+    "D": "Hi-Shear rivets are structural fasteners for shear-loaded connections, not nonstructural panel fasteners."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Cables and turnbuckles",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.5",
+    "title": "Cables and turnbuckles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 9",
+    "note": "Turnbuckle terminals must be screwed in so not more than three threads are exposed."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-030-008",
+  "stem": "After a turnbuckle is adjusted to the correct cable tension, how many threads of a threaded terminal may be exposed outside the barrel?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Not more than three threads"
+   },
+   {
+    "id": "B",
+    "text": "Not more than six threads"
+   },
+   {
+    "id": "C",
+    "text": "Exactly eight threads"
+   },
+   {
+    "id": "D",
+    "text": "There is no limit if safety wire is installed"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Both threaded terminals must be screwed into the barrel an equal amount so that not more than three threads on the terminal are exposed. This ensures enough thread engagement to hold the load.",
+   "whyOthersAreWrong": {
+    "B": "Six exposed threads would leave too little engagement in the barrel and is not permitted.",
+    "C": "Eight exposed threads is far beyond the permitted engagement limit.",
+    "D": "Safety wire prevents rotation but does not replace the required thread engagement."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Cables and turnbuckles",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.5",
+    "title": "Cables and turnbuckles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Chapter 7, Section 8",
+    "note": "Cable terminals and splices are proof loaded to 60 percent of cable breaking strength for 3 minutes."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-030-009",
+  "stem": "Before installation, how are cable terminals and splices proof-load tested?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Apply 100 percent of breaking strength for 10 minutes"
+   },
+   {
+    "id": "B",
+    "text": "Apply 25 percent of breaking strength for 1 minute"
+   },
+   {
+    "id": "C",
+    "text": "Apply a hand pull only, with no measured load"
+   },
+   {
+    "id": "D",
+    "text": "Gradually apply 60 percent of the cable breaking strength for 3 minutes, with a guard over the cable"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "AC 43.13-1B requires a gradually applied test load equal to 60 percent of the cable breaking strength, held for 3 minutes, with a suitable guard over the cable to protect personnel if the cable fails.",
+   "whyOthersAreWrong": {
+    "A": "Loading to 100 percent could damage or fail a serviceable cable assembly; the specified proof load is 60 percent.",
+    "B": "25 percent for 1 minute is below the specified proof load and time, so it does not prove the terminal.",
+    "C": "A hand pull is not a measured proof load and cannot verify terminal strength."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.6",
+  "tcTopicTitle": "Bearings and seals",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.6",
+    "title": "Bearings and seals"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter",
+    "note": "Bearings must not be spun with compressed air; they can be damaged and can cause injury."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-030-010",
+  "stem": "Why must a ball or roller bearing never be spun with compressed air while cleaning or drying it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Compressed air removes the bearing part number markings"
+   },
+   {
+    "id": "B",
+    "text": "An unloaded bearing spun at high speed can be damaged and can fail, causing injury"
+   },
+   {
+    "id": "C",
+    "text": "Compressed air makes the bearing too cold to install"
+   },
+   {
+    "id": "D",
+    "text": "Compressed air magnetizes the bearing races"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A dry, unloaded bearing spun by compressed air can reach very high speed, damage its internal parts, and come apart. Bearings are cleaned, dried, inspected, and lubricated using the approved procedures in the maintenance data.",
+   "whyOthersAreWrong": {
+    "A": "Marking removal is not the hazard; the danger is overspeed damage and personal injury.",
+    "C": "Temperature from shop air is not the reason for the prohibition.",
+    "D": "Magnetizing the races is not the stated hazard of spinning a bearing with air."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.6",
+  "tcTopicTitle": "Bearings and seals",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.6",
+    "title": "Bearings and seals"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter",
+    "note": "Lip-type seals are installed with the lip facing the fluid or pressure to be retained."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-030-011",
+  "stem": "A lip-type shaft seal is installed to keep oil inside a housing. Which way should the sealing lip face?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Away from the oil, toward the outside of the housing"
+   },
+   {
+    "id": "B",
+    "text": "Either direction, because the spring makes it seal both ways"
+   },
+   {
+    "id": "C",
+    "text": "Toward the oil or pressure being retained"
+   },
+   {
+    "id": "D",
+    "text": "Toward the bearing, regardless of where the oil is"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A lip seal works because pressure and the garter spring hold the lip against the shaft. The lip must face the fluid or pressure it is meant to retain, in this case the oil inside the housing.",
+   "whyOthersAreWrong": {
+    "A": "With the lip facing away, the oil pressure lifts the lip instead of energizing it, and the seal leaks.",
+    "B": "A standard single-lip seal is directional; direction matters for correct sealing.",
+    "D": "The deciding factor is the location of the fluid to be retained, not the bearing position."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.7",
+  "tcTopicTitle": "Gears and ratios",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.7",
+    "title": "Gears and ratios"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter",
+    "note": "Gear ratio equals driven gear teeth divided by driver gear teeth: 60 / 20 = 3, a 3:1 reduction."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-030-012",
+  "stem": "A 20-tooth gear drives a 60-tooth gear. What is the gear ratio, and what happens to the output speed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "3:1 reduction; the output gear turns at one-third of the input speed"
+   },
+   {
+    "id": "B",
+    "text": "1:3 reduction; the output gear turns three times faster than the input"
+   },
+   {
+    "id": "C",
+    "text": "1:1; both gears turn at the same speed"
+   },
+   {
+    "id": "D",
+    "text": "3:1 increase; the output gear turns three times faster than the input"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Gear ratio = driven teeth / driver teeth = 60 / 20 = 3, written 3:1. The larger driven gear turns more slowly, at one-third of the input speed, which is a speed reduction.",
+   "whyOthersAreWrong": {
+    "B": "This reverses the ratio and the speed change; a larger driven gear cannot turn faster than the smaller driver.",
+    "C": "1:1 would require both gears to have the same number of teeth.",
+    "D": "A 3:1 ratio with a 60-tooth driven gear is a reduction, not a speed increase."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.8",
+  "tcTopicTitle": "Electrical hardware",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.8",
+    "title": "Electrical hardware"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter",
+    "note": "Electrical terminals must match the wire size and be installed with the correct crimping tool."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-030-013",
+  "stem": "When selecting a crimped electrical terminal for an aircraft wire, what must match?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The terminal colour must match the wire insulation colour"
+   },
+   {
+    "id": "B",
+    "text": "The terminal must be one size larger than the wire so it slips on easily"
+   },
+   {
+    "id": "C",
+    "text": "Only the stud size matters; wire size does not affect the crimp"
+   },
+   {
+    "id": "D",
+    "text": "The terminal must be sized for the wire gauge and the stud, and crimped with the correct tool"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "A correct terminal installation requires a terminal barrel sized for the wire gauge, a tongue sized for the stud or screw, and the manufacturer's specified crimping tool so the crimp has full electrical and mechanical strength.",
+   "whyOthersAreWrong": {
+    "A": "Terminal insulation colour normally codes the wire size range, not a match to the wire colour.",
+    "B": "An oversize barrel makes a weak, high-resistance crimp that can overheat or pull off.",
+    "C": "Wire size is critical; a mismatched barrel cannot be crimped to full strength."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.9",
+  "tcTopicTitle": "Lines and fittings",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.9",
+    "title": "Lines and fittings"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter",
+    "note": "Aircraft AN flared fittings use a 37-degree flare angle, which is not interchangeable with the 45-degree automotive flare."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-030-014",
+  "stem": "What flare angle is used on aircraft AN flared tube fittings, and why must an automotive fitting not be substituted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "45 degrees; automotive fittings are identical and may be substituted freely"
+   },
+   {
+    "id": "B",
+    "text": "37 degrees; automotive fittings use 45 degrees, so the sealing surfaces do not match and the joint will leak"
+   },
+   {
+    "id": "C",
+    "text": "37 degrees; automotive fittings use 37 degrees but different thread colour"
+   },
+   {
+    "id": "D",
+    "text": "60 degrees; automotive fittings use 60 degrees, so only the nut differs"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Aircraft flared fittings use a 37-degree flare. Common automotive flare fittings use 45 degrees. Mixing them gives poor contact on the sealing cone, so the joint cannot seal reliably.",
+   "whyOthersAreWrong": {
+    "A": "45 degrees is the automotive angle, and the two standards are not interchangeable.",
+    "C": "Automotive flare fittings do not use 37 degrees; thread colour is not the issue.",
+    "D": "60 degrees is not the AN flare angle for aircraft tubing fittings."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.10",
+  "tcTopicTitle": "Sealants",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.10",
+    "title": "Sealants"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "3.0",
+    "locator": "Aircraft Materials, Hardware, and Processes chapter",
+    "note": "Only the sealant type and class specified in the maintenance data may be used for a given application such as fuel tanks."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-030-015",
+  "stem": "A fuel tank access panel must be resealed. The shop has a general-purpose sealant on hand, but the maintenance manual specifies a particular fuel-resistant sealant. What is the correct decision?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use the general-purpose sealant, because all sealants resist fuel once cured"
+   },
+   {
+    "id": "B",
+    "text": "Use the general-purpose sealant mixed with the specified sealant to save time"
+   },
+   {
+    "id": "C",
+    "text": "Use only the specified fuel-resistant sealant, applied and cured as the manual directs"
+   },
+   {
+    "id": "D",
+    "text": "Omit the sealant and rely on fastener torque alone to seal the panel"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Sealants are formulated for specific chemicals, temperatures, and uses. A fuel tank requires the specified fuel-resistant sealant; using the specified product, surface preparation, and cure gives a seal that fuel will not soften or dissolve.",
+   "whyOthersAreWrong": {
+    "A": "General-purpose sealants can soften, swell, or dissolve in fuel, causing leaks and contamination.",
+    "B": "Mixing different sealant products gives unpredictable curing and fuel resistance and is never an approved practice.",
+    "D": "Fastener torque compresses a joint but does not replace the required fuel-resistant sealing compound."
+   }
+  }
+ }
+]

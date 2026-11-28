@@ -1,1 +1,1226 @@
-[]
+[
+ {
+  "id": "AV-261-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.1",
+  "tcTopicTitle": "Safety procedures around electrical equipment – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.1",
+    "title": "Safety procedures around electrical equipment – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before removing an electrical component for maintenance, what must the technician ensure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The circuit is energized so that connector pins can be checked for power."
+   },
+   {
+    "id": "B",
+    "text": "The circuit is de-energized and protected against accidental re-energizing, and any capacitors are discharged."
+   },
+   {
+    "id": "C",
+    "text": "The battery is connected so that stored faults remain in memory."
+   },
+   {
+    "id": "D",
+    "text": "The generator is running so the component can be tested as it is removed."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.1",
+    "locator": "TP 14038E AV 26.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.1",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electrical maintenance starts with a safe state: power removed, switches tagged or locked out, and capacitors discharged because they can hold a dangerous charge after power is removed.",
+   "whyOthersAreWrong": {
+    "A": "Working on a live circuit for convenience exposes the technician to shock and the aircraft to short circuits.",
+    "C": "Fault memory is not a reason to keep power on a circuit being opened.",
+    "D": "Removing components with the generator running is unsafe and can damage equipment."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-261-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.1",
+  "tcTopicTitle": "Safety procedures around electrical equipment – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.1",
+    "title": "Safety procedures around electrical equipment – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must avionics line replaceable units be handled with electrostatic discharge (ESD) precautions, such as a grounded wrist strap?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ESD precautions are needed only to protect the technician from electric shock."
+   },
+   {
+    "id": "B",
+    "text": "Static electricity only affects equipment when the aircraft is in flight."
+   },
+   {
+    "id": "C",
+    "text": "Many units contain MOS/CMOS devices that can be damaged by static discharges too small for a person to feel."
+   },
+   {
+    "id": "D",
+    "text": "A wrist strap is used to keep the unit from falling off the workbench."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.1",
+    "locator": "TP 14038E AV 26.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.1",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Semiconductor devices in avionics can be destroyed or weakened by electrostatic discharges of a few hundred volts, far below the roughly 3,000 volts a person can feel; grounding the technician prevents charge build-up.",
+   "whyOthersAreWrong": {
+    "A": "The wrist strap protects the equipment from the technician's static charge, not the technician from shock.",
+    "B": "Static build-up occurs on the ground during handling, which is exactly when damage happens.",
+    "D": "Restraint against falling is a handling matter; the wrist strap is an electrical grounding device."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-262-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.2",
+  "tcTopicTitle": "DC generation – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.2",
+    "title": "DC generation – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the output voltage of an aircraft DC generator controlled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By varying the current in the generator field windings, under the control of the voltage regulator."
+   },
+   {
+    "id": "B",
+    "text": "By varying the speed of the engine driving the generator."
+   },
+   {
+    "id": "C",
+    "text": "By varying the resistance of the aircraft loads."
+   },
+   {
+    "id": "D",
+    "text": "By varying the number of batteries connected to the bus."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.2",
+    "locator": "TP 14038E AV 26.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.2",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Generator output depends on field strength: the voltage regulator senses bus voltage and adjusts field current to hold the output constant as speed and load change.",
+   "whyOthersAreWrong": {
+    "B": "Engine speed varies in normal operation; output must stay constant despite that, which is the regulator's job.",
+    "C": "Load resistance changes the current drawn, not the regulated voltage set point.",
+    "D": "Batteries are loads/storage on the bus; they do not regulate generator voltage."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-262-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.2",
+  "tcTopicTitle": "DC generation – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.2",
+    "title": "DC generation – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the reverse-current cutout relay in a DC generator system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase generator output when the electrical load is high."
+   },
+   {
+    "id": "B",
+    "text": "To connect the battery to the bus during engine starting only."
+   },
+   {
+    "id": "C",
+    "text": "To protect the generator field winding against overheating."
+   },
+   {
+    "id": "D",
+    "text": "To disconnect the generator from the bus when generator voltage falls below battery voltage, preventing the battery from motoring the generator."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.2",
+    "locator": "TP 14038E AV 26.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.2",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the generator slows down or fails, its voltage drops below battery voltage; the cutout opens so battery current cannot flow backwards into the generator and motor it.",
+   "whyOthersAreWrong": {
+    "A": "Load-based output increase is done by the voltage regulator through the field, not by the cutout relay.",
+    "B": "Battery connection for starting is handled by the battery relay/contactor, a different device.",
+    "C": "Field protection is provided by regulator design and circuit protection, not by the reverse-current cutout."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-263-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.3",
+  "tcTopicTitle": "AC generation – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.3",
+    "title": "AC generation – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What electrical power do the main AC alternators of a typical transport aircraft supply?",
+  "options": [
+   {
+    "id": "A",
+    "text": "28 volt, 60 Hz, single-phase AC power."
+   },
+   {
+    "id": "B",
+    "text": "115 volt, 60 Hz, three-phase AC power."
+   },
+   {
+    "id": "C",
+    "text": "115 volt, 400 Hz, three-phase AC power."
+   },
+   {
+    "id": "D",
+    "text": "200 volt DC power converted from the battery bus."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.3",
+    "locator": "TP 14038E AV 26.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.3",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standard aircraft AC system is 115/200 V, 400 Hz, three-phase: 115 V phase-to-neutral at a constant 400 Hz.",
+   "whyOthersAreWrong": {
+    "A": "28 V is the DC system voltage, and aircraft AC does not use 60 Hz as its standard frequency.",
+    "B": "60 Hz is the domestic mains frequency in North America; aircraft use 400 Hz to allow smaller, lighter transformers and motors.",
+    "D": "The alternators produce AC; 200 V is the line-to-line AC value, not DC."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-263-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.3",
+  "tcTopicTitle": "AC generation – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.3",
+    "title": "AC generation – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is a constant speed drive (CSD) or integrated drive generator (IDG) used between the engine and the AC alternator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase the alternator voltage when the engine is at idle."
+   },
+   {
+    "id": "B",
+    "text": "To hold the alternator at a constant speed so the AC frequency stays at 400 Hz while engine speed varies."
+   },
+   {
+    "id": "C",
+    "text": "To convert the alternator AC output into DC for the battery bus."
+   },
+   {
+    "id": "D",
+    "text": "To cool the alternator with engine oil during flight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.3",
+    "locator": "TP 14038E AV 26.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.3",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC frequency is proportional to alternator speed. The CSD/IDG is a variable-ratio drive that keeps alternator rpm constant across the engine speed range, holding 400 Hz.",
+   "whyOthersAreWrong": {
+    "A": "Voltage is controlled by the generator control unit through excitation, not by the drive.",
+    "C": "AC-to-DC conversion is the job of transformer rectifier units, not the drive.",
+    "D": "Although the IDG has an oil system, its purpose is constant-speed drive, not alternator cooling as its primary function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-264-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.4",
+  "tcTopicTitle": "Batteries, nicad and lead acid – Theory, application and maintenance",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.4",
+    "title": "Batteries, nicad and lead acid – Theory, application and maintenance"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the nominal voltage of one lead-acid battery cell, and how many cells are connected in series in a 24 volt aircraft battery?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1.2 volts per cell; 20 cells in series."
+   },
+   {
+    "id": "B",
+    "text": "2 volts per cell; 6 cells in series."
+   },
+   {
+    "id": "C",
+    "text": "1.5 volts per cell; 16 cells in series."
+   },
+   {
+    "id": "D",
+    "text": "2 volts per cell; 12 cells in series."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.4",
+    "locator": "TP 14038E AV 26.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.4",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A lead-acid cell produces about 2 volts, so a 24 volt battery needs 12 cells in series.",
+   "whyOthersAreWrong": {
+    "A": "1.2 volts per cell is the nickel-cadmium cell value, not lead-acid.",
+    "B": "6 cells at 2 volts would give only 12 volts.",
+    "C": "1.5 volts is a dry-cell value and 16 cells would not give 24 volts."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-264-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.4",
+  "tcTopicTitle": "Batteries, nicad and lead acid – Theory, application and maintenance",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.4",
+    "title": "Batteries, nicad and lead acid – Theory, application and maintenance"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the electrolyte used in a nickel-cadmium (nicad) aircraft battery?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A solution of potassium hydroxide in distilled water."
+   },
+   {
+    "id": "B",
+    "text": "A solution of sulphuric acid in distilled water."
+   },
+   {
+    "id": "C",
+    "text": "A solution of boric acid in distilled water."
+   },
+   {
+    "id": "D",
+    "text": "Plain distilled water."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.4",
+    "locator": "TP 14038E AV 26.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.4",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Nicad cells use an alkaline electrolyte, potassium hydroxide (KOH). Sulphuric acid is the electrolyte of lead-acid batteries.",
+   "whyOthersAreWrong": {
+    "B": "Sulphuric acid is used in lead-acid batteries, not in nicad batteries.",
+    "C": "Boric acid solution is used to neutralize spilled nicad electrolyte, not as the electrolyte itself.",
+    "D": "Distilled water is the solvent and the top-up fluid; the active electrolyte is potassium hydroxide."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-264-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.4",
+  "tcTopicTitle": "Batteries, nicad and lead acid – Theory, application and maintenance",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.4",
+    "title": "Batteries, nicad and lead acid – Theory, application and maintenance"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During constant-voltage charging, a nicad battery begins to overheat: its temperature rises, which lowers its internal resistance, so it accepts even more charge current and gets hotter still. What is this condition called, and why is it dangerous?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cell imbalance; it is harmless and corrects itself when charging stops."
+   },
+   {
+    "id": "B",
+    "text": "Memory effect; it only reduces the battery capacity slightly."
+   },
+   {
+    "id": "C",
+    "text": "Thermal runaway; the self-reinforcing heating can vent or destroy the battery and is a fire risk."
+   },
+   {
+    "id": "D",
+    "text": "Deep discharge; it occurs only when the battery is completely flat."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.4",
+    "locator": "TP 14038E AV 26.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.4",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Thermal runaway is a known nicad hazard on constant-voltage charge: heat lowers resistance, current rises, and the cycle accelerates until the battery vents electrolyte or fails, which is why temperature monitoring and charge control are fitted.",
+   "whyOthersAreWrong": {
+    "A": "Cell imbalance is a different nicad issue (unequal cell charge) and does not describe runaway heating.",
+    "B": "Memory effect reduces usable capacity after repeated shallow cycles; it does not cause overheating.",
+    "D": "Deep discharge is an over-discharge condition, unrelated to this charging heat cycle."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-265-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.5",
+  "tcTopicTitle": "Power distribution – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.5",
+    "title": "Power distribution – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the essential (emergency) bus in an aircraft electrical system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To supply power to passenger entertainment and galley loads first."
+   },
+   {
+    "id": "B",
+    "text": "To connect the two generators together during parallel operation only."
+   },
+   {
+    "id": "C",
+    "text": "To provide a spare bus for future equipment installations."
+   },
+   {
+    "id": "D",
+    "text": "To keep power available to the loads essential for safe flight from the battery when normal generation is lost."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.5",
+    "locator": "TP 14038E AV 26.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.5",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The essential bus is the last bus to lose power: in an emergency it is fed directly from the battery so that essential instruments, communications and controls keep working.",
+   "whyOthersAreWrong": {
+    "A": "Galley and entertainment loads are non-essential and are shed first in an emergency.",
+    "B": "Generator paralleling uses bus tie arrangements; the essential bus is defined by emergency power supply, not paralleling.",
+    "C": "It is an active emergency bus, not a spare for future growth."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-265-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.5",
+  "tcTopicTitle": "Power distribution – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.5",
+    "title": "Power distribution – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a transformer rectifier unit (TRU) do in a typical aircraft electrical system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It converts 28 volt DC power into 115 volt AC power for the AC buses."
+   },
+   {
+    "id": "B",
+    "text": "It converts 115 volt AC power into approximately 28 volt DC power to supply the DC buses and charge the battery."
+   },
+   {
+    "id": "C",
+    "text": "It steps 115 volt AC down to 26 volt AC for instrument lighting only."
+   },
+   {
+    "id": "D",
+    "text": "It rectifies the battery voltage to start the engines."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.5",
+    "locator": "TP 14038E AV 26.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.5",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "TRUs are the normal source of DC power in flight on AC-generation aircraft: they transform and rectify AC into regulated DC for the DC distribution system.",
+   "whyOthersAreWrong": {
+    "A": "DC-to-AC conversion is done by an inverter, not by a TRU.",
+    "C": "Stepping AC down to 26 V AC is done by an autotransformer for some instruments, not by a TRU.",
+    "D": "Engine starting uses battery/APU/generator power through starter circuits; a TRU does not rectify battery voltage for starting."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What decimal number is represented by the binary number 1010?",
+  "options": [
+   {
+    "id": "A",
+    "text": "10."
+   },
+   {
+    "id": "B",
+    "text": "8."
+   },
+   {
+    "id": "C",
+    "text": "12."
+   },
+   {
+    "id": "D",
+    "text": "20."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity and Electronics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Binary places are 8-4-2-1: 1010 = 8 + 0 + 2 + 0 = 10.",
+   "whyOthersAreWrong": {
+    "B": "8 would be binary 1000; the '10' in the units places adds 2 more.",
+    "C": "12 is binary 1100 (8 + 4).",
+    "D": "20 is not obtainable from a 4-bit value, whose maximum is 15."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For a two-input NAND gate, when is the output LOW?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only when both inputs are LOW."
+   },
+   {
+    "id": "B",
+    "text": "Only when both inputs are HIGH."
+   },
+   {
+    "id": "C",
+    "text": "Whenever at least one input is HIGH."
+   },
+   {
+    "id": "D",
+    "text": "Whenever at least one input is LOW."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity and Electronics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A NAND is an AND followed by an inversion: the AND output is HIGH only with both inputs HIGH, so the NAND output is LOW only in that same condition.",
+   "whyOthersAreWrong": {
+    "A": "With both inputs LOW, the AND part is LOW and the NAND output is HIGH.",
+    "C": "With one input HIGH and one LOW the AND part is still LOW, so the NAND output is HIGH.",
+    "D": "Any LOW input makes the AND output LOW and therefore the NAND output HIGH."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the \"half-split\" method of troubleshooting?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Replacing half of the components in the system and testing again."
+   },
+   {
+    "id": "B",
+    "text": "Splitting the electrical load equally between two generators."
+   },
+   {
+    "id": "C",
+    "text": "Testing at the midpoint of a system or circuit to determine which half contains the fault, then repeating the process on the faulty half."
+   },
+   {
+    "id": "D",
+    "text": "Measuring the voltage at the faulty component and dividing it by two."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Half-splitting is a logical isolation technique: one measurement at the midpoint eliminates half the system, and repeating it quickly narrows the search to the faulty part.",
+   "whyOthersAreWrong": {
+    "A": "Random parts replacement is not a method; half-split uses measurements, not replacements.",
+    "B": "Load sharing between generators is a power distribution function, not troubleshooting.",
+    "D": "The name refers to dividing the system under test, not to any voltage calculation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Immediately after a generator change, several electrically unrelated avionics systems fail at the same time. What should the technician suspect first?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A common point shared by the failed systems, such as bus power, a ground/bonding connection disturbed during the work, or a common circuit protection device."
+   },
+   {
+    "id": "B",
+    "text": "Simultaneous independent failures inside each of the affected LRUs."
+   },
+   {
+    "id": "C",
+    "text": "A software error in each system that happened to occur at the same time."
+   },
+   {
+    "id": "D",
+    "text": "Incorrect radio frequencies loaded into each system."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Multiple unrelated systems failing together almost always points to something they share — power supply, grounding/bonding or protection — especially right after maintenance in the same area. Replacing several LRUs would treat symptoms, not the cause.",
+   "whyOthersAreWrong": {
+    "B": "Independent simultaneous failures of several LRUs are extremely unlikely compared with a single common cause.",
+    "C": "Unrelated systems do not share software, so a common software error is implausible.",
+    "D": "Frequency loading affects radios only and cannot explain failures across unrelated systems."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-268-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.8",
+  "tcTopicTitle": "Aircraft electrical systems – Wiring diagram interpretation",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.8",
+    "title": "Aircraft electrical systems – Wiring diagram interpretation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What information does the wire identification code printed along an aircraft wire normally give?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The name of the technician who installed the wire and the installation date."
+   },
+   {
+    "id": "B",
+    "text": "The maximum voltage of the wire and its colour code only."
+   },
+   {
+    "id": "C",
+    "text": "The length of the wire in inches and its weight."
+   },
+   {
+    "id": "D",
+    "text": "The circuit function or system, the wire number, and the wire gauge (AWG size)."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.8",
+    "locator": "TP 14038E AV 26.8",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Avionics",
+    "topic": "26.8",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft wire codes are structured: they identify the circuit/system the wire belongs to, the individual wire number within it, and the conductor gauge, which is what a technician needs to trace and replace wire correctly.",
+   "whyOthersAreWrong": {
+    "A": "Wire codes do not record installer names or dates.",
+    "B": "Voltage rating is a wire specification property, not what the printed identification code states.",
+    "C": "Length and weight are not part of the identification code."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-269-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.9",
+  "tcTopicTitle": "Starter generator – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.9",
+    "title": "Starter generator – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How can one starter-generator unit perform both engine starting and electrical generation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It contains two separate machines, a starter and a generator, in one case with a selector switch."
+   },
+   {
+    "id": "B",
+    "text": "It operates as an AC motor for starting and as a DC generator for generation."
+   },
+   {
+    "id": "C",
+    "text": "During starting it operates as a DC motor powered from the aircraft DC supply; after the engine is running, the same machine is driven by the engine and operates as a generator."
+   },
+   {
+    "id": "D",
+    "text": "It generates during starting and motors only after the engine reaches idle."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.9",
+    "locator": "TP 14038E AV 26.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.9",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A starter-generator is a single DC machine whose connections are reconfigured by the control unit: motoring for the start, then generating once the engine drives it.",
+   "whyOthersAreWrong": {
+    "A": "It is one machine, not two separate machines in a case.",
+    "B": "Both functions are DC; the change is in the electrical configuration, not AC versus DC.",
+    "D": "The sequence is the opposite: motor first (starting), generator second."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-269-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.9",
+  "tcTopicTitle": "Starter generator – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.9",
+    "title": "Starter generator – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are starter-generators most commonly used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On light piston aircraft with magneto ignition."
+   },
+   {
+    "id": "B",
+    "text": "On turbine-powered aircraft, where the unit is mounted on the engine accessory gearbox."
+   },
+   {
+    "id": "C",
+    "text": "On gliders with no electrical system."
+   },
+   {
+    "id": "D",
+    "text": "Only on ground power units."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.9",
+    "locator": "TP 14038E AV 26.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.9",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Starter-generators are standard on turboprop and small turbojet aircraft: one gearbox-mounted unit saves weight and space by combining both functions.",
+   "whyOthersAreWrong": {
+    "A": "Light piston aircraft normally use a separate starter motor and an alternator or generator.",
+    "C": "A glider without an electrical system has no use for a starter-generator.",
+    "D": "Ground power units are ground equipment; starter-generators are aircraft engine accessories."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

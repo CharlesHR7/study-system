@@ -19,6 +19,10 @@ model User {
   creditLedger  CreditLedger[]
   entitlements  Entitlement[]
   licenseEntitlements LicenseEntitlement[]
+  passwordResetTokens PasswordResetToken[]
+  logbooks Logbook[]
+  feedbacks Feedback[]
+  reviewerGrants ReviewerGrant[]
 }
 
 model Session {
@@ -111,4 +115,141 @@ model LicenseEntitlement {
 
   @@unique([userId, licenseId])
   @@index([userId])
+}
+
+model PasswordResetToken {
+  id        String    @id @default(cuid())
+  userId    String
+  token     String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Logbook {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  licenceKey String?
+
+  @@unique([userId, licenceKey])
+
+  signatories           Signatory[]
+  taskSignatureRequests TaskSignatureRequest[]
+  auditEvents           AuditEvent[]
+}
+
+model Signatory {
+  id            String   @id @default(cuid())
+  logbookId     String
+  slotNumber    Int
+  name          String   @default("")
+  email         String   @default("")
+  licenceNumber String   @default("")
+  initials      String   @default("")
+  dateSigned    String   @default("")
+  status        String   @default("DRAFT")
+  signatureSvg  String   @default("")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  logbook               Logbook                      @relation(fields: [logbookId], references: [id], onDelete: Cascade)
+  verificationRequests  SignatoryVerificationRequest[]
+  taskSignatureRequests TaskSignatureRequest[]
+
+  @@unique([logbookId, slotNumber])
+  @@index([logbookId])
+}
+
+model SignatoryVerificationRequest {
+  id          String    @id @default(cuid())
+  signatoryId String
+  token       String?   @unique
+  tokenHash   String?   @unique
+  status      String    @default("SENT")
+  expiresAt   DateTime
+  usedAt      DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  signatory Signatory @relation(fields: [signatoryId], references: [id], onDelete: Cascade)
+
+  @@index([signatoryId])
+}
+
+model TaskSignatureRequest {
+  id          String    @id @default(cuid())
+  logbookId   String
+  signatoryId String
+  tokenHash   String    @unique
+  payloadJson String
+  expiresAt   DateTime
+  usedAt      DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  logbook   Logbook   @relation(fields: [logbookId], references: [id], onDelete: Cascade)
+  signatory Signatory @relation(fields: [signatoryId], references: [id], onDelete: Cascade)
+
+  @@index([logbookId])
+  @@index([signatoryId])
+}
+
+model AuditEvent {
+  id        String   @id @default(cuid())
+  logbookId String
+  actorType String?
+  actorId   String?
+  action    String?
+  type      String?
+  message   String?
+  metaJson  String?
+  ip        String?
+  userAgent String?
+  createdAt DateTime @default(now())
+
+  logbook Logbook @relation(fields: [logbookId], references: [id], onDelete: Cascade)
+
+  @@index([logbookId])
+}
+
+model Feedback {
+  id            String   @id @default(cuid())
+  createdAt     DateTime @default(now())
+  type          String
+  status        String   @default("NEW")
+  userId        String?
+  user          User?    @relation(fields: [userId], references: [id])
+  questionId    String?
+  licence       String?
+  examDate      String?
+  passed        Boolean?
+  score         String?
+  topicsSeen    String?
+  missingTopics String?
+  message       String
+}
+
+// Acesso temporário de validador: colegas de confiança do dono recebem
+// acesso premium a tudo por um prazo (validar o banco de questões).
+// Concedido por um admin, expira sozinho, pode ser revogado.
+model ReviewerGrant {
+  id        String    @id @default(cuid())
+  email     String
+  userId    String?
+  note      String?
+  grantedBy String
+  expiresAt DateTime
+  revokedAt DateTime?
+  createdAt DateTime  @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([email])
 }

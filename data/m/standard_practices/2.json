@@ -1,1 +1,917 @@
- [] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Electrical safety procedures",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.1",
+    "title": "Electrical safety procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Chapter 11, battery installation/removal procedures",
+    "note": "Remove the grounding (negative) lead first and connect it last to minimize the risk of shorting the hot terminal."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-020-001",
+  "stem": "When removing an aircraft battery, which lead should be disconnected first to reduce the risk of a short circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The positive (hot) lead"
+   },
+   {
+    "id": "B",
+    "text": "The grounding (negative) lead"
+   },
+   {
+    "id": "C",
+    "text": "Either lead, the order does not matter"
+   },
+   {
+    "id": "D",
+    "text": "The vent tube connection"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The grounding lead is removed first and connected last. If a tool touches the airframe while working on the hot terminal after the ground is off, no complete circuit exists, so no short occurs.",
+   "whyOthersAreWrong": {
+    "A": "Removing the positive first leaves the ground connected, so a tool touching structure can complete a short circuit.",
+    "C": "Order matters: the procedure specifically requires ground first off, last on.",
+    "D": "The vent tube is not an electrical lead and removing it does not protect against shorting."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Sources of electrical energy",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.2",
+    "title": "Sources of electrical energy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "Generators/alternators convert mechanical energy into electrical energy; batteries store chemical energy."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-020-002",
+  "stem": "An aircraft alternator produces electrical energy by converting which form of energy?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chemical energy"
+   },
+   {
+    "id": "B",
+    "text": "Thermal energy"
+   },
+   {
+    "id": "C",
+    "text": "Mechanical energy"
+   },
+   {
+    "id": "D",
+    "text": "Light energy"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The engine drives the alternator mechanically, and the alternator converts that mechanical rotation into electrical energy.",
+   "whyOthersAreWrong": {
+    "A": "Chemical energy is the stored form in a battery, not the input to an alternator.",
+    "B": "Thermal energy conversion describes a thermocouple, not an alternator.",
+    "D": "Light energy conversion describes a solar cell, not an engine-driven alternator."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Batteries",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.3",
+    "title": "Batteries"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "A lead-acid cell produces approximately 2 volts; cells in series add. Verified: 6 x 2 V = 12 V."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-020-003",
+  "stem": "A lead-acid battery has six cells connected in series. If each cell produces approximately 2 volts, what is the battery voltage?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 volts"
+   },
+   {
+    "id": "B",
+    "text": "6 volts"
+   },
+   {
+    "id": "C",
+    "text": "24 volts"
+   },
+   {
+    "id": "D",
+    "text": "12 volts"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Cells in series add their voltages: 6 cells x 2 V = 12 V.",
+   "whyOthersAreWrong": {
+    "A": "2 V is the voltage of only one cell.",
+    "B": "6 is the number of cells, not the total voltage.",
+    "C": "24 V would require twelve 2-volt cells in series."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "Batteries",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.3",
+    "title": "Batteries"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "Nickel-cadmium cells produce approximately 1.2 volts each and use potassium hydroxide electrolyte, unlike the sulfuric acid of lead-acid batteries."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-020-004",
+  "stem": "A technician must service a nickel-cadmium (NiCd) battery. Which statement about this battery is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each cell produces about 1.2 volts and the electrolyte is potassium hydroxide"
+   },
+   {
+    "id": "B",
+    "text": "Each cell produces about 2 volts and the electrolyte is sulfuric acid"
+   },
+   {
+    "id": "C",
+    "text": "Its electrolyte level rises greatly during discharge and falls during charge"
+   },
+   {
+    "id": "D",
+    "text": "It must be serviced in the same area and with the same tools as lead-acid batteries"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A NiCd cell produces about 1.2 V and uses potassium hydroxide as its electrolyte.",
+   "whyOthersAreWrong": {
+    "B": "2 V per cell and sulfuric acid describe a lead-acid battery, not a NiCd.",
+    "C": "That electrolyte behaviour is not the identifying NiCd characteristic, and cross-applying lead-acid behaviour leads to servicing errors.",
+    "D": "NiCd and lead-acid batteries must be serviced separately; mixing tools or areas risks cross-contamination of electrolytes."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Magnetism",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.4",
+    "title": "Magnetism"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "Unlike magnetic poles attract and like poles repel; magnetic lines of force leave the north pole and enter the south pole outside the magnet."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-020-005",
+  "stem": "Two bar magnets are brought near each other with their north poles facing. What happens, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They attract, because unlike poles attract"
+   },
+   {
+    "id": "B",
+    "text": "They repel, because like poles repel"
+   },
+   {
+    "id": "C",
+    "text": "Nothing, because magnetism only acts on iron parts"
+   },
+   {
+    "id": "D",
+    "text": "They attract, because all magnetic poles attract"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Like poles repel each other. Two north poles are like poles, so they push apart.",
+   "whyOthersAreWrong": {
+    "A": "Unlike poles (north-south) do attract, but here both poles are north.",
+    "C": "Magnets act on each other directly; the effect is not limited to iron parts.",
+    "D": "Only unlike poles attract; like poles repel."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Direct current",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.5",
+    "title": "Direct current"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "Ohm's law: I = E / R. Verified with python3: 24 / 6 = 4 A."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-020-006",
+  "stem": "A 24-volt DC circuit has a resistance of 6 ohms. Using Ohm's law, how much current flows?",
+  "options": [
+   {
+    "id": "A",
+    "text": "4 amperes"
+   },
+   {
+    "id": "B",
+    "text": "0.25 ampere"
+   },
+   {
+    "id": "C",
+    "text": "144 amperes"
+   },
+   {
+    "id": "D",
+    "text": "30 amperes"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "I = E / R = 24 V / 6 ohms = 4 A.",
+   "whyOthersAreWrong": {
+    "B": "0.25 A is R / E (6 / 24), the formula inverted.",
+    "C": "144 A is E x R (24 x 6), which is not Ohm's law for current.",
+    "D": "30 A is E + R (24 + 6); values are never added in Ohm's law."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Direct current",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.5",
+    "title": "Direct current"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "Parallel resistance: 1/Rt = 1/R1 + 1/R2. Verified with python3: two 12-ohm resistors in parallel = 6 ohms."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-020-007",
+  "stem": "Two resistors of 12 ohms each are connected in parallel across a DC bus. What is the total resistance of the combination?",
+  "options": [
+   {
+    "id": "A",
+    "text": "24 ohms"
+   },
+   {
+    "id": "B",
+    "text": "12 ohms"
+   },
+   {
+    "id": "C",
+    "text": "6 ohms"
+   },
+   {
+    "id": "D",
+    "text": "144 ohms"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "1/Rt = 1/12 + 1/12 = 2/12, so Rt = 6 ohms. Equal resistors in parallel always give half of one resistor's value.",
+   "whyOthersAreWrong": {
+    "A": "24 ohms is the series total (12 + 12); these resistors are in parallel.",
+    "B": "12 ohms would be the value if only one resistor were in the circuit.",
+    "D": "144 ohms is 12 x 12, which is not a resistance combination rule."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Direct current",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.5",
+    "title": "Direct current"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "Series circuit: Rt = R1 + R2, I = E / Rt, voltage divides in proportion to resistance. Verified with python3: 24 / (4 + 8) = 2 A; drop across 8 ohms = 2 x 8 = 16 V."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-020-008",
+  "stem": "A 4-ohm resistor and an 8-ohm resistor are connected in series across a 24-volt DC source. What are the circuit current and the voltage drop across the 8-ohm resistor?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 amperes and 8 volts"
+   },
+   {
+    "id": "B",
+    "text": "3 amperes and 24 volts"
+   },
+   {
+    "id": "C",
+    "text": "2 amperes and 16 volts"
+   },
+   {
+    "id": "D",
+    "text": "6 amperes and 16 volts"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Total resistance = 4 + 8 = 12 ohms. Current I = 24 / 12 = 2 A (the same everywhere in series). Drop across the 8-ohm resistor = I x R = 2 x 8 = 16 V. Check: 16 V + (2 x 4 = 8 V) = 24 V.",
+   "whyOthersAreWrong": {
+    "A": "Current is right, but 8 V is the drop across the 4-ohm resistor, not the 8-ohm one.",
+    "B": "3 A would need a total of 8 ohms, and 24 V across one resistor would leave nothing for the other resistor.",
+    "D": "6 A uses only the 4-ohm resistor (24 / 4) and ignores that both resistors limit the current."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.6",
+  "tcTopicTitle": "Alternating current",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.6",
+    "title": "Alternating current"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "Period T = 1 / f. Verified with python3: 1 / 400 = 0.0025 s = 2.5 ms. Aircraft AC power is commonly 400 Hz."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-020-009",
+  "stem": "Aircraft AC power is commonly supplied at 400 hertz. What is the period of one complete cycle of this AC?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.025 second"
+   },
+   {
+    "id": "B",
+    "text": "0.0025 second"
+   },
+   {
+    "id": "C",
+    "text": "400 seconds"
+   },
+   {
+    "id": "D",
+    "text": "0.4 second"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Period T = 1 / f = 1 / 400 = 0.0025 second (2.5 milliseconds) per cycle.",
+   "whyOthersAreWrong": {
+    "A": "0.025 s is the period of 40 Hz, a factor-of-ten error.",
+    "C": "400 is the frequency value itself, not a time period.",
+    "D": "0.4 s would correspond to a frequency of 2.5 Hz, not 400 Hz."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.6",
+  "tcTopicTitle": "Alternating current",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.6",
+    "title": "Alternating current"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "Transformer voltage ratio equals turns ratio: Vs/Vp = Ns/Np. Verified: 115 x (100/1000) = 11.5 V."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-020-010",
+  "stem": "A transformer has 1,000 turns on its primary coil and 100 turns on its secondary coil. If 115 volts AC is applied to the primary, what voltage appears at the secondary (ignoring losses)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "115 volts"
+   },
+   {
+    "id": "B",
+    "text": "1,150 volts"
+   },
+   {
+    "id": "C",
+    "text": "11.5 volts"
+   },
+   {
+    "id": "D",
+    "text": "57.5 volts"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Vs = Vp x (Ns / Np) = 115 x (100 / 1,000) = 115 x 0.1 = 11.5 V. Fewer secondary turns means a step-down transformer.",
+   "whyOthersAreWrong": {
+    "A": "115 V would require equal turns on both coils (1:1 ratio).",
+    "B": "1,150 V is the result of inverting the ratio; that would be a step-up with more secondary turns.",
+    "D": "57.5 V is half of 115 V, which does not match the 10:1 turns ratio."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.7",
+  "tcTopicTitle": "Power distribution",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.7",
+    "title": "Power distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Chapter 11, Table 11-6 (allowable voltage drop between bus and utilization equipment ground)",
+    "note": "For a 28-volt nominal system, allowable voltage drop is 1 volt for continuous operation and 2 volts for intermittent operation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-020-011",
+  "stem": "On a 28-volt aircraft electrical system, a load operates continuously. According to AC 43.13-1B Table 11-6, what is the maximum allowable voltage drop between the bus and the utilization equipment ground?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.5 volt"
+   },
+   {
+    "id": "B",
+    "text": "2 volts"
+   },
+   {
+    "id": "C",
+    "text": "4 volts"
+   },
+   {
+    "id": "D",
+    "text": "1 volt"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Table 11-6 gives 1 volt allowable drop for a 28-volt system in continuous operation.",
+   "whyOthersAreWrong": {
+    "A": "0.5 volt is the continuous limit for a 14-volt system, not 28 volts.",
+    "B": "2 volts is the intermittent-operation limit for a 28-volt system; this load is continuous.",
+    "C": "4 volts is the continuous limit for a 115-volt system."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.8",
+  "tcTopicTitle": "Wiring practices",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.8",
+    "title": "Wiring practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Chapter 11, paragraph 11-189, Bonding Jumper Installations",
+    "note": "Bonding jumpers should be as short as practicable and installed so the resistance of each connection does not exceed .003 ohm; nonconducting finishes such as paint and anodizing must be removed for a low-resistance connection."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-020-012",
+  "stem": "A bonding jumper is being installed between equipment and the aircraft structure. Which installation meets AC 43.13-1B practice?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The jumper is as short as practicable, the paint under the terminal is removed, and each connection measures no more than 0.003 ohm"
+   },
+   {
+    "id": "B",
+    "text": "The jumper is made extra long so it can flex, and it is attached over the painted surface"
+   },
+   {
+    "id": "C",
+    "text": "The jumper is attached with solder only, with no mechanical fastener"
+   },
+   {
+    "id": "D",
+    "text": "Each connection may measure up to 0.3 ohm, because bonding carries no load current"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Paragraph 11-189 requires jumpers as short as practicable, each connection not exceeding 0.003 ohm, and nonconducting finishes such as paint removed so the connection is low-resistance.",
+   "whyOthersAreWrong": {
+    "B": "Extra length adds resistance and painting under the terminal insulates the connection; both are wrong.",
+    "C": "AC 43.13-1B states the use of solder to attach bonding jumpers should be avoided.",
+    "D": "0.3 ohm is one hundred times the 0.003 ohm limit."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.9",
+  "tcTopicTitle": "Semiconductors",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.9",
+    "title": "Semiconductors"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "A diode allows current to flow in one direction only (forward bias) and blocks it in the reverse direction, which is why diodes are used as rectifiers."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-020-013",
+  "stem": "What is the basic function of a diode in an aircraft electrical circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To store electrical energy for later use"
+   },
+   {
+    "id": "B",
+    "text": "To allow current to flow in one direction only"
+   },
+   {
+    "id": "C",
+    "text": "To increase the circuit voltage"
+   },
+   {
+    "id": "D",
+    "text": "To amplify a weak signal"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A diode conducts when forward-biased and blocks when reverse-biased, so current flows in one direction only. This is how rectifiers change AC into DC.",
+   "whyOthersAreWrong": {
+    "A": "Storing energy is the function of a capacitor or a battery, not a diode.",
+    "C": "A diode does not raise voltage; a small forward voltage drop occurs across it.",
+    "D": "Amplification is the function of a transistor, not a simple diode."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.11",
+  "tcTopicTitle": "Motors",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.11",
+    "title": "Motors"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Fundamentals of Electricity and Electronics chapter",
+    "note": "The direction of a DC series/permanent-magnet motor is reversed by reversing the current through the armature relative to the field (or vice versa)."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-020-014",
+  "stem": "How is the direction of rotation of a typical aircraft DC motor reversed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By reversing the current through the armature relative to the field"
+   },
+   {
+    "id": "B",
+    "text": "By increasing the supply voltage above its rated value"
+   },
+   {
+    "id": "C",
+    "text": "By removing the brushes from the commutator"
+   },
+   {
+    "id": "D",
+    "text": "By connecting a resistor in series with the motor"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Motor direction depends on the relationship between armature current and field polarity. Reversing the current through the armature relative to the field reverses the torque and the rotation.",
+   "whyOthersAreWrong": {
+    "B": "Raising voltage changes speed and can damage the motor; it does not reverse direction.",
+    "C": "Removing the brushes stops the motor; it cannot run without brush contact.",
+    "D": "A series resistor reduces voltage and speed; it does not change direction."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "2.13",
+  "tcTopicTitle": "Circuit protection",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "2.13",
+    "title": "Circuit protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "2.0",
+    "locator": "Chapter 11, paragraphs 11-47, 11-48, 11-50 and 11-51",
+    "note": "Wire is protected by circuit breakers or fuses located as close as possible to the power source bus; a breaker must open before the wire rating is exceeded; breakers protect the wire, not components; resettable breakers must be trip-free."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-020-015",
+  "stem": "A circuit breaker keeps tripping on a newly installed circuit, and the load is within its limits. Analysis shows the breaker rating is higher than the current rating of the wire it feeds. What is the correct conclusion and action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "This is acceptable, because circuit breakers are installed to protect the equipment, not the wire"
+   },
+   {
+    "id": "B",
+    "text": "Hold the breaker closed during operation, because aircraft breakers are designed to be used as switches"
+   },
+   {
+    "id": "C",
+    "text": "Replace the breaker with an automatic-reset type, which AC 43.13-1B recommends for aircraft"
+   },
+   {
+    "id": "D",
+    "text": "This is unsafe: the breaker must open before the wire rating is exceeded, so install protection rated for the wire, located close to the power source bus"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Paragraphs 11-48 and 11-51: circuit breakers protect the wire, not the components. The breaker must open before the current rating of the wire is exceeded, and protection is placed as close as possible to the power source bus (para 11-47).",
+   "whyOthersAreWrong": {
+    "A": "The purpose is reversed: breakers protect the wiring; equipment protection is secondary.",
+    "B": "Using a breaker as a switch is not recommended and holding a trip-free breaker closed defeats its protection; trip-free breakers open regardless of control position (para 11-50).",
+    "C": "Automatic-reset circuit breakers are specifically not recommended as aircraft circuit protection devices (para 11-50)."
+   }
+  }
+ }
+]

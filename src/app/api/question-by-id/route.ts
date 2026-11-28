@@ -38,7 +38,30 @@ async function listJsonFilesRecursive(dir: string): Promise<string[]> {
 // - options como {A,B,C,D} + correctAnswer 'A'/'B'...
 function normalizeQuestion(raw: any): Normalized | null {
   const qidRaw = raw.qid ?? raw.id;
-  if (!qidRaw || !raw.question) return null;
+  if (!qidRaw || (!raw.question && !raw.stem)) return null;
+
+  // Formato atual do banco: stem + options [{id, text}] + correctOptionId
+  if (raw.stem && Array.isArray(raw.options) && raw.options.length && typeof raw.options[0] === 'object') {
+    const byId: Record<string, string> = {};
+    for (const o of raw.options) {
+      if (o && o.id && o.text) byId[String(o.id).toUpperCase()] = String(o.text);
+    }
+    if (!byId.A || !byId.B || !byId.C || !byId.D) return null;
+    const ca = String(raw.correctOptionId ?? 'A').toUpperCase() as 'A' | 'B' | 'C' | 'D';
+    return {
+      qid: String(qidRaw),
+      examCode: raw.examCode,
+      topicCode: raw.tcTopicCode,
+      topicTitle: raw.tcTopicTitle,
+      question: raw.stem,
+      options: { A: byId.A, B: byId.B, C: byId.C, D: byId.D },
+      correctAnswer: ca,
+      reference: Array.isArray(raw.references) ? raw.references.join('; ') : raw.reference,
+      explanation: raw.explanation,
+      source: raw.source,
+      category: raw.category,
+    };
+  }
 
   // options as object
   if (raw.options && typeof raw.options === 'object' && !Array.isArray(raw.options)) {

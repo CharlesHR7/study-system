@@ -1,1 +1,917 @@
-[]
+[
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 2, Par. 5-15 (Visual Inspection — General)",
+    "note": "Verified in AC 43.13-1B Ch. 5: 'Approximately 80 percent of all NDI procedures are accomplished by the direct visual methods.'"
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-001",
+  "stem": "According to AC 43.13-1B, approximately what percentage of all nondestructive inspection procedures are accomplished by direct visual methods?",
+  "options": [
+   {
+    "id": "A",
+    "text": "About 20 percent"
+   },
+   {
+    "id": "B",
+    "text": "About 50 percent"
+   },
+   {
+    "id": "C",
+    "text": "About 80 percent"
+   },
+   {
+    "id": "D",
+    "text": "About 95 percent"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Visual inspection is the oldest and most common form of NDI, and about 80 percent of all NDI procedures are accomplished by direct visual methods.",
+   "whyOthersAreWrong": {
+    "A": "20 percent is far too low; visual methods account for the large majority of NDI.",
+    "B": "50 percent understates it; the AC gives about 80 percent.",
+    "D": "95 percent overstates it; the AC gives approximately 80 percent."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 5, Par. 5-60 (Penetrant Inspection — General)",
+    "note": "Verified: 'The major limitations of the penetrant inspection is that it can detect only those discontinuities that are open to the surface.'"
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-002",
+  "stem": "What is the major limitation of liquid penetrant inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It works only on ferromagnetic materials."
+   },
+   {
+    "id": "B",
+    "text": "It can detect only discontinuities that are open to the surface."
+   },
+   {
+    "id": "C",
+    "text": "It requires the part to be electrically conductive."
+   },
+   {
+    "id": "D",
+    "text": "It leaves a permanent radiation record that must be stored."
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Penetrant can only enter a defect that breaks the surface. Subsurface defects that do not open to the surface cannot be detected by this method.",
+   "whyOthersAreWrong": {
+    "A": "That is the limitation of magnetic particle inspection. Penetrant does not depend on ferromagnetism and works on nonmagnetic metals and many nonmetals.",
+    "C": "Electrical conductivity is required for eddy current inspection, not for penetrant inspection.",
+    "D": "A permanent film record is a feature of radiography, not of penetrant inspection."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 4, Par. 5-40 (Magnetic Particle Inspection — General)",
+    "note": "Verified: magnetic particle inspection 'can be used only on ferro-magnetic materials (iron and steel).'"
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-003",
+  "stem": "Magnetic particle inspection can be used only on which type of material?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aluminum and magnesium alloys"
+   },
+   {
+    "id": "B",
+    "text": "Ferromagnetic materials such as iron and steel"
+   },
+   {
+    "id": "C",
+    "text": "Nonporous plastics and composites"
+   },
+   {
+    "id": "D",
+    "text": "Any electrically conductive material"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Magnetic particle inspection works by magnetizing the part, so the part must be ferromagnetic — iron and steel. It cannot be used on non-ferromagnetic materials.",
+   "whyOthersAreWrong": {
+    "A": "Aluminum and magnesium are not ferromagnetic, so magnetic particle inspection cannot be used on them.",
+    "C": "Plastics and composites cannot be magnetized, so this method cannot be used on them.",
+    "D": "Conductivity alone is not enough. Eddy current needs conductivity; magnetic particle needs ferromagnetism."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 3, Par. 5-25 (Eddy Current Inspection)",
+    "note": "Verified: 'Eddy currents are induced in a test article when an alternating current is applied to a test coil (probe).'"
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-004",
+  "stem": "How are eddy currents produced in a part during eddy current inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By applying a liquid penetrant and a developer to the surface"
+   },
+   {
+    "id": "B",
+    "text": "By passing high-energy radiation through the part onto film"
+   },
+   {
+    "id": "C",
+    "text": "By applying an alternating current to a test coil held near the part"
+   },
+   {
+    "id": "D",
+    "text": "By striking the surface lightly and listening to the sound"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "An alternating current in the test coil produces an alternating magnetic field, which induces eddy currents in the conductive test article. A flaw changes the flow of those currents and changes the coil impedance.",
+   "whyOthersAreWrong": {
+    "A": "That describes liquid penetrant inspection, which uses no coil or current.",
+    "B": "That describes radiography, not eddy current inspection.",
+    "D": "That describes tap testing, a listening test, not eddy current inspection."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 7, Par. 5-93 (Ultrasonic Inspection — Basic Equipment, Couplants)",
+    "note": "Verified: 'A layer of couplant is required to couple the transducer to the test piece because ultrasonic energy will not travel through air.'"
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-005",
+  "stem": "Why is a couplant required during ultrasonic inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ultrasonic energy will not travel through air, so the couplant couples the transducer to the test piece."
+   },
+   {
+    "id": "B",
+    "text": "The couplant magnetizes the part so flaws attract particles."
+   },
+   {
+    "id": "C",
+    "text": "The couplant draws penetrant out of surface cracks."
+   },
+   {
+    "id": "D",
+    "text": "The couplant protects the inspector from radiation."
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Sound from the transducer cannot cross an air gap into the part. A layer of couplant, such as water, glycerin, oil or grease, carries the ultrasonic energy from the transducer into the test piece.",
+   "whyOthersAreWrong": {
+    "B": "Magnetizing a part and attracting particles is magnetic particle inspection.",
+    "C": "Drawing penetrant out of a crack is the job of the developer in penetrant inspection.",
+    "D": "Radiation protection belongs to radiography; couplant has no shielding function."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 8, Par. 5-105 (Tap Testing — General)",
+    "note": "Verified: 'A flat or dead response is considered unacceptable.' Tap testing detects delamination or debonding; limited to shallow defects in skins less than .080 inch thick."
+   }
+  ],
+  "difficulty": 1,
+  "id": "SP-070-006",
+  "stem": "During tap testing of a bonded panel, what does a flat or dead sound indicate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The area is acceptable and well bonded."
+   },
+   {
+    "id": "B",
+    "text": "The area is unacceptable, indicating a possible delamination or debond."
+   },
+   {
+    "id": "C",
+    "text": "The panel is too thick for any inspection method."
+   },
+   {
+    "id": "D",
+    "text": "The surface is contaminated with oil and must be repainted."
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "In tap testing the sound over the test area is compared with a known good area. A flat or dead response is considered unacceptable and points to delamination or debonding below the surface.",
+   "whyOthersAreWrong": {
+    "A": "A clear, ringing response like the known good area is the acceptable result; flat or dead is not.",
+    "C": "Tap testing is limited to relatively shallow defects in thin skins, but a dead sound is a defect indication, not a thickness statement.",
+    "D": "The surface must be clean and dry before testing, but a dead response indicates a bond defect, not simply contamination."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 5, Par. 5-60 (Penetrant Inspection — General)",
+    "note": "Verified: penetrant 'is effective for detecting surface defects in nonmagnetic metals' and does not depend on ferromagnetism."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-007",
+  "stem": "A technician must check a nonmagnetic aluminum alloy fitting for a very small surface crack that is suspected but hard to see. The crack, if present, is open to the surface. Which method is appropriate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Magnetic particle inspection"
+   },
+   {
+    "id": "B",
+    "text": "Liquid penetrant inspection"
+   },
+   {
+    "id": "C",
+    "text": "Tap testing"
+   },
+   {
+    "id": "D",
+    "text": "Radiography"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Penetrant inspection works on nonmagnetic metals and is sensitive to small surface discontinuities that are open to the surface. It does not depend on ferromagnetism.",
+   "whyOthersAreWrong": {
+    "A": "The fitting is aluminum and nonmagnetic, so it cannot be magnetized; magnetic particle inspection cannot be used.",
+    "C": "Tap testing checks bonded structure for delamination or debonding by sound; it is not a method for finding a small surface crack in a solid fitting.",
+    "D": "Radiography is costly and is used mainly for internal features; a small tight surface crack can be missed unless it is aligned with the beam. Penetrant is the direct method for this defect."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 4, Par. 5-40 and Par. 5-42 (Magnetic Particle Inspection — General and Applications)",
+    "note": "Verified: MPI detects 'surface, or slightly subsurface, discontinuities in ferro-magnetic materials'; typical parts include landing gear components."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-008",
+  "stem": "A steel landing gear component must be checked for cracks and other discontinuities at and slightly below the surface during overhaul. Which method should be selected?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Liquid penetrant inspection only"
+   },
+   {
+    "id": "B",
+    "text": "Eddy current inspection of the paint thickness"
+   },
+   {
+    "id": "C",
+    "text": "Magnetic particle inspection"
+   },
+   {
+    "id": "D",
+    "text": "Tap testing"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The part is steel, a ferromagnetic material, and magnetic particle inspection detects surface and slightly subsurface discontinuities in ferromagnetic parts. Landing gear components are a typical application listed in the AC.",
+   "whyOthersAreWrong": {
+    "A": "Penetrant finds only defects open to the surface; it cannot find the slightly subsurface discontinuities required here.",
+    "B": "Eddy current can find surface cracks in conductive parts, but paint-thickness measurement does not address cracks at and below the surface of a steel gear part, and magnetic particle is the standard method specified for this case.",
+    "D": "Tap testing is for delamination or debonding in thin bonded skins, not for cracks in a solid steel gear component."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 2, Par. 5-17 (Borescopes)",
+    "note": "Verified: borescopes inspect turbojet turbine blades and combustion cans through engine access ports and reduce/eliminate costly teardowns."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-009",
+  "stem": "Turbine blades inside an installed engine must be examined for damage without removing or tearing down the engine. Engine access ports are provided for this purpose. Which inspection should be used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Borescope inspection"
+   },
+   {
+    "id": "B",
+    "text": "Magnetic particle inspection"
+   },
+   {
+    "id": "C",
+    "text": "Liquid penetrant inspection"
+   },
+   {
+    "id": "D",
+    "text": "Ultrasonic thickness measurement"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A borescope is a long optical instrument with built-in illumination for remote visual inspection of internal or inaccessible areas. Turbine engines have access ports designed for borescopes, which reduces or eliminates costly teardowns.",
+   "whyOthersAreWrong": {
+    "B": "Magnetic particle inspection requires magnetizing the part and applying particles to an accessible, cleaned surface; it cannot inspect blades inside an assembled engine.",
+    "C": "Penetrant also requires direct access to clean, apply and develop the surface, which is not possible inside the installed engine.",
+    "D": "Ultrasonic thickness measurement needs a transducer coupled to an accessible surface and measures thickness; it does not give a visual examination of the blades."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 6, Par. 5-79 and Par. 5-80 (Radiography — Uses and Comparison With Other NDI Methods)",
+    "note": "Verified: radiography advantages include inspecting internal and external flaws, covered or hidden parts, and providing a permanent recording."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-010",
+  "stem": "A casting must be checked for a completely internal void in a hidden area that cannot be reached by a probe or opened up. A permanent record of the inspection is also desired. Which method best meets all of these needs?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Visual inspection with a mirror"
+   },
+   {
+    "id": "B",
+    "text": "Liquid penetrant inspection"
+   },
+   {
+    "id": "C",
+    "text": "Tap testing"
+   },
+   {
+    "id": "D",
+    "text": "Radiography"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Radiography passes penetrating radiation through the part and records the unabsorbed radiation on film. It detects internal and external flaws, can inspect hidden areas, and produces a permanent test record.",
+   "whyOthersAreWrong": {
+    "A": "A mirror only extends the eye to surfaces that can be seen; it cannot reveal a completely internal void.",
+    "B": "Penetrant detects only discontinuities open to the surface, so an internal void with no surface opening will be missed.",
+    "C": "Tap testing only finds shallow delamination or debonding in thin skins and produces no record."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 7, Par. 5-92 and Par. 5-94/5-96 (Ultrasonic Inspection — Flaw Detection, Bonded Structures, Thickness Measurements)",
+    "note": "Verified: ultrasonic detects delaminations and bonding voids and 'is also used to measure material thickness.'"
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-011",
+  "stem": "A bonded aircraft structure must be checked for bonding voids and delaminations, and the remaining thickness of a corroded area must also be measured. Which method can perform both tasks?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Liquid penetrant inspection"
+   },
+   {
+    "id": "B",
+    "text": "Magnetic particle inspection"
+   },
+   {
+    "id": "C",
+    "text": "Visual inspection alone"
+   },
+   {
+    "id": "D",
+    "text": "Ultrasonic inspection"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Ultrasonic inspection detects delaminations and bonding voids in bonded structure and is also used to measure material thickness. It works on a wide range of materials.",
+   "whyOthersAreWrong": {
+    "B": "Magnetic particle works only on ferromagnetic materials and finds surface or near-surface discontinuities; it cannot evaluate bonds or measure remaining thickness in this structure.",
+    "C": "Visual inspection sees only the surface; internal unbonds and remaining thickness below the surface cannot be determined by looking alone.",
+    "A": "Penetrant finds only surface-open defects; it cannot find internal unbonds or measure thickness."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 3, Par. 5-27 and Par. 5-29 (Eddy Current — Field Application and Subsurface Inspection)",
+    "note": "Verified: low-frequency eddy current for subsurface layers; eddy current can usually be done without removing primer, paint or anodic films."
+   }
+  ],
+  "difficulty": 2,
+  "id": "SP-070-012",
+  "stem": "Fatigue cracks are suspected in a subsurface layer of aluminum structure, under an intact outer layer, around fastener holes. The surface coating should stay in place if possible. Which method is best suited to this inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low-frequency eddy current inspection"
+   },
+   {
+    "id": "B",
+    "text": "Magnetic particle inspection"
+   },
+   {
+    "id": "C",
+    "text": "Liquid penetrant inspection"
+   },
+   {
+    "id": "D",
+    "text": "Tap testing"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Eddy current works on conductive materials such as aluminum, detects surface and subsurface discontinuities, and can usually be performed without removing coatings such as primer and paint. Low-frequency eddy current is used when the layer to be inspected is less accessible, below the surface.",
+   "whyOthersAreWrong": {
+    "B": "Aluminum is not ferromagnetic, so magnetic particle inspection cannot be used.",
+    "C": "Penetrant requires a clean, bare surface with finishes removed and finds only defects open to that surface; it cannot find cracks in a layer below an intact outer layer.",
+    "D": "Tap testing finds shallow debonding in thin skins by sound; it cannot detect fatigue cracks around fastener holes in a subsurface metal layer."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 4, Par. 5-41 (Magnetic Particle Inspection — Principles of Operation)",
+    "note": "Verified: 'flux lines must be perpendicular to the longitudinal axes of expected defects'; circular and longitudinal magnetization are used to obtain perpendicular flux paths."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-070-013",
+  "stem": "During magnetic particle inspection of a steel shaft, the first magnetization produces no indications, but cracks running along the length (longitudinal axis) of the shaft are suspected. What should the inspector do, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Accept the part, because one magnetization checks all crack directions"
+   },
+   {
+    "id": "B",
+    "text": "Magnetize the part in the second direction, so the flux lines are perpendicular to the suspected cracks, and inspect again"
+   },
+   {
+    "id": "C",
+    "text": "Switch to penetrant inspection, because crack direction does not matter in any method"
+   },
+   {
+    "id": "D",
+    "text": "Increase the penetrant dwell time and re-inspect visually"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "For a defect to be found, the magnetic flux lines must be perpendicular to the long axis of the defect. Cracks in different directions need different magnetization directions — circular and longitudinal — so a second magnetization at right angles to the first is required.",
+   "whyOthersAreWrong": {
+    "A": "One magnetization only reveals defects that cross its flux lines. Cracks parallel to the flux can be missed, so one direction does not check all directions.",
+    "C": "Penetrant is a valid surface method, but the issue here is completing the magnetic particle inspection correctly; the AC requires controlling magnetization direction, and penetrant would not find slightly subsurface cracks.",
+    "D": "Dwell time belongs to penetrant inspection and does not correct a wrong magnetization direction in magnetic particle inspection."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 6, Par. 5-80 and Par. 5-81 (Radiography — Comparison With Other NDI Methods; Flaws)",
+    "note": "Verified: 'radiography is more effective when the flaws are not planar, while ultrasonic is more effective when flaws are planar'; cracks need alignment with the beam; depth is not indicated."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-070-014",
+  "stem": "A tight, flat (planar) crack is suspected deep inside a thick part. One inspector proposes radiography and another proposes ultrasonic inspection. Based on AC 43.13-1B, which proposal is stronger for this type of flaw, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Radiography, because it detects planar flaws in any orientation"
+   },
+   {
+    "id": "B",
+    "text": "Radiography, because it shows the exact depth of every crack in a single exposure"
+   },
+   {
+    "id": "C",
+    "text": "Ultrasonic, because radiography is more effective on non-planar flaws while ultrasonic is more effective on planar flaws, and cracks are hard to detect by radiography unless aligned with the beam"
+   },
+   {
+    "id": "D",
+    "text": "Neither, because internal flaws cannot be detected by any NDI method"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The AC states that radiography is more effective when flaws are not planar, while ultrasonic is more effective when flaws are planar. Cracks cannot be detected by radiography unless they are essentially along the axis of the radiation beam, and tight cracks in thick sections may not be detected at all.",
+   "whyOthersAreWrong": {
+    "A": "Radiography is highly directional and sensitive to flaw orientation; a planar crack not aligned with the beam can be missed.",
+    "B": "Film radiography does not indicate the depth of a discontinuity, and a single exposure cannot give exact flaw position in the volume of the part.",
+    "D": "Both radiography and ultrasonic can detect completely internal flaws; the question is which is more effective for a planar crack."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "SP",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Inspection techniques",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "7.1",
+    "title": "Inspection techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "7.0",
+    "locator": "Chapter 5, Section 1, Par. 5-1, Par. 5-4 and Par. 5-6 (General; Training, Qualification and Certification; Selecting the NDI Method)",
+    "note": "Verified: method specified by manufacturer/FAA (manuals, ADs, SSIDs, SBs); interpreters of eddy current, X-ray or ultrasonic indications must be qualified/certified (e.g., ATA Spec 105, MIL-STD-410)."
+   }
+  ],
+  "difficulty": 3,
+  "id": "SP-070-015",
+  "stem": "A technician wants to substitute a different NDI method for the one called out for a critical part, and to have an untrained helper interpret the indications. What does AC 43.13-1B require in this situation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Any method may be substituted freely, because all NDI methods find the same defects"
+   },
+   {
+    "id": "B",
+    "text": "The method and procedure are generally specified by the manufacturer or the FAA in manuals, service bulletins or Airworthiness Directives, and personnel who detect and interpret indications must be qualified and certified to an acceptable standard"
+   },
+   {
+    "id": "C",
+    "text": "Only the cost of the method matters when selecting an NDI method"
+   },
+   {
+    "id": "D",
+    "text": "Certification is required only for radiography, not for methods such as eddy current or ultrasonic"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The manufacturer or the FAA generally specifies the NDI method and procedure in the maintenance or overhaul manual, a service bulletin or an Airworthiness Directive. The effectiveness of any method also depends on the skill, experience and training of the person performing it, and persons interpreting indications such as eddy current, X-ray or ultrasonic must be qualified and certified.",
+   "whyOthersAreWrong": {
+    "A": "Methods are not interchangeable: each has different materials, defect types and limitations, so free substitution can miss the defect.",
+    "C": "Cost is only one factor. Selection must also consider the critical nature of the component, the material, the type and location of the defect, accessibility and required sensitivity.",
+    "D": "The AC names eddy current, X-ray and ultrasonic together as methods whose interpreters must be qualified and certified; certification is not limited to radiography."
+   }
+  }
+ }
+]

@@ -1,1 +1,917 @@
-[]
+[
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.1",
+  "tcTopicTitle": "Autopilot systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.1",
+    "title": "Autopilot systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-18, autopilot systems, kinds of autopilot",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-300-001",
+  "stem": "AC 43.13-1B describes three kinds of autopilot (automatic flight control systems). They are",
+  "options": [
+   {
+    "id": "A",
+    "text": "single-axis, dual-axis and tri-axis with coupled approach capability"
+   },
+   {
+    "id": "B",
+    "text": "mechanical, hydraulic and fly-by-wire"
+   },
+   {
+    "id": "C",
+    "text": "two-axis, three-axis, and three-axis with coupled approach capability"
+   },
+   {
+    "id": "D",
+    "text": "training, transport and military"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The AC lists two-axis autopilots (controlling two flight axes, normally pitch and roll), three-axis autopilots (adding yaw control), and three-axis autopilots with coupled approach capability, which can fly a precision approach coupled to the landing system signals.",
+   "whyOthersAreWrong": {
+    "A": "The AC's classification is two-axis, three-axis, and three-axis with coupled approach — not the single/dual wording given here.",
+    "B": "Mechanical, hydraulic and fly-by-wire describe control system technology in general, not the AC's kinds of autopilot.",
+    "D": "Autopilots are classified by the axes they control and their approach capability, not by the category of operation."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.1",
+  "tcTopicTitle": "Autopilot systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.1",
+    "title": "Autopilot systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — autopilot purpose and basic operation",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-300-002",
+  "stem": "The primary purpose of an autopilot system is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "replace the flight crew for the entire flight, including takeoff and landing in all aircraft"
+   },
+   {
+    "id": "B",
+    "text": "record flight data for accident investigation"
+   },
+   {
+    "id": "C",
+    "text": "increase the maximum speed of the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "relieve the pilot of manual control tasks by automatically holding selected headings, altitudes and flight paths"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "An autopilot automatically controls the aircraft around its axes to hold what the pilot has selected — heading, altitude, vertical speed or a navigation path. This reduces pilot workload and fatigue, while the pilot remains responsible for the flight and monitors the system.",
+   "whyOthersAreWrong": {
+    "A": "Autopilots assist the crew; in most aircraft they are not used for takeoff, and the crew always remains responsible.",
+    "C": "An autopilot controls the flight path; it does not add power or increase maximum speed.",
+    "B": "Recording flight data is the job of the flight data recorder."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.1",
+  "tcTopicTitle": "Autopilot systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.1",
+    "title": "Autopilot systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-18, autopilot servos, rigging and bridle cables",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-300-003",
+  "stem": "During autopilot maintenance, why do servo operation, rigging and bridle cable tension require particular attention?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because bridle cables carry the electrical power for the whole aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Because the servos move the flight controls through these cables, and incorrect tension or rigging can cause poor autopilot performance or control problems"
+   },
+   {
+    "id": "C",
+    "text": "Because servo tension sets the aircraft's compass deviation"
+   },
+   {
+    "id": "D",
+    "text": "Because the cables are part of the pitot-static system"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "AC 43.13-1B lists servo operation, rigging and bridle cable tension and condition among the items that must receive attention, following the manufacturer's instructions. The servo drives the control runs through the bridle cables, so slack, excess tension or bad rigging directly affect how the autopilot flies the aircraft — and how the controls feel to the pilot.",
+   "whyOthersAreWrong": {
+    "A": "Bridle cables are mechanical control cables; aircraft electrical power travels in wiring, not in control cables.",
+    "C": "Compass deviation comes from magnetic influences in the aircraft, not from servo cable tension.",
+    "D": "Pitot-static lines are pneumatic tubing, completely separate from autopilot control cables."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.1",
+  "tcTopicTitle": "Autopilot systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.1",
+    "title": "Autopilot systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-18, autopilot disconnect alerts",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-300-004",
+  "stem": "When inspecting or testing an autopilot, the disconnect function must be checked so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the disconnect switch operates correctly and the crew receives aural and visual alerts of automatic and intentional autopilot disconnects"
+   },
+   {
+    "id": "B",
+    "text": "the autopilot can only be disconnected by maintenance personnel on the ground"
+   },
+   {
+    "id": "C",
+    "text": "the autopilot disconnects silently, so the crew is not disturbed"
+   },
+   {
+    "id": "D",
+    "text": "the autopilot re-engages itself immediately after any disconnect"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "AC 43.13-1B states that attention must be given to disconnect switch operation and to the aural and visual alerts of automatic and intentional autopilot disconnects. The crew must always know, without doubt, when the autopilot has stopped flying the aircraft.",
+   "whyOthersAreWrong": {
+    "B": "The pilot must be able to disconnect the autopilot instantly in flight; it is a primary flight safety control.",
+    "C": "A silent disconnect is dangerous: the aircraft would stop being controlled with no warning to the crew.",
+    "D": "After a disconnect the autopilot stays off until the crew deliberately re-engages it."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.1",
+  "tcTopicTitle": "Autopilot systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.1",
+    "title": "Autopilot systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-18, autopilot override forces",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-300-005",
+  "stem": "Why are autopilot override forces specified and checked?",
+  "options": [
+   {
+    "id": "A",
+    "text": "So that the pilot can overpower the autopilot and take manual control of the aircraft if the system malfunctions"
+   },
+   {
+    "id": "B",
+    "text": "So that the autopilot can overpower the pilot in all situations"
+   },
+   {
+    "id": "C",
+    "text": "So that the servos can move the controls with the aircraft parked and chocked"
+   },
+   {
+    "id": "D",
+    "text": "So that passengers cannot move the control column"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "AC 43.13-1B lists override forces among the autopilot items requiring attention. The forces are set so the autopilot has enough authority for normal control, but the pilot can always overpower it and fly manually if it misbehaves.",
+   "whyOthersAreWrong": {
+    "B": "The design philosophy is the opposite: the human pilot must always have the final authority over the autopilot.",
+    "C": "Override force is a flight safety characteristic, not a ground-parking feature.",
+    "D": "Passenger access to the controls is prevented by cockpit security, not by servo override force settings."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.1",
+  "tcTopicTitle": "Autopilot systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.1",
+    "title": "Autopilot systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — autopilot sensors and references",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-300-006",
+  "stem": "To control the aircraft, a basic autopilot takes its attitude and heading information from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the standby magnetic compass only"
+   },
+   {
+    "id": "B",
+    "text": "the weather radar antenna position"
+   },
+   {
+    "id": "C",
+    "text": "gyroscopic instruments and air data — for example the attitude indicator, heading indicator and altitude (static/air data) sensing"
+   },
+   {
+    "id": "D",
+    "text": "the cabin pressure controller"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The autopilot compares the aircraft's actual attitude, heading and altitude with what was selected. It gets attitude and heading from gyro references and altitude information from the air data (static pressure) system, then drives the servos to remove any difference.",
+   "whyOthersAreWrong": {
+    "A": "The standby compass is a simple backup instrument; it does not provide the stable signals an autopilot needs.",
+    "B": "The radar antenna scans for weather echoes; it senses nothing about aircraft attitude.",
+    "D": "The pressure controller manages cabin differential pressure, not flight path control."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.1",
+  "tcTopicTitle": "Autopilot systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.1",
+    "title": "Autopilot systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-18, autopilot mode annunciation",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-300-007",
+  "stem": "Mode annunciation is checked during autopilot inspection because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the annunciator lights are the main source of cockpit lighting at night"
+   },
+   {
+    "id": "B",
+    "text": "the annunciator panel powers the servo motors"
+   },
+   {
+    "id": "C",
+    "text": "mode annunciation sets the transponder code automatically"
+   },
+   {
+    "id": "D",
+    "text": "the crew must be able to see exactly which autopilot modes are active and armed, so there is no confusion about what the system is controlling"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "AC 43.13-1B lists mode annunciation among the items that must receive attention in autopilot inspection. Wrong or missing annunciation can leave the crew believing the autopilot is holding altitude or following a path when it is doing something else — a classic source of incidents.",
+   "whyOthersAreWrong": {
+    "A": "Annunciators indicate system modes; cockpit lighting is a separate system.",
+    "C": "The transponder code is selected by the crew on the transponder control panel.",
+    "B": "Annunciators are indicating devices with very small power use; servo power comes from the aircraft electrical (or hydraulic) supply through the autopilot amplifier/computer."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.1",
+  "tcTopicTitle": "Autopilot systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.1",
+    "title": "Autopilot systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-18, coupled approach capability",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-300-008",
+  "stem": "An autopilot with coupled approach capability can",
+  "options": [
+   {
+    "id": "A",
+    "text": "couple the two engines' throttles together for takeoff"
+   },
+   {
+    "id": "B",
+    "text": "fly an instrument approach automatically by following the localizer and glide slope signals of an instrument landing system"
+   },
+   {
+    "id": "C",
+    "text": "couple a trailer to the aircraft for towing on the ground"
+   },
+   {
+    "id": "D",
+    "text": "connect the aircraft to ground power without a cable"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "In a coupled approach, the autopilot is coupled to the ILS receiver outputs. It intercepts and tracks the localizer (lateral) and glide slope (vertical) signals, flying the approach path automatically while the crew monitors.",
+   "whyOthersAreWrong": {
+    "A": "'Coupled' here refers to coupling the autopilot to navigation signals, not to joining engine throttles.",
+    "C": "Towing is a ground handling operation and has nothing to do with autopilot approach modes.",
+    "D": "Ground power connection is an electrical servicing task, unrelated to flight guidance."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.2",
+  "tcTopicTitle": "Flight management systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.2",
+    "title": "Flight management systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — flight management system function",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-300-009",
+  "stem": "A flight management system (FMS) helps the crew mainly by",
+  "options": [
+   {
+    "id": "A",
+    "text": "pumping fuel between tanks to keep the wings level"
+   },
+   {
+    "id": "B",
+    "text": "integrating navigation, flight planning and performance information so the aircraft can be guided along a programmed route"
+   },
+   {
+    "id": "C",
+    "text": "recording cockpit conversations for investigators"
+   },
+   {
+    "id": "D",
+    "text": "controlling the temperature of the avionics bay"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The FMS combines position information from navigation sensors with a navigation database and the crew's flight plan. It computes the route, distances, times and performance data, and provides lateral (and often vertical) guidance to the flight director and autopilot.",
+   "whyOthersAreWrong": {
+    "A": "Fuel transfer is a fuel system function; the FMS may display fuel predictions but does not pump fuel.",
+    "C": "Recording cockpit conversation is the CVR's function.",
+    "D": "Avionics cooling is handled by fans and air conditioning, not by the FMS."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.2",
+  "tcTopicTitle": "Flight management systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.2",
+    "title": "Flight management systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — flight management system inputs and sensors",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-300-010",
+  "stem": "Which group lists typical position inputs that a flight management system can use to compute the aircraft's position?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Brake pressure, tire pressure and gear position"
+   },
+   {
+    "id": "B",
+    "text": "Oil pressure, fuel flow and exhaust gas temperature"
+   },
+   {
+    "id": "C",
+    "text": "GPS, inertial reference, and radio navigation aids such as VOR/DME"
+   },
+   {
+    "id": "D",
+    "text": "Cabin temperature, galley power and lavatory status"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The FMS determines position by combining the navigation sensors available — satellite (GPS), inertial reference and ground-based radio aids such as VOR and DME — and continuously cross-checks them to produce one best computed position.",
+   "whyOthersAreWrong": {
+    "B": "Those are engine indications; they say nothing about aircraft position.",
+    "A": "Landing gear and brake data are airframe system states, not navigation position sources.",
+    "D": "Cabin service items provide no navigation information."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.2",
+  "tcTopicTitle": "Flight management systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.2",
+    "title": "Flight management systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — FMS guidance, LNAV and VNAV",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-300-011",
+  "stem": "In flight management terms, LNAV and VNAV guidance refer to",
+  "options": [
+   {
+    "id": "A",
+    "text": "left and right engine navigation modes"
+   },
+   {
+    "id": "B",
+    "text": "localizer and VOR navigation receivers"
+   },
+   {
+    "id": "C",
+    "text": "landing and takeoff navigation checks"
+   },
+   {
+    "id": "D",
+    "text": "lateral navigation — following the horizontal route — and vertical navigation — following the programmed vertical profile"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "LNAV guides the aircraft along the lateral (horizontal) flight plan route from waypoint to waypoint. VNAV guides it along the vertical profile — climbs, descents and altitude constraints. The FMS supplies these guidance commands to the flight director and autopilot.",
+   "whyOthersAreWrong": {
+    "A": "LNAV/VNAV describe guidance paths, not engines.",
+    "C": "They are continuous in-flight guidance functions, not pre-flight checks.",
+    "B": "Localizer and VOR are radio navigation aids the FMS may use, but they are not what the terms LNAV and VNAV mean."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.2",
+  "tcTopicTitle": "Flight management systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.2",
+    "title": "Flight management systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-17, GPS database updating (applied to FMS navigation databases)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-300-012",
+  "stem": "Why must the navigation database of an FMS (and GPS navigator) be kept current?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because an out-of-date database can contain changed or deleted waypoints, airways and procedures, making the programmed route wrong"
+   },
+   {
+    "id": "B",
+    "text": "Because the database powers the aircraft radios"
+   },
+   {
+    "id": "C",
+    "text": "Because old databases increase the weight of the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Because the database controls the servo bridle cable tension"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "AC 43.13-1B identifies database updating as a primary maintenance concern for GPS navigation. Airspace data changes constantly — waypoints move, procedures are revised — so flying with an expired database means the FMS may guide the aircraft along routes or procedures that no longer exist as published.",
+   "whyOthersAreWrong": {
+    "B": "The database is data, not a power source.",
+    "C": "A database update is software; it has no meaningful weight effect.",
+    "D": "Bridle cable tension is a mechanical rigging item on the autopilot servos, unrelated to navigation data."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.2",
+  "tcTopicTitle": "Flight management systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.2",
+    "title": "Flight management systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-16, area navigation waypoints in latitude/longitude",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-300-013",
+  "stem": "In an FMS flight plan, waypoints are defined by",
+  "options": [
+   {
+    "id": "A",
+    "text": "compass heading and distance from the departure airport only"
+   },
+   {
+    "id": "B",
+    "text": "latitude and longitude coordinates stored in the navigation database or entered by the crew"
+   },
+   {
+    "id": "C",
+    "text": "the colour of the airway on the printed chart"
+   },
+   {
+    "id": "D",
+    "text": "static pressure and total air temperature"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Area navigation systems work in a coordinate grid: AC 43.13-1B notes that such systems require waypoint designation in terms of latitude and longitude. The FMS stores published waypoints in its database and the crew can also create waypoints by entering coordinates.",
+   "whyOthersAreWrong": {
+    "A": "Heading-and-distance legs can describe a short offset, but the FMS flight plan itself is built from coordinate-defined waypoints.",
+    "C": "Chart colours are a printing convention for humans; the FMS uses coordinates.",
+    "D": "Those are air data values used for altitude and speed computation, not position definition."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.2",
+  "tcTopicTitle": "Flight management systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.2",
+    "title": "Flight management systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Ch. 10, Aircraft Instrument Systems — FMS position computation and cross-checking",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-300-014",
+  "stem": "The FMS computed position disagrees significantly with the position shown by a raw navigation source (for example a VOR/DME fix). The correct maintenance/operational conclusion is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the raw source is always wrong, because the FMS is a computer"
+   },
+   {
+    "id": "B",
+    "text": "the autopilot bridle cables must be re-tensioned immediately"
+   },
+   {
+    "id": "C",
+    "text": "the disagreement must be investigated — a failed or drifting sensor feeding the FMS can shift its computed position, which is why cross-checking with raw data is required"
+   },
+   {
+    "id": "D",
+    "text": "the compass swing must be repeated before every flight"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The FMS blends its sensors into one position. If one input — for example a drifting inertial unit or a mis-tuned radio aid — is wrong, the blended position can be wrong too. Cross-checking the FMS position against raw navigation data is the standard defence, and a persistent disagreement is a defect to be investigated, not ignored.",
+   "whyOthersAreWrong": {
+    "A": "A computer is only as good as its inputs; raw data checks exist precisely because the FMS can be wrong.",
+    "B": "Cable tension affects control movement, not the position the FMS computes.",
+    "D": "A compass swing is done on defined occasions; it is not a response to an FMS position disagreement."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "30.0",
+  "tcSectionTitle": "Autopilot Systems",
+  "tcTopicCode": "30.2",
+  "tcTopicTitle": "Flight management systems — theory and operating principles",
+  "topicPath": [
+   {
+    "code": "30.0",
+    "title": "Autopilot Systems"
+   },
+   {
+    "code": "30.2",
+    "title": "Flight management systems — theory and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "30.0",
+    "locator": "AC 43.13-1B, Ch. 12, Aircraft Avionics Systems — para. 12-27, data bus and system integration",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-300-015",
+  "stem": "Modern autopilot and FMS installations depend on aircraft data buses because the buses",
+  "options": [
+   {
+    "id": "A",
+    "text": "allow the different avionics units — sensors, FMS, displays and autopilot — to exchange digital information in a common format"
+   },
+   {
+    "id": "B",
+    "text": "carry hydraulic pressure between the autopilot servos"
+   },
+   {
+    "id": "C",
+    "text": "replace the need for any sensors on the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "supply the mechanical force that moves the flight controls"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "AC 43.13-1B explains that data buses provide the framework for system integration, letting avionics boxes from different manufacturers communicate information to each other. The FMS receives sensor data and sends guidance to the autopilot and displays over these buses — which is why bus compatibility and correct data are essential when units are replaced or tested.",
+   "whyOthersAreWrong": {
+    "B": "Data buses carry information, not hydraulic pressure; servo force comes from the servo actuators themselves.",
+    "C": "Buses only move data. The data still has to come from real sensors — gyros, air data, GPS and radio aids.",
+    "D": "Mechanical force on the controls comes from the pilots or the servo actuators, never from a data bus."
+   }
+  }
+ }
+]

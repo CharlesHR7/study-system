@@ -1,3 +1,5 @@
+'use client';
+
 import Link from 'next/link';
 import Image from 'next/image';
 import {
@@ -11,6 +13,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang, LanguageSwitcher } from '@/lib/i18n';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -61,6 +64,7 @@ function PlanCard({
 }
 
 export default function HomePage() {
+  const { t } = useLang();
   return (
     <div className="min-h-screen">
       {/* Header */}
@@ -74,37 +78,38 @@ export default function HomePage() {
             <div className="leading-tight">
               <div className="text-sm font-semibold text-white">AME ONE</div>
               <div className="text-[11px] text-white/70">
-                Licences-first study platform (Transport Canada mindset)
+                {t('hmTagline')}
               </div>
             </div>
           </Link>
 
           <nav className="hidden md:flex items-center gap-6 text-sm text-white/80">
             <Link className="hover:text-white" href={ROUTES.pricing}>
-              Pricing
+              {t('hmPricing')}
             </Link>
             <Link className="hover:text-white" href={ROUTES.instructions}>
-              Instructions
+              {t('hmInstructions')}
             </Link>
             <Link className="hover:text-white" href={ROUTES.about}>
-              About
+              {t('hmAbout')}
             </Link>
             <Link className="hover:text-white" href={ROUTES.help}>
-              Help
+              {t('hmHelp')}
             </Link>
           </nav>
 
           <div className="flex items-center gap-2">
+            <LanguageSwitcher />
             <Button
               asChild
               variant="outline"
               className="border-white/15 bg-white/10 text-white hover:bg-white/15"
             >
-              <Link href={ROUTES.login}>Sign in</Link>
+              <Link href={ROUTES.login}>{t('prSignIn')}</Link>
             </Button>
             <Button asChild className="bg-white text-black hover:bg-white/90">
               <Link href={ROUTES.register} className="flex items-center gap-2">
-                Create account <ArrowRight className="h-4 w-4" />
+                {t('prCreate')} <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>
           </div>
@@ -118,23 +123,22 @@ export default function HomePage() {
             <div className="space-y-5">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
                 <ShieldCheck className="h-4 w-4" />
-                Built for Transport Canada exams
+                {t('hmBadge')}
               </div>
 
               <h1 className="text-3xl md:text-5xl font-semibold tracking-tight text-white">
-                Study like Transport Canada thinks.
-                <span className="block text-white/80">Buy access per licence.</span>
+                {t('hmH1a')}
+                <span className="block text-white/80">{t('hmH1b')}</span>
               </h1>
 
               <p className="text-white/75 md:text-lg max-w-2xl">
-                AME ONE is a licence-first platform: M, E, S, Balloons, plus a shared REGS module.
-                Clear gating, clean UX, and content organized the way the exams are structured.
+                {t('hmHero')}
               </p>
 
               <div className="flex flex-wrap items-center gap-3">
                 <Button asChild size="lg" className="bg-white text-black hover:bg-white/90">
                   <Link href={ROUTES.register} className="flex items-center gap-2">
-                    Start now <ArrowRight className="h-4 w-4" />
+                    {t('hmStart')} <ArrowRight className="h-4 w-4" />
                   </Link>
                 </Button>
 
@@ -145,7 +149,7 @@ export default function HomePage() {
                   className="border-white/15 bg-white/10 text-white hover:bg-white/15"
                 >
                   <Link href={ROUTES.appHub} className="flex items-center gap-2">
-                    Open Hub <Layers className="h-4 w-4" />
+                    {t('hmHub')} <Layers className="h-4 w-4" />
                   </Link>
                 </Button>
 
@@ -155,7 +159,7 @@ export default function HomePage() {
                   variant="ghost"
                   className="text-white/80 hover:text-white hover:bg-white/10"
                 >
-                  <Link href={ROUTES.pricing}>See pricing</Link>
+                  <Link href={ROUTES.pricing}>{t('hmSeePricing')}</Link>
                 </Button>
               </div>
 
@@ -167,8 +171,8 @@ export default function HomePage() {
                     <Plane className="h-5 w-5 text-white" />
                   </div>
                   <div>
-                    <div className="text-sm font-semibold text-white">Licences = products</div>
-                    <div className="text-sm text-white/70">No “premium for everything”.</div>
+                    <div className="text-sm font-semibold text-white">{t('hmLicProd')}</div>
+                    <div className="text-sm text-white/70">{t('hmLicProdSub')}</div>
                   </div>
                 </div>
 
@@ -177,8 +181,8 @@ export default function HomePage() {
                     <Radio className="h-5 w-5 text-white" />
                   </div>
                   <div>
-                    <div className="text-sm font-semibold text-white">REGS is global</div>
-                    <div className="text-sm text-white/70">Unlock once → share across licences.</div>
+                    <div className="text-sm font-semibold text-white">{t('hmRegsGlobal')}</div>
+                    <div className="text-sm text-white/70">{t('hmRegsGlobalSub')}</div>
                   </div>
                 </div>
 
@@ -187,38 +191,38 @@ export default function HomePage() {
                     <ClipboardList className="h-5 w-5 text-white" />
                   </div>
                   <div>
-                    <div className="text-sm font-semibold text-white">Logbook is pro</div>
-                    <div className="text-sm text-white/70">Not a “bonus feature”.</div>
+                    <div className="text-sm font-semibold text-white">{t('hmLogPro')}</div>
+                    <div className="text-sm text-white/70">{t('hmLogProSub')}</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div className="space-y-4">
-              <div className="text-xs text-white/70">Plan examples (per licence)</div>
+              <div className="text-xs text-white/70">{t('hmPlanExamples')}</div>
               <PlanCard
-                title="BASIC"
-                price="~USD 10"
-                subtitle="Explore & Start"
+                title="Licence Pass — M, E or S"
+                price="C$129"
+                subtitle={t('prSub99')}
                 features={[
-                  'Flashcards: daily limit',
-                  'Practice: cooldown',
-                  'Test: weekly limit',
-                  'No Logbook',
+                  t('prF1'),
+                  t('prF2'),
+                  t('prF3'),
+                  t('prF4'),
                 ]}
               />
               <PlanCard
-                title="STANDARD"
-                price="~USD 20"
-                subtitle="Serious Study (most popular)"
+                title="All Licences Bundle"
+                price="C$249"
+                subtitle={t('prSub199')}
                 highlight
-                features={['Flashcards: unlimited', 'Practice: unlimited', 'Test: weekly limit', 'No Logbook']}
+                features={[t('prF5'), t('prF6'), t('prF7'), t('prF8')]}
               />
               <PlanCard
-                title="PREMIUM"
-                price="~USD 30"
-                subtitle="Exam & Career"
-                features={['Everything unlimited', 'Test: unlimited', 'Logbook included', 'Priority access to new modules']}
+                title="Logbook (standalone)"
+                price={`C$49 ${t('prPerYear')}`}
+                subtitle={t('prSubLogbook')}
+                features={[t('prF13'), t('prF14'), t('prF15')]}
               />
             </div>
           </div>
@@ -232,8 +236,8 @@ export default function HomePage() {
                 <ShieldCheck className="h-5 w-5 text-white" />
               </div>
               <div>
-                <div className="text-white font-semibold">Exam-focused structure</div>
-                <div className="text-sm text-white/70">CARs / Standards / TC-style topic breakdown.</div>
+                <div className="text-white font-semibold">{t('hmExamStruct')}</div>
+                <div className="text-sm text-white/70">{t('hmExamStructSub')}</div>
               </div>
             </div>
           </GlassCard>
@@ -244,8 +248,8 @@ export default function HomePage() {
                 <Layers className="h-5 w-5 text-white" />
               </div>
               <div>
-                <div className="text-white font-semibold">Clean gating</div>
-                <div className="text-sm text-white/70">Entitlements are the single source of truth.</div>
+                <div className="text-white font-semibold">{t('hmGating')}</div>
+                <div className="text-sm text-white/70">{t('hmGatingSub')}</div>
               </div>
             </div>
           </GlassCard>
@@ -256,8 +260,8 @@ export default function HomePage() {
                 <ClipboardList className="h-5 w-5 text-white" />
               </div>
               <div>
-                <div className="text-white font-semibold">Professional Logbook</div>
-                <div className="text-sm text-white/70">Premium-only (or add-on later).</div>
+                <div className="text-white font-semibold">{t('hmProfLog')}</div>
+                <div className="text-sm text-white/70">{t('hmProfLogSub')}</div>
               </div>
             </div>
           </GlassCard>
@@ -267,17 +271,17 @@ export default function HomePage() {
         <footer className="pb-10">
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-sm text-white/70">
             <div>
-              © {new Date().getFullYear()} AME ONE — licence-first AME study platform.
+              © {new Date().getFullYear()} AME ONE — {t('hmFooter')}
             </div>
             <div className="flex items-center gap-4">
               <Link className="hover:text-white" href={ROUTES.terms}>
-                Terms
+                {t('prTerms')}
               </Link>
               <Link className="hover:text-white" href={ROUTES.privacy}>
-                Privacy
+                {t('prPrivacy')}
               </Link>
               <Link className="hover:text-white" href={ROUTES.feedback}>
-                Feedback
+                {t('hmFeedback')}
               </Link>
             </div>
           </div>

@@ -1,1 +1,945 @@
- [] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Hydraulic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Hydraulic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (Pascal's law)",
+    "note": "Converted from the student's own study flashcards (TCA AME Airframe — general/hydraulics). Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-220-001",
+  "stem": "A fluid pressure of 800 PSI supplies an actuating cylinder with a piston area of 10 square inches. The force exerted on the piston will be",
+  "options": [
+   {
+    "id": "A",
+    "text": "8,000 pounds"
+   },
+   {
+    "id": "B",
+    "text": "4,000 pounds"
+   },
+   {
+    "id": "C",
+    "text": "800 pounds"
+   },
+   {
+    "id": "D",
+    "text": "80 pounds"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "By Pascal's law, Force = Pressure × Area: 800 PSI × 10 sq. in. = 8,000 pounds. (The size of the supply line does not affect the result.)",
+   "whyOthersAreWrong": {
+    "B": "4,000 lb would result from using half the area or half the pressure; the full product is 800 × 10.",
+    "C": "800 lb is the pressure figure alone, without multiplying by the piston area.",
+    "D": "80 lb comes from dividing instead of multiplying."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Hydraulic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Hydraulic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (fluid flow through an orifice)",
+    "note": "Converted from the student's own study flashcards (TCA AME Airframe — general/hydraulics). Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-220-002",
+  "stem": "Under which conditions will the rate of flow of a liquid through a metering orifice be the greatest (all other factors being equal)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Unmetered pressure 18 PSI, metered pressure 17.5 PSI, atmospheric pressure 14.5 PSI"
+   },
+   {
+    "id": "B",
+    "text": "Unmetered pressure 17 PSI, metered pressure 5 PSI, atmospheric pressure 14.7 PSI"
+   },
+   {
+    "id": "C",
+    "text": "Unmetered pressure 23 PSI, metered pressure 12 PSI, atmospheric pressure 14.3 PSI"
+   },
+   {
+    "id": "D",
+    "text": "Unmetered pressure 20 PSI, metered pressure 19 PSI, atmospheric pressure 14.7 PSI"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Flow through the orifice depends on the pressure differential across it. This option has the greatest difference between unmetered and metered pressure (17 − 5 = 12 PSI), so the flow rate is greatest.",
+   "whyOthersAreWrong": {
+    "A": "The differential here is only 0.5 PSI (18 − 17.5) — the smallest of the choices.",
+    "C": "The differential is 11 PSI (23 − 12) — large, but less than the 12 PSI differential of the correct option.",
+    "D": "The differential is only 1 PSI (20 − 19)."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Hydraulic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Hydraulic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (Pascal's law; force, pressure and area)",
+    "note": "Converted from the student's own study flashcards (TCA AME Airframe, card 16 — force formula). Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-220-003",
+  "stem": "Which formula correctly gives the output force of a hydraulic actuator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Force = Pressure ÷ Area"
+   },
+   {
+    "id": "B",
+    "text": "Force = Area ÷ Pressure"
+   },
+   {
+    "id": "C",
+    "text": "Force = Pressure × Area"
+   },
+   {
+    "id": "D",
+    "text": "Force = Pressure + Area"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Force equals pressure multiplied by the area it acts on (F = P × A). If pressure is in pounds per square inch and area is in square inches, the result is force in pounds.",
+   "whyOthersAreWrong": {
+    "A": "Dividing pressure by area gives a smaller number as the piston gets bigger, which is the opposite of what happens.",
+    "B": "Area divided by pressure is not a force relationship and gives no usable actuator output.",
+    "D": "Pressure and area have different units and cannot be added to produce force."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Hydraulic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Hydraulic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (Pascal's law worked example; effect of line size)",
+    "note": "Reworked from the student's own study flashcards (TCA AME Airframe, card 19 — Pascal's law worked example), with new values so it does not duplicate AF-220-001. Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-220-004",
+  "stem": "A hydraulic system supplies pressure of 1,200 PSI through a small-diameter line to an actuating cylinder whose piston area is 5 square inches. The force exerted on the piston will be",
+  "options": [
+   {
+    "id": "A",
+    "text": "6,000 pounds"
+   },
+   {
+    "id": "B",
+    "text": "1,200 pounds"
+   },
+   {
+    "id": "C",
+    "text": "240 pounds"
+   },
+   {
+    "id": "D",
+    "text": "12,000 pounds"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "By Pascal's law, Force = Pressure × Area: 1,200 PSI × 5 sq. in. = 6,000 pounds. The diameter of the supply line does not change the result — pressure is transmitted equally, and only pressure and piston area set the force.",
+   "whyOthersAreWrong": {
+    "B": "1,200 lb is the pressure figure alone, without multiplying by the piston area.",
+    "C": "240 lb comes from dividing pressure by area (1,200 ÷ 5) instead of multiplying.",
+    "D": "12,000 lb would require twice the pressure or twice the area given in the question."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Safety precautions — theory and application",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Safety precautions — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (safety precautions before opening a hydraulic system)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-220-005",
+  "stem": "Before disconnecting a hydraulic line or removing a hydraulic component, the technician should first",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase system pressure so any leak is easy to see"
+   },
+   {
+    "id": "B",
+    "text": "relieve the system pressure and make sure accumulators are discharged as the maintenance manual directs"
+   },
+   {
+    "id": "C",
+    "text": "remove the reservoir cap and leave the system pressurized"
+   },
+   {
+    "id": "D",
+    "text": "operate the unit several times to warm up the fluid"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Stored hydraulic pressure can spray fluid and drive parts with great force. The safe first step is to relieve system pressure and deal with stored accumulator pressure exactly as the aircraft maintenance manual directs, before any line is opened.",
+   "whyOthersAreWrong": {
+    "A": "Raising the pressure makes a release more violent and more dangerous, not easier to work with.",
+    "C": "Removing a cap does not relieve pressure in the lines and actuators, and working on a pressurized system is unsafe.",
+    "D": "Cycling the unit does not make the system safe to open; pressure and stored energy may still be present."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Safety precautions — theory and application",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Safety precautions — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Hydraulic systems, handling hydraulic fluids (par. 9-28)",
+    "note": "Draft for in-app validation."
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (hydraulic fluids and servicing)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-220-006",
+  "stem": "When servicing an aircraft hydraulic system, which statement is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Any hydraulic fluid may be used if its colour looks the same"
+   },
+   {
+    "id": "B",
+    "text": "Different categories of hydraulic fluid may be mixed in small amounts without harm"
+   },
+   {
+    "id": "C",
+    "text": "Automotive brake fluid is an approved substitute in an emergency"
+   },
+   {
+    "id": "D",
+    "text": "Only the fluid shown on the instruction plate or filler identification for that system may be used, and different categories must never be mixed"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "AC 43.13-1B states that an aircraft system must never be serviced with a fluid different from that shown on the instruction plate, and different categories of fluid must never be allowed to mix: mixing can cause chemical reactions, loss of fire resistance, and seal damage.",
+   "whyOthersAreWrong": {
+    "A": "Colour is only a rough check. The identification on the system and the container is what decides which fluid is correct.",
+    "B": "Even small mixing of categories can damage seals and remove the fire-resistant property of the fluid.",
+    "C": "Automotive fluids are not aircraft hydraulic fluids and are not an approved substitute."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Safety precautions — theory and application",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Safety precautions — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Hydraulic systems, handling hydraulic fluids (par. 9-28 g, h)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-220-007",
+  "stem": "A technician is about to handle a phosphate ester hydraulic fluid (such as Skydrol or HyJet). Which precaution is required?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No special precaution; it is handled like engine oil"
+   },
+   {
+    "id": "B",
+    "text": "Work only outdoors so the fluid can evaporate from the skin"
+   },
+   {
+    "id": "C",
+    "text": "Wear gloves impervious to the fluid and use eye protection"
+   },
+   {
+    "id": "D",
+    "text": "Dilute the fluid with water before handling it"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "AC 43.13-1B requires gloves impervious to phosphate ester fluid when handling it, and eye protection: skin contact is washed off with soap and water, and fluid in the eyes causes severe pain and must be washed out at once.",
+   "whyOthersAreWrong": {
+    "A": "Phosphate ester fluid attacks skin and eyes and also damages some paints and plastics; it is not handled like ordinary oil.",
+    "B": "Evaporation is not a protective measure; the fluid must be kept off the skin in the first place.",
+    "D": "The fluid is never diluted; it must be used as supplied, from its marked container."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "High pressure bottles/accumulators — theory and application",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "High pressure bottles/accumulators — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (accumulators)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-220-008",
+  "stem": "The main purpose of a hydraulic accumulator in an aircraft system is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "filter particles out of the fluid"
+   },
+   {
+    "id": "B",
+    "text": "store fluid under pressure, help the pump during peak demand, and absorb pressure shocks"
+   },
+   {
+    "id": "C",
+    "text": "cool the hydraulic fluid"
+   },
+   {
+    "id": "D",
+    "text": "measure the pressure in the system"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "An accumulator stores hydraulic energy as compressed gas pushing on the fluid. It can supply fluid when demand is greater than pump output, and it smooths out pressure surges and shocks in the system.",
+   "whyOthersAreWrong": {
+    "A": "Filtering is the job of the system filters, not the accumulator.",
+    "C": "Cooling is done by a heat exchanger, where one is fitted.",
+    "D": "A pressure gauge measures pressure; the accumulator stores energy."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "High pressure bottles/accumulators — theory and application",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "High pressure bottles/accumulators — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Hydraulic system maintenance practices, accumulator checks (par. 9-29 d)",
+    "note": "Draft for in-app validation."
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (accumulator precharge)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-220-009",
+  "stem": "To check the gas precharge pressure of a hydraulic accumulator correctly, the technician should",
+  "options": [
+   {
+    "id": "A",
+    "text": "relieve the hydraulic (fluid side) pressure first, so the gauge shows only the gas precharge"
+   },
+   {
+    "id": "B",
+    "text": "read the gauge with full system pressure applied to the fluid side"
+   },
+   {
+    "id": "C",
+    "text": "add gas until the fluid pressure gauge reads maximum"
+   },
+   {
+    "id": "D",
+    "text": "check it only in flight, under normal system load"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The gauge can only show the true gas precharge when there is no hydraulic pressure pushing back from the fluid side. With system pressure relieved, the reading is the precharge; AC 43.13-1B lists checking accumulators for leakage, gas preload, and position as part of hydraulic system inspection.",
+   "whyOthersAreWrong": {
+    "B": "With system pressure applied, the gauge reads system pressure, not the gas precharge.",
+    "C": "Charging against a pressure target on the fluid gauge can badly overcharge the gas side.",
+    "D": "Precharge is a ground servicing check done with the system depressurized, not an in-flight check."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "High pressure bottles/accumulators — theory and application",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "High pressure bottles/accumulators — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (accumulator construction and charging)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-220-010",
+  "stem": "Inside a typical bladder or diaphragm accumulator, what separates the gas charge from the hydraulic fluid, and which gas is normally used for charging?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing separates them, and the accumulator is charged with oxygen"
+   },
+   {
+    "id": "B",
+    "text": "A steel piston separates them, and the gas side is charged with hydraulic fluid"
+   },
+   {
+    "id": "C",
+    "text": "A foam block separates them, and the gas side is charged with carbon dioxide from a fire extinguisher"
+   },
+   {
+    "id": "D",
+    "text": "A flexible bladder or diaphragm separates them, and the gas side is charged with dry nitrogen (or air, where the manual allows it) — never oxygen"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The bladder or diaphragm keeps the gas and fluid apart while letting the gas compress and expand. Charging uses dry nitrogen (air only where the manufacturer allows it). Oxygen must never be used: oxygen under pressure in contact with hydraulic fluid or oil creates a serious fire and explosion hazard.",
+   "whyOthersAreWrong": {
+    "A": "Without a separator the gas would mix into the fluid, and charging with oxygen is prohibited because of the fire/explosion risk.",
+    "B": "Piston accumulators do exist, but the gas side is charged with gas, not with hydraulic fluid.",
+    "C": "No foam separator is used, and a fire extinguisher is not a charging source for accumulators."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Hydraulic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Hydraulic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (pressure regulators and relief valves)",
+    "note": "Draft for in-app validation."
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Hydraulic system maintenance practices, troubleshooting (par. 9-29 e)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-220-011",
+  "stem": "In a hydraulic system with a constant-displacement pump, the pressure regulator (unloading valve) functions to",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase pump output pressure above the relief valve setting"
+   },
+   {
+    "id": "B",
+    "text": "unload the pump — returning its output to the reservoir — once system pressure reaches the required value, and reload it when pressure drops"
+   },
+   {
+    "id": "C",
+    "text": "filter the pump output before it reaches the actuators"
+   },
+   {
+    "id": "D",
+    "text": "convert hydraulic pressure into pneumatic pressure"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A constant-displacement pump delivers fluid whenever it turns. When the system is up to pressure and nothing is operating, the regulator/unloading valve bypasses pump output back to the reservoir so the pump idles without load; when pressure falls, it directs output back into the system.",
+   "whyOthersAreWrong": {
+    "A": "The regulator works below the relief valve setting; the relief valve is the safety limit, not a target the regulator exceeds.",
+    "C": "Regulators do not filter; filters in the pressure and return lines do that job.",
+    "D": "No conversion to pneumatic pressure takes place in a hydraulic regulator."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Hydraulic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Hydraulic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Hydraulic system maintenance practices, contamination control and filter ΔP indicators (par. 9-29 b)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-220-012",
+  "stem": "During inspection, the differential pressure (ΔP) indicator on a hydraulic filter is found popped out. This means",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pressure drop across the element has reached its limit because the element is loaded with contamination — the element must be replaced"
+   },
+   {
+    "id": "B",
+    "text": "the filter is new and ready for service"
+   },
+   {
+    "id": "C",
+    "text": "the reservoir is overfull"
+   },
+   {
+    "id": "D",
+    "text": "the indicator can simply be pushed back in and the filter returned to service without further action"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "AC 43.13-1B explains that ΔP indicators pop up when the pressure drop across the element reaches a predetermined value caused by contamination held in the element. A filter whose indicator has activated must be replaced; some indicators cannot even be reset until the bowl is removed and the element changed.",
+   "whyOthersAreWrong": {
+    "B": "A popped indicator is a warning of a clogged element, the opposite of 'new and ready'.",
+    "C": "Reservoir level has no connection with the filter differential pressure indicator.",
+    "D": "Resetting the indicator without replacing the element leaves a clogged filter in the system and hides the warning."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Pneumatic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Pneumatic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (pneumatic power systems)",
+    "note": "Draft for in-app validation."
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Emergency landing gear systems and stored-gas bottles (par. 9-6)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-220-013",
+  "stem": "Aircraft pneumatic systems use compressed air or gas to",
+  "options": [
+   {
+    "id": "A",
+    "text": "replace hydraulic fluid in the main flight control system of transport aircraft"
+   },
+   {
+    "id": "B",
+    "text": "cool the hydraulic fluid"
+   },
+   {
+    "id": "C",
+    "text": "operate services such as brakes (emergency), gear extension (emergency), door seals, and engine starting on some types"
+   },
+   {
+    "id": "D",
+    "text": "lubricate the hydraulic pump"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Pneumatic power is well suited to services that need a stored, one-shot or intermittent supply — emergency brake and landing gear extension from stored bottles, inflatable door seals, and air starting are typical examples.",
+   "whyOthersAreWrong": {
+    "A": "Main powered flight controls on transport aircraft are hydraulic; pneumatics do not replace them.",
+    "B": "Pneumatic systems do not cool hydraulic fluid.",
+    "D": "Pumps are lubricated by the hydraulic fluid/oil system, not by the pneumatic system."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Pneumatic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Pneumatic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Hydraulic and pneumatic power systems (pneumatic versus hydraulic operating principles)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-220-014",
+  "stem": "The basic reason a pneumatic system cannot hold an actuator as rigidly in position as a hydraulic system is that",
+  "options": [
+   {
+    "id": "A",
+    "text": "air leaks more easily than fluid"
+   },
+   {
+    "id": "B",
+    "text": "pneumatic lines are always smaller than hydraulic lines"
+   },
+   {
+    "id": "C",
+    "text": "air contains no lubricating oil"
+   },
+   {
+    "id": "D",
+    "text": "air is compressible, while hydraulic fluid is practically incompressible"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Hydraulic fluid does not compress in any practical amount, so a trapped volume of fluid locks an actuator firmly. Air compresses and expands with load changes, so a pneumatic actuator feels springy and cannot hold position as rigidly.",
+   "whyOthersAreWrong": {
+    "A": "Leakage affects both kinds of system and is not the basic reason for the difference in rigidity.",
+    "B": "Line size affects flow rate, not the compressibility that makes pneumatic operation springy.",
+    "C": "Lubrication is a servicing detail; compressibility is the operating-principle difference."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Pneumatic systems — components, adjustments and operating principles",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Pneumatic systems — components, adjustments and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "22.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Inspection of retractable landing gear / emergency systems, blow-down bottles (par. 9-5, 9-6)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-220-015",
+  "stem": "Emergency landing gear blow-down bottles are inspected for damage and corrosion, and then weighed. The weighing is done to",
+  "options": [
+   {
+    "id": "A",
+    "text": "check that the bottle still matches the aircraft weight and balance data"
+   },
+   {
+    "id": "B",
+    "text": "determine whether the bottle is still retaining its gas charge"
+   },
+   {
+    "id": "C",
+    "text": "calculate the pressure the bottle will produce in the actuator"
+   },
+   {
+    "id": "D",
+    "text": "decide whether the bottle can be used as a hydraulic accumulator"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "AC 43.13-1B directs that emergency blow-down bottles be inspected for damage and corrosion and weighed to see if the bottle is still retaining its charge — a light bottle has lost gas and cannot be relied on for emergency extension.",
+   "whyOthersAreWrong": {
+    "A": "The check is about the gas charge, not about aircraft weight and balance records.",
+    "C": "Bottle weight does not calculate actuator pressure; it reveals whether gas has leaked away.",
+    "D": "A pneumatic blow-down bottle is not interchangeable with a hydraulic accumulator."
+   }
+  }
+ }
+]

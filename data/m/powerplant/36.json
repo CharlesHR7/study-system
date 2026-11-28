@@ -1,1 +1,992 @@
-[]
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The gas turbine engine operates on the Brayton cycle, in which combustion takes place at essentially constant pressure; for this reason it is known as the constant-pressure cycle.",
+   "whyOthersAreWrong": {
+    "B": "The constant-volume cycle is the Otto cycle, used by reciprocating spark-ignition engines.",
+    "C": "No practical aircraft engine cycle is a constant-temperature cycle; heat is added by combustion at constant pressure in the Brayton cycle.",
+    "D": "The Diesel cycle adds heat partly at constant volume and partly at constant pressure, and applies to compression-ignition reciprocating engines."
+   }
+  },
+  "id": "PP-360-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "The constant-pressure cycle."
+   },
+   {
+    "id": "B",
+    "text": "The constant-volume cycle."
+   },
+   {
+    "id": "C",
+    "text": "The constant-temperature cycle."
+   },
+   {
+    "id": "D",
+    "text": "The Diesel cycle."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Brayton cycle",
+    "note": "Fact base: Charles's Theory and Calculations study deck, card 7.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "The Brayton cycle, the operating cycle of the gas turbine engine, is also known as:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Bernoulli's principle describes the relationship between pressure and velocity in a moving gas: where velocity increases, pressure decreases, and vice versa. It governs the behaviour of air in the convergent and divergent ducts of a turbine engine.",
+   "whyOthersAreWrong": {
+    "A": "Newton's third law (action and reaction) explains how thrust is produced, not the pressure-velocity relationship inside ducts.",
+    "B": "Pascal's law concerns pressure transmitted through a confined static fluid, not flowing gases in ducts.",
+    "D": "Charles's law relates gas volume and temperature at constant pressure; it does not describe duct flow."
+   }
+  },
+  "id": "PP-360-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Newton's third law."
+   },
+   {
+    "id": "B",
+    "text": "Pascal's law."
+   },
+   {
+    "id": "C",
+    "text": "Bernoulli's principle."
+   },
+   {
+    "id": "D",
+    "text": "Charles's law."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Bernoulli's principle",
+    "note": "Fact base: Charles's Theory and Calculations study deck, cards 5 and 17.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "The relationship between pressure and velocity of a gas flowing through convergent and divergent ducts is explained by:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "By Bernoulli's principle, in a convergent duct the subsonic airflow speeds up: its velocity (kinetic energy) increases and its static pressure (potential energy) decreases.",
+   "whyOthersAreWrong": {
+    "A": "Velocity decreasing with pressure increasing describes a divergent duct at subsonic speed (or a convergent duct at supersonic speed), not a subsonic convergent duct.",
+    "C": "Velocity and static pressure cannot both increase in a simple duct; energy is converted between the two forms.",
+    "D": "If velocity increases, static pressure must decrease to keep total energy constant."
+   }
+  },
+  "id": "PP-360-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Velocity decreases and static pressure increases."
+   },
+   {
+    "id": "B",
+    "text": "Velocity increases and static pressure decreases."
+   },
+   {
+    "id": "C",
+    "text": "Velocity and static pressure both increase."
+   },
+   {
+    "id": "D",
+    "text": "Velocity increases and static pressure increases."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - convergent duct flow",
+    "note": "Fact base: Charles's Theory and Calculations study deck, cards 14, 21 and 29.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "As subsonic air flows through a convergent duct:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Supersonic flow behaves oppositely to subsonic flow: in a convergent duct, supersonic air slows down and its pressure increases. This is why supersonic inlets use convergent geometry to slow the air before it reaches the compressor.",
+   "whyOthersAreWrong": {
+    "A": "Velocity increasing and pressure decreasing is the subsonic behaviour in a convergent duct.",
+    "B": "Supersonic air cannot accelerate in a converging passage; the density change reverses the subsonic relationship.",
+    "C": "Pressure falls only when supersonic flow accelerates, which happens in a divergent duct, not a convergent one."
+   }
+  },
+  "id": "PP-360-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Velocity increases and pressure decreases."
+   },
+   {
+    "id": "B",
+    "text": "Velocity increases and pressure increases."
+   },
+   {
+    "id": "C",
+    "text": "Velocity decreases and pressure decreases."
+   },
+   {
+    "id": "D",
+    "text": "Velocity decreases and pressure increases."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - supersonic duct flow",
+    "note": "Fact base: Charles's Theory and Calculations study deck, card 24.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "As supersonic air flows through a convergent duct:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Newton's second law states that force is proportional to the product of mass and acceleration: F = M x A. It is the law that relates the force produced by accelerating the mass of air through the engine to the thrust obtained.",
+   "whyOthersAreWrong": {
+    "B": "Equal and opposite reaction is Newton's third law, not the second.",
+    "C": "A body remaining at rest or in uniform motion unless acted upon is Newton's first law.",
+    "D": "Pressure multiplied by area gives a force value in specific cases, but it is not Newton's second law."
+   }
+  },
+  "id": "PP-360-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Force is proportional to the product of mass and acceleration (F = MA)."
+   },
+   {
+    "id": "B",
+    "text": "For every action there is an equal and opposite reaction."
+   },
+   {
+    "id": "C",
+    "text": "A body at rest tends to remain at rest unless acted upon by an outside force."
+   },
+   {
+    "id": "D",
+    "text": "Force is equal to pressure multiplied by area."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Newton's laws",
+    "note": "Fact base: Charles's Theory and Calculations study deck, cards 4, 11 and 13.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "Newton's second law of motion states that:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Jet propulsion applies Newton's third law: the engine exerts a force accelerating the exhaust gases rearward (action), and the gases exert an equal and opposite forward force on the engine and aircraft (reaction), which is the thrust.",
+   "whyOthersAreWrong": {
+    "A": "The first law (inertia) explains why a body keeps its state of motion; it does not produce thrust.",
+    "B": "The second law (F = MA) is used to calculate the size of the thrust from the mass and acceleration of the gas, but the production of thrust itself is the action-reaction of the third law.",
+    "D": "The law of gravitation concerns attraction between masses and plays no part in jet propulsion."
+   }
+  },
+  "id": "PP-360-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Newton's first law."
+   },
+   {
+    "id": "B",
+    "text": "Newton's second law."
+   },
+   {
+    "id": "C",
+    "text": "Newton's third law."
+   },
+   {
+    "id": "D",
+    "text": "Newton's law of gravitation."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - Newton's laws and thrust",
+    "note": "Fact base: Charles's Theory and Calculations study deck, card 13.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "Jet propulsion, in which the rearward acceleration of the exhaust gases produces a forward force on the aircraft, is a direct application of:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Air density depends on three variables: pressure, temperature, and humidity. Increasing pressure increases density; increasing temperature or humidity (water vapour is lighter than dry air) decreases it.",
+   "whyOthersAreWrong": {
+    "A": "Pressure and temperature alone are not complete; humidity also changes density because water vapour is less dense than dry air.",
+    "C": "Velocity does not determine the density of the air itself; it affects dynamic pressure, not density.",
+    "D": "Humidity is missing and velocity is not a factor in the density of air."
+   }
+  },
+  "id": "PP-360-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pressure and temperature only."
+   },
+   {
+    "id": "B",
+    "text": "Pressure, temperature, and humidity."
+   },
+   {
+    "id": "C",
+    "text": "Pressure, temperature, and velocity."
+   },
+   {
+    "id": "D",
+    "text": "Temperature, humidity, and velocity."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - air density",
+    "note": "Fact base: Charles's Theory and Calculations study deck, cards 18 and 35.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "The density of air depends upon:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Engine manufacturers base their performance calculations on the standard atmosphere sea-level temperature of 15 degrees C.",
+   "whyOthersAreWrong": {
+    "A": "0 degrees C is the freezing point of water and a reference in some gas laws, but not the standard temperature for engine performance calculations.",
+    "B": "20 degrees C is a common laboratory 'room temperature', not the aviation standard.",
+    "C": "25 degrees C is used as a standard in some electrical and chemical references, not in engine performance data."
+   }
+  },
+  "id": "PP-360-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "0 degrees C."
+   },
+   {
+    "id": "B",
+    "text": "20 degrees C."
+   },
+   {
+    "id": "C",
+    "text": "25 degrees C."
+   },
+   {
+    "id": "D",
+    "text": "15 degrees C."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - standard temperature",
+    "note": "Fact base: Charles's Theory and Calculations study deck, cards 20 and 38.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "The standard sea-level temperature used by engine manufacturers in their performance calculations is:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Thrust output varies with the condition of the air and the engine operating point: altitude, ambient temperature, engine RPM, and airspeed all affect the thrust an engine delivers.",
+   "whyOthersAreWrong": {
+    "B": "Oil pressure is an engine health parameter; it does not determine thrust output.",
+    "C": "Fuel grade affects available energy slightly, but humidity alone with oil temperature does not define thrust variation; the primary factors are altitude, temperature, RPM and airspeed.",
+    "D": "Propeller blade angle is specific to propeller installations and is not a general factor in jet thrust."
+   }
+  },
+  "id": "PP-360-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Altitude, ambient temperature, engine RPM, and airspeed."
+   },
+   {
+    "id": "B",
+    "text": "Altitude, oil pressure, engine RPM, and airspeed."
+   },
+   {
+    "id": "C",
+    "text": "Humidity, oil temperature, fuel grade, and airspeed."
+   },
+   {
+    "id": "D",
+    "text": "Altitude, ambient temperature, propeller blade angle, and airspeed."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - factors affecting thrust",
+    "note": "Fact base: Charles's Theory and Calculations study deck, card 34.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which of the following factors affect the thrust output of a turbine engine?",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Above about 36,000 ft the temperature stays essentially constant in the stratosphere while density keeps decreasing, so the mass of air through the engine falls and thrust output decreases.",
+   "whyOthersAreWrong": {
+    "A": "Colder air stops getting colder above the tropopause; thrust does not increase because density continues to fall.",
+    "B": "Thrust is not constant with altitude; it falls as air density falls.",
+    "D": "Above 36,000 ft temperature is stable, so the thrust decrease is caused by decreasing density, not by a temperature drop."
+   }
+  },
+  "id": "PP-360-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases because the air becomes colder."
+   },
+   {
+    "id": "B",
+    "text": "It remains constant."
+   },
+   {
+    "id": "C",
+    "text": "It decreases, because density continues to decrease while temperature remains stable."
+   },
+   {
+    "id": "D",
+    "text": "It decreases only because the temperature drops."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - thrust and altitude",
+    "note": "Fact base: Charles's Theory and Calculations study deck, cards 25, 27 and 33.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "What happens to the thrust output of a turbine engine as altitude increases above approximately 36,000 feet?",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "As aircraft speed builds, ram pressure rise in the inlet is offset by the pressure drop through the inlet ducting. At the point where ram recovery takes place, the two cancel and the inlet (compressor face) pressure is the same as ambient pressure; beyond that speed, inlet pressure begins to rise above ambient.",
+   "whyOthersAreWrong": {
+    "A": "Inlet pressure rises well above ambient only at speeds beyond the ram recovery point, not at the point itself.",
+    "C": "Below the ram recovery point the duct pressure drop dominates and inlet pressure is below the ram value, but at the recovery point it equals ambient.",
+    "D": "Inlet pressure is never zero in normal operation; the compressor requires a positive inlet pressure to function."
+   }
+  },
+  "id": "PP-360-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Well above ambient pressure."
+   },
+   {
+    "id": "B",
+    "text": "The same as ambient pressure."
+   },
+   {
+    "id": "C",
+    "text": "Well below ambient pressure."
+   },
+   {
+    "id": "D",
+    "text": "Zero, until the compressor takes over."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - ram recovery",
+    "note": "Fact base: Charles's Theory and Calculations study deck, cards 23 and 32.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "At the point where ram recovery takes place in a turbine engine inlet, the inlet pressure is:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "EPR is the ratio of the turbine exhaust total pressure (PT7) to the compressor inlet total pressure (PT2). Because it relates directly to the pressure rise producing thrust, it is used as a thrust-setting parameter on many turbojet and low-bypass engines; fan RPM (N1) is the other common thrust indication.",
+   "whyOthersAreWrong": {
+    "A": "That is the inverse of EPR (PT2 divided by PT7), which would give a value less than 1 in normal operation.",
+    "B": "A static-to-total pressure ratio at the inlet is a local inlet measurement, not EPR.",
+    "C": "Fan discharge pressure is not used in the EPR ratio; EPR compares exhaust total pressure with inlet total pressure."
+   }
+  },
+  "id": "PP-360-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Compressor inlet total pressure to turbine exhaust total pressure."
+   },
+   {
+    "id": "B",
+    "text": "Inlet static pressure to inlet total pressure."
+   },
+   {
+    "id": "C",
+    "text": "Fan discharge pressure to compressor inlet pressure."
+   },
+   {
+    "id": "D",
+    "text": "Turbine exhaust total pressure (PT7) to compressor inlet total pressure (PT2)."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - engine pressure ratio (EPR)",
+    "note": "Fact base: Charles's Theory and Calculations study deck, card 39.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "Engine pressure ratio (EPR), used to indicate and set thrust, is the ratio of:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "On a turboprop, the torquemeter measures the torque delivered to the propeller shaft, and torque at a given RPM is expressed as shaft horsepower (SHP), the useful power driving the propeller.",
+   "whyOthersAreWrong": {
+    "B": "Residual jet thrust is a separate, smaller part of total output and is not what the torque system measures; it is accounted for in equivalent shaft horsepower.",
+    "C": "The torque system measures shaft power only; equivalent shaft horsepower is a calculated total (SHP plus converted jet thrust).",
+    "D": "Propeller RPM is shown by the tachometer system, not by the torque indicating system."
+   }
+  },
+  "id": "PP-360-013",
+  "options": [
+   {
+    "id": "A",
+    "text": "Shaft horsepower."
+   },
+   {
+    "id": "B",
+    "text": "Jet thrust in pounds."
+   },
+   {
+    "id": "C",
+    "text": "Equivalent shaft horsepower directly."
+   },
+   {
+    "id": "D",
+    "text": "Propeller RPM."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - torque and shaft horsepower",
+    "note": "Fact base: Charles's Theory and Calculations study deck, card 3.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "On a turboprop engine, a torque indicating system is used to measure:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "ESHP = SHP + (jet thrust FG / 2.6). The jet thrust contribution is 200 / 2.6 = 76.9 HP. ESHP = 600 + 76.9 = 676.9, approximately 677 ESHP. The factor 2.6 converts pounds of residual jet thrust into equivalent horsepower.",
+   "whyOthersAreWrong": {
+    "A": "800 simply adds the 200 lb of thrust to the horsepower as if 1 lb of thrust equalled 1 HP, ignoring the 2.6 conversion factor.",
+    "B": "626 results from dividing the thrust by about 7.7 instead of 2.6 (200 / 7.7 = 26), which is not the conversion factor in the formula.",
+    "D": "750 results from using a conversion factor of about 1.33 (200 / 1.33 = 150); the correct factor is 2.6."
+   }
+  },
+  "id": "PP-360-014",
+  "options": [
+   {
+    "id": "A",
+    "text": "800 ESHP."
+   },
+   {
+    "id": "B",
+    "text": "626 ESHP."
+   },
+   {
+    "id": "C",
+    "text": "Approximately 677 ESHP."
+   },
+   {
+    "id": "D",
+    "text": "750 ESHP."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - equivalent shaft horsepower calculation",
+    "note": "Fact base: Charles's Theory and Calculations study deck, cards 12 and 32 (worked in the explanation).",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "A turboprop engine produces 600 shaft horsepower and 200 lb of jet thrust. Using ESHP = SHP + FG/2.6, the equivalent shaft horsepower is:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Range depends on the total energy carried, and calorific value is the energy per unit of fuel. JP-4 at 18,730 BTU/lb contains more energy per pound than JP-1 at 18,590 BTU/lb, so, all else equal, JP-4 gives the greater range.",
+   "whyOthersAreWrong": {
+    "A": "JP-1 has the lower calorific value (18,590), so it carries less energy per pound and gives less range.",
+    "C": "The values are not equal: 18,730 versus 18,590 BTU/lb is a real, if small, difference in energy content.",
+    "D": "Density affects the weight of a given volume, but the comparison here is calorific value per unit weight, which is what the figures give."
+   }
+  },
+  "id": "PP-360-015",
+  "options": [
+   {
+    "id": "A",
+    "text": "JP-1, because its calorific value is lower."
+   },
+   {
+    "id": "B",
+    "text": "JP-4, because it has the higher calorific value."
+   },
+   {
+    "id": "C",
+    "text": "Both are equal, because the calorific values are the same."
+   },
+   {
+    "id": "D",
+    "text": "Neither; range depends only on fuel density."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - fuel calorific value",
+    "note": "Fact base: Charles's Theory and Calculations study deck, card 26 (values as given on the card).",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "The calorific value of JP-4 is 18,730 BTU/lb, while that of JP-1 is 18,590 BTU/lb. All other factors being equal, which fuel will give the greater range?",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "Weight per gallon of JP-4 = specific gravity x weight of water per gallon = 0.777 x 8.33 lb = 6.47 lb/gal. For 200 gallons: 6.47 x 200 = 1,294 lb approximately. (For comparison, Jet-A at 0.808 would weigh about 1,346 lb for the same volume, which is why the card notes JP-4 is lighter.)",
+   "whyOthersAreWrong": {
+    "A": "1,346 lb is the weight of 200 gallons of Jet-A (0.808 x 8.33 x 200), not of JP-4.",
+    "B": "1,554 lb results from using 10 lb per gallon for water (0.777 x 10 x 200); water weighs 8.33 lb per US gallon.",
+    "C": "155 lb is just the specific gravity figure misused (0.777 x 200) without converting volume to weight."
+   }
+  },
+  "id": "PP-360-016",
+  "options": [
+   {
+    "id": "A",
+    "text": "Approximately 1,346 lb."
+   },
+   {
+    "id": "B",
+    "text": "Approximately 1,554 lb."
+   },
+   {
+    "id": "C",
+    "text": "Approximately 155 lb."
+   },
+   {
+    "id": "D",
+    "text": "Approximately 1,294 lb."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Gas Turbine Engine Theory - fuel weight calculation",
+    "note": "Fact base: Charles's Theory and Calculations study deck, card 31 (worked in the explanation; water = 8.33 lb/US gal).",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "The specific gravity of JP-4 (Jet B) is 0.777. Given that water weighs 8.33 lb per US gallon, the weight of 200 US gallons of JP-4 is approximately:",
+  "tags": [
+   "theory-calculations",
+   "pilot-batch"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "The first-stage turbine inlet guide vanes meet the gas straight from the combustor at its peak temperature, before the rotating blades extract energy and the gas cools.",
+   "whyOthersAreWrong": {
+    "A": "By the exhaust nozzle the gas has given up much of its heat through the turbines.",
+    "C": "Compressor discharge air is hot, but far cooler than combustor exit gas.",
+    "D": "The casing is cooled by bypass/compressor air and never sees peak gas temperature directly."
+   }
+  },
+  "id": "PP-360-017",
+  "options": [
+   {
+    "id": "A",
+    "text": "At the exhaust nozzle."
+   },
+   {
+    "id": "B",
+    "text": "At the turbine inlet guide vanes (nozzle guide vanes)."
+   },
+   {
+    "id": "C",
+    "text": "At the compressor discharge."
+   },
+   {
+    "id": "D",
+    "text": "At the combustion chamber outer casing."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Turbine - hottest metal location",
+    "note": "Fact base: Charles's Powerplant Others study deck, card 36.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "Where in a turbine engine is the highest metal temperature found (the hottest heat-to-metal contact)?",
+  "tags": [
+   "others-cards",
+   "topup-1"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "PP",
+  "explanation": {
+   "correct": "A dye or chalk coating cracks visibly as it is disturbed by a crack opening, helping the inspector find and judge cracks in the combustion liner.",
+   "whyOthersAreWrong": {
+    "A": "The marking is an inspection aid, removed after use; it is not a protective coating.",
+    "C": "Combustion cans are not balanced with dye or chalk.",
+    "D": "Dye does not repair or seal anything; damaged liners are repaired or replaced per the manual."
+   }
+  },
+  "id": "PP-360-018",
+  "options": [
+   {
+    "id": "A",
+    "text": "Paint the can for corrosion protection."
+   },
+   {
+    "id": "B",
+    "text": "Make cracks in the can easier to see and track."
+   },
+   {
+    "id": "C",
+    "text": "Balance the combustion chamber."
+   },
+   {
+    "id": "D",
+    "text": "Seal small holes in the liner."
+   }
+  ],
+  "questionType": "multiple-choice",
+  "ratingCode": "M",
+  "references": [
+   {
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "Combustion chamber - crack inspection aids",
+    "note": "Fact base: Charles's Powerplant Others study deck, card 32.",
+    "topic": "36"
+   }
+  ],
+  "status": "draft",
+  "stem": "During inspection of a combustion chamber (can), layout dye or chalk markings are used to:",
+  "tags": [
+   "others-cards",
+   "topup-1"
+  ],
+  "tcSectionCode": "PP",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "36.1",
+  "tcTopicTitle": "Turbine Engines",
+  "topicPath": "M > Powerplant > 36 - Turbine Engines",
+  "version": 1
+ }
+]

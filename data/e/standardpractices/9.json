@@ -1,1 +1,682 @@
- [] 
+[
+ {
+  "id": "AV-SP-09-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What kind of defects can liquid penetrant inspection detect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Internal voids anywhere inside the part."
+   },
+   {
+    "id": "B",
+    "text": "Defects in non-conductive materials below the surface."
+   },
+   {
+    "id": "C",
+    "text": "Only defects that are open to the surface of the part."
+   },
+   {
+    "id": "D",
+    "text": "Variations in the hardness of the metal."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Penetrant works by capillary action into surface-breaking openings; a defect that does not reach the surface cannot be found by this method.",
+   "whyOthersAreWrong": {
+    "A": "Internal voids require ultrasonic or radiographic inspection.",
+    "B": "Penetrant has no below-surface capability in any material.",
+    "D": "Hardness is measured with hardness testers, not with penetrant."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On which materials does magnetic particle inspection work?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On all metals, including aluminium and titanium."
+   },
+   {
+    "id": "B",
+    "text": "Only on non-metallic composite materials."
+   },
+   {
+    "id": "C",
+    "text": "On any material that can be painted."
+   },
+   {
+    "id": "D",
+    "text": "Only on ferromagnetic materials, such as iron and most steels."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The method magnetizes the part and uses leakage fields at defects to attract particles; non-magnetic materials such as aluminium cannot be magnetized and cannot be inspected this way.",
+   "whyOthersAreWrong": {
+    "A": "Aluminium and titanium are non-ferromagnetic and are inspected by other methods (for example eddy current or penetrant).",
+    "B": "Composites are inspected visually, by tap test or ultrasonics, not magnetically.",
+    "C": "Paint has nothing to do with the material requirement."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What can eddy current inspection detect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Deep internal voids in thick castings."
+   },
+   {
+    "id": "B",
+    "text": "Surface and near-surface cracks in conductive materials, and differences in material conductivity (for example from heat damage)."
+   },
+   {
+    "id": "C",
+    "text": "Cracks in fibreglass and other non-conductive materials."
+   },
+   {
+    "id": "D",
+    "text": "The torque applied to a bolted joint."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Eddy currents flow in conductive material near the probe; cracks and conductivity changes disturb them. The method is a mainstay for aluminium structure inspection.",
+   "whyOthersAreWrong": {
+    "A": "Deep internal defects are the field of ultrasonic and radiographic inspection; eddy current penetration is shallow.",
+    "C": "Non-conductive materials cannot carry eddy currents.",
+    "D": "Torque is verified with torque measurement tools, not NDT probes."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ultrasonic inspection is particularly useful for",
+  "options": [
+   {
+    "id": "A",
+    "text": "detecting internal flaws and measuring material thickness using high-frequency sound waves."
+   },
+   {
+    "id": "B",
+    "text": "finding the colour changes caused by overheating."
+   },
+   {
+    "id": "C",
+    "text": "checking the surface finish of a polished part."
+   },
+   {
+    "id": "D",
+    "text": "measuring the electrical resistance of a bonding path."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Sound pulses reflect from internal boundaries and defects; time of flight gives depth and remaining thickness, all from one side of the part.",
+   "whyOthersAreWrong": {
+    "B": "Colour/temperature indications are visual inspection findings.",
+    "C": "Surface finish is checked visually or with profilometers, not ultrasonics.",
+    "D": "Bonding resistance is an electrical measurement with a milliohmmeter."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about radiographic (X-ray) inspection is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It can only be used on parts that have been removed and cut open."
+   },
+   {
+    "id": "B",
+    "text": "It produces an image of the internal structure of a part, but requires strict radiation safety controls for personnel."
+   },
+   {
+    "id": "C",
+    "text": "It detects only defects that are open to the surface."
+   },
+   {
+    "id": "D",
+    "text": "It is the fastest method for inspecting large wing surfaces."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Radiography passes radiation through the part onto a detector, revealing internal flaws without disassembly — at the cost of exclusion zones and radiation protection procedures.",
+   "whyOthersAreWrong": {
+    "A": "A major advantage is inspecting assembled/internal structure without cutting the part open.",
+    "C": "Surface-only detection describes penetrant inspection, the opposite capability.",
+    "D": "Large areas are covered more practically by visual, eddy current or ultrasonic scanning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a tap test on a laminated composite panel, what does a dull, dead sound (compared with a clear, sharp sound nearby) indicate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A correctly bonded, sound structure."
+   },
+   {
+    "id": "B",
+    "text": "Excess paint thickness only."
+   },
+   {
+    "id": "C",
+    "text": "A probable delamination or disbond in the laminate at that spot."
+   },
+   {
+    "id": "D",
+    "text": "A fully cured resin with no defects."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Sound structure rings clearly when tapped; a separated layer absorbs the energy and answers with a flat, dull thud — the classic coin-tap indication.",
+   "whyOthersAreWrong": {
+    "A": "A clear sharp ring is the sound indication; a dull response is the defect indication.",
+    "B": "Paint thickness does not change the tap response in this characteristic way.",
+    "D": "A dull response indicates a subsurface separation, not a healthy cure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a borescope in aircraft inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To visually inspect internal areas (for example inside an engine or a closed structure) without disassembly."
+   },
+   {
+    "id": "B",
+    "text": "To measure the bore diameter of a cylinder."
+   },
+   {
+    "id": "C",
+    "text": "To remove foreign objects from fuel tanks."
+   },
+   {
+    "id": "D",
+    "text": "To drill inspection holes in structure."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A borescope is a rigid or flexible optical probe with its own lighting, letting the inspector see inside assemblies through existing access points.",
+   "whyOthersAreWrong": {
+    "B": "Bore diameter is measured with bore gauges/micrometers.",
+    "C": "It is an inspection device only; it does not retrieve objects or drill holes.",
+    "D": "Creating holes is a structural modification, not part of borescope inspection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A crack is suspected below the surface of an aluminium fitting, not open to the surface. Why is penetrant inspection unsuitable, and which methods could find it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Penetrant is unsuitable because the part is aluminium; magnetic particle inspection should be used."
+   },
+   {
+    "id": "B",
+    "text": "Penetrant is unsuitable because the part is painted; any method works once the paint is removed."
+   },
+   {
+    "id": "C",
+    "text": "Penetrant would find it if left to dwell longer; no other method is needed."
+   },
+   {
+    "id": "D",
+    "text": "Penetrant only reveals defects open to the surface; eddy current (near-surface) or ultrasonic inspection can detect the subsurface crack."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The deciding factor is the defect's location: subsurface defects need a volumetric or near-surface electromagnetic method. Eddy current reaches shallow subsurface defects in aluminium, and ultrasonics reach deeper ones.",
+   "whyOthersAreWrong": {
+    "A": "Aluminium is an ideal penetrant material; the problem is the closed defect. Magnetic particle cannot be used on aluminium at all.",
+    "B": "Paint must be removed for penetrant, but even on bare metal a closed subsurface crack gives no opening for the penetrant to enter.",
+    "C": "Dwell time cannot make penetrant enter a defect that has no surface opening."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the correct sequence for a liquid penetrant inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Apply developer, apply penetrant, clean the surface, then inspect."
+   },
+   {
+    "id": "B",
+    "text": "Clean the surface, apply developer, heat the part, then apply penetrant."
+   },
+   {
+    "id": "C",
+    "text": "Clean the surface, apply penetrant, allow dwell time, remove excess penetrant, apply developer, then inspect the indications."
+   },
+   {
+    "id": "D",
+    "text": "Apply penetrant, inspect immediately, then clean the surface."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each step has a purpose: cleaning opens the defects, dwell lets capillary action fill them, careful removal leaves penetrant only in the defects, and the developer draws it out to form the visible indication.",
+   "whyOthersAreWrong": {
+    "A": "Developer applied first would block the penetrant from entering the defects.",
+    "B": "Developer is the last material applied before inspection, and heating is not part of the standard sequence.",
+    "D": "Without dwell and development there is no indication to inspect; cleaning comes first, not last."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-09-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Nondestructive Testing",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Inspection techniques – Theory, types and application",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Nondestructive Testing"
+   },
+   {
+    "code": "10.1",
+    "title": "Inspection techniques – Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which inspection method is the most widely used and forms the basis of almost all aircraft inspection programmes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Radiographic inspection."
+   },
+   {
+    "id": "B",
+    "text": "Visual inspection."
+   },
+   {
+    "id": "C",
+    "text": "Holography."
+   },
+   {
+    "id": "D",
+    "text": "Acoustic emission monitoring."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "10.1",
+    "locator": "TP 14038E SPE 10.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.1",
+    "locator": "AC 43.13-1B, Chapter 5 – Nondestructive Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Most defects are found visually (with aids such as lights, mirrors and magnifiers); the other NDT methods are applied where visual inspection cannot reach or cannot see the defect type.",
+   "whyOthersAreWrong": {
+    "A": "Radiography is a specialized method for internal structure, used selectively.",
+    "C": "Holography is a rare, specialized technique, not a programme basis.",
+    "D": "Acoustic emission is a niche monitoring method, not the foundation of inspection programmes."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

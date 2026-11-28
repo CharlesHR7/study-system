@@ -1,0 +1,62 @@
+import { prisma } from '@/lib/prisma';
+import { NextRequest, NextResponse } from 'next/server';
+import { getStripe, ALL_LICENCES } from '@/lib/stripe';
+
+// Webhook do Stripe: pagamento confirmado -> libera a licença (plano premium + logbook).
+export async function POST(req: NextRequest) {
+  const stripe = getStripe();
+  const secret = process.env.STRIPE_WEBHOOK_SECRET;
+  if (!stripe || !secret) {
+    return NextResponse.json({ ok: false, error: 'Webhooks are not configured yet' }, { status: 501 });
+  }
+
+  const sig = req.headers.get('stripe-signature');
+  if (!sig) return NextResponse.json({ ok: false, error: 'Missing signature' }, { status: 400 });
+
+  const rawBody = await req.text();
+  let event;
+  try {
+    event = stripe.webhooks.constructEvent(rawBody, sig, secret);
+  } catch {
+    return NextResponse.json({ ok: false, error: 'Invalid signature' }, { status: 400 });
+  }
+
+  if (event.type === 'checkout.session.completed') {
+    const s: any = event.data.object;
+    const userId = s?.metadata?.userId;
+    const licence = s?.metadata?.licence;
+    if (userId && licence === 'logbook') {
+      // Plano avulso do logbook: liga o logbook em todas as licenças,
+      // sem mudar o plano de estudos de nenhuma.
+      for (const licenseId of ALL_LICENCES) {
+        await prisma.licenseEntitlement.upsert({
+          where: { userId_licenseId: { userId, licenseId } },
+          update: { logbook: true },
+          create: { userId, licenseId, plan: 'basic', logbook: true },
+        });
+      }
+    } else if (userId && licence) {
+      const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
+      for (const licenseId of targets) {
+        await prisma.licenseEntitlement.upsert({
+          where: { userId_licenseId: { userId, licenseId } },
+          update: { plan: 'premium', logbook: true },
+          create: { userId, licenseId, plan: 'premium', logbook: true },
+        });
+      }
+    }
+  }
+
+  if (event.type === 'customer.subscription.deleted') {
+    const sub: any = event.data.object;
+    const userId = sub?.metadata?.userId;
+    if (userId) {
+      await prisma.licenseEntitlement.updateMany({
+        where: { userId, plan: 'basic' },
+        data: { logbook: false },
+      });
+    }
+  }
+
+  return NextResponse.json({ ok: true, received: true });
+}

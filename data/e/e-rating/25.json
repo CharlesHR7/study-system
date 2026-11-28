@@ -1,1 +1,1226 @@
-[]
+[
+ {
+  "id": "AV-251-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the basic function of the servos in an autopilot system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They generate the navigation signals used by the flight management system."
+   },
+   {
+    "id": "B",
+    "text": "They convert the electrical commands from the autopilot computer into mechanical movement of the flight controls."
+   },
+   {
+    "id": "C",
+    "text": "They sense the aircraft attitude and send it to the flight director."
+   },
+   {
+    "id": "D",
+    "text": "They display the autopilot modes on the flight mode annunciator."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The autopilot computer calculates the required correction and the servos physically move the control surfaces (through cables or actuators) to execute it.",
+   "whyOthersAreWrong": {
+    "A": "Navigation signals come from receivers and sensors, not from the servos.",
+    "C": "Attitude sensing is done by gyros and air data sensors; servos are output devices.",
+    "D": "Mode annunciation is a display function, not a servo function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-251-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a yaw damper system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To automatically apply rudder inputs that damp the Dutch roll oscillation."
+   },
+   {
+    "id": "B",
+    "text": "To turn the aircraft onto a new heading selected by the pilot."
+   },
+   {
+    "id": "C",
+    "text": "To keep the wings level during an autopilot climb."
+   },
+   {
+    "id": "D",
+    "text": "To synchronize the engines during takeoff."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The yaw damper senses yaw rate and moves the rudder in opposition, suppressing the Dutch roll tendency without moving the rudder pedals in most designs.",
+   "whyOthersAreWrong": {
+    "B": "Heading changes are made by the autopilot roll channel, not the yaw damper.",
+    "C": "Wing levelling is a roll channel function; the yaw damper works through the rudder.",
+    "D": "Engine synchronization is an engine system function unrelated to the yaw damper."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-251-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "With the flight director engaged but the autopilot disengaged, the command bars on the attitude indicator show the pilot",
+  "options": [
+   {
+    "id": "A",
+    "text": "the actual position of the autopilot servos."
+   },
+   {
+    "id": "B",
+    "text": "the steering commands to be followed manually to satisfy the selected flight director modes."
+   },
+   {
+    "id": "C",
+    "text": "the deviation of the aircraft from the localizer only."
+   },
+   {
+    "id": "D",
+    "text": "a warning that the autopilot must be engaged."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The flight director computes guidance commands and displays them as command bars; with the autopilot off, the pilot flies the aircraft manually to follow the bars.",
+   "whyOthersAreWrong": {
+    "A": "Command bars show computed guidance, not servo position feedback.",
+    "C": "The bars respond to all engaged lateral and vertical modes, not only to localizer deviation.",
+    "D": "The flight director can be used with or without the autopilot; the bars are guidance, not a warning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-251-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An autopilot engaged in altitude hold begins to \"hunt\": the aircraft slowly porpoises above and below the selected altitude. Which fault area is most likely?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The roll servo, causing the aircraft to bank around the selected heading."
+   },
+   {
+    "id": "B",
+    "text": "The yaw damper, causing Dutch roll in the pitch axis."
+   },
+   {
+    "id": "C",
+    "text": "The altitude feedback signal or the pitch servo loop, causing the autopilot to overcorrect."
+   },
+   {
+    "id": "D",
+    "text": "The flight mode annunciator, causing incorrect mode display."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Altitude hold depends on an accurate altitude error signal and a correctly responding pitch channel. A faulty feedback signal or servo loop gain problem makes the system overcorrect, producing a slow pitch oscillation.",
+   "whyOthersAreWrong": {
+    "A": "A roll servo fault would disturb heading/lateral control, not produce pitch hunting around an altitude.",
+    "B": "The yaw damper acts on the rudder/yaw axis; it does not cause altitude hunting.",
+    "D": "The annunciator only displays modes; it cannot make the aircraft oscillate."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-251-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In autopilot design, what is the difference between the inner loop and the outer loop?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The inner loop stabilizes the aircraft attitude using attitude and rate feedback; the outer loop provides guidance commands (for example from navigation sources) that steer the inner loop."
+   },
+   {
+    "id": "B",
+    "text": "The inner loop controls the engines, and the outer loop controls the flight controls."
+   },
+   {
+    "id": "C",
+    "text": "The inner loop works only on the ground, and the outer loop works only in flight."
+   },
+   {
+    "id": "D",
+    "text": "The inner loop is used by the flight director, and the outer loop is used only during autoland."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Autopilot control is organized in nested loops: a fast inner loop keeps the commanded attitude using gyro feedback, while the slower outer loop generates the attitude commands from navigation and guidance inputs.",
+   "whyOthersAreWrong": {
+    "B": "Engine control belongs to the autothrottle/thrust management system, not to the autopilot loop structure.",
+    "C": "Both loops operate in flight; the distinction is function and speed, not ground versus flight.",
+    "D": "The loops describe the control architecture used in all modes, not a flight-director-versus-autoland split."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How often must the FMS navigation database be updated to remain current?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Every 7 days, at each weekly crew change."
+   },
+   {
+    "id": "B",
+    "text": "Every 90 days, at each quarterly inspection."
+   },
+   {
+    "id": "C",
+    "text": "Once a year, at the annual inspection."
+   },
+   {
+    "id": "D",
+    "text": "Every 28 days, in accordance with the AIRAC cycle."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Navigation databases follow the international AIRAC cycle of 28 days, so the FMS database must be kept current on that cycle.",
+   "whyOthersAreWrong": {
+    "A": "There is no 7-day database cycle; weekly changes are not the AIRAC standard.",
+    "B": "A 90-day cycle would leave navigation data out of date; the cycle is 28 days.",
+    "C": "Annual updating is far too infrequent for navigation data."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the primary pilot interface with the flight management system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The flight mode annunciator panel."
+   },
+   {
+    "id": "B",
+    "text": "The standby attitude indicator."
+   },
+   {
+    "id": "C",
+    "text": "The control display unit (CDU/MCDU), with its screen and keyboard."
+   },
+   {
+    "id": "D",
+    "text": "The weather radar control panel."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pilots enter routes, performance data and commands and read FMS information through the control display unit (also called MCDU).",
+   "whyOthersAreWrong": {
+    "A": "The annunciator only displays engaged modes; it is not used to program the FMS.",
+    "B": "The standby attitude indicator is a flight instrument, not an FMS interface.",
+    "D": "The radar panel controls only the weather radar."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a flight management computer determine the aircraft position in normal operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It uses the position calculated by ATC radar and transmitted by datalink."
+   },
+   {
+    "id": "B",
+    "text": "It blends and compares data from several sources, typically IRS, GPS and radio navigation aids such as DME and VOR."
+   },
+   {
+    "id": "C",
+    "text": "It uses the magnetic compass heading and the indicated airspeed only."
+   },
+   {
+    "id": "D",
+    "text": "It uses a single IRS position with no cross-checking or updating."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Modern FMCs compute a best position by mixing inertial, satellite and radio navaid data, continuously updating and monitoring the quality of the result.",
+   "whyOthersAreWrong": {
+    "A": "ATC radar positions are not transmitted to the FMC for navigation.",
+    "C": "Heading and airspeed alone (dead reckoning) would drift badly and are not the FMC method.",
+    "D": "A single unaided IRS accumulates error; the FMC cross-checks and updates with other sensors."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After a route and performance data are entered, how does the FMS guide the aircraft along the planned route?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It moves the control columns directly through the control display unit."
+   },
+   {
+    "id": "B",
+    "text": "It sends the route to ATC, which then steers the aircraft by radar vectors."
+   },
+   {
+    "id": "C",
+    "text": "It controls only the engines, leaving all steering to the pilots."
+   },
+   {
+    "id": "D",
+    "text": "It generates lateral (LNAV) and vertical (VNAV) steering commands that are sent to the flight guidance system (autopilot and flight director)."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FMS is a guidance computer: it computes LNAV/VNAV commands from the flight plan and position, and the flight guidance system executes them through the autopilot or displays them on the flight director.",
+   "whyOthersAreWrong": {
+    "A": "The CDU is only the interface; it has no direct connection to the control columns.",
+    "B": "ATC does not steer the aircraft along the FMS route; guidance is generated on board.",
+    "C": "The FMS also provides lateral and vertical steering, not engine control only."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-253-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.3",
+  "tcTopicTitle": "Autothrottle and thrust management systems – Theory, components and operation",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.3",
+    "title": "Autothrottle and thrust management systems – Theory, components and operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of an autothrottle system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To automatically position the thrust levers (through servos) to achieve and hold a selected thrust setting or airspeed."
+   },
+   {
+    "id": "B",
+    "text": "To automatically feather a propeller after an engine failure."
+   },
+   {
+    "id": "C",
+    "text": "To select the correct flap setting for takeoff and landing."
+   },
+   {
+    "id": "D",
+    "text": "To synchronize the propellers of a multi-engine aircraft."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.3",
+    "locator": "TP 14038E AV 25.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The autothrottle drives the thrust levers with servo motors so that engine thrust follows the mode selected on the thrust management system, for example holding a target speed or a takeoff/climb thrust limit.",
+   "whyOthersAreWrong": {
+    "B": "Feathering is a propeller control function, not an autothrottle function.",
+    "C": "Flap selection remains a pilot action; the autothrottle works only on thrust.",
+    "D": "Propeller synchronization is a separate propeller system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-253-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.3",
+  "tcTopicTitle": "Autothrottle and thrust management systems – Theory, components and operation",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.3",
+    "title": "Autothrottle and thrust management systems – Theory, components and operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is in level flight with the autopilot holding altitude and the autothrottle in speed (SPD) mode. Drag increases as flaps are selected. What does the autothrottle do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It decreases thrust to help the aircraft descend."
+   },
+   {
+    "id": "B",
+    "text": "It disconnects, because flap selection is not permitted with the autothrottle engaged."
+   },
+   {
+    "id": "C",
+    "text": "It increases thrust as required to maintain the selected airspeed."
+   },
+   {
+    "id": "D",
+    "text": "It holds the thrust levers fixed and lets the airspeed decrease."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.3",
+    "locator": "TP 14038E AV 25.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In speed mode the autothrottle continuously adjusts thrust to hold the target speed; when drag rises, more thrust is needed to keep the same speed in level flight.",
+   "whyOthersAreWrong": {
+    "A": "The aircraft is holding altitude, not descending; reducing thrust would lose speed.",
+    "B": "Flap selection during approach with the autothrottle engaged is a normal operation.",
+    "D": "Holding the levers fixed is the behaviour of a disengaged system, not of speed mode."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-253-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.3",
+  "tcTopicTitle": "Autothrottle and thrust management systems – Theory, components and operation",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.3",
+    "title": "Autothrottle and thrust management systems – Theory, components and operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which input is essential for an autothrottle operating in speed mode?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Radar altitude, so the system knows the height above the ground."
+   },
+   {
+    "id": "B",
+    "text": "Cabin altitude, so the system can protect the pressurization limits."
+   },
+   {
+    "id": "C",
+    "text": "Fuel temperature, so the system can prevent fuel freezing."
+   },
+   {
+    "id": "D",
+    "text": "Airspeed (from the air data system), so the system can compare actual speed with the target speed."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.3",
+    "locator": "TP 14038E AV 25.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Speed mode is a closed loop on airspeed: without a valid air data speed signal the autothrottle cannot compute the thrust correction.",
+   "whyOthersAreWrong": {
+    "A": "Radar altitude is used for functions such as autoland flare and retard, not for basic speed holding.",
+    "B": "Cabin altitude is a pressurization parameter, unrelated to thrust control.",
+    "C": "Fuel temperature is monitored for fuel system limits, not used by the autothrottle speed loop."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-254-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.4",
+  "tcTopicTitle": "Automatic landing system – Theory, components and operation",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.4",
+    "title": "Automatic landing system – Theory, components and operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During an automatic landing, the flare manoeuvre is initiated and controlled primarily on the basis of",
+  "options": [
+   {
+    "id": "A",
+    "text": "barometric altitude, measured by the altimeter."
+   },
+   {
+    "id": "B",
+    "text": "radio altitude, measured by the radio altimeter."
+   },
+   {
+    "id": "C",
+    "text": "GPS altitude, measured by the navigation receiver."
+   },
+   {
+    "id": "D",
+    "text": "the glideslope deviation signal alone."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.4",
+    "locator": "TP 14038E AV 25.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.4",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Flare height is small (tens of feet), so the autoland system uses the radio altimeter, which measures the actual height above the runway, to start and control the flare.",
+   "whyOthersAreWrong": {
+    "A": "Barometric altitude is referenced to sea level or the altimeter setting and is not accurate enough at flare heights.",
+    "C": "GPS altitude is not the primary flare reference in autoland systems.",
+    "D": "Glideslope deviation guides the approach path, but the flare itself is controlled by radio altitude."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-254-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.4",
+  "tcTopicTitle": "Automatic landing system – Theory, components and operation",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.4",
+    "title": "Automatic landing system – Theory, components and operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between a fail-passive and a fail-operational automatic landing system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "After a failure, a fail-passive system disengages without significant deviation and the pilot takes over; a fail-operational system continues the automatic landing."
+   },
+   {
+    "id": "B",
+    "text": "A fail-passive system can land in any weather, and a fail-operational system cannot land automatically."
+   },
+   {
+    "id": "C",
+    "text": "A fail-passive system uses two autopilots, and a fail-operational system uses one autopilot."
+   },
+   {
+    "id": "D",
+    "text": "A fail-passive system lands the aircraft on the runway centreline, and a fail-operational system lands beside the runway."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.4",
+    "locator": "TP 14038E AV 25.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.4",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fail-passive means a failure leaves the aircraft in a safe, controllable state but the automatic landing is abandoned; fail-operational means the remaining equipment completes the landing after a single failure.",
+   "whyOthersAreWrong": {
+    "B": "The terms describe behaviour after a failure, not weather capability by themselves.",
+    "C": "The number of autopilots varies by design; the definition is about the result after failure, not a fixed count.",
+    "D": "Both types aim for the runway centreline; landing beside the runway is not part of any definition."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-254-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.4",
+  "tcTopicTitle": "Automatic landing system – Theory, components and operation",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.4",
+    "title": "Automatic landing system – Theory, components and operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After touchdown during an autoland rollout, how is the aircraft kept on the runway centreline?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The flight management system steers the aircraft using the GPS taxi route."
+   },
+   {
+    "id": "B",
+    "text": "The guidance system uses the localizer signal to steer the aircraft through the rudder and nose wheel steering (rollout guidance)."
+   },
+   {
+    "id": "C",
+    "text": "The autothrottle steers the aircraft by differential thrust."
+   },
+   {
+    "id": "D",
+    "text": "The weather radar tracks the runway edge markings."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.4",
+    "locator": "TP 14038E AV 25.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.4",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rollout guidance continues to use localizer deviation after touchdown, commanding rudder and later nose wheel steering to track the centreline until the autopilot is disengaged.",
+   "whyOthersAreWrong": {
+    "A": "GPS taxi guidance is not the certified rollout method for autoland.",
+    "C": "Differential thrust is not used as the primary rollout steering method.",
+    "D": "Weather radar cannot see runway markings; it detects precipitation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-255-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.5",
+  "tcTopicTitle": "Mach trim system – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.5",
+    "title": "Mach trim system – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What tendency does a Mach trim system compensate for?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The nose-up pitching tendency that occurs at low airspeeds."
+   },
+   {
+    "id": "B",
+    "text": "The rolling tendency caused by asymmetric thrust."
+   },
+   {
+    "id": "C",
+    "text": "The nose-down pitching tendency (Mach tuck) that occurs at high Mach numbers."
+   },
+   {
+    "id": "D",
+    "text": "The yawing tendency caused by Dutch roll."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.5",
+    "locator": "TP 14038E AV 25.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.5",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "At high Mach, the wing centre of pressure moves aft and downwash changes produce a nose-down (tuck) tendency; Mach trim automatically applies compensating trim.",
+   "whyOthersAreWrong": {
+    "A": "Low-speed pitch behaviour is a stability matter handled by normal trim, not Mach trim.",
+    "B": "Asymmetric thrust effects are handled by the pilot/rudder, not Mach trim.",
+    "D": "Dutch roll is damped by the yaw damper, not by Mach trim."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-255-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.5",
+  "tcTopicTitle": "Mach trim system – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.5",
+    "title": "Mach trim system – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As Mach number increases above the Mach trim engagement threshold, the Mach trim system typically",
+  "options": [
+   {
+    "id": "A",
+    "text": "moves the horizontal stabilizer (or elevator trim) gradually in the nose-up direction to compensate for Mach tuck."
+   },
+   {
+    "id": "B",
+    "text": "moves the rudder to counteract the change in directional stability."
+   },
+   {
+    "id": "C",
+    "text": "extends the speed brakes to limit the Mach number."
+   },
+   {
+    "id": "D",
+    "text": "reduces engine thrust to takeoff power."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.5",
+    "locator": "TP 14038E AV 25.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.5",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Mach trim is scheduled with Mach number: the faster the aircraft flies in the high-Mach range, the more nose-up trim the system applies automatically through the pitch trim system.",
+   "whyOthersAreWrong": {
+    "B": "The compensation is in the pitch axis, applied through pitch trim, not the rudder.",
+    "C": "Speed brakes are a pilot-selected drag device, not part of Mach trim.",
+    "D": "Thrust changes are not the Mach trim compensation method."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-255-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.5",
+  "tcTopicTitle": "Mach trim system – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.5",
+    "title": "Mach trim system – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "From which source does the Mach trim system obtain its primary scheduling input?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Indicated airspeed from the standby airspeed indicator."
+   },
+   {
+    "id": "B",
+    "text": "Angle of attack from the stall warning vane."
+   },
+   {
+    "id": "C",
+    "text": "Altitude from the radio altimeter."
+   },
+   {
+    "id": "D",
+    "text": "Mach number computed by the air data computer."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.5",
+    "locator": "TP 14038E AV 25.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.5",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Mach trim is a function of Mach number, which is computed by the air data computer from pitot and static pressures and supplied to the trim system.",
+   "whyOthersAreWrong": {
+    "A": "The standby indicator is a backup display; it does not feed the trim system.",
+    "B": "Angle of attack drives stall warning, not Mach trim scheduling.",
+    "C": "Radio altitude is only valid at low height and is not a Mach trim input."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,1 +1,1226 @@
-[]
+[
+ {
+  "id": "AV-280-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which instruments operate from the pitot-static system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The attitude indicator, the heading indicator and the turn coordinator."
+   },
+   {
+    "id": "B",
+    "text": "The airspeed indicator, the altimeter and the vertical speed indicator."
+   },
+   {
+    "id": "C",
+    "text": "The radio altimeter, the Machmeter and the clock."
+   },
+   {
+    "id": "D",
+    "text": "The engine instruments and the fuel quantity indicators."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The three pressure instruments — ASI, altimeter and VSI — are driven by pitot and/or static pressure; the gyroscopic instruments are driven by vacuum or electrical power.",
+   "whyOthersAreWrong": {
+    "A": "Those are gyroscopic instruments; they do not use pitot-static pressure.",
+    "C": "The radio altimeter is a radar system, and the clock is electrical; only the Machmeter in that list uses air pressures.",
+    "D": "Engine and fuel instruments use their own sensors, not the pitot-static system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the altimeter setting in the Kollsman window of an altimeter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It adjusts the altimeter for temperature errors in the static line."
+   },
+   {
+    "id": "B",
+    "text": "It converts the indicated altitude into radio altitude."
+   },
+   {
+    "id": "C",
+    "text": "It sets the reference pressure so the altimeter indicates altitude relative to the current local pressure datum."
+   },
+   {
+    "id": "D",
+    "text": "It sets the maximum altitude the altimeter can display."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The altimeter is an aneroid barometer: setting the current altimeter setting (QNH) in the Kollsman window makes its zero reference match local sea-level pressure so indications read altitude above sea level.",
+   "whyOthersAreWrong": {
+    "A": "The setting corrects the pressure reference, not temperature errors in the plumbing.",
+    "B": "Radio altitude comes from the radio altimeter; the barometric altimeter cannot provide it.",
+    "D": "The window does not limit the instrument's range; it shifts the reference datum."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which two properties of a spinning gyroscope are used in flight instruments?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rigidity in space and precession."
+   },
+   {
+    "id": "B",
+    "text": "Inertia and friction."
+   },
+   {
+    "id": "C",
+    "text": "Magnetism and induction."
+   },
+   {
+    "id": "D",
+    "text": "Elasticity and resonance."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Gyroscopic instruments work because a spinning rotor resists changes to its axis (rigidity in space) and responds to applied forces 90 degrees later in the direction of rotation (precession).",
+   "whyOthersAreWrong": {
+    "B": "Friction is a source of error in gyros, not a working principle.",
+    "C": "Magnetism and induction are electrical principles used in other devices, not in gyro operation.",
+    "D": "Elasticity and resonance are not the properties exploited by gyroscopic instruments."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The static ports become completely blocked during flight. What happens to the altimeter and the vertical speed indicator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The altimeter reads zero, and the VSI shows a continuous climb."
+   },
+   {
+    "id": "B",
+    "text": "Both instruments continue to work normally using pitot pressure."
+   },
+   {
+    "id": "C",
+    "text": "The altimeter freezes, and the VSI shows the correct rate of climb."
+   },
+   {
+    "id": "D",
+    "text": "The altimeter freezes at the altitude where the blockage occurred, and the VSI reads zero."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Both instruments depend on static pressure: with the pressure trapped, the altimeter cannot sense altitude change and the VSI sees no pressure change, so it reads zero.",
+   "whyOthersAreWrong": {
+    "A": "The altimeter does not go to zero; it holds the trapped-pressure altitude.",
+    "B": "Pitot pressure feeds only the airspeed indicator; it cannot substitute for static pressure in the other two instruments.",
+    "C": "The VSI works by sensing the rate of change of static pressure, so a blocked static line forces it to zero."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the ATC transponder obtain the altitude it reports in Mode C?",
+  "options": [
+   {
+    "id": "A",
+    "text": "From the radio altimeter, which measures height above the ground."
+   },
+   {
+    "id": "B",
+    "text": "From the GPS receiver, which computes geometric altitude."
+   },
+   {
+    "id": "C",
+    "text": "From an encoding altimeter or air data source that supplies the aircraft pressure altitude in digital (coded) form."
+   },
+   {
+    "id": "D",
+    "text": "From the pilot, who sets the altitude on the transponder panel."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Mode C altitude reporting uses pressure altitude provided by an encoding altimeter or the air data computer, referenced to 29.92 inHg so ATC can apply its own correction.",
+   "whyOthersAreWrong": {
+    "A": "Mode C reports pressure altitude, not height above terrain.",
+    "B": "GPS geometric altitude is not the Mode C source.",
+    "D": "The pilot selects codes and modes, not the reported altitude value."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a turn coordinator differ from the older turn-and-bank indicator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is driven by static pressure instead of by a gyro."
+   },
+   {
+    "id": "B",
+    "text": "Its gyro is mounted tilted (canted) so it senses both rate of roll and rate of turn."
+   },
+   {
+    "id": "C",
+    "text": "It displays the angle of bank directly on a degree scale."
+   },
+   {
+    "id": "D",
+    "text": "It senses only rate of turn, like the turn-and-bank indicator."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The turn coordinator's gyro is canted about 30 degrees, making the instrument respond to roll rate as well as turn rate, which gives a quicker and more useful indication when entering a turn.",
+   "whyOthersAreWrong": {
+    "A": "The turn coordinator is a gyroscopic instrument (electric or vacuum driven), not a pressure instrument.",
+    "C": "It indicates turn rate with a symbolic aircraft/needle, not a bank angle scale.",
+    "D": "Sensing turn only describes the older turn-and-bank; the canted gyro adds roll sensing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an attitude indicator, the gyro rotor spins with its axis vertical. What does this provide?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A stable reference for heading indications only."
+   },
+   {
+    "id": "B",
+    "text": "A measurement of the rate of turn."
+   },
+   {
+    "id": "C",
+    "text": "A measurement of vertical speed."
+   },
+   {
+    "id": "D",
+    "text": "A stable reference for pitch and bank (roll) indications, using rigidity in space."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The attitude indicator's vertically mounted gyro stays fixed in space while the aircraft pitches and rolls around it, giving the pilot an artificial horizon reference.",
+   "whyOthersAreWrong": {
+    "A": "Heading reference comes from the directional gyro, whose axis is horizontal.",
+    "B": "Rate of turn is shown by the turn coordinator.",
+    "C": "Vertical speed is a pitot-static instrument, not a gyro instrument."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The pitot tube inlet and its drain hole both become blocked in flight (for example by ice). The trapped pressure stays in the pitot line. How will the airspeed indicator behave as the aircraft climbs?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It will act like an altimeter: the indicated airspeed will increase as the aircraft climbs, even at constant true airspeed."
+   },
+   {
+    "id": "B",
+    "text": "It will read zero for the rest of the flight."
+   },
+   {
+    "id": "C",
+    "text": "It will read correctly, because static pressure compensates for the blockage."
+   },
+   {
+    "id": "D",
+    "text": "It will decrease steadily to zero as the aircraft climbs."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With both openings sealed, pitot pressure is trapped. As the aircraft climbs, static pressure falls, so the differential seen by the ASI grows and the indication rises like an altimeter — a classic pitot blockage signature.",
+   "whyOthersAreWrong": {
+    "B": "Zero indication occurs when only the ram inlet is blocked and the drain stays open, letting the trapped pressure escape.",
+    "C": "Static pressure cannot compensate; it is the falling static pressure that creates the false increase.",
+    "D": "The indication increases, not decreases, because the differential pressure increases with altitude."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the standby attitude indicator have its own independent power source (internal battery or dedicated supply)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "So that it can be brighter than the main instruments at night."
+   },
+   {
+    "id": "B",
+    "text": "So that it does not need a gyro."
+   },
+   {
+    "id": "C",
+    "text": "So that a reliable attitude reference remains available after a total failure of the main electrical generation system."
+   },
+   {
+    "id": "D",
+    "text": "So that it can also serve as the standby compass."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standby attitude indicator is the last-resort flight reference; an independent power supply keeps it running when the main buses are lost.",
+   "whyOthersAreWrong": {
+    "A": "Brightness is controlled by lighting circuits; it is not the reason for the independent supply.",
+    "B": "It still contains a gyro (or solid-state equivalent); the battery powers it.",
+    "D": "Heading standby is provided by the magnetic standby compass, a separate instrument."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a Machmeter measure to indicate Mach number?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The ratio between total air temperature and static air temperature only."
+   },
+   {
+    "id": "B",
+    "text": "The difference between indicated and calibrated airspeed."
+   },
+   {
+    "id": "C",
+    "text": "The speed of the aircraft over the ground."
+   },
+   {
+    "id": "D",
+    "text": "The ratio between pitot (impact) pressure and static pressure."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Mach number is a function of the pressure ratio Pt/Ps, so the Machmeter is a pressure instrument comparing pitot and static pressures (with the air data computer doing the same calculation in modern systems).",
+   "whyOthersAreWrong": {
+    "A": "Temperature is used by the ADC for true airspeed and temperature outputs, but the Machmeter works on the pressure ratio.",
+    "B": "The difference between IAS and CAS is an error correction, not a Mach measurement.",
+    "C": "Ground speed depends on wind and is a navigation value, not a Machmeter input."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which inputs does an air data computer (ADC) require to perform its computations?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Radar altitude, GPS position and magnetic heading."
+   },
+   {
+    "id": "B",
+    "text": "Pitot pressure, static pressure and total air temperature (TAT)."
+   },
+   {
+    "id": "C",
+    "text": "Fuel quantity, engine torque and cabin pressure."
+   },
+   {
+    "id": "D",
+    "text": "Localizer deviation, glideslope deviation and marker signals."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ADC is a pneumatic/temperature computer: from pitot and static pressures and the TAT probe it derives all the air data outputs.",
+   "whyOthersAreWrong": {
+    "A": "Those are navigation and radio altimeter data, not air data inputs.",
+    "C": "Fuel and engine data belong to other systems and are not used for air data computation.",
+    "D": "ILS signals are navigation receiver outputs, unrelated to the ADC."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which set of outputs is produced by an air data computer?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Computed airspeed, Mach number, pressure altitude, vertical speed and corrected temperature data."
+   },
+   {
+    "id": "B",
+    "text": "Hydraulic pressure, brake temperature and tire pressure."
+   },
+   {
+    "id": "C",
+    "text": "Cabin altitude, differential pressure and outflow valve position."
+   },
+   {
+    "id": "D",
+    "text": "Transponder codes, SELCAL codes and ACARS messages."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ADC converts its three inputs into the full set of air data parameters used by instruments, autopilots, FMS and transponder altitude reporting.",
+   "whyOthersAreWrong": {
+    "B": "Those are landing gear and brake system parameters, not air data outputs.",
+    "C": "Cabin pressurization values come from the pressurization controller, not the ADC.",
+    "D": "Codes and messages belong to communication systems, not to the ADC."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a modern air data system with air data modules (ADMs), what do the modules do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They amplify the pneumatic pressures before sending them to the instruments."
+   },
+   {
+    "id": "B",
+    "text": "They convert the pneumatic pitot and static pressures into digital electrical signals close to the pressure sources."
+   },
+   {
+    "id": "C",
+    "text": "They store the air data for the flight data recorder."
+   },
+   {
+    "id": "D",
+    "text": "They heat the pitot tubes to prevent icing."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ADMs are remote pressure transducers: short pneumatic lines feed them, and they send digital air data (typically on ARINC 429) to the ADIRU/ADC and displays, reducing long pneumatic runs.",
+   "whyOthersAreWrong": {
+    "A": "Pressures are transduced, not amplified pneumatically.",
+    "C": "Data recording is the FDR system's function; ADMs are live data sources.",
+    "D": "Pitot heating is done by electrical heating elements in the probes, not by the ADMs."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is static source error correction (SSEC) in an air data computer?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A correction for leaks in the static lines found during a leak test."
+   },
+   {
+    "id": "B",
+    "text": "A correction applied to the altimeter setting entered by the crew."
+   },
+   {
+    "id": "C",
+    "text": "A correction applied to the measured static pressure to compensate for the aerodynamic position error of the static ports."
+   },
+   {
+    "id": "D",
+    "text": "A correction for the temperature of the static port heater."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Static ports sense a pressure slightly different from free-stream static because of airflow around the fuselage; the ADC applies a calibrated SSEC so altitude and airspeed are accurate.",
+   "whyOthersAreWrong": {
+    "A": "SSEC is an aerodynamic correction, not a leak compensation; leaks are a maintenance defect.",
+    "B": "The crew's altimeter setting is applied in the display/altimeter, not part of SSEC.",
+    "D": "Port heating prevents icing; it is not a pressure correction factor."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In flight, the captain's and first officer's altimeters (fed by different ADCs) disagree by several hundred feet, while the standby altimeter agrees with the first officer's. What is the most likely cause?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A fault in the captain's air data channel, such as a blocked or leaking static line to ADC 1 or an ADC 1 failure."
+   },
+   {
+    "id": "B",
+    "text": "Both ADCs have failed at the same time."
+   },
+   {
+    "id": "C",
+    "text": "The altimeter setting in the Kollsman windows is different because one pilot set QNH and the other set QFE."
+   },
+   {
+    "id": "D",
+    "text": "The radio altimeter is interfering with the barometric altimeters."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Two independent sources agreeing (ADC 2 and the standby, which uses its own static source) isolate the disagreement to the captain's channel: its static line or its ADC. Common causes are blockage, leaks or an ADC fault.",
+   "whyOthersAreWrong": {
+    "B": "If both ADCs had failed, the standby would not agree with one of them in this pattern.",
+    "C": "A setting difference is possible on the ground check, but several hundred feet of difference points to a system fault; the standby agreeing with one side confirms a channel fault rather than a setting issue alone.",
+    "D": "The radio altimeter does not feed or interfere with barometric altitude."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Besides the flight deck displays, which aircraft system receives pressure altitude data from the ADC for ATC purposes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The weather radar, for tilt control."
+   },
+   {
+    "id": "B",
+    "text": "The ELT, for position reporting."
+   },
+   {
+    "id": "C",
+    "text": "The CVR, for altitude announcements."
+   },
+   {
+    "id": "D",
+    "text": "The ATC transponder, for Mode C and Mode S altitude reporting."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The transponder's altitude replies come from the air data system (encoding altimeter or ADC output), referenced to standard pressure so ATC receives pressure altitude.",
+   "whyOthersAreWrong": {
+    "A": "Radar tilt is controlled by the crew or by stabilization inputs, not by ADC pressure altitude reporting.",
+    "B": "The ELT reports identity and (on some models) position from its own receiver, not ADC altitude.",
+    "C": "The CVR records audio; it does not use altitude data."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the ADC need total air temperature (TAT) as an input?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To control the temperature of the cockpit displays."
+   },
+   {
+    "id": "B",
+    "text": "To operate the engine anti-ice system automatically."
+   },
+   {
+    "id": "C",
+    "text": "To compute static air temperature (correcting for ram rise) and true airspeed from the measured pressures and Mach."
+   },
+   {
+    "id": "D",
+    "text": "To measure the temperature inside the ADC for cooling control."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air temperature changes air density: with TAT and Mach, the ADC removes the ram-rise effect to get SAT and computes TAS, which the FMS and displays require.",
+   "whyOthersAreWrong": {
+    "A": "Display temperature control is an equipment cooling function, not an ADC computation input use.",
+    "B": "Anti-ice is controlled by its own system and ice detectors/switches, not by the ADC's TAT input.",
+    "D": "The TAT probe measures outside air total temperature, not the ADC's internal temperature."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After an ADC failure, the affected side's airspeed and altitude displays are restored by air data switching. What has happened?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The failed ADC has been repaired in flight by the switching system."
+   },
+   {
+    "id": "B",
+    "text": "The displays on the failed side have been switched to use the remaining (alternate) ADC as their data source."
+   },
+   {
+    "id": "C",
+    "text": "The displays now use GPS data instead of air data."
+   },
+   {
+    "id": "D",
+    "text": "The standby instruments have been connected to the main displays."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air data reversionary switching lets one ADC supply both sides' displays when the other fails, so the crew keeps full indications (with a flag/annunciation that a single source is in use).",
+   "whyOthersAreWrong": {
+    "A": "Switching does not repair the failed unit; it only changes the data source.",
+    "C": "GPS cannot replace pressure-based airspeed and altitude for the primary displays.",
+    "D": "The standby instruments remain independent; they are not connected to drive the main displays."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

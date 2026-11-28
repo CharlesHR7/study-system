@@ -9,11 +9,11 @@ import AdvancedEngine, {
 } from '@/components/study/AdvancedEngine';
 
 // ✅ IMPORTS ALINHADOS COM A PASTA data/avionics/systems (GUIA TC)
-import sec24 from '../../../../../data/avionics/systems/24.json';
-import sec25 from '../../../../../data/avionics/systems/25.json';
-import sec26 from '../../../../../data/avionics/systems/26.json';
-import sec27 from '../../../../../data/avionics/systems/27.json';
-import sec28 from '../../../../../data/avionics/systems/28.json';
+import sec24 from '../../../../../data/e/e-rating/24.json';
+import sec25 from '../../../../../data/e/e-rating/25.json';
+import sec26 from '../../../../../data/e/e-rating/26.json';
+import sec27 from '../../../../../data/e/e-rating/27.json';
+import sec28 from '../../../../../data/e/e-rating/28.json';
 
 // ✅ SECTIONS PARA O ADVANCEDENGINE (GUIA OFICIAL TC)
 const sections: DeckSection[] = [

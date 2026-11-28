@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
 
@@ -413,6 +414,7 @@ function AdvancedEngine({
   examCost = 1,
   defaultTestQuestionCount = 50,
 }: AdvancedEngineProps) {
+  const { t } = useLang();
   const sectionIds = useMemo(() => sections.map((s) => s.id), [sections]);
 
   const [selectedSections, setSelectedSections] = useState<string[]>(() =>
@@ -1144,7 +1146,7 @@ function AdvancedEngine({
 
           <GlassCard>
             <CardHeader>
-              <CardTitle className="text-white">Available credits</CardTitle>
+              <CardTitle className="text-white">{t('stCredits')}</CardTitle>
               <CardDescription className="text-white/70">
                 Test mode consumes credits; Practice and Flashcards are free.
               </CardDescription>
@@ -1224,7 +1226,7 @@ function AdvancedEngine({
 
           <GlassCard>
             <CardHeader>
-              <CardTitle className="text-white">Sections</CardTitle>
+              <CardTitle className="text-white">{t('stSections')}</CardTitle>
               <CardDescription className="text-white/70">
                 Select one or more sections to build the study deck.
               </CardDescription>
@@ -1339,18 +1341,18 @@ function AdvancedEngine({
 
           <GlassCard>
             <CardHeader>
-              <CardTitle className="text-white">Study modes</CardTitle>
+              <CardTitle className="text-white">{t('stModes')}</CardTitle>
               <CardDescription className="text-white/70">
-                Choose how you want to study this deck.
+                {t('stModesSub')}
               </CardDescription>
             </CardHeader>
 
             <CardContent className="space-y-4">
               <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
                 <div>
-                  <p className="font-semibold text-white">Flashcard mode</p>
+                  <p className="font-semibold text-white">{t('stFlash')}</p>
                   <p className="text-xs text-white/70">
-                    Shows the correct answer and explanation immediately.
+                    {t('stFlashSub')}
                   </p>
                 </div>
                 <Button
@@ -1358,15 +1360,15 @@ function AdvancedEngine({
                   onClick={() => handleStartQuiz('flashcard')}
                   className={primaryBtn}
                 >
-                  Start
+                  {t('stStart')}
                 </Button>
               </div>
 
               <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
                 <div>
-                  <p className="font-semibold text-white">Practice mode</p>
+                  <p className="font-semibold text-white">{t('stPractice')}</p>
                   <p className="text-xs text-white/70">
-                    Multiple choice with instant feedback. Free, unlimited.
+                    {t('stPracticeSub')}
                   </p>
                 </div>
                 <Button
@@ -1374,15 +1376,15 @@ function AdvancedEngine({
                   onClick={() => handleStartQuiz('practice')}
                   className={primaryBtn}
                 >
-                  Start
+                  {t('stStart')}
                 </Button>
               </div>
 
               <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
                 <div>
-                  <p className="font-semibold text-white">Test mode</p>
+                  <p className="font-semibold text-white">{t('stTest')}</p>
                   <p className="text-xs text-white/70">
-                    Timed exam. Unanswered questions count as incorrect.
+                    {t('stTestSub')}
                     {enableCredits && (
                       <>
                         {' '}
@@ -1400,7 +1402,7 @@ function AdvancedEngine({
                   onClick={() => handleStartQuiz('test')}
                   className={primaryBtn}
                 >
-                  Start
+                  {t('stStart')}
                 </Button>
               </div>
             </CardContent>
@@ -1410,7 +1412,7 @@ function AdvancedEngine({
             <Button asChild variant="outline" size="sm" className={outlineBtn}>
               <Link href={backHref ?? ROUTES.appHub} className="flex items-center">
                 <ArrowLeft className="mr-2 h-4 w-4" />
-                Back
+                {t('stBack')}
               </Link>
             </Button>
             <span className="truncate">{deckLabel}</span>
@@ -1446,17 +1448,17 @@ function AdvancedEngine({
                 {isFlashcard ? (
                   <>
                     <BookOpen className="w-3 h-3" />
-                    <span>Flashcard mode</span>
+                    <span>{t('stFlash')}</span>
                   </>
                 ) : studyMode === 'practice' ? (
                   <>
                     <Brain className="w-3 h-3" />
-                    <span>Practice mode</span>
+                    <span>{t('stPractice')}</span>
                   </>
                 ) : (
                   <>
                     <Trophy className="w-3 h-3" />
-                    <span>Test mode</span>
+                    <span>{t('stTest')}</span>
                   </>
                 )}
               </div>
@@ -1563,11 +1565,22 @@ function AdvancedEngine({
                     </div>
                   )}
 
+                  <div className="text-right">
+                    <a
+                      href={`/app/feedback?type=question&qid=${encodeURIComponent(
+                        (currentQuestion as any)?.id ?? '',
+                      )}`}
+                      className="text-xs text-white/50 underline hover:text-white/85"
+                    >
+                      {t('stReportQ')}
+                    </a>
+                  </div>
+
                   <div className="grid gap-2 text-xs text-white/70 md:grid-cols-2">
                     {primaryRef?.locator && (
                       <p>
                         <span className="font-semibold text-white/90">
-                          Reference:{' '}
+                          {t('stReference')}{' '}
                         </span>
                         {primaryRef.locator}
                       </p>
@@ -1631,13 +1644,13 @@ function AdvancedEngine({
 
                       <div>
                         <p className="font-semibold">
-                          {isCorrect ? 'Correct!' : 'Incorrect.'}
+                          {isCorrect ? t('stCorrect') : t('stIncorrect')}
                         </p>
 
                         {!isCorrect && (
                           <>
                             <p className="mt-1">
-                              Correct answer:{' '}
+                              {t('stCorrectAnswer')}{' '}
                               <span className="font-semibold">
                                 {currentQuestion.correctAnswer}.{' '}
                                 {
@@ -1657,7 +1670,7 @@ function AdvancedEngine({
                             {primaryRef?.locator && (
                               <p className="mt-2 text-xs text-white/80">
                                 <span className="font-semibold">
-                                  Reference:{' '}
+                                  {t('stReference')}{' '}
                                 </span>
                                 {primaryRef.locator}
                               </p>
@@ -1678,15 +1691,15 @@ function AdvancedEngine({
                 onClick={handlePreviousQuestion}
                 className={outlineBtn}
               >
-                Previous
+                {t('stPrev')}
               </Button>
 
               <Button onClick={handleNextQuestion} className={primaryBtn}>
                 {currentQuestionIndex === questions.length - 1
                   ? isTest
-                    ? 'Finish test'
-                    : 'Finish'
-                  : 'Next'}
+                    ? t('stFinishTest')
+                    : t('stFinish')
+                  : t('stNext')}
               </Button>
             </CardFooter>
           </GlassCard>
@@ -1728,10 +1741,10 @@ function AdvancedEngine({
               </div>
               <div className="space-y-2">
                 <CardTitle className="text-2xl font-bold text-white">
-                  Practice Summary – {moduleTitle}
+                  {t('rsPracticeSummary')} – {moduleTitle}
                 </CardTitle>
                 <CardDescription className="text-sm text-white/70">
-                  Use this to attack your weak questions.
+                  {t('rsAttack')}
                 </CardDescription>
               </div>
             </CardHeader>
@@ -1742,20 +1755,20 @@ function AdvancedEngine({
                   <p className="text-3xl font-bold tracking-tight text-white">
                     {percentage}%{' '}
                     <span className="text-sm font-normal text-white/70">
-                      correct in this practice
+                      {t('rsCorrectIn')}
                     </span>
                   </p>
                   <ul className="space-y-1 text-sm text-white/70">
                     <li>
-                      • Total questions in deck:{' '}
+                      • {t('rsTotal')}{' '}
                       <span className="font-medium text-white">{total}</span>
                     </li>
                     <li>
-                      • Answered:{' '}
+                      • {t('rsAnswered')}{' '}
                       <span className="font-medium text-white">{answered}</span>
                     </li>
                     <li>
-                      • Unanswered:{' '}
+                      • {t('rsUnanswered')}{' '}
                       <span className="font-medium text-white">{unanswered}</span>
                     </li>
                     <li>
@@ -1763,7 +1776,7 @@ function AdvancedEngine({
                       <span className="font-medium text-white">{correct}</span>
                     </li>
                     <li>
-                      • Incorrect:{' '}
+                      • {t('rsIncorrect')}{' '}
                       <span className="font-medium text-white">{incorrect}</span>
                     </li>
                   </ul>
@@ -1820,7 +1833,7 @@ function AdvancedEngine({
                             </span>
                           </p>
                           <p className="mb-1 text-white/80">
-                            Correct answer:{' '}
+                            {t('stCorrectAnswer')}{' '}
                             <span className="font-semibold text-white">
                               {question.correctAnswer}.{' '}
                               {question.options[question.correctAnswer]}
@@ -1857,7 +1870,7 @@ function AdvancedEngine({
                   disabled={userAnswers.filter((a) => !a.isCorrect).length === 0}
                   onClick={handlePracticeOnlyIncorrect}
                 >
-                  Study only the questions I got wrong
+                  {t('rsStudyWrong')}
                 </Button>
               </div>
 
@@ -1917,7 +1930,7 @@ function AdvancedEngine({
               </div>
               <div className="space-y-2">
                 <CardTitle className="text-3xl font-bold text-white">
-                  Test Results – {moduleTitle}
+                  {t('rsTestSummary')} – {moduleTitle}
                 </CardTitle>
                 <CardDescription className="text-base text-white/70">
                   Unofficial TC-style feedback (for study only).
@@ -1947,7 +1960,7 @@ function AdvancedEngine({
                       {pass ? 'PASS' : 'FAIL'} (pass mark {passMark}%)
                     </span>
                     <span className="text-xs text-white/60">
-                      Unanswered count as incorrect
+                      {t('rsUnansweredCount')}
                     </span>
                   </div>
 
@@ -1956,17 +1969,17 @@ function AdvancedEngine({
                   </p>
                   <ul className="space-y-1 text-sm text-white/70">
                     <li>
-                      • Answered:{' '}
+                      • {t('rsAnswered')}{' '}
                       <span className="font-medium text-white">{answered}</span>
                     </li>
                     <li>
-                      • Unanswered:{' '}
+                      • {t('rsUnanswered')}{' '}
                       <span className="font-medium text-white">
                         {unanswered}
                       </span>
                     </li>
                     <li>
-                      • Incorrect:{' '}
+                      • {t('rsIncorrect')}{' '}
                       <span className="font-medium text-white">{incorrect}</span>
                     </li>
                   </ul>

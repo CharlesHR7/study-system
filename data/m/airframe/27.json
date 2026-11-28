@@ -1,1 +1,917 @@
- [] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Batteries — theory, construction, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Batteries — theory, construction, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, para. 11-18 — lead-acid battery specific gravity",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-270-001",
+  "stem": "A U.S.-manufactured lead-acid aircraft battery is considered fully charged when a hydrometer reading of its electrolyte (temperature-corrected) is between",
+  "options": [
+   {
+    "id": "A",
+    "text": "1.100 and 1.150"
+   },
+   {
+    "id": "B",
+    "text": "1.200 and 1.220"
+   },
+   {
+    "id": "C",
+    "text": "1.275 and 1.300"
+   },
+   {
+    "id": "D",
+    "text": "1.350 and 1.400"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "AC 43.13-1B states that U.S.-manufactured lead-acid batteries are fully charged when the specific gravity reads between 1.275 and 1.300; about 1.240 indicates roughly 1/3 discharged and about 1.200 roughly 2/3 discharged.",
+   "whyOthersAreWrong": {
+    "A": "1.100–1.150 is far below a charged battery's electrolyte density.",
+    "B": "1.200–1.220 corresponds to a heavily discharged battery, not a full charge.",
+    "D": "1.350–1.400 is above the normal range for aircraft lead-acid electrolyte."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Batteries — theory, construction, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Batteries — theory, construction, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, Section 2 — nickel-cadmium batteries",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-270-002",
+  "stem": "The state of charge of a nickel-cadmium (NiCad) battery cannot be determined with a hydrometer because",
+  "options": [
+   {
+    "id": "A",
+    "text": "a NiCad battery contains no liquid electrolyte"
+   },
+   {
+    "id": "B",
+    "text": "NiCad cells are always sealed against inspection"
+   },
+   {
+    "id": "C",
+    "text": "NiCad electrolyte is too corrosive for any hydrometer"
+   },
+   {
+    "id": "D",
+    "text": "the specific gravity of its potassium hydroxide electrolyte does not change with the state of charge"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "In a NiCad cell the potassium hydroxide electrolyte does not take part in the reaction in a way that changes its density, so its specific gravity stays the same charged or discharged. State of charge is found by a controlled discharge test following the manufacturer's instructions.",
+   "whyOthersAreWrong": {
+    "A": "Vented NiCad batteries do contain liquid electrolyte (potassium hydroxide).",
+    "C": "Hydrometer use is not the issue; the reading simply does not vary with charge, so it tells nothing.",
+    "B": "Many aircraft NiCad batteries are vented and serviceable; sealing is not the reason."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Batteries — theory, construction, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Batteries — theory, construction, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft electrical systems",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-270-003",
+  "stem": "Each cell of a lead-acid battery produces approximately 2 volts. A 24-volt lead-acid aircraft battery therefore contains",
+  "options": [
+   {
+    "id": "A",
+    "text": "6 cells connected in parallel"
+   },
+   {
+    "id": "B",
+    "text": "12 cells connected in series"
+   },
+   {
+    "id": "C",
+    "text": "24 cells connected in series"
+   },
+   {
+    "id": "D",
+    "text": "12 cells connected in parallel"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Cells in series add their voltages: 12 cells × about 2 volts = about 24 volts. (A 12-volt battery has 6 cells.)",
+   "whyOthersAreWrong": {
+    "A": "Parallel cells do not add voltage, and 6 cells would give about 12 volts in series.",
+    "C": "24 cells in series would give about 48 volts.",
+    "D": "12 cells in parallel would still give only about 2 volts, with more capacity."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Batteries — theory, construction, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.1",
+    "title": "Batteries — theory, construction, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, Section 2 — battery servicing safety",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-270-004",
+  "stem": "Lead-acid and nickel-cadmium batteries must never be serviced or stored in the same area, and tools must not be shared between them, because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the two battery types produce different voltages"
+   },
+   {
+    "id": "B",
+    "text": "even a small amount of one electrolyte contaminating the other battery type will damage it"
+   },
+   {
+    "id": "C",
+    "text": "NiCad batteries must be kept warmer than lead-acid batteries"
+   },
+   {
+    "id": "D",
+    "text": "their electrolyte levels are checked at different intervals"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Sulfuric acid (lead-acid) and potassium hydroxide (NiCad) are chemical opposites; cross-contamination neutralizes and ruins the electrolyte of either battery. AC 43.13-1B warns it is extremely dangerous to store or service the two types together.",
+   "whyOthersAreWrong": {
+    "A": "Voltage difference is not the hazard; chemical contamination is.",
+    "C": "Storage temperature is not the reason for segregation.",
+    "D": "Servicing intervals differ, but that does not require separate areas and tools."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "AC and DC electrical systems — theory, construction, inspection and application",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "AC and DC electrical systems — theory, construction, inspection and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, Glossary — rectifier",
+    "note": "Converted from the student's own study flashcards (card 23: a rectifier converts AC into DC). Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-270-005",
+  "stem": "A rectifier is a device that converts",
+  "options": [
+   {
+    "id": "A",
+    "text": "direct current into alternating current"
+   },
+   {
+    "id": "B",
+    "text": "electrical energy into mechanical energy"
+   },
+   {
+    "id": "C",
+    "text": "low voltage into high voltage"
+   },
+   {
+    "id": "D",
+    "text": "alternating current into direct current"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "A rectifier changes AC into DC — for example, a transformer-rectifier unit (TRU) supplies DC power from the aircraft's AC generators. (Converted from the student's flashcard: a rectifier converts alternating current into direct current.)",
+   "whyOthersAreWrong": {
+    "A": "Converting DC into AC is the job of an inverter, not a rectifier.",
+    "C": "Changing voltage level is the job of a transformer, and it works on AC.",
+    "B": "Electrical-to-mechanical conversion is what a motor does."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "AC and DC electrical systems — theory, construction, inspection and application",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "AC and DC electrical systems — theory, construction, inspection and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, Glossary — inverter",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-270-006",
+  "stem": "An inverter is fitted in an aircraft electrical system to",
+  "options": [
+   {
+    "id": "A",
+    "text": "convert DC from the battery/bus into AC for equipment that requires alternating current"
+   },
+   {
+    "id": "B",
+    "text": "convert AC into DC for battery charging"
+   },
+   {
+    "id": "C",
+    "text": "regulate the generator output voltage"
+   },
+   {
+    "id": "D",
+    "text": "step battery voltage down for the instrument lights"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "An inverter converts direct current to alternating current, supplying AC instruments and equipment when the AC generators are not running or on DC-only aircraft.",
+   "whyOthersAreWrong": {
+    "B": "AC-to-DC conversion is done by a rectifier (e.g., a TRU), not an inverter.",
+    "C": "Voltage regulation is the voltage regulator's function.",
+    "D": "Stepping voltage down is a transformer (AC) or resistor/dimmer function, not an inverter's."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "AC and DC electrical systems — theory, construction, inspection and application",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "AC and DC electrical systems — theory, construction, inspection and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, Glossary — transformer",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-270-007",
+  "stem": "A transformer in an aircraft electrical system can",
+  "options": [
+   {
+    "id": "A",
+    "text": "convert DC into AC"
+   },
+   {
+    "id": "B",
+    "text": "convert AC into DC"
+   },
+   {
+    "id": "C",
+    "text": "raise or lower AC voltage, and it works only on alternating current"
+   },
+   {
+    "id": "D",
+    "text": "store electrical energy like a battery"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A transformer works by electromagnetic induction between coils, which needs a constantly changing current — so it operates on AC only, stepping AC voltage up or down. It cannot convert DC to AC (that is an inverter) or AC to DC (that is a rectifier).",
+   "whyOthersAreWrong": {
+    "A": "DC-to-AC conversion is done by an inverter. A transformer fed with steady DC produces no output.",
+    "B": "AC-to-DC conversion is done by a rectifier.",
+    "D": "A transformer stores no useful energy; it transfers energy between circuits while changing the voltage."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "AC and DC electrical systems — theory, construction, inspection and application",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.2",
+    "title": "AC and DC electrical systems — theory, construction, inspection and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft electrical systems",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-270-008",
+  "stem": "The purpose of the voltage regulator in a generator system is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "keep the generator output voltage constant as engine speed and electrical load change"
+   },
+   {
+    "id": "B",
+    "text": "convert the generator's AC output into DC"
+   },
+   {
+    "id": "C",
+    "text": "disconnect the battery whenever the generator is online"
+   },
+   {
+    "id": "D",
+    "text": "limit the generator speed to a safe RPM"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The regulator controls the generator's field current so output voltage stays at the set value despite changes in RPM and load; without it, voltage would rise and fall with engine speed.",
+   "whyOthersAreWrong": {
+    "B": "A DC generator produces DC directly; an alternator's rectifiers do any AC-to-DC conversion, not the regulator.",
+    "C": "The battery normally stays connected to the bus as a buffer and backup.",
+    "D": "Generator speed is set by the engine drive (and a constant-speed drive on some aircraft), not by the voltage regulator."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Wiring — construction and inspection",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Wiring — construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, Section 5 — wire rating and voltage drop",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-270-009",
+  "stem": "When selecting the size (gauge) of an aircraft electrical wire for a circuit, the two main factors to consider are",
+  "options": [
+   {
+    "id": "A",
+    "text": "the current the wire must carry and the allowable voltage drop over its length"
+   },
+   {
+    "id": "B",
+    "text": "the colour of the insulation and the length of the wire"
+   },
+   {
+    "id": "C",
+    "text": "the type of circuit breaker and the bus voltage only"
+   },
+   {
+    "id": "D",
+    "text": "the wire's weight and its flexibility"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A wire must be large enough to carry the circuit current without overheating, and large enough that the voltage lost along its length stays within the allowable voltage drop for that circuit — both are checked with the AC 43.13-1B wire charts.",
+   "whyOthersAreWrong": {
+    "B": "Insulation colour is for identification, not sizing.",
+    "C": "Breaker rating follows from the wire size chosen; it does not by itself size the wire.",
+    "D": "Weight and flexibility are secondary considerations, not the sizing criteria."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Wiring — construction and inspection",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Wiring — construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, Sections 17–18 — wiring installation and conduit",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-270-010",
+  "stem": "Where a wire bundle passes through a bulkhead hole or near a sharp metal edge, the wiring must be protected by a grommet, clamp or conduit mainly to prevent",
+  "options": [
+   {
+    "id": "A",
+    "text": "voltage drop in the wire"
+   },
+   {
+    "id": "B",
+    "text": "chafing of the insulation, which could cause a short circuit or fire"
+   },
+   {
+    "id": "C",
+    "text": "radio interference from the wire"
+   },
+   {
+    "id": "D",
+    "text": "the wire from carrying too much current"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Vibration makes unprotected wire rub on structure; once the insulation is chafed through, the conductor can short to the airframe — a fire and failure hazard. Grommets, clamps and conduit prevent that damage.",
+   "whyOthersAreWrong": {
+    "A": "Protection against chafing does not change voltage drop.",
+    "C": "Interference is controlled by bonding, shielding and routing, not by grommets.",
+    "D": "Current is limited by the circuit protection device, not by mechanical protection."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Wiring — construction and inspection",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Wiring — construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, para. 11-51 — circuit breaker usage",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-270-011",
+  "stem": "Aircraft circuit breakers are designed primarily to protect",
+  "options": [
+   {
+    "id": "A",
+    "text": "the electrical component (black box) at the end of the circuit"
+   },
+   {
+    "id": "B",
+    "text": "the generator from overspeeding"
+   },
+   {
+    "id": "C",
+    "text": "the wire itself from overheating in case of an overload or short"
+   },
+   {
+    "id": "D",
+    "text": "the battery from being overcharged"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "AC 43.13-1B states circuit breakers are circuit protection for the wire, not for the black boxes or components; the breaker is sized so it opens before the wire can overheat.",
+   "whyOthersAreWrong": {
+    "A": "Protecting the component is a common misunderstanding; the protected item is the wiring.",
+    "B": "Breakers play no part in generator speed control.",
+    "D": "Overcharge protection is a function of the voltage regulator/overvoltage protection, not a load circuit breaker."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Wiring — construction and inspection",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Wiring — construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, para. 11-50 — resettable circuit protection devices",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-270-012",
+  "stem": "A 'trip-free' circuit breaker is one that",
+  "options": [
+   {
+    "id": "A",
+    "text": "can be held closed by the pilot during an overload to keep the equipment running"
+   },
+   {
+    "id": "B",
+    "text": "opens the circuit when an overload or fault exists, regardless of the position of its operating control"
+   },
+   {
+    "id": "C",
+    "text": "resets itself automatically at regular intervals"
+   },
+   {
+    "id": "D",
+    "text": "never needs to be replaced after tripping"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "AC 43.13-1B requires resettable breakers to be trip-free: they must open on overload or fault irrespective of the position of the operating control, so a fault cannot be overridden by holding the breaker in.",
+   "whyOthersAreWrong": {
+    "A": "That is the opposite of trip-free; holding a breaker closed on a fault is exactly what the design prevents.",
+    "C": "Automatic-reset breakers are not recommended as aircraft circuit protection.",
+    "D": "Trip-free describes how it trips, not a lifetime guarantee; a breaker that trips repeatedly indicates a fault to be found."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.4",
+  "tcTopicTitle": "Aircraft electrical systems — troubleshooting",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.4",
+    "title": "Aircraft electrical systems — troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft electrical systems",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-270-013",
+  "stem": "The first step in troubleshooting an electrical system fault is generally to",
+  "options": [
+   {
+    "id": "A",
+    "text": "replace the most expensive component in the circuit"
+   },
+   {
+    "id": "B",
+    "text": "confirm the fault and check the simple things first — power available, circuit breaker, switches and connections — using the wiring diagram"
+   },
+   {
+    "id": "C",
+    "text": "disconnect the battery and remove all the circuit breakers"
+   },
+   {
+    "id": "D",
+    "text": "rewire the complete circuit"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Good troubleshooting starts by verifying the complaint and checking the power source, protective devices, switch positions and obvious connections, following the aircraft wiring diagram, before condemning any component.",
+   "whyOthersAreWrong": {
+    "A": "Replacing parts without diagnosis ('shotgunning') wastes parts and often does not fix the fault.",
+    "C": "Removing all breakers destroys evidence of which circuit was affected and is not a diagnostic step.",
+    "D": "Rewiring is a last resort after the fault is located, not a first step."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.4",
+  "tcTopicTitle": "Aircraft electrical systems — troubleshooting",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.4",
+    "title": "Aircraft electrical systems — troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Aircraft electrical systems",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-270-014",
+  "stem": "A component does not operate, and a voltmeter shows full bus voltage at the component's power terminal but the component still does not run. The most likely remaining fault is",
+  "options": [
+   {
+    "id": "A",
+    "text": "a short circuit to the airframe in the power wire"
+   },
+   {
+    "id": "B",
+    "text": "a blown fuse in a different circuit"
+   },
+   {
+    "id": "C",
+    "text": "low generator output"
+   },
+   {
+    "id": "D",
+    "text": "an open circuit in the component's ground (return) path"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Power is reaching the component, so the supply side is intact. A circuit also needs a complete return path; an open or high-resistance ground connection is the classic remaining cause.",
+   "whyOthersAreWrong": {
+    "B": "Another circuit's fuse cannot affect this component, and voltage is present at its terminal.",
+    "C": "Low generator output would show as low voltage at the terminal, not full bus voltage.",
+    "A": "A short in the power wire would trip the protection and remove the voltage measured at the terminal."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Aircraft Electrical Systems",
+  "tcTopicCode": "27.4",
+  "tcTopicTitle": "Aircraft electrical systems — troubleshooting",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "27.4",
+    "title": "Aircraft electrical systems — troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "27.0",
+    "locator": "AC 43.13-1B, Chapter 11 — Aircraft Electrical Systems, paras. 11-50/11-51 — circuit protection",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-270-015",
+  "stem": "A circuit breaker trips again immediately every time it is reset, with the equipment switched on. The correct action is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "hold the breaker in until the equipment starts"
+   },
+   {
+    "id": "B",
+    "text": "fit a higher-rated breaker so it stops tripping"
+   },
+   {
+    "id": "C",
+    "text": "stop resetting it and investigate for a short circuit or overload, such as a chafed wire touching the airframe"
+   },
+   {
+    "id": "D",
+    "text": "tape the breaker in the closed position for the flight"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A breaker that trips immediately and repeatedly is reporting a real fault — typically a short to ground (for example, chafed insulation) or a seized/overloaded component. The fault must be found and repaired; the breaker is protecting the wire.",
+   "whyOthersAreWrong": {
+    "A": "Holding a breaker in defeats the protection and can start a fire; trip-free breakers are designed to prevent exactly this.",
+    "B": "A higher-rated breaker lets the wire overheat before tripping, removing the wire's protection.",
+    "D": "Taping a breaker closed is dangerous and prohibited; it defeats the circuit protection."
+   }
+  }
+ }
+]

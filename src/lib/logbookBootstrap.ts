@@ -8,7 +8,11 @@ export async function ensureLogbookId(licenceKey: string): Promise<string> {
   const saved = localStorage.getItem(LS_KEY);
   if (saved) return saved;
 
-  const res = await fetch('/api/logbook/create', { method: 'POST' });
+  const res = await fetch('/api/logbook/create', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ licenceKey }),
+  });
 
   const text = await res.text();
   let j: any;

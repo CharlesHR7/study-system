@@ -1,1 +1,931 @@
- [] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Pressurization systems — theory, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Pressurization systems — theory, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (pressurization — purpose)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-240-001",
+  "stem": "The purpose of a cabin pressurization system is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "keep the cabin pressure equal to the outside pressure at all altitudes"
+   },
+   {
+    "id": "B",
+    "text": "maintain a cabin pressure (cabin altitude) lower than the aircraft's actual altitude, so occupants can breathe comfortably at high altitude"
+   },
+   {
+    "id": "C",
+    "text": "pressurize the fuel tanks to prevent vapour lock"
+   },
+   {
+    "id": "D",
+    "text": "provide air for the pneumatic system"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Pressurization keeps the air inside the cabin denser than the air outside at altitude. The cabin therefore behaves as if it were at a much lower altitude, even though the aircraft is flying high.",
+   "whyOthersAreWrong": {
+    "A": "If cabin pressure simply equalled outside pressure, there would be no pressurization and no benefit at altitude.",
+    "C": "Tank pressurization, where used, is a fuel system function, not the cabin system's purpose.",
+    "D": "The pneumatic system has its own compressors/bottles; cabin pressurization does not supply it."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Pressurization systems — theory, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Pressurization systems — theory, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (pressurization control and outflow valve)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-240-002",
+  "stem": "In a typical pressurization system, cabin pressure is controlled mainly by",
+  "options": [
+   {
+    "id": "A",
+    "text": "throttling the air entering the cabin with the inflow valve"
+   },
+   {
+    "id": "B",
+    "text": "opening and closing the cabin windows"
+   },
+   {
+    "id": "C",
+    "text": "changing engine RPM whenever cabin altitude changes"
+   },
+   {
+    "id": "D",
+    "text": "regulating the air leaving the cabin through the outflow valve, while air supply into the cabin stays roughly constant"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Conditioned air flows into the cabin at a fairly steady rate, and the pressurization controller positions the outflow valve to let air escape at the rate needed to hold the selected cabin pressure or rate of change.",
+   "whyOthersAreWrong": {
+    "A": "The inflow is kept roughly constant; fine control of cabin pressure is done at the outflow side.",
+    "B": "Windows are fixed pressure-vessel structure and play no part in pressure control.",
+    "C": "Engine speed is set for flight, not used as the cabin pressure control."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Pressurization systems — theory, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Pressurization systems — theory, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (cabin pressure safety valve)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-240-003",
+  "stem": "The cabin pressure safety (positive relief) valve functions to",
+  "options": [
+   {
+    "id": "A",
+    "text": "prevent cabin differential pressure from exceeding the safe structural limit, by opening if the normal control fails"
+   },
+   {
+    "id": "B",
+    "text": "keep the cabin fully pressurized on the ground"
+   },
+   {
+    "id": "C",
+    "text": "supply emergency oxygen to the passengers"
+   },
+   {
+    "id": "D",
+    "text": "control the normal rate of cabin climb and descent"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The safety valve is a protection device, not a controller: if the outflow valve system fails closed and differential pressure climbs toward the structural limit, the safety valve opens to relieve the excess pressure.",
+   "whyOthersAreWrong": {
+    "B": "On the ground the system is normally unpressurized; the safety valve does not hold pressure in.",
+    "C": "Oxygen supply is a separate system with its own bottles and masks.",
+    "D": "Normal rate control is the job of the pressurization controller and outflow valve, not the safety valve."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Pressurization systems — theory, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Pressurization systems — theory, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (negative pressure relief)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-240-004",
+  "stem": "A negative pressure relief valve is fitted to the pressure cabin to prevent",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin pressure from ever changing"
+   },
+   {
+    "id": "B",
+    "text": "passengers using too much oxygen"
+   },
+   {
+    "id": "C",
+    "text": "outside pressure becoming greater than cabin pressure — for example during a rapid descent — which could damage the structure"
+   },
+   {
+    "id": "D",
+    "text": "the air conditioning packs from overheating"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "During a fast descent, outside pressure rises quickly. If the cabin cannot keep up, the pressure outside can exceed the pressure inside (negative differential), and the structure is not built to resist much load in that direction — so the negative relief valve lets air in to limit it.",
+   "whyOthersAreWrong": {
+    "A": "Cabin pressure must change with flight; the valve only limits an unsafe difference in one direction.",
+    "B": "Oxygen use is unrelated to pressure relief.",
+    "D": "Pack temperature is controlled by the air conditioning system itself, not by a cabin relief valve."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Air conditioning systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Air conditioning systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (vapour-cycle air conditioning components)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-240-005",
+  "stem": "In a vapour-cycle air conditioning system, the component where the refrigerant absorbs heat from the cabin air is the",
+  "options": [
+   {
+    "id": "A",
+    "text": "evaporator"
+   },
+   {
+    "id": "B",
+    "text": "compressor"
+   },
+   {
+    "id": "C",
+    "text": "condenser"
+   },
+   {
+    "id": "D",
+    "text": "receiver-drier"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "In the evaporator, cold low-pressure refrigerant evaporates and takes heat out of the cabin air blown across the coil — that is where the cooling of the cabin air actually happens.",
+   "whyOthersAreWrong": {
+    "B": "The compressor raises the refrigerant pressure and temperature; it does not absorb cabin heat.",
+    "C": "The condenser does the opposite job: it rejects heat from the refrigerant to the outside air.",
+    "D": "The receiver-drier stores liquid refrigerant and removes moisture; it does not cool the cabin air."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Air conditioning systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Air conditioning systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (expansion valve function)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-240-006",
+  "stem": "In a vapour-cycle system, the expansion valve (or orifice) is located just before the evaporator and serves to",
+  "options": [
+   {
+    "id": "A",
+    "text": "compress the refrigerant vapour"
+   },
+   {
+    "id": "B",
+    "text": "remove moisture from the refrigerant"
+   },
+   {
+    "id": "C",
+    "text": "reject heat to the outside air"
+   },
+   {
+    "id": "D",
+    "text": "drop the pressure of the liquid refrigerant, making it very cold before it enters the evaporator"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Metering the liquid refrigerant through the expansion device drops its pressure sharply, and with the pressure drop comes a temperature drop, so the refrigerant enters the evaporator cold and ready to absorb cabin heat.",
+   "whyOthersAreWrong": {
+    "A": "Compression is the compressor's job, on the other side of the cycle.",
+    "B": "Moisture removal is done by the drier, not the expansion valve.",
+    "C": "Heat rejection to outside air happens in the condenser."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Air conditioning systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Air conditioning systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (air cycle machine operation)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-240-007",
+  "stem": "In an air-cycle air conditioning system (as used on many turbine aircraft), the air becomes cold mainly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "a refrigerant chemical is sprayed into it"
+   },
+   {
+    "id": "B",
+    "text": "it is expanded through a turbine in the air cycle machine, giving up energy as it expands"
+   },
+   {
+    "id": "C",
+    "text": "it is passed through a bath of cold water"
+   },
+   {
+    "id": "D",
+    "text": "the cabin fans slow the air down"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "In the air cycle machine, compressed air first gives up heat in heat exchangers, then expands through a turbine. Expanding and doing work on the turbine drops the air temperature sharply, producing the cold air sent to the cabin.",
+   "whyOthersAreWrong": {
+    "A": "Air-cycle systems use air itself as the working fluid; no refrigerant is sprayed into the cabin air.",
+    "C": "No water bath is used; cooling comes from heat exchange and expansion.",
+    "D": "Fans move the air; slowing air down does not refrigerate it."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Air conditioning systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Air conditioning systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (water separator and moisture control)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-240-008",
+  "stem": "Moisture is removed from conditioned air before it reaches the cabin mainly to prevent",
+  "options": [
+   {
+    "id": "A",
+    "text": "the refrigerant from freezing in the condenser"
+   },
+   {
+    "id": "B",
+    "text": "the passengers from becoming dehydrated"
+   },
+   {
+    "id": "C",
+    "text": "the cabin windows from fogging and water/ice problems in the system and ducts"
+   },
+   {
+    "id": "D",
+    "text": "corrosion of the wheel wells"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Very cold conditioned air cannot hold much moisture. A water separator removes the condensed water so it does not fog windows, rain out in the cabin, or freeze and block parts of the distribution system.",
+   "whyOthersAreWrong": {
+    "A": "The moisture problem concerns the cabin air side and water separation, not refrigerant freezing in a condenser.",
+    "B": "Removing moisture is about fogging and icing control; cabin humidity comfort is a separate, smaller consideration.",
+    "D": "Wheel well corrosion has nothing to do with cabin air moisture removal."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Heating systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Heating systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (combustion heaters)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-240-009",
+  "stem": "A combustion heater produces cabin heat by",
+  "options": [
+   {
+    "id": "A",
+    "text": "passing cabin air over an electric resistance element"
+   },
+   {
+    "id": "B",
+    "text": "burning fuel in its own sealed combustion chamber and passing cabin air over the hot chamber, with the exhaust discharged overboard"
+   },
+   {
+    "id": "C",
+    "text": "mixing engine exhaust gas directly into the cabin air"
+   },
+   {
+    "id": "D",
+    "text": "circulating engine coolant through a radiator in the cabin"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "In a combustion (fuel-burning) heater, fuel burns inside a sealed chamber. Ventilating air passes over the outside of the hot chamber and carries the heat to the cabin, while the combustion gases are exhausted overboard and never mix with cabin air.",
+   "whyOthersAreWrong": {
+    "A": "That describes an electric heater, not a combustion heater.",
+    "C": "Exhaust gas must never be mixed into cabin air — it contains carbon monoxide.",
+    "D": "Coolant radiators are not the heat source of an aircraft combustion heater."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Heating systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Heating systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (exhaust-type heaters and carbon monoxide hazard)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-240-010",
+  "stem": "Heaters that take heat from a shroud around the engine exhaust are inspected very carefully for cracks in the exhaust system because a crack could allow",
+  "options": [
+   {
+    "id": "A",
+    "text": "carbon monoxide to enter the cabin heating air, poisoning the occupants"
+   },
+   {
+    "id": "B",
+    "text": "cold air to enter the cabin"
+   },
+   {
+    "id": "C",
+    "text": "fuel to leak onto the runway"
+   },
+   {
+    "id": "D",
+    "text": "the cabin to become too cold to fly"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "With an exhaust-shroud heater, the air sent to the cabin flows around the outside of the exhaust pipes. A crack in the pipe lets exhaust gas — including odourless, colourless carbon monoxide — into that heating air, which is why these systems get careful inspection and pressure/decay checks as the manual directs.",
+   "whyOthersAreWrong": {
+    "B": "A small amount of cold air would only reduce heating; the deadly hazard is exhaust gas leaking in.",
+    "C": "The exhaust shroud is not part of the fuel system; fuel leakage is a different inspection item.",
+    "D": "Loss of heat is an inconvenience, not the safety reason for the careful crack inspection."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Heating systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Heating systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (combustion heater troubleshooting and safety switches)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-240-011",
+  "stem": "A combustion heater that cycles on and off too frequently, or fails to light, should be checked for, among other items,",
+  "options": [
+   {
+    "id": "A",
+    "text": "low cabin oxygen quantity"
+   },
+   {
+    "id": "B",
+    "text": "a clogged cabin outflow valve"
+   },
+   {
+    "id": "C",
+    "text": "excessive tire pressure"
+   },
+   {
+    "id": "D",
+    "text": "faulty ignition, incorrect fuel supply to the heater, and defective overheat/thermal protection switches"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "A fuel-burning heater needs correct fuel delivery, working ignition, and correctly functioning control and safety switches. Faults in any of these cause failure to light or short cycling, and the overheat protection must work correctly because the heater is a fire risk if it overheats.",
+   "whyOthersAreWrong": {
+    "A": "Oxygen quantity has no connection with heater operation.",
+    "B": "The outflow valve belongs to the pressurization system and does not control the heater.",
+    "C": "Tire pressure is entirely unrelated to the heating system."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Oxygen systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Oxygen systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Oxygen systems, inspection precautions (par. 9-48)",
+    "note": "Draft for in-app validation."
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (oxygen system safety)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-240-012",
+  "stem": "Before working on any oxygen system component, the technician's hands, clothing, and tools must be free of oil and grease because",
+  "options": [
+   {
+    "id": "A",
+    "text": "oil makes the fittings too slippery to torque correctly"
+   },
+   {
+    "id": "B",
+    "text": "grease changes the colour of the oxygen"
+   },
+   {
+    "id": "C",
+    "text": "oil or grease in contact with compressed oxygen can ignite spontaneously and cause fire or explosion"
+   },
+   {
+    "id": "D",
+    "text": "the oxygen will dissolve the tools"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "AC 43.13-1B states that hands, clothing, and tools must be free of oil, grease, and dirt when working with oxygen equipment: traces of these organic materials near compressed oxygen may result in spontaneous combustion, explosions, and/or fire. For the same reason, petroleum lubricants are never used on oxygen components.",
+   "whyOthersAreWrong": {
+    "A": "Torque difficulty is not the hazard; ignition of the contaminant is.",
+    "B": "Contamination does not work by changing the oxygen's colour.",
+    "D": "Oxygen does not dissolve tools; the fire risk from contamination is the real danger."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Oxygen systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Oxygen systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — Cabin atmosphere control systems (oxygen system types)",
+    "note": "Draft for in-app validation."
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Oxygen systems, portable system types (par. 9-47 b)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-240-013",
+  "stem": "A continuous-flow oxygen system differs from a demand-type system in that the continuous-flow system",
+  "options": [
+   {
+    "id": "A",
+    "text": "supplies oxygen only when the user inhales"
+   },
+   {
+    "id": "B",
+    "text": "delivers a steady, continuous flow of oxygen to the mask whenever it is turned on"
+   },
+   {
+    "id": "C",
+    "text": "needs no oxygen bottle"
+   },
+   {
+    "id": "D",
+    "text": "can only be used by the flight crew"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "As its name says, a continuous-flow system meters oxygen to the mask in a steady stream while it is on. It is simple and common for passengers, though it wastes oxygen during exhalation compared with demand systems.",
+   "whyOthersAreWrong": {
+    "A": "Supplying oxygen only on inhalation is the definition of a demand system.",
+    "C": "Both types draw from stored oxygen cylinders.",
+    "D": "Continuous-flow systems are in fact the type most often provided for passengers."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Oxygen systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Oxygen systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Oxygen systems, cylinder inspection and hydrostatic test (par. 9-48 a)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-240-014",
+  "stem": "During inspection of an oxygen cylinder installation, the date of the last hydrostatic test is found to be past due. The correct action is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "not return the cylinder to service until the hydrostatic test has been accomplished"
+   },
+   {
+    "id": "B",
+    "text": "return the cylinder to service and note it for the next annual inspection"
+   },
+   {
+    "id": "C",
+    "text": "overfill the cylinder slightly to compensate"
+   },
+   {
+    "id": "D",
+    "text": "paint over the test date so it is not read incorrectly"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "AC 43.13-1B directs the technician to check the date of the last hydrostatic test, and if the periodic retest date is past, not to return the cylinder to service until the test has been accomplished — a high-pressure cylinder's strength must be proven on schedule.",
+   "whyOthersAreWrong": {
+    "B": "An overdue pressure vessel is not airworthy; deferring the test is not permitted.",
+    "C": "Overfilling an untested cylinder increases the danger instead of reducing it.",
+    "D": "Hiding the date does not change the cylinder's condition and falsifies its inspection status."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Cabin & Atmospheric Control Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Oxygen systems — theory, components, inspection and operating principles",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Cabin & Atmospheric Control Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Oxygen systems — theory, components, inspection and operating principles"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "24.0",
+    "locator": "AC 43.13-1B, Chapter 9 — Oxygen systems, lines and fittings leak test (par. 9-49 b)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-240-015",
+  "stem": "When leak-checking an oxygen system, the technician hears no hissing but suspects a small leak. The approved way to find it is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "apply a flame along each fitting and watch for flickering"
+   },
+   {
+    "id": "B",
+    "text": "tighten every connection while the system is fully charged until the leak stops"
+   },
+   {
+    "id": "C",
+    "text": "spray the fittings with penetrating oil"
+   },
+   {
+    "id": "D",
+    "text": "soap-test the lines and connections with a castile soap and water solution (or approved leak-test material), then remove all traces of the solution afterwards"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "AC 43.13-1B gives the sequence: listen for the hiss of escaping gas first, and if that fails, soap-test all lines and connections with a thick castile soap and water solution or special leak-test material, removing all traces of soap and water when finished.",
+   "whyOthersAreWrong": {
+    "A": "A flame must never be brought near oxygen equipment — escaping oxygen makes materials burn violently.",
+    "B": "The same source cautions: do not attempt to tighten connections while the system is charged.",
+    "C": "Penetrating oil is a petroleum contaminant and must never be applied to oxygen system parts."
+   }
+  }
+ }
+]

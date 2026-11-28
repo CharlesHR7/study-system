@@ -21,7 +21,7 @@ export default async function Page({ params }: { params: { token: string } }) {
         id: req.signatory.id,
         name: req.signatory.name,
         email: req.signatory.email,
-        licenceOrAuthNo: req.signatory.licenceOrAuthNo ?? '',
+        licenceOrAuthNo: req.signatory.licenceNumber ?? '',
         initials: req.signatory.initials ?? '',
         signatureSvg: req.signatory.signatureSvg ?? null,
         status: req.signatory.status,

@@ -1,1 +1,917 @@
-[] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Fixed-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.1",
+    "title": "Fixed-wing aircraft — theory of flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Converted from the student's own study flashcard 15 (Newton's First Law / Law of Inertia), fully reworked. Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-110-001",
+  "stem": "An aircraft in steady, unaccelerated flight will continue in that state unless it is acted on by an outside force. This statement describes",
+  "options": [
+   {
+    "id": "A",
+    "text": "Newton's second law of motion"
+   },
+   {
+    "id": "B",
+    "text": "Newton's first law of motion, the law of inertia"
+   },
+   {
+    "id": "C",
+    "text": "Bernoulli's principle"
+   },
+   {
+    "id": "D",
+    "text": "Newton's third law of motion"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Newton's first law — the law of inertia — states that a body at rest stays at rest, and a body in motion continues in a straight line at constant speed, unless an unbalanced outside force acts on it. An aircraft in steady flight has balanced forces, so its state of motion does not change.",
+   "whyOthersAreWrong": {
+    "A": "The second law relates force, mass and acceleration (F = ma); it describes what happens when a force does act, not the tendency to resist change.",
+    "C": "Bernoulli's principle relates fluid pressure and velocity; it is not a law of motion.",
+    "D": "The third law is action and reaction — for example, thrust — not the tendency of a body to keep its state of motion."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Fixed-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.1",
+    "title": "Fixed-wing aircraft — theory of flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-110-002",
+  "stem": "In steady, level, unaccelerated flight, the four aerodynamic and weight forces are balanced so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "lift equals weight and thrust equals drag"
+   },
+   {
+    "id": "B",
+    "text": "lift equals thrust and weight equals drag"
+   },
+   {
+    "id": "C",
+    "text": "lift is greater than weight and thrust is greater than drag"
+   },
+   {
+    "id": "D",
+    "text": "drag equals weight and lift equals thrust"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "In steady level flight there is no acceleration, so the opposing forces must be equal: lift opposes weight, and thrust opposes drag.",
+   "whyOthersAreWrong": {
+    "B": "Lift opposes weight (vertical pair) and thrust opposes drag (horizontal pair); lift does not oppose thrust.",
+    "C": "If lift were greater than weight the aircraft would accelerate upward, and if thrust were greater than drag it would accelerate forward — that is not steady flight.",
+    "D": "Drag is a horizontal force and cannot balance the vertical force of weight."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Fixed-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.1",
+    "title": "Fixed-wing aircraft — theory of flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-110-003",
+  "stem": "An airfoil stalls when",
+  "options": [
+   {
+    "id": "A",
+    "text": "airspeed falls below the published stall speed in all conditions"
+   },
+   {
+    "id": "B",
+    "text": "the angle of attack is reduced below zero"
+   },
+   {
+    "id": "C",
+    "text": "the critical angle of attack is exceeded, regardless of airspeed or attitude"
+   },
+   {
+    "id": "D",
+    "text": "the aircraft's nose drops below the horizon"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A stall is an aerodynamic event: when the critical angle of attack is exceeded, airflow separates from the upper surface and lift falls sharply. It can happen at any airspeed and in any attitude if the critical angle is exceeded.",
+   "whyOthersAreWrong": {
+    "A": "Stall speed changes with weight, load factor and configuration; the fixed limit is the critical angle of attack, not a single airspeed.",
+    "B": "Reducing the angle of attack below the critical value is how a stall is recovered from, not what causes it.",
+    "D": "The nose dropping is a result of the stall, not its cause; a stall can begin with the nose above the horizon, for example in a climbing turn."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Fixed-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.1",
+    "title": "Fixed-wing aircraft — theory of flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-110-004",
+  "stem": "The ailerons, elevator and rudder control the aircraft about its three axes. The ailerons control",
+  "options": [
+   {
+    "id": "A",
+    "text": "pitch about the lateral axis"
+   },
+   {
+    "id": "B",
+    "text": "yaw about the vertical axis"
+   },
+   {
+    "id": "C",
+    "text": "pitch about the longitudinal axis"
+   },
+   {
+    "id": "D",
+    "text": "roll about the longitudinal axis"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The ailerons move in opposite directions to change lift on each wing, rolling the aircraft about its longitudinal (fore-and-aft) axis.",
+   "whyOthersAreWrong": {
+    "A": "Pitch is movement about the lateral axis and is controlled by the elevator, not the ailerons.",
+    "B": "Yaw about the vertical axis is controlled by the rudder.",
+    "C": "Pitch cannot occur about the longitudinal axis; pitch is about the lateral axis."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Fixed-wing aircraft — theory of flight",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.1",
+    "title": "Fixed-wing aircraft — theory of flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-110-005",
+  "stem": "Loading an aircraft so that its centre of gravity is aft of the aft limit will most likely result in",
+  "options": [
+   {
+    "id": "A",
+    "text": "reduced longitudinal stability and a possible inability to recover from a stall or spin"
+   },
+   {
+    "id": "B",
+    "text": "increased longitudinal stability and heavier elevator forces"
+   },
+   {
+    "id": "C",
+    "text": "no change in stability, only reduced cruise speed"
+   },
+   {
+    "id": "D",
+    "text": "a nose-heavy condition requiring nose-up trim"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "As the centre of gravity moves aft, longitudinal stability decreases. Beyond the aft limit the aircraft may be unstable in pitch and the elevator may not have enough authority to lower the nose and recover from a stall or spin.",
+   "whyOthersAreWrong": {
+    "B": "Increased stability and heavy control forces are the effects of a forward centre of gravity, not an aft one.",
+    "C": "Centre of gravity position directly affects stability; an aft-of-limit condition is a serious handling hazard, not just a speed loss.",
+    "D": "An aft centre of gravity makes the aircraft tail-heavy, the opposite of nose-heavy."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The atmosphere — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.2",
+    "title": "The atmosphere — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics, the atmosphere and aircraft performance",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-110-006",
+  "stem": "Under the International Standard Atmosphere, sea level pressure and temperature are",
+  "options": [
+   {
+    "id": "A",
+    "text": "29.92 inHg and 15 °C"
+   },
+   {
+    "id": "B",
+    "text": "29.92 inHg and 59 °C"
+   },
+   {
+    "id": "C",
+    "text": "30.00 inHg and 15 °C"
+   },
+   {
+    "id": "D",
+    "text": "28.92 inHg and 15 °C"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The standard atmosphere is defined at sea level as a pressure of 29.92 inches of mercury (1013.25 hPa) and a temperature of 15 °C (59 °F). All aircraft performance data are based on this standard.",
+   "whyOthersAreWrong": {
+    "B": "59 is the temperature in degrees Fahrenheit, not Celsius; the standard temperature is 15 °C, which equals 59 °F.",
+    "C": "Standard sea level pressure is 29.92 inHg, not 30.00 inHg.",
+    "D": "28.92 inHg is one inch below standard pressure."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The atmosphere — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.2",
+    "title": "The atmosphere — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics, the atmosphere and aircraft performance",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-110-007",
+  "stem": "As altitude increases in the standard atmosphere, air density",
+  "options": [
+   {
+    "id": "A",
+    "text": "decreases only above the tropopause"
+   },
+   {
+    "id": "B",
+    "text": "increases because the air is colder"
+   },
+   {
+    "id": "C",
+    "text": "stays the same because pressure and temperature both fall"
+   },
+   {
+    "id": "D",
+    "text": "decreases because the pressure drop dominates"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "With altitude, pressure falls faster than temperature, so the air becomes less dense. Lower density reduces lift, engine power and propeller efficiency.",
+   "whyOthersAreWrong": {
+    "A": "Density decreases continuously from sea level upward, not only above the tropopause.",
+    "B": "Colder air alone would be denser, but at altitude the large pressure drop more than offsets the temperature drop, so density decreases.",
+    "C": "Pressure and temperature do not cancel out; density decreases steadily with altitude."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The atmosphere — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.2",
+    "title": "The atmosphere — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics, the atmosphere and aircraft performance",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-110-008",
+  "stem": "Density altitude is pressure altitude corrected for",
+  "options": [
+   {
+    "id": "A",
+    "text": "wind velocity"
+   },
+   {
+    "id": "B",
+    "text": "non-standard temperature"
+   },
+   {
+    "id": "C",
+    "text": "humidity only"
+   },
+   {
+    "id": "D",
+    "text": "aircraft weight"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Density altitude is the altitude in the standard atmosphere at which the air density is equal to the actual density. It is found by correcting pressure altitude for non-standard temperature: warmer than standard raises density altitude, colder lowers it.",
+   "whyOthersAreWrong": {
+    "A": "Wind affects groundspeed and takeoff distance over the ground, but it does not change the density of the air.",
+    "C": "Humidity does reduce air density slightly, but density altitude is defined by the temperature correction to pressure altitude.",
+    "D": "Aircraft weight changes the performance required, not the density altitude of the air."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The atmosphere — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.2",
+    "title": "The atmosphere — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics, the atmosphere and aircraft performance",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-110-009",
+  "stem": "Most weather, and the layer of the atmosphere in which most conventional aircraft fly, is the",
+  "options": [
+   {
+    "id": "A",
+    "text": "stratosphere"
+   },
+   {
+    "id": "B",
+    "text": "mesosphere"
+   },
+   {
+    "id": "C",
+    "text": "troposphere"
+   },
+   {
+    "id": "D",
+    "text": "thermosphere"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The troposphere is the lowest layer of the atmosphere. It contains most of the air mass and water vapour, so nearly all weather occurs there, and most aircraft operate in it.",
+   "whyOthersAreWrong": {
+    "A": "The stratosphere is above the troposphere; it is stable and largely free of weather, and only some high-flying aircraft cruise in its lower part.",
+    "B": "The mesosphere is far above the heights at which aircraft fly.",
+    "D": "The thermosphere is the outermost layer, essentially the edge of space."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The atmosphere — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.2",
+    "title": "The atmosphere — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics, the atmosphere and aircraft performance",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-110-010",
+  "stem": "On a hot, humid day at a high-elevation aerodrome, aircraft takeoff performance is reduced mainly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "high density altitude means the air is less dense, reducing lift and engine power"
+   },
+   {
+    "id": "B",
+    "text": "humidity increases the weight of the wing structure"
+   },
+   {
+    "id": "C",
+    "text": "hot air increases induced drag by thickening the boundary layer"
+   },
+   {
+    "id": "D",
+    "text": "high elevation increases the force of gravity on the aircraft"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Heat, humidity and elevation all reduce air density, giving a high density altitude. The wing must fly faster to make the same lift, a normally aspirated engine produces less power, and the propeller is less efficient — so takeoff distance increases.",
+   "whyOthersAreWrong": {
+    "B": "Humidity in the air does not add weight to the wing structure; its effect is to displace air molecules and reduce density.",
+    "C": "The performance loss comes from reduced density (less lift and less power), not from a boundary-layer change.",
+    "D": "Gravity changes negligibly with aerodrome elevation; the effect is aerodynamic, through air density."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Aerodynamic lift — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.3",
+    "title": "Aerodynamic lift — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Converted from the student's own study flashcard 18 (Bernoulli principle / metering orifice), fully reworked without the card's numeric options. Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-110-011",
+  "stem": "A liquid flows through a metering orifice in a fuel or hydraulic system. With all other factors equal, the rate of flow through the orifice will be greatest when",
+  "options": [
+   {
+    "id": "A",
+    "text": "the unmetered (supply) pressure and the metered (downstream) pressure are nearly equal"
+   },
+   {
+    "id": "B",
+    "text": "the difference between the unmetered pressure and the metered pressure is the greatest"
+   },
+   {
+    "id": "C",
+    "text": "atmospheric pressure acting on the system is the highest"
+   },
+   {
+    "id": "D",
+    "text": "the metered pressure is greater than the unmetered pressure"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Flow through a metering orifice is driven by the pressure difference across it. In line with Bernoulli's principle — pressure falls where fluid velocity rises — the greater the difference between unmetered and metered pressure, the greater the flow rate.",
+   "whyOthersAreWrong": {
+    "A": "If the two pressures are nearly equal, there is almost no pressure difference to drive the flow, so the flow rate is at its lowest.",
+    "C": "Atmospheric pressure acts on both sides of the system and does not set the pressure difference across the orifice.",
+    "D": "If metered pressure were greater than unmetered pressure, the flow would tend to reverse, not reach its greatest forward rate."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Aerodynamic lift — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.3",
+    "title": "Aerodynamic lift — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-110-012",
+  "stem": "According to Bernoulli's principle, as the velocity of a fluid increases, its static pressure",
+  "options": [
+   {
+    "id": "A",
+    "text": "increases"
+   },
+   {
+    "id": "B",
+    "text": "remains the same"
+   },
+   {
+    "id": "C",
+    "text": "decreases"
+   },
+   {
+    "id": "D",
+    "text": "increases only in a divergent duct"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Bernoulli's principle states that in a streamline flow, an increase in velocity is accompanied by a decrease in static pressure. Over the curved upper surface of a wing the air speeds up and its pressure drops, producing lift.",
+   "whyOthersAreWrong": {
+    "A": "Pressure and velocity change in opposite senses in Bernoulli flow; faster flow means lower pressure.",
+    "B": "If pressure stayed the same, a venturi could not work and an airfoil could not produce lift by this effect.",
+    "D": "In a divergent duct the flow slows and pressure rises — the opposite case; the principle itself links higher velocity with lower pressure everywhere."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Aerodynamic lift — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.3",
+    "title": "Aerodynamic lift — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-110-013",
+  "stem": "If the angle of attack of a wing is increased while airspeed is held constant, lift will",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase until the critical angle of attack is reached, then decrease sharply"
+   },
+   {
+    "id": "B",
+    "text": "increase in direct proportion without limit"
+   },
+   {
+    "id": "C",
+    "text": "decrease because drag rises first"
+   },
+   {
+    "id": "D",
+    "text": "remain unchanged because airspeed has not changed"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Increasing the angle of attack increases the lift coefficient, so lift rises — but only up to the critical angle of attack. Beyond it, the airflow separates, lift falls sharply and the wing stalls.",
+   "whyOthersAreWrong": {
+    "B": "Lift does not increase without limit; flow separation at the critical angle ends the increase.",
+    "C": "Drag does rise with angle of attack, but lift still increases up to the critical angle; the decrease comes only after the stall.",
+    "D": "Lift depends on both airspeed and angle of attack; holding speed constant does not freeze lift."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Aerodynamic lift — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.3",
+    "title": "Aerodynamic lift — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-110-014",
+  "stem": "In ground effect, an aircraft floating just above the runway experiences",
+  "options": [
+   {
+    "id": "A",
+    "text": "increased induced drag and decreased lift"
+   },
+   {
+    "id": "B",
+    "text": "reduced induced drag and increased lift"
+   },
+   {
+    "id": "C",
+    "text": "increased parasite drag and reduced lift"
+   },
+   {
+    "id": "D",
+    "text": "no change in drag or lift"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Close to the ground (within about one wingspan), the surface restricts the wingtip vortices and downwash. Induced drag decreases and lift increases, which is why an aircraft may float during landing or lift off before reaching a safe climb speed.",
+   "whyOthersAreWrong": {
+    "A": "Ground effect reduces, not increases, induced drag — that is the reason for the float.",
+    "C": "Parasite drag is set by airspeed and airframe shape, not by proximity to the ground, and lift increases rather than decreases.",
+    "D": "Ground effect is a real and noticeable change in both induced drag and lift near the surface."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Aerodynamics",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Aerodynamic lift — theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Aerodynamics"
+   },
+   {
+    "code": "11.3",
+    "title": "Aerodynamic lift — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — aerodynamics and theory of flight",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-110-015",
+  "stem": "Induced drag is greatest when the aircraft is flown",
+  "options": [
+   {
+    "id": "A",
+    "text": "at high speed and low angle of attack"
+   },
+   {
+    "id": "B",
+    "text": "at low speed and high angle of attack"
+   },
+   {
+    "id": "C",
+    "text": "in ground effect at any speed"
+   },
+   {
+    "id": "D",
+    "text": "with the flaps retracted in cruise"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Induced drag is the cost of producing lift. At low speed the wing works at a high angle of attack to make enough lift, the wingtip vortices are strongest, and induced drag is at its highest; it decreases as speed increases.",
+   "whyOthersAreWrong": {
+    "A": "At high speed and low angle of attack, induced drag is at its lowest; parasite drag dominates there instead.",
+    "C": "Ground effect reduces induced drag, so it cannot be greatest in ground effect.",
+    "D": "Cruise with flaps retracted is a low-angle-of-attack condition with relatively low induced drag."
+   }
+  }
+ }
+]

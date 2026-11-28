@@ -1,1 +1,917 @@
- [] 
+[
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Mechanical/servo powered flight controls — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.1",
+    "title": "Mechanical/servo powered flight controls — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-130-001",
+  "stem": "The primary flight controls of a conventional fixed-wing aircraft are the",
+  "options": [
+   {
+    "id": "A",
+    "text": "ailerons, elevator and rudder"
+   },
+   {
+    "id": "B",
+    "text": "ailerons, flaps and trim tabs"
+   },
+   {
+    "id": "C",
+    "text": "elevator, spoilers and slats"
+   },
+   {
+    "id": "D",
+    "text": "rudder, flaps and speed brakes"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The primary controls are the ailerons (roll), elevator (pitch) and rudder (yaw). They are the controls needed for safe control of the aircraft in flight.",
+   "whyOthersAreWrong": {
+    "B": "Flaps and trim tabs are secondary/auxiliary controls; they assist or trim but are not primary controls.",
+    "C": "Spoilers and slats are secondary high-lift or roll-assist devices, not primary controls.",
+    "D": "Flaps and speed brakes are secondary controls; only the rudder in this list is primary."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Mechanical/servo powered flight controls — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.1",
+    "title": "Mechanical/servo powered flight controls — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-130-002",
+  "stem": "A servo tab assists the pilot by",
+  "options": [
+   {
+    "id": "A",
+    "text": "locking the control surface when the aircraft is parked"
+   },
+   {
+    "id": "B",
+    "text": "trimming the aircraft so no control force is needed in cruise"
+   },
+   {
+    "id": "C",
+    "text": "moving the control surface directly with hydraulic pressure"
+   },
+   {
+    "id": "D",
+    "text": "using aerodynamic force on the tab to help move the main control surface"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The pilot moves only the small servo tab. The aerodynamic force created on the tab then drives the main control surface in the opposite direction, greatly reducing the force the pilot must apply on large aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Locking on the ground is done by control locks or gust locks, not by servo tabs.",
+    "B": "Holding a trimmed condition is the job of a trim tab; a servo tab's job is to reduce operating force.",
+    "C": "A servo tab is an aerodynamic device, not a hydraulic actuator; the pilot's input moves the tab, and the air moves the surface."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Mechanical/servo powered flight controls — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.1",
+    "title": "Mechanical/servo powered flight controls — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-130-003",
+  "stem": "When the pilot operates the trim control to relieve control pressure, a conventional trim tab moves",
+  "options": [
+   {
+    "id": "A",
+    "text": "in the same direction as the control surface"
+   },
+   {
+    "id": "B",
+    "text": "only when the control surface is at its travel limit"
+   },
+   {
+    "id": "C",
+    "text": "in the opposite direction to the control surface deflection it is holding"
+   },
+   {
+    "id": "D",
+    "text": "independently of the control surface at all times"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "To hold an elevator up, for example, the trim tab is deflected down. The airflow on the tab creates a force that holds the main surface in position, so the tab always works in the opposite sense to the surface deflection it maintains.",
+   "whyOthersAreWrong": {
+    "A": "If the tab moved the same way as the surface, its aerodynamic force would push the surface back toward neutral instead of holding it.",
+    "B": "Trim tabs can be used throughout the travel range, not only at the limits.",
+    "D": "The trim tab is hinged to the control surface and its effect is entirely through its position relative to that surface."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Mechanical/servo powered flight controls — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.1",
+    "title": "Mechanical/servo powered flight controls — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-130-004",
+  "stem": "A spring tab differs from a plain servo tab in that the spring tab",
+  "options": [
+   {
+    "id": "A",
+    "text": "operates at all airspeeds, including taxi"
+   },
+   {
+    "id": "B",
+    "text": "only begins to assist when control forces exceed a preset value, because the surface is driven through a spring unit"
+   },
+   {
+    "id": "C",
+    "text": "is fitted only to rudders"
+   },
+   {
+    "id": "D",
+    "text": "removes the need for any direct connection between the cockpit control and the surface"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "At low control loads the spring in the tab linkage stays compressed solid and the surface moves directly with the cockpit control. When hinge moments rise (high speed/load), the spring yields, the tab deflects, and its aerodynamic force helps move the surface.",
+   "whyOthersAreWrong": {
+    "A": "At low airspeeds there is little aerodynamic force available, and the spring tab behaves as a direct drive; its assistance appears at higher loads.",
+    "C": "Spring tabs are used on elevators and ailerons as well as rudders, wherever high hinge moments occur.",
+    "D": "The cockpit control remains mechanically connected to the surface through the spring unit; the connection is never removed."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Mechanical/servo powered flight controls — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.1",
+    "title": "Mechanical/servo powered flight controls — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-130-005",
+  "stem": "On an aircraft with fully powered (hydraulic) flight controls, the pilot receives no natural aerodynamic feel from the surfaces, so",
+  "options": [
+   {
+    "id": "A",
+    "text": "the controls are left completely free of resistance"
+   },
+   {
+    "id": "B",
+    "text": "a feel unit builds in artificial resistance proportional to control movement"
+   },
+   {
+    "id": "C",
+    "text": "the trim tab provides all control feel"
+   },
+   {
+    "id": "D",
+    "text": "control feel is provided by the autopilot servos"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Powered controls are irreversible — air loads cannot move them back — so an artificial feel (gradient) unit is fitted. It gives the pilot a resistance that increases with control displacement, replacing the natural feel of a manual system.",
+   "whyOthersAreWrong": {
+    "A": "Completely free controls would invite overcontrolling and structural damage; some artificial resistance is always provided.",
+    "C": "Trim tabs relieve steady forces; they do not create the progressive feel of a powered system.",
+    "D": "Autopilot servos fly the aircraft when engaged; they are not the source of the pilot's manual control feel."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Symmetry check and adjustments — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.2",
+    "title": "Symmetry check and adjustments — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-130-006",
+  "stem": "The main purpose of an airframe symmetry check is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "set the cable tension equal on both sides of the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "check that both engines produce equal thrust"
+   },
+   {
+    "id": "C",
+    "text": "confirm that both sides of the airframe match the manufacturer's geometric references, revealing bent or misaligned structure"
+   },
+   {
+    "id": "D",
+    "text": "balance the weight of the left and right wings"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "A symmetry check compares measurements taken at matching points on each side of the airframe against the manufacturer's data. Differences reveal structural distortion, for example after a heavy landing or a repair.",
+   "whyOthersAreWrong": {
+    "A": "Equal cable tension is part of control rigging, not an airframe symmetry check.",
+    "B": "Engine thrust comparison is an engine performance matter, unrelated to airframe geometry.",
+    "D": "Weight and balance is a separate loading calculation; a symmetry check measures geometry, not weight distribution."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Symmetry check and adjustments — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.2",
+    "title": "Symmetry check and adjustments — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-130-007",
+  "stem": "Before carrying out symmetry or rigging measurements, the aircraft must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "fully fuelled and loaded to maximum weight"
+   },
+   {
+    "id": "B",
+    "text": "placed in the rigging (level) position using the manufacturer's levelling points"
+   },
+   {
+    "id": "C",
+    "text": "jacked with the landing gear fully extended and locked only"
+   },
+   {
+    "id": "D",
+    "text": "parked into wind on any flat apron"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "All symmetry and rigging measurements are referenced to the aircraft's datum and rigging position. The aircraft is levelled longitudinally and laterally using the levelling means specified by the manufacturer before any measurement is meaningful.",
+   "whyOthersAreWrong": {
+    "A": "Fuel and load state are weight-and-balance matters; symmetry checks require the specified (usually unloaded) condition and a level attitude, not maximum weight.",
+    "C": "Some checks are done on jacks, but the requirement is the level rigging position, not simply having the gear extended.",
+    "D": "Wind direction and a generally flat apron do not establish the precise level attitude the measurements require."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Symmetry check and adjustments — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.2",
+    "title": "Symmetry check and adjustments — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-130-008",
+  "stem": "The angle of incidence of a wing is checked during a symmetry/rigging check using",
+  "options": [
+   {
+    "id": "A",
+    "text": "a cable tensiometer"
+   },
+   {
+    "id": "B",
+    "text": "a torque wrench on the spar bolts"
+   },
+   {
+    "id": "C",
+    "text": "an incidence board or inclinometer placed at specified stations on the wing"
+   },
+   {
+    "id": "D",
+    "text": "a pitot-static tester"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Incidence is the angle between the wing chord line and the aircraft's longitudinal axis. It is measured with an incidence board or an inclinometer/protractor at the stations given in the maintenance manual, and compared left against right.",
+   "whyOthersAreWrong": {
+    "A": "A tensiometer measures cable tension; it cannot measure an angle.",
+    "B": "Bolt torque does not reveal the geometric angle of the wing.",
+    "D": "A pitot-static tester checks pressure instruments, not airframe angles."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Symmetry check and adjustments — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.2",
+    "title": "Symmetry check and adjustments — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-130-009",
+  "stem": "A wing is found to have wash-in (increased incidence toward the tip) on one side only. In flight this defect would most likely cause",
+  "options": [
+   {
+    "id": "A",
+    "text": "that wing to produce more lift and tend to lift/roll the aircraft toward the opposite side, with a tip that stalls later than the root"
+   },
+   {
+    "id": "B",
+    "text": "no handling effect, because incidence differences cancel out"
+   },
+   {
+    "id": "C",
+    "text": "a nose-down pitch change only"
+   },
+   {
+    "id": "D",
+    "text": "the aircraft to yaw toward the side with wash-in at all speeds"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Wash-in raises the local angle of attack toward the tip, so that wing makes more lift and lifts, rolling the aircraft away from that side. It is also undesirable because the tip reaches the stall before the root, reducing aileron effectiveness at the stall.",
+   "whyOthersAreWrong": {
+    "B": "An incidence difference between the two wings produces a real rolling tendency that must be trimmed out; it does not cancel.",
+    "C": "A one-sided incidence error is primarily a lateral (roll) problem, not a pure pitch problem.",
+    "D": "The main effect is roll from unequal lift, not a constant yaw toward the wash-in side."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Symmetry check and adjustments — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.2",
+    "title": "Symmetry check and adjustments — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-130-010",
+  "stem": "Dihedral of a wing is verified during a symmetry check by",
+  "options": [
+   {
+    "id": "A",
+    "text": "measuring the height of matching points on each wing from a level reference and comparing them with the manual's dimensions"
+   },
+   {
+    "id": "B",
+    "text": "reading the angle from the turn-and-bank indicator"
+   },
+   {
+    "id": "C",
+    "text": "checking the aileron droop on both sides"
+   },
+   {
+    "id": "D",
+    "text": "measuring the distance between the two wingtips only"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "With the aircraft level, heights or coordinates of specified points on each wing are measured against the manufacturer's symmetry diagram. Equal, correct values confirm the dihedral is as designed on both sides.",
+   "whyOthersAreWrong": {
+    "B": "The turn-and-bank indicator shows flight attitude; it cannot measure built-in wing geometry on the ground.",
+    "C": "Aileron droop is a control position check, not a measure of wing dihedral.",
+    "D": "Wingtip-to-wingtip distance alone gives the span; it does not show whether each wing has the correct upward angle."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Control surface rigging — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.3",
+    "title": "Control surface rigging — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "AC 43.13-1B, para. 7-153 — Cable Tension Adjustment",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-130-011",
+  "stem": "Cable tension in a flight control run is measured with a tensiometer, and the reading must be corrected using",
+  "options": [
+   {
+    "id": "A",
+    "text": "the altimeter setting for the day"
+   },
+   {
+    "id": "B",
+    "text": "the fuel temperature"
+   },
+   {
+    "id": "C",
+    "text": "the aircraft's compass correction card"
+   },
+   {
+    "id": "D",
+    "text": "a chart that relates the required tension to cable size and ambient temperature"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Cable tension changes with temperature because the cable and the airframe expand at different rates. The rigging chart in the maintenance data gives the correct tension for the cable size at the ambient temperature, and the tensiometer reading is compared with that value.",
+   "whyOthersAreWrong": {
+    "A": "Altimeter setting is a pressure reference for instruments; it has no role in cable tension.",
+    "B": "Fuel temperature does not affect the tension of a steel control cable.",
+    "C": "The compass correction card applies to magnetic heading errors, not cable rigging."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Control surface rigging — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.3",
+    "title": "Control surface rigging — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "AC 43.13-1B, para. 7-166, Fig. 7-23 — Turnbuckle Installation / Thread Tolerance",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "AF-130-012",
+  "stem": "After a turnbuckle is adjusted to the correct cable tension, the installation is acceptable only if",
+  "options": [
+   {
+    "id": "A",
+    "text": "at least six threads of each terminal are exposed outside the barrel"
+   },
+   {
+    "id": "B",
+    "text": "no more than three threads of each terminal are exposed outside the barrel"
+   },
+   {
+    "id": "C",
+    "text": "the barrel is screwed fully onto one terminal"
+   },
+   {
+    "id": "D",
+    "text": "the witness hole is completely covered by the terminal"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "AC 43.13-1B requires that no more than three threads be exposed outside the turnbuckle barrel after adjustment. More exposed threads mean the terminal is not screwed far enough into the barrel and the joint is weakened.",
+   "whyOthersAreWrong": {
+    "A": "Six exposed threads is twice the permitted maximum and leaves too little thread engagement.",
+    "C": "Driving the barrel fully onto one terminal leaves the other terminal with too little engagement and no adjustment range.",
+    "D": "The witness (inspection) hole must show the terminal threads inside the barrel; a covered hole prevents the check that the terminal is screwed in far enough."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Control surface rigging — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.3",
+    "title": "Control surface rigging — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-130-013",
+  "stem": "Control surface travel is verified during rigging by",
+  "options": [
+   {
+    "id": "A",
+    "text": "checking that the surface moves when the autopilot is engaged"
+   },
+   {
+    "id": "B",
+    "text": "estimating the movement by eye from the cockpit"
+   },
+   {
+    "id": "C",
+    "text": "moving the cockpit control to its stops and measuring the surface deflection with a protractor or travel board against the maintenance manual limits"
+   },
+   {
+    "id": "D",
+    "text": "measuring the length of the control cables"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Rigging is complete only when the surface travel is measured — typically with a protractor, inclinometer or travel template at the surface — and found within the up/down limits specified in the maintenance manual for travel in each direction.",
+   "whyOthersAreWrong": {
+    "A": "Autopilot operation is a separate functional check; travel limits are verified by direct measurement during rigging.",
+    "B": "Visual estimation cannot confirm travel is within the specified limits; measurement is required.",
+    "D": "Cable length does not prove the surface achieves its specified angular travel."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Control surface rigging — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.3",
+    "title": "Control surface rigging — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "FAA-H-8083-31B, Airframe Handbook — flight controls",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "AF-130-014",
+  "stem": "Rigging pins (neutral-setting pins) are used during control rigging to",
+  "options": [
+   {
+    "id": "A",
+    "text": "safety the turnbuckles after adjustment"
+   },
+   {
+    "id": "B",
+    "text": "measure the cable tension"
+   },
+   {
+    "id": "C",
+    "text": "lock the control surfaces permanently for flight"
+   },
+   {
+    "id": "D",
+    "text": "hold bellcranks and controls in their neutral (rigging) position while cables are adjusted to length and tension"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Rigging pins are inserted at specified bellcranks, quadrants or control columns to fix the system in its designed neutral position. Cables are then connected and tensioned so that, with the pins removed, neutral cockpit control gives a neutral surface.",
+   "whyOthersAreWrong": {
+    "A": "Safetying is done with lockwire or clips after adjustment; pins do not safety turnbuckles.",
+    "B": "Tension is measured with a tensiometer, not with rigging pins.",
+    "C": "Rigging pins are maintenance tools and must be removed before flight; leaving them in would lock the controls."
+   }
+  }
+ },
+ {
+  "ratingCode": "M",
+  "examCode": "AF",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Fixed Wing Controls & Rigging",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Control surface rigging — theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Fixed Wing Controls & Rigging"
+   },
+   {
+    "code": "13.3",
+    "title": "Control surface rigging — theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Airframe",
+    "topic": "13.0",
+    "locator": "AC 43.13-1B, Ch. 7, Sec. 8–9 — Inspection and Repair of Control Cables and Turnbuckles; Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "AF-130-015",
+  "stem": "Immediately after any flight control rigging or disturbance, before the aircraft is released, the essential final actions are to",
+  "options": [
+   {
+    "id": "A",
+    "text": "repaint the control surfaces and refuel the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "remove all rigging pins and tools, safety all turnbuckles and connections, and carry out a full-and-free movement check of every control in the correct sense"
+   },
+   {
+    "id": "C",
+    "text": "run the engines at full power to load the controls"
+   },
+   {
+    "id": "D",
+    "text": "only sign the logbook, since the rigging measurements already prove the system"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The closing steps of any rigging task are: remove rigging pins and account for tools, safety every adjustable connection (turnbuckles lockwired or clipped), and operate each control through its full travel to confirm free movement in the correct direction with no restriction or interference.",
+   "whyOthersAreWrong": {
+    "A": "Painting and refuelling are unrelated to proving the control system is safe after rigging.",
+    "C": "Engine runs do not verify control travel, freedom or correct sense of operation.",
+    "D": "Measurements alone do not prove the assembled system moves freely and correctly; the functional check and safetying are mandatory closing actions."
+   }
+  }
+ }
+]

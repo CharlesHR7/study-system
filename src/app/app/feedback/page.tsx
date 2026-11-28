@@ -1,0 +1,238 @@
+'use client';
+
+import React, { Suspense, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
+import { useLang } from '@/lib/i18n';
+
+type Tab = 'question' | 'exam' | 'general';
+
+const TAB_TYPE: Record<Tab, string> = {
+  question: 'QUESTION_REPORT',
+  exam: 'EXAM_REPORT',
+  general: 'GENERAL',
+};
+
+function FeedbackForm() {
+  const { t } = useLang();
+  const params = useSearchParams();
+  const initialTab = (params.get('type') as Tab) || 'general';
+  const [tab, setTab] = useState<Tab>(
+    ['question', 'exam', 'general'].includes(initialTab) ? initialTab : 'general',
+  );
+  const [questionId, setQuestionId] = useState(params.get('qid') ?? '');
+  const [licence, setLicence] = useState('M');
+  const [examDate, setExamDate] = useState('');
+  const [passed, setPassed] = useState('');
+  const [score, setScore] = useState('');
+  const [topicsSeen, setTopicsSeen] = useState('');
+  const [missingTopics, setMissingTopics] = useState('');
+  const [message, setMessage] = useState('');
+  const [sent, setSent] = useState(false);
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    setBusy(true);
+    setError('');
+    try {
+      const res = await fetch('/api/feedback', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          type: TAB_TYPE[tab],
+          questionId: tab === 'question' ? questionId : undefined,
+          licence: tab === 'exam' ? licence : undefined,
+          examDate: tab === 'exam' ? examDate : undefined,
+          passed: tab === 'exam' && passed !== '' ? passed === 'yes' : undefined,
+          score: tab === 'exam' ? score : undefined,
+          topicsSeen: tab === 'exam' ? topicsSeen : undefined,
+          missingTopics: tab === 'exam' ? missingTopics : undefined,
+          message,
+        }),
+      });
+      const j = await res.json().catch(() => ({}));
+      if (!res.ok || !j?.ok) throw new Error(j?.error ?? 'Could not send. Try again.');
+      setSent(true);
+    } catch (err: any) {
+      setError(err?.message ?? 'Could not send. Try again.');
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (sent) {
+    return (
+      <div className="max-w-xl mx-auto p-6 space-y-3">
+        <h1 className="text-xl font-bold">{t('fbThanksTitle')}</h1>
+        <p className="text-sm opacity-80">
+          {t('fbThanksBody')}
+        </p>
+      </div>
+    );
+  }
+
+  const inputCls =
+    'w-full rounded-lg bg-white/5 border border-white/15 px-3 py-2 text-sm text-white placeholder-white/40';
+  const labelCls = 'block text-xs font-semibold uppercase tracking-wide opacity-70 mb-1';
+
+  return (
+    <div className="max-w-xl mx-auto p-6 space-y-5">
+      <div>
+        <h1 className="text-xl font-bold">{t('fbTitle')}</h1>
+        <p className="text-sm opacity-80">
+          {t('fbSubtitle')}
+        </p>
+      </div>
+
+      <div className="flex gap-2">
+        {(
+          [
+            ['question', t('fbTabQuestion')],
+            ['exam', t('fbTabExam')],
+            ['general', t('fbTabGeneral')],
+          ] as [Tab, string][]
+        ).map(([t, label]) => (
+          <button
+            key={t}
+            type="button"
+            onClick={() => setTab(t)}
+            className={`px-3 py-2 rounded-full text-xs font-semibold border ${
+              tab === t
+                ? 'bg-white text-black border-white'
+                : 'bg-white/5 text-white border-white/20'
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
+      <form onSubmit={submit} className="space-y-4">
+        {tab === 'question' && (
+          <div>
+            <label className="block text-xs font-semibold uppercase tracking-wide opacity-70 mb-1">
+              {t('fbQuestionId')}
+            </label>
+            <input
+              className={inputCls}
+              value={questionId}
+              onChange={(e) => setQuestionId(e.target.value)}
+              placeholder="e.g. PP-420-001"
+            />
+          </div>
+        )}
+
+        {tab === 'exam' && (
+          <>
+            <div className="grid grid-cols-2 gap-3">
+              <div>
+                <label className={labelCls}>{t('fbLicence')}</label>
+                <select
+                  className={inputCls}
+                  value={licence}
+                  onChange={(e) => setLicence(e.target.value)}
+                >
+                  <option value="M">M</option>
+                  <option value="E">E</option>
+                  <option value="S">S</option>
+                  <option value="Balloons">Balloons</option>
+                  <option value="REGS">REGS</option>
+                  <option value="BREGS">BREGS</option>
+                </select>
+              </div>
+              <div>
+                <label className={labelCls}>{t('fbExamDate')}</label>
+                <input
+                  type="date"
+                  className={inputCls}
+                  value={examDate}
+                  onChange={(e) => setExamDate(e.target.value)}
+                />
+              </div>
+              <div>
+                <label className={labelCls}>{t('fbPassed')}</label>
+                <select
+                  className={inputCls}
+                  value={passed}
+                  onChange={(e) => setPassed(e.target.value)}
+                >
+                  <option value="">{t('fbSelect')}</option>
+                  <option value="yes">{t('fbYes')}</option>
+                  <option value="no">{t('fbNo')}</option>
+                </select>
+              </div>
+              <div>
+                <label className={labelCls}>{t('fbScore')}</label>
+                <input
+                  className={inputCls}
+                  value={score}
+                  onChange={(e) => setScore(e.target.value)}
+                  placeholder="e.g. 78%"
+                />
+              </div>
+            </div>
+            <div>
+              <label className={labelCls}>{t('fbTopicsSeen')}</label>
+              <textarea
+                className={inputCls}
+                rows={3}
+                value={topicsSeen}
+                onChange={(e) => setTopicsSeen(e.target.value)}
+                placeholder={t('fbTopicsSeenPh')}
+              />
+            </div>
+            <div>
+              <label className={labelCls}>
+                {t('fbMissing')}
+              </label>
+              <textarea
+                className={inputCls}
+                rows={3}
+                value={missingTopics}
+                onChange={(e) => setMissingTopics(e.target.value)}
+                placeholder={t('fbMissingPh')}
+              />
+            </div>
+          </>
+        )}
+
+        <div>
+          <label className={labelCls}>
+            {tab === 'question'
+              ? t('fbMsgQuestion')
+              : tab === 'exam'
+                ? t('fbMsgExam')
+                : t('fbMsgGeneral')}
+          </label>
+          <textarea
+            className={inputCls}
+            rows={4}
+            value={message}
+            onChange={(e) => setMessage(e.target.value)}
+            placeholder={t('fbMsgPh')}
+            required={tab !== 'exam'}
+          />
+        </div>
+
+        {error && <p className="text-sm text-red-400">{error}</p>}
+
+        <button
+          type="submit"
+          disabled={busy}
+          className="px-5 py-2.5 rounded-full bg-white text-black text-sm font-bold disabled:opacity-50"
+        >
+          {busy ? t('fbSending') : t('fbSend')}
+        </button>
+      </form>
+    </div>
+  );
+}
+
+export default function Page() {
+  return (
+    <Suspense fallback={<div className="p-6">Loading…</div>}>
+      <FeedbackForm />
+    </Suspense>
+  );
+}

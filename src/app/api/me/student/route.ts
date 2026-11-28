@@ -82,10 +82,41 @@ export async function GET() {
   // IMPORTANT: do NOT auto-grant default access.
   // Missing licenseEntitlements means the user has not purchased that license/plan yet.
 
+  // Acesso temporário de validador: grant ativo (por e-mail, sem revogação,
+  // dentro do prazo) eleva todas as licenças a premium enquanto durar.
+  const me = await prisma.user.findUnique({
+    where: { id: userId },
+    select: { email: true },
+  });
+  let reviewer: { active: boolean; expiresAt?: string } = { active: false };
+  if (me?.email) {
+    const grant = await prisma.reviewerGrant.findFirst({
+      where: {
+        email: me.email.toLowerCase(),
+        revokedAt: null,
+        expiresAt: { gt: new Date() },
+      },
+      orderBy: { expiresAt: 'desc' },
+    });
+    if (grant) {
+      reviewer = { active: true, expiresAt: grant.expiresAt.toISOString() };
+      for (const lic of ['m', 'e', 's', 'balloons', 'regs']) {
+        licenseEntitlements[lic] = {
+          plan: 'premium',
+          flashcards: 'unlimited',
+          practice: 'unlimited',
+          test: 'unlimited',
+          logbook: true,
+        };
+      }
+    }
+  }
+
   return NextResponse.json({
     ok: true,
     credits: acct?.balance ?? 0,
     entitlements,
     licenseEntitlements,
+    reviewer,
   });
 }

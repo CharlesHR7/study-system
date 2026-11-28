@@ -1,1 +1,682 @@
-[]
+[
+ {
+  "id": "AV-SP-01-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Gas laws and fluid mechanics – Theory and application",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.3",
+    "title": "Gas laws and fluid mechanics – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "According to Boyle's law, if the temperature of a gas remains constant, what happens to its volume when the pressure is doubled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The volume doubles."
+   },
+   {
+    "id": "B",
+    "text": "The volume is reduced to one half of its original value."
+   },
+   {
+    "id": "C",
+    "text": "The volume remains unchanged."
+   },
+   {
+    "id": "D",
+    "text": "The volume is reduced to one quarter of its original value."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.3",
+    "locator": "TP 14038E SPE 1.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.3",
+    "locator": "FAA-H-8083-30B – Physics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Boyle's law states that, at constant temperature, the volume of a gas is inversely proportional to its pressure: double the pressure, half the volume.",
+   "whyOthersAreWrong": {
+    "A": "That would be the result of halving the pressure, not doubling it.",
+    "C": "Volume changes when pressure changes at constant temperature; it is not fixed.",
+    "D": "One quarter would result from quadrupling the pressure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Gas laws and fluid mechanics – Theory and application",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.3",
+    "title": "Gas laws and fluid mechanics – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A sealed container holds a gas at a pressure of 1 atmosphere occupying 4 litres. The gas is compressed to 2 atmospheres at constant temperature. What is the new volume?",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 litres."
+   },
+   {
+    "id": "B",
+    "text": "4 litres."
+   },
+   {
+    "id": "C",
+    "text": "2 litres."
+   },
+   {
+    "id": "D",
+    "text": "1 litre."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.3",
+    "locator": "TP 14038E SPE 1.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.3",
+    "locator": "FAA-H-8083-30B – Physics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "By Boyle's law, P1V1 = P2V2: 1 × 4 = 2 × V2, so V2 = 2 litres.",
+   "whyOthersAreWrong": {
+    "A": "8 litres would result from expanding to half an atmosphere, the opposite change.",
+    "B": "The volume cannot stay the same when the pressure doubles at constant temperature.",
+    "D": "1 litre would require a pressure of 4 atmospheres."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Properties of the atmosphere – Pressure, humidity, density characteristics",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.4",
+    "title": "Properties of the atmosphere – Pressure, humidity, density characteristics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about air density is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Moist (humid) air is less dense than dry air at the same pressure and temperature."
+   },
+   {
+    "id": "B",
+    "text": "Moist air is denser than dry air at the same pressure and temperature."
+   },
+   {
+    "id": "C",
+    "text": "Air density increases as altitude increases."
+   },
+   {
+    "id": "D",
+    "text": "Air density is not affected by temperature."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.4",
+    "locator": "TP 14038E SPE 1.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.4",
+    "locator": "FAA-H-8083-30B – Physics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Water vapour is lighter than the dry air it displaces, so humid air is less dense; density also decreases with altitude and with higher temperature.",
+   "whyOthersAreWrong": {
+    "B": "It is the opposite: adding water vapour reduces the density of the air.",
+    "C": "Density decreases with altitude because pressure decreases.",
+    "D": "Temperature strongly affects density: warm air is less dense than cold air."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.15",
+  "tcTopicTitle": "Measurement systems and conversion – Calculation",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.15",
+    "title": "Measurement systems and conversion – Calculation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A drawing gives a dimension of 50.8 millimetres. What is this dimension in inches?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 inch."
+   },
+   {
+    "id": "B",
+    "text": "5.08 inches."
+   },
+   {
+    "id": "C",
+    "text": "0.2 inches."
+   },
+   {
+    "id": "D",
+    "text": "2 inches."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.15",
+    "locator": "TP 14038E SPE 1.15",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.15",
+    "locator": "FAA-H-8083-30B – Mathematics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "One inch equals 25.4 mm, so 50.8 mm ÷ 25.4 = 2 inches.",
+   "whyOthersAreWrong": {
+    "A": "1 inch is 25.4 mm, half of the given dimension.",
+    "B": "5.08 inches would be 129 mm; the decimal point has been misplaced.",
+    "C": "0.2 inches is only about 5 mm."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.6",
+  "tcTopicTitle": "Velocity, acceleration, mass and force – Theory and calculation",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.6",
+    "title": "Velocity, acceleration, mass and force – Theory and calculation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What force is required to accelerate a mass of 10 kilograms at 3 metres per second squared?",
+  "options": [
+   {
+    "id": "A",
+    "text": "3.3 newtons."
+   },
+   {
+    "id": "B",
+    "text": "13 newtons."
+   },
+   {
+    "id": "C",
+    "text": "30 newtons."
+   },
+   {
+    "id": "D",
+    "text": "300 newtons."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.6",
+    "locator": "TP 14038E SPE 1.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.6",
+    "locator": "FAA-H-8083-30B – Physics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Force = mass × acceleration: F = 10 × 3 = 30 N.",
+   "whyOthersAreWrong": {
+    "A": "3.3 N is mass divided by acceleration, the wrong operation.",
+    "B": "13 N is mass plus acceleration, not the product.",
+    "D": "300 N would require an acceleration of 30 m/s²."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.7",
+  "tcTopicTitle": "Heat, temperature, heat transfer and measurement – Calculation",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.7",
+    "title": "Heat, temperature, heat transfer and measurement – Calculation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which three methods transfer heat from one body or place to another?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Conduction, compression and radiation."
+   },
+   {
+    "id": "B",
+    "text": "Conduction, convection and radiation."
+   },
+   {
+    "id": "C",
+    "text": "Convection, evaporation and compression."
+   },
+   {
+    "id": "D",
+    "text": "Radiation, refraction and conduction."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.7",
+    "locator": "TP 14038E SPE 1.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.7",
+    "locator": "FAA-H-8083-30B – Physics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Heat is transferred by conduction (through a material), convection (by fluid movement) and radiation (by electromagnetic waves).",
+   "whyOthersAreWrong": {
+    "A": "Compression raises gas temperature but is not a heat transfer method.",
+    "C": "Evaporation is a cooling process involving phase change, not one of the three transfer methods.",
+    "D": "Refraction is the bending of light or waves, not heat transfer."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.8",
+  "tcTopicTitle": "Work, energy and power – Theory and calculation",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.8",
+    "title": "Work, energy and power – Theory and calculation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A hoist does 600 joules of work in 10 seconds. What is its average power?",
+  "options": [
+   {
+    "id": "A",
+    "text": "6 watts."
+   },
+   {
+    "id": "B",
+    "text": "600 watts."
+   },
+   {
+    "id": "C",
+    "text": "6,000 watts."
+   },
+   {
+    "id": "D",
+    "text": "60 watts."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.8",
+    "locator": "TP 14038E SPE 1.8",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.8",
+    "locator": "FAA-H-8083-30B – Physics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Power = work ÷ time: 600 ÷ 10 = 60 watts.",
+   "whyOthersAreWrong": {
+    "A": "6 watts would result from dividing by 100 instead of 10.",
+    "B": "600 watts ignores the time taken; power is the rate of doing work.",
+    "C": "6,000 watts is work multiplied by time, the wrong operation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.9",
+  "tcTopicTitle": "Sound production, reproduction, propagation, speed and quality – Calculation",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.9",
+    "title": "Sound production, reproduction, propagation, speed and quality – Calculation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the speed of sound in air change when the air temperature increases?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases."
+   },
+   {
+    "id": "B",
+    "text": "It decreases."
+   },
+   {
+    "id": "C",
+    "text": "It does not change."
+   },
+   {
+    "id": "D",
+    "text": "It becomes zero."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.9",
+    "locator": "TP 14038E SPE 1.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.9",
+    "locator": "FAA-H-8083-30B – Physics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The speed of sound in air depends mainly on temperature: warmer air transmits sound faster.",
+   "whyOthersAreWrong": {
+    "B": "Colder air slows sound; the relationship is the opposite.",
+    "C": "Temperature is the primary factor for the speed of sound in air, so it does change.",
+    "D": "Sound still propagates; only a vacuum would stop it entirely."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.10",
+  "tcTopicTitle": "Light propagation, reflection and refraction – Theory",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.10",
+    "title": "Light propagation, reflection and refraction – Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is refraction?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The bouncing of a light ray off a polished surface."
+   },
+   {
+    "id": "B",
+    "text": "The splitting of white light into its colours by a prism only."
+   },
+   {
+    "id": "C",
+    "text": "The bending of a light ray as it passes from one medium into another of different density."
+   },
+   {
+    "id": "D",
+    "text": "The absorption of light by a dark surface."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.10",
+    "locator": "TP 14038E SPE 1.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.10",
+    "locator": "FAA-H-8083-30B – Physics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Refraction is the change of direction of light at the boundary between two media (for example air and glass or a fibre-optic core) because its speed changes.",
+   "whyOthersAreWrong": {
+    "A": "Bouncing off a surface is reflection, not refraction.",
+    "B": "Dispersion by a prism involves refraction, but refraction itself is the bending at any boundary between media.",
+    "D": "Absorption converts light energy to heat; it is not refraction."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-01-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.16",
+  "tcTopicTitle": "Shop mathematics, graphs and charts – Theory and application",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.16",
+    "title": "Shop mathematics, graphs and charts – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A resistor is marked 470 ohms with a tolerance of ±5 percent. Within what range must its measured resistance fall to be acceptable?",
+  "options": [
+   {
+    "id": "A",
+    "text": "465 to 475 ohms."
+   },
+   {
+    "id": "B",
+    "text": "423 to 517 ohms."
+   },
+   {
+    "id": "C",
+    "text": "470 to 493.5 ohms."
+   },
+   {
+    "id": "D",
+    "text": "446.5 to 493.5 ohms."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.16",
+    "locator": "TP 14038E SPE 1.16",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "1.16",
+    "locator": "FAA-H-8083-30B – Mathematics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Five percent of 470 is 23.5 ohms, so the acceptable range is 470 − 23.5 = 446.5 ohms to 470 + 23.5 = 493.5 ohms.",
+   "whyOthersAreWrong": {
+    "A": "That range is only ±5 ohms, not ±5 percent.",
+    "B": "That range is ±10 percent (47 ohms), double the marked tolerance.",
+    "C": "Tolerance applies in both directions, below and above the nominal value."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

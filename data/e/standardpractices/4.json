@@ -1,1 +1,682 @@
-[]
+[
+ {
+  "id": "AV-SP-04-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Measuring devices – Identification and use",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.3",
+    "title": "Measuring devices – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before measuring resistance with a multimeter, what must be done with the circuit under test?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It must be operating at full load."
+   },
+   {
+    "id": "B",
+    "text": "It must be connected to ground power."
+   },
+   {
+    "id": "C",
+    "text": "It must be warmed up for 10 minutes."
+   },
+   {
+    "id": "D",
+    "text": "It must be de-energized (power removed)."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.3",
+    "locator": "TP 14038E SPE 12.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "12.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An ohmmeter supplies its own test current; external voltage in a live circuit gives false readings and can destroy the meter.",
+   "whyOthersAreWrong": {
+    "A": "Measuring resistance on a live circuit is exactly what must be avoided.",
+    "B": "Ground power would energize the circuit, which is prohibited for resistance checks.",
+    "C": "Warm-up is irrelevant; the requirement is that the circuit be dead."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Measuring devices – Identification and use",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.3",
+    "title": "Measuring devices – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are a voltmeter and an ammeter connected to a circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The voltmeter in parallel with the load, the ammeter in series with the load."
+   },
+   {
+    "id": "B",
+    "text": "Both in series with the load."
+   },
+   {
+    "id": "C",
+    "text": "Both in parallel with the load."
+   },
+   {
+    "id": "D",
+    "text": "The voltmeter in series, the ammeter in parallel."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.3",
+    "locator": "TP 14038E SPE 12.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "12.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Voltage is measured across a component (parallel), while current is measured by making the meter part of the path (series).",
+   "whyOthersAreWrong": {
+    "B": "A voltmeter in series would block the circuit because of its high internal resistance.",
+    "C": "An ammeter in parallel would create a short circuit because of its very low resistance.",
+    "D": "That is the reverse of the correct connections."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.4",
+  "tcTopicTitle": "Test equipment – Identification and application",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.4",
+    "title": "Test equipment – Identification and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a megohmmeter (\"megger\") measure, and how?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Very small currents in a transistor circuit, using a low test voltage."
+   },
+   {
+    "id": "B",
+    "text": "The capacitance of a fuel quantity probe, using AC."
+   },
+   {
+    "id": "C",
+    "text": "Very high resistance, such as insulation resistance, by applying a high DC test voltage to the item under test."
+   },
+   {
+    "id": "D",
+    "text": "The frequency of an AC generator, using a counter."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.4",
+    "locator": "TP 14038E SPE 12.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "12.4",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Insulation defects only show up under stress: the megger applies hundreds of volts DC and measures the resulting leakage as a resistance in megohms.",
+   "whyOthersAreWrong": {
+    "A": "Micro-current measurement is done with a sensitive multimeter at circuit voltage, not with a megger.",
+    "B": "Capacitance measurement uses a capacitance bridge/tester, not a megohmmeter.",
+    "D": "Frequency is measured with a frequency counter or multimeter frequency function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.4",
+  "tcTopicTitle": "Test equipment – Identification and application",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.4",
+    "title": "Test equipment – Identification and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a time-domain reflectometer (TDR) used for in avionics maintenance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Measuring the output power of a transmitter."
+   },
+   {
+    "id": "B",
+    "text": "Aligning the antenna of the weather radar."
+   },
+   {
+    "id": "C",
+    "text": "Testing the insulation of generator windings."
+   },
+   {
+    "id": "D",
+    "text": "Locating opens, shorts and impedance faults in coaxial cables and measuring the distance to the fault."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.4",
+    "locator": "TP 14038E SPE 12.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "12.4",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The TDR sends a pulse down the cable and times the reflection from any impedance change; the time gives the distance to the fault.",
+   "whyOthersAreWrong": {
+    "A": "Transmitter power is measured with a wattmeter.",
+    "B": "Radar alignment uses radar test procedures and targets, not a TDR.",
+    "C": "Winding insulation is tested with a megohmmeter."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.4",
+  "tcTopicTitle": "Test equipment – Identification and application",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.4",
+    "title": "Test equipment – Identification and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which instrument is used to check transmitter output power and the match (SWR) between the transmitter, feedline and antenna?",
+  "options": [
+   {
+    "id": "A",
+    "text": "An oscilloscope connected to the microphone input."
+   },
+   {
+    "id": "B",
+    "text": "A wattmeter (SWR/power meter) connected in the antenna line."
+   },
+   {
+    "id": "C",
+    "text": "A megohmmeter connected to the antenna."
+   },
+   {
+    "id": "D",
+    "text": "A bonding tester connected to the airframe."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.4",
+    "locator": "TP 14038E SPE 12.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "12.4",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An in-line wattmeter measures forward and reflected power, from which SWR is obtained — the standard ramp check of a radio installation.",
+   "whyOthersAreWrong": {
+    "A": "An oscilloscope shows waveforms but is not the tool for RF power/SWR measurement in the line.",
+    "C": "A megger would apply high DC voltage and could damage the transmitter; it does not measure RF match.",
+    "D": "A bonding tester measures bonding resistance, not transmitter power."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Measuring devices – Identification and use",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.3",
+    "title": "Measuring devices – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an oscilloscope display?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Voltage as a function of time — the waveform of a signal."
+   },
+   {
+    "id": "B",
+    "text": "Resistance as a function of temperature."
+   },
+   {
+    "id": "C",
+    "text": "Power as a function of frequency only."
+   },
+   {
+    "id": "D",
+    "text": "The contents of a digital data bus in text form."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.3",
+    "locator": "TP 14038E SPE 12.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "12.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity and Electronics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The oscilloscope's screen is a graph of instantaneous voltage (vertical) against time (horizontal), used to examine signal shapes, amplitude and timing.",
+   "whyOthersAreWrong": {
+    "B": "Resistance versus temperature is not an oscilloscope function.",
+    "C": "A spectrum analyser shows amplitude versus frequency; the oscilloscope works in the time domain.",
+    "D": "Bus data in decoded form is shown by a data bus analyser, not by an oscilloscope."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Hand tools – Identification and use",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.1",
+    "title": "Hand tools – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a torque wrench be calibrated at the prescribed intervals?",
+  "options": [
+   {
+    "id": "A",
+    "text": "So that the wrench handle does not become slippery."
+   },
+   {
+    "id": "B",
+    "text": "So that the torque it applies to fasteners is accurate; an out-of-calibration wrench can under- or over-torque a joint."
+   },
+   {
+    "id": "C",
+    "text": "So that the wrench can be used as a hammer in an emergency."
+   },
+   {
+    "id": "D",
+    "text": "Calibration is only needed when the wrench is new."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.1",
+    "locator": "TP 14038E SPE 12.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "12.1",
+    "locator": "AC 43.13-1B, Chapter 12 – Tools (general practice)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Torque wrenches are measuring instruments: their accuracy drifts with use and drops, and fastener preload depends directly on that accuracy.",
+   "whyOthersAreWrong": {
+    "A": "Handle condition is a care issue, not the purpose of calibration.",
+    "C": "A torque wrench must never be used as a hammer; that destroys its calibration.",
+    "D": "Calibration is periodic throughout the tool's life, not only when new."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.4",
+  "tcTopicTitle": "Test equipment – Identification and application",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.4",
+    "title": "Test equipment – Identification and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A coaxial antenna cable has an intermittent fault. A TDR test shows a strong reflection at a distance that corresponds exactly to an in-line connector. What is the most likely fault?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A fault in the transmitter output stage."
+   },
+   {
+    "id": "B",
+    "text": "A low battery voltage in the radio."
+   },
+   {
+    "id": "C",
+    "text": "An impedance discontinuity at that connector, such as a poorly crimped, corroded or loose connector."
+   },
+   {
+    "id": "D",
+    "text": "Interference from the aircraft radar."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.4",
+    "locator": "TP 14038E SPE 12.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "12.4",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The TDR locates the fault by distance: a reflection at the connector position means the impedance changes there, which is what a bad crimp, corrosion or a loose coupling produces — and movement makes it intermittent.",
+   "whyOthersAreWrong": {
+    "A": "A transmitter fault would not create a distance-located reflection in the cable.",
+    "B": "Supply voltage problems do not produce TDR reflections.",
+    "D": "Radar interference affects reception, not the cable's measured impedance profile."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.2",
+  "tcTopicTitle": "Power tools – Identification and use",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.2",
+    "title": "Power tools – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are air-powered (pneumatic) tools preferred over electric tools for work in areas where fuel vapours may be present?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Electric tools can produce sparks that could ignite the vapours; pneumatic tools do not."
+   },
+   {
+    "id": "B",
+    "text": "Pneumatic tools are always more powerful than electric tools."
+   },
+   {
+    "id": "C",
+    "text": "Electric tools are too heavy to use on an aircraft."
+   },
+   {
+    "id": "D",
+    "text": "Pneumatic tools do not require any maintenance."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.2",
+    "locator": "TP 14038E SPE 12.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "12.2",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Brushes and switches in electric motors spark in normal operation; in a fuel vapour area that is an ignition source, so pneumatic tools are specified.",
+   "whyOthersAreWrong": {
+    "B": "Power varies by tool; the safety reason is the spark hazard, not power.",
+    "C": "Weight is not the deciding factor for this rule.",
+    "D": "Pneumatic tools still need lubrication and inspection; maintenance is not the reason for the preference."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-04-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Tools and Measuring Devices",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Measuring devices – Identification and use",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Tools and Measuring Devices"
+   },
+   {
+    "code": "12.3",
+    "title": "Measuring devices – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A technician measures the resistance of a component without removing power from the circuit, and the multimeter is damaged. Why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The component's resistance was too high for the meter."
+   },
+   {
+    "id": "B",
+    "text": "The meter leads were too short for the measurement."
+   },
+   {
+    "id": "C",
+    "text": "The component was at the wrong temperature."
+   },
+   {
+    "id": "D",
+    "text": "The circuit's own voltage was applied to the meter's resistance range, which is designed to work only with its small internal test source."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "12.3",
+    "locator": "TP 14038E SPE 12.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "12.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "On the resistance ranges the meter expects a dead circuit and supplies its own small current; external voltage drives current through the meter's sensitive circuits and destroys them.",
+   "whyOthersAreWrong": {
+    "A": "High resistance alone cannot damage a meter; it simply reads at the top of the range.",
+    "B": "Lead length affects convenience, not meter survival.",
+    "C": "Temperature changes resistance value slightly; it does not damage meters."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

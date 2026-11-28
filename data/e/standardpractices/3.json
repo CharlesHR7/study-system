@@ -1,1 +1,682 @@
-[]
+[
+ {
+  "id": "AV-SP-03-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the advantage of a trip-free circuit breaker?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It can be reset an unlimited number of times without inspection."
+   },
+   {
+    "id": "B",
+    "text": "It never needs to be replaced after a fault."
+   },
+   {
+    "id": "C",
+    "text": "It opens the circuit on a fault even if the handle or button is held in the closed position."
+   },
+   {
+    "id": "D",
+    "text": "It carries twice its rated current without opening."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Trip-free design means the tripping mechanism works independently of the handle: a fault current opens the contacts even if someone tries to hold the breaker closed.",
+   "whyOthersAreWrong": {
+    "A": "Repeated tripping indicates a fault to be found; reset is not unlimited good practice.",
+    "B": "A breaker that has interrupted a severe fault may need replacement per its maintenance data.",
+    "D": "Carrying double rating without opening would defeat the protection purpose."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are current limiters (high-capacity fuses) typically used in an aircraft electrical system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In low-current instrument lighting circuits."
+   },
+   {
+    "id": "B",
+    "text": "In antenna coaxial cables."
+   },
+   {
+    "id": "C",
+    "text": "In headphone and microphone circuits."
+   },
+   {
+    "id": "D",
+    "text": "In high-current circuits such as generator feeder lines, to protect against heavy short-circuit currents."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Current limiters are slow, very high capacity protective devices fitted where prospective fault currents are large, such as generator feeders and bus ties.",
+   "whyOthersAreWrong": {
+    "A": "Small lighting circuits use ordinary fuses or small circuit breakers.",
+    "B": "Coaxial cables are protected by installation practice, not by current limiters.",
+    "C": "Audio circuits carry milliamps; they do not need high-capacity protection."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.6",
+  "tcTopicTitle": "Threaded fasteners – Identification and use",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.6",
+    "title": "Threaded fasteners – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are the strength and material of an aircraft bolt identified?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the colour of the bolt's protective coating only."
+   },
+   {
+    "id": "B",
+    "text": "By the markings on the head of the bolt."
+   },
+   {
+    "id": "C",
+    "text": "By the length of the bolt shank."
+   },
+   {
+    "id": "D",
+    "text": "By the shape of the nut used with the bolt."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.6",
+    "locator": "TP 14038E SPE 3.6",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.6",
+    "locator": "AC 43.13-1B, Chapter 7 – Aircraft Hardware, Control Cables, and Turnbuckles",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bolt head markings form a standard code for material and tensile strength; an unmarked head generally indicates a low-strength commercial bolt not to be used in structural applications.",
+   "whyOthersAreWrong": {
+    "A": "Coating colour indicates finish/corrosion protection, not the strength grade.",
+    "C": "Shank length is a size dimension, not a strength indication.",
+    "D": "The nut has its own identification and does not identify the bolt."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Aircraft electrical wiring – Types, characteristics, wire sizes",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Aircraft electrical wiring – Types, characteristics, wire sizes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the AWG (American Wire Gauge) system, what does a smaller gauge number mean?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A larger wire diameter with a greater current-carrying capacity."
+   },
+   {
+    "id": "B",
+    "text": "A smaller wire diameter with a lower current capacity."
+   },
+   {
+    "id": "C",
+    "text": "A longer wire with the same diameter."
+   },
+   {
+    "id": "D",
+    "text": "A wire with thinner insulation."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.3",
+    "locator": "TP 14038E SPE 3.3",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.3",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AWG runs inversely: the lower the number, the thicker the conductor and the more current it can carry.",
+   "whyOthersAreWrong": {
+    "B": "That describes a larger gauge number, the opposite of the question.",
+    "C": "Gauge describes diameter, not length.",
+    "D": "Gauge is about the conductor size; insulation thickness is a separate specification."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Aircraft electrical wiring – Types, characteristics, wire sizes",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Aircraft electrical wiring – Types, characteristics, wire sizes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When selecting a wire size for a given load, why may a larger gauge (thicker) wire than the minimum current rating requires be necessary on a long run?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To make the wire easier to bend around corners."
+   },
+   {
+    "id": "B",
+    "text": "To keep the voltage drop along the run within acceptable limits."
+   },
+   {
+    "id": "C",
+    "text": "To reduce the weight of the installation."
+   },
+   {
+    "id": "D",
+    "text": "To increase the resistance so the load receives less current."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.3",
+    "locator": "TP 14038E SPE 3.3",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.3",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Wire resistance causes voltage drop proportional to length and current; on long runs the size is often chosen by allowable voltage drop rather than by current capacity alone.",
+   "whyOthersAreWrong": {
+    "A": "Thicker wire is stiffer and harder to bend, not easier.",
+    "C": "Thicker wire is heavier, not lighter.",
+    "D": "The aim is to deliver the required voltage to the load, not to restrict it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Rivets – Identification and use",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.5",
+    "title": "Rivets – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is a 2117-T4 (\"AD\") solid rivet identified?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By a raised cross on the head."
+   },
+   {
+    "id": "B",
+    "text": "By two raised dashes on the head."
+   },
+   {
+    "id": "C",
+    "text": "By a small dimple in the centre of the manufactured head."
+   },
+   {
+    "id": "D",
+    "text": "By a completely smooth head with no marking."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.5",
+    "locator": "TP 14038E SPE 3.5",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.5",
+    "locator": "AC 43.13-1B, Chapter 4 – Metallic Structures / Chapter 7 – Aircraft Hardware",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rivet head markings identify the alloy: the AD rivet (2117-T4) carries a dimple, the most common rivet in aircraft sheet metal work.",
+   "whyOthersAreWrong": {
+    "A": "A raised cross identifies a different (2024-type \"DD\" is two dashes; cross marks other types) — the AD marking is the dimple.",
+    "B": "Two raised dashes identify the 2024-T4 \"DD\" icebox rivet, not the AD.",
+    "D": "A plain unmarked head is the 1100 pure aluminium rivet, used only for non-structural work."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.7",
+  "tcTopicTitle": "Control cables, terminals and turnbuckles – Identification and use",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.7",
+    "title": "Control cables, terminals and turnbuckles – Identification and use"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of a turnbuckle in a control cable run?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To adjust the tension of the cable."
+   },
+   {
+    "id": "B",
+    "text": "To join two cables permanently by swaging."
+   },
+   {
+    "id": "C",
+    "text": "To guide the cable around a pulley."
+   },
+   {
+    "id": "D",
+    "text": "To measure the tension of the cable."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.7",
+    "locator": "TP 14038E SPE 3.7",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.7",
+    "locator": "AC 43.13-1B, Chapter 7 – Aircraft Hardware, Control Cables, and Turnbuckles",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A turnbuckle has threaded terminals that draw together or apart when the barrel is turned, setting the cable tension; it is then safetied.",
+   "whyOthersAreWrong": {
+    "B": "Permanent joining is done by swaged terminals or splices, not by a turnbuckle.",
+    "C": "Guiding is the job of pulleys and fairleads.",
+    "D": "Tension is measured with a tensiometer, not with the turnbuckle."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are electrical connectors keyed (keyways or clocked inserts)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To make the connector waterproof."
+   },
+   {
+    "id": "B",
+    "text": "To increase the current rating of the connector."
+   },
+   {
+    "id": "C",
+    "text": "To allow the connector to be removed without tools."
+   },
+   {
+    "id": "D",
+    "text": "To prevent a plug from being connected to the wrong receptacle or inserted in the wrong orientation."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Keying and polarization make incorrect mating physically impossible, protecting equipment from wrong connections during maintenance.",
+   "whyOthersAreWrong": {
+    "A": "Waterproofing is achieved by seals and backshells, not by keying.",
+    "B": "Current rating depends on contact size and material, not on keying.",
+    "C": "Keying does not change the tools needed; coupling nuts or bayonets still must be operated."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Special fasteners – Theory and application",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.4",
+    "title": "Special fasteners – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Dzus fasteners are commonly used on engine cowling and access panels because they",
+  "options": [
+   {
+    "id": "A",
+    "text": "provide the highest structural strength of any fastener."
+   },
+   {
+    "id": "B",
+    "text": "can be installed permanently without ever being removed."
+   },
+   {
+    "id": "C",
+    "text": "allow quick removal and installation of the panel with a simple quarter-turn action."
+   },
+   {
+    "id": "D",
+    "text": "are tightened with a torque wrench to a high preload."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.4",
+    "locator": "TP 14038E SPE 3.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.4",
+    "locator": "AC 43.13-1B, Chapter 7 – Aircraft Hardware, Control Cables, and Turnbuckles",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dzus (quarter-turn) fasteners trade ultimate strength for speed: panels that must come off often for servicing can be opened and closed quickly.",
+   "whyOthersAreWrong": {
+    "A": "They are panel fasteners, not primary structural fasteners.",
+    "B": "Their whole purpose is repeated removal, the opposite of permanent installation.",
+    "D": "They are operated by hand or with a simple tool, not torqued to a preload."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Specifications and standards – Basic theory and application",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.1",
+    "title": "Specifications and standards – Basic theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A terminal lug is damaged and no identical part is on the shelf. What is the correct action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use any terminal of roughly the same size from general stock."
+   },
+   {
+    "id": "B",
+    "text": "Use only a substitute terminal that is approved for the application (same specification, wire size range and crimp tooling) in accordance with approved maintenance data."
+   },
+   {
+    "id": "C",
+    "text": "Solder the wire directly to the stud without a terminal."
+   },
+   {
+    "id": "D",
+    "text": "Reuse the damaged terminal after straightening it."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.1",
+    "locator": "TP 14038E SPE 3.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.1",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hardware substitution in aviation is controlled: the replacement must meet the same specification and be installed with the correct die/tool, as stated in the approved data. Improvised substitutions are a known source of electrical failures and fires.",
+   "whyOthersAreWrong": {
+    "A": "A similar-looking terminal may have a different wire range, material or rating and can fail in service.",
+    "C": "A soldered joint on a stud is not an approved termination and will not withstand vibration.",
+    "D": "A damaged terminal has lost its designed clamping and current capacity; it must be replaced, not repaired."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

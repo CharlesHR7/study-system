@@ -1,1 +1,612 @@
- [] 
+[
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40a — Torques",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-100-001",
+  "stem": "How often must a torque wrench be calibrated to ensure continued accuracy?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At least once a year, or immediately after it has been abused or dropped"
+   },
+   {
+    "id": "B",
+    "text": "Only when it fails to click at the set torque"
+   },
+   {
+    "id": "C",
+    "text": "Every five years, at overhaul"
+   },
+   {
+    "id": "D",
+    "text": "Calibration is not required if the wrench is stored at its lowest setting"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "AC 43.13-1B directs that the torque wrench be calibrated at least once a year, or immediately after it has been abused or dropped, to ensure continued accuracy.",
+   "whyOthersAreWrong": {
+    "B": "Waiting for a visible failure is too late; the interval is at least once a year, and immediately after abuse or a drop.",
+    "C": "Five years exceeds the stated interval of at least once a year.",
+    "D": "Storage practice does not replace the required calibration interval."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Precision measuring tools: the micrometer (sleeve and thimble graduations)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-100-002",
+  "stem": "On a standard outside micrometer, what does one division on the thimble represent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.010 inch"
+   },
+   {
+    "id": "B",
+    "text": "0.025 inch"
+   },
+   {
+    "id": "C",
+    "text": "0.001 inch"
+   },
+   {
+    "id": "D",
+    "text": "0.0001 inch"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "On a standard micrometer the thimble is divided into 25 equal divisions, and each thimble division represents 0.001 inch of spindle movement; one full thimble revolution (0.025 inch) advances the reading by one sleeve line.",
+   "whyOthersAreWrong": {
+    "A": "0.010 inch is a common misreading; each thimble division is one thousandth of an inch.",
+    "B": "0.025 inch is the movement for one complete thimble revolution, not one division.",
+    "D": "0.0001 inch is read on a vernier micrometer's vernier scale, not on the standard thimble divisions."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Measuring tools: feeler (thickness) gauges",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-100-003",
+  "stem": "What is a feeler gauge used to measure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The torque on a bolted joint"
+   },
+   {
+    "id": "B",
+    "text": "The clearance or gap between two surfaces or parts"
+   },
+   {
+    "id": "C",
+    "text": "The rotational speed of a shaft"
+   },
+   {
+    "id": "D",
+    "text": "The thickness of a paint coating by magnetic pull"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A feeler gauge is a thin blade of known thickness; blades are inserted into a gap, and the blade that fits with slight drag gives the clearance between the two surfaces.",
+   "whyOthersAreWrong": {
+    "A": "Torque is measured with a torque wrench, not a feeler gauge.",
+    "C": "Shaft speed is measured with a tachometer, not a feeler gauge.",
+    "D": "A feeler gauge is a mechanical blade inserted into a gap; it does not use magnetic pull."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Sheet metal tools: rivet guns and bucking bars",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-100-004",
+  "stem": "When driving a solid rivet with a rivet gun, what is the function of the bucking bar?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is held against the manufactured head to protect the skin from the gun"
+   },
+   {
+    "id": "B",
+    "text": "It cuts the rivet shank to length before driving"
+   },
+   {
+    "id": "C",
+    "text": "It measures the diameter of the driven head"
+   },
+   {
+    "id": "D",
+    "text": "It is held against the tail (shank end) of the rivet and provides the mass and reaction that forms the shop head as the gun drives the rivet"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The rivet gun drives the rivet from the manufactured-head side while the bucking bar is held firmly against the protruding shank end; the bar's mass provides the reaction that upsets the shank and forms the shop (bucktail) head.",
+   "whyOthersAreWrong": {
+    "A": "The bar is used on the tail side, not on the manufactured head; the gun's rivet set contacts the manufactured head.",
+    "B": "Rivets are cut to length with rivet cutters before driving, not with the bucking bar.",
+    "C": "Driven-head dimensions are checked with rivet gauges, not with the bucking bar."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40c and 7-40d — Torques",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-100-005",
+  "stem": "A self-locking nut has a measured friction drag torque, and the desired torque for the bolt size is known. How is the final torque — the value that should register on the torque wrench — determined?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Add the friction drag torque to the desired torque"
+   },
+   {
+    "id": "B",
+    "text": "Subtract the friction drag torque from the desired torque"
+   },
+   {
+    "id": "C",
+    "text": "Use the desired torque only; friction drag is ignored with self-locking nuts"
+   },
+   {
+    "id": "D",
+    "text": "Use the friction drag torque only, since the nut is self-locking"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The AC procedure is to run the nut down to near contact, check the friction drag torque required to turn the nut, and add that friction drag torque to the desired torque. The sum is the 'final torque' that should register on the indicator or setting of the wrench.",
+   "whyOthersAreWrong": {
+    "B": "The drag torque is added, not subtracted; subtracting would leave the joint undertorqued.",
+    "C": "Ignoring the drag torque means part of the wrench reading is consumed by friction and the joint does not receive the desired clamping torque.",
+    "D": "The drag torque alone is only the friction component; the desired torque must be added to it."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Precision measuring tools: vernier caliper reading",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-100-006",
+  "stem": "When reading a vernier caliper, how is the final measurement obtained?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Read the main scale only; the vernier scale is used only on micrometers"
+   },
+   {
+    "id": "B",
+    "text": "Read the main scale value before the vernier zero, then add the value of the vernier line that aligns exactly with a main scale line"
+   },
+   {
+    "id": "C",
+    "text": "Read the vernier scale only and ignore the main scale"
+   },
+   {
+    "id": "D",
+    "text": "Estimate the fraction between two main scale lines by eye"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A vernier caliper reading combines the main scale reading taken just before the vernier zero with the vernier division whose line aligns exactly with a main scale line; that vernier value is added to the main scale reading.",
+   "whyOthersAreWrong": {
+    "A": "Without the vernier reading the measurement is only as fine as the main scale graduations; the vernier provides the fine part of the reading.",
+    "C": "The vernier scale alone gives only the fractional addition, not the whole measurement.",
+    "D": "The aligned vernier line gives the fine reading precisely; estimating by eye defeats the purpose of the vernier."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40e — Torques",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-100-007",
+  "stem": "While applying final torque to a nut, the technician feels chattering and a jerking motion through the wrench. What is the correct action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Continue pulling until the set torque is reached, then add a quarter turn"
+   },
+   {
+    "id": "B",
+    "text": "Hold the torque for ten seconds so the joint settles"
+   },
+   {
+    "id": "C",
+    "text": "Back off the nut and retorque it, applying a smooth, even pull"
+   },
+   {
+    "id": "D",
+    "text": "Switch to a longer wrench to overcome the chattering"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The AC directs a smooth, even pull when applying torque pressure, and states that if chattering or a jerking motion occurs during final torque, the nut must be backed off and retorqued.",
+   "whyOthersAreWrong": {
+    "A": "Continuing through chattering gives an unreliable torque; the procedure is to back off and retorque.",
+    "B": "Holding the load does not correct the condition; the nut must be backed off and retorqued with a smooth, even pull.",
+    "D": "A longer wrench does not fix chattering and risks overtorque; back off and retorque."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Measuring tools: dial indicators",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-100-008",
+  "stem": "What is a dial indicator used to measure in structural and shop work?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Small linear movements and displacements, such as runout, backlash, and deflection, read from a dial as a plunger moves"
+   },
+   {
+    "id": "B",
+    "text": "The hardness of a metal part"
+   },
+   {
+    "id": "C",
+    "text": "The clamping force inside a riveted joint"
+   },
+   {
+    "id": "D",
+    "text": "The electrical resistance of a bonded joint"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A dial indicator converts the small movement of its contact plunger into a needle movement on a graduated dial, so it is used to measure runout, backlash, alignment, and deflection in small increments.",
+   "whyOthersAreWrong": {
+    "B": "Hardness is measured with a hardness tester, not a dial indicator.",
+    "C": "A dial indicator measures displacement, not the internal clamping force of a joint.",
+    "D": "Bonding resistance is measured with an ohmmeter or milliohm meter, not a dial indicator."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40f — Torques",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-100-009",
+  "stem": "A castle nut is being installed and the cotter pin hole does not align with the nut castellations when the minimum recommended torque plus friction drag is reached. What is the correct procedure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Keep tightening past the maximum torque until the hole aligns"
+   },
+   {
+    "id": "B",
+    "text": "Back the nut off below minimum torque until the hole aligns"
+   },
+   {
+    "id": "C",
+    "text": "Drill a new hole in the bolt at the aligned position"
+   },
+   {
+    "id": "D",
+    "text": "Start alignment at the minimum recommended torque plus friction drag, and if the hole and castellation do not align, change the washer or the nut and try again — never exceed the maximum torque plus friction drag"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The AC states that when installing a castle nut, alignment with the cotter pin hole starts at the minimum recommended torque plus friction drag torque, the maximum torque plus friction drag must not be exceeded, and if the hole and castellation do not align, the washer or nut is changed and the attempt repeated.",
+   "whyOthersAreWrong": {
+    "A": "Exceeding the maximum recommended torque is expressly not recommended and can overstress the bolt.",
+    "B": "Backing off below minimum torque leaves the joint undertorqued, which causes wear of the nut, bolt, and secured parts.",
+    "C": "Drilling a new hole in the bolt is not an approved way to align a castle nut."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "10.0",
+  "tcSectionTitle": "Tools & Measuring Devices",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Tools & Measuring Devices",
+  "topicPath": [
+   {
+    "code": "10.0",
+    "title": "Tools & Measuring Devices"
+   },
+   {
+    "code": "10.1",
+    "title": "Tools & Measuring Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "10.0",
+    "locator": "AC 43.13-1B, Chapter 7, Section 3, Paragraph 7-40h — Torques",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-100-010",
+  "stem": "A technician must torque a bolt in a restricted space using a special adapter (crowfoot-type extension) that changes the effective length of the torque wrench. How must the job be done?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use the standard torque setting; adapters do not affect the reading"
+   },
+   {
+    "id": "B",
+    "text": "Adjust the final torque indication or wrench setting to account for the adapter, determining the setting with the adapter installed"
+   },
+   {
+    "id": "C",
+    "text": "Add the friction drag torque twice to compensate for the adapter"
+   },
+   {
+    "id": "D",
+    "text": "Torque by feel, because a wrench reading with an adapter is meaningless"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The AC states that if special adapters are used which change the effective length of the torque wrench, the final torque indication or wrench setting must be adjusted accordingly, determining the indication or setting with the adapter installed, as shown in the AC's torque wrench adapter figure.",
+   "whyOthersAreWrong": {
+    "A": "An adapter that changes the effective length changes the torque delivered for a given reading, so the standard setting no longer applies.",
+    "C": "Friction drag is added once to the desired torque; it is not an adapter correction.",
+    "D": "The reading is not meaningless — it must be corrected for the adapter so the required torque is actually applied."
+   }
+  }
+ }
+]

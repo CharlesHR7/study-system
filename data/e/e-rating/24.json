@@ -1,432 +1,1292 @@
 [
-{
-"id": "AV-241-001",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "An aircraft VHF communication transmitter appears to radiate normally on a nearby handheld receiver, but has significantly reduced range to ground stations. Which is the MOST likely radio-wave related cause?",
-"options": [
-{ "id": "A", "text": "The transmitter carrier frequency is too low to propagate in the atmosphere" },
-{ "id": "B", "text": "Excessive attenuation due to high SWR from an antenna or feedline mismatch" },
-{ "id": "C", "text": "The receiver squelch threshold is set too high" },
-{ "id": "D", "text": "Multipath reflection has increased the transmitted power output" }
-],
-"correctOptionId": "B",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "A high standing wave ratio (SWR) indicates poor matching between transmitter, feedline, and antenna, causing reflected power and reduced effective radiated power, which reduces range.",
-"whyOthersAreWrong": {
-"A": "VHF propagation issues are not caused by being too low within the VHF band in this context.",
-"C": "Squelch affects reception audio gating, not transmitted range.",
-"D": "Multipath can cause fading or distortion, not increased transmitter power output."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-002",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "A navigation receiver intermittently loses signal when the aircraft banks, with no faults found in the receiver. Which radio-wave behaviour best explains the symptom?",
-"options": [
-{ "id": "A", "text": "Refraction increases with bank angle and blocks the signal" },
-{ "id": "B", "text": "Antenna polarization and line-of-sight geometry can reduce received field strength during manoeuvres" },
-{ "id": "C", "text": "The signal changes from continuous wave to pulsed due to bank angle" },
-{ "id": "D", "text": "The frequency of the received signal increases due to centrifugal force" }
-],
-"correctOptionId": "B",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "Banking can change antenna orientation relative to the transmitting station, affecting polarization alignment and line-of-sight geometry, reducing received signal strength.",
-"whyOthersAreWrong": {
-"A": "Refraction is primarily an environmental propagation effect and is not driven by bank angle in this way.",
-"C": "Modulation type does not change because the aircraft banks.",
-"D": "Centrifugal force does not change RF frequency; Doppler effects relate to relative velocity."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-003",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "During troubleshooting, a technician measures a normal RF output at the transmitter test port, but the antenna output is low. Which component is MOST likely introducing signal loss?",
-"options": [
-{ "id": "A", "text": "Coaxial feedline and its connectors" },
-{ "id": "B", "text": "Microphone audio circuit" },
-{ "id": "C", "text": "Receiver local oscillator" },
-{ "id": "D", "text": "Aircraft intercom system" }
-],
-"correctOptionId": "A",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "Loss between the transmitter and antenna is commonly caused by coaxial cable degradation, water ingress, poor bonding, damaged connectors, or corrosion, resulting in attenuation and poor radiation.",
-"whyOthersAreWrong": {
-"B": "Microphone audio affects modulation quality, not RF power delivered to the antenna.",
-"C": "The receiver local oscillator does not affect the transmitter RF power path.",
-"D": "The intercom affects audio routing, not RF output to the antenna."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-004",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "A technician observes strong interference on a VHF navigation receiver whenever an onboard electrical motor operates. Which statement best describes how the interference reaches the receiver?",
-"options": [
-{ "id": "A", "text": "The motor changes the receiver’s tuned frequency directly" },
-{ "id": "B", "text": "The motor generates broadband electromagnetic noise that can be radiated or conducted into RF paths" },
-{ "id": "C", "text": "The motor causes the antenna to become resonant at a different harmonic" },
-{ "id": "D", "text": "The interference is caused only by static electricity on the airframe" }
-],
-"correctOptionId": "B",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "Motors and switching devices can produce broadband EMI that couples into wiring or radiates into antennas and receiver front ends, degrading signal-to-noise ratio.",
-"whyOthersAreWrong": {
-"A": "Interference does not retune the receiver; it masks desired signals.",
-"C": "Motor operation typically introduces EMI rather than changing antenna resonance.",
-"D": "Static can cause noise, but the correlation with motor operation points to EMI."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-005",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "A receiver shows correct frequency selection and audio output, but weak-signal performance is poor. Which RF principle best explains why a degraded front-end amplifier would cause this?",
-"options": [
-{ "id": "A", "text": "Reduced selectivity increases the antenna gain" },
-{ "id": "B", "text": "Increased noise figure reduces receiver sensitivity and degrades signal-to-noise ratio" },
-{ "id": "C", "text": "Increased modulation index prevents demodulation" },
-{ "id": "D", "text": "Reduced wavelength prevents antenna coupling" }
-],
-"correctOptionId": "B",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "A degraded RF front end increases the receiver noise figure, reducing sensitivity so weak signals are lost in noise.",
-"whyOthersAreWrong": {
-"A": "Selectivity relates to filtering, not antenna gain.",
-"C": "Modulation index is a transmitter parameter, not a receiver front-end issue.",
-"D": "Wavelength is set by frequency and does not change due to amplifier condition."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-006",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "Two antennas are installed too close together on the same aircraft surface. What is the MOST likely radio-wave related effect that can cause system performance issues?",
-"options": [
-{ "id": "A", "text": "The antennas will automatically synchronize frequencies" },
-{ "id": "B", "text": "Mutual coupling can detune antennas and increase interference between systems" },
-{ "id": "C", "text": "The closer spacing increases line-of-sight range to ground stations" },
-{ "id": "D", "text": "The antennas will eliminate multipath reflections" }
-],
-"correctOptionId": "B",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "Close proximity can cause mutual coupling, altering impedance and radiation patterns and increasing interference between systems.",
-"whyOthersAreWrong": {
-"A": "Antennas do not synchronize frequencies.",
-"C": "Antenna spacing does not increase propagation range.",
-"D": "Antenna proximity does not eliminate multipath."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-007",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "A VHF communication transmitter is reported as “scratchy” and difficult to understand at a distance, while nearby reception sounds acceptable. Which is the MOST likely RF-related explanation?",
-"options": [
-{ "id": "A", "text": "Overmodulation or distortion creating excessive sidebands and reducing intelligibility at lower received signal levels" },
-{ "id": "B", "text": "The receiver volume is set too low at the ground station" },
-{ "id": "C", "text": "The aircraft antenna has become more directional at short range only" },
-{ "id": "D", "text": "The transmitted wavelength has decreased due to temperature" }
-],
-"correctOptionId": "A",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "Overmodulation or distortion can sound acceptable at high signal levels but becomes unintelligible as received signal level drops.",
-"whyOthersAreWrong": {
-"B": "Ground station volume does not selectively affect intelligibility with distance.",
-"C": "Antenna pattern changes are not limited to short range only.",
-"D": "Wavelength is determined by frequency and is not directly affected by temperature."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-008",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "A technician is checking bonding and shielding on avionics wiring near a navigation antenna feeder. Which radio-wave concept best justifies this inspection?",
-"options": [
-{ "id": "A", "text": "Shielding improves DC resistance to prevent battery drain" },
-{ "id": "B", "text": "Proper bonding and shielding reduce unwanted RF coupling and prevent interference with desired signals" },
-{ "id": "C", "text": "Bonding increases antenna frequency to improve reception" },
-{ "id": "D", "text": "Shielding eliminates the need for correct antenna placement" }
-],
-"correctOptionId": "B",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "Proper bonding and shielding control RF coupling and electromagnetic compatibility, preserving signal integrity.",
-"whyOthersAreWrong": {
-"A": "Shielding and bonding are not primarily for DC battery drain.",
-"C": "Bonding does not increase antenna frequency.",
-"D": "Shielding does not remove the need for correct antenna placement."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-009",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "A navigation system using line-of-sight signals shows reduced reliability at low altitude in mountainous terrain. Which radio-wave effect is MOST likely contributing?",
-"options": [
-{ "id": "A", "text": "Increased ionospheric reflection improving signal strength" },
-{ "id": "B", "text": "Shadowing and multipath causing fading and intermittent reception" },
-{ "id": "C", "text": "Automatic frequency shift to avoid obstacles" },
-{ "id": "D", "text": "Higher altitude always increases attenuation" }
-],
-"correctOptionId": "B",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "Terrain can block line-of-sight and create reflections that produce multipath fading, reducing reliability.",
-"whyOthersAreWrong": {
-"A": "Ionospheric reflection is associated with HF, not line-of-sight VHF/UHF systems.",
-"C": "Radios do not automatically change frequency to avoid obstacles.",
-"D": "Higher altitude generally improves line-of-sight coverage."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-},
-{
-"id": "AV-241-010",
-"ratingCode": "E",
-"examCode": "AV",
-"tcSectionCode": "24.0",
-"tcSectionTitle": "Navigation and Communication Systems",
-"tcTopicCode": "24.1",
-"tcTopicTitle": "Radio waves and radio signals – Theory and application",
-"topicPath": [
-{ "code": "24.0", "title": "Navigation and Communication Systems" },
-{ "code": "24.1", "title": "Radio waves and radio signals – Theory and application" }
-],
-"questionType": "single_choice",
-"stem": "An aircraft experiences intermittent communication issues only when a second transmitter on a nearby frequency is keyed. Which radio-wave phenomenon best explains the issue?",
-"options": [
-{ "id": "A", "text": "Receiver desensitization due to strong adjacent-channel energy or intermodulation products" },
-{ "id": "B", "text": "The first transmitter changes modulation type automatically" },
-{ "id": "C", "text": "The antenna becomes non-conductive when two frequencies are present" },
-{ "id": "D", "text": "The receiver converts RF energy directly into DC and shuts down" }
-],
-"correctOptionId": "A",
-"references": [
-{
-"doc": "TP 14038E",
-"area": "Avionics",
-"topic": "24.1",
-"locator": "TP 14038E AV 24.1",
-"note": ""
-}
-],
-"explanation": {
-"correct": "A strong nearby transmission can overload receiver front-end stages, causing desensitization or intermodulation that masks the desired signal.",
-"whyOthersAreWrong": {
-"B": "Transmitters do not change modulation automatically due to another transmitter.",
-"C": "Antennas remain conductive; the issue is front-end overload or coupling.",
-"D": "Receivers do not normally convert RF to DC and shut down due to interference."
-}
-},
-"difficulty": 2,
-"tags": [],
-"status": "draft",
-"version": 1
-}
+ {
+  "id": "AV-241-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft VHF communication transmitter appears to radiate normally on a nearby handheld receiver, but has significantly reduced range to ground stations. Which is the MOST likely radio-wave related cause?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The transmitter carrier frequency is too low to propagate in the atmosphere"
+   },
+   {
+    "id": "B",
+    "text": "Excessive attenuation due to high SWR from an antenna or feedline mismatch"
+   },
+   {
+    "id": "C",
+    "text": "The receiver squelch threshold is set too high"
+   },
+   {
+    "id": "D",
+    "text": "Multipath reflection has increased the transmitted power output"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A high standing wave ratio (SWR) indicates poor matching between transmitter, feedline, and antenna, causing reflected power and reduced effective radiated power, which reduces range.",
+   "whyOthersAreWrong": {
+    "A": "VHF propagation issues are not caused by being too low within the VHF band in this context.",
+    "C": "Squelch affects reception audio gating, not transmitted range.",
+    "D": "Multipath can cause fading or distortion, not increased transmitter power output."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A navigation receiver intermittently loses signal when the aircraft banks, with no faults found in the receiver. Which radio-wave behaviour best explains the symptom?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Refraction increases with bank angle and blocks the signal"
+   },
+   {
+    "id": "B",
+    "text": "Antenna polarization and line-of-sight geometry can reduce received field strength during manoeuvres"
+   },
+   {
+    "id": "C",
+    "text": "The signal changes from continuous wave to pulsed due to bank angle"
+   },
+   {
+    "id": "D",
+    "text": "The frequency of the received signal increases due to centrifugal force"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Banking can change antenna orientation relative to the transmitting station, affecting polarization alignment and line-of-sight geometry, reducing received signal strength.",
+   "whyOthersAreWrong": {
+    "A": "Refraction is primarily an environmental propagation effect and is not driven by bank angle in this way.",
+    "C": "Modulation type does not change because the aircraft banks.",
+    "D": "Centrifugal force does not change RF frequency; Doppler effects relate to relative velocity."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During troubleshooting, a technician measures a normal RF output at the transmitter test port, but the antenna output is low. Which component is MOST likely introducing signal loss?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Coaxial feedline and its connectors"
+   },
+   {
+    "id": "B",
+    "text": "Microphone audio circuit"
+   },
+   {
+    "id": "C",
+    "text": "Receiver local oscillator"
+   },
+   {
+    "id": "D",
+    "text": "Aircraft intercom system"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Loss between the transmitter and antenna is commonly caused by coaxial cable degradation, water ingress, poor bonding, damaged connectors, or corrosion, resulting in attenuation and poor radiation.",
+   "whyOthersAreWrong": {
+    "B": "Microphone audio affects modulation quality, not RF power delivered to the antenna.",
+    "C": "The receiver local oscillator does not affect the transmitter RF power path.",
+    "D": "The intercom affects audio routing, not RF output to the antenna."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A technician observes strong interference on a VHF navigation receiver whenever an onboard electrical motor operates. Which statement best describes how the interference reaches the receiver?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The motor changes the receiver’s tuned frequency directly"
+   },
+   {
+    "id": "B",
+    "text": "The motor generates broadband electromagnetic noise that can be radiated or conducted into RF paths"
+   },
+   {
+    "id": "C",
+    "text": "The motor causes the antenna to become resonant at a different harmonic"
+   },
+   {
+    "id": "D",
+    "text": "The interference is caused only by static electricity on the airframe"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Motors and switching devices can produce broadband EMI that couples into wiring or radiates into antennas and receiver front ends, degrading signal-to-noise ratio.",
+   "whyOthersAreWrong": {
+    "A": "Interference does not retune the receiver; it masks desired signals.",
+    "C": "Motor operation typically introduces EMI rather than changing antenna resonance.",
+    "D": "Static can cause noise, but the correlation with motor operation points to EMI."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A receiver shows correct frequency selection and audio output, but weak-signal performance is poor. Which RF principle best explains why a degraded front-end amplifier would cause this?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reduced selectivity increases the antenna gain"
+   },
+   {
+    "id": "B",
+    "text": "Increased noise figure reduces receiver sensitivity and degrades signal-to-noise ratio"
+   },
+   {
+    "id": "C",
+    "text": "Increased modulation index prevents demodulation"
+   },
+   {
+    "id": "D",
+    "text": "Reduced wavelength prevents antenna coupling"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A degraded RF front end increases the receiver noise figure, reducing sensitivity so weak signals are lost in noise.",
+   "whyOthersAreWrong": {
+    "A": "Selectivity relates to filtering, not antenna gain.",
+    "C": "Modulation index is a transmitter parameter, not a receiver front-end issue.",
+    "D": "Wavelength is set by frequency and does not change due to amplifier condition."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two antennas are installed too close together on the same aircraft surface. What is the MOST likely radio-wave related effect that can cause system performance issues?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The antennas will automatically synchronize frequencies"
+   },
+   {
+    "id": "B",
+    "text": "Mutual coupling can detune antennas and increase interference between systems"
+   },
+   {
+    "id": "C",
+    "text": "The closer spacing increases line-of-sight range to ground stations"
+   },
+   {
+    "id": "D",
+    "text": "The antennas will eliminate multipath reflections"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Close proximity can cause mutual coupling, altering impedance and radiation patterns and increasing interference between systems.",
+   "whyOthersAreWrong": {
+    "A": "Antennas do not synchronize frequencies.",
+    "C": "Antenna spacing does not increase propagation range.",
+    "D": "Antenna proximity does not eliminate multipath."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A VHF communication transmitter is reported as “scratchy” and difficult to understand at a distance, while nearby reception sounds acceptable. Which is the MOST likely RF-related explanation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Overmodulation or distortion creating excessive sidebands and reducing intelligibility at lower received signal levels"
+   },
+   {
+    "id": "B",
+    "text": "The receiver volume is set too low at the ground station"
+   },
+   {
+    "id": "C",
+    "text": "The aircraft antenna has become more directional at short range only"
+   },
+   {
+    "id": "D",
+    "text": "The transmitted wavelength has decreased due to temperature"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Overmodulation or distortion can sound acceptable at high signal levels but becomes unintelligible as received signal level drops.",
+   "whyOthersAreWrong": {
+    "B": "Ground station volume does not selectively affect intelligibility with distance.",
+    "C": "Antenna pattern changes are not limited to short range only.",
+    "D": "Wavelength is determined by frequency and is not directly affected by temperature."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A technician is checking bonding and shielding on avionics wiring near a navigation antenna feeder. Which radio-wave concept best justifies this inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Shielding improves DC resistance to prevent battery drain"
+   },
+   {
+    "id": "B",
+    "text": "Proper bonding and shielding reduce unwanted RF coupling and prevent interference with desired signals"
+   },
+   {
+    "id": "C",
+    "text": "Bonding increases antenna frequency to improve reception"
+   },
+   {
+    "id": "D",
+    "text": "Shielding eliminates the need for correct antenna placement"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Proper bonding and shielding control RF coupling and electromagnetic compatibility, preserving signal integrity.",
+   "whyOthersAreWrong": {
+    "A": "Shielding and bonding are not primarily for DC battery drain.",
+    "C": "Bonding does not increase antenna frequency.",
+    "D": "Shielding does not remove the need for correct antenna placement."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A navigation system using line-of-sight signals shows reduced reliability at low altitude in mountainous terrain. Which radio-wave effect is MOST likely contributing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Increased ionospheric reflection improving signal strength"
+   },
+   {
+    "id": "B",
+    "text": "Shadowing and multipath causing fading and intermittent reception"
+   },
+   {
+    "id": "C",
+    "text": "Automatic frequency shift to avoid obstacles"
+   },
+   {
+    "id": "D",
+    "text": "Higher altitude always increases attenuation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Terrain can block line-of-sight and create reflections that produce multipath fading, reducing reliability.",
+   "whyOthersAreWrong": {
+    "A": "Ionospheric reflection is associated with HF, not line-of-sight VHF/UHF systems.",
+    "C": "Radios do not automatically change frequency to avoid obstacles.",
+    "D": "Higher altitude generally improves line-of-sight coverage."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft experiences intermittent communication issues only when a second transmitter on a nearby frequency is keyed. Which radio-wave phenomenon best explains the issue?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Receiver desensitization due to strong adjacent-channel energy or intermodulation products"
+   },
+   {
+    "id": "B",
+    "text": "The first transmitter changes modulation type automatically"
+   },
+   {
+    "id": "C",
+    "text": "The antenna becomes non-conductive when two frequencies are present"
+   },
+   {
+    "id": "D",
+    "text": "The receiver converts RF energy directly into DC and shuts down"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A strong nearby transmission can overload receiver front-end stages, causing desensitization or intermodulation that masks the desired signal.",
+   "whyOthersAreWrong": {
+    "B": "Transmitters do not change modulation automatically due to another transmitter.",
+    "C": "Antennas remain conductive; the issue is front-end overload or coupling.",
+    "D": "Receivers do not normally convert RF to DC and shut down due to interference."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement is correct concerning a typical VHF communication antenna installed on an aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is a horizontally polarized loop antenna tuned to the HF band."
+   },
+   {
+    "id": "B",
+    "text": "It is a vertically polarized antenna, approximately one quarter wavelength long."
+   },
+   {
+    "id": "C",
+    "text": "It is a horizontally polarized antenna, approximately one wavelength long."
+   },
+   {
+    "id": "D",
+    "text": "It is a vertically polarized antenna that must be exactly one wavelength long."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "VHF comm antennas are vertically polarized whip antennas about a quarter wavelength long, matching the vertical polarization of VHF ground stations.",
+   "whyOthersAreWrong": {
+    "A": "VHF comm does not use a loop antenna; loops are used for ADF reception in the LF/MF bands.",
+    "C": "VHF comm signals are vertically polarized, not horizontally polarized.",
+    "D": "A quarter wavelength is the standard length; a full wavelength is not required and is impractical."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft on a long oceanic flight can maintain HF communication over distances far beyond line of sight, while VHF communication remains limited to roughly line-of-sight range. What explains the HF capability?",
+  "options": [
+   {
+    "id": "A",
+    "text": "HF signals follow the curvature of the Earth as ground waves for thousands of miles at all times of day."
+   },
+   {
+    "id": "B",
+    "text": "HF radios relay their signals through communication satellites."
+   },
+   {
+    "id": "C",
+    "text": "HF signals transmitted as sky waves are refracted by the ionosphere back to Earth at great distances."
+   },
+   {
+    "id": "D",
+    "text": "HF antennas radiate more power than VHF antennas, which extends the range."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "HF sky waves are refracted by the ionosphere and return to Earth far from the transmitter, which is why HF is used for long-range and oceanic communication. VHF is not refracted this way and stays line-of-sight.",
+   "whyOthersAreWrong": {
+    "A": "HF ground wave range is limited; the long-range path is the ionospheric sky wave, and it varies with time of day and frequency.",
+    "B": "Aircraft HF systems communicate directly station to station; they do not use satellites.",
+    "D": "Range is a propagation effect, not simply a matter of transmitter power."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What information does a VOR system provide to the aircraft, and in which band does it operate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bearing (azimuth) information relative to the VOR station, in the VHF band from 108.00 to 117.95 MHz."
+   },
+   {
+    "id": "B",
+    "text": "Slant-range distance to the station, in the UHF band from 962 to 1213 MHz."
+   },
+   {
+    "id": "C",
+    "text": "Altitude above the station, in the VHF band from 118.00 to 136.975 MHz."
+   },
+   {
+    "id": "D",
+    "text": "Bearing information, in the LF/MF band from 190 to 535 kHz."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A VOR gives the aircraft its bearing (radial) from the station and operates in the VHF band 108.00–117.95 MHz.",
+   "whyOthersAreWrong": {
+    "B": "Distance information is provided by DME, which works in the UHF band, not by the VOR.",
+    "C": "118.00–136.975 MHz is the VHF communication band, and a VOR does not provide altitude.",
+    "D": "The 190–535 kHz LF/MF band is used by NDB/ADF, not by VOR."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a DME system determine the distance between the aircraft and the ground station?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It compares the phase of the 30 Hz reference and variable signals received from the station."
+   },
+   {
+    "id": "B",
+    "text": "It measures the Doppler frequency shift of the returned signal."
+   },
+   {
+    "id": "C",
+    "text": "It triangulates using bearings from two VOR stations."
+   },
+   {
+    "id": "D",
+    "text": "It measures the elapsed time between transmission of the interrogation pulse pairs and reception of the reply pulse pairs, and converts it to slant-range distance."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "DME is a pulse timing system: the airborne interrogator times the round trip of pulse pairs on paired UHF channels and displays the result as slant-range distance.",
+   "whyOthersAreWrong": {
+    "A": "Phase comparison of 30 Hz signals is how a VOR determines bearing, not distance.",
+    "B": "DME does not use Doppler shift; it is a time-of-flight measurement.",
+    "C": "Triangulation with two bearings is a position-fixing technique, not the DME measurement principle."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-245-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.5",
+  "tcTopicTitle": "Radio altimeter systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.5",
+    "title": "Radio altimeter systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement correctly describes an aircraft radio altimeter system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It measures pressure altitude using two antennas shared with the weather radar."
+   },
+   {
+    "id": "B",
+    "text": "It measures height above sea level using a single antenna operating in the VHF band."
+   },
+   {
+    "id": "C",
+    "text": "It measures height above the terrain using separate transmit and receive antennas, operating in the 4.2 to 4.4 GHz band, typically over a range up to about 2,500 feet."
+   },
+   {
+    "id": "D",
+    "text": "It measures height above terrain using static pressure corrected by the air data computer."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.5",
+    "locator": "TP 14038E AV 24.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.5",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The radio altimeter is a low-range radar operating around 4.3 GHz with separate transmit and receive antennas; it indicates height above ground level, generally up to about 2,500 feet, and feeds systems such as GPWS and autoland.",
+   "whyOthersAreWrong": {
+    "A": "Pressure altitude comes from the static system, and the weather radar does not share antennas with the radio altimeter.",
+    "B": "It measures height above the terrain directly below the aircraft, not above sea level, and it works in the GHz band, not VHF.",
+    "D": "Height derived from static pressure is barometric altitude, not radio altitude."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-246-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.6",
+  "tcTopicTitle": "Weather radar – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.6",
+    "title": "Weather radar – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why can airborne weather radar fail to warn the crew about clear air turbulence (CAT)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The radar beam is blocked by the radome whenever there is no rain."
+   },
+   {
+    "id": "B",
+    "text": "Radar returns depend on precipitation droplets; CAT occurs in clear air with no precipitation to reflect the radar energy."
+   },
+   {
+    "id": "C",
+    "text": "Clear air turbulence is always above the maximum range of the radar."
+   },
+   {
+    "id": "D",
+    "text": "The radar detects turbulence only through lightning discharges."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.6",
+    "locator": "TP 14038E AV 24.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.6",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Weather radar detects precipitation. Clear air turbulence has no water droplets, so there is nothing to reflect the signal and the radar cannot display it directly.",
+   "whyOthersAreWrong": {
+    "A": "The radome is designed to be transparent to radar energy; it does not block the beam in dry air.",
+    "C": "CAT can occur at any altitude or range; the limitation is the absence of precipitation, not range.",
+    "D": "The radar displays precipitation returns; lightning detection is a separate function found in dedicated stormscopes."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-247-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.7",
+  "tcTopicTitle": "RMI – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.7",
+    "title": "RMI – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a radio magnetic indicator (RMI) display on a single instrument?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft true heading together with DME distance and groundspeed."
+   },
+   {
+    "id": "B",
+    "text": "The localizer and glideslope deviation for an ILS approach."
+   },
+   {
+    "id": "C",
+    "text": "The radar altitude together with the vertical speed."
+   },
+   {
+    "id": "D",
+    "text": "The aircraft magnetic heading together with bearing pointers for VOR and/or ADF stations."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.7",
+    "locator": "TP 14038E AV 24.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.7",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An RMI combines a slaved magnetic heading card with one or two bearing pointers driven by VOR and ADF receivers, so heading and bearings are read on one instrument.",
+   "whyOthersAreWrong": {
+    "A": "An RMI does not display DME distance or groundspeed; those appear on other instruments or displays.",
+    "B": "Localizer and glideslope deviation are displayed on an HSI or attitude indicator with ILS needles, not on an RMI.",
+    "C": "Radar altitude and vertical speed are separate instruments/displays."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-248-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.8",
+  "tcTopicTitle": "Ground Proximity Warning System – Theory, components and inspection/calibration",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.8",
+    "title": "Ground Proximity Warning System – Theory, components and inspection/calibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During an ILS approach the aircraft descends well below the glideslope at low radio altitude and a \"GLIDESLOPE\" alert is generated. Which GPWS mode produces this alert?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mode 5 – excessive deviation below the glideslope."
+   },
+   {
+    "id": "B",
+    "text": "Mode 1 – excessive descent rate."
+   },
+   {
+    "id": "C",
+    "text": "Mode 3 – altitude loss after takeoff or go-around."
+   },
+   {
+    "id": "D",
+    "text": "Mode 7 – windshear."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.8",
+    "locator": "TP 14038E AV 24.8",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.8",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "GPWS Mode 5 monitors glideslope deviation below about 1,000 feet radio altitude and alerts when the aircraft goes significantly below the beam.",
+   "whyOthersAreWrong": {
+    "B": "Mode 1 is based on barometric descent rate versus radio altitude, not on glideslope deviation.",
+    "C": "Mode 3 warns of altitude loss or negative climb after takeoff, not of approach path deviation.",
+    "D": "Mode 7 is the reactive windshear mode; it does not monitor glideslope position."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a slaved compass (gyro compass) system, what is the function of the flux valve (flux gate)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It measures the vertical component of the Earth's magnetic field to correct the altimeter."
+   },
+   {
+    "id": "B",
+    "text": "It generates the 400 Hz excitation voltage for the directional gyro motor."
+   },
+   {
+    "id": "C",
+    "text": "It senses the direction of the horizontal component of the Earth's magnetic field and provides the magnetic reference used to slave the directional gyro."
+   },
+   {
+    "id": "D",
+    "text": "It detects the aircraft true heading from GPS signals."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The flux valve is mounted in a magnetically clean location (often a wingtip) and detects the direction of the Earth's magnetic field; its output keeps the directional gyro aligned with magnetic north.",
+   "whyOthersAreWrong": {
+    "A": "The flux valve senses the horizontal component, and it has no connection to the altimeter.",
+    "B": "Excitation and gyro power are electrical supply functions, not the sensing function of the flux valve.",
+    "D": "The flux valve is a magnetic sensor; it does not use GPS."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-2410-001",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.10",
+  "tcTopicTitle": "TCAS – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.10",
+    "title": "TCAS – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement correctly describes TCAS II?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It receives radar images from ground ATC radar and provides resolution advisories in the horizontal plane only."
+   },
+   {
+    "id": "B",
+    "text": "It uses the weather radar antenna to detect other aircraft and provides advisories in all planes."
+   },
+   {
+    "id": "C",
+    "text": "It provides traffic advisories only, using ADS-B positions received on 978 MHz."
+   },
+   {
+    "id": "D",
+    "text": "It interrogates the transponders of nearby aircraft on 1030 MHz, receives replies on 1090 MHz, and provides traffic advisories and resolution advisories in the vertical plane only."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "TP 14038E AV 24.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "TCAS II is an airborne system independent of ground radar: it works through Mode S/ATCRBS transponder frequencies (1030/1090 MHz) and issues vertical-plane resolution advisories.",
+   "whyOthersAreWrong": {
+    "A": "TCAS does not depend on ground ATC radar; it interrogates nearby transponders directly.",
+    "B": "The weather radar is not used by TCAS; TCAS uses its own directional antennas.",
+    "C": "TCAS II provides both traffic advisories and resolution advisories; the description given is of a traffic-only display concept."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
 ]
