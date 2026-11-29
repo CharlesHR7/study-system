@@ -9,6 +9,8 @@ import { useLang, LanguageSwitcher } from '@/lib/i18n';
 
 import { Button } from '@/components/ui/button';
 
+const SUPPORT_URL = process.env.NEXT_PUBLIC_SUPPORT_URL;
+
 /**
  * SiteHeader / SiteFooter — the shared public chrome.
  * Markup mirrors the home page (src/app/page.tsx) exactly: navy header band
@@ -87,6 +89,16 @@ export function SiteFooter() {
           <Link className="hover:text-white" href={ROUTES.feedback}>
             {t('hmFeedback')}
           </Link>
+          {SUPPORT_URL ? (
+            <a
+              className="hover:text-white"
+              href={SUPPORT_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t('supFooter')}
+            </a>
+          ) : null}
         </div>
       </div>
     </footer>

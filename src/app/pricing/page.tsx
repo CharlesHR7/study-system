@@ -9,6 +9,7 @@ import {
   Wrench,
   Wind,
   Check,
+  Heart,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -60,6 +61,35 @@ function Plan({
         </div>
       </div>
     </GlassCard>
+  );
+}
+
+const SUPPORT_URL = process.env.NEXT_PUBLIC_SUPPORT_URL;
+
+/**
+ * Voluntary-support block — renders ONLY when NEXT_PUBLIC_SUPPORT_URL is
+ * set (Charles's campaign link). Unset/empty = nothing, no dead space.
+ */
+function SupportBlock() {
+  const { t } = useLang();
+  if (!SUPPORT_URL) return null;
+  return (
+    <div className="card-std p-6">
+      <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+        <div className="flex items-start gap-3 flex-1">
+          <Heart className="h-5 w-5 text-[#d97706] shrink-0 mt-0.5" />
+          <div className="space-y-1">
+            <div className="text-[#0d213f] font-semibold">{t('supTitle')}</div>
+            <p className="text-sm text-[#334155]">{t('supBody')}</p>
+          </div>
+        </div>
+        <Button asChild className="btn-amber shrink-0">
+          <a href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
+            {t('supButton')}
+          </a>
+        </Button>
+      </div>
+    </div>
   );
 }
 
@@ -210,6 +240,8 @@ export default function PricingPage() {
             </div>
           </div>
         </GlassPanel>
+
+        <SupportBlock />
 
         <div className="flex items-center justify-between text-sm text-[#64748b]">
           <Link className="hover:text-[#0d213f]" href={ROUTES.landing}>
