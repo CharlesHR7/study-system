@@ -21,6 +21,30 @@ export default function AppLayout({
   const router = useRouter();
   const pathname = usePathname();
 
+  // ÁREAS IRMÃS sob o guarda-chuva Hangar 101 (Charles, 2026-11-29):
+  // Hub One e FAM One NÃO vivem dentro da casca do AME One. As ROTAS não
+  // mudam (nenhum URL quebra), mas a MOLDURA — wordmark e porta do
+  // cabeçalho — é a da área onde a pessoa está:
+  //   /app/hub-one/* → HUB ONE (porta: a home do Hub)
+  //   /app/fam/*     → FAM ONE (porta: a vitrine FAM)
+  //   /app/admin, /app/account → HANGAR 101 (serviços da família inteira)
+  //   o resto        → AME ONE (as áreas de estudo das licenças)
+  const area = pathname?.startsWith('/app/hub-one')
+    ? 'hub'
+    : pathname?.startsWith('/app/fam')
+      ? 'fam'
+      : pathname?.startsWith('/app/admin') || pathname?.startsWith('/app/account')
+        ? 'hangar'
+        : 'ame';
+  const brand =
+    area === 'hub'
+      ? { wordmark: 'HUB ONE', alt: 'Hub One', href: ROUTES.hubOne, sub: 'Hangar 101' }
+      : area === 'fam'
+        ? { wordmark: 'FAM ONE', alt: 'FAM One', href: ROUTES.fam, sub: 'Hangar 101' }
+        : area === 'hangar'
+          ? { wordmark: 'HANGAR 101', alt: 'Hangar 101', href: ROUTES.appHome, sub: '' }
+          : { wordmark: 'AME ONE', alt: 'AME ONE', href: ROUTES.appHome, sub: t('platformTagline') };
+
   // Session guard. The middleware only runs on real requests, so a tab the
   // browser restores from its snapshot (Android Chrome does this
   // aggressively) can render this shell — header, Logout and all — with a
@@ -53,22 +77,24 @@ export default function AppLayout({
       {/* Top App Header */}
       <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0b1e3a]">
         <div className="mx-auto max-w-7xl px-4 py-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-          {/* Left: Brand */}
-          <Link href={ROUTES.appHome} className="flex items-center gap-2 min-w-0">
+          {/* Left: Brand — a moldura é a da ÁREA atual (ver area/brand acima) */}
+          <Link href={brand.href} className="flex items-center gap-2 min-w-0">
             <div className="h-9 w-9 shrink-0 rounded-xl border border-white/15 bg-white/10 flex items-center justify-center overflow-hidden">
               {/* ✅ Your logo in public/home/logo.svg */}
               <img
                 src="/home/logo.svg"
-                alt="AME ONE"
+                alt={brand.alt}
                 className="h-6 w-6 object-contain"
               />
             </div>
 
             <div className="leading-tight min-w-0">
-              <div className="text-sm font-semibold text-white">AME ONE</div>
-              <div className="text-[11px] text-white/60 truncate">
-                {t('platformTagline')}
-              </div>
+              <div className="text-sm font-semibold text-white">{brand.wordmark}</div>
+              {brand.sub && (
+                <div className="text-[11px] text-white/60 truncate">
+                  {brand.sub}
+                </div>
+              )}
             </div>
           </Link>
 

@@ -13,7 +13,10 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://hangar101.app'),
   title: {
     default: SITE_TITLE,
-    template: '%s • AME ONE',
+    // O título leva o GUARDA-CHUVA (Hangar 101), não uma das áreas:
+    // Hub One e FAM One são áreas irmãs do AME One, não filhas dele
+    // (Charles, 2026-11-29).
+    template: '%s • Hangar 101',
   },
   description: SITE_DESCRIPTION,
   appleWebApp: {
