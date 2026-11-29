@@ -563,7 +563,7 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
         `}</style>
 
         {/* TOOLBAR (screen-only) */}
-        <div className="screen-only sticky top-0 z-10 bg-white border-b border-gray-200">
+        <div className="screen-only sticky top-24 z-10 bg-white border-b border-gray-200">
           <div className="flex items-center justify-between px-3 py-2">
             <button
               type="button"

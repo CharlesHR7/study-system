@@ -10,6 +10,16 @@ type AppShellProps = {
   children: React.ReactNode;
 };
 
+// AppShell is a page column, NOT a panel. It used to render a fixed-height
+// rounded-[48px] white panel with its own internal scroll area, so every
+// page inside a section layout sat inside a giant card — and module layouts
+// that rendered a second AppShell stacked panel-inside-panel (the study
+// session ended up as card → panel → panel → page, with the inner panel's
+// top clipped by the outer one's overflow-hidden). Pages now render
+// directly on the app background (body .ame-bg) with natural page scroll:
+// the shell contributes only the header row (one back link + section
+// title), and content keeps at most ONE card level of its own (the
+// question card, a lesson card, the logbook sheet).
 export default function AppShell({
   title,
   subtitle,
@@ -19,34 +29,15 @@ export default function AppShell({
   children,
 }: AppShellProps) {
   return (
-    <div className="min-h-[100dvh] p-4 md:p-8">
-      <div className={`${maxWidthClass} mx-auto`}>
-        <div
-          className="
-            relative rounded-[48px] border border-[#d7dee8] bg-white shadow-xl overflow-hidden
-            h-[calc(100dvh-2rem)] md:h-[calc(100dvh-4rem)]
-          "
-        >
+    <div className={`${maxWidthClass} mx-auto w-full space-y-4`}>
+      <AppShellHeader
+        title={title}
+        subtitle={subtitle}
+        backHref={backHref}
+        backLabel={backLabel}
+      />
 
-          <div className="relative z-10 h-full flex flex-col">
-            {/* Scroll area */}
-            <div className="flex-1 overflow-y-auto overflow-x-hidden scrollbar-none">
-              <div className="p-5 md:p-8 space-y-4">
-                <AppShellHeader
-                  title={title}
-                  subtitle={subtitle}
-                  backHref={backHref}
-                  backLabel={backLabel}
-                />
-
-                {children}
-
-                <div className="h-2 md:h-4" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      {children}
     </div>
   );
 }
