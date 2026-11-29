@@ -15,7 +15,7 @@ import { getFamCourse } from '@/lib/fam/courses';
 import { useFamCourseComplete } from '@/lib/fam/completion';
 import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
-import { useFamAccess } from '@/components/fam/FamGate';
+import { useFamAccess, FamBuyButton } from '@/components/fam/FamGate';
 import { LevelPin } from '@/components/hub/LevelPin';
 import { ROUTES } from '@/lib/routes';
 
@@ -79,6 +79,14 @@ export default function CoursePageClient({ slug }: { slug: string }) {
             <p className="text-xs font-medium text-[#b45309]">
               {t('foundingEndsNote')}
             </p>
+          ) : null}
+
+          {/* Único CTA de compra da página (não-owners): o mesmo
+              FamBuyButton do LockedCard — uma implementação só. */}
+          {ready && !premium ? (
+            <div className="pt-1">
+              <FamBuyButton course={course} />
+            </div>
           ) : null}
 
           {/* Selo de conclusão: asas FAM — só pra quem tem o curso E

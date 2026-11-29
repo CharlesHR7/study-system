@@ -49,15 +49,13 @@ export function useFamAccess(course: FamCourse) {
   };
 }
 
-function LockedCard({
-  course,
-  title,
-  moduleNum,
-}: {
-  course: FamCourse;
-  title: string;
-  moduleNum: number;
-}) {
+/**
+ * The single FAM checkout implementation: POSTs /api/checkout with the
+ * course product and redirects to the returned URL, degrading to the
+ * fmCheckoutSoon note on failure. Used by LockedCard (locked module
+ * pages) and by the course page header CTA — never duplicate it.
+ */
+export function FamBuyButton({ course }: { course: FamCourse }) {
   const { t } = useLang();
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
@@ -85,6 +83,37 @@ function LockedCard({
       setBusy(false);
     }
   }
+
+  return (
+    <div className="space-y-2">
+      {note ? (
+        <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-xs text-[#92400e]">
+          {note}
+        </div>
+      ) : null}
+
+      <Button
+        onClick={buy}
+        disabled={busy}
+        className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+      >
+        <Unlock className="h-4 w-4 mr-2" />
+        {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${course.foundingPrice}`}
+      </Button>
+    </div>
+  );
+}
+
+function LockedCard({
+  course,
+  title,
+  moduleNum,
+}: {
+  course: FamCourse;
+  title: string;
+  moduleNum: number;
+}) {
+  const { t } = useLang();
 
   return (
     <div className="p-4 md:p-8">
@@ -123,21 +152,8 @@ function LockedCard({
             {t('fmNotCertFull')}
           </div>
 
-          {note ? (
-            <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-xs text-[#92400e]">
-              {note}
-            </div>
-          ) : null}
-
           <div className="flex flex-col gap-2 sm:flex-row">
-            <Button
-              onClick={buy}
-              disabled={busy}
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-            >
-              <Unlock className="h-4 w-4 mr-2" />
-              {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${course.foundingPrice}`}
-            </Button>
+            <FamBuyButton course={course} />
 
             <Button
               asChild
