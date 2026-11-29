@@ -214,6 +214,53 @@ function shuffleQuestionOptions(question: Question): Question {
   };
 }
 
+// "Verify in: {doc} — {locator}" — a FONTE da questão, visível de
+// verdade (Charles, 2026-11-29: ele nunca tinha visto as fontes
+// estudando). TODAS as referências da questão, como bloco próprio
+// junto da explicação — nada de text-xs enterrado no rodapé. Só em
+// contextos pós-resposta (flashcard virado, feedback do Practice,
+// revisão pós-teste) — nunca durante o Test cronometrado.
+function VerifyInBlock({
+  references,
+  compact,
+}: {
+  references?: Question['references'];
+  compact?: boolean;
+}) {
+  const lines = (references ?? [])
+    .map((r) => {
+      const doc = r.doc?.trim();
+      const locator = r.locator?.trim();
+      if (doc && locator) return locator.startsWith(doc) ? locator : `${doc} — ${locator}`;
+      if (locator) return locator;
+      if (doc) return doc;
+      return [r.area, r.topic].filter(Boolean).join(' · ');
+    })
+    .filter(Boolean);
+  if (lines.length === 0) return null;
+  return (
+    <div
+      className={`rounded-2xl border border-[#bfdbfe] bg-[#eff6ff] ${
+        compact ? 'p-2.5' : 'p-3'
+      }`}
+    >
+      <p
+        className={`flex items-center gap-1.5 font-semibold text-[#0d213f] ${
+          compact ? 'text-xs' : 'text-sm'
+        }`}
+      >
+        <BookOpen className={compact ? 'h-3.5 w-3.5' : 'h-4 w-4'} />
+        Verify in:
+      </p>
+      <ul className={`mt-1 space-y-0.5 text-[#1e40af] ${compact ? 'text-xs' : 'text-sm'}`}>
+        {lines.map((line, i) => (
+          <li key={i}>{line}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 // "Why the other options are incorrect" list — shared by the flashcard
 // explanation block, the Practice feedback panel and the end-of-session
 // wrong-answer review, so the rendering stays identical everywhere.
@@ -1496,11 +1543,6 @@ function AdvancedEngine({
     const isFlashcard = studyMode === 'flashcard';
     const isTest = studyMode === 'test';
 
-    const primaryRef =
-      currentQuestion.references && currentQuestion.references.length > 0
-        ? currentQuestion.references[0]
-        : undefined;
-
     const topicBadge =
       currentQuestion.tcTopicCode && currentQuestion.tcTopicTitle
         ? `${currentQuestion.tcTopicCode} – ${currentQuestion.tcTopicTitle}`
@@ -1615,6 +1657,8 @@ function AdvancedEngine({
                     </div>
                   )}
 
+                  <VerifyInBlock references={currentQuestion.references} />
+
                   <div className="text-right">
                     <a
                       href={`/app/feedback?type=question&qid=${encodeURIComponent(
@@ -1627,14 +1671,6 @@ function AdvancedEngine({
                   </div>
 
                   <div className="grid gap-2 text-xs text-[#64748b] md:grid-cols-2">
-                    {primaryRef?.locator && (
-                      <p>
-                        <span className="font-semibold text-[#0d213f]">
-                          {t('stReference')}{' '}
-                        </span>
-                        {primaryRef.locator}
-                      </p>
-                    )}
                     {currentQuestion.tcTopicCode && (
                       <p>
                         <span className="font-semibold text-[#0d213f]">
@@ -1721,14 +1757,9 @@ function AdvancedEngine({
                           </div>
                         )}
 
-                        {primaryRef?.locator && (
-                          <p className="mt-2 text-xs text-[#334155]">
-                            <span className="font-semibold">
-                              {t('stReference')}{' '}
-                            </span>
-                            {primaryRef.locator}
-                          </p>
-                        )}
+                        <div className="mt-2">
+                          <VerifyInBlock references={currentQuestion.references} />
+                        </div>
                       </div>
                     </div>
                   )}
@@ -1864,11 +1895,6 @@ function AdvancedEngine({
                 ) : (
                   <div className="space-y-3 max-h-72 overflow-auto pr-1">
                     {incorrectDetails.map(({ idx, question, answer }) => {
-                      const primaryRef =
-                        question.references && question.references.length > 0
-                          ? question.references[0]
-                          : undefined;
-
                       return (
                         <div
                           key={`${question.id}-${idx}`}
@@ -1901,11 +1927,7 @@ function AdvancedEngine({
                               <WhyOthersIncorrect question={question} />
                             </div>
                           )}
-                          {primaryRef?.locator && (
-                            <p className="text-[11px] text-[#64748b]">
-                              Reference: {primaryRef.locator}
-                            </p>
-                          )}
+                          <VerifyInBlock references={question.references} compact />
                         </div>
                       );
                     })}
