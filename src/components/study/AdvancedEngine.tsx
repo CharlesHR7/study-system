@@ -174,19 +174,40 @@ function shuffleQuestionOptions(question: Question): Question {
   const newKeys: OptionKey[] = ['A', 'B', 'C', 'D'];
 
   let newCorrect: OptionKey = 'A';
+  // old display letter -> new display letter, for everything keyed by
+  // option letter (options, correctAnswer AND explanation.whyOthersAreWrong).
+  const keyMap = {} as Record<OptionKey, OptionKey>;
 
   shuffled.forEach(([oldKey, text], idx) => {
     const newKey = newKeys[idx];
     newOptions[newKey] = text;
+    keyMap[oldKey] = newKey;
     if (oldKey === question.correctAnswer) {
       newCorrect = newKey;
     }
   });
 
+  // whyOthersAreWrong is keyed by the ORIGINAL option letters in the bank.
+  // Remap it through the same permutation, otherwise the "Why the other
+  // options are incorrect" list pairs each displayed letter with the wrong
+  // text (or drops it) after a shuffle.
+  let explanation = question.explanation;
+  if (explanation?.whyOthersAreWrong) {
+    const remapped: Partial<Record<OptionKey, string>> = {};
+    (Object.entries(explanation.whyOthersAreWrong) as [OptionKey, string][]).forEach(
+      ([oldKey, text]) => {
+        const nk = keyMap[oldKey];
+        if (nk) remapped[nk] = text;
+      },
+    );
+    explanation = { ...explanation, whyOthersAreWrong: remapped };
+  }
+
   return {
     ...question,
     options: newOptions,
     correctAnswer: newCorrect,
+    explanation,
   };
 }
 
