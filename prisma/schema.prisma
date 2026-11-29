@@ -39,6 +39,8 @@ model User {
   adminGrants AdminGrant[]
   hubQueueDismissals HubQueueDismissal[]
   notifications AppNotification[]
+  purchases Purchase[]
+  billingProfile BillingProfile?
 }
 
 model Session {
@@ -139,6 +141,49 @@ model LicenseEntitlement {
 
   @@unique([userId, licenseId])
   @@index([userId])
+}
+
+// Histórico de compras (gravado pelo webhook do Stripe a cada
+// checkout.session.completed pago). Uma linha por sessão de checkout —
+// é a fonte do histórico exibido em Minha Conta. status:
+// "active" | "refunded" | "cancelled".
+model Purchase {
+  id        String   @id @default(cuid())
+  userId    String
+  productKey String  // valor `licence` do metadata do checkout: "m" | "e" | "s" | "balloons" | "regs" | "bundle" | "logbook" | "fam-a220" | ...
+  planType  String?  // "one-time" | "monthly" | "subscription"
+  amountCents Int
+  currency  String
+  status    String   @default("active") // active | refunded | cancelled
+  purchasedAt DateTime @default(now())
+  expiresAt DateTime?
+  stripeCustomerId String?
+  stripeCheckoutSessionId String? @unique
+  stripePaymentIntentId String?
+  stripeSubscriptionId String?
+  stripeChargeId String?
+  stripeInvoiceId String?
+  invoiceUrl String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+// Perfil de faturamento: o customer id do Stripe gravado no checkout.
+// Resolve o caso em que o e-mail do cliente Stripe difere do e-mail da
+// conta (ex.: checkout via Stripe Link), que a busca por e-mail não acha.
+model BillingProfile {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  stripeCustomerId String
+  email     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 
 model PasswordResetToken {

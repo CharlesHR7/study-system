@@ -8,6 +8,7 @@ import { getHubProfile, hubPinDescriptors } from '@/lib/hub/server';
 import { getHubAircraftLabels, getHubAircraftList } from '@/lib/hub/aircraft';
 import { hubLevelLabel } from '@/lib/hub/constants';
 import { getReviewerGrantScope } from '@/lib/grants';
+import { isSiteAdmin } from '@/lib/siteAdmin';
 
 // Painel completo do usuário ("My Account"): agrega SOMENTE o que o
 // schema realmente guarda — conta, acessos/compras (entitlements e
@@ -84,13 +85,21 @@ export async function GET() {
     getHubProfile({ id: user.id, email: user.email, username: user.username }),
   ]);
 
-  // Cliente Stripe? O checkout nunca gravou o customer id no nosso
-  // banco — a existência é resolvida pelo e-mail na API do Stripe,
-  // o mesmo identificador que o portal usa. Sem cliente, a seção de
-  // fatura simplesmente não aparece na página.
+  // Cliente Stripe? Desde o WS3 o webhook grava o customer id no
+  // BillingProfile — é a fonte primária, porque a busca por e-mail não
+  // acha quem pagou com um e-mail diferente no Stripe (ex.: Stripe
+  // Link). Sem perfil gravado, cai pra busca por e-mail de hoje.
+  // Defensivo: tabela pode ainda não existir em produção.
   let hasStripeCustomer = false;
+  try {
+    const profile = await prisma.billingProfile.findUnique({
+      where: { userId },
+      select: { id: true },
+    });
+    hasStripeCustomer = !!profile;
+  } catch { /* tabela ausente = comportamento de hoje */ }
   const stripe = getStripe();
-  if (stripe) {
+  if (stripe && !hasStripeCustomer) {
     try {
       const list = await stripe.customers.list({ email: user.email, limit: 1 });
       hasStripeCustomer = list.data.length > 0;
@@ -98,6 +107,52 @@ export async function GET() {
       hasStripeCustomer = false;
     }
   }
+
+  // Histórico de compras (WS2): linhas gravadas pelo webhook.
+  // Defensivo: sem a tabela, a lista vai vazia e a página não muda.
+  let purchases: {
+    id: string;
+    productKey: string;
+    planType: string | null;
+    amountCents: number;
+    currency: string;
+    status: string;
+    purchasedAt: string;
+    expiresAt: string | null;
+    invoiceUrl: string | null;
+  }[] = [];
+  try {
+    const rows = await prisma.purchase.findMany({
+      where: { userId },
+      select: {
+        id: true,
+        productKey: true,
+        planType: true,
+        amountCents: true,
+        currency: true,
+        status: true,
+        purchasedAt: true,
+        expiresAt: true,
+        invoiceUrl: true,
+      },
+      orderBy: { purchasedAt: 'desc' },
+    });
+    purchases = rows.map((p) => ({
+      id: p.id,
+      productKey: p.productKey,
+      planType: p.planType ?? null,
+      amountCents: p.amountCents,
+      currency: p.currency,
+      status: p.status,
+      purchasedAt: p.purchasedAt.toISOString(),
+      expiresAt: p.expiresAt ? p.expiresAt.toISOString() : null,
+      invoiceUrl: p.invoiceUrl ?? null,
+    }));
+  } catch { /* tabela ausente = sem histórico */ }
+
+  // Painel admin (WS6): a MESMA função que protege /app/admin no
+  // servidor — a página só desenha a entrada quando isto é true.
+  const siteAdmin = await isSiteAdmin(user.email);
 
   return NextResponse.json({
     ok: true,
@@ -154,5 +209,7 @@ export async function GET() {
       tasksPending: lb.taskSignatureRequests.filter((r) => r.usedAt == null).length,
     })),
     billing: { hasStripeCustomer },
+    purchases,
+    admin: { isSiteAdmin: siteAdmin },
   });
 }

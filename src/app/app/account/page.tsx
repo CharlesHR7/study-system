@@ -70,6 +70,18 @@ type AccountData = {
     tasksPending: number;
   }[];
   billing: { hasStripeCustomer: boolean };
+  purchases?: {
+    id: string;
+    productKey: string;
+    planType: string | null;
+    amountCents: number;
+    currency: string;
+    status: string;
+    purchasedAt: string;
+    expiresAt: string | null;
+    invoiceUrl: string | null;
+  }[];
+  admin?: { isSiteAdmin: boolean };
 };
 
 type StudyRow = {
@@ -239,6 +251,29 @@ export default function MyAccountPage() {
     return null;
   };
 
+  // Título amigável da compra: pacote e logbook têm rótulo próprio; os
+  // demais (licenças e cursos FAM) passam pelo licenceTitle da página.
+  const purchaseTitle = (productKey: string): string => {
+    if (productKey === 'bundle') return t('hmPlanBundle');
+    if (productKey === 'logbook') return t('acnLogbookAccess');
+    return licenceTitle(productKey);
+  };
+
+  const purchaseStatusLabel = (status: string): string => {
+    if (status === 'active') return t('acnStatusActive');
+    if (status === 'refunded') return t('acnStatusRefunded');
+    if (status === 'cancelled') return t('acnStatusCancelled');
+    return status;
+  };
+
+  const purchaseStatusCls = (status: string): string => {
+    if (status === 'active')
+      return 'rounded-full border border-emerald-300 bg-emerald-100 text-emerald-800';
+    if (status === 'refunded')
+      return 'rounded-full border border-red-300 bg-red-100 text-red-800';
+    return 'rounded-full border border-slate-300 bg-slate-100 text-slate-700';
+  };
+
   const paidItems = (data?.access ?? []).filter((a) => a.plan === 'premium');
   const standaloneLogbook = (data?.access ?? [])
     .filter((a) => a.logbook && a.plan !== 'premium')
@@ -392,6 +427,45 @@ export default function MyAccountPage() {
                     </li>
                   )}
                 </ul>
+              )}
+
+              {/* Histórico de compras (WS2): linhas gravadas pelo webhook
+                  do Stripe. Sem compras gravadas, NADA extra aparece —
+                  a página fica exatamente como era antes do histórico. */}
+              {(data.purchases ?? []).length > 0 && (
+                <div className="border-t border-[#e6ebf1] pt-3">
+                  <div className="text-sm font-semibold text-[#0d213f]">{t('acnPurchaseHistory')}</div>
+                  <ul className="divide-y divide-[#eef1f5]">
+                    {(data.purchases ?? []).map((p) => (
+                      <li key={p.id} className="flex flex-wrap items-center justify-between gap-2 py-2">
+                        <span className="text-sm font-medium text-[#0d213f]">{purchaseTitle(p.productKey)}</span>
+                        <span className="flex flex-wrap items-center gap-2 text-xs text-[#64748b]">
+                          <Badge className={purchaseStatusCls(p.status)}>
+                            {purchaseStatusLabel(p.status)}
+                          </Badge>
+                          {planTypeLabel(p.planType) && <span>{planTypeLabel(p.planType)}</span>}
+                          {fmtMoney(p.amountCents, p.currency) && (
+                            <span>{fmtMoney(p.amountCents, p.currency)}</span>
+                          )}
+                          {fmtDate(p.purchasedAt) && <span>{fmtDate(p.purchasedAt)}</span>}
+                          {fmtDate(p.expiresAt) && (
+                            <span>· {t('acnValidUntil')} {fmtDate(p.expiresAt)}</span>
+                          )}
+                          {p.invoiceUrl && (
+                            <a
+                              href={p.invoiceUrl}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="font-medium text-[#0b1e3a] underline"
+                            >
+                              {t('acnInvoice')}
+                            </a>
+                          )}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               )}
             </CardContent>
           </Card>
@@ -564,6 +638,28 @@ export default function MyAccountPage() {
               )}
             </CardContent>
           </Card>
+
+          {/* ── ADMIN (WS6) ───────────────────────────────────────
+              Entrada discreta pro painel de administração, no FIM da
+              página. Render condicional de verdade: quem não é admin
+              (isSiteAdmin calculado no servidor) não recebe nada no DOM. */}
+          {data.admin?.isSiteAdmin && (
+            <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+              <CardHeader className="pb-2">
+                <CardTitle className="text-[#0d213f]">{t('acnAdminPanel')}</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-3">
+                <p className="text-sm text-[#64748b]">{t('acnAdminPanelBody')}</p>
+                <Button
+                  asChild
+                  size="sm"
+                  className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                >
+                  <Link href="/app/admin">{t('acnAdminPanel')}</Link>
+                </Button>
+              </CardContent>
+            </Card>
+          )}
         </>
       )}
     </div>
