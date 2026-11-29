@@ -1645,35 +1645,31 @@ function AdvancedEngine({
                           {isCorrect ? t('stCorrect') : t('stIncorrect')}
                         </p>
 
-                        {!isCorrect && (
-                          <>
-                            <p className="mt-1">
-                              {t('stCorrectAnswer')}{' '}
-                              <span className="font-semibold">
-                                {currentQuestion.correctAnswer}.{' '}
-                                {
-                                  currentQuestion.options[
-                                    currentQuestion.correctAnswer
-                                  ]
-                                }
-                              </span>
-                            </p>
+                        <p className="mt-1">
+                          {t('stCorrectAnswer')}{' '}
+                          <span className="font-semibold">
+                            {currentQuestion.correctAnswer}.{' '}
+                            {
+                              currentQuestion.options[
+                                currentQuestion.correctAnswer
+                              ]
+                            }
+                          </span>
+                        </p>
 
-                            {currentQuestion.explanation?.correct && (
-                              <p className="mt-2 text-xs text-[#334155]">
-                                {currentQuestion.explanation.correct}
-                              </p>
-                            )}
+                        {currentQuestion.explanation?.correct && (
+                          <p className="mt-2 text-xs text-[#334155]">
+                            {currentQuestion.explanation.correct}
+                          </p>
+                        )}
 
-                            {primaryRef?.locator && (
-                              <p className="mt-2 text-xs text-[#334155]">
-                                <span className="font-semibold">
-                                  {t('stReference')}{' '}
-                                </span>
-                                {primaryRef.locator}
-                              </p>
-                            )}
-                          </>
+                        {primaryRef?.locator && (
+                          <p className="mt-2 text-xs text-[#334155]">
+                            <span className="font-semibold">
+                              {t('stReference')}{' '}
+                            </span>
+                            {primaryRef.locator}
+                          </p>
                         )}
                       </div>
                     </div>
