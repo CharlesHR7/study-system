@@ -1,0 +1,1149 @@
+[
+ {
+  "id": "FAM-B727-M07-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Landing Gear From Zero",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.1",
+    "title": "Landing Gear From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many wheel and tire assemblies support the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Four — two nose, two main"
+   },
+   {
+    "id": "B",
+    "text": "Six — two on the nose gear and four on the main gear (two per side), all tubeless"
+   },
+   {
+    "id": "C",
+    "text": "Eight — four per main gear"
+   },
+   {
+    "id": "D",
+    "text": "Three — one nose, two main"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Landing Gear",
+    "topic": "7.1",
+    "locator": "ATA 32, Wheels and Brakes, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The airplane is supported during landing, takeoff and ground operations on six wheel and tubeless tire assemblies: four on the main landing gear and two on the nose landing gear.",
+   "whyOthersAreWrong": {
+    "A": "There are four main wheels, not two.",
+    "C": "Each main gear has two wheels, not four.",
+    "D": "The arrangement is a twin-wheel nose gear plus two twin-wheel main gears."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "gear",
+   "wheels"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Landing Gear From Zero",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.1",
+    "title": "Landing Gear From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are the nose gear doors operated?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By a dedicated hydraulic door actuator"
+   },
+   {
+    "id": "B",
+    "text": "By a cable and lever system driven by the movement of the nose gear itself"
+   },
+   {
+    "id": "C",
+    "text": "By electric motors"
+   },
+   {
+    "id": "D",
+    "text": "They are fixed open"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Nose Gear",
+    "topic": "7.1",
+    "locator": "ATA 32, Nose Gear Retraction/Extension, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The nose gear doors are opened and closed on each retraction and extension cycle by a cable and lever system driven by the nose gear movement.",
+   "whyOthersAreWrong": {
+    "A": "No separate door actuator is used; the gear's own motion drives the doors.",
+    "C": "The mechanism is mechanical (cable and lever), not electric.",
+    "D": "The doors close after each cycle — they are not fixed open (except that manually extended main doors remain open)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "gear",
+   "doors"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Landing Gear From Zero",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.1",
+    "title": "Landing Gear From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In which direction does the nose gear retract?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aft and up"
+   },
+   {
+    "id": "B",
+    "text": "Forward and up into the wheel well"
+   },
+   {
+    "id": "C",
+    "text": "Sideways into the fuselage"
+   },
+   {
+    "id": "D",
+    "text": "It does not retract"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Nose Gear",
+    "topic": "7.1",
+    "locator": "ATA 32, Nose Gear Retraction/Extension, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the control handle is moved to UP, the lock releases and the actuator rotates the trunnion so the nose gear swings forward and up into the wheel well.",
+   "whyOthersAreWrong": {
+    "A": "Retraction is forward, not aft.",
+    "C": "The nose gear retracts longitudinally (forward), not sideways.",
+    "D": "All three gears retract for flight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "gear"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Manual Extension",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.2",
+    "title": "Manual Extension"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are the manual landing gear extension controls located?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the overhead panel"
+   },
+   {
+    "id": "B",
+    "text": "In the floor of the control cabin — three hand crank drums under access doors"
+   },
+   {
+    "id": "C",
+    "text": "In the electronics compartment"
+   },
+   {
+    "id": "D",
+    "text": "At the aft airstair"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Manual Extension",
+    "topic": "7.2",
+    "locator": "ATA 32, Manual Extension, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Controls for manual extension are located in the floor of the control cabin: three hand crank drums, one for the nose gear and one for each main gear, installed in the floor under doors, with instruction decals on the underside of the access doors.",
+   "whyOthersAreWrong": {
+    "A": "The normal gear handle is a flight deck control, but the manual drums are in the floor.",
+    "C": "The equipment rack stows the hand crank, but the drums are in the control cabin floor.",
+    "D": "The airstair has no gear controls."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "gear",
+   "manual extension"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Manual Extension",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.2",
+    "title": "Manual Extension"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During manual extension, after unlocking, how does the gear reach the down position, and how is it locked?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A backup electric motor drives it down"
+   },
+   {
+    "id": "B",
+    "text": "The gear free-falls to the extended position, and continued hand crank motion (about six turns opposite) sets the down locks"
+   },
+   {
+    "id": "C",
+    "text": "Hydraulic system B drives it down"
+   },
+   {
+    "id": "D",
+    "text": "The crew pulls it down from the wheel well"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Manual Extension",
+    "topic": "7.2",
+    "locator": "ATA 32, Manual Extension, para. 1.A-B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When unlocked the gear free-falls to the extended position, where hand crank motion sets the down locks. The drums are rotated about three turns to release the doors and gear, then about six turns in the opposite direction to lock the gear down.",
+   "whyOthersAreWrong": {
+    "A": "The manual system is crank, cable and gravity — no electric motor.",
+    "C": "Manual extension exists for when hydraulic power is not available.",
+    "D": "No one enters the wheel well; the cranks do the work from the flight deck floor."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "gear",
+   "manual extension"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Manual Extension",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.2",
+    "title": "Manual Extension"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After a manual extension, what is the state of the main wheel well doors?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They close automatically"
+   },
+   {
+    "id": "B",
+    "text": "They drop down to the open position and remain open"
+   },
+   {
+    "id": "C",
+    "text": "They are removed by the crew"
+   },
+   {
+    "id": "D",
+    "text": "They close only after engine start"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Manual Extension",
+    "topic": "7.2",
+    "locator": "ATA 32, Manual Extension, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When released by the manual system, the main wheel well doors drop down to the open position and remain open. The nose doors, by contrast, are opened and then closed by the mechanical linkage driven by the nose gear.",
+   "whyOthersAreWrong": {
+    "A": "Main doors remain open after manual extension — that is their signature state.",
+    "C": "The doors stay installed; they simply remain open.",
+    "D": "Door state does not depend on engine start."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "gear",
+   "manual extension"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Manual Extension",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.2",
+    "title": "Manual Extension"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The manual extension instructions are the same for all gears except for one difference. What is it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The nose gear needs twice as many turns"
+   },
+   {
+    "id": "B",
+    "text": "The directions of rotation are opposite for the left and right main gears"
+   },
+   {
+    "id": "C",
+    "text": "Only the mains have decals"
+   },
+   {
+    "id": "D",
+    "text": "The nose gear has no down lock"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Manual Extension",
+    "topic": "7.2",
+    "locator": "ATA 32, Manual Extension, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The instructions for manual extension are the same for all gear except that the directions of rotation are opposite for the left and right main gear.",
+   "whyOthersAreWrong": {
+    "A": "The turn counts (about three, then about six) are the same for all gears.",
+    "C": "Instruction decals are on the underside of the access doors generally.",
+    "D": "All gears are positively locked down by the manual procedure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "gear",
+   "manual extension"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "Wheels and Brakes",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.3",
+    "title": "Wheels and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What type of brakes are fitted to the 727 wheels?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Single-disc brakes with drum parking brake"
+   },
+   {
+    "id": "B",
+    "text": "Multiple-disc brakes, with pistons actuating stationary and rotating discs, and automatic adjusters compensating for wear"
+   },
+   {
+    "id": "C",
+    "text": "Expander tube brakes"
+   },
+   {
+    "id": "D",
+    "text": "Electric brakes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Wheels and Brakes",
+    "topic": "7.3",
+    "locator": "ATA 32, Wheels/Brakes, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The brakes are multiple disk type, with stationary carrier and lining disks and rotating brake disks; pistons actuate the brakes under hydraulic pressure, and combination return springs and automatic adjusters compensate for brake wear.",
+   "whyOthersAreWrong": {
+    "A": "The units are multiple-disc, not single-disc/drum.",
+    "C": "Expander tube brakes are an older light-aircraft type, not used here.",
+    "D": "727 brakes are hydraulic multiple-disc units, not electric."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "brakes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "Wheels and Brakes",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.3",
+    "title": "Wheels and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "One purpose of the braking arrangements provided is to stop spinning wheels after takeoff. What provides brake power normally, and what is the backup path?",
+  "options": [
+   {
+    "id": "A",
+    "text": "System A normally; no backup"
+   },
+   {
+    "id": "B",
+    "text": "System B normally; system A can supply the brakes when the brake interconnect valve is open"
+   },
+   {
+    "id": "C",
+    "text": "Standby system normally; APU as backup"
+   },
+   {
+    "id": "D",
+    "text": "The parking brake cable"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 / ATA 29 - Brakes",
+    "topic": "7.3",
+    "locator": "ATA 32, Brakes, General; ATA 29 user lists",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Main wheel brakes are on system B's user list, and system A supplies the main wheel brakes when the brake interconnect valve is open (Module 6). Multiple braking arrangements also stop spinning wheels after takeoff.",
+   "whyOthersAreWrong": {
+    "A": "System A is the interconnect backup, not the normal source.",
+    "C": "Standby powers the lower rudder and leading edge standby drive, not the brakes.",
+    "D": "There is no cable-operated brake path."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "brakes",
+   "hydraulics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Flight Controls From Zero",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.4",
+    "title": "Flight Controls From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which surfaces are the primary flight controls of the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Flaps, slats and spoilers"
+   },
+   {
+    "id": "B",
+    "text": "Ailerons, elevators and rudders — hydraulically powered"
+   },
+   {
+    "id": "C",
+    "text": "The adjustable stabilizer and the trim tabs"
+   },
+   {
+    "id": "D",
+    "text": "The ground spoilers only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "7.4",
+    "locator": "ATA 27, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The primary flight controls are the ailerons, elevators and rudders; these hydraulically powered surfaces provide primary control in roll, pitch and yaw. Lift devices, spoilers and the adjustable stabilizer are the auxiliary controls.",
+   "whyOthersAreWrong": {
+    "A": "Those are auxiliary (high-lift and spoiler) controls.",
+    "C": "The stabilizer is an auxiliary/trim surface, not a primary control.",
+    "D": "Ground spoilers are auxiliary lift-dump devices."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "flight controls"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Flight Controls From Zero",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.4",
+    "title": "Flight Controls From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is pitch trim accomplished on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By a tab on the elevator only"
+   },
+   {
+    "id": "B",
+    "text": "By pivoting the adjustable horizontal stabilizer"
+   },
+   {
+    "id": "C",
+    "text": "By moving the center of gravity"
+   },
+   {
+    "id": "D",
+    "text": "By differential spoilers"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "7.4",
+    "locator": "ATA 27, General, para. 1.D",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pitch trim is accomplished by pivoting the adjustable horizontal stabilizer. Roll trim is obtained from small deflection settings of the inboard aileron.",
+   "whyOthersAreWrong": {
+    "A": "The main pitch trim path is the movable stabilizer, not an elevator tab.",
+    "C": "CG management is a loading task, not the trim control.",
+    "D": "Spoilers are roll/speedbrake devices, not pitch trim."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "flight controls",
+   "trim"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Flight Controls From Zero",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.4",
+    "title": "Flight Controls From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What do the aileron and elevator power packages include at each extreme of surface travel?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Extra hydraulic pumps"
+   },
+   {
+    "id": "B",
+    "text": "Gust damping and snubbers, in addition to stops limiting surface throw"
+   },
+   {
+    "id": "C",
+    "text": "Electric heaters"
+   },
+   {
+    "id": "D",
+    "text": "Position lights"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "7.4",
+    "locator": "ATA 27, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "All of the power packages include gust damping and snubbers at each extreme of the surface travel, in addition to stops limiting surface throw.",
+   "whyOthersAreWrong": {
+    "A": "Pumps belong to the hydraulic power systems (ATA 29).",
+    "C": "Surface heating is not part of the power packages.",
+    "D": "Position indication is separate from the damping/snubbing function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "flight controls"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.5",
+  "tcTopicTitle": "High Lift",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.5",
+    "title": "High Lift"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The trailing edge flaps of the 727 are best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Plain flaps"
+   },
+   {
+    "id": "B",
+    "text": "Triple-slotted and highly cambered, greatly augmenting lift for takeoffs and landings"
+   },
+   {
+    "id": "C",
+    "text": "Fowler flaps with one slot"
+   },
+   {
+    "id": "D",
+    "text": "Fixed, non-moving surfaces"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "7.5",
+    "locator": "ATA 27, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The main flaps are triple slotted and highly cambered devices for greatly augmenting lift during takeoffs and landings; leading edge flaps and slats function with them for a high lift-to-drag ratio and minimum takeoff distance.",
+   "whyOthersAreWrong": {
+    "A": "Plain flaps would not give the 727 its low-speed performance.",
+    "C": "The flaps are triple-slotted, not single-slot Fowler.",
+    "D": "The flaps are primary high-lift moving surfaces."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "flaps",
+   "high lift"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.5",
+  "tcTopicTitle": "High Lift",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.5",
+    "title": "High Lift"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are the leading edge flaps and slats controlled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By a separate leading edge lever"
+   },
+   {
+    "id": "B",
+    "text": "They are controlled by movement of the outboard trailing edge flaps"
+   },
+   {
+    "id": "C",
+    "text": "By the autopilot"
+   },
+   {
+    "id": "D",
+    "text": "By airspeed automatically, with no crew selection"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "7.5",
+    "locator": "ATA 27, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The leading edge flaps and slats are controlled by movement of the outboard trailing edge flaps — selecting trailing edge flap position drives the leading edge devices with it.",
+   "whyOthersAreWrong": {
+    "A": "There is no separate leading edge control; the outboard trailing edge flaps drive them.",
+    "C": "The autopilot does not select high-lift devices.",
+    "D": "Crew flap selection is the input; the leading edge follows the trailing edge mechanically/system-wise."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "flaps",
+   "slats"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.6",
+  "tcTopicTitle": "Spoilers",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.6",
+    "title": "Spoilers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do the flight spoilers behave in flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They rise only on the down-going wing during landing"
+   },
+   {
+    "id": "B",
+    "text": "They raise in proportion to the aileron movement on the same wing, assisting roll control"
+   },
+   {
+    "id": "C",
+    "text": "They are locked down in flight"
+   },
+   {
+    "id": "D",
+    "text": "They replace the ailerons entirely"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "7.6",
+    "locator": "ATA 27, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The flight spoilers are hydraulically actuated and respond to signals from the aileron system: the surfaces raise in proportion to the aileron movement on the same wing.",
+   "whyOthersAreWrong": {
+    "A": "Flight spoilers work with aileron inputs in flight, not only at landing.",
+    "C": "Flight spoilers are active in flight by design.",
+    "D": "They supplement the ailerons; they do not replace them."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "spoilers"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.6",
+  "tcTopicTitle": "Spoilers",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.6",
+    "title": "Spoilers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When are the ground spoilers employed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At any time in flight as speed brakes"
+   },
+   {
+    "id": "B",
+    "text": "Only when the main landing gear oleo is compressed — on the ground, to dump lift"
+   },
+   {
+    "id": "C",
+    "text": "During takeoff roll"
+   },
+   {
+    "id": "D",
+    "text": "Whenever the flaps are up"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "7.6",
+    "locator": "ATA 27, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "All spoilers serve as speed brakes, with the ground spoilers being employed only when the main landing gear oleo is compressed — weight on wheels, after touchdown.",
+   "whyOthersAreWrong": {
+    "A": "In-flight speedbrake duty belongs to the flight spoilers; ground spoilers are ground-only.",
+    "C": "Ground spoilers deploying at takeoff would destroy lift — the oleo logic prevents it.",
+    "D": "Flap position is not the ground spoiler trigger; gear compression is."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "spoilers"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Landing Gear From Zero",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.1",
+    "title": "Landing Gear From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For ground servicing access, how can the main gear doors be opened on the ground?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They cannot be opened on the ground"
+   },
+   {
+    "id": "B",
+    "text": "By a door release system — a handle in the wing area forward of the strut cutout — which also opens a door safety valve so the doors cannot be actuated while open"
+   },
+   {
+    "id": "C",
+    "text": "By removing the door hinges"
+   },
+   {
+    "id": "D",
+    "text": "By extending the gear manually"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf / Complemento_2_ATA_32.pdf)",
+    "area": "ATA 32 - Manual Extension / Door Release",
+    "topic": "7.1",
+    "locator": "ATA 32, Manual Extension, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The main gear door release system is a cable and linkage arrangement operated by a handle in the wing area just forward of the strut cutout; operating it opens the door safety valve and releases the door actuator lock so the doors open, and the safety valve prevents door actuation while they are open.",
+   "whyOthersAreWrong": {
+    "A": "A ground release system is provided exactly for servicing access.",
+    "C": "Hinge removal is not the access method.",
+    "D": "Manual extension drops the doors as a side effect, but the release handle is the servicing method."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "gear",
+   "doors",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M07-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "B727 Familiarization - Landing Gear, Brakes and Flight Controls",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Flight Controls From Zero",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "B727 Familiarization - Landing Gear, Brakes and Flight Controls"
+   },
+   {
+    "code": "7.4",
+    "title": "Flight Controls From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Each rudder (upper and lower) has an antibalance tab. What is its purpose?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To lock the rudder on the ground"
+   },
+   {
+    "id": "B",
+    "text": "To provide additional effectiveness of the rudder"
+   },
+   {
+    "id": "C",
+    "text": "To indicate rudder position"
+   },
+   {
+    "id": "D",
+    "text": "To heat the rudder leading edge"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Rudder",
+    "topic": "7.4",
+    "locator": "ATA 27, Rudder, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each rudder has an antibalance tab, operated from structure, to provide additional effectiveness. Separate hydraulic systems power each rudder through its full range of travel.",
+   "whyOthersAreWrong": {
+    "A": "Ground locking is done with gear/control locks per procedure, not by the tab.",
+    "C": "Position indication is a separate indicating function.",
+    "D": "The tab is an aerodynamic device, not a heater."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "rudder",
+   "tabs"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

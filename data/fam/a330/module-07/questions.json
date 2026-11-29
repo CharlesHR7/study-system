@@ -1,0 +1,769 @@
+[
+ {
+  "id": "FAM-A330-M07-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "What NFF Is, and Why Airbus Has a Policy About It",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.1",
+    "title": "What NFF Is, and Why Airbus Has a Policy About It"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An LRU removed for a fault passes all shop tests and the removal reason cannot be verified. This unit is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A confirmed failure"
+   },
+   {
+    "id": "B",
+    "text": "No Fault Found (NFF)"
+   },
+   {
+    "id": "C",
+    "text": "A justified removal by definition"
+   },
+   {
+    "id": "D",
+    "text": "Scrap, and must be discarded"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.1",
+    "locator": "NFF status definition",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "That is the NFF definition: the LRU was removed, but at the shop the failure is not confirmed and the reason for removal cannot be verified.",
+   "whyOthersAreWrong": {
+    "A": "A confirmed failure is the opposite outcome — the shop reproduces the fault.",
+    "C": "Justification is judged from the removal data; an unverifiable removal is exactly what NFF flags.",
+    "D": "NFF units are serviceable units — they return to the pool, which is why preventing their removal matters."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "nff"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "What NFF Is, and Why Airbus Has a Policy About It",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.1",
+    "title": "What NFF Is, and Why Airbus Has a Policy About It"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the stated aim of the Airbus NFF policy?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase LRU removals so shops stay busy"
+   },
+   {
+    "id": "B",
+    "text": "To perform troubleshooting and BITE reading before removal, avoiding unnecessary unscheduled removals"
+   },
+   {
+    "id": "C",
+    "text": "To abolish BITE testing"
+   },
+   {
+    "id": "D",
+    "text": "To transfer all troubleshooting to the supplier"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.1",
+    "locator": "Aim of the policy",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The policy aims at proper troubleshooting and BITE reading enabling verification of the removal reason — significantly lowering unnecessary unscheduled removals and NFF cases.",
+   "whyOthersAreWrong": {
+    "A": "The policy exists to reduce unjustified removals, not increase them.",
+    "C": "BITE reading is a core tool of the policy, not something it abolishes.",
+    "D": "The operator's troubleshooting role is central; the supplier leads removal analysis, not line troubleshooting."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "nff"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Justified, Unjustified, Confirmed, Unconfirmed",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.2",
+    "title": "Justified, Unjustified, Confirmed, Unconfirmed"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A removal where another fault was found at the shop, but not the fault that justified removing that unit, is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Automatically a confirmed removal"
+   },
+   {
+    "id": "B",
+    "text": "An unconfirmed removal — finding a fault is not the same as confirming the removal reason"
+   },
+   {
+    "id": "C",
+    "text": "A justified removal in all cases"
+   },
+   {
+    "id": "D",
+    "text": "Not covered by the policy"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.2",
+    "locator": "LRU removal - justified/unjustified, confirmed/unconfirmed",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The policy names this case explicitly: a removal can be unconfirmed even though another failure was found. Confirmation means substantiating the actual reason for that removal.",
+   "whyOthersAreWrong": {
+    "A": "Confirmation requires the removal reason itself to be verified.",
+    "C": "Justification also depends on the removal data substantiating the decision.",
+    "D": "The case is covered — it is one of the policy's own distinctions."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "nff",
+   "removals"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Justified, Unjustified, Confirmed, Unconfirmed",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.2",
+    "title": "Justified, Unjustified, Confirmed, Unconfirmed"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When is an unscheduled removal substantiated, in the policy's terms?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Whenever the crew wrote a report"
+   },
+   {
+    "id": "B",
+    "text": "When the fault of the item is confirmed through CFDS/CMS"
+   },
+   {
+    "id": "C",
+    "text": "Whenever a spare unit is available"
+   },
+   {
+    "id": "D",
+    "text": "After three flights with no recurrence"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.2",
+    "locator": "LRU removal",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When a fault is confirmed through CFDS/CMS, the unscheduled removal is substantiated — the maintenance-system confirmation is the evidence behind the removal.",
+   "whyOthersAreWrong": {
+    "A": "A crew report initiates troubleshooting; by itself it does not confirm the item's fault.",
+    "C": "Spares availability has nothing to do with substantiation.",
+    "D": "Absence of recurrence does not confirm that the removed item was faulty."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "nff",
+   "cfds",
+   "cms"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Justified, Unjustified, Confirmed, Unconfirmed",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.2",
+    "title": "Justified, Unjustified, Confirmed, Unconfirmed"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For an intermittent fault, what does the policy allow/recommend before removal?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Remove the unit immediately at first occurrence"
+   },
+   {
+    "id": "B",
+    "text": "The operator may delay the LRU removal until deeper troubleshooting can be performed — and troubleshooting must precede any removal"
+   },
+   {
+    "id": "C",
+    "text": "Remove three units at once to be safe"
+   },
+   {
+    "id": "D",
+    "text": "Ignore the fault until it becomes permanent"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.2",
+    "locator": "LRU removal - intermittent faults",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With intermittent faults the operator may delay removal until deeper troubleshooting is possible; prior to removal, the troubleshooting steps must be performed. Removal ends troubleshooting — it does not replace it.",
+   "whyOthersAreWrong": {
+    "A": "Immediate removal at first occurrence is how intermittent faults become NFF units.",
+    "C": "Multiple simultaneous removals destroy the evidence trail and multiply NFF risk.",
+    "D": "Intermittent faults are recorded and troubleshot, not ignored."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "nff",
+   "intermittent"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "The Data Package and the Three-NFF Rule",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.3",
+    "title": "The Data Package and the Three-NFF Rule"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which set is the minimum removal-substantiation data the operator must provide?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The unit's part number only"
+   },
+   {
+    "id": "B",
+    "text": "PIREP/MAREP and PFR as applicable; BITE results or TSD printout (or CMM return-to-service test failure results); and the history of previous NFF occurrences for the LRU history file"
+   },
+   {
+    "id": "C",
+    "text": "A photograph of the removed unit"
+   },
+   {
+    "id": "D",
+    "text": "The supplier's invoice"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.3",
+    "locator": "Customer responsibility - removal data",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The minimum data package: the initiating pilot/maintenance report and Post Flight Report, the BITE test results or Trouble Shooting Data printout (or the CMM test failure results), plus historical data of all NFF occurrences at the operator's facilities.",
+   "whyOthersAreWrong": {
+    "A": "A part number identifies the unit but substantiates nothing.",
+    "C": "A photograph is not part of the policy's minimum data list.",
+    "D": "Invoices come after testing; they are not substantiation data."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "nff",
+   "data"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "The Data Package and the Three-NFF Rule",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.3",
+    "title": "The Data Package and the Three-NFF Rule"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The same LRU is found NFF for the third time within a short period (typically twelve months). What happens?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing changes"
+   },
+   {
+    "id": "B",
+    "text": "The supplier performs in-depth investigations and testing beyond the CMM test procedure to find a hidden or intermittent failure"
+   },
+   {
+    "id": "C",
+    "text": "The unit is scrapped automatically"
+   },
+   {
+    "id": "D",
+    "text": "The operator is banned from removing LRUs"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.3",
+    "locator": "NFF - third occurrence investigations",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The three-NFF rule: after a third NFF in typically twelve months, the supplier goes beyond the standard CMM test with in-depth investigation for hidden or intermittent failure — mirrored by the operator-side best practice of sending the unit for that deeper investigation after three consecutive NFFs.",
+   "whyOthersAreWrong": {
+    "A": "The third NFF is precisely the escalation trigger.",
+    "C": "Scrapping is not the policy outcome; deeper investigation is.",
+    "D": "No ban exists — the response is technical escalation, not prohibition."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "nff",
+   "escalation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "The Data Package and the Three-NFF Rule",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.3",
+    "title": "The Data Package and the Three-NFF Rule"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When may NFF test charges apply, per the policy?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Never — NFF tests are always free"
+   },
+   {
+    "id": "B",
+    "text": "When there is no supporting data, the supporting data is incomplete, or the data does not substantiate the removal, among the listed cases"
+   },
+   {
+    "id": "C",
+    "text": "Only when the unit is actually faulty"
+   },
+   {
+    "id": "D",
+    "text": "Only for type 3 systems"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.3",
+    "locator": "NFF charge",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Tests resulting in NFF may be charged in the listed cases, including absent, incomplete or non-substantiating supporting data — which is why the data package travels with the unit.",
+   "whyOthersAreWrong": {
+    "A": "Charges are a real, listed consequence of unsubstantiated NFF removals.",
+    "C": "A genuinely faulty unit is a confirmed removal, not an NFF test case.",
+    "D": "The charge cases concern substantiation data, not system types."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "nff",
+   "charges"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "What NFF Is, and Why Airbus Has a Policy About It",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.1",
+    "title": "What NFF Is, and Why Airbus Has a Policy About It"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Whose responsibility is continued airworthiness of an LRU, including tracking its history by serial number?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The supplier's, entirely"
+   },
+   {
+    "id": "B",
+    "text": "The customer's / operator's — including tracking maintenance records history by LRU serial number"
+   },
+   {
+    "id": "C",
+    "text": "The last mechanic who touched it"
+   },
+   {
+    "id": "D",
+    "text": "No one, once the unit is removed"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.1",
+    "locator": "Customer responsibility",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The policy states the customer/operator is responsible for the continued airworthiness of its LRUs and for tracking maintenance records history by LRU serial number.",
+   "whyOthersAreWrong": {
+    "A": "The supplier leads removal analysis, but airworthiness and history tracking stay with the operator.",
+    "C": "Individual mechanics contribute records; the responsibility itself is the operator's.",
+    "D": "Removal does not end the unit's tracked life — its history file continues."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "nff",
+   "responsibility"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "The Data Package and the Three-NFF Rule",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.3",
+    "title": "The Data Package and the Three-NFF Rule"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the supplier side, who takes the lead in the removal analysis?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The flight crew"
+   },
+   {
+    "id": "B",
+    "text": "The supplier (or the supplier's nominee), who may request any associated information needed to complete the analysis"
+   },
+   {
+    "id": "C",
+    "text": "The airport authority"
+   },
+   {
+    "id": "D",
+    "text": "The insurer"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.3",
+    "locator": "Supplier responsibility - removal analysis",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The supplier or its nominee takes leadership of the removal analysis and can obtain any information associated with the removal that is required to complete it — while the operator supplies the minimum substantiation data and a technical contact.",
+   "whyOthersAreWrong": {
+    "A": "Crews initiate reports (PIREP); they do not lead shop removal analysis.",
+    "C": "Airport authorities have no role in LRU removal analysis.",
+    "D": "Insurers are not part of the policy's analysis process."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "nff",
+   "analysis"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Justified, Unjustified, Confirmed, Unconfirmed",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.2",
+    "title": "Justified, Unjustified, Confirmed, Unconfirmed"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Reducing unjustified removals gives the operator which stated benefit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "More NFF charges"
+   },
+   {
+    "id": "B",
+    "text": "Optimum utilisation of the LRU fleet and reduction of NFF costs"
+   },
+   {
+    "id": "C",
+    "text": "Fewer BITE tests to perform"
+   },
+   {
+    "id": "D",
+    "text": "Exemption from MEL rules"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.2",
+    "locator": "NFF policy - benefits",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The policy lists the benefits: reduction of NFF costs for the customer, and optimum utilisation of LRUs when unjustified removals fall.",
+   "whyOthersAreWrong": {
+    "A": "Fewer unjustified removals means fewer chargeable NFF events, not more.",
+    "C": "BITE testing increases in importance under the policy — it is the substantiation tool.",
+    "D": "Nothing in the NFF policy changes MEL obligations."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "nff",
+   "benefits"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M07-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "07",
+  "tcSectionTitle": "A330 Familiarization - No Fault Found & Troubleshooting Discipline",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "What NFF Is, and Why Airbus Has a Policy About It",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "A330 Familiarization - No Fault Found & Troubleshooting Discipline"
+   },
+   {
+    "code": "7.1",
+    "title": "What NFF Is, and Why Airbus Has a Policy About It"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The NFF policy requires compliance with which Airbus recommendations?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the operator's internal memos"
+   },
+   {
+    "id": "B",
+    "text": "The operational recommendations (FCOM including OEBs) and the maintenance recommendations"
+   },
+   {
+    "id": "C",
+    "text": "No recommendations — the policy is standalone advice"
+   },
+   {
+    "id": "D",
+    "text": "Only the sales documentation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus No Fault Found policy, A320 family and A330",
+    "area": "NFF policy and troubleshooting discipline",
+    "topic": "7.1",
+    "locator": "NFF policy - requirements",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Applying the policy requires that the Airbus operational recommendations — FCOM including Operational Engineering Bulletins — and the maintenance recommendations are complied with.",
+   "whyOthersAreWrong": {
+    "A": "Internal memos do not replace the FCOM/OEB and maintenance recommendations the policy names.",
+    "C": "The policy is explicitly built on those recommendations being followed.",
+    "D": "Sales documentation is irrelevant to removal substantiation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "nff",
+   "policy"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

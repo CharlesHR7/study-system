@@ -1,0 +1,1030 @@
+[
+ {
+  "id": "FAM-A330-M04-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Three Subsystems, One Job",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.1",
+    "title": "Three Subsystems, One Job"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The avionics equipment ventilation system has which three subsystems?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Blowing, pressurization and extraction"
+   },
+   {
+    "id": "B",
+    "text": "Blowing, battery ventilation and extraction"
+   },
+   {
+    "id": "C",
+    "text": "Extraction, recirculation and cargo ventilation"
+   },
+   {
+    "id": "D",
+    "text": "Blowing, smoke removal and heating"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.1",
+    "locator": "General - subsystems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The system comprises the blowing system, the battery ventilation system and the extraction system, all ensuring ventilation of the avionics equipment to ARINC 600 requirements.",
+   "whyOthersAreWrong": {
+    "A": "Pressurization is an air-conditioning function, not one of the three ventilation subsystems.",
+    "C": "Cargo ventilation is not one of the three; the battery system is.",
+    "D": "Smoke removal uses the system (override) but is not one of its three subsystems."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ventilation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Three Subsystems, One Job",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.1",
+    "title": "Three Subsystems, One Job"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where does the blowing system get its air under normal conditions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Directly from the packs, through a dedicated blower"
+   },
+   {
+    "id": "B",
+    "text": "From the cabin air recirculation system — the recirculation fans supply the required airflow"
+   },
+   {
+    "id": "C",
+    "text": "From the cargo compartment"
+   },
+   {
+    "id": "D",
+    "text": "From outside air through the overboard valve"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.1",
+    "locator": "Blowing system",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The blowing airflow is bled from the cabin air recirculation system; under normal conditions the recirculation fans supply the system with the required airflow.",
+   "whyOthersAreWrong": {
+    "A": "No dedicated blowing fan/pack feed is described — recirculation air is the source.",
+    "C": "Cargo air is an extraction destination (underfloor), not the blowing source.",
+    "D": "The overboard valve is an extraction discharge, not an air inlet for blowing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ventilation",
+   "blowing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Three Subsystems, One Job",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.1",
+    "title": "Three Subsystems, One Job"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the Cooling Effect Detector (CED) do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It cools the avionics racks directly"
+   },
+   {
+    "id": "B",
+    "text": "It permanently monitors the cooling capacity of the blowing airflow"
+   },
+   {
+    "id": "C",
+    "text": "It controls the extract fan speed"
+   },
+   {
+    "id": "D",
+    "text": "It ventilates the batteries"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.1",
+    "locator": "Blowing system - CED",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CED ensures permanent monitoring of the cooling capacity of the blowing airflow — it is the detector behind the 'insufficient cooling' abnormal case.",
+   "whyOthersAreWrong": {
+    "A": "The CED is a detector, not a cooling device.",
+    "C": "The extract fan is single-speed and runs whenever power is available; the CED does not control it.",
+    "D": "Battery ventilation is a separate sealed circuit with a venturi."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ventilation",
+   "ced"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Three Subsystems, One Job",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.1",
+    "title": "Three Subsystems, One Job"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are the batteries ventilated?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the extract fan, like the racks"
+   },
+   {
+    "id": "B",
+    "text": "By an independent sealed circuit, extracted by a venturi, effective only with cabin differential pressure"
+   },
+   {
+    "id": "C",
+    "text": "By the blowing system directly"
+   },
+   {
+    "id": "D",
+    "text": "They are not ventilated"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.1",
+    "locator": "Batteries ventilation system",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Battery ventilation is an independent sealed circuit with venturi extraction, and it is only effective when cabin differential pressure exists.",
+   "whyOthersAreWrong": {
+    "A": "The batteries are deliberately not on the fan extraction circuit.",
+    "C": "The blowing system serves the cockpit items and racks, not the battery circuit.",
+    "D": "The batteries are ventilated — by their own sealed circuit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ventilation",
+   "batteries"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "The Extraction System and Its Components",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.2",
+    "title": "The Extraction System and Its Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When does the extract fan run?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only in flight"
+   },
+   {
+    "id": "B",
+    "text": "As soon as the aircraft electrical network is powered, and as long as supply is available to the motor"
+   },
+   {
+    "id": "C",
+    "text": "Only when override is selected"
+   },
+   {
+    "id": "D",
+    "text": "Only during the avionics smoke procedure"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.2",
+    "locator": "Extraction system main components",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The extract fan runs as soon as the aircraft is electrically powered and remains on while electrical supply is available. It is a single-speed, three-phase 115/200 V AC fan.",
+   "whyOthersAreWrong": {
+    "A": "It runs on the ground as well — ground operation is when extraction goes overboard.",
+    "C": "Override uses the fan if serviceable, but the fan's normal running is whenever power is available.",
+    "D": "The smoke procedure is one override use, not the fan's only running condition."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ventilation",
+   "extract-fan"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "The Extraction System and Its Components",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.2",
+    "title": "The Extraction System and Its Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The overboard valve can be detected in which positions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Open and closed only"
+   },
+   {
+    "id": "B",
+    "text": "Fully open, partially open and fully closed, detected by microswitches"
+   },
+   {
+    "id": "C",
+    "text": "It has no position detection"
+   },
+   {
+    "id": "D",
+    "text": "Continuously variable, shown on ECAM"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.2",
+    "locator": "Extraction system main components - overboard valve",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The skin-mounted overboard valve's flap is moved by an electrical actuator and microswitches detect its three positions: fully open, partially open and fully closed. A crank allows manual setting.",
+   "whyOthersAreWrong": {
+    "A": "The partially open position also exists and is detected — it is the override/dispatch position.",
+    "C": "Microswitch position detection is a stated feature of the valve.",
+    "D": "Positions are three discrete states, not a continuous ECAM indication."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ventilation",
+   "valves"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "The Extraction System and Its Components",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.2",
+    "title": "The Extraction System and Its Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the extract pressure switch monitor the system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It measures fan motor temperature"
+   },
+   {
+    "id": "B",
+    "text": "It senses the differential pressure between the cabin and the extraction system"
+   },
+   {
+    "id": "C",
+    "text": "It counts fan revolutions"
+   },
+   {
+    "id": "D",
+    "text": "It measures rack temperature"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.2",
+    "locator": "Extraction system main components - pressure switch",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The pressure switch senses the differential pressure between the cabin and the extraction system, which is how a low-airflow (fan failure) condition is detected.",
+   "whyOthersAreWrong": {
+    "A": "Fan motor overheat is handled by thermal switches in the motor supply, not the pressure switch.",
+    "C": "No revolution counting is part of the described monitoring.",
+    "D": "Rack cooling capacity is the CED's subject, on the blowing side."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ventilation",
+   "monitoring"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Normal Operation: Ground vs Flight",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.3",
+    "title": "Normal Operation: Ground vs Flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground with electrical power on, the normal ventilation configuration is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Overboard valve closed, underfloor valve open"
+   },
+   {
+    "id": "B",
+    "text": "Overboard valve fully open, underfloor valve fully closed — extraction overboard"
+   },
+   {
+    "id": "C",
+    "text": "Both valves closed"
+   },
+   {
+    "id": "D",
+    "text": "Both valves fully open"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.3",
+    "locator": "Normal operation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground, electrically supplied: fan running, overboard valve fully open, underfloor valve fully closed, air extracted overboard.",
+   "whyOthersAreWrong": {
+    "A": "That is the in-flight/engine-running configuration, not the ground one.",
+    "C": "Both closed would stop extraction entirely.",
+    "D": "The two discharge paths are never both open in normal operation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ventilation",
+   "normal-operation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Normal Operation: Ground vs Flight",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.3",
+    "title": "Normal Operation: Ground vs Flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What changes as soon as one engine is running, or in flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fan stops"
+   },
+   {
+    "id": "B",
+    "text": "The overboard valve closes and the underfloor valve opens — extraction goes under the forward cargo floor"
+   },
+   {
+    "id": "C",
+    "text": "The battery circuit opens to the cabin"
+   },
+   {
+    "id": "D",
+    "text": "Override is automatically selected"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.3",
+    "locator": "Normal operation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With an engine running or in flight, the overboard valve closes and the underfloor valve opens, so extraction discharges underneath the forward cargo compartment floor.",
+   "whyOthersAreWrong": {
+    "A": "The fan keeps running as long as electrical supply is available.",
+    "C": "The battery circuit stays independent and sealed.",
+    "D": "Override is a manual selection for abnormal cases, not an automatic engine-start configuration."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ventilation",
+   "normal-operation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Normal Operation: Ground vs Flight",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.3",
+    "title": "Normal Operation: Ground vs Flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Selecting OVRD (override) gives which configuration?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Overboard valve fully open, underfloor valve open, fan off"
+   },
+   {
+    "id": "B",
+    "text": "Overboard valve partially open, underfloor valve closed, extract fan running if serviceable — extraction by differential pressure"
+   },
+   {
+    "id": "C",
+    "text": "Both valves closed, fan at full speed"
+   },
+   {
+    "id": "D",
+    "text": "The normal ground configuration"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.3",
+    "locator": "Normal operation - override",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Override: overboard valve partially open, underfloor valve closed, fan runs if serviceable, and extraction works by cabin-to-outside differential pressure. It covers fan failure, dispatch with the valve manually partially open, and the avionics smoke procedure.",
+   "whyOthersAreWrong": {
+    "A": "The overboard valve is partially — not fully — open in override, and the underfloor valve is closed.",
+    "C": "Closed valves with a running fan would extract nothing.",
+    "D": "Override is by definition not the automatic normal configuration."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ventilation",
+   "override"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Normal Operation: Ground vs Flight",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.3",
+    "title": "Normal Operation: Ground vs Flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The underfloor extract valve can close only if:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fan is stopped"
+   },
+   {
+    "id": "B",
+    "text": "The overboard valve is fully open"
+   },
+   {
+    "id": "C",
+    "text": "An engine is running"
+   },
+   {
+    "id": "D",
+    "text": "The CED is serviceable"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.3",
+    "locator": "Normal operation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The stated interlock: the underfloor extract valve can close only if the overboard valve is fully open.",
+   "whyOthersAreWrong": {
+    "A": "Fan state is not the interlock condition given.",
+    "C": "Engine running drives the valves the other way — underfloor open.",
+    "D": "The CED monitors blowing cooling, not this valve interlock."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ventilation",
+   "valves",
+   "interlock"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Abnormal Operation: Four Failures",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.4",
+    "title": "Abnormal Operation: Four Failures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground, insufficient cooling detected by the CED activates:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — it is flight-only information"
+   },
+   {
+    "id": "B",
+    "text": "The mechanics call horn, the AVNCS VENT caution light and an ECAM message"
+   },
+   {
+    "id": "C",
+    "text": "Only a CMC message after shutdown"
+   },
+   {
+    "id": "D",
+    "text": "MASTER WARN and a red ECAM warning"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.4",
+    "locator": "Abnormal operation - insufficient cooling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground insufficient cooling: mechanics call horn + AVNCS VENT caution light + ECAM message. In flight, the CED signals the AEVC, which signals ECAM.",
+   "whyOthersAreWrong": {
+    "A": "Ground detection has three named activations — horn, caution light and ECAM.",
+    "C": "A CMC-only whisper is the pattern of certain valve failures at shutdown, not of insufficient cooling.",
+    "D": "Insufficient cooling is a caution-level event, not a red warning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ventilation",
+   "abnormal",
+   "ced"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Abnormal Operation: Four Failures",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.4",
+    "title": "Abnormal Operation: Four Failures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Extract fan failure is detected by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The CED"
+   },
+   {
+    "id": "B",
+    "text": "The pressure switch, which signals the AEVC a low-airflow condition"
+   },
+   {
+    "id": "C",
+    "text": "The overboard valve microswitches"
+   },
+   {
+    "id": "D",
+    "text": "The cockpit temperature sensor"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.4",
+    "locator": "Abnormal operation - fan failure",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fan failure produces a low-airflow condition detected by the extract pressure switch, which sends a signal to the AEVC. Fan motor overheat is separately covered by thermal switches cutting its supply.",
+   "whyOthersAreWrong": {
+    "A": "The CED watches blowing-air cooling capacity, not extraction airflow.",
+    "C": "Valve microswitches detect valve positions, not fan airflow.",
+    "D": "The temperature sensor is a ventilated cockpit item, not the fan-failure detector."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ventilation",
+   "abnormal",
+   "fan"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Abnormal Operation: Four Failures",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.4",
+    "title": "Abnormal Operation: Four Failures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An overboard valve jammed CLOSED is detected at both engines shutdown. How is it reported?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mechanics call horn and MASTER CAUT"
+   },
+   {
+    "id": "B",
+    "text": "A warning message to the CMC only"
+   },
+   {
+    "id": "C",
+    "text": "FAULT legend, horn, ECAM and CMC"
+   },
+   {
+    "id": "D",
+    "text": "It is not reported at all"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.4",
+    "locator": "Abnormal operation - overboard valve failure",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Overboard valve jammed closed, detected at both engines shutdown by the microswitches: a warning message is sent to the CMC only. Contrast the jammed-open case at first engine start, which raises FAULT legend, horn, ECAM and CMC.",
+   "whyOthersAreWrong": {
+    "A": "The horn belongs to the jammed-open at engine start case, not this one.",
+    "C": "That full list is the jammed-open/first-engine-start signature.",
+    "D": "It is reported — quietly, to the CMC — which is why reading the CMC after shutdown matters."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ventilation",
+   "abnormal",
+   "valves"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Abnormal Operation: Four Failures",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.4",
+    "title": "Abnormal Operation: Four Failures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A valve fails to position at engine start. What manual fallback does the source give?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dispatch is impossible in all cases"
+   },
+   {
+    "id": "B",
+    "text": "The overboard valve can be partially opened and the underfloor valve closed manually"
+   },
+   {
+    "id": "C",
+    "text": "Remove both valves"
+   },
+   {
+    "id": "D",
+    "text": "Run the extract fan on battery power only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.4",
+    "locator": "Abnormal operation - underfloor valve failure",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For a valve positioning failure at engine start, the overboard valve can be partially opened and the underfloor valve closed manually — the override-style configuration — using the valve crank and the underfloor valve's manual lever.",
+   "whyOthersAreWrong": {
+    "A": "The manual fallback exists precisely so the case can be handled per the documentation.",
+    "C": "Removal is not the stated fallback for a positioning failure.",
+    "D": "Battery-only fan running is not the stated procedure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ventilation",
+   "abnormal",
+   "valves"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M04-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A330 Familiarization - Avionics Equipment Ventilation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "The Extraction System and Its Components",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A330 Familiarization - Avionics Equipment Ventilation"
+   },
+   {
+    "code": "4.2",
+    "title": "The Extraction System and Its Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The underfloor valve is what type, with how many positions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Skin-mounted flap valve, three positions"
+   },
+   {
+    "id": "B",
+    "text": "Butterfly type, two positions — fully open and fully closed — with microswitch detection and a manual lever with visual indicator"
+   },
+   {
+    "id": "C",
+    "text": "Ball valve, four positions"
+   },
+   {
+    "id": "D",
+    "text": "It is a venturi with no moving parts"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Avionics_Ventilation.pdf - A330 TTM, Avionics Equipment Ventilation D/O",
+    "area": "Avionics equipment ventilation",
+    "topic": "4.2",
+    "locator": "Extraction system main components - underfloor valve",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The underfloor valve is an electrically actuated butterfly valve with two positions (fully open / fully closed), microswitch position detection, and a manual lever with visual indicator.",
+   "whyOthersAreWrong": {
+    "A": "Three positions and skin mounting describe the overboard valve.",
+    "C": "No four-position ball valve is part of this system.",
+    "D": "The venturi belongs to the battery ventilation extraction."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ventilation",
+   "valves"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

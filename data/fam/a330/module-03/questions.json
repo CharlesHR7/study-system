@@ -1,0 +1,1029 @@
+[
+ {
+  "id": "FAM-A330-M03-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "CFDS Architecture and Modes",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.1",
+    "title": "CFDS Architecture and Modes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The CFDS consists of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "One central computer only"
+   },
+   {
+    "id": "B",
+    "text": "The system BITEs plus the CFDIU, which centralizes all failure information"
+   },
+   {
+    "id": "C",
+    "text": "The ECAM displays only"
+   },
+   {
+    "id": "D",
+    "text": "A ground computer at the airline base"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.1",
+    "locator": "CFDS fault processing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Centralized Fault Display System is the aircraft systems' BITEs plus the CFDIU. Each BITE stores its failures and transmits them to the CFDIU; reading and printing are done in the cockpit via the MCDUs.",
+   "whyOthersAreWrong": {
+    "A": "Without the BITEs there is nothing to centralize — the BITEs are half the system.",
+    "C": "Displays present information; the CFDS is the fault collection system behind them.",
+    "D": "The CFDIU is on the aircraft, not at the base."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cfds",
+   "architecture"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "CFDS Architecture and Modes",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.1",
+    "title": "CFDS Architecture and Modes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In flight, the CFDS operates:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Always in menu mode"
+   },
+   {
+    "id": "B",
+    "text": "Always in normal mode — menu mode can only be selected on ground"
+   },
+   {
+    "id": "C",
+    "text": "In whichever mode the crew selects"
+   },
+   {
+    "id": "D",
+    "text": "With the CFDIU switched off"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.1",
+    "locator": "CFDS modes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In flight the CFDS always operates in normal mode, scanning and memorizing. Menu mode — one-to-one dialogue with a single computer — is ground only and interrupts normal mode.",
+   "whyOthersAreWrong": {
+    "A": "Menu mode is ground only by design.",
+    "C": "Mode availability is phase-dependent, not a free crew choice in flight.",
+    "D": "The CFDIU must be working in flight to memorize the leg's failures."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cfds",
+   "modes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "CFDS Architecture and Modes",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.1",
+    "title": "CFDS Architecture and Modes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does menu mode do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It prints the PFR automatically"
+   },
+   {
+    "id": "B",
+    "text": "It dialogues with one computer at a time to read its BITE memory and initiate tests"
+   },
+   {
+    "id": "C",
+    "text": "It erases the last leg report"
+   },
+   {
+    "id": "D",
+    "text": "It switches the CMS to flight mode"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.1",
+    "locator": "CFDS modes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In menu mode the CFDIU talks to one system computer at a time, reading BITE memory contents and initiating various tests.",
+   "whyOthersAreWrong": {
+    "A": "Printing belongs to the reports function on ground, not to the definition of menu mode.",
+    "C": "Menu mode reads memory; it does not erase reports.",
+    "D": "Flight/ground menu switching in the CMS is an automatic phase function, not CFDS menu mode."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cfds",
+   "menu-mode"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "CFDS Reports: Current Leg to Post Flight Report",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.2",
+    "title": "CFDS Reports: Current Leg to Post Flight Report"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Post Flight Report (PFR) in CFDS terms is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The Last Leg Report alone"
+   },
+   {
+    "id": "B",
+    "text": "The sum of the Last Leg Report and the Last Leg ECAM Report"
+   },
+   {
+    "id": "C",
+    "text": "A report written by the crew"
+   },
+   {
+    "id": "D",
+    "text": "The class 3 report"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.2",
+    "locator": "Reports - post flight report",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "PFR = Last Leg Report (failure messages) + Last Leg ECAM Report (warning messages). It can only be printed on ground.",
+   "whyOthersAreWrong": {
+    "A": "The ECAM report half is also part of the PFR.",
+    "C": "The PFR is generated by the CFDIU from memorized data, not hand-written.",
+    "D": "The class 3 report is a separate ground report."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cfds",
+   "pfr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "CFDS Reports: Current Leg to Post Flight Report",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.2",
+    "title": "CFDS Reports: Current Leg to Post Flight Report"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a Last Leg Report, 'IDENTIFIER' means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The system where the failure originated"
+   },
+   {
+    "id": "B",
+    "text": "A system affected by an external failure, correlated with the SOURCE failure"
+   },
+   {
+    "id": "C",
+    "text": "The mechanic who read the report"
+   },
+   {
+    "id": "D",
+    "text": "The flight number"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.2",
+    "locator": "Last/current leg report",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The report correlates messages: SOURCE is the system affected by the failure; IDENTIFIER is a system affected by an external failure correlated with that source failure.",
+   "whyOthersAreWrong": {
+    "A": "That is the definition of SOURCE, not IDENTIFIER.",
+    "C": "Identifiers are systems, not people.",
+    "D": "The flight number is report header data, not an identifier in this sense."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cfds",
+   "correlation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "CFDS Reports: Current Leg to Post Flight Report",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.2",
+    "title": "CFDS Reports: Current Leg to Post Flight Report"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The same ECAM warning occurs repeatedly and consecutively during a flight. How does the CFDIU memorize it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Every occurrence as a separate line, without limit"
+   },
+   {
+    "id": "B",
+    "text": "The first occurrence only, with an occurrence counter in brackets, counting to a maximum of 8"
+   },
+   {
+    "id": "C",
+    "text": "It is ignored after the first occurrence, with no record of repeats"
+   },
+   {
+    "id": "D",
+    "text": "It generates a new report for each occurrence"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.2",
+    "locator": "Last/current leg ECAM report",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For the ECAM report the CFDIU memorizes the first occurrence of identical consecutive warnings and counts repeats, showing the counter in brackets at the end of the message, up to a maximum of 8. Capacity is 40 lines.",
+   "whyOthersAreWrong": {
+    "A": "Separate lines for every repeat would exhaust the 40-line capacity — hence the counter.",
+    "C": "Repeats are recorded — by the counter — not ignored.",
+    "D": "One report per flight leg is built, not one per occurrence."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cfds",
+   "ecam-report"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "CFDS Reports: Current Leg to Post Flight Report",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.2",
+    "title": "CFDS Reports: Current Leg to Post Flight Report"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When does PFR recording begin, if the flight number was inserted before first engine start?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At pushback"
+   },
+   {
+    "id": "B",
+    "text": "At first engine start + 3 minutes"
+   },
+   {
+    "id": "C",
+    "text": "At 80 knots"
+   },
+   {
+    "id": "D",
+    "text": "At gear retraction"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.2",
+    "locator": "Reports - recording boundaries",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With the flight number inserted before first engine start, PFR recording begins at first engine start + 3 minutes. Without it, recording begins when aircraft speed exceeds 80 knots. It ends at speed below 80 knots + 30 seconds.",
+   "whyOthersAreWrong": {
+    "A": "Pushback is not the stated start trigger.",
+    "C": "80 knots is the fallback start when no flight number was inserted in time.",
+    "D": "Recording starts long before retraction."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cfds",
+   "pfr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "CFDS System Types and Failure Gravity",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.3",
+    "title": "CFDS System Types and Failure Gravity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An ADIRU is given in the CFDS text as an example of which type 1 configuration?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Single computer"
+   },
+   {
+    "id": "B",
+    "text": "Duplicated system — two different subsystems (ADR and IR) in the same unit"
+   },
+   {
+    "id": "C",
+    "text": "Type 3 system"
+   },
+   {
+    "id": "D",
+    "text": "A system with no BITE"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.3",
+    "locator": "CFDS aircraft system types",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The duplicated-system configuration of type 1 contains two subsystems in one computer/unit — the ADIRU, with ADR as subsystem 1 and IR as subsystem 2.",
+   "whyOthersAreWrong": {
+    "A": "The single-computer example given is a VHF transceiver.",
+    "C": "An ADIRU is a type 1 system with full BITE memory, not a type 3.",
+    "D": "The ADIRU has BITE — that is how it reports to the CFDIU."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cfds",
+   "system-types"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "CFDS System Types and Failure Gravity",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.3",
+    "title": "CFDS System Types and Failure Gravity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the CFDS text, the AEVC (avionics ventilation computer) is the example of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A type 1 single computer"
+   },
+   {
+    "id": "B",
+    "text": "A type 2 system — last-leg memory, test initiated by a discrete signal"
+   },
+   {
+    "id": "C",
+    "text": "A type 3 system"
+   },
+   {
+    "id": "D",
+    "text": "An unmonitored system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.3",
+    "locator": "CFDS aircraft system types",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Type 2 systems memorize only the last flight leg and receive their test initiation as a discrete signal; the text's example is the AEVC — the controller of Module 4's ventilation system.",
+   "whyOthersAreWrong": {
+    "A": "Type 1 examples are the VHF transceiver, the FMGC/FAC group and the ADIRU.",
+    "C": "Type 3's example is a transformer rectifier unit, linked by two discretes.",
+    "D": "The AEVC is monitored — as a type 2 system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cfds",
+   "system-types",
+   "aevc"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "CFDS System Types and Failure Gravity",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.3",
+    "title": "CFDS System Types and Failure Gravity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "According to the CFDS document's failure gravity, a class 2 failure:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Requires immediate action under the MEL"
+   },
+   {
+    "id": "B",
+    "text": "May have consequences if a second failure occurs and must be repaired within 10 days"
+   },
+   {
+    "id": "C",
+    "text": "Can wait until the next scheduled check"
+   },
+   {
+    "id": "D",
+    "text": "Is never recorded"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.3",
+    "locator": "Failure classification / gravity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "CFDS gravity: class 1 is most serious (immediate action, MEL); class 2 may have consequences if a second failure occurs and must be repaired within 10 days; class 3 can be left until the next scheduled maintenance check.",
+   "whyOthersAreWrong": {
+    "A": "Immediate MEL action is the class 1 definition.",
+    "C": "Waiting for the next scheduled check is the class 3 definition.",
+    "D": "Class 2 failures are recorded and time-limited to 10 days."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cfds",
+   "failure-gravity"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "CFDS System Types and Failure Gravity",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.3",
+    "title": "CFDS System Types and Failure Gravity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An angle-of-attack sensor fails. In CFDS internal/external terms:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Every system reports an internal failure"
+   },
+   {
+    "id": "B",
+    "text": "The air data system transmits an internal failure; the systems affected by the bad data transmit external failures"
+   },
+   {
+    "id": "C",
+    "text": "No system reports anything"
+   },
+   {
+    "id": "D",
+    "text": "Only the CFDIU reports a failure"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.3",
+    "locator": "Internal/external failures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The system where the failure truly is reports internal; systems affected through their interface with it report external. The text's example is exactly this AOA case: internal to the air data system, external for the users of its data.",
+   "whyOthersAreWrong": {
+    "A": "Only the originating system reports internal; the rest report external.",
+    "C": "The failure is reported — internally by one system, externally by its users.",
+    "D": "Reports come from the BITEs to the CFDIU, not from the CFDIU itself."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cfds",
+   "internal-external"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "BITE and System Tests: The Exercise Set",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.4",
+    "title": "BITE and System Tests: The Exercise Set"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The exercise set's AMM test tasks (ADR, IR, ECB, BCL, EVMU…) share which common pattern?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Remove the unit, then test it on a bench"
+   },
+   {
+    "id": "B",
+    "text": "Access the SYSTEM REPORT/TEST menu, select the system, run the named test and read the BITE result"
+   },
+   {
+    "id": "C",
+    "text": "Run the engines at takeoff power for every test"
+   },
+   {
+    "id": "D",
+    "text": "Replace the unit if the menu cannot be opened"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS Exercises folder - AMM BITE/test task PDFs",
+    "area": "ATA 31/34 - System report/test",
+    "topic": "3.4",
+    "locator": "Exercise tasks, general pattern",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The tasks work through the maintenance menu: access SYSTEM REPORT/TEST, select the system, run the specified system/interface/operational test, and use the BITE result as the recorded evidence.",
+   "whyOthersAreWrong": {
+    "A": "The point of BITE testing is to confirm before any removal.",
+    "C": "Engine power is not part of these BITE task patterns; several are done with the aircraft electrically energized on ground.",
+    "D": "A menu access problem is itself a finding to troubleshoot, not a reason to replace the target unit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "bite",
+   "tests"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "BITE and System Tests: The Exercise Set",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.4",
+    "title": "BITE and System Tests: The Exercise Set"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the Status Report (BITE) exercise task, what comes before any test is run?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The test result is written from memory"
+   },
+   {
+    "id": "B",
+    "text": "Job set-up per the AMM task: safety barriers/warnings in position, ground safety locks on the landing gear, and the aircraft energized by the referenced procedure"
+   },
+   {
+    "id": "C",
+    "text": "The fuel tanks are drained"
+   },
+   {
+    "id": "D",
+    "text": "The unit under test is removed"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "EX_Status_Report_BITE.pdf - AMM task 28-42-00-740-001-A",
+    "area": "ATA 28 - Status report (BITE)",
+    "topic": "3.4",
+    "locator": "Job set-up information",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The AMM task's job set-up shows the standard discipline: safety devices and warning notices in position, ground safety locks installed, and electrical energizing by the referenced procedure (external power, APU or engine) before the procedure starts.",
+   "whyOthersAreWrong": {
+    "A": "Results are read from the BITE during the task, never written from memory.",
+    "C": "Draining tanks is not part of this task's set-up.",
+    "D": "The unit stays installed — the BITE reports its status in place."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "bite",
+   "safety",
+   "amm"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "BITE and System Tests: The Exercise Set",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.4",
+    "title": "BITE and System Tests: The Exercise Set"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An operational test of the battery charge limiter is run through CFDS. This is an example of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A type 3 system being given a memory"
+   },
+   {
+    "id": "B",
+    "text": "Using the central maintenance system to initiate a system test and read its result, instead of removing the unit on suspicion"
+   },
+   {
+    "id": "C",
+    "text": "A flight-crew-only function"
+   },
+   {
+    "id": "D",
+    "text": "A test that can be run in flight in menu mode"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "EX_OpTest_Battery_Charge_Limiter.pdf - CFDS operational test task",
+    "area": "ATA 24 - Battery charge limiter",
+    "topic": "3.4",
+    "locator": "Operational test with CFDS",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "CFDS/CMS operational tests — BCL, emergency generator GCU, fire detection, BMC, EVMU and others in the exercise set — exist so a system's health is proven by test evidence before any removal decision.",
+   "whyOthersAreWrong": {
+    "A": "Running a test does not change a system's type or give it memory.",
+    "C": "These are maintenance functions performed on the ground by maintenance.",
+    "D": "Menu/interactive testing is ground only; in flight the system records in normal mode."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "bite",
+   "tests",
+   "cfds"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "CFDS Architecture and Modes",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.1",
+    "title": "CFDS Architecture and Modes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground, how is failure memorization different from in flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing is memorized on the ground"
+   },
+   {
+    "id": "B",
+    "text": "On ground, memorization is done only in the BITEs; in flight the full BITE functions and memorization operate"
+   },
+   {
+    "id": "C",
+    "text": "The CFDIU memorizes everything and the BITEs nothing"
+   },
+   {
+    "id": "D",
+    "text": "Ground memorization is done by the printer"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.1",
+    "locator": "CFDS fault processing - memorization",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CFDS text states: in flight the full BITE functions and memorization operate; on ground, memorization is done only in the BITEs.",
+   "whyOthersAreWrong": {
+    "A": "Ground faults are memorized — in the BITEs.",
+    "C": "The BITEs always hold their own memorization; the difference is the CFDIU's role by phase.",
+    "D": "The printer outputs reports; it memorizes nothing."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cfds",
+   "memorization"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M03-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A330 Familiarization - CFDS, BITE and System Tests",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "CFDS Reports: Current Leg to Post Flight Report",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A330 Familiarization - CFDS, BITE and System Tests"
+   },
+   {
+    "code": "3.2",
+    "title": "CFDS Reports: Current Leg to Post Flight Report"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the CFDIU's memorization capacity for failure messages in the leg report?",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 lines"
+   },
+   {
+    "id": "B",
+    "text": "40 lines"
+   },
+   {
+    "id": "C",
+    "text": "64 lines"
+   },
+   {
+    "id": "D",
+    "text": "Unlimited"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf - A320-family TTM, ATA 31 (CFDS)",
+    "area": "ATA 31 - CFDS",
+    "topic": "3.2",
+    "locator": "Last/current leg report",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CFDIU capacity for failure messages is up to 40 lines — the same 40-line capacity applies to the ECAM report's warning messages.",
+   "whyOthersAreWrong": {
+    "A": "8 is the maximum of the ECAM occurrence counter, not a line capacity.",
+    "C": "64 is the number of previous legs most BITEs memorize.",
+    "D": "Both reports are capacity-limited to 40 lines."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cfds",
+   "reports"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

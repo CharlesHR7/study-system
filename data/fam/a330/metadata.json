@@ -1,0 +1,171 @@
+{
+ "product": "fam-a330",
+ "line": "FAM One",
+ "aircraft": "Airbus A330",
+ "title": "A330 Familiarization",
+ "subtitle": "Refreshment familiarization — electrical power, onboard maintenance, avionics ventilation, EIS/ECAM, fuel tank inerting and NFF discipline — for licensed AMEs and students on the way to their licence. Not certification or type training.",
+ "price": "C$39",
+ "foundingPrice": "C$29",
+ "moduleCount": 8,
+ "lessonCount": 33,
+ "questionCount": 122,
+ "freeModules": [
+  0,
+  1
+ ],
+ "modules": [
+  {
+   "num": 0,
+   "id": "00",
+   "slug": "module-00",
+   "title": "Welcome Aboard: Scope, Sources and How to Work a Fault",
+   "lessons": [
+    "Lesson 0.1 — What This Refreshment Is (and Is Not)",
+    "Lesson 0.2 — The Sources Behind This Course",
+    "Lesson 0.3 — How to Work a Fault: The Method of This Course",
+    "Licence bridge",
+    "Module 0 Glossary (entry layer)"
+   ],
+   "lessonCount": 3,
+   "questionCount": 10,
+   "questionsFile": "module-00/questions.json",
+   "lessonsFile": "module-00/lessons.md",
+   "free": true
+  },
+  {
+   "num": 1,
+   "id": "01",
+   "slug": "module-01",
+   "title": "Electrical Power (ATA 24)",
+   "lessons": [
+    "Lesson 1.1 — The Normal Picture: A Split Bus System",
+    "Lesson 1.2 — Emergency Configuration: Losing Both Main AC Buses",
+    "Lesson 1.3 — Batteries Only: The Last Reserve",
+    "Lesson 1.4 — IDG Oil Level: Reading the Sight Glass Correctly",
+    "Lesson 1.5 — IDG Servicing and the DPI: Filling Without Damaging Anything",
+    "Licence bridge",
+    "Module 1 Glossary (entry layer)"
+   ],
+   "lessonCount": 5,
+   "questionCount": 19,
+   "questionsFile": "module-01/questions.json",
+   "lessonsFile": "module-01/lessons.md",
+   "free": true
+  },
+  {
+   "num": 2,
+   "id": "02",
+   "slug": "module-02",
+   "title": "Onboard Maintenance System — CMS (ATA 45)",
+   "lessons": [
+    "Lesson 2.1 — Cockpit Effect and the Post Flight Report",
+    "Lesson 2.2 — Two Modes, Two Menus",
+    "Lesson 2.3 — System Types 1, 2 and 3: How Much a System Remembers",
+    "Lesson 2.4 — Failure Classes and Internal vs External Failures",
+    "Lesson 2.5 — How a Failure Message Is Built",
+    "Licence bridge",
+    "Module 2 Glossary (entry layer)"
+   ],
+   "lessonCount": 5,
+   "questionCount": 19,
+   "questionsFile": "module-02/questions.json",
+   "lessonsFile": "module-02/lessons.md",
+   "free": false
+  },
+  {
+   "num": 3,
+   "id": "03",
+   "slug": "module-03",
+   "title": "CFDS, BITE and System Tests",
+   "lessons": [
+    "Lesson 3.1 — CFDS Architecture and Modes",
+    "Lesson 3.2 — CFDS Reports: From Current Leg to Post Flight Report",
+    "Lesson 3.3 — CFDS System Types and Failure Gravity",
+    "Lesson 3.4 — BITE and System Tests: The Exercise Set",
+    "Licence bridge",
+    "Module 3 Glossary (entry layer)"
+   ],
+   "lessonCount": 4,
+   "questionCount": 16,
+   "questionsFile": "module-03/questions.json",
+   "lessonsFile": "module-03/lessons.md",
+   "free": false
+  },
+  {
+   "num": 4,
+   "id": "04",
+   "slug": "module-04",
+   "title": "Avionics Equipment Ventilation",
+   "lessons": [
+    "Lesson 4.1 — Three Subsystems, One Job",
+    "Lesson 4.2 — The Extraction System and Its Components",
+    "Lesson 4.3 — Normal Operation: Ground vs Flight",
+    "Lesson 4.4 — Abnormal Operation: Four Failures, Four Signatures",
+    "Licence bridge",
+    "Module 4 Glossary (entry layer)"
+   ],
+   "lessonCount": 4,
+   "questionCount": 16,
+   "questionsFile": "module-04/questions.json",
+   "lessonsFile": "module-04/lessons.md",
+   "free": false
+  },
+  {
+   "num": 5,
+   "id": "05",
+   "slug": "module-05",
+   "title": "Electronic Instrument System & ECAM (ATA 31)",
+   "lessons": [
+    "Lesson 5.1 — EIS Architecture: SDAC, FWC, DMC",
+    "Lesson 5.2 — Alert Levels 1, 2 and 3",
+    "Lesson 5.3 — The STATUS Page and Maintenance Messages",
+    "Lesson 5.4 — Three Kinds of Failure: Independent, Primary, Secondary",
+    "Lesson 5.5 — When the Displays Themselves Fail: Reconfiguration",
+    "Licence bridge",
+    "Module 5 Glossary (entry layer)"
+   ],
+   "lessonCount": 5,
+   "questionCount": 18,
+   "questionsFile": "module-05/questions.json",
+   "lessonsFile": "module-05/lessons.md",
+   "free": false
+  },
+  {
+   "num": 6,
+   "id": "06",
+   "slug": "module-06",
+   "title": "Fuel Tank Inerting — FTIS / Flammability Reduction (ATA 47)",
+   "lessons": [
+    "Lesson 6.1 — Why Inerting Exists: The Risk and the Rules",
+    "Lesson 6.2 — The Concept: Air Separation and the 12% Line",
+    "Lesson 6.3 — The Two Halves: CSAS and IGGS",
+    "Lesson 6.4 — The A330/A340 Installation: What Is Different",
+    "Licence bridge",
+    "Module 6 Glossary (entry layer)"
+   ],
+   "lessonCount": 4,
+   "questionCount": 12,
+   "questionsFile": "module-06/questions.json",
+   "lessonsFile": "module-06/lessons.md",
+   "free": false
+  },
+  {
+   "num": 7,
+   "id": "07",
+   "slug": "module-07",
+   "title": "No Fault Found & Troubleshooting Discipline",
+   "lessons": [
+    "Lesson 7.1 — What NFF Is, and Why Airbus Has a Policy About It",
+    "Lesson 7.2 — Justified, Unjustified, Confirmed, Unconfirmed: Reading a Removal",
+    "Lesson 7.3 — The Data Package and the Three-NFF Rule",
+    "Licence bridge",
+    "Module 7 Glossary (entry layer)"
+   ],
+   "lessonCount": 3,
+   "questionCount": 12,
+   "questionsFile": "module-07/questions.json",
+   "lessonsFile": "module-07/lessons.md",
+   "free": false
+  }
+ ]
+}

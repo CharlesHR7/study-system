@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "FAM-B767-M04-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Tank Layout and Quantity",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.1",
+    "title": "Tank Layout and Quantity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The 767 fuel system stores fuel in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two wing tanks only"
+   },
+   {
+    "id": "B",
+    "text": "A centre tank and left and right main tanks, plus a surge tank in each wingtip"
+   },
+   {
+    "id": "C",
+    "text": "Five tanks including a tail tank"
+   },
+   {
+    "id": "D",
+    "text": "One centre tank only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.1",
+    "locator": "'fuel is contained in a centre tank, and left and right main tanks. Surge tanks are provided in each wingtip'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fuel is contained in a centre tank and left and right main tanks. Surge tanks in each wingtip collect vented fuel and drain it to the centre tank.",
+   "whyOthersAreWrong": {
+    "A": "There is also a centre tank — the largest part of the feed logic.",
+    "C": "No tail tank is part of this system.",
+    "D": "The main wing tanks are separate from the centre tank."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fuel",
+   "tanks"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Tank Layout and Quantity",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.1",
+    "title": "Tank Layout and Quantity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuel that collects in a surge tank is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Jettisoned automatically"
+   },
+   {
+    "id": "B",
+    "text": "Drained to the centre tank"
+   },
+   {
+    "id": "C",
+    "text": "Pumped to the APU only"
+   },
+   {
+    "id": "D",
+    "text": "Stored until base maintenance"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.1",
+    "locator": "'Fuel from the surge tanks is drained to the centre tank'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Surge tank fuel drains to the centre tank — the surge tanks are part of the vent system, not long-term storage.",
+   "whyOthersAreWrong": {
+    "A": "Surge fuel is recovered, not dumped.",
+    "C": "The APU feeds from the normal fuel system, not from surge storage.",
+    "D": "Drainage is automatic in normal operation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fuel",
+   "tanks"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Tank Layout and Quantity",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.1",
+    "title": "Tank Layout and Quantity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuel quantity indication is corrected for:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Temperature only"
+   },
+   {
+    "id": "B",
+    "text": "Density, by the fuel quantity processor"
+   },
+   {
+    "id": "C",
+    "text": "Altitude"
+   },
+   {
+    "id": "D",
+    "text": "Passenger load"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.1",
+    "locator": "'corrected for density then displayed on a Fuel Quantity Indicator for each tank'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Probes in each tank feed the fuel quantity processor, which corrects the measurement for fuel density before it is displayed per tank.",
+   "whyOthersAreWrong": {
+    "A": "The stated correction is for density.",
+    "C": "Altitude does not correct quantity measurement.",
+    "D": "Passenger load is a weight-and-balance item, not a quantity correction."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fuel",
+   "quantity"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Tank Layout and Quantity",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.1",
+    "title": "Tank Layout and Quantity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Total fuel quantity is displayed on its own indicator and is also provided to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The cargo system"
+   },
+   {
+    "id": "B",
+    "text": "The FMC"
+   },
+   {
+    "id": "C",
+    "text": "The ramp agent"
+   },
+   {
+    "id": "D",
+    "text": "The oxygen system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.1",
+    "locator": "'Total fuel quantity … is also provided to the FMC'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The separately calculated total fuel quantity is shown on the Total Fuel Quantity Indicator and provided to the flight management computer.",
+   "whyOthersAreWrong": {
+    "A": "Cargo systems do not consume fuel quantity data.",
+    "C": "Ramp staff read indicators; the data feed goes to the FMC.",
+    "D": "Oxygen is an unrelated system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fuel",
+   "quantity"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Tank Layout and Quantity",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.1",
+    "title": "Tank Layout and Quantity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When total usable fuel in either main tank drops below approximately 1,000 kg, the result is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — that is a normal cruise state"
+   },
+   {
+    "id": "B",
+    "text": "The FUEL CONFIG light illuminates and the LOW FUEL caution message is displayed"
+   },
+   {
+    "id": "C",
+    "text": "The centre pumps start automatically"
+   },
+   {
+    "id": "D",
+    "text": "Fuel is jettisoned"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.1",
+    "locator": "'below approximately 1000 kg, the FUEL CONFIG light illuminates and the LOW FUEL caution message is displayed'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The low-fuel threshold in the source is explicit: below about 1,000 kg usable in a main tank, FUEL CONFIG lights and the LOW FUEL caution appears.",
+   "whyOthersAreWrong": {
+    "A": "This state is annunciated as a caution-level problem.",
+    "C": "Pump behaviour does not define this annunciation.",
+    "D": "Jettison is a separate, deliberate in-flight function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fuel",
+   "warnings"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Tank Layout and Quantity",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.1",
+    "title": "Tank Layout and Quantity"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuel temperature is measured and displayed from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The centre tank"
+   },
+   {
+    "id": "B",
+    "text": "The left main tank"
+   },
+   {
+    "id": "C",
+    "text": "The right main tank"
+   },
+   {
+    "id": "D",
+    "text": "The surge tanks"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.1",
+    "locator": "'Temperature of the fuel in the left main tank is displayed on the Fuel Temperature Indicator'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The fuel temperature indicator shows the temperature of fuel in the left main tank.",
+   "whyOthersAreWrong": {
+    "A": "Temperature sensing is in the left main tank.",
+    "C": "The right tank is not the temperature source.",
+    "D": "Surge tanks are vent tanks, not temperature references."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fuel",
+   "temperature"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Pumps and Feed Logic",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.2",
+    "title": "Pumps and Feed Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Each fuel tank contains how many AC-powered pumps, and what can one pump do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One pump; it feeds only its own engine at low power"
+   },
+   {
+    "id": "B",
+    "text": "Two pumps; a single pump can supply sufficient fuel to operate one engine under all conditions"
+   },
+   {
+    "id": "C",
+    "text": "Three pumps; all three are needed per engine"
+   },
+   {
+    "id": "D",
+    "text": "Two pumps; both must run for any engine feed"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.2",
+    "locator": "'Each fuel tank contains two AC-powered fuel pumps. A single pump can supply sufficient fuel to operate one engine under all conditions'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Every tank has two AC-powered pumps for redundancy, and one pump alone can supply one engine under all conditions.",
+   "whyOthersAreWrong": {
+    "A": "There are two pumps per tank, and one suffices for an engine.",
+    "C": "Three pumps per tank is not the fit.",
+    "D": "Both pumps are not required — that is the point of the redundancy."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fuel",
+   "pumps"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Pumps and Feed Logic",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.2",
+    "title": "Pumps and Feed Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is centre tank fuel used before main tank fuel when all pumps are running?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The centre tank is smaller"
+   },
+   {
+    "id": "B",
+    "text": "The centre override pumps produce about twice the output pressure of the main tank pumps"
+   },
+   {
+    "id": "C",
+    "text": "The main pumps are switched off in flight"
+   },
+   {
+    "id": "D",
+    "text": "Fuel flows downhill from the centre tank"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.2",
+    "locator": "'centre tank fuel pumps have approximately twice the output pressure … centre tank fuel is used before left and right main tank fuel'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The two centre pumps are override pumps with roughly double the main pumps' output pressure, so they out-push the main pumps and the centre tank empties first.",
+   "whyOthersAreWrong": {
+    "A": "Tank size does not set the feed order; pump pressure does.",
+    "C": "Main pumps remain available; they are simply overridden.",
+    "D": "Feed order is a pressure effect, not gravity."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fuel",
+   "pumps"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Pumps and Feed Logic",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.2",
+    "title": "Pumps and Feed Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The centre tank pumps are inhibited on the ground because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are unserviceable on the ground"
+   },
+   {
+    "id": "B",
+    "text": "Their inhibit is active while the associated engine N2 is below 50%, which includes engines shut down"
+   },
+   {
+    "id": "C",
+    "text": "The fuelling panel is closed"
+   },
+   {
+    "id": "D",
+    "text": "The APU is running"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.2",
+    "locator": "'centre tank pumps are inhibited … when the associated N2 is Less than 50% RPM'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Centre pumps are inhibited when the associated N2 is less than 50% to reduce electrical load — with engines shut down both are inhibited, and each inhibit releases as its engine starts.",
+   "whyOthersAreWrong": {
+    "A": "The inhibit is a designed load-saving function, not a defect.",
+    "C": "Panel position does not inhibit the centre pumps.",
+    "D": "APU operation is not the inhibit condition; N2 is."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fuel",
+   "pumps"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Pumps and Feed Logic",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.2",
+    "title": "Pumps and Feed Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The automatic centre-pump shutoff modification protects against dry running by stopping a pump when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its PRESS light flickers once"
+   },
+   {
+    "id": "B",
+    "text": "Low output pressure is sensed for 14 seconds"
+   },
+   {
+    "id": "C",
+    "text": "The tank reaches half full"
+   },
+   {
+    "id": "D",
+    "text": "The crew selects it off"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.2",
+    "locator": "'automatically shutoff a pump if … low output pressure for 14 seconds'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "If the pump's pressure transmitter detects low output pressure for 14 seconds, the pump is automatically shut off so it does not run dry and damage itself.",
+   "whyOthersAreWrong": {
+    "A": "The trigger is a timed 14-second low-pressure condition.",
+    "C": "Half-tank is a normal quantity, not a shutoff trigger.",
+    "D": "Crew selection is manual control, not the automatic protection."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fuel",
+   "pumps"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Pumps and Feed Logic",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.2",
+    "title": "Pumps and Feed Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Resetting a tripped fuel pump circuit breaker in flight is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Encouraged to restore the pump"
+   },
+   {
+    "id": "B",
+    "text": "Prohibited for the flight crew, per the QRH note in the material"
+   },
+   {
+    "id": "C",
+    "text": "Allowed once per flight"
+   },
+   {
+    "id": "D",
+    "text": "Done from the fuelling panel"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.2",
+    "locator": "QRH note: 'Flight crew reset of tripped fuel pump circuit breakers in flight is prohibited'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The material states the QRH rule directly: flight crew reset of tripped fuel pump circuit breakers in flight is prohibited.",
+   "whyOthersAreWrong": {
+    "A": "Restoring the pump does not override the prohibition.",
+    "C": "There is no once-per-flight allowance.",
+    "D": "Circuit breakers are a flight deck item, not a panel function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fuel",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "The Fuelling Panel: Refuel, Defuel and Ground Transfer",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.3",
+    "title": "The Fuelling Panel: Refuel, Defuel and Ground Transfer"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the ground transfer procedure, the first flight deck step is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Turn all pump switches off"
+   },
+   {
+    "id": "B",
+    "text": "Turn the supplying tank's pump switches ON and leave the remaining pump switches OFF"
+   },
+   {
+    "id": "C",
+    "text": "Start the APU"
+   },
+   {
+    "id": "D",
+    "text": "Open both defuel valves"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Ground Transfer of Fuel (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.3",
+    "locator": "'Supplying tank fuel pump switches ON … Remaining Fuel Pump Switches OFF'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground transfer starts by powering the source: supplying-tank pumps ON (PRESS lights out with power available), every other pump switch OFF, so fuel moves only from the intended tank.",
+   "whyOthersAreWrong": {
+    "A": "Pumps off would move no fuel at all.",
+    "C": "An APU start is not the first step of the transfer procedure.",
+    "D": "Defuel valves are a panel step that comes after the flight deck setup."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fuel",
+   "transfer"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "The Fuelling Panel: Refuel, Defuel and Ground Transfer",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.3",
+    "title": "The Fuelling Panel: Refuel, Defuel and Ground Transfer"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a ground transfer, correct progress is confirmed by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The sound of the pumps"
+   },
+   {
+    "id": "B",
+    "text": "Fuel quantity in the supplying tank decreasing and in the receiving tanks increasing, with valve OPEN lights behaving as selected"
+   },
+   {
+    "id": "C",
+    "text": "The elapsed time since the panel was opened"
+   },
+   {
+    "id": "D",
+    "text": "The load sheet total only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Ground Transfer of Fuel (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.3",
+    "locator": "'Observe fuel quantity in supplying tank decreasing and fuel quantity in receiving tank increasing'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The procedure is monitored on the quantity indicators — source falling, receivers rising — and the fuelling valve OPEN lights extinguish as each receiving tank reaches its selected load or full.",
+   "whyOthersAreWrong": {
+    "A": "Sound is not a measured confirmation.",
+    "C": "Time does not prove fuel moved correctly.",
+    "D": "The load sheet is paperwork; the indicators are the live check."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fuel",
+   "transfer"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "The Fuelling Panel: Refuel, Defuel and Ground Transfer",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.3",
+    "title": "The Fuelling Panel: Refuel, Defuel and Ground Transfer"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At the end of a ground transfer, the defuel valve switches are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Left open for the next crew"
+   },
+   {
+    "id": "B",
+    "text": "Closed, with the guard closed and the OPEN light extinguished"
+   },
+   {
+    "id": "C",
+    "text": "Removed from the panel"
+   },
+   {
+    "id": "D",
+    "text": "Set to FUEL"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Ground Transfer of Fuel (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.3",
+    "locator": "'Defuel Valve Switches CLOSE (Close guard and observe OPEN light extinguished)'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Completion restores the panel: fuelling switches OFF, defuel valves CLOSE, guard closed with the OPEN light out, and the panel access door closed.",
+   "whyOthersAreWrong": {
+    "A": "Open defuel valves are never left for the next crew.",
+    "C": "Switches are aircraft equipment, not removable items.",
+    "D": "FUEL is the fuelling valve position used during the transfer, not the end state of the defuel valves."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fuel",
+   "transfer"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Inerting (ATA 47)",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.4",
+    "title": "Inerting (ATA 47)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The inerting system improves tank safety by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cooling the fuel below freezing"
+   },
+   {
+    "id": "B",
+    "text": "Reducing the oxygen content of the air space above the fuel so the mixture cannot readily ignite"
+   },
+   {
+    "id": "C",
+    "text": "Pressurizing the tanks with fuel vapour"
+   },
+   {
+    "id": "D",
+    "text": "Removing all fuel vapour from the tanks"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 Ramp and Transit Course ATA 47 (Students folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.4",
+    "locator": "ATA 47 - Ramp and Transit Course.pdf; Student Book ATA 47",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Inerting attacks the oxygen side of the fire triangle inside the tank ullage: with oxygen reduced, the vapour mixture cannot support ignition.",
+   "whyOthersAreWrong": {
+    "A": "Inerting is about oxygen, not temperature.",
+    "C": "Adding vapour pressure is the opposite of the goal.",
+    "D": "Vapour remains; it is the oxygen fraction that is reduced."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "inerting",
+   "fuel"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M04-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B767 Familiarization - Fuel & Inerting",
+  "tcTopicCode": "4.5",
+  "tcTopicTitle": "Fuel Servicing Safety on the Transit",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B767 Familiarization - Fuel & Inerting"
+   },
+   {
+    "code": "4.5",
+    "title": "Fuel Servicing Safety on the Transit"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fuel leak found during the walk-around is correctly handled by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Wiping it and departing if it looks small"
+   },
+   {
+    "id": "B",
+    "text": "Stopping, reporting and working it as a book task — leaks are found by people who look, and are never wiped away"
+   },
+   {
+    "id": "C",
+    "text": "Covering it with a cone only"
+   },
+   {
+    "id": "D",
+    "text": "Adding more fuel to dilute it"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Fuel Leak (fuel folder)",
+    "area": "B767 Familiarization - Fuel & Inerting",
+    "topic": "4.5",
+    "locator": "Fuel Leak page in CBT fuel section",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CBT carries a dedicated fuel leak page because leak response is procedural: stop, report, and resolve by the book. Concealing a leak creates an unrecorded defect.",
+   "whyOthersAreWrong": {
+    "A": "Wiping hides evidence and leaves the defect flying.",
+    "C": "A cone marks a hazard; it does not fix or report one.",
+    "D": "Adding fuel to a leak is dangerous nonsense."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fuel",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

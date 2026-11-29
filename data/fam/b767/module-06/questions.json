@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "FAM-B767-M06-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Flight Controls From Zero",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.1",
+    "title": "Flight Controls From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Roll control on the 767 is provided by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rudder and elevator only"
+   },
+   {
+    "id": "B",
+    "text": "Hydraulically powered ailerons and spoilers, commanded by rotating either control wheel"
+   },
+   {
+    "id": "C",
+    "text": "Wing warping"
+   },
+   {
+    "id": "D",
+    "text": "Differential engine thrust only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Flight Controls - Spoilers (flight_controls folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.1",
+    "locator": "'roll control surfaces consist of hydraulically powered ailerons and spoilers that are controlled by rotating either Control Wheel'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CBT states roll surfaces are hydraulically powered ailerons and spoilers controlled by rotating either control wheel — conventional controls, hydraulic muscle.",
+   "whyOthersAreWrong": {
+    "A": "Rudder and elevator control yaw and pitch, not roll.",
+    "C": "Wing warping belongs to the earliest aircraft, not the 767.",
+    "D": "Thrust is not a primary roll control on this aircraft."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "flight controls",
+   "roll"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Flight Controls From Zero",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.1",
+    "title": "Flight Controls From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When a roll input is made, the flight spoilers:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Extend symmetrically on both wings"
+   },
+   {
+    "id": "B",
+    "text": "Extend only on one side — the side assisting the roll"
+   },
+   {
+    "id": "C",
+    "text": "Never move in flight"
+   },
+   {
+    "id": "D",
+    "text": "Extend only after touchdown"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Flight Controls - Spoilers (flight_controls folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.1",
+    "locator": "'only the left flight spoilers extend (and vice-versa)'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In roll, spoiler assistance is asymmetric: only the spoilers on the side helping the turn extend. Symmetric extension is the speedbrake/ground-spoiler function.",
+   "whyOthersAreWrong": {
+    "A": "Symmetric extension is speedbrake behaviour, not roll assistance.",
+    "C": "Flight spoilers are active roll surfaces in flight.",
+    "D": "Ground spoilers are the after-touchdown function; flight spoilers work airborne."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "flight controls",
+   "spoilers"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Flight Controls From Zero",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.1",
+    "title": "Flight Controls From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The same spoiler panels serve three functions. They are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Roll assist, speedbrake and ground spoiler (lift dump after touchdown)"
+   },
+   {
+    "id": "B",
+    "text": "De-icing, braking and steering"
+   },
+   {
+    "id": "C",
+    "text": "Fuel venting, lighting and signalling"
+   },
+   {
+    "id": "D",
+    "text": "Cargo loading, towing and jacking"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "B767 CBT Flight Controls / Hydraulics demand notes (flight_controls, hydraulics folders)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.1",
+    "locator": "Spoiler pages; demand pump note lists 'ground spoilers' as a large-demand user",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Spoiler panels assist roll, act as speedbrakes in flight, and dump lift as ground spoilers after touchdown — three jobs, one set of panels.",
+   "whyOthersAreWrong": {
+    "B": "De-icing is anti-ice air/probe heat; braking and steering are gear systems.",
+    "C": "Venting and lighting belong to fuel and ATA 33 systems.",
+    "D": "Ground handling tasks are not spoiler functions."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "flight controls",
+   "spoilers"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Communications",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.3",
+    "title": "Communications"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which systems does the CBT communications section list?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the VHF radios"
+   },
+   {
+    "id": "B",
+    "text": "Radios, SELCAL, cockpit voice recorder, communication crew alerting, ELT, interphone and passenger address"
+   },
+   {
+    "id": "C",
+    "text": "Only the passenger address"
+   },
+   {
+    "id": "D",
+    "text": "The weather radar and transponder only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Communications contents (communications folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.3",
+    "locator": "CONTENTS: General / Radios / SELCAL / Cockpit Voice Recorder / Communication Crew Alerting System / Emergency Locator Transmitter / Interphone / Passenger Address",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The communications contents are explicit: General, Radios, SELCAL, Cockpit Voice Recorder, Communication Crew Alerting System, Emergency Locator Transmitter, Interphone, Passenger Address — plus EICAS messages.",
+   "whyOthersAreWrong": {
+    "A": "VHF radios are one item in a much longer list.",
+    "C": "Passenger address is the last item, not the only one.",
+    "D": "Radar/transponder belong to navigation/surveillance, not this section's list."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "communications"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Communications",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.3",
+    "title": "Communications"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "SELCAL's purpose is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Steer the aircraft automatically"
+   },
+   {
+    "id": "B",
+    "text": "Let a ground station alert one specific aircraft by code, so the crew need not continuously monitor a noisy frequency"
+   },
+   {
+    "id": "C",
+    "text": "Record cockpit audio"
+   },
+   {
+    "id": "D",
+    "text": "Locate a crashed aircraft"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Communications - SELCAL (communications folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.3",
+    "locator": "SELCAL page",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Selective calling rings the right aircraft: a coded call triggers the alert only in the addressed aircraft, freeing crews from constant frequency monitoring.",
+   "whyOthersAreWrong": {
+    "A": "Steering is the autoflight system's job.",
+    "C": "Recording audio is the CVR's job.",
+    "D": "Locating the aircraft after an accident is the ELT's job."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "communications",
+   "selcal"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Communications",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.3",
+    "title": "Communications"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The ground crew's pushback communication with the flight deck uses:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The passenger address system"
+   },
+   {
+    "id": "B",
+    "text": "The interphone system, via the ground headset connection"
+   },
+   {
+    "id": "C",
+    "text": "SELCAL codes"
+   },
+   {
+    "id": "D",
+    "text": "Hand signals only, by regulation in all cases"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Communications - Interphone (communications folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.3",
+    "locator": "Interphone page",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Interphone is the internal communication system connecting flight deck and ground crew headset point — the pushback lifeline, proven before the aircraft moves.",
+   "whyOthersAreWrong": {
+    "A": "Passenger address speaks to the cabin, not the pushback crew.",
+    "C": "SELCAL alerts aircraft from ground stations by radio code.",
+    "D": "Hand signals are the backup, not the primary system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "communications",
+   "interphone"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "Automatic Flight: AFDS and the MCP",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.4",
+    "title": "Automatic Flight: AFDS and the MCP"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "AFDS stands for:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Automatic fuel delivery system"
+   },
+   {
+    "id": "B",
+    "text": "Autopilot flight director system"
+   },
+   {
+    "id": "C",
+    "text": "Aircraft fire detection system"
+   },
+   {
+    "id": "D",
+    "text": "Auxiliary flight data store"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Automatic Flight - AFDS (automatic_flight/afds.htm)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.4",
+    "locator": "AFDS page",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AFDS is the autopilot flight director system — the automatic flight core covered by the CBT's automatic_flight section together with the autothrottle and mode annunciation.",
+   "whyOthersAreWrong": {
+    "A": "Fuel delivery is ATA 28, not AFDS.",
+    "C": "Fire detection is ATA 26.",
+    "D": "Data storage is a recording function, not the AFDS."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "autoflight",
+   "afds"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "Automatic Flight: AFDS and the MCP",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.4",
+    "title": "Automatic Flight: AFDS and the MCP"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Autoflight modes are selected by the crew at the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuelling panel"
+   },
+   {
+    "id": "B",
+    "text": "Mode control panel (MCP)"
+   },
+   {
+    "id": "C",
+    "text": "Cargo control panel"
+   },
+   {
+    "id": "D",
+    "text": "Hydraulic service panel"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Automatic Flight - MCP pop-up (automatic_flight folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.4",
+    "locator": "_popup_mcp.htm",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The mode control panel is where AFDS and autothrottle modes are selected and annunciated — the CBT carries a dedicated MCP pop-up in the automatic flight material.",
+   "whyOthersAreWrong": {
+    "A": "The fuelling panel controls fuel valves and load selection.",
+    "C": "Cargo panels control loading systems, not flight modes.",
+    "D": "Hydraulic panels are for servicing, not mode selection."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "autoflight",
+   "mcp"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.5",
+  "tcTopicTitle": "Flight Management and Navigation at Fam Level",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.5",
+    "title": "Flight Management and Navigation at Fam Level"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The FMC receives which quantity directly from the fuel system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Oil quantity"
+   },
+   {
+    "id": "B",
+    "text": "Total fuel quantity"
+   },
+   {
+    "id": "C",
+    "text": "Hydraulic quantity"
+   },
+   {
+    "id": "D",
+    "text": "Oxygen quantity"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.5",
+    "locator": "'Total fuel quantity … is also provided to the FMC'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Total fuel quantity — calculated separately by the fuel quantity system — is provided to the FMC for its performance and progress computations.",
+   "whyOthersAreWrong": {
+    "A": "Oil quantity is an engine indication, not an FMC fuel feed.",
+    "C": "Hydraulic quantity is a status-display item.",
+    "D": "Oxygen quantity is a servicing indication, not an FMC input in this material."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fmc",
+   "fuel"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.5",
+  "tcTopicTitle": "Flight Management and Navigation at Fam Level",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.5",
+    "title": "Flight Management and Navigation at Fam Level"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The CBT's flight management pages (the 'Pegasus' FMC material) walk the crew through:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cooking and catering flows"
+   },
+   {
+    "id": "B",
+    "text": "Preflight and position initialization, route, progress, reference nav data and reports"
+   },
+   {
+    "id": "C",
+    "text": "Hydraulic servicing steps"
+   },
+   {
+    "id": "D",
+    "text": "Cargo loading sequences"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Flight Management Navigation pages (flight_management_navigation folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.5",
+    "locator": "pegasus_preflight_intro / position_init / route / progress / reference_nav_data / report pages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FMC pages are a crew preflight-to-progress flow: preflight intro, position init/update, route pages, progress pages, reference navigation data and reports.",
+   "whyOthersAreWrong": {
+    "A": "Catering is a cabin service, not FMC content.",
+    "C": "Hydraulic servicing is an AMM task story, not the FMC flow.",
+    "D": "Cargo sequences belong to loading documentation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fmc",
+   "navigation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Indicating and Recording",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.2",
+    "title": "Indicating and Recording"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A display 'flag' on a 767 instrument presentation means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft is on the ground"
+   },
+   {
+    "id": "B",
+    "text": "The displayed data is invalid and is being marked as such"
+   },
+   {
+    "id": "C",
+    "text": "The system is in test mode permanently"
+   },
+   {
+    "id": "D",
+    "text": "A message has been acknowledged"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 Student Book ATA 31 (Student_Book folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.2",
+    "locator": "B767_ATA_31_Student_Book.pdf — indicating systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Flags mark invalid data: the presentation tells the crew not to trust that parameter — a defect to record exactly as seen on a transit.",
+   "whyOthersAreWrong": {
+    "A": "Ground/air state is sensed by other logic (e.g. truck tilt), not display flags.",
+    "C": "A flag is a data-validity state, not a test mode.",
+    "D": "Acknowledgement does not flag data; invalidity does."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "instruments",
+   "indicating"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.6",
+  "tcTopicTitle": "Warning Systems: The Thread Through Everything",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.6",
+    "title": "Warning Systems: The Thread Through Everything"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The design philosophy visible across the 767's warning systems is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hide faults until base maintenance"
+   },
+   {
+    "id": "B",
+    "text": "The most important message is the most visible, and faults fail toward annunciation rather than silence"
+   },
+   {
+    "id": "C",
+    "text": "All messages have equal priority"
+   },
+   {
+    "id": "D",
+    "text": "Warnings are for the operator's office only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Warning Systems section (warning_systems folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.6",
+    "locator": "Warning systems pages; APU fire-loop fail-toward-warning example",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "From EICAS ranking to the fire loops failing toward warning, the architecture prioritizes by importance and annunciates faults instead of hiding them.",
+   "whyOthersAreWrong": {
+    "A": "Faults are annunciated in service — that is the system's purpose.",
+    "C": "Messages are ranked in four levels precisely because they are not equal.",
+    "D": "Warnings are presented to the crew on EICAS first of all."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "warning",
+   "philosophy"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Flight Controls From Zero",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.1",
+    "title": "Flight Controls From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Flaps and slats are powered normally by the centre hydraulic system. Their backup path is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fuel pumps"
+   },
+   {
+    "id": "B",
+    "text": "The alternate flap selector / alternate flap operation"
+   },
+   {
+    "id": "C",
+    "text": "The APU generator directly"
+   },
+   {
+    "id": "D",
+    "text": "Passenger muscle via cables"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics schematics - inoperative items (hydraulics folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.1",
+    "locator": "'Flaps and Slats hydraulic operation INOP - Use Alternate Flap Selector'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The degraded-mode material names it directly: with centre hydraulics lost, flaps and slats use alternate flap operation via the alternate flap selector.",
+   "whyOthersAreWrong": {
+    "A": "Fuel pumps move fuel, not high-lift surfaces.",
+    "C": "A generator supplies electricity, not the alternate flap drive path described.",
+    "D": "High-lift surfaces are powered devices, not hand-cranked by occupants."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "flight controls",
+   "high lift"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Communications",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.3",
+    "title": "Communications"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The ELT's role is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Entertain passengers"
+   },
+   {
+    "id": "B",
+    "text": "Transmit a locator signal so a downed aircraft can be found"
+   },
+   {
+    "id": "C",
+    "text": "Alert a specific aircraft by code"
+   },
+   {
+    "id": "D",
+    "text": "Record flight deck audio"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Communications - Emergency Locator Transmitter (communications folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.3",
+    "locator": "Emergency Locator Transmitter page",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The emergency locator transmitter is the aircraft's post-accident voice: it transmits the signal rescuers home on. SELCAL alerts by code; the CVR records audio.",
+   "whyOthersAreWrong": {
+    "A": "Entertainment is a cabin system, not the ELT.",
+    "C": "Coded alerting is SELCAL's function.",
+    "D": "Audio recording is the CVR's function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "communications",
+   "elt"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "Automatic Flight: AFDS and the MCP",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.4",
+    "title": "Automatic Flight: AFDS and the MCP"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The automatic flight section of the CBT includes, besides AFDS and autothrottle:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A catering manual"
+   },
+   {
+    "id": "B",
+    "text": "Operations, limit modes, ASA annunciation material and comments"
+   },
+   {
+    "id": "C",
+    "text": "A tyre servicing guide"
+   },
+   {
+    "id": "D",
+    "text": "A paint scheme guide"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Automatic Flight contents (automatic_flight folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.4",
+    "locator": "CONTENTS: AFDS / ASA / Autothrottle / Operations / Limit Modes / Comments / EICAS Messages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The section's contents run: AFDS, ASA, Autothrottle, Operations, Limit Modes, Comments and EICAS Messages — how the system is flown and where its protective limits sit.",
+   "whyOthersAreWrong": {
+    "A": "Catering is not an autoflight topic.",
+    "C": "Tyre servicing belongs to ATA 32 material.",
+    "D": "Paint is not part of automatic flight."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "autoflight"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Indicating and Recording",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.2",
+    "title": "Indicating and Recording"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ATA 31, the subject of one Student Book in the package, covers:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Doors"
+   },
+   {
+    "id": "B",
+    "text": "Indicating and recording systems"
+   },
+   {
+    "id": "C",
+    "text": "Water and waste"
+   },
+   {
+    "id": "D",
+    "text": "Wheels and brakes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 Student Book ATA 31 (Student_Book folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.2",
+    "locator": "B767_ATA_31_Student_Book.pdf",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ATA 31 is the indicating/recording chapter — displays, alerting presentation and recorders — matched by the B767_ATA_31_Student_Book in the source set.",
+   "whyOthersAreWrong": {
+    "A": "Doors are ATA 52.",
+    "C": "Water/waste is ATA 38.",
+    "D": "Wheels and brakes live in ATA 32."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ata",
+   "instruments"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.6",
+  "tcTopicTitle": "Warning Systems: The Thread Through Everything",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.6",
+    "title": "Warning Systems: The Thread Through Everything"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On finding an autoflight or warning-system message during a transit, the mechanic's correct action is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Experiment with the MCP until it clears"
+   },
+   {
+    "id": "B",
+    "text": "Quote the message exactly in the report and work by the book"
+   },
+   {
+    "id": "C",
+    "text": "Ignore it — autoflight is the crew's problem only"
+   },
+   {
+    "id": "D",
+    "text": "Disconnect the battery to reset everything"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Warning Systems / EICAS pages (warning_systems folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.6",
+    "locator": "Per-system EICAS Messages pages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Exact quotation plus book procedure is the universal rule of this course. Experimentation on a live aircraft and undocumented resets destroy diagnostic information.",
+   "whyOthersAreWrong": {
+    "A": "Live experimentation is never a diagnostic method.",
+    "C": "Every displayed message is a maintenance input, whoever 'owns' the system.",
+    "D": "Power resets without procedure hide faults and can create new ones."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "warning",
+   "transit"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M06-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "B767 Familiarization - Flight Controls & Avionics",
+  "tcTopicCode": "6.5",
+  "tcTopicTitle": "Flight Management and Navigation at Fam Level",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "B767 Familiarization - Flight Controls & Avionics"
+   },
+   {
+    "code": "6.5",
+    "title": "Flight Management and Navigation at Fam Level"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Position initialization in the FMC preflight flow exists because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The FMC must be told where the aircraft is before its navigation and progress computations are valid"
+   },
+   {
+    "id": "B",
+    "text": "It entertains the crew during boarding"
+   },
+   {
+    "id": "C",
+    "text": "It fills the fuel tanks"
+   },
+   {
+    "id": "D",
+    "text": "It tests the cargo doors"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "B767 CBT Flight Management - Position Init (flight_management_navigation folder)",
+    "area": "B767 Familiarization - Flight Controls & Avionics",
+    "topic": "6.5",
+    "locator": "pegasus_position_init.htm / pegasus_position_update.htm",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CBT's position init/update pages exist to establish the aircraft's position as the foundation for route and progress computation — garbage position in, garbage navigation out.",
+   "whyOthersAreWrong": {
+    "B": "Initialization is a functional navigation step, not entertainment.",
+    "C": "Fuelling is a panel task, unrelated to FMC position.",
+    "D": "Door tests are not part of FMC initialization."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fmc",
+   "navigation"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

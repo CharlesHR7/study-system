@@ -1,0 +1,639 @@
+[
+ {
+  "id": "FAM-A330-M00-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "What This Refreshment Is (and Is Not)",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.1",
+    "title": "What This Refreshment Is (and Is Not)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the correct description of this A330 course?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is a type course that grants certification privileges"
+   },
+   {
+    "id": "B",
+    "text": "It is refreshment familiarization on a narrow, named set of A330 topics"
+   },
+   {
+    "id": "C",
+    "text": "It covers every A330 system at type-course depth"
+   },
+   {
+    "id": "D",
+    "text": "It replaces the AMM and TSM for line work"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Course blueprint",
+    "area": "Scope limits",
+    "topic": "0.1",
+    "locator": "Blueprint, scope limits",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "This course refreshes a narrow set of topics — electrical power, CMS, avionics ventilation, EIS/ECAM, FTIS and NFF discipline — at familiarization level only.",
+   "whyOthersAreWrong": {
+    "A": "It grants no certification privilege and is not a type course.",
+    "C": "Structure, gear, hydraulics, fuel system and powerplant are not in the source set and are not covered.",
+    "D": "Approved manuals always govern real work; the course never replaces them."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "scope"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "What This Refreshment Is (and Is Not)",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.1",
+    "title": "What This Refreshment Is (and Is Not)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A lesson and an approved manual appear to disagree during a task. What wins?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The lesson, because it is simpler"
+   },
+   {
+    "id": "B",
+    "text": "The approved manual for the aircraft and operator"
+   },
+   {
+    "id": "C",
+    "text": "Whichever the mechanic read most recently"
+   },
+   {
+    "id": "D",
+    "text": "The operator's verbal instruction, without documentation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Course blueprint",
+    "area": "Scope limits",
+    "topic": "0.1",
+    "locator": "Blueprint, scope limits",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Approved documentation — AMM, TSM, MEL — governs actual maintenance. Training material only explains.",
+   "whyOthersAreWrong": {
+    "A": "Simplicity does not give a training lesson authority over approved data.",
+    "C": "Recency of reading is irrelevant to which document is authoritative.",
+    "D": "Undocumented verbal instructions do not override approved manuals."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "scope",
+   "manuals"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Sources Behind This Course",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.2",
+    "title": "The Sources Behind This Course"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is A320-family CFDS material used in an A330 course?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the A330 has no maintenance system of its own"
+   },
+   {
+    "id": "B",
+    "text": "Because CFDS and the A330 CMS share the same fault-reporting philosophy, and its use is flagged where it appears"
+   },
+   {
+    "id": "C",
+    "text": "Because A320 and A330 systems are identical"
+   },
+   {
+    "id": "D",
+    "text": "Because the CFDS document is an A330 manual"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS.pdf (A320-family TTM)",
+    "area": "ATA 31 - CFDS",
+    "topic": "0.2",
+    "locator": "CFDS fault processing, general",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CFDS text states the shared Airbus philosophy — BITE in the systems, one central unit, correlation reports — cleanly. The A330's own system is the CMS/CMC, and lessons name it wherever the A330 source speaks.",
+   "whyOthersAreWrong": {
+    "A": "The A330 has its own system, the CMS with the CMC.",
+    "C": "The two types share a philosophy, not identical systems.",
+    "D": "The CFDS document is an A320-family training text, not an A330 manual."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cfds",
+   "cms"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Sources Behind This Course",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.2",
+    "title": "The Sources Behind This Course"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the honest limitation of the FTIS source used in this course?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It contains full A330 servicing procedures"
+   },
+   {
+    "id": "B",
+    "text": "It is an A320-family programme presentation with a specific A330/A340 section, so A330 facts are taught only from that section"
+   },
+   {
+    "id": "C",
+    "text": "It is not an Airbus document"
+   },
+   {
+    "id": "D",
+    "text": "It covers only the A380"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation",
+    "area": "ATA 47 - Fuel Tank Inerting",
+    "topic": "0.2",
+    "locator": "A330/A340 installation section",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FTIS presentation is centred on the A320 family. Its A330/A340 installation section is the only A330-specific part, and the course limits A330 claims to what that section states.",
+   "whyOthersAreWrong": {
+    "A": "It contains no A330 servicing procedure at all — the course teaches and tests none.",
+    "C": "It is an Airbus presentation (Ref. SA47PR1017824).",
+    "D": "Its scope is the A320 family plus the A330/A340 installation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ftis",
+   "sources"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "How to Work a Fault: The Method of This Course",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.3",
+    "title": "How to Work a Fault: The Method of This Course"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the FIRST step of the fault-working method taught in this course?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Remove the most likely LRU"
+   },
+   {
+    "id": "B",
+    "text": "Start from the cockpit effect the crew experienced and reported"
+   },
+   {
+    "id": "C",
+    "text": "Run every BITE test in the menu"
+   },
+   {
+    "id": "D",
+    "text": "Check the No Fault Found history of the fleet"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330 TTM ATA 45",
+    "area": "ATA 45 - CMS",
+    "topic": "0.3",
+    "locator": "Cockpit effect",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The method starts with the cockpit effect — what the crew saw and wrote in the log book — then reads the report, enters the TSM through the message, and tests before removing anything.",
+   "whyOthersAreWrong": {
+    "A": "Removal is the last step, after confirmation — removing first is how NFF units are created.",
+    "C": "Tests come later, directed by the report and the TSM, not run indiscriminately.",
+    "D": "NFF history matters at removal substantiation, not as the first step of diagnosis."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "method",
+   "troubleshooting"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "How to Work a Fault: The Method of This Course",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.3",
+    "title": "How to Work a Fault: The Method of This Course"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the course method, what is a CMS/CFDS message's role in troubleshooting?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is proof that the named LRU must be replaced"
+   },
+   {
+    "id": "B",
+    "text": "It is an entry point into the TSM, with ATA references and identifiers for correlation"
+   },
+   {
+    "id": "C",
+    "text": "It replaces the need for BITE testing"
+   },
+   {
+    "id": "D",
+    "text": "It is only for the flight crew"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330 TTM ATA 45",
+    "area": "ATA 45 - CMS",
+    "topic": "0.3",
+    "locator": "Ambiguous/multiple faults; messages as TSM entry point",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each maintenance message is covered by the TSM and serves as an entry point to troubleshooting; its source and identifiers correlate the root failure with affected systems.",
+   "whyOthersAreWrong": {
+    "A": "A message names suspected elements — only one is actually faulty — so it directs testing, not automatic replacement.",
+    "C": "BITE and system tests are how the message's suspicion is confirmed.",
+    "D": "Maintenance messages are primarily the mechanic's troubleshooting tool."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "method",
+   "tsm"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "How to Work a Fault: The Method of This Course",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.3",
+    "title": "How to Work a Fault: The Method of This Course"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the course insist on 'test before you remove'?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because tests are faster than removals in all cases"
+   },
+   {
+    "id": "B",
+    "text": "Because a removal the data does not support creates No Fault Found units and may leave the real fault on the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Because LRUs may never be removed on the line"
+   },
+   {
+    "id": "D",
+    "text": "Because BITE tests certify the aircraft for flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf - Airbus NFF policy",
+    "area": "NFF policy",
+    "topic": "0.3",
+    "locator": "Aim of the policy",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Unconfirmed removals come back from the shop as No Fault Found, cost money, and — worse — the actual fault may still be installed on the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Speed is not the reason; evidence is.",
+    "C": "LRUs are line-removable by design — the rule is to confirm first, not to never remove.",
+    "D": "A BITE test is troubleshooting evidence, not a certification act."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "method",
+   "nff"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "What This Refreshment Is (and Is Not)",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.1",
+    "title": "What This Refreshment Is (and Is Not)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which topic is IN the scope of this course?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A330 landing gear servicing"
+   },
+   {
+    "id": "B",
+    "text": "A330 electrical power, including IDG oil servicing"
+   },
+   {
+    "id": "C",
+    "text": "A330 flight control laws in detail"
+   },
+   {
+    "id": "D",
+    "text": "A330 dimensions and weights"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Course blueprint",
+    "area": "Scope limits",
+    "topic": "0.1",
+    "locator": "Blueprint, source map",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electrical power (ATA 24) is one of the core source-backed topics, including supply priority, emergency configuration and IDG oil servicing.",
+   "whyOthersAreWrong": {
+    "A": "No landing gear material exists in the source set.",
+    "C": "No flight-control material exists in the source set.",
+    "D": "The sources contain no A330 general data, and the course invents none."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "scope"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The Sources Behind This Course",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.2",
+    "title": "The Sources Behind This Course"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does 'releitura' mean for how this course was written?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Source text was copied and lightly edited"
+   },
+   {
+    "id": "B",
+    "text": "All content was rewritten in original wording from the source facts"
+   },
+   {
+    "id": "C",
+    "text": "Questions were taken from the manuals' review sections"
+   },
+   {
+    "id": "D",
+    "text": "Sources were summarized by machine translation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Course blueprint",
+    "area": "Method",
+    "topic": "0.2",
+    "locator": "Blueprint, method",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Releitura: the manuals supply the facts and knowledge; every lesson and question is written in the course's own words. Nothing is transcribed.",
+   "whyOthersAreWrong": {
+    "A": "Copying with light edits is exactly what releitura forbids.",
+    "C": "No question is taken from any manual review section.",
+    "D": "Content is written in English from the sources, not machine-translated."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "method"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M00-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "A330 Familiarization - Welcome and Fault-Working Method",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "How to Work a Fault: The Method of This Course",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "A330 Familiarization - Welcome and Fault-Working Method"
+   },
+   {
+    "code": "0.3",
+    "title": "How to Work a Fault: The Method of This Course"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A crew reports 'a warning plus a CMS fault message'. In the course method this combination is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Impossible — warnings never come with messages"
+   },
+   {
+    "id": "B",
+    "text": "One of the three normal shapes of a cockpit-effect report"
+   },
+   {
+    "id": "C",
+    "text": "Proof of two independent failures"
+   },
+   {
+    "id": "D",
+    "text": "A reason to ignore the log book entry"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330 TTM ATA 45",
+    "area": "ATA 45 - CMS",
+    "topic": "0.3",
+    "locator": "Cockpit effect",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cockpit-effect symptoms come as warning/malfunction plus CMS message, warning alone, or CMS message alone — all three are normal report shapes to work from.",
+   "whyOthersAreWrong": {
+    "A": "Warnings and CMS messages commonly appear together, with identifiers.",
+    "C": "A warning plus a message usually describes one event and its correlated systems, not two independent failures.",
+    "D": "The log book entry is the starting point of the method, never ignored."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "method",
+   "cockpit-effect"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

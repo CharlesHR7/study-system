@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "FAM-B767-M03-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which backup generator does the CBT electrics section name as driven by hydraulic power?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The RAT generator"
+   },
+   {
+    "id": "B",
+    "text": "The hydraulic-driven generator (HMG)"
+   },
+   {
+    "id": "C",
+    "text": "The APU generator"
+   },
+   {
+    "id": "D",
+    "text": "The external power unit"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Electrics contents (electrics folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.1",
+    "locator": "Electrics CONTENTS: 'Hydraulics Driven Generator'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The electrics section includes the Hydraulic Driven Generator: a generator using hydraulic power as its source, backing up the normal AC generation.",
+   "whyOthersAreWrong": {
+    "A": "The RAT drives a hydraulic pump on this aircraft; the named electrical backup is the HMG.",
+    "C": "The APU generator is engine-driven by the APU itself, not hydraulically driven.",
+    "D": "External power comes from a ground unit, not from aircraft hydraulics."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "electrical",
+   "generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "With the battery switch ON and the battery as the ONLY power source, the CBT states that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "No indicator lights work"
+   },
+   {
+    "id": "B",
+    "text": "All electrical indicator lights become operative except the battery switch OFF light and the utility bus OFF lights"
+   },
+   {
+    "id": "C",
+    "text": "Only the fire lights work"
+   },
+   {
+    "id": "D",
+    "text": "The EICAS screens stay dark"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Electrics - Battery (electrics folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.1",
+    "locator": "'all electrical system indicator lights become operative except the Battery Switch OFF Light and Utility Bus OFF Lights'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "On battery power alone, the indicator-light system is almost fully alive — the two named exceptions are the Battery Switch OFF Light and the Utility Bus OFF Lights.",
+   "whyOthersAreWrong": {
+    "A": "Indication is deliberately preserved on battery power.",
+    "C": "Indication is not limited to fire lights.",
+    "D": "EICAS indication is part of standby operation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "electrical",
+   "battery"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A battery start procedure exists for the case where:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The APU is running normally"
+   },
+   {
+    "id": "B",
+    "text": "Neither external power nor APU power is available"
+   },
+   {
+    "id": "C",
+    "text": "Both engine generators are online"
+   },
+   {
+    "id": "D",
+    "text": "The aircraft is in flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Electrics - Battery Start (electrics folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.1",
+    "locator": "'BATTERY START - IF EXTERNAL POWER/APU IS NOT AVAILABLE'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The supplementary procedure 'Battery Start' covers starting when external power and APU power are not available — the battery carries the start sequence.",
+   "whyOthersAreWrong": {
+    "A": "With a running APU there is no need for a battery start.",
+    "C": "Engine generators online means normal power exists.",
+    "D": "Starts happen on the ground; the procedure is a ground case."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "electrical",
+   "starting"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "System Operation and Bus Logic",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.2",
+    "title": "System Operation and Bus Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The centre hydraulic C2 pump is automatically load shed when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both APU generators run"
+   },
+   {
+    "id": "B",
+    "text": "Only one electrical generator is operating and both electric pump switches are ON"
+   },
+   {
+    "id": "C",
+    "text": "The aircraft is unpowered"
+   },
+   {
+    "id": "D",
+    "text": "Cargo heat is selected"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.2",
+    "locator": "'The C2 pump is load shed automatically … if only one electrical generator is operating'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Load shedding protects a reduced power supply: with a single generator operating and both centre electric pumps selected on, the C2 pump is shed automatically.",
+   "whyOthersAreWrong": {
+    "A": "Load shedding responds to reduced, not abundant, generation.",
+    "C": "An unpowered aircraft has no pump load to shed.",
+    "D": "Cargo heat is an air-system load, unrelated to this hydraulic pump logic."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "electrical",
+   "hydraulics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "System Operation and Bus Logic",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.2",
+    "title": "System Operation and Bus Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Antiskid power is split so braking protection survives electrical failures. The split is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "All wheels from the battery bus"
+   },
+   {
+    "id": "B",
+    "text": "Inboard wheels from the battery bus; outboard wheels from the left and right DC buses"
+   },
+   {
+    "id": "C",
+    "text": "All wheels from the APU bus"
+   },
+   {
+    "id": "D",
+    "text": "Antiskid has no electrical supply"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Electrics notes (electrics folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.2",
+    "locator": "'antiskid for the inboard wheels is powered by the Battery Bus, the outboard wheels … Left and Right DC Buses'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CBT notes antiskid for the inboard wheels is powered by the Battery Bus, while the outboard wheels are powered by the Left and Right DC Buses.",
+   "whyOthersAreWrong": {
+    "A": "Only the inboard wheels are on the battery bus.",
+    "C": "The APU bus is not the antiskid source in this note.",
+    "D": "Antiskid is an electrically powered protection system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "electrical",
+   "brakes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Fire Protection: Detection First",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.3",
+    "title": "Fire Protection: Detection First"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In normal operation, the APU fire warning activates when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Either loop alone senses heat"
+   },
+   {
+    "id": "B",
+    "text": "Both detector loops sense the fire condition"
+   },
+   {
+    "id": "C",
+    "text": "A passenger presses a call button"
+   },
+   {
+    "id": "D",
+    "text": "The bottle pressure is low"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fire Protection - APU (fire_protection/apu.htm)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.3",
+    "locator": "'In normal operation, both loops must sense the fire to activate the fire warning'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dual-loop logic requires both loops to sense the fire before warning — this rejects single-loop false alarms while both loops are healthy.",
+   "whyOthersAreWrong": {
+    "A": "One loop alone warns only after the system has reconfigured for a faulted partner loop.",
+    "C": "Cabin call buttons are not fire detection.",
+    "D": "Low bottle pressure is an extinguishing-status indication, not the detection trigger."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "detection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Fire Protection: Detection First",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.3",
+    "title": "Fire Protection: Detection First"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If one APU fire detector loop develops a fault, the system:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Shuts down detection completely"
+   },
+   {
+    "id": "B",
+    "text": "Reconfigures to single-loop operation and posts an EICAS status message for the inoperative loop"
+   },
+   {
+    "id": "C",
+    "text": "Discharges the bottle"
+   },
+   {
+    "id": "D",
+    "text": "Ignores the fault silently"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fire Protection - APU (fire_protection/apu.htm)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.3",
+    "locator": "'systems reconfigures itself for single loop operation … EICAS status message indicates the inoperative loop'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The loops are continuously fault-monitored. A single faulted loop causes reconfiguration to single-loop operation, and a status message identifies the dead loop.",
+   "whyOthersAreWrong": {
+    "A": "Detection continues on the healthy loop.",
+    "C": "A loop fault does not discharge the bottle.",
+    "D": "The fault is annunciated, not hidden."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "detection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Fire Protection: Detection First",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.3",
+    "title": "Fire Protection: Detection First"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If BOTH APU fire detector loops indicate a fault, the result is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "No indication at all"
+   },
+   {
+    "id": "B",
+    "text": "A fire warning is activated"
+   },
+   {
+    "id": "C",
+    "text": "The APU starts automatically"
+   },
+   {
+    "id": "D",
+    "text": "The cargo doors unlock"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fire Protection - APU (fire_protection/apu.htm)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.3",
+    "locator": "'If both loops indicate a fault, a fire warning is activated'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The system fails toward warning: if both loops indicate a fault, a fire warning is activated rather than leaving the zone unprotected and silent.",
+   "whyOthersAreWrong": {
+    "A": "Silence is exactly what the design avoids.",
+    "C": "Loop faults do not start the APU.",
+    "D": "Cargo door locking is unrelated to fire-loop logic."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "detection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Fire Protection: Extinguishing and Zones",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.4",
+    "title": "Fire Protection: Extinguishing and Zones"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many fire extinguisher bottles protect the APU compartment?",
+  "options": [
+   {
+    "id": "A",
+    "text": "None"
+   },
+   {
+    "id": "B",
+    "text": "One"
+   },
+   {
+    "id": "C",
+    "text": "Two, one per loop"
+   },
+   {
+    "id": "D",
+    "text": "Four"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fire Protection - APU (fire_protection/apu.htm)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.4",
+    "locator": "'There is one APU Fire Extinguisher bottle'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "There is one APU fire extinguisher bottle. Rotating the APU fire switch in either direction discharges it into the APU compartment.",
+   "whyOthersAreWrong": {
+    "A": "The APU is protected by a bottle.",
+    "C": "Loops are detectors; the bottle count is one.",
+    "D": "Four bottles is not the APU fit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "apu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Fire Protection: Extinguishing and Zones",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.4",
+    "title": "Fire Protection: Extinguishing and Zones"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which zones does the CBT fire protection section cover?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Engines and APU only"
+   },
+   {
+    "id": "B",
+    "text": "Engines, APU, cargo compartments, lavatories and wheel wells"
+   },
+   {
+    "id": "C",
+    "text": "Only the cargo compartments"
+   },
+   {
+    "id": "D",
+    "text": "Only the flight deck"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fire Protection contents (fire_protection folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.4",
+    "locator": "general, engines, apu, cargo_compartment, lavatories, wheel_well pages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The fire section's pages cover engines, APU, cargo compartment, lavatories and wheel well, plus general and EICAS pages.",
+   "whyOthersAreWrong": {
+    "A": "The coverage is wider than engines and APU.",
+    "C": "Cargo is one of five covered areas.",
+    "D": "The flight deck is not the only covered zone."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fire",
+   "zones"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Oxygen",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.5",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The only oxygen grade permitted for the aircraft oxygen system is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Industrial welding oxygen"
+   },
+   {
+    "id": "B",
+    "text": "Aviator's breathing oxygen"
+   },
+   {
+    "id": "C",
+    "text": "Medical oxygen from any supplier bottle"
+   },
+   {
+    "id": "D",
+    "text": "Oxygen generated by the packs"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 Student Book ATA 35 / CBT Oxygen System (airplane_general folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.5",
+    "locator": "Oxygen System page and requirements pop-up",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft oxygen servicing uses aviator's breathing oxygen only — the grade and cleanliness standard the system is built around.",
+   "whyOthersAreWrong": {
+    "A": "Industrial oxygen does not meet the breathing/cleanliness standard.",
+    "C": "Supplier bottles are used only if they are the specified aviator's grade.",
+    "D": "Packs condition air; they do not generate servicing oxygen."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "oxygen",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Oxygen",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.5",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A deployed passenger oxygen unit found on a transit means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — it resets itself"
+   },
+   {
+    "id": "B",
+    "text": "Maintenance action is required before the next departure; passenger oxygen is a one-shot emergency system"
+   },
+   {
+    "id": "C",
+    "text": "The cabin crew can ignore it if the flight is short"
+   },
+   {
+    "id": "D",
+    "text": "The unit can be pushed back and forgotten"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 Ramp and Transit Course ATA 35 (Students folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.5",
+    "locator": "ATA 35 - Ramp and Transit Course.pdf (coverage); Student Book ATA 35",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Passenger oxygen deploys for an emergency and does not restore itself. A deployed or discharged unit is a maintenance item before further flight.",
+   "whyOthersAreWrong": {
+    "A": "The system does not self-reset.",
+    "C": "Flight length does not cancel a used emergency system.",
+    "D": "Stowing the mask does not restore the oxygen supply."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "oxygen",
+   "transit"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.6",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.6",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The CBT organizes anti-ice and rain protection into which four topics?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel, oil, hydraulics, electrics"
+   },
+   {
+    "id": "B",
+    "text": "Engines, wings, windows, probe heat"
+   },
+   {
+    "id": "C",
+    "text": "Cargo, cabin, lavatories, gear"
+   },
+   {
+    "id": "D",
+    "text": "Radios, radars, lights, signs"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Anti-Ice & Rain contents (anti_ice_and_rain folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.6",
+    "locator": "CONTENTS: Engines / Wings / Windows / Probe Heat / EICAS Messages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The anti_ice_and_rain section is built as Engines, Wings, Windows and Probe Heat, each with its own EICAS messages page.",
+   "whyOthersAreWrong": {
+    "A": "Those are other systems, not the anti-ice grouping.",
+    "C": "Cargo and lavatories are not anti-ice topics.",
+    "D": "Radios and lights belong to other ATA chapters."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ice",
+   "protection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.6",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.6",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does probe heat deserve a transit mechanic's attention?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Probes are decorative"
+   },
+   {
+    "id": "B",
+    "text": "Air-data probes feed the data the aircraft flies by; a heating fault corrupts that data"
+   },
+   {
+    "id": "C",
+    "text": "Probe heat melts cargo ice"
+   },
+   {
+    "id": "D",
+    "text": "Probes are only used on the ground"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Anti-Ice & Rain - Probe Heat (anti_ice_and_rain folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.6",
+    "locator": "Probe Heat page and EICAS messages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Heated probes keep air data honest in icing conditions. A probe-heat fault is an EICAS-reported defect in the data chain every flight depends on.",
+   "whyOthersAreWrong": {
+    "A": "Probes are flight-critical sensors.",
+    "C": "Probe heat protects sensors, not cargo.",
+    "D": "Probes work in flight — that is their whole purpose."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ice",
+   "probes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.6",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.6",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine anti-ice on the 767 protects:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fuel tanks"
+   },
+   {
+    "id": "B",
+    "text": "The engine inlet against ice build-up, using hot air"
+   },
+   {
+    "id": "C",
+    "text": "The cargo compartment floor"
+   },
+   {
+    "id": "D",
+    "text": "The APU exhaust"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Anti-Ice & Rain - Engines (anti_ice_and_rain folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.6",
+    "locator": "Engines page; TAI operating notes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engine (inlet) anti-ice uses hot air to keep the intake lip free of ice — the CBT carries operating notes for its use across temperature conditions.",
+   "whyOthersAreWrong": {
+    "A": "Tank protection is the fuel inerting/temperature story, not engine anti-ice.",
+    "C": "Cargo heat is an air-system function, separate from engine anti-ice.",
+    "D": "The APU exhaust is not an anti-iced surface."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ice",
+   "engines"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Fire Protection: Detection First",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.3",
+    "title": "Fire Protection: Detection First"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The APU fire detector loops are monitored:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only during engine start"
+   },
+   {
+    "id": "B",
+    "text": "Continuously, for faults"
+   },
+   {
+    "id": "C",
+    "text": "Once a year at base maintenance"
+   },
+   {
+    "id": "D",
+    "text": "Only when the crew selects a test"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fire Protection - APU (fire_protection/apu.htm)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.3",
+    "locator": "'The APU fire loops are continuously [monitored] for faults'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CBT states the loops are monitored continuously for faults — that is how a single-loop fault is caught and reconfigured before it matters.",
+   "whyOthersAreWrong": {
+    "A": "Monitoring is not limited to start.",
+    "C": "Continuous monitoring happens in service, not just at annual checks.",
+    "D": "Tests exist, but fault monitoring is continuous by design."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "detection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Fire Protection: Extinguishing and Zones",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.4",
+    "title": "Fire Protection: Extinguishing and Zones"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After the APU fire bottle is discharged or its pressure falls low, the aircraft tells you by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Silence"
+   },
+   {
+    "id": "B",
+    "text": "An annunciation that the bottle is discharged / low pressure"
+   },
+   {
+    "id": "C",
+    "text": "A fuel quantity change"
+   },
+   {
+    "id": "D",
+    "text": "A louder APU"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fire Protection - APU (fire_protection/apu.htm)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.4",
+    "locator": "'When the bottle is discharged or has low pressure: [annunciation]'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bottle state is monitored: a discharged or low-pressure APU fire bottle is annunciated so the lost protection is known, not assumed.",
+   "whyOthersAreWrong": {
+    "A": "The condition is annunciated by design.",
+    "C": "Fire bottle pressure is unrelated to fuel quantity.",
+    "D": "APU noise is not a bottle indication."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "apu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M03-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "System Operation and Bus Logic",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B767 Familiarization - Electrical, Fire, Oxygen & Ice"
+   },
+   {
+    "code": "3.2",
+    "title": "System Operation and Bus Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Load shedding on the 767 is best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A fault that always grounds the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "A planned, automatic philosophy: when sources are reduced, loads are removed in a designed order"
+   },
+   {
+    "id": "C",
+    "text": "Something the ramp agent does with the GPU"
+   },
+   {
+    "id": "D",
+    "text": "Removal of cargo to save weight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Electrics - System Operation (electrics folder)",
+    "area": "B767 Familiarization - Electrical, Fire, Oxygen & Ice",
+    "topic": "3.2",
+    "locator": "System Operation page; centre C2 pump load-shed example",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Load shedding is designed behaviour — pumps and buses are shed automatically in a planned order when generation is reduced, protecting the sources that remain.",
+   "whyOthersAreWrong": {
+    "A": "Automatic shedding per the design logic is normal operation, not a defect.",
+    "C": "The GPU supplies power; it does not perform the aircraft's load-shed logic.",
+    "D": "Load shedding here is electrical, not weight-and-balance."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "electrical",
+   "operation"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

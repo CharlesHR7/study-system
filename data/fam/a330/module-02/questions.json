@@ -1,0 +1,1219 @@
+[
+ {
+  "id": "FAM-A330-M02-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Cockpit Effect and the Post Flight Report",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.1",
+    "title": "Cockpit Effect and the Post Flight Report"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which combination is a normal shape for a cockpit-effect report?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A warning/malfunction plus a CMS fault message"
+   },
+   {
+    "id": "B",
+    "text": "Only a verbal report from the crew"
+   },
+   {
+    "id": "C",
+    "text": "A CMS message can never accompany a warning"
+   },
+   {
+    "id": "D",
+    "text": "A warning alone is the only valid report"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.1",
+    "locator": "Cockpit effect",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The symptoms relative to a cockpit effect can be: warning/malfunction + CMS fault message (with possible related warnings and identifiers), warning/malfunction alone, or CMS fault message alone.",
+   "whyOthersAreWrong": {
+    "B": "The crew reports the cockpit effect in the log book — a verbal summary alone is not the documented report shape.",
+    "C": "Warnings and CMS messages do appear together; that is the first listed shape.",
+    "D": "A CMS message alone is also a valid report shape."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cms",
+   "cockpit-effect"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Cockpit Effect and the Post Flight Report",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.1",
+    "title": "Cockpit Effect and the Post Flight Report"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the Post Flight Report give the mechanic for class 1 and 2 failures?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the ECAM warning texts"
+   },
+   {
+    "id": "B",
+    "text": "ECAM warnings if any, fault messages with their source, ATA references and the identifiers list — access to the fault list in the TSM"
+   },
+   {
+    "id": "C",
+    "text": "A list of parts to replace automatically"
+   },
+   {
+    "id": "D",
+    "text": "The crew's duty roster"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.1",
+    "locator": "Post flight report",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For class 1 and 2 failures the PFR provides the ECAM warning messages, the fault messages with their source, ATA references and identifiers — and it is the access point to the concerned faults in the TSM.",
+   "whyOthersAreWrong": {
+    "A": "Warnings are only one part; fault messages, sources, ATA references and identifiers are included.",
+    "C": "The PFR directs troubleshooting; it never orders automatic replacement.",
+    "D": "The PFR is a technical report, unrelated to crew rostering."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cms",
+   "pfr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Cockpit Effect and the Post Flight Report",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.1",
+    "title": "Cockpit Effect and the Post Flight Report"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The PFR printout is not available. How can its information be retrieved?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It cannot be retrieved at all"
+   },
+   {
+    "id": "B",
+    "text": "Through the MCDU, in normal mode or interactive mode"
+   },
+   {
+    "id": "C",
+    "text": "Only from the supplier"
+   },
+   {
+    "id": "D",
+    "text": "Only after the next flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.1",
+    "locator": "Post flight report",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the printout is not available, the PFR information can be retrieved through the MCDU in normal mode or in interactive mode.",
+   "whyOthersAreWrong": {
+    "A": "The MCDU retrieval path exists precisely for this case.",
+    "C": "No supplier involvement is needed to read the aircraft's own report.",
+    "D": "The report concerns the last flight and is available on the ground, not after another flight."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cms",
+   "pfr",
+   "mcdu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Two Modes, Two Menus",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.2",
+    "title": "Two Modes, Two Menus"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the essential difference between CMS normal mode and interactive mode?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Normal mode is ground only; interactive mode is in flight"
+   },
+   {
+    "id": "B",
+    "text": "Normal mode records fault messages and warnings; interactive mode, ground only, retrieves troubleshooting data and initiates tests"
+   },
+   {
+    "id": "C",
+    "text": "They are the same mode with two names"
+   },
+   {
+    "id": "D",
+    "text": "Interactive mode deletes all recorded faults"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.2",
+    "locator": "Operation modes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In normal mode the CMS records BITE fault messages and FWC warnings. Interactive mode is available on the ground only and lets the operator retrieve troubleshooting data and initiate tests.",
+   "whyOthersAreWrong": {
+    "A": "It is the reverse: interactive mode is the ground-only mode.",
+    "C": "The modes have distinct functions — recording versus interrogation/testing.",
+    "D": "Interactive mode retrieves data and starts tests; it is not a fault-deletion mode."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cms",
+   "modes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Two Modes, Two Menus",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.2",
+    "title": "Two Modes, Two Menus"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For the A330, when does the CMS menu switch to flight mode?",
+  "options": [
+   {
+    "id": "A",
+    "text": "As soon as ground power is connected"
+   },
+   {
+    "id": "B",
+    "text": "When one engine has been running for 180 seconds with the flight number inserted, or when speed exceeds 80 knots"
+   },
+   {
+    "id": "C",
+    "text": "When the parking brake is released"
+   },
+   {
+    "id": "D",
+    "text": "At takeoff gear retraction"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.2",
+    "locator": "CMS MCDU FLT/GND menus",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CMS switches to flight mode when the engine condition is met — for the A330, one engine running for 180 seconds with the flight number inserted — or when aircraft speed is above 80 knots.",
+   "whyOthersAreWrong": {
+    "A": "Ground power connection does not switch the CMS to flight mode.",
+    "C": "Parking brake release is not a switching condition.",
+    "D": "The switch happens well before retraction — at engine run time or 80 knots."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cms",
+   "menus"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Two Modes, Two Menus",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.2",
+    "title": "Two Modes, Two Menus"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When does the CMS ground menu come back after a flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Immediately at touchdown"
+   },
+   {
+    "id": "B",
+    "text": "During roll-out, when speed has been below 80 knots for more than 180 seconds"
+   },
+   {
+    "id": "C",
+    "text": "Only after both engines are shut down for 10 minutes"
+   },
+   {
+    "id": "D",
+    "text": "When the flight number is deleted"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.2",
+    "locator": "CMS MCDU FLT/GND menus",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ground menu returns during roll-out once aircraft speed has been below 80 knots for more than 180 seconds.",
+   "whyOthersAreWrong": {
+    "A": "Touchdown alone is not enough — the 180-second below-80-knots condition must be met.",
+    "C": "Engine shutdown time is not the stated condition.",
+    "D": "Deleting the flight number is not the stated return condition."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cms",
+   "menus"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "System Types 1, 2 and 3",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.3",
+    "title": "System Types 1, 2 and 3"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many flights of failures can a type 1 system memorize?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The last flight only"
+   },
+   {
+    "id": "B",
+    "text": "The last 64 flights"
+   },
+   {
+    "id": "C",
+    "text": "The last 10 flights"
+   },
+   {
+    "id": "D",
+    "text": "It cannot memorize failures"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.3",
+    "locator": "System types",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Type 1 systems — most systems — memorize failures that occurred during the last 64 flights, and their two-way ARINC 429 connection enables interactive testing.",
+   "whyOthersAreWrong": {
+    "A": "Last-flight-only memory is the type 2 behaviour.",
+    "C": "Ten flights is not the figure given for any type.",
+    "D": "No-memory behaviour describes type 3 systems."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cms",
+   "system-types"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "System Types 1, 2 and 3",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.3",
+    "title": "System Types 1, 2 and 3"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What connection does a type 2 system have to the CMC?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ARINC 429 input and output buses"
+   },
+   {
+    "id": "B",
+    "text": "An ARINC 429 output bus, with the test signal as a discrete input"
+   },
+   {
+    "id": "C",
+    "text": "Only two discrete signals"
+   },
+   {
+    "id": "D",
+    "text": "A direct video link"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.3",
+    "locator": "System types",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Type 2 systems memorize only the last flight, connect by an ARINC 429 output bus, and receive their test signal as a discrete input.",
+   "whyOthersAreWrong": {
+    "A": "Two-way ARINC 429 (input and output) is the type 1 connection.",
+    "C": "Two discretes only is the type 3 arrangement.",
+    "D": "No video link is part of any CMS system type."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cms",
+   "system-types"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "System Types 1, 2 and 3",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.3",
+    "title": "System Types 1, 2 and 3"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A type 3 system tells the CMC about a fault by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sending a 48-character failure message"
+   },
+   {
+    "id": "B",
+    "text": "A discrete output that indicates the system status — it sends no failure messages"
+   },
+   {
+    "id": "C",
+    "text": "Storing 64 flights of history"
+   },
+   {
+    "id": "D",
+    "text": "Printing a report"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.3",
+    "locator": "System types",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Type 3 systems do not send failure messages. A discrete output indicates their status, and the test/reset signal is a discrete input.",
+   "whyOthersAreWrong": {
+    "A": "48-character messages come from BITE-equipped type 1/2 systems, not type 3.",
+    "C": "64-flight memory is a type 1 capability.",
+    "D": "Type 3 systems have no report function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cms",
+   "system-types"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "System Types 1, 2 and 3",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.3",
+    "title": "System Types 1, 2 and 3"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In normal mode, when do type 2 systems memorize failure messages?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At all times on ground and in flight"
+   },
+   {
+    "id": "B",
+    "text": "Only when the aircraft is airborne — landing gear not compressed"
+   },
+   {
+    "id": "C",
+    "text": "Only during the 180 seconds after touchdown"
+   },
+   {
+    "id": "D",
+    "text": "Only in interactive mode"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.3",
+    "locator": "Normal mode",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Type 2 systems memorize only while airborne, defined as the landing gear not being compressed. Type 1 systems, by contrast, memorize from the start of the leg until 80 knots + 180 seconds after touchdown.",
+   "whyOthersAreWrong": {
+    "A": "Ground memorization is not type 2 behaviour.",
+    "C": "The 80-knots-plus-180-seconds window belongs to type 1 memorization.",
+    "D": "Memorization is a normal-mode function; interactive mode is for retrieval and tests."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cms",
+   "system-types"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Failure Classes and Internal vs External Failures",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.4",
+    "title": "Failure Classes and Internal vs External Failures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A failure has an operational consequence on the current flight and is shown as a real-time ECAM warning. Which class is it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Class 3"
+   },
+   {
+    "id": "B",
+    "text": "Class 1"
+   },
+   {
+    "id": "C",
+    "text": "Class 2"
+   },
+   {
+    "id": "D",
+    "text": "It is unclassified"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.4",
+    "locator": "Failure classes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Class 1 failures have an operational consequence on the current flight; some are displayed as warnings in real time on ECAM and are available on the MCDU.",
+   "whyOthersAreWrong": {
+    "A": "Class 3 failures have neither operational nor safety consequences and are ground-only information.",
+    "C": "Class 2 failures have no operational consequence on the current flight.",
+    "D": "Every CMS failure is classified 1, 2 or 3 by consequence."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cms",
+   "failure-classes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Failure Classes and Internal vs External Failures",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.4",
+    "title": "Failure Classes and Internal vs External Failures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where does the flight crew see class 2 failures identified?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are never identified anywhere"
+   },
+   {
+    "id": "B",
+    "text": "Some affected systems are identified on the ECAM STATUS page, and maintenance identifies them on the post-flight report"
+   },
+   {
+    "id": "C",
+    "text": "Only in the class 3 report"
+   },
+   {
+    "id": "D",
+    "text": "On the MASTER WARN light"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.4",
+    "locator": "Failure classes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Class 2 failures have no operational consequence on the current flight; some affected systems appear on the ECAM STATUS page, and the maintenance team identifies them on the PFR.",
+   "whyOthersAreWrong": {
+    "A": "They are identified — on the STATUS page and the PFR.",
+    "C": "The class 3 report is for class 3 failures, available on ground through the MCDU.",
+    "D": "Class 2 failures do not drive MASTER WARN; they are status/PFR items."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cms",
+   "failure-classes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Failure Classes and Internal vs External Failures",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.4",
+    "title": "Failure Classes and Internal vs External Failures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Class 3 failures are available:",
+  "options": [
+   {
+    "id": "A",
+    "text": "In flight, as ECAM warnings"
+   },
+   {
+    "id": "B",
+    "text": "On ground only, through the MCDU class 3 report"
+   },
+   {
+    "id": "C",
+    "text": "Only from the supplier"
+   },
+   {
+    "id": "D",
+    "text": "Never — they are deleted automatically"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.4",
+    "locator": "Failure classes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Class 3 failures have neither operational nor safety consequences, are not indicated to the flight crew in flight, and are available on ground through the MCDU class 3 report.",
+   "whyOthersAreWrong": {
+    "A": "Class 3 failures are deliberately not shown to the crew in flight.",
+    "C": "They are in the aircraft's own CMS, retrievable via the MCDU.",
+    "D": "They are retained for ground review, not deleted."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cms",
+   "failure-classes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Failure Classes and Internal vs External Failures",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.4",
+    "title": "Failure Classes and Internal vs External Failures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "One real fault produces an internal message from system X and external messages from systems Y and Z. The correct interpretation is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Three independent faults must be repaired"
+   },
+   {
+    "id": "B",
+    "text": "X is the failed (source) system; Y and Z are reporting the effect of X's failure on them"
+   },
+   {
+    "id": "C",
+    "text": "Y and Z failed first and caused X to fail"
+   },
+   {
+    "id": "D",
+    "text": "The CMS is malfunctioning"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.4",
+    "locator": "Internal / external failures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An internal failure is a failure inside the reporting system itself; external messages come from the BITEs of systems interfacing with the affected system. Work the internal/source message first.",
+   "whyOthersAreWrong": {
+    "A": "The pattern is the designed correlation of one fault, not three faults.",
+    "C": "The internal message marks the origin; external messages mark the affected neighbours.",
+    "D": "Multiple correlated messages are normal CMS behaviour, not a CMS fault."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cms",
+   "internal-external"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "How a Failure Message Is Built",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.5",
+    "title": "How a Failure Message Is Built"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the maximum size of a CMS maintenance message?",
+  "options": [
+   {
+    "id": "A",
+    "text": "24 characters on one line"
+   },
+   {
+    "id": "B",
+    "text": "48 characters, in 2 lines of 24"
+   },
+   {
+    "id": "C",
+    "text": "96 characters, in 4 lines"
+   },
+   {
+    "id": "D",
+    "text": "Unlimited"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.5",
+    "locator": "Failure messages structure",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each maintenance message is limited to a maximum of 48 characters in 2 lines of 24 characters.",
+   "whyOthersAreWrong": {
+    "A": "24 characters is one line, not the whole message.",
+    "C": "The limit is 48 characters total, not 96.",
+    "D": "Messages are strictly size-limited by the format."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cms",
+   "messages"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "How a Failure Message Is Built",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.5",
+    "title": "How a Failure Message Is Built"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A CMS message reads 'LRU (FIN) SPLY'. What has been identified?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A wiring failure"
+   },
+   {
+    "id": "B",
+    "text": "A supply loss to the LRU, identified without ambiguity"
+   },
+   {
+    "id": "C",
+    "text": "Three ambiguous suspects"
+   },
+   {
+    "id": "D",
+    "text": "A multiple fault"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.5",
+    "locator": "Messages description",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The SPLY form appears when an LRU supply loss is identified without ambiguity — although the LRU itself may still be one of the causes, power supply is checked before condemning the box.",
+   "whyOthersAreWrong": {
+    "A": "A wiring failure uses the 'WRG: signal name' form.",
+    "C": "Ambiguous faults list up to three possibilities separated by '/'.",
+    "D": "Multiple faults are separated by '+'."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cms",
+   "messages"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "How a Failure Message Is Built",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.5",
+    "title": "How a Failure Message Is Built"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an ambiguous-fault message, what do the '/' separators and the order mean?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The parts are all faulty, in no order"
+   },
+   {
+    "id": "B",
+    "text": "Up to three possible failures are listed in most-probable order, separated by '/', and only one component is effectively responsible"
+   },
+   {
+    "id": "C",
+    "text": "The message is corrupted"
+   },
+   {
+    "id": "D",
+    "text": "Each part is a separate flight's fault"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.5",
+    "locator": "Ambiguous / multiple faults message construction",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For ambiguous faults, up to three possible failures are indicated in most probable order, each separated by '/', and only one component is effectively responsible.",
+   "whyOthersAreWrong": {
+    "A": "Only one of the listed components is faulty — that is what makes the fault ambiguous.",
+    "C": "The '/' construction is a defined message format, not corruption.",
+    "D": "All parts belong to the same message about the same event."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cms",
+   "messages"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "How a Failure Message Is Built",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.5",
+    "title": "How a Failure Message Is Built"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a multiple-fault message separated by '+', the ATA reference next to the message corresponds to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The last suspected component"
+   },
+   {
+    "id": "B",
+    "text": "The first suspected component"
+   },
+   {
+    "id": "C",
+    "text": "No component — ATA references are omitted"
+   },
+   {
+    "id": "D",
+    "text": "The CMC itself"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.5",
+    "locator": "Ambiguous / multiple faults message construction",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When a BITE generates one message covering several defective components separated by '+', the ATA reference next to the message corresponds to the first suspected component.",
+   "whyOthersAreWrong": {
+    "A": "The reference follows the first component, not the last.",
+    "C": "The ATA reference is present and points at the first suspect.",
+    "D": "The reference is about a suspected component, not the CMC."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cms",
+   "messages"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M02-019",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "A330 Familiarization - Onboard Maintenance System (CMS)",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "How a Failure Message Is Built",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "A330 Familiarization - Onboard Maintenance System (CMS)"
+   },
+   {
+    "code": "2.5",
+    "title": "How a Failure Message Is Built"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Previous Flight Report gives access to post flight reports from how far back?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The last 10 flights"
+   },
+   {
+    "id": "B",
+    "text": "The last 63 previous flights"
+   },
+   {
+    "id": "C",
+    "text": "The last 64 flights"
+   },
+   {
+    "id": "D",
+    "text": "Only the last flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "OMS.pdf - A330-200 Freighter TTM, ATA 45 (CMS)",
+    "area": "ATA 45 - Onboard Maintenance Systems",
+    "topic": "2.5",
+    "locator": "Normal mode - reports",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Previous Flight Report, on the first page of the ground menu, gives the list of post flight reports over the last 63 previous flights. (The 64-flight figure is the type 1 systems' failure memory.)",
+   "whyOthersAreWrong": {
+    "A": "Ten flights understates the report history.",
+    "C": "64 is the type 1 BITE memory depth, not the previous-report count.",
+    "D": "Last flight only describes the Post Flight Report itself, not the Previous Flight Report."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cms",
+   "reports"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "FAM-B767-M05-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Three Systems in One Picture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.1",
+    "title": "Three Systems in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many independent hydraulic systems does the 767 have, and how is each supplied?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two systems sharing one reservoir"
+   },
+   {
+    "id": "B",
+    "text": "Three systems — left, centre and right — each with its own reservoir"
+   },
+   {
+    "id": "C",
+    "text": "One system with three pumps"
+   },
+   {
+    "id": "D",
+    "text": "Four systems, one per engine and APU"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics contents (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.1",
+    "locator": "General / Left System / Centre System / Right System / RAT pages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Left, centre and right hydraulic systems are independent, each fed from its own reservoir, so a leak in one cannot drain the others.",
+   "whyOthersAreWrong": {
+    "A": "Systems and reservoirs are one-to-one: three and three.",
+    "C": "Three pumps on one system would share a single leak path.",
+    "D": "System count is not tied to engine count."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "hydraulics",
+   "architecture"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Three Systems in One Picture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.1",
+    "title": "Three Systems in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The 'RF' cue on the EICAS status display means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reservoir full"
+   },
+   {
+    "id": "B",
+    "text": "The reservoir requires refilling before dispatch, shown when quantity is below 0.75"
+   },
+   {
+    "id": "C",
+    "text": "Radio failure"
+   },
+   {
+    "id": "D",
+    "text": "Refuel required"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.1",
+    "locator": "'RF displays when a reservoir requires refilling prior to dispatch (quantity < 0.75)'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "RF is the refill-required cue: it displays when reservoir quantity falls below 0.75, telling maintenance the reservoir must be refilled prior to dispatch.",
+   "whyOthersAreWrong": {
+    "A": "RF appears at low quantity, not full.",
+    "C": "RF is a hydraulic status cue, unrelated to radios.",
+    "D": "Fuel state has its own indications; RF belongs to hydraulics."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "hydraulics",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Three Systems in One Picture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.1",
+    "title": "Three Systems in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The RSVR light and a low-quantity advisory appear when reservoir quantity falls below:",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.75"
+   },
+   {
+    "id": "B",
+    "text": "0.5"
+   },
+   {
+    "id": "C",
+    "text": "0.15"
+   },
+   {
+    "id": "D",
+    "text": "1.0"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.1",
+    "locator": "'RSVR light illuminates … when the reservoir quantity is low (quantity < 0.5)'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Below 0.5 the RSVR light illuminates with the low-quantity advisory (for example C HYD QTY). The 0.75 level is the earlier RF refill cue.",
+   "whyOthersAreWrong": {
+    "A": "0.75 triggers RF, not the RSVR light.",
+    "C": "0.15 is the standpipe reserve level, far below the light threshold.",
+    "D": "1.0 is a full/normal reference, not a low warning."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "hydraulics",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Three Systems in One Picture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.1",
+    "title": "Three Systems in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the reservoir standpipe preserve?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Extra fluid for the packs"
+   },
+   {
+    "id": "B",
+    "text": "A reserve of hydraulic fluid for reserve brakes and steering if the centre system leaks"
+   },
+   {
+    "id": "C",
+    "text": "Air pressure for the tyres"
+   },
+   {
+    "id": "D",
+    "text": "Fuel for the APU"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.1",
+    "locator": "'stand pipe to maintain reserve hydraulic fluid for use by the Reserve Brakes and Steering … quantity is approximately 0.15'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standpipe keeps a protected reserve — about 0.15 quantity at standpipe level — so reserve brakes and steering still have fluid after a centre-system leak.",
+   "whyOthersAreWrong": {
+    "A": "Packs use air, not hydraulic fluid.",
+    "C": "Tyre pressure is a servicing gas task, not a reservoir function.",
+    "D": "The standpipe is hydraulic, not fuel."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "hydraulics",
+   "reservoir"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "The Centre System and Its Pumps",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.2",
+    "title": "The Centre System and Its Pumps"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which users does the CENTRE hydraulic system power?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the cargo doors"
+   },
+   {
+    "id": "B",
+    "text": "Flight controls, flaps and slats, landing gear, alternate brakes, nose wheel steering, the hydraulic driven generator and the tailskid"
+   },
+   {
+    "id": "C",
+    "text": "Only the brakes"
+   },
+   {
+    "id": "D",
+    "text": "The packs and pressurization"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.2",
+    "locator": "'The centre system powers the: Flight Controls, Flaps and Slats, Landing Gear, Alternate Brakes, Nose Wheel Steering, Hydraulic Driven Generator, Tailskid'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The centre system is the hardest-working system on the aircraft: flight controls, high lift, gear, alternate brakes, steering, HMG and tailskid all depend on it.",
+   "whyOthersAreWrong": {
+    "A": "Cargo doors are not the centre system's defining load.",
+    "C": "Brakes are one user among seven listed groups.",
+    "D": "Packs and pressurization are pneumatic/air systems."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "hydraulics",
+   "centre"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "The Centre System and Its Pumps",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.2",
+    "title": "The Centre System and Its Pumps"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The centre air-driven demand pump in AUTO operates when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only during refuelling"
+   },
+   {
+    "id": "B",
+    "text": "System pressure is low, or large-demand users such as landing gear, flaps/slats and ground spoilers are operated"
+   },
+   {
+    "id": "C",
+    "text": "The aircraft is parked overnight"
+   },
+   {
+    "id": "D",
+    "text": "A passenger door opens"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.2",
+    "locator": "'In the AUTO position, the air pump operates whenever system pressure is Low or when large demand systems such as landing gear, flaps/slats and ground spoilers are operated'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AUTO logic runs the air demand pump on low pressure or whenever the big intermittent users — gear, flaps/slats, ground spoilers — create demand; ON runs it continuously.",
+   "whyOthersAreWrong": {
+    "A": "Refuelling is not a demand-pump trigger.",
+    "C": "Parked aircraft make no hydraulic demand.",
+    "D": "Door operation is not a hydraulic demand event."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "hydraulics",
+   "pumps"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "The Centre System and Its Pumps",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.2",
+    "title": "The Centre System and Its Pumps"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The RAT in the 767 hydraulic system is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A reservoir inspection tool"
+   },
+   {
+    "id": "B",
+    "text": "A ram air turbine that drives a hydraulic pump as an emergency source"
+   },
+   {
+    "id": "C",
+    "text": "A type of brake unit"
+   },
+   {
+    "id": "D",
+    "text": "The reservoir filler cap"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - RAT (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.2",
+    "locator": "RAT page: centre system 'consists of a reservoir, two electric motor-driven pump and a Ram Air Turbine (RAT) pump'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "RAT is the ram air turbine: deployed into the airflow, it drives a hydraulic pump to keep essential hydraulics alive when normal sources are lost.",
+   "whyOthersAreWrong": {
+    "A": "It is an airborne power source, not a tool.",
+    "C": "Brakes are wheel units, not the RAT.",
+    "D": "The RAT has nothing to do with reservoir filling."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "hydraulics",
+   "rat"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Gear Architecture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.3",
+    "title": "Gear Architecture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The 767 landing gear arrangement is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "One nose gear with four wheels and two main gears with two wheels each"
+   },
+   {
+    "id": "B",
+    "text": "A single steerable twin-wheel nose gear and two main gears with four wheels each in tandem pairs"
+   },
+   {
+    "id": "C",
+    "text": "Three main gears and no nose gear"
+   },
+   {
+    "id": "D",
+    "text": "A tailwheel configuration"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Landing Gear - Introduction (landing_gear folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.3",
+    "locator": "'two main landing gear and a single nose gear … nose gear … two-wheel unit. Each main gear has four wheels in tandem pairs'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The nose gear is a conventional steerable two-wheel unit; each main gear carries four wheels arranged in tandem pairs on a truck.",
+   "whyOthersAreWrong": {
+    "A": "The wheel counts are the other way round: 2 at the nose, 4 per main.",
+    "C": "A nose gear exists and is the steering gear.",
+    "D": "This is a nosewheel airliner, not a tailwheel aircraft."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "gear",
+   "architecture"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Gear Architecture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.3",
+    "title": "Gear Architecture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hydraulic power for gear retraction, extension and steering comes from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The left system"
+   },
+   {
+    "id": "B",
+    "text": "The right system"
+   },
+   {
+    "id": "C",
+    "text": "The centre system"
+   },
+   {
+    "id": "D",
+    "text": "A dedicated gear-only system"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "B767 CBT Landing Gear - Introduction (landing_gear folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.3",
+    "locator": "'Hydraulic power for retraction, extension, and steering is supplied by the Centre Hydraulic system'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The centre hydraulic system powers landing gear operation and nose wheel steering — one reason centre-system health dominates the transit.",
+   "whyOthersAreWrong": {
+    "A": "The left system does not power the gear.",
+    "B": "The right system does not power the gear.",
+    "D": "There is no separate gear-only hydraulic system; the centre system does the work."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "gear",
+   "hydraulics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Gear Architecture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.3",
+    "title": "Gear Architecture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If normal gear extension fails, the 767 provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "No backup — gear-up landing only"
+   },
+   {
+    "id": "B",
+    "text": "An alternate extension system"
+   },
+   {
+    "id": "C",
+    "text": "Extension by the APU generator"
+   },
+   {
+    "id": "D",
+    "text": "Manual cranking by passengers"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Landing Gear - Introduction (landing_gear folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.3",
+    "locator": "'An Alternate Extension System is also provided'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An alternate extension system is provided so the gear can still be lowered when the normal centre-hydraulic path is unavailable.",
+   "whyOthersAreWrong": {
+    "A": "A backup path exists by design.",
+    "C": "The APU generator is electrical, not a gear-extension mechanism.",
+    "D": "Passengers play no part in gear extension."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "gear",
+   "extension"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Brakes, Antiskid and Steering",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.4",
+    "title": "Brakes, Antiskid and Steering"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On alternate brakes, antiskid protection is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fully available to every wheel individually"
+   },
+   {
+    "id": "B",
+    "text": "Available only to laterally paired wheels"
+   },
+   {
+    "id": "C",
+    "text": "Completely absent in all cases"
+   },
+   {
+    "id": "D",
+    "text": "Replaced by the parking brake"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics schematics notes (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.4",
+    "locator": "'with the Alternate Brakes in use, Antiskid is only available to laterally paired wheels'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The degraded-mode rule in the material: autobrake requires full antiskid, but with alternate brakes in use, antiskid is available only to laterally paired wheels.",
+   "whyOthersAreWrong": {
+    "A": "Full individual-wheel antiskid belongs to the normal brake system.",
+    "C": "Antiskid is reduced, not absent.",
+    "D": "The parking brake is not an antiskid substitute."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "brakes",
+   "antiskid"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Brakes, Antiskid and Steering",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.4",
+    "title": "Brakes, Antiskid and Steering"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The centre hydraulic system is the primary source for:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Normal brakes"
+   },
+   {
+    "id": "B",
+    "text": "Alternate brakes"
+   },
+   {
+    "id": "C",
+    "text": "The parking brake only"
+   },
+   {
+    "id": "D",
+    "text": "Tyre inflation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre & Right schematics (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.4",
+    "locator": "Schematic users table: 'Alternate Brakes — Primary Source' (centre)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In the brake layering, the centre system is the primary source feeding the alternate brake system; normal brakes are the right/centre story of the schematics, and the reserve function sits below both.",
+   "whyOthersAreWrong": {
+    "A": "Alternate, not normal, brakes are the centre system's named primary role.",
+    "C": "The parking brake is not the centre system's defining user.",
+    "D": "Tyre inflation is a ground servicing task, not a hydraulic system output."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "brakes",
+   "hydraulics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.6",
+  "tcTopicTitle": "Gear and Hydraulics: The Degraded Picture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.6",
+    "title": "Gear and Hydraulics: The Degraded Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During alternate gear extension, the main gear trucks remain un-tilted. Why does the material call this out?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It changes the aircraft's paint scheme"
+   },
+   {
+    "id": "B",
+    "text": "The un-tilted truck state is the final signal for automatic speedbrake extension logic"
+   },
+   {
+    "id": "C",
+    "text": "It prevents the cargo doors opening"
+   },
+   {
+    "id": "D",
+    "text": "It disables the fuel pumps"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics schematics notes (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.6",
+    "locator": "'main gear trucks remain un-tilted during alternate gear extension, which is the final signal for the automatic speedbrake extension'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Truck tilt state feeds system logic: with alternate extension the trucks stay un-tilted, and that state is the final signal the automatic speedbrake extension uses.",
+   "whyOthersAreWrong": {
+    "A": "Truck tilt is a logic signal, not an appearance item.",
+    "C": "Cargo doors are unrelated to truck tilt.",
+    "D": "Fuel pumps are not controlled by gear truck position."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "gear",
+   "logic"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Hydraulic Servicing on the Transit",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.5",
+    "title": "Hydraulic Servicing on the Transit"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "This course does not name a hydraulic fluid specification for the 767 because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fluid type never matters"
+   },
+   {
+    "id": "B",
+    "text": "The extracted source text used for the course does not state one — so the lesson teaches the rule 'only the AMM-specified fluid' instead of inventing a name"
+   },
+   {
+    "id": "C",
+    "text": "Any oil may be used"
+   },
+   {
+    "id": "D",
+    "text": "Hydraulic systems use fuel as fluid"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics section (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.5",
+    "locator": "Hydraulics pages used in full; no fluid specification stated in extracted text",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Teach only what the source supports: the hydraulics text available states servicing thresholds and logic but no fluid spec, so the course teaches fluid discipline without fabricating a specification.",
+   "whyOthersAreWrong": {
+    "A": "Fluid type matters greatly — which is why it is never guessed.",
+    "C": "Substituting oils is prohibited practice.",
+    "D": "Hydraulic fluid is a dedicated fluid, never fuel."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "hydraulics",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "The Centre System and Its Pumps",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.2",
+    "title": "The Centre System and Its Pumps"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A centre electric pump's low output pressure is announced by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The FUEL CONFIG light"
+   },
+   {
+    "id": "B",
+    "text": "The pump PRESS light and a matching EICAS advisory (C HYD PRIM 1 or 2)"
+   },
+   {
+    "id": "C",
+    "text": "A cargo heat message"
+   },
+   {
+    "id": "D",
+    "text": "Nothing — pump pressure is unmonitored"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.2",
+    "locator": "'pump PRESS light illuminates and the EICAS advisory message C HYD PRIM 1 or C HYD PRIM 2 displays when the pump output pressure is low'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each centre primary pump has PRESS and OVHT lights backed by EICAS advisories, so pressure and temperature faults are both annunciated per pump.",
+   "whyOthersAreWrong": {
+    "A": "FUEL CONFIG belongs to the fuel system.",
+    "C": "Cargo heat messages concern cargo heating only.",
+    "D": "Pump pressure is monitored and annunciated."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "hydraulics",
+   "pumps"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Gear Architecture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.3",
+    "title": "Gear Architecture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Truck tilt sensors exist to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Measure tyre pressure"
+   },
+   {
+    "id": "B",
+    "text": "Tell other systems whether the main gear trucks are tilted or flat, feeding logic such as speedbrake extension"
+   },
+   {
+    "id": "C",
+    "text": "Steer the nose gear"
+   },
+   {
+    "id": "D",
+    "text": "Fill the reservoirs"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Landing Gear - Truck Tilt Sensors (landing_gear folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.3",
+    "locator": "Truck Tilt Sensors pages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Truck tilt is a sensed state used by system logic — the speedbrake example in the material depends on knowing the trucks' tilt condition.",
+   "whyOthersAreWrong": {
+    "A": "Tyre pressure is a separate servicing check.",
+    "C": "Steering is a nose gear function, hydraulically powered by the centre system.",
+    "D": "Reservoirs are filled by servicing, not by sensors."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "gear",
+   "sensors"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Brakes, Antiskid and Steering",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.4",
+    "title": "Brakes, Antiskid and Steering"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "'Reserve brakes and steering' share one protected supply because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are the same mechanism"
+   },
+   {
+    "id": "B",
+    "text": "Both are last-resort ground-control functions fed from the reservoir standpipe reserve"
+   },
+   {
+    "id": "C",
+    "text": "The APU powers both"
+   },
+   {
+    "id": "D",
+    "text": "They are only used in flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.4",
+    "locator": "Standpipe / Reserve Brakes and Steering paragraphs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Braking and steering are the two functions you cannot lose on the ground; the design feeds both from the standpipe-protected reserve so a centre leak cannot take them together.",
+   "whyOthersAreWrong": {
+    "A": "They are distinct functions sharing a protected fluid reserve.",
+    "C": "Their supply is hydraulic reserve fluid, not APU power.",
+    "D": "Both are ground functions — that is the point of the reserve."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "brakes",
+   "steering"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M05-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B767 Familiarization - Hydraulics & Landing Gear",
+  "tcTopicCode": "5.6",
+  "tcTopicTitle": "Gear and Hydraulics: The Degraded Picture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B767 Familiarization - Hydraulics & Landing Gear"
+   },
+   {
+    "code": "5.6",
+    "title": "Gear and Hydraulics: The Degraded Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "With the centre hydraulic system lost, which alternate paths does the material name?",
+  "options": [
+   {
+    "id": "A",
+    "text": "None — the aircraft cannot land"
+   },
+   {
+    "id": "B",
+    "text": "Alternate gear extension, alternate flap selection, and reserve brakes and steering"
+   },
+   {
+    "id": "C",
+    "text": "Only a gear-up landing"
+   },
+   {
+    "id": "D",
+    "text": "Passenger-operated backups"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics schematics - inoperative items (hydraulics folder)",
+    "area": "B767 Familiarization - Hydraulics & Landing Gear",
+    "topic": "5.6",
+    "locator": "'Landing Gear hydraulic operation INOP - Use Alternate Gear Extension … Flaps and Slats … Use Alternate Flap Selector'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The degraded map is explicit: gear by alternate extension, flaps/slats by the alternate flap selector, brakes and steering by the reserve function — degraded, but designed.",
+   "whyOthersAreWrong": {
+    "A": "Designed alternates exist for each major centre user.",
+    "C": "A gear-up landing is not the planned outcome.",
+    "D": "Backups are aircraft systems, not passenger tasks."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "hydraulics",
+   "degraded"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

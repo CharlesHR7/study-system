@@ -1,0 +1,1155 @@
+[
+ {
+  "id": "FAM-B727-M10-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "The APU From Zero",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.1",
+    "title": "The APU From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The 727 APU provides what, and when may it be used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Propulsion, in flight only"
+   },
+   {
+    "id": "B",
+    "text": "Electrical power and compressed air during ground activity — it may only be used when the airplane is on the ground"
+   },
+   {
+    "id": "C",
+    "text": "Hydraulic power, at any time"
+   },
+   {
+    "id": "D",
+    "text": "Emergency thrust after an engine failure"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 49 (Complemento_ATA_49.pdf)",
+    "area": "ATA 49 - APU",
+    "topic": "10.1",
+    "locator": "ATA 49, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU is a compact, self-contained unit that provides electrical power and compressed air during periods of airplane ground activity; it may only be used when the airplane is on the ground.",
+   "whyOthersAreWrong": {
+    "A": "The APU never propels the aircraft and is ground-only.",
+    "C": "Hydraulic power comes from the ATA 29 systems, not the APU.",
+    "D": "The APU provides no thrust."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "apu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "The APU From Zero",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.1",
+    "title": "The APU From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the APU mounted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the tailcone tip"
+   },
+   {
+    "id": "B",
+    "text": "Attached to the keel beam, mounted transversely immediately aft of the main landing gear wheel well forward bulkhead"
+   },
+   {
+    "id": "C",
+    "text": "Under the forward cargo compartment"
+   },
+   {
+    "id": "D",
+    "text": "On the No. 2 engine pylon"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 49 (Complemento_ATA_49.pdf)",
+    "area": "ATA 49 - APU",
+    "topic": "10.1",
+    "locator": "ATA 49, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU is attached to the airplane keel beam and is mounted transversely in the airplane immediately aft of the main landing gear wheel well forward bulkhead. Its generator is in the wheel well (Module 1).",
+   "whyOthersAreWrong": {
+    "A": "The tailcone is structure/aft fuselage, not the APU location.",
+    "C": "The forward cargo area is far from the wheel well/keel beam installation.",
+    "D": "The APU is an airframe installation, not mounted on an engine."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "apu",
+   "location"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "The APU From Zero",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.1",
+    "title": "The APU From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The APU engine is enclosed in what, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A fiberglass radome, for aerodynamics"
+   },
+   {
+    "id": "B",
+    "text": "A sound reducing stainless steel shroud, to protect the surroundings and contain the unit"
+   },
+   {
+    "id": "C",
+    "text": "A fuel tank, for cooling"
+   },
+   {
+    "id": "D",
+    "text": "An open frame, for access"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 49 (Complemento_ATA_49.pdf)",
+    "area": "ATA 49 - APU Engine",
+    "topic": "10.1",
+    "locator": "ATA 49, APU Engine description",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU engine is completely enclosed in a sound reducing stainless steel shroud — a protective, noise-reducing enclosure around the gas turbine.",
+   "whyOthersAreWrong": {
+    "A": "The APU is not in a radome.",
+    "C": "The shroud is an enclosure, not a tank.",
+    "D": "The unit is fully enclosed, not open-framed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "apu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "The APU From Zero",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.1",
+    "title": "The APU From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before disconnecting APU ignition components, the manual requires:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing special"
+   },
+   {
+    "id": "B",
+    "text": "Power removed for a minimum of 4 minutes, and after disconnecting the high tension lead, immediate shorting of the ignition unit terminal to ground to discharge the capacitors"
+   },
+   {
+    "id": "C",
+    "text": "The battery removed from the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "A fire extinguisher discharged into the shroud"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 49 (Complemento_ATA_49.pdf)",
+    "area": "ATA 49 - APU",
+    "topic": "10.1",
+    "locator": "ATA 49, Trouble Shooting, ignition warning",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ignition warning requires power removed for a minimum of 4 minutes before any disconnections, and complete discharge of the capacitors by immediately shorting the ignition unit terminal to ground after disconnecting the high tension lead. Ignition current can be fatal.",
+   "whyOthersAreWrong": {
+    "A": "Ignition work has explicit, strict precautions.",
+    "C": "Battery removal is not the stated procedure; the 4-minute and discharge steps are.",
+    "D": "Extinguishers are for fires, not for electrical discharge precautions."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "apu",
+   "ignition",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "The JT8D Installation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.2",
+    "title": "The JT8D Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is access provided to the side engines (No. 1 and No. 3) exterior components?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Through the cargo compartments"
+   },
+   {
+    "id": "B",
+    "text": "By hinged removable upper and lower cowl panels which may be opened from either side"
+   },
+   {
+    "id": "C",
+    "text": "Only by removing the engine"
+   },
+   {
+    "id": "D",
+    "text": "Through the airstair duct"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Power Plant",
+    "topic": "10.2",
+    "locator": "ATA 71, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Access to the side engine exterior components is provided by hinged removable upper and lower cowl panels which may be opened from either side. The center engine uses four hinged removable side cowl panels.",
+   "whyOthersAreWrong": {
+    "A": "Cargo compartments do not give engine access.",
+    "C": "Cowls provide the routine access; engine removal is a major task.",
+    "D": "The duct access panel above the airstairs serves the center engine inlet and nose dome."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "powerplant",
+   "access"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "The JT8D Installation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.2",
+    "title": "The JT8D Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are the center engine cowl panels joined and secured?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By screws around the full perimeter"
+   },
+   {
+    "id": "B",
+    "text": "Hinged at the top, joined at the underside by three hook latch fasteners, with safety latches at the top of each panel that trip into the locked position when closed and show locked/unlocked indication"
+   },
+   {
+    "id": "C",
+    "text": "By the airstair hinges"
+   },
+   {
+    "id": "D",
+    "text": "They are bonded in place"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Cowls",
+    "topic": "10.2",
+    "locator": "ATA 71, Center Engine Cowl Panels",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Center engine panels are hinged at the top by fittings on the support rib; three hook latch fasteners join opposite panels at the underside; two safety latches at the top of each panel prevent removal of an open cowl until depressed, trip automatically into the locked position on closing, and carry a locked/unlocked indicator.",
+   "whyOthersAreWrong": {
+    "A": "The panels use hinges, hook latches and safety latches — not a screwed perimeter.",
+    "C": "Airstair hinges belong to the door system.",
+    "D": "The panels are removable by design, not bonded."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "powerplant",
+   "cowls"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "The JT8D Installation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.2",
+    "title": "The JT8D Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Access to the center engine inlet and nose dome is gained through:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The forward cargo door"
+   },
+   {
+    "id": "B",
+    "text": "An access panel above the aft airstairs, in the center engine inlet duct"
+   },
+   {
+    "id": "C",
+    "text": "The vertical fin tip"
+   },
+   {
+    "id": "D",
+    "text": "A panel in the passenger cabin ceiling"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Power Plant",
+    "topic": "10.2",
+    "locator": "ATA 71, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Access to the center engine inlet and nose dome is gained through an access panel above the aft airstairs in the center engine inlet duct — the S-duct is entered from inside the aft fuselage.",
+   "whyOthersAreWrong": {
+    "A": "Cargo doors open the cargo compartments.",
+    "C": "The fin tip houses the HF antenna system.",
+    "D": "The inlet is reached from the airstair area, not the cabin ceiling."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "powerplant",
+   "access",
+   "center engine"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "The JT8D Installation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.2",
+    "title": "The JT8D Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which accessories are fitted to each JT8D engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A hydraulic pump on every engine and no starter"
+   },
+   {
+    "id": "B",
+    "text": "A constant speed drive unit, a pneumatic starter, and N1 and N2 tachometer generators; hydraulic pumps are on engines No. 1 and No. 2 only"
+   },
+   {
+    "id": "C",
+    "text": "An electric starter motor and a vacuum pump"
+   },
+   {
+    "id": "D",
+    "text": "A propeller governor"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Power Plant",
+    "topic": "10.2",
+    "locator": "ATA 71, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Major accessories on each engine include a constant speed drive unit, a pneumatic starter, and N1 and N2 tachometer generators; a generator is mounted on the CSD unit, and hydraulic pumps are installed on engines No. 1 and No. 2.",
+   "whyOthersAreWrong": {
+    "A": "Every engine has a pneumatic starter; hydraulic pumps are only on engines 1 and 2.",
+    "C": "Starting is pneumatic, and no vacuum pump is listed.",
+    "D": "The JT8D is a turbofan — there is no propeller or governor."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "powerplant",
+   "accessories"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "The JT8D Installation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.2",
+    "title": "The JT8D Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens to engine leakage fluids collected in the cowl drain system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are stored until the next overhaul"
+   },
+   {
+    "id": "B",
+    "text": "Drain holes and tubes collect them in a drain manifold to be exhausted overboard in flight"
+   },
+   {
+    "id": "C",
+    "text": "They are returned to the oil tank"
+   },
+   {
+    "id": "D",
+    "text": "They drain onto the ramp by design"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Cowls",
+    "topic": "10.2",
+    "locator": "ATA 71, Cowls, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The cowl panels are designed to be drip-free; drain holes and drain tubes in the lower cowl surfaces collect any engine leakage fluids in a drain manifold to be exhausted overboard in flight.",
+   "whyOthersAreWrong": {
+    "A": "Leakage is continuously drained overboard in flight, not stored.",
+    "C": "Leakage fluids are waste, never returned to the oil tank.",
+    "D": "The design intent is the opposite: drip-free cowls with controlled drainage."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "powerplant",
+   "drains"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Inside the JT8D",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.3",
+    "title": "Inside the JT8D"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the JT8D, what do N1 and N2 represent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two fuel pumps"
+   },
+   {
+    "id": "B",
+    "text": "The low-pressure spool speed (N1) and the high-pressure spool speed (N2) of the two-spool turbofan"
+   },
+   {
+    "id": "C",
+    "text": "Two generators"
+   },
+   {
+    "id": "D",
+    "text": "Navigation receivers 1 and 2"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 / ATA 77 - Indicating",
+    "topic": "10.3",
+    "locator": "ATA 71, para. 1.B; ATA 77, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The JT8D is a two-spool engine: N1 is the low-pressure compressor spool (with the fan) and N2 the high-pressure compressor spool. Tachometer generators for both are fitted to each engine, and the indicating system is ATA 77.",
+   "whyOthersAreWrong": {
+    "A": "Fuel is metered by the fuel control, driven from N2 rotation — but N1/N2 are spool speeds.",
+    "C": "Generators are driven through the CSD; N1/N2 are engine speeds.",
+    "D": "Navigation numbering is unrelated."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "jt8d",
+   "n1 n2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Inside the JT8D",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.3",
+    "title": "Inside the JT8D"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does engine starting rotate the N2 compressor specifically?",
+  "options": [
+   {
+    "id": "A",
+    "text": "N2 is the only spool with a tachometer"
+   },
+   {
+    "id": "B",
+    "text": "Rotation of the N2 compressor establishes airflow through the engine and also drives the engine fuel pump and fuel control to meter fuel to the combustion chamber"
+   },
+   {
+    "id": "C",
+    "text": "N1 cannot rotate during starting"
+   },
+   {
+    "id": "D",
+    "text": "The starter is connected to the fan"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Power Plant",
+    "topic": "10.3",
+    "locator": "ATA 71, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The starting system rotates the N2 compressor to establish a flow of air through the engine; N2 rotation also drives the engine fuel pump and fuel control, so fuel metering comes alive with N2 rotation — before ignition is even selected.",
+   "whyOthersAreWrong": {
+    "A": "Both N1 and N2 have tachometer generators.",
+    "C": "N1 rotates as airflow builds; the starter drives N2 by design.",
+    "D": "The pneumatic starter drives the N2 compressor through the accessory drive gear system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "jt8d",
+   "starting"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Inside the JT8D",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.3",
+    "title": "Inside the JT8D"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many combustion chambers does the JT8D ignition system serve?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One annular chamber"
+   },
+   {
+    "id": "B",
+    "text": "Nine can-annular combustion chambers"
+   },
+   {
+    "id": "C",
+    "text": "Three chambers, one per fuel nozzle group"
+   },
+   {
+    "id": "D",
+    "text": "Sixteen chambers"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 74 (Complemento_ATA_74.pdf)",
+    "area": "ATA 74 - Ignition",
+    "topic": "10.3",
+    "locator": "ATA 74-00, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ignition system initiates or sustains combustion of the fuel-air mixture in nine can-annular combustion chambers in the combustion section (ATA 74).",
+   "whyOthersAreWrong": {
+    "A": "The JT8D uses a can-annular arrangement, not a single annular chamber.",
+    "C": "The number is nine cans.",
+    "D": "Sixteen is not the JT8D combustor count."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "jt8d",
+   "combustion"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Engine Controls",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.4",
+    "title": "Engine Controls"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is an engine start controlled from the flight deck (ATA 76)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By three separate switches for starter, ignition and fuel"
+   },
+   {
+    "id": "B",
+    "text": "By a single start lever for each engine, which energizes the ignition system and initiates fuel flow (with the pneumatic starter providing rotation)"
+   },
+   {
+    "id": "C",
+    "text": "By the autopilot"
+   },
+   {
+    "id": "D",
+    "text": "By the ground crew only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 72/76 Aula slides (Aula_ATA72-76.pdf)",
+    "area": "ATA 76 - Engine Controls",
+    "topic": "10.4",
+    "locator": "Aula ATA 72-76, engine controls",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The start of each engine is performed by the use of a single start lever to energize the ignition system and to initiate the flow of fuel to the engine; rotation comes from the pneumatic starter (ATA 80).",
+   "whyOthersAreWrong": {
+    "A": "One start lever combines ignition energizing and fuel initiation.",
+    "C": "The autopilot has no engine starting function.",
+    "D": "Starting is a flight-deck controlled sequence (with ground crew in communication)."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "controls",
+   "starting"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Engine Controls",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.4",
+    "title": "Engine Controls"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What prevents simultaneous selection of forward and reverse thrust on a 727 engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A warning light"
+   },
+   {
+    "id": "B",
+    "text": "A mechanical interlock (bloqueio) between the forward and reverse thrust levers for each engine"
+   },
+   {
+    "id": "C",
+    "text": "The EPR indicator"
+   },
+   {
+    "id": "D",
+    "text": "Nothing — the crew must be careful"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 72/76 Aula slides (Aula_ATA72-76.pdf)",
+    "area": "ATA 76 - Engine Controls",
+    "topic": "10.4",
+    "locator": "Aula ATA 72-76, engine controls",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A mechanical blocking mechanism (interlock) prevents the simultaneous actuation of forward and reverse thrust levers for each engine; the reverse levers regulate fuel flow and actuate the thrust reverser.",
+   "whyOthersAreWrong": {
+    "A": "Protection is mechanical, not just an indication.",
+    "C": "EPR is an indicating parameter, not a control protection.",
+    "D": "A designed interlock exists."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "controls",
+   "reverser"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Engine Controls",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.4",
+    "title": "Engine Controls"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a start attempt, pneumatic pressure is OK but there is no N1 and no N2 indication. Following the source course's troubleshooting logic, the first thinking is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Replace the fuel control"
+   },
+   {
+    "id": "B",
+    "text": "Question rotation itself — is the engine turning at all (starter/drive path) — before suspecting fuel or ignition"
+   },
+   {
+    "id": "C",
+    "text": "Add more ignition energy"
+   },
+   {
+    "id": "D",
+    "text": "The indications must both be faulty"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 72/76 Aula slides (Aula_ATA72-76.pdf)",
+    "area": "ATA 76 - Troubleshooting example",
+    "topic": "10.4",
+    "locator": "Aula ATA 72-76, 'NO START' troubleshooting",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The course's troubleshooting example starts from the observation: pneumatic pressure OK, N1 and N2 without indication. Without rotation there is nothing for fuel or ignition to work with, so the starter and drive path are investigated first.",
+   "whyOthersAreWrong": {
+    "A": "Fuel control replacement without rotation evidence skips the first link of the start chain.",
+    "C": "Ignition cannot light an engine that is not turning.",
+    "D": "Two independent indications both dead is less likely than no rotation — and rotation is checked first."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "controls",
+   "troubleshooting"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "The APU From Zero",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.1",
+    "title": "The APU From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the APU's bleed air system supply (via the pneumatic system)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cabin pressurization in flight"
+   },
+   {
+    "id": "B",
+    "text": "Main engine starting and airplane air conditioning on the ground"
+   },
+   {
+    "id": "C",
+    "text": "Wing anti-icing in flight"
+   },
+   {
+    "id": "D",
+    "text": "Hydraulic pressurization"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 49 (Complemento_ATA_49.pdf)",
+    "area": "ATA 49 - APU",
+    "topic": "10.1",
+    "locator": "ATA 49, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU gas turbine compressor bleed system is connected to the airplane pneumatic system and supplies pneumatic power for main engine starting and airplane air conditioning (ATA 49/36/21).",
+   "whyOthersAreWrong": {
+    "A": "The APU is ground-only; in-flight pressurization uses engine bleed.",
+    "C": "Anti-icing uses engine bleed air from engines 1 and 3.",
+    "D": "Hydraulics are pressurized by engine/electric pumps (ATA 29)."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "apu",
+   "bleed"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.5",
+  "tcTopicTitle": "APU and Engines on the Ground",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.5",
+    "title": "APU and Engines on the Ground"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the correct ground start chain on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Battery → electric starter → all engines at once"
+   },
+   {
+    "id": "B",
+    "text": "APU air starts the first engine; that engine's bleed air, through the distribution system, starts the other two"
+   },
+   {
+    "id": "C",
+    "text": "Ground cart starts all three simultaneously"
+   },
+   {
+    "id": "D",
+    "text": "Engines can only be started in flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Pneumatics",
+    "topic": "10.5",
+    "locator": "ATA 36, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU supplies high-pressure air to the starters for the first start; upon starting of one engine, high-pressure air from that engine's bleeds is supplied through the bleed distribution system to the other two engine starters (ATA 36).",
+   "whyOthersAreWrong": {
+    "A": "Starters are pneumatic, not electric, and engines start one at a time.",
+    "C": "A cart can substitute for the APU, but the sequence is still one engine, then cross-bleed.",
+    "D": "Engines are normally started on the ground."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "starting",
+   "apu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M10-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "B727 Familiarization - APU and JT8D",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "The JT8D Installation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "B727 Familiarization - APU and JT8D"
+   },
+   {
+    "code": "10.2",
+    "title": "The JT8D Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The left forward cowl panel of the center engine has two access doors. What are they for?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel and hydraulic servicing"
+   },
+   {
+    "id": "B",
+    "text": "Servicing the engine oil tank, and manually operating the starter shutoff valve"
+   },
+   {
+    "id": "C",
+    "text": "Oxygen and water servicing"
+   },
+   {
+    "id": "D",
+    "text": "Cargo loading"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Cowls",
+    "topic": "10.2",
+    "locator": "ATA 71, Center Engine Cowl Panels, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The left forward cowl panel is provided with an access door to facilitate servicing the engine oil tank, and an access door to manually operate the starter shutoff valve.",
+   "whyOthersAreWrong": {
+    "A": "The named doors are for oil tank servicing and the starter shutoff valve.",
+    "C": "Oxygen/water servicing points are elsewhere (and oxygen is outside this course's sources).",
+    "D": "Cargo doors are fuselage doors (ATA 52)."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "powerplant",
+   "access",
+   "oil"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

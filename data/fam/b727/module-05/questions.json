@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "FAM-B727-M05-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Pneumatics From Zero",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.1",
+    "title": "Pneumatics From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The pneumatic system of the 727 supplies high-temperature compressed air mainly for:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel pressurization and oil cooling"
+   },
+   {
+    "id": "B",
+    "text": "Air conditioning and pressurization, and for engine starting"
+   },
+   {
+    "id": "C",
+    "text": "Brake actuation and gear retraction"
+   },
+   {
+    "id": "D",
+    "text": "Cargo door operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Pneumatics",
+    "topic": "5.1",
+    "locator": "ATA 36, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bleed air from the 8th and 13th compressor stages serves air conditioning and pressurization, and engine starting; the 13th-stage bleed of engines 1 and 3 also supplies thermal anti-icing.",
+   "whyOthersAreWrong": {
+    "A": "Fuel and oil systems are engine-local systems, not pneumatic users.",
+    "C": "Gear and brakes are hydraulic (ATA 29/32).",
+    "D": "Doors are manual or hydraulic on this aircraft, not pneumatic-system users."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pneumatics",
+   "bleed"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Pneumatics From Zero",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.1",
+    "title": "Pneumatics From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about the center (No. 2) engine bleed is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It supplies 13th-stage air for anti-icing"
+   },
+   {
+    "id": "B",
+    "text": "It supplies air conditioning air from the 8th stage only, and has no precooler or air cleaner"
+   },
+   {
+    "id": "C",
+    "text": "It has a precooler but no air cleaner"
+   },
+   {
+    "id": "D",
+    "text": "It supplies no bleed air at all"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Pneumatics",
+    "topic": "5.1",
+    "locator": "ATA 36, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The No. 2 engine supplies air for the air conditioning system only from the 8th stage bleed, and it does not have a precooler or air cleaner. Engines 1 and 3 have both, and their 13th stage also feeds anti-icing.",
+   "whyOthersAreWrong": {
+    "A": "13th-stage anti-ice supply comes from engines No. 1 and No. 3.",
+    "C": "No. 2 has neither precooler nor air cleaner.",
+    "D": "No. 2 does supply 8th-stage air conditioning bleed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pneumatics",
+   "bleed"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Pneumatics From Zero",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.1",
+    "title": "Pneumatics From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When is 13th-stage bleed air used for air conditioning?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Never — it is only for starting"
+   },
+   {
+    "id": "B",
+    "text": "When the supply of 8th-stage bleed air is not adequate to meet air conditioning demand"
+   },
+   {
+    "id": "C",
+    "text": "Only on the ground"
+   },
+   {
+    "id": "D",
+    "text": "Only above 35,000 ft"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Pneumatics",
+    "topic": "5.1",
+    "locator": "ATA 36, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The main supply is 8th-stage bleed; when 8th-stage air is not adequate to meet air conditioning system demands, 13th-stage bleed air is used.",
+   "whyOthersAreWrong": {
+    "A": "13th-stage air is a normal supplement for air conditioning and the anti-ice supply.",
+    "C": "Stage selection depends on demand and power setting, not on ground/flight alone.",
+    "D": "No altitude-only rule is stated; demand decides."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pneumatics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Bleed Air Distribution",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.2",
+    "title": "Bleed Air Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the bleed distribution system, the left-hand air conditioning system normally takes air from, and the right-hand system from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both from engine No. 2"
+   },
+   {
+    "id": "B",
+    "text": "Left from engine No. 1, right from engine No. 3"
+   },
+   {
+    "id": "C",
+    "text": "Left from engine No. 3, right from engine No. 1"
+   },
+   {
+    "id": "D",
+    "text": "Both from the APU"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Bleed Distribution",
+    "topic": "5.2",
+    "locator": "ATA 36, Bleed Distribution, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The right-hand air conditioning system takes air from the No. 3 engine and the left-hand system from the No. 1 engine; the systems are interconnected by a cross-fuselage duct with two isolation valves, and No. 2's air enters between the isolation valves.",
+   "whyOthersAreWrong": {
+    "A": "No. 2 feeds between the isolation valves; it is not the normal source for both sides.",
+    "C": "The sides are reversed in this statement.",
+    "D": "The APU is a ground source feeding the manifold, not the normal in-flight side source."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pneumatics",
+   "distribution"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Bleed Air Distribution",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.2",
+    "title": "Bleed Air Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the check valve on each 8th-stage bleed duct prevent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Overheating of the precooler"
+   },
+   {
+    "id": "B",
+    "text": "Reverse flow of high-stage bleed air into the 8th-stage engine port"
+   },
+   {
+    "id": "C",
+    "text": "Cabin depressurization"
+   },
+   {
+    "id": "D",
+    "text": "Starter over-speed"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Bleed Distribution",
+    "topic": "5.2",
+    "locator": "ATA 36, Bleed Distribution, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A check valve on the 8th-stage bleed duct of each engine prevents reverse flow of the high spool (13th-stage) bleed air into the 8th-stage engine port.",
+   "whyOthersAreWrong": {
+    "A": "Temperature is controlled by the precooler system, not the check valve.",
+    "C": "Cabin pressure is controlled by the outflow valve (ATA 21).",
+    "D": "Starter protection is part of the starting system (ATA 80)."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "pneumatics",
+   "valves"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Bleed Air Distribution",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.2",
+    "title": "Bleed Air Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The precooler system reduces bleed air temperature to approximately:",
+  "options": [
+   {
+    "id": "A",
+    "text": "100°F"
+   },
+   {
+    "id": "B",
+    "text": "350°F"
+   },
+   {
+    "id": "C",
+    "text": "600°F"
+   },
+   {
+    "id": "D",
+    "text": "It raises the temperature"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Precooler",
+    "topic": "5.2",
+    "locator": "ATA 36, Precooler, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Two precooler systems (engines No. 1 and No. 3) reduce the temperature of the high-pressure bleed air supplied to the air conditioning system to approximately 350°F. Center engine bleed is not temperature controlled.",
+   "whyOthersAreWrong": {
+    "A": "350°F is the target, not 100°F.",
+    "C": "600°F is above the controlled value.",
+    "D": "A precooler cools the air; it never heats it."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pneumatics",
+   "precooler"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Air Conditioning From Zero",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.3",
+    "title": "Air Conditioning From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which air sources can supply the air conditioning system during ground operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Engine bleed air only"
+   },
+   {
+    "id": "B",
+    "text": "Engine bleed air, the APU, a ground pneumatic supply cart, or a ground conditioned air supply cart"
+   },
+   {
+    "id": "C",
+    "text": "The APU only"
+   },
+   {
+    "id": "D",
+    "text": "Passenger cabin recirculation only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 21 (Complemento_1_ATA_21.pdf / Complemento_2__ATA_21.pdf)",
+    "area": "ATA 21 - Air Conditioning",
+    "topic": "5.3",
+    "locator": "ATA 21, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In flight the supply is engine bleed air; on the ground it can come from engine bleed air, the APU, a ground pneumatic cart, or a ground conditioned air cart.",
+   "whyOthersAreWrong": {
+    "A": "Ground carts and the APU are also valid ground sources.",
+    "C": "The APU is one of four ground options.",
+    "D": "Recirculation is not listed as a supply source."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "air conditioning",
+   "sources"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Air Conditioning From Zero",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.3",
+    "title": "Air Conditioning From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the outflow valve control cabin pressure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It pumps air into the cabin"
+   },
+   {
+    "id": "B",
+    "text": "It is regulated to exhaust only the additional quantity of air required to maintain the desired cabin pressure"
+   },
+   {
+    "id": "C",
+    "text": "It is always fully closed in flight"
+   },
+   {
+    "id": "D",
+    "text": "It controls the pack temperature"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 21 (Complemento_1_ATA_21.pdf / Complemento_2__ATA_21.pdf)",
+    "area": "ATA 21 - Air Conditioning",
+    "topic": "5.3",
+    "locator": "ATA 21, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "All other outlets together pass less air than enters from the air conditioning system; the outflow valve is regulated to exhaust only the additional quantity required to maintain the desired pressure in the cabin.",
+   "whyOthersAreWrong": {
+    "A": "Inflow comes from the packs; the outflow valve only exhausts.",
+    "C": "A fully closed outflow valve would let pressure rise uncontrolled.",
+    "D": "Temperature is set by mixing cold pack air with warm air, not by the outflow valve."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pressurization",
+   "outflow"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Air Conditioning From Zero",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.3",
+    "title": "Air Conditioning From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cargo heat outflow valve normally remains open. Why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To pressurize the cargo compartment separately"
+   },
+   {
+    "id": "B",
+    "text": "To provide warmth around the forward cargo compartment — it may be closed by a switch on the third crewman's panel"
+   },
+   {
+    "id": "C",
+    "text": "To cool the electronics compartment"
+   },
+   {
+    "id": "D",
+    "text": "To vent fuel vapours"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 21 (Complemento_1_ATA_21.pdf / Complemento_2__ATA_21.pdf)",
+    "area": "ATA 21 - Air Conditioning",
+    "topic": "5.3",
+    "locator": "ATA 21, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The cargo heat outflow valve normally remains open to provide warmth around the forward cargo compartment, but it may be closed by a switch on the third crewman's panel.",
+   "whyOthersAreWrong": {
+    "A": "Cargo compartments share the cabin pressure vessel; this valve is about heat flow.",
+    "C": "Equipment cooling has its own outlets.",
+    "D": "Fuel vapour venting is part of the fuel system (ATA 28)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "air conditioning",
+   "cargo"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Packs and Auto Pack Trip",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.4",
+    "title": "Packs and Auto Pack Trip"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the 727 air conditioning system have a flow multiplier?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase cabin pressure on the ground"
+   },
+   {
+    "id": "B",
+    "text": "Because the APU does not deliver enough air to run both cooling packs; the multiplier increases flow enough to use both packs"
+   },
+   {
+    "id": "C",
+    "text": "To multiply electrical power for the packs"
+   },
+   {
+    "id": "D",
+    "text": "To speed up engine starting"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 21 (Complemento_1_ATA_21.pdf / Complemento_2__ATA_21.pdf)",
+    "area": "ATA 21 - Flow Multiplier",
+    "topic": "5.4",
+    "locator": "ATA 21, Flow Multiplier, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU does not deliver enough air to permit the use of both cooling packs; the flow multiplier increases the flow enough to allow the use of both cooling packs on APU air.",
+   "whyOthersAreWrong": {
+    "A": "Cabin pressure is set by the outflow valve, not the multiplier.",
+    "C": "The multiplier is a pneumatic device, not electrical.",
+    "D": "Starting uses manifold air directly; the multiplier serves the packs."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "air conditioning",
+   "apu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Packs and Auto Pack Trip",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.4",
+    "title": "Packs and Auto Pack Trip"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the auto pack trip system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To shut down air conditioning automatically on loss of engine power during takeoff, conserving bleed air for the remaining power"
+   },
+   {
+    "id": "B",
+    "text": "To trip the packs off whenever the APU starts"
+   },
+   {
+    "id": "C",
+    "text": "To protect the packs from freezing on the ground"
+   },
+   {
+    "id": "D",
+    "text": "To switch packs during cruise"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 21 (Complemento_1_ATA_21.pdf / Complemento_2__ATA_21.pdf)",
+    "area": "ATA 21 - Auto Pack Trip",
+    "topic": "5.4",
+    "locator": "ATA 21, Auto Pack Trip, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The auto pack trip provides automatic shutdown of the air conditioning system in the event of a loss of engine power during takeoff, conserving engine bleed air to allow maximum use of remaining power to complete the takeoff.",
+   "whyOthersAreWrong": {
+    "B": "The trigger is engine power loss at takeoff, not APU starting.",
+    "C": "Ground freezing protection is not the system's purpose.",
+    "D": "It is an emergency takeoff function, not a cruise switching function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "air conditioning",
+   "pack trip"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Packs and Auto Pack Trip",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.4",
+    "title": "Packs and Auto Pack Trip"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During an auto pack trip, what happens to the air conditioning system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both packs run at maximum cooling"
+   },
+   {
+    "id": "B",
+    "text": "Forward pack valves and pack flow control/shutoff valves close, cooling fans shut down, fan inlet doors close and mixing valves drive to full cold"
+   },
+   {
+    "id": "C",
+    "text": "Only the cabin lights dim"
+   },
+   {
+    "id": "D",
+    "text": "The outflow valve opens fully and stays open"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 21 (Complemento_1_ATA_21.pdf / Complemento_2__ATA_21.pdf)",
+    "area": "ATA 21 - Auto Pack Trip",
+    "topic": "5.4",
+    "locator": "ATA 21, Auto Pack Trip, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Automatic shutdown consists of closing the forward pack valves and pack flow control and shutoff valves, shutting down the left and right cooling fans, closing fan inlet doors, and driving the mixing valves to full cold.",
+   "whyOthersAreWrong": {
+    "A": "The system shuts down; it does not run harder.",
+    "C": "Lighting is not part of the pack trip sequence.",
+    "D": "The outflow valve is not driven fully open by a pack trip."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "air conditioning",
+   "pack trip"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Pneumatics From Zero",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.1",
+    "title": "Pneumatics From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Once one engine is running, how can the other engines be started pneumatically?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They cannot; each needs a ground cart"
+   },
+   {
+    "id": "B",
+    "text": "High-pressure air from the running engine's bleeds is supplied through the bleed distribution system to the other engines' starters"
+   },
+   {
+    "id": "C",
+    "text": "By the battery alone"
+   },
+   {
+    "id": "D",
+    "text": "By hand cranking"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Pneumatics",
+    "topic": "5.1",
+    "locator": "ATA 36, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU supplies air for the first start; upon starting of one engine, high-pressure air is supplied from that engine's bleeds through the engine bleed distribution system to the other two engine starters.",
+   "whyOthersAreWrong": {
+    "A": "Cross-bleed starting through the manifold is a designed function.",
+    "C": "Starters are pneumatic, not battery-driven.",
+    "D": "Hand cranks are the manual landing gear extension system (ATA 32), not an engine starting method."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pneumatics",
+   "starting"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Air Conditioning From Zero",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.3",
+    "title": "Air Conditioning From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engines No. 1 and No. 3 furnish air conditioning air from which compressor stages?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1st or 5th stage"
+   },
+   {
+    "id": "B",
+    "text": "8th or 13th stage, depending on engine power setting and air conditioning demand"
+   },
+   {
+    "id": "C",
+    "text": "13th stage only"
+   },
+   {
+    "id": "D",
+    "text": "Fan discharge air"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 21 (Complemento_1_ATA_21.pdf / Complemento_2__ATA_21.pdf)",
+    "area": "ATA 21 - Air Conditioning",
+    "topic": "5.3",
+    "locator": "ATA 21, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engines No. 1 and 3 furnish eighth or thirteenth stage air, depending on engine power setting and air conditioning demand, for air conditioning during normal operation.",
+   "whyOthersAreWrong": {
+    "A": "The bleed stages are the 8th and 13th.",
+    "C": "8th stage is the main supply; 13th supplements it.",
+    "D": "Bleed air is compressor bleed, not fan air."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "bleed",
+   "stages"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Bleed Air Distribution",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.2",
+    "title": "Bleed Air Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The two bleed isolation valves are controlled from switches marked ENGINE 2/APU BLEED. Where are those switches?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the overhead panel P5"
+   },
+   {
+    "id": "B",
+    "text": "On the third crewman's instrument panel"
+   },
+   {
+    "id": "C",
+    "text": "On the external power panel"
+   },
+   {
+    "id": "D",
+    "text": "On the aft airstair control"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Bleed Distribution",
+    "topic": "5.2",
+    "locator": "ATA 36, Bleed Distribution, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Both isolation valves are electrically controlled from two switches marked ENGINE 2/APU BLEED on the third crewman's instrument panel.",
+   "whyOthersAreWrong": {
+    "A": "P5 carries other system controls, but these switches are at the flight engineer's panel.",
+    "C": "The external panel is for ground power connection.",
+    "D": "The airstair control is a door control, unrelated to bleed air."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "pneumatics",
+   "panels"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M05-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "B727 Familiarization - Air Conditioning and Pneumatics",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Pressurization in One Picture",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "B727 Familiarization - Air Conditioning and Pneumatics"
+   },
+   {
+    "code": "5.5",
+    "title": "Pressurization in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At fam level, cabin pressurization on the 727 is best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A sealed cabin with no air exchange"
+   },
+   {
+    "id": "B",
+    "text": "Conditioned air flowing in from the packs while the outflow valve meters the exhaust to hold the desired pressure"
+   },
+   {
+    "id": "C",
+    "text": "Pressure provided by the hydraulic systems"
+   },
+   {
+    "id": "D",
+    "text": "A vacuum pump drawing air out at altitude"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 21 (Complemento_1_ATA_21.pdf / Complemento_2__ATA_21.pdf)",
+    "area": "ATA 21 - Air Conditioning",
+    "topic": "5.5",
+    "locator": "ATA 21, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pressurization is a controlled balance: packs supply conditioned air, minor outlets pass a limited amount, and the regulated outflow valve exhausts the additional quantity required to maintain the desired cabin pressure.",
+   "whyOthersAreWrong": {
+    "A": "Air continuously flows through the cabin; it is not sealed.",
+    "C": "Hydraulics power flight controls and gear, not pressurization.",
+    "D": "No vacuum pump is involved; pressure is held by restricting outflow."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pressurization"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

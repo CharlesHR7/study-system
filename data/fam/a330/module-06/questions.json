@@ -1,0 +1,771 @@
+[
+ {
+  "id": "FAM-A330-M06-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Why Inerting Exists: The Risk and the Rules",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.1",
+    "title": "Why Inerting Exists: The Risk and the Rules"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The flammability reduction system attacks which leg of the tank fire problem?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fuel vapour — by removing fuel from the centre tank"
+   },
+   {
+    "id": "B",
+    "text": "The oxygen — by reducing the tank's oxygen concentration below the level that sustains ignition"
+   },
+   {
+    "id": "C",
+    "text": "The ignition sources — by removing all electrical equipment near the tank"
+   },
+   {
+    "id": "D",
+    "text": "The temperature — by refrigerating the fuel"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.1",
+    "locator": "FRS concept",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Vapour and possible ignition sources cannot be fully eliminated, so the Airbus FRS removes the oxygen leg: it feeds the tank oxygen-depleted air so a flame cannot be sustained.",
+   "whyOthersAreWrong": {
+    "A": "The fuel stays; it is the oxygen content of the tank atmosphere that is changed.",
+    "C": "Ignition-source control exists in design, but the FRS itself works on oxygen.",
+    "D": "Temperature/pressure modulate flammability, but the system does not refrigerate fuel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ftis",
+   "concept"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Why Inerting Exists: The Risk and the Rules",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.1",
+    "title": "Why Inerting Exists: The Risk and the Rules"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The FAA final rule requiring flammability reduction means was issued in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1996, after the Long Island accident"
+   },
+   {
+    "id": "B",
+    "text": "July 2008"
+   },
+   {
+    "id": "C",
+    "text": "December 2010, with no retrofit requirement"
+   },
+   {
+    "id": "D",
+    "text": "2019, for the A350 only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.1",
+    "locator": "Regulatory background",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The presentation records the FAA final rule as issued 21 July 2008, with forward-fit and retrofit requirements for the affected passenger fleet.",
+   "whyOthersAreWrong": {
+    "A": "1996 was the year of the Long Island centre-tank accident, not of the final rule.",
+    "C": "The rule predates December 2010 and did include retrofit requirements.",
+    "D": "The rule concerned the existing transport fleet types, not one new type in 2019."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ftis",
+   "regulation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "The Concept: Air Separation and the 12% Line",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.2",
+    "title": "The Concept: Air Separation and the 12% Line"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Below what oxygen concentration can sustained ignition not be sustained, per the FAA guidance cited?",
+  "options": [
+   {
+    "id": "A",
+    "text": "21%"
+   },
+   {
+    "id": "B",
+    "text": "12%"
+   },
+   {
+    "id": "C",
+    "text": "25%"
+   },
+   {
+    "id": "D",
+    "text": "5% in all conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.2",
+    "locator": "FRS concept",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Airbus FRS reduces oxygen concentration below 12% — the value below which, per the cited FAA guidance, sustained ignition cannot be sustained.",
+   "whyOthersAreWrong": {
+    "A": "21% is the oxygen content of normal air — fully flammable territory.",
+    "C": "About 25% describes the oxygen-rich waste stream, the opposite of inerting.",
+    "D": "The cited threshold is 12%; the depleted stream itself runs about 1–12%."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ftis",
+   "concept"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "The Concept: Air Separation and the 12% Line",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.2",
+    "title": "The Concept: Air Separation and the 12% Line"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Air Separation Module (ASM) is best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A small turbine compressor"
+   },
+   {
+    "id": "B",
+    "text": "A molecular filter with no moving parts, splitting air into an oxygen-depleted stream and an oxygen-rich stream"
+   },
+   {
+    "id": "C",
+    "text": "A chemical oxygen generator"
+   },
+   {
+    "id": "D",
+    "text": "A nitrogen bottle that must be refilled"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.2",
+    "locator": "FRS concept - ASM",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ASM is a molecular filter with no moving parts. Fed with air (~21% O2) it produces an oxygen-depleted stream (~1–12% O2) for the tank and an oxygen-rich waste stream (~25–30% O2) exhausted overboard.",
+   "whyOthersAreWrong": {
+    "A": "There is no rotating machinery in the ASM.",
+    "C": "No chemical generation is involved; the ASM separates air.",
+    "D": "The system generates inerting gas continuously from air — no refillable nitrogen bottles."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ftis",
+   "asm"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "The Concept: Air Separation and the 12% Line",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.2",
+    "title": "The Concept: Air Separation and the 12% Line"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens to the oxygen-rich stream from the ASM?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is fed to the tank to pressurize it"
+   },
+   {
+    "id": "B",
+    "text": "It is exhausted overboard as waste — it must never be routed into the tank"
+   },
+   {
+    "id": "C",
+    "text": "It is stored for passenger oxygen"
+   },
+   {
+    "id": "D",
+    "text": "It is burned in the APU"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.2",
+    "locator": "FRS concept",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The oxygen-rich stream (about 25–30% O2) is the waste product, discharged through the exhaust. Only the oxygen-depleted stream goes to the tank, via the check valve and in-tank housing.",
+   "whyOthersAreWrong": {
+    "A": "Feeding oxygen-rich air to the tank would defeat the entire system.",
+    "C": "Passenger oxygen is a separate system, unrelated to the FTIS waste stream.",
+    "D": "The waste stream is exhausted, not consumed by the APU."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ftis",
+   "asm"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "The Two Halves: CSAS and IGGS",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.3",
+    "title": "The Two Halves: CSAS and IGGS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the CSAS responsible for?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Generating the inert gas in the ASM"
+   },
+   {
+    "id": "B",
+    "text": "Conditioning the service air for the ASM — isolation valve, ozone converter, heat exchanger, hot air bypass valve, sensors and its controller"
+   },
+   {
+    "id": "C",
+    "text": "Distributing inert gas inside the tank"
+   },
+   {
+    "id": "D",
+    "text": "Monitoring the oxygen content in the tank"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.3",
+    "locator": "Airbus solution - CSAS",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "CSAS (ATA 21 side) conditions the supply air: isolation valve, ozone converter, ECS-integrated heat exchanger in the ram air channel, hot air bypass valve and T/P sensors under the CSAS controller — so the ASM gets air it can work with, for a long life.",
+   "whyOthersAreWrong": {
+    "A": "Inert gas generation is the IGGS side, where the ASM lives.",
+    "C": "In-tank distribution is downstream of the IGGS, through the check valve and in-tank housing.",
+    "D": "Oxygen sensing sits on the IGGS side of the architecture."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ftis",
+   "csas"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "The Two Halves: CSAS and IGGS",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.3",
+    "title": "The Two Halves: CSAS and IGGS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which components are found on the IGGS pallet?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The ozone converter and the ECS heat exchanger"
+   },
+   {
+    "id": "B",
+    "text": "The filter, gate valve, ASM(s), dual flow shut-off valve, oxygen sensor and sensors, under the IGGS controller"
+   },
+   {
+    "id": "C",
+    "text": "The fuel pumps and quantity probes"
+   },
+   {
+    "id": "D",
+    "text": "The pack flow control valves"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.3",
+    "locator": "Airbus solution - IGGS",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The IGGS pallet (ATA 47 side) groups the filter, gate (isolation) valve, ASM(s), DFSOV with off/low/mid/high flow states, oxygen sensor and pressure/temperature sensors, supervised by the IGGS controller.",
+   "whyOthersAreWrong": {
+    "A": "The ozone converter and heat exchanger belong to the CSAS conditioning side.",
+    "C": "Fuel pumps/probes are fuel-system (ATA 28) equipment, not FTIS pallet items.",
+    "D": "Pack valves belong to air conditioning, not to the IGGS."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ftis",
+   "iggs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "The Two Halves: CSAS and IGGS",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.3",
+    "title": "The Two Halves: CSAS and IGGS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is a dual flapper check valve fitted between the IGGS and the tank?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To measure oxygen content"
+   },
+   {
+    "id": "B",
+    "text": "To deliver the oxygen-depleted air into the tank while preventing fuel or vapour from flowing back toward the system"
+   },
+   {
+    "id": "C",
+    "text": "To cool the inerting air"
+   },
+   {
+    "id": "D",
+    "text": "To shut off the bleed supply"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.3",
+    "locator": "Airbus solution - schematic",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The dual flapper check valve and the in-tank housing pass inerting gas into the tank and block any return flow of fuel or vapour into the distribution system.",
+   "whyOthersAreWrong": {
+    "A": "Oxygen content is measured by the oxygen sensor, not the check valve.",
+    "C": "Cooling is the CSAS heat exchanger's job.",
+    "D": "Bleed shutoff is the isolation/gate and dual flow shut-off valves' role."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ftis",
+   "iggs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "The A330/A340 Installation: What Is Different",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.4",
+    "title": "The A330/A340 Installation: What Is Different"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the A330/A340 FTIS installation differ from the A320's, per the presentation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It uses a completely different architecture"
+   },
+   {
+    "id": "B",
+    "text": "Same architecture as the A320, but with 2 ASMs"
+   },
+   {
+    "id": "C",
+    "text": "It has no CSAS"
+   },
+   {
+    "id": "D",
+    "text": "It uses nitrogen bottles instead of ASMs"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.4",
+    "locator": "Airbus solution - A330/A340 installation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The presentation states the A330/A340 installation is the same architecture as the A320 but with two ASMs on the IGGS pallet (the A320 has one). Controllers and sensors are common part numbers across the family.",
+   "whyOthersAreWrong": {
+    "A": "The architecture — CSAS plus IGGS — is explicitly the same.",
+    "C": "CSAS conditioning is part of the A330/A340 installation as well.",
+    "D": "Both installations are ASM-based; there are no nitrogen bottles."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ftis",
+   "a330"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "The A330/A340 Installation: What Is Different",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.4",
+    "title": "The A330/A340 Installation: What Is Different"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about this module's FTIS source is correct and important?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It contains the full A330 FTIS servicing and MEL procedures"
+   },
+   {
+    "id": "B",
+    "text": "It is a programme-level overview: it contains no A330 servicing procedure, sensor check values, MEL detail or BITE test for the FTIS — so the course teaches and tests none"
+   },
+   {
+    "id": "C",
+    "text": "It is an A330 AMM chapter"
+   },
+   {
+    "id": "D",
+    "text": "It was written after the A330neo entered service"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.4",
+    "locator": "Whole document - scope",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The presentation is an overview from the rule-making era. Servicing, dispatch and test detail for the FTIS exist only in the A330 AMM/TSM/MEL — this course deliberately teaches recognition and architecture, not FTIS tasks.",
+   "whyOthersAreWrong": {
+    "A": "No servicing or MEL procedure is in the document.",
+    "C": "It is a presentation (Ref. SA47PR1017824), not an AMM chapter.",
+    "D": "Its content dates from the FAA/EASA rule-making period around 2008–2010."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ftis",
+   "sources",
+   "thin-source"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Why Inerting Exists: The Risk and the Rules",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.1",
+    "title": "Why Inerting Exists: The Risk and the Rules"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which accidents does the presentation cite in its regulatory background?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only runway excursion accidents"
+   },
+   {
+    "id": "B",
+    "text": "Centre tank explosions at Manila (1991), Long Island (1996) and Bangkok (2001)"
+   },
+   {
+    "id": "C",
+    "text": "Three cargo fire accidents"
+   },
+   {
+    "id": "D",
+    "text": "Engine uncontained failures"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.1",
+    "locator": "Regulatory background",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The background section is built on the centre-tank explosion accidents at Manila, Long Island and Bangkok — the events that drove flammability reduction regulation, even though Airbus types had no similar accident in some 150 million flight hours.",
+   "whyOthersAreWrong": {
+    "A": "The cited events are fuel tank explosions, not runway events.",
+    "C": "The driver was centre tank explosion risk, not cargo fire history.",
+    "D": "Engine failures are not the background of the flammability rule."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ftis",
+   "regulation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M06-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "06",
+  "tcSectionTitle": "A330 Familiarization - Fuel Tank Inerting (FTIS)",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "The Two Halves: CSAS and IGGS",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "A330 Familiarization - Fuel Tank Inerting (FTIS)"
+   },
+   {
+    "code": "6.3",
+    "title": "The Two Halves: CSAS and IGGS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The CSAS heat exchanger / temperature control module is integrated with the ECS in which location, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the wing root, to use fuel as a heat sink"
+   },
+   {
+    "id": "B",
+    "text": "In the ECS ram air channel — the chosen optimisation to reduce weight and ram-air drag"
+   },
+   {
+    "id": "C",
+    "text": "Above the centre tank, to warm the fuel"
+   },
+   {
+    "id": "D",
+    "text": "In the APU bay, to use exhaust heat"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FTIS.pdf - Airbus Flammability Reduction System presentation (Ref. SA47PR1017824)",
+    "area": "ATA 47 - Fuel Tank Inerting / FRS",
+    "topic": "6.3",
+    "locator": "Airbus solution - optimisation / CSAS installation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The presentation's selected architecture integrates the CSAS heat exchanger with the ECS, the temperature control module mounted in the ram air channel — the lightest option with no added aircraft drag among those compared.",
+   "whyOthersAreWrong": {
+    "A": "Fuel heat-sink cooling is not the architecture presented.",
+    "C": "Warming the fuel is the opposite of the conditioning goal.",
+    "D": "The APU bay plays no part in the CSAS installation described."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ftis",
+   "csas"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

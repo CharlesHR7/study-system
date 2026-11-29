@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "FAM-B727-M02-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Communications From Zero",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.1",
+    "title": "Communications From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which communication system is used for long-distance (oceanic) voice communication on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "VHF communication"
+   },
+   {
+    "id": "B",
+    "text": "HF communication"
+   },
+   {
+    "id": "C",
+    "text": "Passenger address"
+   },
+   {
+    "id": "D",
+    "text": "Service interphone"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 23 (23_086_1632267907.pdf)",
+    "area": "ATA 23 - Communications",
+    "topic": "2.1",
+    "locator": "ATA 23, HF Systems, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "HF communication (2–30 MHz, AM and single sideband) has propagation characteristics most suitable for long-distance communication. VHF is line-of-sight and used for normal ATC work.",
+   "whyOthersAreWrong": {
+    "A": "VHF is the everyday ATC radio, limited to line of sight.",
+    "C": "PA is for announcements inside the cabin.",
+    "D": "The service interphone connects crew stations and ground crew, not distant ground stations."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "comms",
+   "hf"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Communications From Zero",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.1",
+    "title": "Communications From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are most HF, VHF, interphone and PA components installed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the aft cargo compartment"
+   },
+   {
+    "id": "B",
+    "text": "On electronic equipment racks E4 and E5 in the electronics compartment"
+   },
+   {
+    "id": "C",
+    "text": "Behind the third crewman's panel only"
+   },
+   {
+    "id": "D",
+    "text": "In the vertical fin tip"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 23 (23_086_1632267907.pdf)",
+    "area": "ATA 23 - Communications",
+    "topic": "2.1",
+    "locator": "ATA 23-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The major components of the HF, VHF, interphone and PA systems are mounted on racks E4 and E5 in the electronic equipment compartment.",
+   "whyOthersAreWrong": {
+    "A": "Cargo compartments carry baggage and freight, not the radio racks.",
+    "C": "Panels carry controls and indications; the system components are on E4/E5.",
+    "D": "Only the HF tuner, arrester and antenna are in the fin tip."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "comms",
+   "locations"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Communications From Zero",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.1",
+    "title": "Communications From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the electronics compartment reached on the ground?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Through the aft airstair"
+   },
+   {
+    "id": "B",
+    "text": "Through an access panel aft of the nose wheel well"
+   },
+   {
+    "id": "C",
+    "text": "Through the forward cargo door"
+   },
+   {
+    "id": "D",
+    "text": "It cannot be reached on the ground"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 23 (23_086_1632267907.pdf)",
+    "area": "ATA 23 - Communications",
+    "topic": "2.1",
+    "locator": "ATA 23-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Access on the ground is through an access panel aft of the nose wheel well; in flight, access is through a floor panel in the passenger cabin.",
+   "whyOthersAreWrong": {
+    "A": "The airstair leads to the passenger cabin, not the electronics compartment.",
+    "C": "The cargo door opens the cargo compartment, a different space.",
+    "D": "Ground access exists — the panel aft of the nose wheel well."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "access",
+   "comms"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Communications From Zero",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.1",
+    "title": "Communications From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the static dischargers fitted on the airframe?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To discharge lightning strikes into the ground"
+   },
+   {
+    "id": "B",
+    "text": "To dissipate precipitation static charges"
+   },
+   {
+    "id": "C",
+    "text": "To ground the aircraft during refueling"
+   },
+   {
+    "id": "D",
+    "text": "To discharge the battery after flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 23 (23_086_1632267907.pdf)",
+    "area": "ATA 23 - Communications",
+    "topic": "2.1",
+    "locator": "ATA 23-00, General, para. 1.E",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Decoupled static dischargers are mounted at strategic locations for dissipation of precipitation static charges, which otherwise build up in flight and disturb radio reception.",
+   "whyOthersAreWrong": {
+    "A": "Lightning protection for the HF antenna is the lightning arrester's job, in the fin tip.",
+    "C": "Refueling grounding uses ground points and bonding leads, not dischargers.",
+    "D": "Dischargers have nothing to do with the battery."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "comms",
+   "static"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "The HF System",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.2",
+    "title": "The HF System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are the HF tuner, lightning arrester and antenna installed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On rack E4 in the electronics compartment"
+   },
+   {
+    "id": "B",
+    "text": "In the aft end of the vertical fin tip"
+   },
+   {
+    "id": "C",
+    "text": "Under the cabin floor"
+   },
+   {
+    "id": "D",
+    "text": "In the nose radome"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 23 (23_086_1632267907.pdf)",
+    "area": "ATA 23 - HF Communication",
+    "topic": "2.2",
+    "locator": "ATA 23, HF Systems, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The tuner, lightning arrester and antenna are installed in the aft end of the vertical fin tip, with the tuner and arrester on a movable shelf to assist removal. The HF control panel is on overhead panel P5 and the transceiver on rack E4.",
+   "whyOthersAreWrong": {
+    "A": "The transceiver is on E4; the tuner/arrester/antenna group is in the fin tip.",
+    "C": "Floor areas house other equipment, not the HF antenna system.",
+    "D": "The radome houses weather radar equipment, not HF."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "hf",
+   "locations"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "The HF System",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.2",
+    "title": "The HF System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The HF system provides communication on how many channels, over what frequency range (single-HF installation)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "760 channels in the VHF band"
+   },
+   {
+    "id": "B",
+    "text": "28,000 channels in the 2 to 30 MHz range"
+   },
+   {
+    "id": "C",
+    "text": "118 channels in the 118–136 MHz range"
+   },
+   {
+    "id": "D",
+    "text": "360 channels in the UHF band"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 23 (23_086_1632267907.pdf)",
+    "area": "ATA 23 - HF Communication",
+    "topic": "2.2",
+    "locator": "ATA 23, HF Systems, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The HF system works in the 2 to 30 megacycle range on any of 28,000 channels, although most communication stations are in the 2 to 18 MHz part of the band.",
+   "whyOthersAreWrong": {
+    "A": "760-channel VHF describes a VHF installation, not HF.",
+    "C": "118–136 MHz is the VHF airband, not HF.",
+    "D": "UHF is not the HF system's band."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "hf"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "The Three-Crew Panel Layout",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.3",
+    "title": "The Three-Crew Panel Layout"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The instruments on the captain's and first officer's panels are generally:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Completely different from each other"
+   },
+   {
+    "id": "B",
+    "text": "Duplicates of each other, so either pilot can fly the airplane"
+   },
+   {
+    "id": "C",
+    "text": "Only indicators, with no flight instruments"
+   },
+   {
+    "id": "D",
+    "text": "Installed only on the captain's side"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 31 (31_086_1632267931.pdf)",
+    "area": "ATA 31 - Panels",
+    "topic": "2.3",
+    "locator": "ATA 31, Panels, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The captain's and first officer's panels are generally duplicates of each other to enable either pilot to fly the airplane. Between them sits the engine panel, with the lightshield above.",
+   "whyOthersAreWrong": {
+    "A": "Duplication is deliberate — each pilot has a full set.",
+    "C": "Both panels carry the flight instruments needed to fly the aircraft.",
+    "D": "The first officer has his own full panel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "instruments",
+   "panels"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "The Three-Crew Panel Layout",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.3",
+    "title": "The Three-Crew Panel Layout"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the third crewman's instrument panels?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They duplicate the captain's flight instruments"
+   },
+   {
+    "id": "B",
+    "text": "They carry indicators and switches to monitor and control airplane performance"
+   },
+   {
+    "id": "C",
+    "text": "They are storage panels with no instruments"
+   },
+   {
+    "id": "D",
+    "text": "They control the cabin lighting only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 31 (31_086_1632267931.pdf)",
+    "area": "ATA 31 - Panels",
+    "topic": "2.3",
+    "locator": "ATA 31, Panels, General, para. 1.E",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The third crewman's (flight engineer's) panels consist of indicators and switches to monitor and control the airplane performance — the systems-management station of the 727.",
+   "whyOthersAreWrong": {
+    "A": "Flight instruments are duplicated between captain and first officer, not at the engineer's station.",
+    "C": "The engineer's panels are working system panels.",
+    "D": "Cabin lighting is only one of many systems; the station manages electrical, fuel, hydraulic and air conditioning systems."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "panels",
+   "flight engineer"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.3",
+  "tcTopicTitle": "The Three-Crew Panel Layout",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.3",
+    "title": "The Three-Crew Panel Layout"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the pilots' overhead panel (P5) installed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Behind the third crewman's seat"
+   },
+   {
+    "id": "B",
+    "text": "In the center of the ceiling, immediately above the windows"
+   },
+   {
+    "id": "C",
+    "text": "Below the center engine panel"
+   },
+   {
+    "id": "D",
+    "text": "On the left wall of the control cabin"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 31 (31_086_1632267931.pdf)",
+    "area": "ATA 31 - Panels",
+    "topic": "2.3",
+    "locator": "ATA 31, Panels, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The pilots' overhead panel is installed in the center of the ceiling immediately above the windows. The left wall carries the P18 load control center breaker panels.",
+   "whyOthersAreWrong": {
+    "A": "The third crewman's panels are a separate station behind the pilots.",
+    "C": "Below the center panel are the pilots' electronic panels, not P5.",
+    "D": "The left wall is P18 territory — circuit breakers, not the overhead panel."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "panels"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Autoflight From Zero",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.4",
+    "title": "Autoflight From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Automatic Flight Control System (AFCS) tracks which ground-station signals for automatic flight and approach?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ADF and DME only"
+   },
+   {
+    "id": "B",
+    "text": "VOR, localizer and glideslope signals"
+   },
+   {
+    "id": "C",
+    "text": "HF SELCAL signals"
+   },
+   {
+    "id": "D",
+    "text": "Radar vectors only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 22 Aula slides (boeing_727_Aula_ATA_22_1606.pdf)",
+    "area": "ATA 22 - Autoflight",
+    "topic": "2.4",
+    "locator": "Aula ATA 22, AFCS introduction",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The AFCS depends on navigation tracking (VOR), localizer and glideslope provided from ground stations, supplied to the system mainly from the No. 1 VHF navigation radio.",
+   "whyOthersAreWrong": {
+    "A": "ADF/DME are navigation aids but not the AFCS approach-tracking signals named in the course material.",
+    "C": "SELCAL is a calling system for communications, not a flight guidance signal.",
+    "D": "The autopilot flies radio navigation signals and held parameters, not radar vectors."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "autoflight",
+   "afcs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Autoflight From Zero",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.4",
+    "title": "Autoflight From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which of these is an input to the 727 autopilot?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The passenger address amplifier"
+   },
+   {
+    "id": "B",
+    "text": "The No. 1 air data computer"
+   },
+   {
+    "id": "C",
+    "text": "The aft airstair actuator"
+   },
+   {
+    "id": "D",
+    "text": "The potable water quantity transmitter"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 22 Aula slides (boeing_727_Aula_ATA_22_1606.pdf)",
+    "area": "ATA 22 - Autoflight",
+    "topic": "2.4",
+    "locator": "Aula ATA 22, autopilot inputs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The autopilot receives information from the captain's HSI, No. 1 auxiliary vertical gyro, No. 1 directional gyro, No. 1 VHF navigation radio, radio altimeter and the No. 1 air data computer.",
+   "whyOthersAreWrong": {
+    "A": "PA is a communications system with no autopilot role.",
+    "C": "The airstair is a door system (ATA 52/29), unrelated to autoflight.",
+    "D": "Water quantity is a ATA 38 indication, not an autopilot input."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "autoflight",
+   "inputs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.4",
+  "tcTopicTitle": "Autoflight From Zero",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.4",
+    "title": "Autoflight From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "From which buses is the autopilot powered?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The battery bus only"
+   },
+   {
+    "id": "B",
+    "text": "The essential buses"
+   },
+   {
+    "id": "C",
+    "text": "Any ground power cart"
+   },
+   {
+    "id": "D",
+    "text": "The galley buses"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 22 Aula slides (boeing_727_Aula_ATA_22_1606.pdf)",
+    "area": "ATA 22 - Autoflight",
+    "topic": "2.4",
+    "locator": "Aula ATA 22, autopilot panel/power",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The course material states the autopilot is powered by the essential buses — consistent with it being a flight-critical system.",
+   "whyOthersAreWrong": {
+    "A": "Battery bus alone is not the stated source.",
+    "C": "Ground carts are a ground power source, not the autopilot's in-flight supply.",
+    "D": "Galley power is a load-sheddable cabin supply, never used for flight-critical systems."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "autoflight",
+   "electrical"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Engagement and Yaw Dampers",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.5",
+    "title": "Engagement and Yaw Dampers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What must be true before the autopilot can operate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both yaw dampers must be off"
+   },
+   {
+    "id": "B",
+    "text": "At least one yaw damper must be electrically engaged"
+   },
+   {
+    "id": "C",
+    "text": "The airstair must be retracted and locked by hand"
+   },
+   {
+    "id": "D",
+    "text": "Hydraulic system A must be depressurized"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 22 Aula slides (boeing_727_Aula_ATA_22_1606.pdf)",
+    "area": "ATA 22 - Autoflight",
+    "topic": "2.5",
+    "locator": "Aula ATA 22, yaw damper / autopilot operation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The two yaw dampers operate the rudder independently of the autopilot, but at least one yaw damper must be electrically engaged (acionado) to permit autopilot operation.",
+   "whyOthersAreWrong": {
+    "A": "The requirement is the opposite: one yaw damper engaged is a condition for autopilot use.",
+    "C": "The airstair is unrelated to autopilot engagement.",
+    "D": "Elevator autopilot operation needs hydraulic power, not its removal."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "autoflight",
+   "yaw damper"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Engagement and Yaw Dampers",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.5",
+    "title": "Engagement and Yaw Dampers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the autopilot is engaged, how are the elevators driven?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By cables from the control columns only"
+   },
+   {
+    "id": "B",
+    "text": "The elevator PCUs receive electrical signals from the autopilot instead of the pilots' columns, and hydraulic power is required"
+   },
+   {
+    "id": "C",
+    "text": "By the trim cruise motor"
+   },
+   {
+    "id": "D",
+    "text": "By manual reversion tabs"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 22 Aula slides (boeing_727_Aula_ATA_22_1606.pdf)",
+    "area": "ATA 22 - Autoflight",
+    "topic": "2.5",
+    "locator": "Aula ATA 22, autopilot control of surfaces",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With the autopilot active, the elevator power control units receive electrical signals from the autopilot rather than pilot signals from the columns — and hydraulic force is necessary for elevator operation.",
+   "whyOthersAreWrong": {
+    "A": "In autopilot operation the columns are bypassed as the signal source for the elevator PCUs.",
+    "C": "The trim cruise motor provides stabilizer trim adjustment, not elevator autopilot drive.",
+    "D": "Manual reversion is the no-hydraulics emergency mode, not the autopilot mode."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "autoflight",
+   "elevator"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Engagement and Yaw Dampers",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.5",
+    "title": "Engagement and Yaw Dampers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How can the autopilot operate the ailerons?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only with both hydraulic systems at full pressure"
+   },
+   {
+    "id": "B",
+    "text": "Without hydraulic power, directly through the control cables"
+   },
+   {
+    "id": "C",
+    "text": "It cannot operate the ailerons"
+   },
+   {
+    "id": "D",
+    "text": "Through the ground spoilers"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 22 Aula slides (boeing_727_Aula_ATA_22_1606.pdf)",
+    "area": "ATA 22 - Autoflight",
+    "topic": "2.5",
+    "locator": "Aula ATA 22, autopilot control of surfaces",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The course material notes the autopilot can operate the ailerons without hydraulic force, directly through the control cables — unlike the elevators, which require hydraulic power.",
+   "whyOthersAreWrong": {
+    "A": "Aileron autopilot operation does not depend on hydraulic pressure.",
+    "C": "Aileron control is one of the autopilot's three axes.",
+    "D": "Spoilers assist roll control but are not the autopilot's aileron path."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "autoflight",
+   "aileron"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.5",
+  "tcTopicTitle": "Engagement and Yaw Dampers",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.5",
+    "title": "Engagement and Yaw Dampers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The aileron and elevator engagement switches on the autopilot panel are designed so that they:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stay engaged mechanically even without electrical power"
+   },
+   {
+    "id": "B",
+    "text": "Are spring-loaded toward disengaged and electrically held in the engaged position"
+   },
+   {
+    "id": "C",
+    "text": "Can only be moved on the ground"
+   },
+   {
+    "id": "D",
+    "text": "Control the yaw dampers directly"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 22 Aula slides (boeing_727_Aula_ATA_22_1606.pdf)",
+    "area": "ATA 22 - Autoflight",
+    "topic": "2.5",
+    "locator": "Aula ATA 22, autopilot panel switches",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The switches are spring-loaded to the DISENGAGED position and mechanically latched; they are electrically maintained in ENGAGED, so loss of electrical holding power drops the channel out.",
+   "whyOthersAreWrong": {
+    "A": "The design fails toward disengaged, not toward staying engaged.",
+    "C": "They are flight controls used in flight, not ground-only switches.",
+    "D": "Yaw dampers have their own engagement; these switches connect the aileron/elevator channels."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "autoflight",
+   "switches"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.6",
+  "tcTopicTitle": "Recorders and Aural Warnings",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.6",
+    "title": "Recorders and Aural Warnings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the fire alarm bell located on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the electronics compartment"
+   },
+   {
+    "id": "B",
+    "text": "In the aural warning devices box in the ceiling over the third crewman's station"
+   },
+   {
+    "id": "C",
+    "text": "Under the captain's seat"
+   },
+   {
+    "id": "D",
+    "text": "In the aft cargo compartment"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Fire Protection",
+    "topic": "2.6",
+    "locator": "ATA 26-00, General, para. 1.D",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The fire warning bell is in the aural warning devices box in the ceiling panels over the third crewman's station — audible to the whole three-person crew.",
+   "whyOthersAreWrong": {
+    "A": "The electronics compartment holds racks and control modules, not the bell.",
+    "C": "No warning bell is under a pilot seat.",
+    "D": "Cargo compartments have detectors (on some airplanes), not the crew alarm bell."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "warnings",
+   "fire"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M02-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "02",
+  "tcSectionTitle": "B727 Familiarization - Communications, Instruments and Autoflight",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Communications From Zero",
+  "topicPath": [
+   {
+    "code": "02",
+    "title": "B727 Familiarization - Communications, Instruments and Autoflight"
+   },
+   {
+    "code": "2.1",
+    "title": "Communications From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does SELCAL allow a ground station to do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fly the aircraft automatically"
+   },
+   {
+    "id": "B",
+    "text": "Call one specific aircraft by its assigned code without continuous crew monitoring"
+   },
+   {
+    "id": "C",
+    "text": "Measure the aircraft's altitude"
+   },
+   {
+    "id": "D",
+    "text": "Refuel the aircraft by radio control"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 23 (23_086_1632267907.pdf)",
+    "area": "ATA 23 - Communications",
+    "topic": "2.1",
+    "locator": "ATA 23-00, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The SELCAL decoder system lets a ground station selectively call one aircraft on HF by its code, so crews do not have to monitor a noisy HF frequency continuously.",
+   "whyOthersAreWrong": {
+    "A": "SELCAL is a communications calling system, not a flight control.",
+    "C": "Altitude comes from the air data system, not SELCAL.",
+    "D": "SELCAL has no servicing function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "comms",
+   "selcal"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

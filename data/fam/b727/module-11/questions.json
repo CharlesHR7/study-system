@@ -1,0 +1,1276 @@
+[
+ {
+  "id": "FAM-B727-M11-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Engine Fuel and Control",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.1",
+    "title": "Engine Fuel and Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the engine fuel deicing system do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It cools the fuel for hot days"
+   },
+   {
+    "id": "B",
+    "text": "It detects the presence of ice in the fuel and provides controlled heating of the fuel to melt the ice"
+   },
+   {
+    "id": "C",
+    "text": "It removes water from the fuel tanks"
+   },
+   {
+    "id": "D",
+    "text": "It heats the fuel for starting in winter only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 73 (Complemento_ATA_73.pdf)",
+    "area": "ATA 73 - Engine Fuel",
+    "topic": "11.1",
+    "locator": "ATA 73-14-0, Fuel Deicing, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fuel contains suspended water droplets; below freezing they form ice in the fuel. The deicing system detects ice in the fuel and provides controlled heating to melt it, using a deicing air valve, heater and fuel filter pressure switch.",
+   "whyOthersAreWrong": {
+    "A": "The system heats fuel to melt ice — the opposite of cooling.",
+    "C": "Water removal from tanks is not this system's function.",
+    "D": "Deicing responds to detected ice in flight conditions, not only winter starting."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fuel",
+   "deicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The Oil System",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.2",
+    "title": "The Oil System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How much oil does the JT8D oil tank hold with the engine installed, and where is the tank?",
+  "options": [
+   {
+    "id": "A",
+    "text": "About 2 US gallons, on the fan case"
+   },
+   {
+    "id": "B",
+    "text": "Approximately 5 US gallons; the tank is mounted on the lower left side of the engine, on the left front face of the accessory drive gearbox"
+   },
+   {
+    "id": "C",
+    "text": "10 US gallons, in the pylon"
+   },
+   {
+    "id": "D",
+    "text": "The oil is stored in the gearbox sump only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 79 (Complemento_ATA_79.pdf)",
+    "area": "ATA 79 - Oil",
+    "topic": "11.2",
+    "locator": "ATA 79-11-1, Oil Tank",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each engine has a cylindrical oil tank on the left front face of the accessory drive gearbox, secured by a strap; installed, it holds approximately five U.S. gallons, the remaining volume accommodating foaming and expansion.",
+   "whyOthersAreWrong": {
+    "A": "Capacity is about 5 gallons, at the accessory gearbox.",
+    "C": "The tank is engine-mounted, not in the pylon, and holds about 5 gallons.",
+    "D": "A separate tank stores the oil; the gearbox houses the pumps."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "oil"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The Oil System",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.2",
+    "title": "The Oil System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do the oil tanks of engines No. 1 and No. 3 hold less than the No. 2 engine's tank?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Their tanks are smaller"
+   },
+   {
+    "id": "B",
+    "text": "Because engines No. 1 and No. 3 are installed in a slightly nose-high attitude"
+   },
+   {
+    "id": "C",
+    "text": "Because they use more oil"
+   },
+   {
+    "id": "D",
+    "text": "They do not — all hold the same"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 79 (Complemento_ATA_79.pdf)",
+    "area": "ATA 79 - Oil",
+    "topic": "11.2",
+    "locator": "ATA 79-11-1, Oil Tank, Note",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The manual notes that since the No. 1 and No. 3 engines are installed in a slightly nose high attitude, the oil tanks on these engines will hold less oil than the tank on the No. 2 engine — a servicing comparison detail.",
+   "whyOthersAreWrong": {
+    "A": "The tanks are the same; attitude causes the difference.",
+    "C": "Consumption is not the stated reason.",
+    "D": "The installed capacities differ because of attitude."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "oil",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The Oil System",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.2",
+    "title": "The Oil System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens if the engine oil filter becomes clogged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Oil flow stops and the engine shuts down automatically"
+   },
+   {
+    "id": "B",
+    "text": "A bypass valve opens and allows unfiltered oil to circulate in the engine"
+   },
+   {
+    "id": "C",
+    "text": "The oil is diverted overboard"
+   },
+   {
+    "id": "D",
+    "text": "The tank pressurizes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 79 (Complemento_ATA_79.pdf)",
+    "area": "ATA 79 - Oil",
+    "topic": "11.2",
+    "locator": "ATA 79-00, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A bypass valve is arranged between the inlet and outlet of the filter; if the filter becomes clogged, the valve opens and allows a flow of unfiltered oil to circulate — unfiltered oil being better than no oil. A filter bypass indication is provided.",
+   "whyOthersAreWrong": {
+    "A": "The bypass exists precisely to keep oil flowing.",
+    "C": "Oil is never intentionally dumped overboard by the filter system.",
+    "D": "Tank pressurization is not part of filter bypass behaviour."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "oil",
+   "filter"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The Oil System",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.2",
+    "title": "The Oil System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is oil quantity checked on the ground, and in flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ground: sight glass. Flight: not indicated"
+   },
+   {
+    "id": "B",
+    "text": "Ground: by a dipstick attached to the self-locking filler cap. Flight: by a capacitance sensing probe in the tank transmitting to the quantity indication"
+   },
+   {
+    "id": "C",
+    "text": "Both by the dipstick"
+   },
+   {
+    "id": "D",
+    "text": "Both by weighing"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 79 (Complemento_ATA_79.pdf)",
+    "area": "ATA 79 - Oil",
+    "topic": "11.2",
+    "locator": "ATA 79-11-1, Oil Tank, para. 1.D",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For ground check of oil quantity, a dipstick is attached to the self-locking filler cap; a capacitance sensing probe in the tank transmits an electrical signal for remote indication of oil quantity during flight.",
+   "whyOthersAreWrong": {
+    "A": "The ground check uses the filler-cap dipstick, not a sight glass.",
+    "C": "The dipstick cannot be used in flight; the probe serves flight indication.",
+    "D": "Weighing is not an oil quantity method."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "oil",
+   "quantity"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "The Oil System",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.2",
+    "title": "The Oil System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What cools the engine oil in the JT8D oil system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ram air through a dedicated oil cooler only"
+   },
+   {
+    "id": "B",
+    "text": "A full-flow fuel/oil cooler — the fuel cools the oil before the oil is delivered to the bearings"
+   },
+   {
+    "id": "C",
+    "text": "The hydraulic system"
+   },
+   {
+    "id": "D",
+    "text": "The air conditioning packs"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 79 (Complemento_ATA_79.pdf)",
+    "area": "ATA 79 - Oil",
+    "topic": "11.2",
+    "locator": "ATA 79-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Oil from the pressure pump is carried by an external line to a full flow type fuel/oil cooler; cooled oil is then delivered to the engine bearings through a distribution manifold and galleries.",
+   "whyOthersAreWrong": {
+    "A": "The named cooler is the fuel/oil cooler (air cooling in ATA 75 serves the CSD oil, a different circuit).",
+    "C": "Hydraulics are a separate airframe system.",
+    "D": "The packs condition cabin air."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "oil",
+   "cooling"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Ignition",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.3",
+    "title": "Ignition"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the engine ignition system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To start the engine rotating"
+   },
+   {
+    "id": "B",
+    "text": "To initiate or sustain combustion of the fuel-air mixture in the nine can-annular combustion chambers"
+   },
+   {
+    "id": "C",
+    "text": "To meter fuel to the combustors"
+   },
+   {
+    "id": "D",
+    "text": "To indicate EGT"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 74 (Complemento_ATA_74.pdf)",
+    "area": "ATA 74 - Ignition",
+    "topic": "11.3",
+    "locator": "ATA 74-00, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ignition system provides a means of initiating or sustaining combustion of the fuel-air mixture in nine can-annular combustion chambers in the combustion section. Rotation is the starter's job; metering is the fuel control's.",
+   "whyOthersAreWrong": {
+    "A": "Rotation is provided by the pneumatic starter (ATA 80).",
+    "C": "Fuel metering is the fuel control (ATA 73).",
+    "D": "EGT indication is ATA 77."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ignition"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Ignition",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.3",
+    "title": "Ignition"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which components make up the ignition system's high-energy chain?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Battery, coil and distributor"
+   },
+   {
+    "id": "B",
+    "text": "Ignition power supply, igniter exciter, high tension leads and igniter plugs"
+   },
+   {
+    "id": "C",
+    "text": "Starter valve and turbine"
+   },
+   {
+    "id": "D",
+    "text": "Fuel pump and fuel control"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 74 (Complemento_ATA_74.pdf)",
+    "area": "ATA 74 - Ignition",
+    "topic": "11.3",
+    "locator": "ATA 74-00, Contents / Description",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ignition system comprises an electrical power supply, ignition power supply, igniter exciter, high tension distribution leads and igniter plugs, with switching by the start lever switches.",
+   "whyOthersAreWrong": {
+    "A": "That is an automotive-style system; the JT8D uses exciters and igniter plugs.",
+    "C": "Those are pneumatic starting components.",
+    "D": "Those are fuel system components."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ignition"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Engine Air Systems",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.4",
+    "title": "Engine Air Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine anti-icing (ATA 75) protects which parts?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The wing slats"
+   },
+   {
+    "id": "B",
+    "text": "The engine nose dome and inlet guide vanes"
+   },
+   {
+    "id": "C",
+    "text": "The flight deck windows"
+   },
+   {
+    "id": "D",
+    "text": "The pitot tubes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 75 (Complemento_ATA_75.pdf)",
+    "area": "ATA 75 - Air",
+    "topic": "11.4",
+    "locator": "ATA 75-10-0, Engine Anti-Icing; ATA 30-00",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The engine anti-ice system de-ices the engine nose dome and inlet guide vanes (ATA 30/75). Wing protection is the wing TAI system; windows and probes are electrically heated.",
+   "whyOthersAreWrong": {
+    "A": "Slats are protected by wing thermal anti-icing from engines 1 and 3.",
+    "C": "Windows are electrically anti-iced.",
+    "D": "Pitot tubes are electrically heated."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "air",
+   "anti-ice"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Pneumatic Starting",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.5",
+    "title": "Pneumatic Starting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the pneumatic starter rotate, and through what path?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The N1 fan, through the front flange"
+   },
+   {
+    "id": "B",
+    "text": "The N2 compressor, through the accessory drive gear system"
+   },
+   {
+    "id": "C",
+    "text": "The generator only"
+   },
+   {
+    "id": "D",
+    "text": "The fuel pump only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 80 (Complemento_ATA_80.pdf)",
+    "area": "ATA 80 - Starting",
+    "topic": "11.5",
+    "locator": "ATA 80-11-0, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Low pressure air acts on the turbine blades of the pneumatic starter; starter rotation is transmitted to the N2 compressor through the accessory drive gear system, accelerating the engine to starting speed.",
+   "whyOthersAreWrong": {
+    "A": "The starter drives the high-pressure spool (N2), not the fan directly.",
+    "C": "The generator is driven by the engine through the CSD once running — not the starter's load.",
+    "D": "The fuel pump is driven as a consequence of N2 rotation, not the starter's direct target."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "starting"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Pneumatic Starting",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.5",
+    "title": "Pneumatic Starting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The pneumatic starting system is controlled by which controls?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The flap lever and the gear handle"
+   },
+   {
+    "id": "B",
+    "text": "Start switches on the pilots' overhead panel, air conditioning switches on the third crewman's upper panel, and start levers on the pilots' control stand"
+   },
+   {
+    "id": "C",
+    "text": "The autopilot panel"
+   },
+   {
+    "id": "D",
+    "text": "Ground crew switches at the nose gear"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 80 (Complemento_ATA_80.pdf)",
+    "area": "ATA 80 - Starting",
+    "topic": "11.5",
+    "locator": "ATA 80-11-0, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The system is controlled by start switches on the pilots' overhead panel, air conditioning switches on the third crewman's upper panel (configuring the pneumatic supply), and start levers on the pilots' control stand.",
+   "whyOthersAreWrong": {
+    "A": "Flaps and gear are unrelated flight controls.",
+    "C": "The autopilot panel controls autoflight (ATA 22).",
+    "D": "Ground crew communicate during starts but do not control the starting system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "starting",
+   "controls"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Pneumatic Starting",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.5",
+    "title": "Pneumatic Starting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a start, when are fuel and ignition applied?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Before the starter is engaged"
+   },
+   {
+    "id": "B",
+    "text": "When the engine has accelerated to starting speed, by advancing the start lever"
+   },
+   {
+    "id": "C",
+    "text": "Only after the starter cuts out at 100% N2"
+   },
+   {
+    "id": "D",
+    "text": "They are never applied during starting"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 80 (Complemento_ATA_80.pdf)",
+    "area": "ATA 80 - Starting",
+    "topic": "11.5",
+    "locator": "ATA 80-11-0, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the engine has accelerated to starting speed, application of fuel and ignition by advancing the start lever should result in light-off and acceleration. Sequence: rotation first, then fuel and ignition.",
+   "whyOthersAreWrong": {
+    "A": "Fuel before rotation would flood the engine; rotation comes first.",
+    "C": "Fuel/ignition are introduced at starting speed, well before full speed.",
+    "D": "Fuel and ignition are the whole point of the start sequence."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "starting",
+   "sequence"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.6",
+  "tcTopicTitle": "Engine Indicating",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.6",
+    "title": "Engine Indicating"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is EPR, and how is it sensed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A fuel flow rate, sensed by a transmitter in the tank"
+   },
+   {
+    "id": "B",
+    "text": "The engine pressure ratio — exhaust pressure (Pt7) divided by inlet pressure (Pt2) — sensed by one Pt2 probe and six Pt7 probes per engine, computed by a transmitter for the EPR indicator"
+   },
+   {
+    "id": "C",
+    "text": "An oil pressure ratio"
+   },
+   {
+    "id": "D",
+    "text": "A cabin pressure ratio"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 77 (Complemento_ATA_77.pdf)",
+    "area": "ATA 77 - Engine Indicating",
+    "topic": "11.6",
+    "locator": "ATA 77-11-0, EPR System, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The EPR system shows engine power output for setting thrust: one inlet pressure (Pt2) sensing probe and six exhaust pressure (Pt7) probes feed an engine pressure ratio transmitter, which drives the indicator (pointer plus digital counter).",
+   "whyOthersAreWrong": {
+    "A": "Fuel flow is a separate ATA 73 indication.",
+    "C": "Oil pressure is a simple pressure indication (ATA 79).",
+    "D": "Cabin pressure belongs to ATA 21."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "indicating",
+   "epr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.6",
+  "tcTopicTitle": "Engine Indicating",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.6",
+    "title": "Engine Indicating"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the Pt2 (inlet pressure) probe mounted, and what secondary effect does its vent hole have?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the fan case; it measures oil temperature"
+   },
+   {
+    "id": "B",
+    "text": "Through the center of the nose dome; if its vent hole ices, inlet pressure decreases and EPR increases, so it also acts as an ice detector"
+   },
+   {
+    "id": "C",
+    "text": "In the tailpipe; it measures EGT"
+   },
+   {
+    "id": "D",
+    "text": "On the wing; it measures fuel quantity"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 77 (Complemento_ATA_77.pdf)",
+    "area": "ATA 77 - Engine Indicating",
+    "topic": "11.6",
+    "locator": "ATA 77-11-0, Inlet Pressure Sensing Probe",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Pt2 probe is mounted through the center of the nose dome with its open end facing the inlet airstream, and it is anti-iced by the engine anti-ice system. Its vent hole functions as an ice detector by decreasing engine inlet pressure (increasing EPR) when icing occurs.",
+   "whyOthersAreWrong": {
+    "A": "The probe is a pneumatic pressure sensor in the nose dome, not an oil sensor.",
+    "C": "Pt7 probes (six) are in the exhaust stream; Pt2 is at the inlet.",
+    "D": "Fuel quantity is a tank capacitance system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "indicating",
+   "epr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.6",
+  "tcTopicTitle": "Engine Indicating",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.6",
+    "title": "Engine Indicating"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which parameters are included in the ATA 77 engine indicating systems?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel quantity and oil quantity"
+   },
+   {
+    "id": "B",
+    "text": "EPR, tachometer (N1 and N2), EGT, and airborne vibration monitoring"
+   },
+   {
+    "id": "C",
+    "text": "Hydraulic pressure and temperature"
+   },
+   {
+    "id": "D",
+    "text": "Cabin altitude and differential pressure"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 77 (Complemento_ATA_77.pdf)",
+    "area": "ATA 77 - Engine Indicating",
+    "topic": "11.6",
+    "locator": "ATA 77-00, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ATA 77 covers the engine pressure ratio indicating system, the tachometer system for N1 and N2, the exhaust gas temperature indicating system, and an airborne vibration monitoring system.",
+   "whyOthersAreWrong": {
+    "A": "Fuel quantity is ATA 28 and oil quantity ATA 79.",
+    "C": "Hydraulic indication is ATA 29.",
+    "D": "Cabin pressure indication belongs to ATA 21."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "indicating"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.6",
+  "tcTopicTitle": "Engine Indicating",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.6",
+    "title": "Engine Indicating"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What controls the engine failure warning lights on the lightshield?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fire detection loops"
+   },
+   {
+    "id": "B",
+    "text": "Pressure switches in the engine bleed system, providing visual warning in the event of engine thrust loss"
+   },
+   {
+    "id": "C",
+    "text": "The EPR transmitters"
+   },
+   {
+    "id": "D",
+    "text": "The tachometer generators"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 77 (Complemento_ATA_77.pdf)",
+    "area": "ATA 77 - Engine Indicating",
+    "topic": "11.6",
+    "locator": "ATA 77-00, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engine failure warning lights are located on the lightshield and are controlled by pressure switches in the engine bleed system, providing visual warning in the event of engine thrust loss.",
+   "whyOthersAreWrong": {
+    "A": "Fire loops drive the fire warning lights and bell (ATA 26).",
+    "C": "EPR transmitters drive the EPR indicators.",
+    "D": "Tachometer generators drive the N1/N2 indicators."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "indicating",
+   "warnings"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.7",
+  "tcTopicTitle": "Thrust Reversers",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.7",
+    "title": "Thrust Reversers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The 727 thrust reverser is of which type, and how does it reverse the flow?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Target-door type with blocker doors in the fan stream"
+   },
+   {
+    "id": "B",
+    "text": "Clamshell door type: clamshell doors block the exhaust gas path and the gases are deflected through frame openings onto deflector doors or through cascade vane deflectors, forward and overboard"
+   },
+   {
+    "id": "C",
+    "text": "Translating cowl with fan blocker doors only"
+   },
+   {
+    "id": "D",
+    "text": "Water injection reverse"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 78 (Complemento_ATA_78.pdf)",
+    "area": "ATA 78 - Exhaust / Thrust Reverser",
+    "topic": "11.7",
+    "locator": "ATA 78-30-0, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The thrust reverser is of the clamshell door type, providing reversal by blocking the engine exhaust gas flow path with clamshell doors and deflecting the gases through openings in the reverser frame onto two external deflector doors or through cascade vane deflectors, which further deflect the gas forward and overboard.",
+   "whyOthersAreWrong": {
+    "A": "The JT8D reverser works on the exhaust (core) stream with clamshell doors, not fan blocker doors.",
+    "C": "A translating cowl is a different reverser architecture.",
+    "D": "Water injection is a thrust augmentation of another era, not reverse thrust."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "reverser"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.7",
+  "tcTopicTitle": "Thrust Reversers",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.7",
+    "title": "Thrust Reversers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which components belong to the 727 thrust reverser assembly?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two clamshell doors, two deflector doors or cascade deflectors, two actuators, a lockout actuator or lock mechanism — and the tailpipe, which is considered part of the reverser assembly"
+   },
+   {
+    "id": "B",
+    "text": "Only the two clamshell doors"
+   },
+   {
+    "id": "C",
+    "text": "The complete engine nacelle"
+   },
+   {
+    "id": "D",
+    "text": "The airstair mechanism"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 78 (Complemento_ATA_78.pdf)",
+    "area": "ATA 78 - Exhaust / Thrust Reverser",
+    "topic": "11.7",
+    "locator": "ATA 78-30-0, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Major components are the reverser frame assembly, two axially-mounted clamshell doors, two hinge installations, two deflector doors or cascade vane deflectors, two thrust reverser actuators, a sequence valve (on deflector-door reversers) and a lockout actuator or lock mechanism; the tailpipe is attached to the unit and considered part of the reverser assembly. Each reverser operates independently.",
+   "whyOthersAreWrong": {
+    "B": "The doors are only part of a larger assembly including actuators, controls and the tailpipe.",
+    "C": "The nacelle/cowls are ATA 71 structure around the engine, not the reverser assembly.",
+    "D": "The airstair is an ATA 52 door system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "reverser"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-019",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Engine Fuel and Control",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.1",
+    "title": "Engine Fuel and Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The fuel flow indicating system (ATA 73) includes which components?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A float, a rod and a sight glass"
+   },
+   {
+    "id": "B",
+    "text": "A flow transmitter, a fuel flow power supply unit and a reset switch, feeding the flow rate / fuel consumed indication"
+   },
+   {
+    "id": "C",
+    "text": "The tank capacitance probes"
+   },
+   {
+    "id": "D",
+    "text": "The dripsticks"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 73 (Complemento_ATA_73.pdf)",
+    "area": "ATA 73 - Fuel Flow Indicating",
+    "topic": "11.1",
+    "locator": "ATA 73-31-0, Contents",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The fuel flow indicating system comprises the flow rate/fuel consumed indicator, a fuel flow power supply unit, a reset switch and fuel flow transmitters in the engine fuel lines.",
+   "whyOthersAreWrong": {
+    "A": "Tank quantity by float describes neither this system nor the 727's capacitance quantity system.",
+    "C": "Capacitance probes measure tank quantity (ATA 28), not engine fuel flow.",
+    "D": "Dripsticks are the manual tank gaging method."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fuel",
+   "flow"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M11-020",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "11",
+  "tcSectionTitle": "B727 Familiarization - Engine Systems",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Engine Air Systems",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "B727 Familiarization - Engine Systems"
+   },
+   {
+    "code": "11.4",
+    "title": "Engine Air Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The CSD oil cooling system (ATA 75) uses what arrangement?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A fuel/oil cooler identical to the engine oil cooler"
+   },
+   {
+    "id": "B",
+    "text": "An oil cooler (air ejector) with a shutoff valve — an air-driven cooling arrangement for the CSD oil"
+   },
+   {
+    "id": "C",
+    "text": "A hydraulic cooler"
+   },
+   {
+    "id": "D",
+    "text": "No cooling is provided"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 75 (Complemento_ATA_75.pdf)",
+    "area": "ATA 75 - Air",
+    "topic": "11.4",
+    "locator": "ATA 75-22-0, CSD Oil Cooling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ATA 75 covers CSD oil cooling with an oil cooler (air ejector) and its shutoff valve — the constant speed drive's oil is cooled by an air ejector arrangement, distinct from the engine oil's fuel/oil cooler (ATA 79).",
+   "whyOthersAreWrong": {
+    "A": "The fuel/oil cooler cools engine oil; CSD oil cooling is the air ejector system.",
+    "C": "Hydraulics do not cool the CSD.",
+    "D": "CSD cooling is a designed ATA 75 function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "air",
+   "csd",
+   "cooling"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

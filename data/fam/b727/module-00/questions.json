@@ -1,0 +1,642 @@
+[
+ {
+  "id": "FAM-B727-M00-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "What Familiarization Is (and Is Not)",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.1",
+    "title": "What Familiarization Is (and Is Not)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a familiarization course on an aircraft type?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To qualify a mechanic to certify maintenance on the type"
+   },
+   {
+    "id": "B",
+    "text": "To give a clear general picture of the whole aircraft before detailed system study"
+   },
+   {
+    "id": "C",
+    "text": "To replace the aircraft maintenance manual"
+   },
+   {
+    "id": "D",
+    "text": "To train pilots to fly the aircraft"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAM One B727 course design (mirrors A220 FAM standard)",
+    "area": "Course scope",
+    "topic": "0.1",
+    "locator": "Blueprint, Module 0",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Familiarization gives orientation: what the major systems are, where things are, what they are called, and what matters during a transit. Detailed qualification comes later, in a type course.",
+   "whyOthersAreWrong": {
+    "A": "Certifying maintenance requires a full type course and a licence — familiarization does not qualify anyone to certify work.",
+    "C": "The maintenance manual remains the approved data for every task; a fam course never replaces it.",
+    "D": "This course is for maintenance orientation, not flight training."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fam",
+   "scope"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "What Familiarization Is (and Is Not)",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.1",
+    "title": "What Familiarization Is (and Is Not)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A student finishes this B727 familiarization course. Which statement is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The student may now certify 727 maintenance"
+   },
+   {
+    "id": "B",
+    "text": "The student may sign off any transit check alone"
+   },
+   {
+    "id": "C",
+    "text": "The student has orientation and vocabulary, but no certification authority"
+   },
+   {
+    "id": "D",
+    "text": "The student no longer needs the maintenance manual"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAM One B727 course design (mirrors A220 FAM standard)",
+    "area": "Course scope",
+    "topic": "0.1",
+    "locator": "Blueprint, Module 0",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The course gives orientation, vocabulary and ramp awareness only. It is explicitly not certification or type training, and it never replaces approved data or a qualified person's authorization.",
+   "whyOthersAreWrong": {
+    "A": "Certification authority comes from a licence and type training, not from a familiarization course.",
+    "B": "Signing off work is an authorized, licensed function — fam training does not grant it.",
+    "D": "The maintenance manual is the approved procedure source for every task, before and after this course."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fam",
+   "scope"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "Meet the 727",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.2",
+    "title": "Meet the 727"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many engines power the Boeing 727, and where are they mounted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two engines, under the wings"
+   },
+   {
+    "id": "B",
+    "text": "Three engines, all mounted on the aft fuselage"
+   },
+   {
+    "id": "C",
+    "text": "Three engines, one under each wing and one in the tail"
+   },
+   {
+    "id": "D",
+    "text": "Four engines, on the aft fuselage"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Power Plant",
+    "topic": "0.2",
+    "locator": "ATA 71, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 727 has three JT8D turbofans, all at the back: No. 1 and No. 3 in strut-mounted nacelles on each side of the aft fuselage, and No. 2 mounted in the aft fuselage itself.",
+   "whyOthersAreWrong": {
+    "A": "No 727 engine is wing-mounted; all three are at the rear fuselage.",
+    "C": "There is no wing-mounted engine — the center engine is inside the aft fuselage.",
+    "D": "The 727 has three engines, not four."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "general",
+   "powerplant"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "Meet the 727",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.2",
+    "title": "Meet the 727"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does air reach the center (No. 2) engine of the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Through a wing-root intake"
+   },
+   {
+    "id": "B",
+    "text": "Through an inlet duct forward of the vertical fin, above the fuselage"
+   },
+   {
+    "id": "C",
+    "text": "Through the APU inlet"
+   },
+   {
+    "id": "D",
+    "text": "Through openings in the aft airstair"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Power Plant",
+    "topic": "0.2",
+    "locator": "ATA 71, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The center engine is mounted aft of the fuselage structure, and air is ducted to it through an inlet forward of the vertical fin just above the fuselage — the S-duct arrangement.",
+   "whyOthersAreWrong": {
+    "A": "The wings carry no intakes on the 727.",
+    "C": "The APU has its own small inlet and does not feed the center engine.",
+    "D": "The airstair is a passenger stair under the aft fuselage; it is not an air intake."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "powerplant",
+   "intake"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "Meet the 727",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.2",
+    "title": "Meet the 727"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Who is the 'third crewman' on the 727 flight deck?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A second observer pilot"
+   },
+   {
+    "id": "B",
+    "text": "The flight engineer, who monitors and controls many aircraft systems"
+   },
+   {
+    "id": "C",
+    "text": "A cabin crew supervisor"
+   },
+   {
+    "id": "D",
+    "text": "A ground mechanic riding on the jump seat"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 31 (31_086_1632267931.pdf)",
+    "area": "ATA 31 - Instruments / Panels",
+    "topic": "0.2",
+    "locator": "ATA 31, Panels description, para. 1.E",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 727 flies with three crew: captain, first officer and the flight engineer — the third crewman. Many system controls and indications (electrical load control, air conditioning, hydraulics) are on the third crewman's panels.",
+   "whyOthersAreWrong": {
+    "A": "The third crewman is a working systems operator, not an observer.",
+    "C": "The third crewman is a flight-deck crew member, not cabin crew.",
+    "D": "The flight engineer is part of the flight crew, not a ground mechanic."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "flight deck",
+   "crew"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "Meet the 727",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.2",
+    "title": "Meet the 727"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the aft airstair of the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A ground stair carried in the cargo compartment"
+   },
+   {
+    "id": "B",
+    "text": "Integral stairs at the rear of the fuselage that lower for passenger boarding"
+   },
+   {
+    "id": "C",
+    "text": "The crew escape slide at the aft door"
+   },
+   {
+    "id": "D",
+    "text": "A maintenance ladder for the center engine"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 52 (Complemento_ATA_52.pdf)",
+    "area": "ATA 52 - Doors",
+    "topic": "0.2",
+    "locator": "ATA 52, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 727 has integral aft airstairs installed to give access from the ground through the aft entry door. They are hydraulically powered and have their own ceiling and stair lights.",
+   "whyOthersAreWrong": {
+    "A": "The airstair is built into the airplane, not carried as ground equipment.",
+    "C": "It is a rigid stair for boarding, not an escape slide.",
+    "D": "Center-engine access is through cowl panels and an access panel above the airstairs — the stair itself is for passengers."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "doors",
+   "airstair"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "Meet the 727",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.2",
+    "title": "Meet the 727"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If both main hydraulic systems fail on the 727, how can the ailerons and elevators still be controlled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They cannot be controlled at all"
+   },
+   {
+    "id": "B",
+    "text": "By manual reversion, using control tabs"
+   },
+   {
+    "id": "C",
+    "text": "By the APU generator"
+   },
+   {
+    "id": "D",
+    "text": "By electric trim motors only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "0.2",
+    "locator": "ATA 27, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With both hydraulic systems A and B lost, aileron and elevator actuation is accomplished through control tabs by manual reversion — the tabs aerodynamically drive the surfaces. The lower rudder is covered by a separate standby hydraulic actuator.",
+   "whyOthersAreWrong": {
+    "A": "Manual reversion exists precisely so the surfaces remain controllable.",
+    "C": "The APU generator provides electrical and pneumatic power, not flight-control actuation.",
+    "D": "Trim motors adjust trim settings; they are not the emergency control path for the main surfaces."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "flight controls",
+   "hydraulics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "The ATA System and Safety Symbols",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.3",
+    "title": "The ATA System and Safety Symbols"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the ATA system, what does the chapter number tell you?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The age of the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "The system the information belongs to — the same number on every aircraft type"
+   },
+   {
+    "id": "C",
+    "text": "The airline that operates the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "The page count of the manual"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAM One B727 course design (mirrors A220 FAM standard)",
+    "area": "ATA system",
+    "topic": "0.3",
+    "locator": "Blueprint, entry layer",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each system has a fixed two-digit ATA chapter (fuel is always ATA 28, landing gear ATA 32). The number is the address of the information in any manufacturer's library.",
+   "whyOthersAreWrong": {
+    "A": "ATA numbers identify systems, not aircraft age.",
+    "C": "The system is an industry standard, independent of the operator.",
+    "D": "Page counts vary; the chapter number identifies the subject."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ata",
+   "manuals"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "The ATA System and Safety Symbols",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.3",
+    "title": "The ATA System and Safety Symbols"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In aircraft manuals, a WARNING differs from a CAUTION because a warning concerns:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Damage to equipment only"
+   },
+   {
+    "id": "B",
+    "text": "Injury or death to a person if the instruction is ignored"
+   },
+   {
+    "id": "C",
+    "text": "Helpful extra information"
+   },
+   {
+    "id": "D",
+    "text": "A step that may be skipped if time is short"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAM One B727 course design (mirrors A220 FAM standard)",
+    "area": "Safety symbols",
+    "topic": "0.3",
+    "locator": "Blueprint, entry layer",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Warning is the most serious level: ignoring it can injure or kill. A caution concerns damage to the aircraft or equipment, and a note is information only.",
+   "whyOthersAreWrong": {
+    "A": "Equipment damage is the caution level, one step below a warning.",
+    "C": "Helpful information is presented as a note.",
+    "D": "No warning step may ever be skipped."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "safety",
+   "manuals"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M00-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B727 Familiarization - Welcome",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "The ATA System and Safety Symbols",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B727 Familiarization - Welcome"
+   },
+   {
+    "code": "0.3",
+    "title": "The ATA System and Safety Symbols"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does this course state the ignition warning already in Module 0?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because ignition servicing is a normal transit task"
+   },
+   {
+    "id": "B",
+    "text": "Because ignition voltage can be fatal, so ignition units are never treated as a casual ramp task"
+   },
+   {
+    "id": "C",
+    "text": "Because the igniters must be tested at every transit"
+   },
+   {
+    "id": "D",
+    "text": "Because the APU ignition is harmless"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 49 (Complemento_ATA_49.pdf)",
+    "area": "ATA 49 - APU",
+    "topic": "0.3",
+    "locator": "ATA 49, Trouble Shooting, ignition warning",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The source manuals warn that ignition voltage is deadly and require power removed and discharge time before disconnection. At fam level: ignition units are not opened or disconnected as a ramp task.",
+   "whyOthersAreWrong": {
+    "A": "Ignition servicing is a controlled maintenance task with strict precautions, not a transit task.",
+    "C": "No per-transit igniter test is part of familiarization.",
+    "D": "APU ignition carries the same high-voltage warning in the source material."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "safety",
+   "ignition"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,0 +1,764 @@
+[
+ {
+  "id": "FAM-B727-M08-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Water and Waste From Zero",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.1",
+    "title": "Water and Waste From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The water and waste system (ATA 38) is composed of which four systems?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel, oil, hydraulic and pneumatic"
+   },
+   {
+    "id": "B",
+    "text": "Passenger water, toilet, waste water, and water tank pressurization systems"
+   },
+   {
+    "id": "C",
+    "text": "Oxygen, water, waste and vacuum"
+   },
+   {
+    "id": "D",
+    "text": "Galley, lavatory, cargo and cabin air systems"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Water and Waste",
+    "topic": "8.1",
+    "locator": "ATA 38-00, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ATA 38 comprises four independent but related systems: the passenger water system, the toilet system, the waste water system, and the water tank pressurization system.",
+   "whyOthersAreWrong": {
+    "A": "Those are powerplant/fluid systems from other chapters.",
+    "C": "Oxygen is ATA 35 — and it is not part of this chapter (nor of this course's sources).",
+    "D": "Cargo and cabin air belong to ATA 21/50 areas, not ATA 38."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "water waste"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Water and Waste From Zero",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.1",
+    "title": "Water and Waste From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the waste water system dispose of, and how?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Toilet waste, through the toilet tanks"
+   },
+   {
+    "id": "B",
+    "text": "All waste water from the lavatory compartments and galley units, overboard"
+   },
+   {
+    "id": "C",
+    "text": "Potable water at the end of each flight"
+   },
+   {
+    "id": "D",
+    "text": "Hydraulic fluid from the fairings"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Water and Waste",
+    "topic": "8.1",
+    "locator": "ATA 38-00, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The waste water system disposes overboard all waste water from the lavatory compartments and galley units — sink water. Toilet waste stays in the toilet units' waste tanks until ground servicing.",
+   "whyOthersAreWrong": {
+    "A": "Toilet waste is collected in the toilet waste tanks, not dumped by the waste water system.",
+    "C": "Potable water is a stored supply, not a waste stream.",
+    "D": "Hydraulic fluid is never disposed of through ATA 38."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "water waste"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "The Passenger Water System",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.2",
+    "title": "The Passenger Water System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the capacity of the passenger water tank, and its usable limit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "20 gallons, limited to 18"
+   },
+   {
+    "id": "B",
+    "text": "Tank volume 46.2 gallons, with a standpipe on the overflow line limiting capacity to 40 gallons"
+   },
+   {
+    "id": "C",
+    "text": "100 gallons, no limit"
+   },
+   {
+    "id": "D",
+    "text": "46.2 gallons usable, 60 gallon tank"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Passenger Water",
+    "topic": "8.2",
+    "locator": "ATA 38, Passenger Water Tank",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The passenger water tank has a volume of 46.2 gallons, with a standpipe on the overflow line to limit capacity to 40 gallons. It is mounted on the left side of the air conditioning distribution bay.",
+   "whyOthersAreWrong": {
+    "A": "The figures are 46.2 and 40 gallons.",
+    "C": "The tank is much smaller than 100 gallons.",
+    "D": "The numbers are reversed in this statement."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "water"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "The Passenger Water System",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.2",
+    "title": "The Passenger Water System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the passenger water tank pressurized when pneumatic pressure is insufficient?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the hydraulic system B"
+   },
+   {
+    "id": "B",
+    "text": "A pressure switch turns on an air compressor to ensure a positive supply of water"
+   },
+   {
+    "id": "C",
+    "text": "By gravity from a header tank"
+   },
+   {
+    "id": "D",
+    "text": "It is never pressurized"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Passenger Water",
+    "topic": "8.2",
+    "locator": "ATA 38, Passenger Water System, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The tank is pressurized by air from the pneumatic system duct; when pressure from the pneumatic duct is insufficient, a pressure switch turns on an air compressor to ensure a positive supply of water to the system.",
+   "whyOthersAreWrong": {
+    "A": "Hydraulics do not pressurize the water system.",
+    "C": "The system is pressure-fed, not gravity-fed.",
+    "D": "Even pressurization at all times is the stated purpose of the pressurization system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "water",
+   "pressurization"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "The Passenger Water System",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.2",
+    "title": "The Passenger Water System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is water quantity monitored?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the flight engineer's upper panel only"
+   },
+   {
+    "id": "B",
+    "text": "By a quantity indicator transmitter on the tank and a quantity indicator on the galley attendant's panel"
+   },
+   {
+    "id": "C",
+    "text": "By a sight glass in the cargo compartment"
+   },
+   {
+    "id": "D",
+    "text": "It is not monitored"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Passenger Water",
+    "topic": "8.2",
+    "locator": "ATA 38, Passenger Water System, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The quantity of water in the tank is monitored by a quantity indicator transmitter on the tank and a quantity indicator on the galley attendant's panel; a float gage is also attached to the forward end of the tank.",
+   "whyOthersAreWrong": {
+    "A": "The indicator is at the galley attendant's panel.",
+    "C": "No cargo sight glass is used.",
+    "D": "Quantity monitoring is a designed function of the system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "water",
+   "quantity"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "The Passenger Water System",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.2",
+    "title": "The Passenger Water System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is drinking fountain water cooled, and lavatory hot water heated?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both by bleed air"
+   },
+   {
+    "id": "B",
+    "text": "Drinking water passes through a dry ice water cooler; hot tap water is heated by an electric heater"
+   },
+   {
+    "id": "C",
+    "text": "Both electrically"
+   },
+   {
+    "id": "D",
+    "text": "By the air conditioning packs"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Passenger Water",
+    "topic": "8.2",
+    "locator": "ATA 38, Passenger Water System, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Water supplied to the hot water tap in the lavatory compartments is heated by an electric heater, and water supplied to the drinking fountain passes through a dry ice water cooler.",
+   "whyOthersAreWrong": {
+    "A": "Bleed air plays no part in water heating/cooling here.",
+    "C": "Only the heating is electric; cooling is by dry ice.",
+    "D": "The packs condition cabin air, not water."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "water"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Toilets and Waste Water",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.3",
+    "title": "Toilets and Waste Water"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are the 727 toilet units primed, and with how much fluid?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They need no priming"
+   },
+   {
+    "id": "B",
+    "text": "Initially with 3 gallons of a concentrated solution of disinfectant, deodorant and dye"
+   },
+   {
+    "id": "C",
+    "text": "With 10 gallons of potable water"
+   },
+   {
+    "id": "D",
+    "text": "With hydraulic fluid"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Toilet System",
+    "topic": "8.3",
+    "locator": "ATA 38, Toilet System, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The toilet units are primed initially with 3 gallons of a concentrated solution of disinfectant, deodorant and dye, and treat waste by chemical and mechanical action in their own waste tanks.",
+   "whyOthersAreWrong": {
+    "A": "Priming with the chemical solution is required.",
+    "C": "Potable water is the flushing medium supply, not the 3-gallon chemical prime.",
+    "D": "Hydraulic fluid is never used in toilets."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "toilets"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Toilets and Waste Water",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.3",
+    "title": "Toilets and Waste Water"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about the toilet systems is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One system serves the whole airplane"
+   },
+   {
+    "id": "B",
+    "text": "Separate, independent toilet systems are provided in the forward and aft passenger cabin, with electrically powered flushing units installed entirely above the lavatory floor"
+   },
+   {
+    "id": "C",
+    "text": "The toilets flush into the waste water drains"
+   },
+   {
+    "id": "D",
+    "text": "Waste is stored in the potable water tank bay"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Toilet System",
+    "topic": "8.3",
+    "locator": "ATA 38, Toilet System, General, paras. 1.A-B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Separate, independent toilet systems are provided in the forward and aft passenger cabin. Each unit is an electrically powered flushing unit, installed entirely above the lavatory compartment floor, with its own waste tank.",
+   "whyOthersAreWrong": {
+    "A": "Forward and aft systems are independent.",
+    "C": "Toilet waste goes to the units' waste tanks; only sink water uses the overboard drains.",
+    "D": "Waste tanks are part of each toilet unit, not the water tank installation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "toilets"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Toilets and Waste Water",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.3",
+    "title": "Toilets and Waste Water"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What ground servicing do the toilet systems provide for?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No ground servicing is possible"
+   },
+   {
+    "id": "B",
+    "text": "Servicing components in the forward and aft systems allow ground draining and cleansing of the toilet units"
+   },
+   {
+    "id": "C",
+    "text": "Only in-flight cleaning"
+   },
+   {
+    "id": "D",
+    "text": "Servicing by removing the toilets at each transit"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Toilet System",
+    "topic": "8.3",
+    "locator": "ATA 38, Toilet System, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Servicing components in the forward and aft systems allow ground draining and cleansing of the toilet units — the standard transit toilet service.",
+   "whyOthersAreWrong": {
+    "A": "Ground draining and cleansing connections are provided.",
+    "C": "Cleaning is a ground servicing function.",
+    "D": "Units are serviced in place through their servicing components, not removed per transit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "toilets",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Servicing and the Oxygen Gap",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.4",
+    "title": "Servicing and the Oxygen Gap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does this course teach nothing about the 727 oxygen system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The 727 has no oxygen system"
+   },
+   {
+    "id": "B",
+    "text": "The source course's oxygen folder was empty, so there is no source material to teach from — and the course never invents facts"
+   },
+   {
+    "id": "C",
+    "text": "Oxygen is classified information"
+   },
+   {
+    "id": "D",
+    "text": "Oxygen was removed from all 727s"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "SOURCES-REPORT.md (this package)",
+    "area": "Source Module 2 - Oxigênio folder",
+    "topic": "8.4",
+    "locator": "Drive listing: folder 154JflDapRS2Y3SxBcQQRgt6kubyzYWSQ, empty",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 'Oxigênio' folder in Source Module 2 contained no documents. With no source, the course declares the gap openly and teaches/tests nothing about oxygen, rather than inventing content.",
+   "whyOthersAreWrong": {
+    "A": "The gap is in the source set, not in the aircraft — the course makes no claim that the aircraft lacks oxygen equipment.",
+    "C": "Classification is not the reason; absence of source material is.",
+    "D": "No such removal is stated anywhere in the sources."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "scope",
+   "oxygen"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Servicing and the Oxygen Gap",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.4",
+    "title": "Servicing and the Oxygen Gap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The water and toilet drains of the 727 are protected against freezing by which means (Module 4 link)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thermal bleed air"
+   },
+   {
+    "id": "B",
+    "text": "Electrical anti-icing"
+   },
+   {
+    "id": "C",
+    "text": "They are not protected"
+   },
+   {
+    "id": "D",
+    "text": "Alcohol spraying at each transit"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 30 (30_086_1632268274.pdf)",
+    "area": "ATA 30 - Ice and Rain",
+    "topic": "8.4",
+    "locator": "ATA 30-00, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electrical anti-icing systems are provided for the control cabin windows, pitot-static and temperature probe sensors, stall warning sensor, and the water and toilet drains (ATA 30).",
+   "whyOthersAreWrong": {
+    "A": "Thermal air protects wings, engines, cowls and the center inlet duct — drains are electrical.",
+    "C": "Drain heating is a listed ATA 30 function.",
+    "D": "No alcohol spraying procedure is part of the system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "drains",
+   "ice"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M08-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "B727 Familiarization - Water, Waste and the Cabin",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "The Passenger Water System",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "B727 Familiarization - Water, Waste and the Cabin"
+   },
+   {
+    "code": "8.2",
+    "title": "The Passenger Water System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "From what materials is the passenger water tank constructed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aluminum alloy only"
+   },
+   {
+    "id": "B",
+    "text": "Welded titanium or filament wound fiberglass"
+   },
+   {
+    "id": "C",
+    "text": "Carbon fiber composite"
+   },
+   {
+    "id": "D",
+    "text": "Stainless steel"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Passenger Water",
+    "topic": "8.2",
+    "locator": "ATA 38, Passenger Water Tank",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The water tank is a welded titanium or filament wound fiberglass tank, mounted on the left side of the air conditioning distribution bay.",
+   "whyOthersAreWrong": {
+    "A": "Aluminum is not the stated tank material.",
+    "C": "Carbon fiber is not stated for this tank.",
+    "D": "Stainless steel is the JT8D oil tank material (ATA 79), not the water tank's."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "water",
+   "tank"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

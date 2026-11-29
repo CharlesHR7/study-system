@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "FAM-B727-M01-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The basic electrical power generated on the 727 is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "28 volts DC from engine-driven generators"
+   },
+   {
+    "id": "B",
+    "text": "Three-phase, 400-cycle, 115/200 volt AC"
+   },
+   {
+    "id": "C",
+    "text": "115 volts DC from the battery"
+   },
+   {
+    "id": "D",
+    "text": "Single-phase 60-cycle AC"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "ATA 24-00, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The network is basically three 3-phase, 400-cycle, 115/200-volt generating and distribution systems. DC (28 volts) is made from that AC by transformer-rectifiers.",
+   "whyOthersAreWrong": {
+    "A": "Generators produce AC; 28 V DC is a converted product, not the generated form.",
+    "C": "The battery is an emergency source for critical loads, not the basic generation.",
+    "D": "Aircraft power here is 400-cycle, not 60-cycle."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "electrical",
+   "generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the constant speed drive (CSD) do between the engine and its generator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Converts AC power to DC power"
+   },
+   {
+    "id": "B",
+    "text": "Converts the engine's variable speed into a constant generator drive speed"
+   },
+   {
+    "id": "C",
+    "text": "Steps 200 volts down to 28 volts"
+   },
+   {
+    "id": "D",
+    "text": "Charges the battery"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "ATA 24-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The engine-mounted generators are driven through a mechanical-hydraulic CSD, which converts variable input speeds to a constant output speed so generator frequency stays constant.",
+   "whyOthersAreWrong": {
+    "A": "AC-to-DC conversion is done by transformer-rectifier units.",
+    "C": "Voltage reduction to 28 V AC is done by transformers.",
+    "D": "Charging is done by the battery charger unit."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "csd",
+   "generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the APU-driven generator mounted on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the tailcone"
+   },
+   {
+    "id": "B",
+    "text": "In the main landing gear wheel well"
+   },
+   {
+    "id": "C",
+    "text": "Under the flight deck floor"
+   },
+   {
+    "id": "D",
+    "text": "On the No. 2 engine"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "ATA 24-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An identical generator, driven by the APU, is mounted in the main landing gear wheel well to supply power when the airplane is on the ground.",
+   "whyOthersAreWrong": {
+    "A": "The APU itself sits by the keel beam aft of the wheel well; its generator is in the wheel well.",
+    "C": "The electronics compartment is under the cabin, but the APU generator is in the wheel well.",
+    "D": "Engines No. 1–3 each drive their own engine generator; the APU generator is a fourth, separate unit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "apu",
+   "generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which paralleling combination is NOT permitted on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two engine-driven generators in parallel in flight"
+   },
+   {
+    "id": "B",
+    "text": "Three engine-driven generators in parallel"
+   },
+   {
+    "id": "C",
+    "text": "The APU generator in parallel with a ground power cart"
+   },
+   {
+    "id": "D",
+    "text": "An engine generator supplying any load bus through the bus-tie breakers"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "ATA 24-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU-driven generator cannot be operated in parallel with a ground power cart, and ground sources cannot be paralleled with the engine-driven generators. The engine generators themselves may operate isolated or in parallel.",
+   "whyOthersAreWrong": {
+    "A": "Engine generators may be paralleled with each other in flight.",
+    "B": "Any combination of the three engine generators can be paralleled.",
+    "D": "Through the bus-tie breakers, any generator can supply any load bus."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "generation",
+   "parallel"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is 28-volt DC power produced on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Directly by the engine generators"
+   },
+   {
+    "id": "B",
+    "text": "By transformer-rectifier units fed from the 3-phase AC system"
+   },
+   {
+    "id": "C",
+    "text": "By the APU only"
+   },
+   {
+    "id": "D",
+    "text": "By stepping down battery voltage"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "ATA 24-30, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "All power is generated as AC; unregulated silicon transformer-rectifier units convert part of it to 28-volt DC for control circuits and DC components.",
+   "whyOthersAreWrong": {
+    "A": "The generators produce 115/200 V AC, not DC.",
+    "C": "The APU drives an AC generator identical to the engine units.",
+    "D": "The battery is an emergency DC source, not the normal DC supply."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "dc",
+   "tr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "Generation and the CSD",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.2",
+    "title": "Generation and the CSD"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The automatic controls of each engine-driven generator consist mainly of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A voltage regulator and a generator control and protective panel"
+   },
+   {
+    "id": "B",
+    "text": "A battery charger and an inverter"
+   },
+   {
+    "id": "C",
+    "text": "Two bus-tie breakers"
+   },
+   {
+    "id": "D",
+    "text": "A CSD oil cooler and a filter"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.2",
+    "locator": "ATA 24-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each engine generator has a static voltage regulator (which also provides reactive load division between paralleled generators) and a generator control and protective panel providing automatic operation and fault protection.",
+   "whyOthersAreWrong": {
+    "B": "The charger and inverter belong to the battery and standby systems, not to generator control.",
+    "C": "Bus-tie breakers are distribution switching, not generator automatic control.",
+    "D": "Those are CSD cooling/servicing components, not electrical controls."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "generation",
+   "control"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "Generation and the CSD",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.2",
+    "title": "Generation and the CSD"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the CSD attached to the engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By twelve mounting studs only"
+   },
+   {
+    "id": "B",
+    "text": "With a quick-attach-detach device that takes the place of mounting studs"
+   },
+   {
+    "id": "C",
+    "text": "It is bolted to the generator only, not to the engine"
+   },
+   {
+    "id": "D",
+    "text": "It hangs from the pylon"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - CSD",
+    "topic": "1.2",
+    "locator": "ATA 24-10-01, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CSD is an in-line variable-ratio transmission attached to the engine with a quick-attach-detach device; its output end attaches to the generator by 12 studs.",
+   "whyOthersAreWrong": {
+    "A": "The 12 studs join the CSD output to the generator — the engine side uses the quick-attach-detach device.",
+    "C": "The CSD is driven from the engine accessory drive pad, so it is attached to the engine.",
+    "D": "The CSD is engine-mounted equipment, not pylon structure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "csd"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Distribution and Standby Power",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.3",
+    "title": "Distribution and Standby Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What connects generator buses so that any generator can supply any load bus?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The battery transfer relay"
+   },
+   {
+    "id": "B",
+    "text": "Bus-tie breakers interconnected by a synchronizing bus"
+   },
+   {
+    "id": "C",
+    "text": "The external power receptacle"
+   },
+   {
+    "id": "D",
+    "text": "The standby inverter"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Load Distribution",
+    "topic": "1.3",
+    "locator": "ATA 24-51-0, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Parallel operation and load transfer are accomplished with generator circuit breakers and bus-tie breakers; all bus-tie breakers are interconnected by a synchronizing bus.",
+   "whyOthersAreWrong": {
+    "A": "The battery transfer relay belongs to the DC standby/battery system.",
+    "C": "The receptacle is only the ground-power entry point.",
+    "D": "The inverter supplies the standby AC bus from the battery, not bus interconnection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "distribution"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Distribution and Standby Power",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.3",
+    "title": "Distribution and Standby Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The essential DC bus is fed from DC bus No. 1 through a rectifier. What does that rectifier do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Converts DC back to AC"
+   },
+   {
+    "id": "B",
+    "text": "Permits current to flow only from bus No. 1 to the essential bus"
+   },
+   {
+    "id": "C",
+    "text": "Limits the essential bus to 50 amperes"
+   },
+   {
+    "id": "D",
+    "text": "Charges the battery"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - DC Distribution",
+    "topic": "1.3",
+    "locator": "ATA 24-53-0, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The essential DC bus is tied to bus No. 1 through a rectifier which permits current to flow only from bus No. 1 to the essential bus, protecting the essential supply.",
+   "whyOthersAreWrong": {
+    "A": "Rectifiers pass DC in one direction here; AC conversion is the inverter's job in the standby system.",
+    "C": "The 50-ampere figure is the output rating of each T-R unit, not a limiter on this tie.",
+    "D": "Battery charging is done by the dedicated charger unit."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "dc",
+   "essential"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Distribution and Standby Power",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.3",
+    "title": "Distribution and Standby Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For the standby AC system to work from the battery, what must be true?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The APU must be running"
+   },
+   {
+    "id": "B",
+    "text": "The battery switch on the third crewman's panel must be ON"
+   },
+   {
+    "id": "C",
+    "text": "External power must be connected"
+   },
+   {
+    "id": "D",
+    "text": "All three generators must be off-line permanently"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Standby Power",
+    "topic": "1.3",
+    "locator": "ATA 24-54-0, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standby inverter takes its input from the 28-volt DC battery bus, and the battery switch on the third crewman's panel must be ON so the battery switch relay connects the hot battery bus to the battery bus.",
+   "whyOthersAreWrong": {
+    "A": "Standby power exists precisely for when normal AC sources, including the APU generator, are unavailable.",
+    "C": "External power is a normal source; standby is the no-AC-available case.",
+    "D": "Standby is a temporary emergency supply, not a permanent configuration."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "standby",
+   "battery"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "Electrical Power From Zero",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.1",
+    "title": "Electrical Power From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What type of battery is installed on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lead-acid"
+   },
+   {
+    "id": "B",
+    "text": "Nickel-cadmium"
+   },
+   {
+    "id": "C",
+    "text": "Lithium-ion"
+   },
+   {
+    "id": "D",
+    "text": "Silver-zinc"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - DC Generation",
+    "topic": "1.1",
+    "locator": "ATA 24-30-11, Storage Battery (Nickel-Cadmium)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The storage battery is a nickel-cadmium battery, serviced and charged by a dedicated nickel-cadmium battery charger unit; it furnishes emergency power to critical loads.",
+   "whyOthersAreWrong": {
+    "A": "The manual specifies a nickel-cadmium storage battery (ATA 24-30-11).",
+    "C": "Lithium-ion is not the battery type in this manual.",
+    "D": "Silver-zinc is not used here."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "battery"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Flight Deck and Cabin Lights",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.4",
+    "title": "Flight Deck and Cabin Lights"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Most lighting circuit breakers on the 727 are found on:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Panel P5, the overhead panel"
+   },
+   {
+    "id": "B",
+    "text": "The load control center panels P18-1 through P18-4 on the left wall of the control cabin"
+   },
+   {
+    "id": "C",
+    "text": "The aft electronics rack E5"
+   },
+   {
+    "id": "D",
+    "text": "The external power panel"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 33 (33_086_1606084284.pdf)",
+    "area": "ATA 33 - Lights",
+    "topic": "1.4",
+    "locator": "ATA 33-00, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Power for lighting is principally supplied through individually inscribed circuit breakers in the overhead load control center circuit breaker panels P18-1, 2, 3 and 4, located on the left wall of the control cabin.",
+   "whyOthersAreWrong": {
+    "A": "P5 carries many light control switches, but the lighting breakers are on P18.",
+    "C": "E5 holds electronic equipment such as the fire and overheat module, not the lighting breakers.",
+    "D": "The external power panel is a ground servicing point, not a lighting breaker panel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "lights",
+   "breakers"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Flight Deck and Cabin Lights",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.4",
+    "title": "Flight Deck and Cabin Lights"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Flight deck lighting on the 727 uses which colours, and with what control?",
+  "options": [
+   {
+    "id": "A",
+    "text": "White only, fixed intensity"
+   },
+   {
+    "id": "B",
+    "text": "Red or white, with variable intensity on nearly all lights"
+   },
+   {
+    "id": "C",
+    "text": "Blue only, automatic intensity"
+   },
+   {
+    "id": "D",
+    "text": "Green only, on/off control"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 33 (33_086_1606084284.pdf)",
+    "area": "ATA 33 - Lights",
+    "topic": "1.4",
+    "locator": "ATA 33-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Control cabin lighting provides general and local illumination using red or white lighting; nearly all lights have variable intensity controls, most of them on the overhead panel and third crewman's panel.",
+   "whyOthersAreWrong": {
+    "A": "Red lighting is provided as well as white, and intensity is variable.",
+    "C": "No blue automatic scheme is described.",
+    "D": "Green is not the flight-deck lighting colour, and control is variable, not simple on/off."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "lights",
+   "flight deck"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Flight Deck and Cabin Lights",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.4",
+    "title": "Flight Deck and Cabin Lights"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If AC power fails in the passenger cabin, general illumination is provided by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The reading lights only"
+   },
+   {
+    "id": "B",
+    "text": "Emergency incandescent lights"
+   },
+   {
+    "id": "C",
+    "text": "The strobe lights"
+   },
+   {
+    "id": "D",
+    "text": "Battery-powered fluorescent tubes in the ceiling"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 33 (33_086_1606084284.pdf)",
+    "area": "ATA 33 - Lights",
+    "topic": "1.4",
+    "locator": "ATA 33-00, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Emergency incandescent lights provide general cabin illumination in case of AC power failure; normal general lighting is fluorescent, with incandescent night lighting from the ceiling fixtures.",
+   "whyOthersAreWrong": {
+    "A": "Reading lights are local lights in the passenger service units, not general emergency illumination.",
+    "C": "Strobes are exterior anticollision lights.",
+    "D": "The emergency system described is incandescent, not battery fluorescent."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "lights",
+   "cabin",
+   "emergency"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "Exterior Lights",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.5",
+    "title": "Exterior Lights"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are the beacon (anticollision) lights mounted on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the wingtips only"
+   },
+   {
+    "id": "B",
+    "text": "On the upper and lower fuselage at approximately mid-cabin position"
+   },
+   {
+    "id": "C",
+    "text": "On the nose gear doors"
+   },
+   {
+    "id": "D",
+    "text": "Inside the tailcone"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 33 (33_086_1606084284.pdf)",
+    "area": "ATA 33 - Exterior Lights",
+    "topic": "1.5",
+    "locator": "ATA 33-40-0, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The beacon lights are mounted on the upper and lower fuselage at approximately mid-cabin position. Wingtips carry the navigation lights (and, on some airplanes, strobes).",
+   "whyOthersAreWrong": {
+    "A": "Wingtips carry navigation lights, not the beacons.",
+    "C": "The nose gear carries a taxi light on some airplanes, not beacons.",
+    "D": "Beacons are external fuselage lights, visible as the aircraft's 'live' warning."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "lights",
+   "exterior"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M01-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "B727 Familiarization - Electrical and Lights",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "Exterior Lights",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "B727 Familiarization - Electrical and Lights"
+   },
+   {
+    "code": "1.5",
+    "title": "Exterior Lights"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which exterior lights on the 727 are NOT incandescent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Landing lights"
+   },
+   {
+    "id": "B",
+    "text": "Wing illumination lights"
+   },
+   {
+    "id": "C",
+    "text": "Strobe lights, which use xenon flash tubes"
+   },
+   {
+    "id": "D",
+    "text": "Navigation lights"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 33 (33_086_1606084284.pdf)",
+    "area": "ATA 33 - Exterior Lights",
+    "topic": "1.5",
+    "locator": "ATA 33-40-0, General, para. 1.D-F",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "All exterior lamps are incandescent except the strobe lights, which have xenon gas (flash tube) lamps. Six supplemental strobes are fitted on some airplanes, adjacent to the navigation lights.",
+   "whyOthersAreWrong": {
+    "A": "Landing lights are incandescent.",
+    "B": "Wing illumination lights are sealed-beam incandescent lamps.",
+    "D": "Navigation lights are incandescent; only the strobes differ."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "lights",
+   "exterior"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

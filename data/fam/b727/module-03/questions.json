@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "FAM-B727-M03-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "The Pitot-Static System",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.1",
+    "title": "The Pitot-Static System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many pitot tubes does the 727 pitot-static system use, and how are they arranged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One tube on the nose centerline"
+   },
+   {
+    "id": "B",
+    "text": "Three tubes — one on the left side and two on the right side of the forward fuselage, not interconnected"
+   },
+   {
+    "id": "C",
+    "text": "Two tubes, interconnected for averaging"
+   },
+   {
+    "id": "D",
+    "text": "Four tubes, one at each wing root"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Pitot Static",
+    "topic": "3.1",
+    "locator": "ATA 34-11-0, Pitot System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Three pitot tubes sense dynamic pressure on the forward fuselage: one on the left and two on the right, and they are not interconnected — each feeds its own group of users.",
+   "whyOthersAreWrong": {
+    "A": "There are three tubes, not one.",
+    "C": "The tubes are deliberately not interconnected; each side keeps its own source.",
+    "D": "Pitot tubes are on the forward fuselage, not the wing roots."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pitot static"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "The Pitot-Static System",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.1",
+    "title": "The Pitot-Static System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The lower pitot tube on the right side supplies dynamic pressure to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The captain's instruments only"
+   },
+   {
+    "id": "B",
+    "text": "The air data computer, the No. 1 and No. 3 Mach/airspeed warning switches and the flight recorder"
+   },
+   {
+    "id": "C",
+    "text": "The cabin pressure controller only"
+   },
+   {
+    "id": "D",
+    "text": "The first officer's instruments"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Pitot Static",
+    "topic": "3.1",
+    "locator": "ATA 34-11-0, Pitot System, para. 2.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The lower right tube furnishes dynamic pressure to the air data computer, the No. 1 and No. 3 Mach/airspeed warning switches, and the flight recorder. The left tube feeds the captain, the upper right the first officer.",
+   "whyOthersAreWrong": {
+    "A": "The captain is fed by the left tube.",
+    "C": "The controller uses static information among other inputs; the named user group of the lower right tube is the computer/warning/recorder group.",
+    "D": "The first officer is fed by the upper right tube."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pitot static"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "The Pitot-Static System",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.1",
+    "title": "The Pitot-Static System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which instrument or equipment uses pitot-static pressures?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel quantity indicators"
+   },
+   {
+    "id": "B",
+    "text": "Mach airspeed indicators, vertical speed indicators, altimeters and the air data computer"
+   },
+   {
+    "id": "C",
+    "text": "Oil pressure gauges"
+   },
+   {
+    "id": "D",
+    "text": "Hydraulic pressure transmitters"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Pitot Static",
+    "topic": "3.1",
+    "locator": "ATA 34-11-0, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dynamic and ambient pressures are supplied to the Mach airspeed indicators, vertical speed indicators, altimeters, cabin pressure controller, air data computer, Mach airspeed warning switches and flight recorder.",
+   "whyOthersAreWrong": {
+    "A": "Fuel quantity is a capacitance system (ATA 28).",
+    "C": "Oil pressure is sensed on the engine (ATA 79).",
+    "D": "Hydraulic pressure is sensed in the hydraulic systems (ATA 29)."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pitot static",
+   "instruments"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Air Data Instruments",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.2",
+    "title": "Air Data Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Over what range do the 727 vertical speed indicators display?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0 to 1,000 feet per minute"
+   },
+   {
+    "id": "B",
+    "text": "0 to 6,000 feet per minute"
+   },
+   {
+    "id": "C",
+    "text": "0 to 20,000 feet per minute"
+   },
+   {
+    "id": "D",
+    "text": "Only climb, never descent"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Air Data Instruments",
+    "topic": "3.2",
+    "locator": "ATA 34-12, General, para. 1.D",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Vertical speed (rate of climb) is displayed over a range of 0 to 6,000 feet per minute by the vertical speed indicators, from static pressure information.",
+   "whyOthersAreWrong": {
+    "A": "The range is larger: 6,000 fpm.",
+    "C": "20,000 fpm exceeds the instrument range given in the manual.",
+    "D": "VSIs show both climb and descent rates."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "instruments",
+   "vsi"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Air Data Instruments",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.2",
+    "title": "Air Data Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The pneumatic altimeters of the 727 display altitude over which range?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0 to 10,000 ft"
+   },
+   {
+    "id": "B",
+    "text": "−1,000 ft to +50,000 ft"
+   },
+   {
+    "id": "C",
+    "text": "0 to 35,000 ft only"
+   },
+   {
+    "id": "D",
+    "text": "−5,000 ft to +100,000 ft"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Air Data Instruments",
+    "topic": "3.2",
+    "locator": "ATA 34-12, General, para. 1.E",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Altitude is displayed over a range of −1,000 feet to +50,000 feet by pneumatic altimeters receiving information from the static systems.",
+   "whyOthersAreWrong": {
+    "A": "The range extends well above 10,000 ft.",
+    "C": "The stated range reaches 50,000 ft.",
+    "D": "The stated limits are −1,000 and +50,000 ft."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "instruments",
+   "altimeter"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Air Data Instruments",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.2",
+    "title": "Air Data Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the air data computer located, and what does it provide?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the nose radome; it provides radar signals"
+   },
+   {
+    "id": "B",
+    "text": "In the electronic rack; it provides outputs such as altitude hold for the flight director and autopilot"
+   },
+   {
+    "id": "C",
+    "text": "Behind the aft pressure bulkhead; it provides cabin pressure"
+   },
+   {
+    "id": "D",
+    "text": "On the No. 2 engine; it provides EPR"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Air Data Instruments",
+    "topic": "3.2",
+    "locator": "ATA 34-12, General, para. 1.G",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The air data computer is located in the electronic rack. From pitot-static pressure inputs it provides altitude hold outputs for the flight director system and autopilot altitude hold.",
+   "whyOthersAreWrong": {
+    "A": "The radome houses radar, not the air data computer.",
+    "C": "Cabin pressure control is the ATA 21 controller's function.",
+    "D": "EPR is an engine indicating system (ATA 77)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "air data",
+   "computer"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Warning Systems",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.3",
+    "title": "Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the Mach/airspeed warning alert the crew when the airplane approaches its critical speed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A red light only"
+   },
+   {
+    "id": "B",
+    "text": "A pitot-static operated switch and relay actuate a warning clacker"
+   },
+   {
+    "id": "C",
+    "text": "The stick shaker vibrates the column"
+   },
+   {
+    "id": "D",
+    "text": "A bell rings continuously until landing"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Mach Airspeed Warning",
+    "topic": "3.3",
+    "locator": "ATA 34, Mach Airspeed Warning, General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The warning is accomplished by a pitot-static operated switch, a warning device relay, and a warning clacker in the aural warning devices unit. Test switches on the captain's panel check the circuits.",
+   "whyOthersAreWrong": {
+    "A": "The primary alert is aural — the clacker.",
+    "C": "The stick shaker is the stall warning, a different system.",
+    "D": "The bell belongs to the fire warning system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "warnings",
+   "mach"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Warning Systems",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.3",
+    "title": "Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The A–B mode switch of the Mach/airspeed warning system selects between warning switches based on gross weight. What rule applies to it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It should be changed whenever speed changes"
+   },
+   {
+    "id": "B",
+    "text": "It should not be changed in flight"
+   },
+   {
+    "id": "C",
+    "text": "It is changed automatically by the autopilot"
+   },
+   {
+    "id": "D",
+    "text": "It is a ground-only test switch"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Mach Airspeed Warning",
+    "topic": "3.3",
+    "locator": "ATA 34, Mach Airspeed Warning, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Selection of mode A or B is based on the gross weight of the airplane, per the Flight Manual, and should not be changed in flight.",
+   "whyOthersAreWrong": {
+    "A": "Mode selection follows gross weight, not speed changes.",
+    "C": "The selection is a crew panel selection, not an autopilot function.",
+    "D": "It is an operating mode selector, not only a test switch — test switches are provided separately on the captain's panel."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "warnings",
+   "mach"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Warning Systems",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.3",
+    "title": "Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the stall warning system alert the pilots?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A flashing red light on the lightshield"
+   },
+   {
+    "id": "B",
+    "text": "By vibrating the captain's control column with a shaker motor"
+   },
+   {
+    "id": "C",
+    "text": "By ringing the fire bell"
+   },
+   {
+    "id": "D",
+    "text": "By disconnecting the autopilot"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Stall Warning",
+    "topic": "3.3",
+    "locator": "ATA 34, Stall Warning, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Stall warning is provided by vibrating the captain's control column by means of a control column shaker motor, driven by the stall warning module when stall conditions are approached.",
+   "whyOthersAreWrong": {
+    "A": "The stall alert is tactile — the shaking column.",
+    "C": "The fire bell is part of the fire protection system (ATA 26).",
+    "D": "Autopilot behaviour is not the stall warning indication."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "stall warning"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Warning Systems",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.3",
+    "title": "Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which components are part of the stall warning system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A stall warning module, angle of airflow sensor, flap position transmitter and control column shaker motor"
+   },
+   {
+    "id": "B",
+    "text": "Two fire detection loops and a bell"
+   },
+   {
+    "id": "C",
+    "text": "A flux valve and a directional gyro"
+   },
+   {
+    "id": "D",
+    "text": "Three pitot tubes and an altimeter"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Stall Warning",
+    "topic": "3.3",
+    "locator": "ATA 34, Stall Warning, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The system incorporates a stall warning module, angle of airflow sensor, flap position transmitter, control column shaker motor, landing gear oleo operated switch, and APU/external power interlock relays.",
+   "whyOthersAreWrong": {
+    "B": "Those are fire protection components (ATA 26).",
+    "C": "Those are compass system components.",
+    "D": "Those belong to the pitot-static/air data group, not the stall warning chain."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "stall warning"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Warning Systems",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.3",
+    "title": "Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the stall warning module located?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the pilots' overhead panel P5"
+   },
+   {
+    "id": "B",
+    "text": "In the electronics compartment rack E5"
+   },
+   {
+    "id": "C",
+    "text": "On the aft airstair"
+   },
+   {
+    "id": "D",
+    "text": "In the vertical fin tip"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Stall Warning",
+    "topic": "3.3",
+    "locator": "ATA 34, Stall Warning Module",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The stall warning module is located on the pilots' overhead panel P5, with its test switch, amber power OFF light and rotating card test indicator on the module front panel.",
+   "whyOthersAreWrong": {
+    "B": "E5 holds other modules (for example fire/overheat control), but the stall warning module is on P5.",
+    "C": "The airstair carries no flight warning modules.",
+    "D": "The fin tip houses the HF tuner and antenna."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "stall warning",
+   "locations"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "The Compass System",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.4",
+    "title": "The Compass System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The 727 compass system is duplicated. Each system consists of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A flux valve, directional gyro, ADF radio magnetic indicator, servo-amplifier and slaving amplifier"
+   },
+   {
+    "id": "B",
+    "text": "Two pitot tubes and a static port"
+   },
+   {
+    "id": "C",
+    "text": "A VOR receiver and a glideslope receiver"
+   },
+   {
+    "id": "D",
+    "text": "A radar altimeter and a marker receiver"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Compass System",
+    "topic": "3.4",
+    "locator": "ATA 34, Compass System, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each compass system consists of a remote compass transmitter (flux valve), directional gyro, ADF radio-magnetic directional indicator, servo-amplifier and slaving amplifier.",
+   "whyOthersAreWrong": {
+    "B": "Those are pitot-static components.",
+    "C": "VOR/glideslope are navigation receivers feeding the AFCS and indicators, not the compass chain.",
+    "D": "Those are radio-altimeter/landing aid components, not compass components."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "compass"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "The Compass System",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.4",
+    "title": "The Compass System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The compass transfer switch on the captain's instrument panel has which positions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ON and OFF"
+   },
+   {
+    "id": "B",
+    "text": "COMP-1, NORMAL and COMP-2"
+   },
+   {
+    "id": "C",
+    "text": "LEFT, CENTER and RIGHT"
+   },
+   {
+    "id": "D",
+    "text": "AUTO and MANUAL"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Compass System",
+    "topic": "3.4",
+    "locator": "ATA 34, Compass System, para. 1.D",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The compass transfer switch permits transfer from either system to the other, with three positions: COMP-1, NORMAL, and COMP-2.",
+   "whyOthersAreWrong": {
+    "A": "It is a three-position selector between the two compass systems and normal operation.",
+    "C": "The positions are named COMP-1, NORMAL and COMP-2.",
+    "D": "AUTO/MANUAL is not the labelling of this switch."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "compass"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "The Compass System",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.4",
+    "title": "The Compass System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Besides the compass cards, heading information from the compass system is fed to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fuel quantity system"
+   },
+   {
+    "id": "B",
+    "text": "The autopilot, flight recorder and flight director system"
+   },
+   {
+    "id": "C",
+    "text": "The hydraulic pumps"
+   },
+   {
+    "id": "D",
+    "text": "The passenger address system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Compass System",
+    "topic": "3.4",
+    "locator": "ATA 34, Compass System, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Heading information is displayed on the compass cards and deviation indicators, and is also fed to the autopilot, flight recorder, and flight director system.",
+   "whyOthersAreWrong": {
+    "A": "Fuel quantity (ATA 28) does not use heading.",
+    "C": "Hydraulic pumps are engine/electric driven machinery, not heading users.",
+    "D": "PA is an audio system (ATA 23)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "compass"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Air Data Instruments",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.2",
+    "title": "Air Data Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "True airspeed and static air temperature are shown on:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two separate steam gauges in the cargo bay"
+   },
+   {
+    "id": "B",
+    "text": "A combined indicator, including a failure warning flag signal"
+   },
+   {
+    "id": "C",
+    "text": "The EPR indicator"
+   },
+   {
+    "id": "D",
+    "text": "The captain's clock"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Air Data Instruments",
+    "topic": "3.2",
+    "locator": "ATA 34-12, General, para. 1.F",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "True airspeed/static air temperature, including a failure warning flag signal, is displayed on a combined indicator.",
+   "whyOthersAreWrong": {
+    "A": "The indication is a flight-deck combined indicator.",
+    "C": "EPR is engine thrust indication (ATA 77).",
+    "D": "The clock has no air data function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "instruments",
+   "tas"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M03-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "B727 Familiarization - Navigation and Air Data",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "The Pitot-Static System",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "B727 Familiarization - Navigation and Air Data"
+   },
+   {
+    "code": "3.1",
+    "title": "The Pitot-Static System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A captain's airspeed indication disagrees with the first officer's after departure, and a pitot cover is found to have been left on the left tube. Why did only one side fail?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both sides share one tube, so this is impossible"
+   },
+   {
+    "id": "B",
+    "text": "Each side has its own pitot tube and the tubes are not interconnected"
+   },
+   {
+    "id": "C",
+    "text": "The air data computer averages both sides"
+   },
+   {
+    "id": "D",
+    "text": "The static ports were also covered"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Pitot Static",
+    "topic": "3.1",
+    "locator": "ATA 34-11-0, Pitot System, para. 2",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The left tube supplies the captain's instruments and the upper right tube supplies the first officer's; because the tubes are not interconnected, a blockage on one side corrupts only that side's source — which is exactly why the sides disagree.",
+   "whyOthersAreWrong": {
+    "A": "The sides do not share a tube; there are three separate tubes.",
+    "C": "No averaging between the pilot sources is described; the computer has its own (third) tube.",
+    "D": "The scenario is about the pitot (dynamic) source; static blockage is a different fault with different symptoms."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "pitot static",
+   "troubleshooting"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

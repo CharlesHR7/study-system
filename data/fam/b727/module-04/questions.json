@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "FAM-B727-M04-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Fire Protection From Zero",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.1",
+    "title": "Fire Protection From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which detector type is used in the 727 engine areas?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fenwal continuous loop"
+   },
+   {
+    "id": "B",
+    "text": "Kidde detectors"
+   },
+   {
+    "id": "C",
+    "text": "Lindberg sensor/responder"
+   },
+   {
+    "id": "D",
+    "text": "Smoke detectors only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Fire Protection",
+    "topic": "4.1",
+    "locator": "ATA 26-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Kidde detectors are used in the engine areas. Lindberg sensor/responder detectors are used on the APU, and Fenwal continuous loop protection covers the wheel wells and duct areas.",
+   "whyOthersAreWrong": {
+    "A": "Fenwal continuous loops protect the wheel wells, strut anti-ice areas, aft entry, cargo ceiling and keel beam.",
+    "C": "Lindberg sensor/responder is the APU detector type.",
+    "D": "Smoke detectors appear in the cargo bay system on certain 727-200 airplanes, not as the engine detector."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "detection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Fire Protection From Zero",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.1",
+    "title": "Fire Protection From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are the wheel well and overheat control units located?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On load control center P6"
+   },
+   {
+    "id": "B",
+    "text": "In the fire and overheat module on electronic equipment rack E5"
+   },
+   {
+    "id": "C",
+    "text": "On overhead panel P5"
+   },
+   {
+    "id": "D",
+    "text": "In the nose wheel well"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Fire Protection",
+    "topic": "4.1",
+    "locator": "ATA 26-00, General, para. 1.D",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Wheel well and overheat protection control units are in the fire and overheat module on electronic equipment rack E5. Engine fire control modules are in the fire detection control unit on P6; crew controls and indications are on P5/P7.",
+   "whyOthersAreWrong": {
+    "A": "P6 holds the engine fire detection control unit.",
+    "C": "P5 carries controls and indications, not these control units.",
+    "D": "The wheel wells contain sensing elements, not control units."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "locations"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Engine Fire Detection",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.2",
+    "title": "Engine Fire Detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The engine fire detection system discriminates between a fire and a short circuit. How does each condition show?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both give a red fire warning"
+   },
+   {
+    "id": "B",
+    "text": "Fire: red warning lights and bell. Short circuit: amber detector inoperative lights"
+   },
+   {
+    "id": "C",
+    "text": "Fire: amber lights. Short circuit: bell only"
+   },
+   {
+    "id": "D",
+    "text": "Both give an amber inoperative light"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Engine Fire Detection",
+    "topic": "4.2",
+    "locator": "ATA 26-11-01, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The detector control card monitors element resistance and discriminates: a fire condition operates the fire warning lights and alarm bell; a short circuit illuminates the detector inoperative lights.",
+   "whyOthersAreWrong": {
+    "A": "A short circuit is annunciated as a detector fault, not a fire.",
+    "C": "The colours are the reverse of this statement.",
+    "D": "A fire gives red lights and the bell, not an amber light."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "engine"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Engine Fire Detection",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.2",
+    "title": "Engine Fire Detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which engine fire sensing elements are NOT shrouded?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Engine No. 1 and its firewall"
+   },
+   {
+    "id": "B",
+    "text": "Engine No. 3 and its firewall"
+   },
+   {
+    "id": "C",
+    "text": "Engine No. 2 and its firewall"
+   },
+   {
+    "id": "D",
+    "text": "All elements are shrouded"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Engine Fire Detection",
+    "topic": "4.2",
+    "locator": "ATA 26-11-01, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engine-1, engine-3 and associated firewalls have shrouded sensing elements; engine-2 and firewall sensing elements are not shrouded. Both A and B elements share a single shroud where shrouding is fitted.",
+   "whyOthersAreWrong": {
+    "A": "No. 1 elements are shrouded.",
+    "B": "No. 3 elements are shrouded.",
+    "D": "The center engine installation is the exception — its elements are unshrouded."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fire",
+   "engine"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Engine Fire Detection",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.2",
+    "title": "Engine Fire Detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are the engine fire extinguishing bottles located?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the left wing fillet area"
+   },
+   {
+    "id": "B",
+    "text": "To the right of the aft entry stairs, on the aft pressure bulkhead"
+   },
+   {
+    "id": "C",
+    "text": "In the forward cargo compartment"
+   },
+   {
+    "id": "D",
+    "text": "Behind the third crewman's panel"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Fire Protection",
+    "topic": "4.2",
+    "locator": "ATA 26-00, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The engine fire extinguishing bottles are located to the right of the aft entry stairs on the aft pressure bulkhead. The left wing fillet bottle is for the APU.",
+   "whyOthersAreWrong": {
+    "A": "That bottle extinguishes APU fires.",
+    "C": "Cargo extinguishing (where fitted) uses a bottle in the mix manifold bay.",
+    "D": "Panels carry controls, not extinguishing bottles."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "extinguishing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Wheel Well, Overheat and APU",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.3",
+    "title": "Wheel Well, Overheat and APU"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are the wheel well fire detectors arranged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A separate loop for each wheel well"
+   },
+   {
+    "id": "B",
+    "text": "Elements connected in a single loop through both main wheel wells and the nose wheel well"
+   },
+   {
+    "id": "C",
+    "text": "Smoke detectors in each well"
+   },
+   {
+    "id": "D",
+    "text": "No detection is provided in the wheel wells"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Wheel Well Fire Detection",
+    "topic": "4.3",
+    "locator": "ATA 26-12-0, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fire detectors connected in a single loop are in the right and left main wheel wells and the nose wheel well; a fire operates the alarm bell and the red wheel well light on P5.",
+   "whyOthersAreWrong": {
+    "A": "One single loop serves all three wells.",
+    "C": "The system uses continuous-loop heat elements, not smoke detectors.",
+    "D": "Wheel well detection is a named subsystem of ATA 26."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "wheel well"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Wheel Well, Overheat and APU",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.3",
+    "title": "Wheel Well, Overheat and APU"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of overheat detection in the air conditioning and anti-ice duct areas?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To measure cabin temperature"
+   },
+   {
+    "id": "B",
+    "text": "To warn of duct failures — heat from a broken duct could damage airplane structure"
+   },
+   {
+    "id": "C",
+    "text": "To control the packs automatically"
+   },
+   {
+    "id": "D",
+    "text": "To detect engine fires"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Overheat Detection",
+    "topic": "4.3",
+    "locator": "ATA 26-14-0, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Overheat protection is provided in the air conditioning and anti-ice duct areas to give warning of duct failures, because heat from a broken duct could damage airplane structure.",
+   "whyOthersAreWrong": {
+    "A": "Cabin temperature is an ATA 21 control function, not the overheat system's purpose.",
+    "C": "Pack control is ATA 21; overheat detection only warns.",
+    "D": "Engine fire detection is a separate subsystem with its own elements."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "overheat"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Wheel Well, Overheat and APU",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.3",
+    "title": "Wheel Well, Overheat and APU"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The overheat alarm set points are 400°F for the strut areas. What is the set point for the lower body elements (aft entry, aft cargo ceiling, keel beam)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "400°F as well"
+   },
+   {
+    "id": "B",
+    "text": "255°F"
+   },
+   {
+    "id": "C",
+    "text": "600°F"
+   },
+   {
+    "id": "D",
+    "text": "150°F"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Overheat Detection",
+    "topic": "4.3",
+    "locator": "ATA 26-14-0, Continuous Loop Sensing Element",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The elements in the strut areas have an alarm temperature set point of 400°F; the alarm temperature for the elements in the lower body is 255°F.",
+   "whyOthersAreWrong": {
+    "A": "400°F applies to the No. 1 and No. 3 strut areas only.",
+    "C": "600°F is not a set point in this system.",
+    "D": "150°F is below the lower-body set point of 255°F."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "overheat"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Wheel Well, Overheat and APU",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.3",
+    "title": "Wheel Well, Overheat and APU"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the APU fire detection system warn people outside the airplane on the ground?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It flashes the navigation lights"
+   },
+   {
+    "id": "B",
+    "text": "A warning light in the left wing fillet area and an alarm horn in the nose wheel well area, active on the ground through the landing gear safety relay"
+   },
+   {
+    "id": "C",
+    "text": "The beacon starts rotating faster"
+   },
+   {
+    "id": "D",
+    "text": "A horn in the tailcone"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - APU Fire Detection",
+    "topic": "4.3",
+    "locator": "ATA 26-15-0, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Besides the flight-deck light and bell, the APU system has a warning light in the left wing fillet area and an alarm horn in the nose wheel well area, connected through the landing gear safety relay so they operate only when the airplane is on the ground.",
+   "whyOthersAreWrong": {
+    "A": "Navigation lights have no fire-warning function.",
+    "C": "Beacon behaviour does not change with fire warnings.",
+    "D": "The external warnings are at the wing fillet and nose wheel well, not the tailcone."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "apu",
+   "fire"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Wheel Well, Overheat and APU",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.3",
+    "title": "Wheel Well, Overheat and APU"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At what local temperature does the APU sensor/responder's discrete element actuate its diaphragm switch?",
+  "options": [
+   {
+    "id": "A",
+    "text": "255°F"
+   },
+   {
+    "id": "B",
+    "text": "800 (±50)°F"
+   },
+   {
+    "id": "C",
+    "text": "400°F"
+   },
+   {
+    "id": "D",
+    "text": "150°F"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - APU Fire Detection",
+    "topic": "4.3",
+    "locator": "ATA 26-15-0, Sensor/Responder",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When local temperature rises to 800 (±50)°F, heat releases gas from the discrete element; the pressure rise mechanically actuates the diaphragm switch in the responder. Overall heating to 375 (±25)°F actuates it by a second, independent gas.",
+   "whyOthersAreWrong": {
+    "A": "255°F is the lower-body overheat loop set point.",
+    "C": "400°F is the strut overheat set point.",
+    "D": "150°F is not an APU detector figure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "apu",
+   "fire",
+   "detector"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Wheel Well, Overheat and APU",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.3",
+    "title": "Wheel Well, Overheat and APU"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Each lavatory has a fire extinguisher bottle. What does it protect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The whole passenger cabin"
+   },
+   {
+    "id": "B",
+    "text": "Fires under the sink counter and in the towel chute"
+   },
+   {
+    "id": "C",
+    "text": "The cargo compartment below"
+   },
+   {
+    "id": "D",
+    "text": "The flight deck"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Fire Protection",
+    "topic": "4.3",
+    "locator": "ATA 26-00, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A fire extinguisher bottle is located in each lavatory to extinguish fires under the sink counter and in the towel chute — the classic hidden lavatory fire locations.",
+   "whyOthersAreWrong": {
+    "A": "Cabin fires are fought with the portable water, CO2 and dry chemical extinguishers located throughout the cabins.",
+    "C": "Cargo protection (where fitted) is a separate system with its own bottle and nozzles.",
+    "D": "The flight deck relies on portable extinguishers."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "lavatory"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.4",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which items are protected by ELECTRICAL anti-icing on the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Wing leading edges and slats"
+   },
+   {
+    "id": "B",
+    "text": "Flight deck windows, pitot-static and temperature probe sensors, stall warning sensor, and water and toilet drains"
+   },
+   {
+    "id": "C",
+    "text": "Engine nose domes"
+   },
+   {
+    "id": "D",
+    "text": "The center engine inlet duct"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 30 (30_086_1632268274.pdf)",
+    "area": "ATA 30 - Ice and Rain Protection",
+    "topic": "4.4",
+    "locator": "ATA 30-00, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electrical anti-icing is provided for the control cabin windows, pitot-static and temperature probe sensors, stall warning sensor, and the water and toilet drains. Wings, engines, cowls and the center inlet duct use thermal (bleed air) anti-icing.",
+   "whyOthersAreWrong": {
+    "A": "The wing is thermally anti-iced with engine bleed air.",
+    "C": "Engine nose dome anti-icing is thermal (ATA 75).",
+    "D": "The center engine inlet duct is part of the thermal system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ice",
+   "electrical"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.4",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wing thermal anti-icing de-ices which surfaces, using air from which engines?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The flaps and ailerons, from engine No. 2"
+   },
+   {
+    "id": "B",
+    "text": "The No. 2 through No. 5 Krueger flaps, the fixed inboard leading edge and the leading edge slats, from engines No. 1 and No. 3"
+   },
+   {
+    "id": "C",
+    "text": "The wing tips only, from the APU"
+   },
+   {
+    "id": "D",
+    "text": "The trailing edge, from all three engines"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 30 (30_086_1632268274.pdf)",
+    "area": "ATA 30 - Ice and Rain Protection",
+    "topic": "4.4",
+    "locator": "ATA 30-00, Thermal Anti-Icing Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The wing anti-icing system de-ices the No. 2 through No. 5 Krueger flaps, the fixed inboard leading edge above the flaps and the leading edge slats; TAI air is supplied from engines No. 1 and No. 3.",
+   "whyOthersAreWrong": {
+    "A": "Trailing edge flaps and ailerons are not TAI surfaces, and No. 2 does not supply wing TAI.",
+    "C": "The APU does not supply wing anti-ice air.",
+    "D": "TAI protects leading edges, not the trailing edge."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ice",
+   "wing",
+   "tai"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.4",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How independent are the engine cowl and center inlet duct anti-icing systems?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All three share one valve and one air source"
+   },
+   {
+    "id": "B",
+    "text": "Each engine supplies its own TAI air and each system is separate and independent of the other two"
+   },
+   {
+    "id": "C",
+    "text": "They are supplied by the APU"
+   },
+   {
+    "id": "D",
+    "text": "They are electrical systems"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 30 (30_086_1632268274.pdf)",
+    "area": "ATA 30 - Ice and Rain Protection",
+    "topic": "4.4",
+    "locator": "ATA 30-00, Thermal Anti-Icing Systems, para. 2.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The engine cowls and center engine inlet duct anti-icing systems de-ice the engine inlets and CSD oil cooler scoops; each engine supplies its own TAI air and is separate and independent of the other two.",
+   "whyOthersAreWrong": {
+    "A": "Independence is the design point — no shared single source.",
+    "C": "TAI air comes from the engines themselves, not the APU.",
+    "D": "These are thermal (bleed air) systems."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ice",
+   "engine"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.4",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Rain removal for the No. 1 flight deck windows is provided by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hot air jets only"
+   },
+   {
+    "id": "B",
+    "text": "A windshield wiper system, with a rain repellent system used in conjunction with it"
+   },
+   {
+    "id": "C",
+    "text": "Electrical window heating alone"
+   },
+   {
+    "id": "D",
+    "text": "A hydrophobic coating renewed each transit"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 30 (30_086_1632268274.pdf)",
+    "area": "ATA 30 - Ice and Rain Protection",
+    "topic": "4.4",
+    "locator": "ATA 30-00, General, para. 1.D",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rain removal is provided for the No. 1 control cabin windows by a windshield wiper system; a rain repellent system is also provided to be used in conjunction with the wiper system.",
+   "whyOthersAreWrong": {
+    "A": "No hot-air rain removal is described; wipers do the work.",
+    "C": "Window heat is anti-icing, not the rain removal system.",
+    "D": "Rain repellent is a dispensed fluid system used with the wipers, not a transit coating."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "rain",
+   "wipers"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M04-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "B727 Familiarization - Fire Protection, Ice and Rain",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Fire Protection From Zero",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "B727 Familiarization - Fire Protection, Ice and Rain"
+   },
+   {
+    "code": "4.1",
+    "title": "Fire Protection From Zero"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On 727-200 airplanes with the cargo fire service bulletin, where is the cargo fire extinguishing bottle located?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the left wing fillet"
+   },
+   {
+    "id": "B",
+    "text": "In the mix manifold bay, with tubing and nozzles into the forward and aft lower cargo compartments"
+   },
+   {
+    "id": "C",
+    "text": "To the right of the aft entry stairs"
+   },
+   {
+    "id": "D",
+    "text": "In each lavatory"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Fire Protection",
+    "topic": "4.1",
+    "locator": "ATA 26-00, General, para. 1.C(1)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "On those airplanes there is a fire extinguishing bottle in the mix manifold bay, with tubing and discharge nozzles installed in the forward and aft lower cargo compartments, and smoke detectors with control electronic units in both compartments.",
+   "whyOthersAreWrong": {
+    "A": "The wing fillet bottle is the APU bottle.",
+    "C": "That location holds the engine bottles.",
+    "D": "Lavatory bottles protect the lavatory sink/towel areas only."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fire",
+   "cargo"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

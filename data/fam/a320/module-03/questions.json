@@ -1,0 +1,1141 @@
+[
+ {
+  "id": "FAM-A320-M03-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Navigation From Zero: Three ADIRUs",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.1",
+    "title": "Navigation From Zero: Three ADIRUs"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many ADIRUs are installed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Three"
+   },
+   {
+    "id": "B",
+    "text": "One"
+   },
+   {
+    "id": "C",
+    "text": "Two"
+   },
+   {
+    "id": "D",
+    "text": "Four"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34-10",
+    "topic": "3.1",
+    "locator": "Backbone p. 11",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Three ADIRUs: 1 for the captain, 2 for the F/O, 3 in standby.",
+   "whyOthersAreWrong": {
+    "B": "One would leave no redundancy.",
+    "C": "Two would leave no standby spare.",
+    "D": "Four is not the installation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "adiru"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Navigation From Zero: Three ADIRUs",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.1",
+    "title": "Navigation From Zero: Three ADIRUs"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ADIRU 3's normal role is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Captain's primary unit"
+   },
+   {
+    "id": "B",
+    "text": "Standby - the spare either side can use"
+   },
+   {
+    "id": "C",
+    "text": "Weather radar processor"
+   },
+   {
+    "id": "D",
+    "text": "GPS receiver"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34-10",
+    "topic": "3.1",
+    "locator": "Backbone p. 11",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ADIRU 1 = captain, 2 = F/O, 3 = standby.",
+   "whyOthersAreWrong": {
+    "A": "That is ADIRU 1.",
+    "C": "The radar is a separate system.",
+    "D": "GPS lives in the MMR."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "adiru"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Navigation From Zero: Three ADIRUs",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.1",
+    "title": "Navigation From Zero: Three ADIRUs"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which parameters are named as ADIRU air data inputs in the source?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel quantity and oil pressure"
+   },
+   {
+    "id": "B",
+    "text": "Bleed pressure and duct temperature"
+   },
+   {
+    "id": "C",
+    "text": "Angle of attack (AOA) and total air temperature (TAT)"
+   },
+   {
+    "id": "D",
+    "text": "Cabin altitude and differential pressure"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34-00",
+    "topic": "3.1",
+    "locator": "Backbone p. 11",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ADIRU gathers air data/inertial data; the source names AOA and TAT.",
+   "whyOthersAreWrong": {
+    "A": "Those are fuel/oil system parameters.",
+    "B": "Those are pneumatic parameters.",
+    "D": "Those are pressurisation parameters."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "adiru",
+   "inputs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.2",
+    "title": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The MMR combines which functions in one module?",
+  "options": [
+   {
+    "id": "A",
+    "text": "VOR and ADF only"
+   },
+   {
+    "id": "B",
+    "text": "TCAS and ATC"
+   },
+   {
+    "id": "C",
+    "text": "Weather radar and radio altimeter"
+   },
+   {
+    "id": "D",
+    "text": "ILS (localizer, glide slope, marker beacon) and GPS"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34-36",
+    "topic": "3.2",
+    "locator": "Backbone p. 12",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "MMR = Multi Mode Receiver: ILS functions plus GPS.",
+   "whyOthersAreWrong": {
+    "A": "VOR/ADF are separate receivers.",
+    "B": "TCAS and ATC are separate systems.",
+    "C": "Radar and RA are separate units."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "mmr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.2",
+    "title": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The weather radar's predictive function warns the crew about:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Windshear ahead of the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Traffic ahead"
+   },
+   {
+    "id": "C",
+    "text": "Terrain ahead"
+   },
+   {
+    "id": "D",
+    "text": "Ice on the wing"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34-41",
+    "topic": "3.2",
+    "locator": "Backbone p. 12",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "WXR/PWS provides 'windshear ahead' information.",
+   "whyOthersAreWrong": {
+    "B": "Traffic is TCAS.",
+    "C": "Terrain warning is a different system (not in this source).",
+    "D": "Wing ice detection is the ice detector's job."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "wxr",
+   "pws"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.2",
+    "title": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The radio altimeter measures height by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reading static pressure"
+   },
+   {
+    "id": "B",
+    "text": "Timing a signal sent to the ground and reflected back, up to about 2,500 ft"
+   },
+   {
+    "id": "C",
+    "text": "Using GPS altitude"
+   },
+   {
+    "id": "D",
+    "text": "Measuring AOA"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34-42",
+    "topic": "3.2",
+    "locator": "Backbone p. 12",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The RA bounces a signal off the ground; range about 2,500 ft, and its data inhibits TCAS during landing procedures.",
+   "whyOthersAreWrong": {
+    "A": "Static pressure gives barometric altitude (air data).",
+    "C": "GPS altitude is not radio height.",
+    "D": "AOA is an angle, not a height."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "radio-altimeter"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.2",
+    "title": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground, the TCAS panel (11VU) must be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "In TA/RA"
+   },
+   {
+    "id": "B",
+    "text": "In standby with transponder on"
+   },
+   {
+    "id": "C",
+    "text": "OFF"
+   },
+   {
+    "id": "D",
+    "text": "Tested continuously"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34-43",
+    "topic": "3.2",
+    "locator": "Backbone p. 13",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The source is explicit: on the ground the TCAS panel shall always be OFF.",
+   "whyOthersAreWrong": {
+    "A": "TA/RA is a flight mode.",
+    "B": "Ground state required is OFF.",
+    "D": "Continuous testing is not a ground requirement."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "tcas",
+   "ground"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.2",
+    "title": "Receivers: MMR, Weather Radar, Radio Altimeter and TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Transponder Mode C reports which parameter to ATC?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Identification only"
+   },
+   {
+    "id": "B",
+    "text": "Flight plan route"
+   },
+   {
+    "id": "C",
+    "text": "Windshear"
+   },
+   {
+    "id": "D",
+    "text": "Altitude"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34",
+    "topic": "3.2",
+    "locator": "Backbone p. 13",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Mode A = identification, Mode C = altitude, Mode S = selective call with flight data.",
+   "whyOthersAreWrong": {
+    "A": "Identification only is Mode A.",
+    "B": "The route is not a transponder reply.",
+    "C": "Windshear is radar information."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "atc",
+   "transponder"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "VOR, DME and ADF in One Picture",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.3",
+    "title": "VOR, DME and ADF in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "DME operates in which frequency band and in association with what?",
+  "options": [
+   {
+    "id": "A",
+    "text": "UHF, working automatically when VOR or ILS is selected"
+   },
+   {
+    "id": "B",
+    "text": "VHF, only when ADF is selected"
+   },
+   {
+    "id": "C",
+    "text": "HF, manually tuned"
+   },
+   {
+    "id": "D",
+    "text": "UHF, only on the ground"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34",
+    "topic": "3.3",
+    "locator": "Backbone p. 14",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Two DME modules; DME functions automatically with VOR/ILS selection, in UHF.",
+   "whyOthersAreWrong": {
+    "B": "DME is not VHF and is not tied to ADF.",
+    "C": "It is automatic, not HF manual.",
+    "D": "It works in flight as a navigation aid."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "dme"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "VOR, DME and ADF in One Picture",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.3",
+    "title": "VOR, DME and ADF in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The ADF uses which two antennas?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A localizer and a glide slope antenna"
+   },
+   {
+    "id": "B",
+    "text": "A loop antenna and a sense antenna"
+   },
+   {
+    "id": "C",
+    "text": "Two GPS antennas"
+   },
+   {
+    "id": "D",
+    "text": "A sense antenna and a marker antenna"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 34-53",
+    "topic": "3.3",
+    "locator": "Backbone p. 13",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ADF reception needs the loop + sense pair to resolve direction.",
+   "whyOthersAreWrong": {
+    "A": "Those are ILS antennas.",
+    "C": "GPS antennas belong to the MMR/GPS function.",
+    "D": "Marker is an ILS/MMR function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "adf"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Communications From Zero: AMU, RMP and ACP",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.4",
+    "title": "Communications From Zero: AMU, RMP and ACP"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many AMUs are described, including the optional one?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One"
+   },
+   {
+    "id": "B",
+    "text": "Two"
+   },
+   {
+    "id": "C",
+    "text": "Three standard (left, right, observer) plus a possible optional fourth"
+   },
+   {
+    "id": "D",
+    "text": "Six"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 23",
+    "topic": "3.4",
+    "locator": "Backbone p. 15",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AMU: left, right, observer, and a possible optional 4th.",
+   "whyOthersAreWrong": {
+    "A": "One AMU would not serve three positions.",
+    "B": "Two omits the observer unit.",
+    "D": "Six is not the count."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "amu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Communications From Zero: AMU, RMP and ACP",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.4",
+    "title": "Communications From Zero: AMU, RMP and ACP"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The AMU's function is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tune radio frequencies"
+   },
+   {
+    "id": "B",
+    "text": "Adjust headset volume at the panel"
+   },
+   {
+    "id": "C",
+    "text": "Transmit on VHF"
+   },
+   {
+    "id": "D",
+    "text": "Amplify audio so it is heard on the speakers"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 23",
+    "topic": "3.4",
+    "locator": "Backbone p. 15",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The AMU amplifies audio for the speakers; tuning is RMP, volume/selection is ACP.",
+   "whyOthersAreWrong": {
+    "A": "Tuning is the RMP.",
+    "B": "Volume adjustment is the ACP's job.",
+    "C": "Transmission is the radio transmitter's job."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "amu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Communications From Zero: AMU, RMP and ACP",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.4",
+    "title": "Communications From Zero: AMU, RMP and ACP"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Frequency tuning of the radio stations is done on:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The RMP - Radio Management Panel"
+   },
+   {
+    "id": "B",
+    "text": "The ACP"
+   },
+   {
+    "id": "C",
+    "text": "The AMU"
+   },
+   {
+    "id": "D",
+    "text": "The DDRMI"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 23",
+    "topic": "3.4",
+    "locator": "Backbone p. 15",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "RMP adjusts (tunes) the station frequencies.",
+   "whyOthersAreWrong": {
+    "B": "The ACP adjusts volume and selects on the audio side.",
+    "C": "The AMU amplifies.",
+    "D": "The DDRMI is a standby navigation display."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "rmp"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Communications From Zero: AMU, RMP and ACP",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.4",
+    "title": "Communications From Zero: AMU, RMP and ACP"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The ACP is used for:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Amplifying speaker audio"
+   },
+   {
+    "id": "B",
+    "text": "Volume adjustment and frequency selection on the audio side"
+   },
+   {
+    "id": "C",
+    "text": "BITE testing the CFDS"
+   },
+   {
+    "id": "D",
+    "text": "Steering the aircraft"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 23",
+    "topic": "3.4",
+    "locator": "Backbone p. 15",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ACP = Audio Control Panel: volume and selection for the crew position.",
+   "whyOthersAreWrong": {
+    "A": "Amplification is the AMU.",
+    "C": "CFDS testing is via the MCDU.",
+    "D": "Steering is tiller/pedals."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "acp"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Service Interphone Jacks and Static Dischargers",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.5",
+    "title": "Service Interphone Jacks and Static Dischargers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many service interphone jack points does the source count on the aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two"
+   },
+   {
+    "id": "B",
+    "text": "Four"
+   },
+   {
+    "id": "C",
+    "text": "Eight"
+   },
+   {
+    "id": "D",
+    "text": "Twelve"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 23",
+    "topic": "3.5",
+    "locator": "Backbone p. 16",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Eight jack service points around the aircraft for ground communication.",
+   "whyOthersAreWrong": {
+    "A": "Two is far too few for the airframe points described.",
+    "B": "Four is half the count.",
+    "D": "Twelve exceeds the source count."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "interphone"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Service Interphone Jacks and Static Dischargers",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.5",
+    "title": "Service Interphone Jacks and Static Dischargers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is there an overhead (50VU) pushbutton enabling the service interphone?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To amplify the audio"
+   },
+   {
+    "id": "B",
+    "text": "To tune the ramp frequency"
+   },
+   {
+    "id": "C",
+    "text": "To test the headsets"
+   },
+   {
+    "id": "D",
+    "text": "To enable the jacks for ground use and avoid interference in flight; the system is disabled via the LGCIUs in flight logic"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 23",
+    "topic": "3.5",
+    "locator": "Backbone p. 16",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The enable pushbutton keeps the service interphone from interfering in flight; LGCIU logic disables it airborne.",
+   "whyOthersAreWrong": {
+    "A": "Amplification is the AMU.",
+    "B": "No frequency tuning is involved.",
+    "C": "It is an enable/isolation function, not a test."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "interphone"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Service Interphone Jacks and Static Dischargers",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.5",
+    "title": "Service Interphone Jacks and Static Dischargers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Each wing carries how many static dischargers, and what is the MEL allowance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nine per wing; up to two missing per wing is dispatchable"
+   },
+   {
+    "id": "B",
+    "text": "Five per wing; none may be missing"
+   },
+   {
+    "id": "C",
+    "text": "Nine per wing; five may be missing"
+   },
+   {
+    "id": "D",
+    "text": "Twenty per wing; two may be missing"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 23-60",
+    "topic": "3.5",
+    "locator": "Backbone p. 16",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Source: 9 dischargers per wing, MEL allows a maximum of 2 missing per wing.",
+   "whyOthersAreWrong": {
+    "B": "The count is nine, and a limited allowance exists.",
+    "C": "The allowance is two, not five.",
+    "D": "Twenty is not the count."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "static-dischargers",
+   "mel"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M03-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "03",
+  "tcSectionTitle": "A320 Familiarization - Navigation and Communications",
+  "tcTopicCode": "3.5",
+  "tcTopicTitle": "Service Interphone Jacks and Static Dischargers",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "A320 Familiarization - Navigation and Communications"
+   },
+   {
+    "code": "3.5",
+    "title": "Service Interphone Jacks and Static Dischargers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The two types of static discharger on this aircraft are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fully interchangeable"
+   },
+   {
+    "id": "B",
+    "text": "Not interchangeable - the correct type must be fitted"
+   },
+   {
+    "id": "C",
+    "text": "Interchangeable only on the left wing"
+   },
+   {
+    "id": "D",
+    "text": "Decorative - type does not matter"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 23-60",
+    "topic": "3.5",
+    "locator": "Backbone p. 16",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The source stresses two discharger types that are NOT interchangeable.",
+   "whyOthersAreWrong": {
+    "A": "Fitting the wrong type is explicitly wrong.",
+    "C": "No left-wing exception exists.",
+    "D": "Type matters - that is the point of the note."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "static-dischargers"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

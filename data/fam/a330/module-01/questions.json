@@ -1,0 +1,1221 @@
+[
+ {
+  "id": "FAM-A330-M01-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "The Normal Picture: A Split Bus System",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.1",
+    "title": "The Normal Picture: A Split Bus System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In normal configuration, how is the A330 electrical system arranged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both engine generators are tied together onto one common bus"
+   },
+   {
+    "id": "B",
+    "text": "Each engine generator supplies its own AC busbar independently — a split bus system"
+   },
+   {
+    "id": "C",
+    "text": "The APU generator supplies both buses at all times"
+   },
+   {
+    "id": "D",
+    "text": "External power has priority over the engine generators"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "Supply priority",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In normal configuration GEN 1 feeds AC BUS 1 and GEN 2 feeds AC BUS 2, independently. That independent arrangement is the split bus system.",
+   "whyOthersAreWrong": {
+    "A": "The buses are not tied together in normal configuration; each has its own generator.",
+    "C": "The APU generator is a backup/alternate source in the priority order, not the normal supplier of both buses.",
+    "D": "Each bus's own engine generator is first in its priority list, ahead of external power."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "electrical",
+   "generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "The Normal Picture: A Split Bus System",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.1",
+    "title": "The Normal Picture: A Split Bus System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the supply priority order for AC BUS 1?",
+  "options": [
+   {
+    "id": "A",
+    "text": "GEN 2 / EXT A / APU GEN / EXT B / GEN 1"
+   },
+   {
+    "id": "B",
+    "text": "GEN 1 / APU GEN / EXT B / EXT A / GEN 2"
+   },
+   {
+    "id": "C",
+    "text": "GEN 1 / GEN 2 / APU GEN / EXT A / EXT B"
+   },
+   {
+    "id": "D",
+    "text": "EXT A / EXT B / GEN 1 / APU GEN / GEN 2"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "Supply priority",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC BUS 1 prefers its own generator first: GEN 1, then APU GEN, then EXT B, then EXT A, and only last GEN 2.",
+   "whyOthersAreWrong": {
+    "A": "That is the priority order for AC BUS 2, not bus 1.",
+    "C": "GEN 2 is last for bus 1, not second.",
+    "D": "External power does not outrank the bus's own engine generator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "electrical",
+   "priority"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "The Normal Picture: A Split Bus System",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.1",
+    "title": "The Normal Picture: A Split Bus System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the supply priority order for AC BUS 2?",
+  "options": [
+   {
+    "id": "A",
+    "text": "GEN 2 / EXT A / APU GEN / EXT B / GEN 1"
+   },
+   {
+    "id": "B",
+    "text": "GEN 1 / APU GEN / EXT B / EXT A / GEN 2"
+   },
+   {
+    "id": "C",
+    "text": "EXT B / EXT A / GEN 2 / APU GEN / GEN 1"
+   },
+   {
+    "id": "D",
+    "text": "GEN 2 / GEN 1 / EXT A / EXT B / APU GEN"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "Supply priority",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC BUS 2 prefers GEN 2, then EXT A, then APU GEN, then EXT B, then GEN 1. Note external A outranks the APU generator for bus 2.",
+   "whyOthersAreWrong": {
+    "B": "That is the AC BUS 1 order.",
+    "C": "EXT B is fourth for bus 2, not first.",
+    "D": "GEN 1 is last for bus 2, not second."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "electrical",
+   "priority"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "The Normal Picture: A Split Bus System",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.1",
+    "title": "The Normal Picture: A Split Bus System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Comparing the two buses' priority lists, which statement is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both buses rank EXT A ahead of EXT B"
+   },
+   {
+    "id": "B",
+    "text": "The external-power order is mirrored: bus 1 ranks EXT B before EXT A, bus 2 ranks EXT A before EXT B"
+   },
+   {
+    "id": "C",
+    "text": "Both buses rank the other engine's generator second"
+   },
+   {
+    "id": "D",
+    "text": "The APU generator is first for both buses"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.1",
+    "locator": "Supply priority",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bus 1: GEN 1 / APU GEN / EXT B / EXT A / GEN 2. Bus 2: GEN 2 / EXT A / APU GEN / EXT B / GEN 1. The EXT A/EXT B order is mirrored between the buses.",
+   "whyOthersAreWrong": {
+    "A": "Only bus 2 ranks EXT A ahead of EXT B.",
+    "C": "The other engine's generator is last on both lists.",
+    "D": "Each bus's own engine generator is first; the APU generator is never first."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "electrical",
+   "priority"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "Emergency Configuration: Losing Both Main AC Buses",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.2",
+    "title": "Emergency Configuration: Losing Both Main AC Buses"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Both AC BUS 1 and AC BUS 2 are lost. What happens automatically?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft goes completely dark until a generator is restored manually"
+   },
+   {
+    "id": "B",
+    "text": "The emergency generator (CSM/G) starts automatically, in about 7 to 10 seconds"
+   },
+   {
+    "id": "C",
+    "text": "The APU starts automatically and feeds both buses"
+   },
+   {
+    "id": "D",
+    "text": "The RAT is the only source and feeds all buses"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.2",
+    "locator": "Emergency configuration",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Loss of both main AC buses triggers the automatic start of the EMER GEN (CSM/G), which becomes available in approximately 7 to 10 seconds.",
+   "whyOthersAreWrong": {
+    "A": "During the start sequence the batteries supply the essential buses — the aircraft is not dark.",
+    "C": "No automatic APU start is part of this described sequence; the emergency generator is the automatic source.",
+    "D": "The described emergency source is the CSM/G feeding the essential buses, not all buses."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "electrical",
+   "emergency"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "Emergency Configuration: Losing Both Main AC Buses",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.2",
+    "title": "Emergency Configuration: Losing Both Main AC Buses"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During the 7-to-10-second emergency generator start sequence, what supplies the AC ESS BUS and DC ESS BUS?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — they are unpowered until the EMER GEN is available"
+   },
+   {
+    "id": "B",
+    "text": "The aircraft batteries"
+   },
+   {
+    "id": "C",
+    "text": "The APU generator"
+   },
+   {
+    "id": "D",
+    "text": "External power"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.2",
+    "locator": "Emergency configuration",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For the approximately 7 to 10 seconds while the EMER GEN starts, the batteries supply the AC ESS BUS and the DC ESS BUS.",
+   "whyOthersAreWrong": {
+    "A": "The essential buses are battery-supplied during the gap — that is the purpose of the battery bridge.",
+    "C": "The APU generator is not the source described for this interval.",
+    "D": "External power is not available in the in-flight emergency case described."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "electrical",
+   "emergency",
+   "batteries"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "Emergency Configuration: Losing Both Main AC Buses",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.2",
+    "title": "Emergency Configuration: Losing Both Main AC Buses"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Once the EMER GEN is available, how does it supply the DC ESS BUS?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Directly, as DC from the generator"
+   },
+   {
+    "id": "B",
+    "text": "Through the ESS TR (essential transformer rectifier)"
+   },
+   {
+    "id": "C",
+    "text": "Through the static inverter"
+   },
+   {
+    "id": "D",
+    "text": "Through the battery charge limiter only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.2",
+    "locator": "Emergency configuration",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The EMER GEN supplies the AC ESS BUS directly and the DC ESS BUS through the ESS TR, and it keeps supplying the essential buses until the end of the flight.",
+   "whyOthersAreWrong": {
+    "A": "The generator produces AC; the DC essential bus needs the ESS TR conversion.",
+    "C": "The static inverter works the other way — battery DC to AC — and belongs to the batteries-only case.",
+    "D": "The battery charge limiter is not the conversion path for emergency generation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "electrical",
+   "emergency"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Batteries Only: The Last Reserve",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.3",
+    "title": "Batteries Only: The Last Reserve"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fully charged batteries alone can supply the aircraft in flight (above 50 kt) for at least how long?",
+  "options": [
+   {
+    "id": "A",
+    "text": "10 minutes"
+   },
+   {
+    "id": "B",
+    "text": "30 minutes"
+   },
+   {
+    "id": "C",
+    "text": "60 minutes"
+   },
+   {
+    "id": "D",
+    "text": "2 hours"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.3",
+    "locator": "Batteries only supply - in flight",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The source states a minimum of 30 minutes of battery-only supply in flight with fully charged batteries, above 50 kt.",
+   "whyOthersAreWrong": {
+    "A": "10 minutes understates the stated minimum endurance.",
+    "C": "60 minutes is not the figure given in the source.",
+    "D": "2 hours far exceeds the stated minimum of 30 minutes."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "electrical",
+   "batteries"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Batteries Only: The Last Reserve",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.3",
+    "title": "Batteries Only: The Last Reserve"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In batteries-only supply, how does the AC ESS BUS receive power?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Directly from the engine generators"
+   },
+   {
+    "id": "B",
+    "text": "From the batteries via the static inverter (STAT INV)"
+   },
+   {
+    "id": "C",
+    "text": "From the ESS TR"
+   },
+   {
+    "id": "D",
+    "text": "It is not supplied on battery power"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.3",
+    "locator": "Batteries only supply",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The batteries, connected in parallel, feed the DC ESS BUS directly and the AC ESS BUS via the static inverter, which converts battery DC to AC.",
+   "whyOthersAreWrong": {
+    "A": "Batteries-only means the engine generators are lost — that is the premise of the configuration.",
+    "C": "The ESS TR converts AC to DC for emergency generation; the inverter is the battery-to-AC path.",
+    "D": "The AC ESS BUS is supplied — through the static inverter."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "electrical",
+   "batteries"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Batteries Only: The Last Reserve",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.3",
+    "title": "Batteries Only: The Last Reserve"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are the AC ESS SHED and DC ESS SHED buses shed in batteries-only supply?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To protect the batteries from charging"
+   },
+   {
+    "id": "B",
+    "text": "To reduce the load on the batteries and stretch their endurance"
+   },
+   {
+    "id": "C",
+    "text": "Because those buses are faulty"
+   },
+   {
+    "id": "D",
+    "text": "To allow the batteries to be removed"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.3",
+    "locator": "Batteries only supply",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Shedding the ESS SHED buses reduces the load the batteries must carry, in both the in-flight and on-ground batteries-only configurations.",
+   "whyOthersAreWrong": {
+    "A": "The batteries are discharging in this configuration; charging protection is not the reason given.",
+    "C": "The shed buses are serviceable — shedding is a deliberate load-reduction design action.",
+    "D": "Shedding has nothing to do with battery removal."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "electrical",
+   "batteries",
+   "shedding"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Batteries Only: The Last Reserve",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.3",
+    "title": "Batteries Only: The Last Reserve"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground on batteries only, which buses do the batteries supply?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the DC BAT BUS"
+   },
+   {
+    "id": "B",
+    "text": "The DC ESS BUS, the DC BAT BUS, and the AC ESS BUS via the static inverter"
+   },
+   {
+    "id": "C",
+    "text": "All AC and DC buses"
+   },
+   {
+    "id": "D",
+    "text": "Only the AC ESS BUS"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.3",
+    "locator": "Batteries only supply - on ground",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "On ground, batteries in parallel supply the DC ESS BUS and the DC BAT BUS, plus the AC ESS BUS via the STAT INV — with complete discharge protection for the batteries.",
+   "whyOthersAreWrong": {
+    "A": "The DC BAT BUS is one of three buses supplied, not the only one.",
+    "C": "Batteries-only is a reduced configuration; the main buses are not all supplied.",
+    "D": "The AC ESS BUS is supplied, but so are the DC ESS and DC BAT buses."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "electrical",
+   "batteries"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "IDG Oil Level: Reading the Sight Glass Correctly",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.4",
+    "title": "IDG Oil Level: Reading the Sight Glass Correctly"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before an IDG oil level inspection, what preparation gives maximum filling of the external IDG oil system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A 30-minute ground power run"
+   },
+   {
+    "id": "B",
+    "text": "2 minutes of engine dry motoring, or an engine start at minimum idle as the alternative"
+   },
+   {
+    "id": "C",
+    "text": "Removing the oil filter"
+   },
+   {
+    "id": "D",
+    "text": "A full-power engine run"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.4",
+    "locator": "Visual inspection of the oil level",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The source recommends 2 minutes of engine dry motoring — or an engine start at minimum idle thrust as the alternative — before the level check, then a five-minute wait for a stable level.",
+   "whyOthersAreWrong": {
+    "A": "Ground power does not circulate IDG oil; the engine/IDG must turn.",
+    "C": "Filter replacement triggers a dry motoring for leak check, but it is not itself the filling preparation.",
+    "D": "A full-power run is neither required nor the stated alternative — minimum idle is."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "idg",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "IDG Oil Level: Reading the Sight Glass Correctly",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.4",
+    "title": "IDG Oil Level: Reading the Sight Glass Correctly"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After dry motoring or an engine start, how long must you wait before reading the IDG sight glass?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No wait is needed"
+   },
+   {
+    "id": "B",
+    "text": "Five minutes, to get a stable oil level"
+   },
+   {
+    "id": "C",
+    "text": "Fifteen minutes"
+   },
+   {
+    "id": "D",
+    "text": "Until the engine is completely cold"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.4",
+    "locator": "Visual inspection of the oil level",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The procedure states: wait five minutes to get a stable IDG oil level, then look at the sight glass.",
+   "whyOthersAreWrong": {
+    "A": "Reading immediately gives an unsettled, misleading level.",
+    "C": "Fifteen minutes is not the stated wait.",
+    "D": "Complete cooling is not required — the hot-oil band rules exist precisely for a warm check."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "idg",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "IDG Oil Level: Reading the Sight Glass Correctly",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.4",
+    "title": "IDG Oil Level: Reading the Sight Glass Correctly"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After dry motoring (cold oil), the sight glass shows the level inside the green band. What is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Service the IDG — cold oil must be in the yellow band"
+   },
+   {
+    "id": "B",
+    "text": "No oil servicing is necessary"
+   },
+   {
+    "id": "C",
+    "text": "Drain oil until the level is below the green band"
+   },
+   {
+    "id": "D",
+    "text": "Replace the IDG"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.4",
+    "locator": "Visual inspection of the oil level",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cold oil (after dry motoring): level within the green band means no servicing is necessary. Below or above the green band, follow the servicing steps.",
+   "whyOthersAreWrong": {
+    "A": "The yellow band belongs to the hot-oil rule, not the cold check.",
+    "C": "A level inside the green band is correct — draining would create a low level.",
+    "D": "A correct level is no reason to replace the IDG."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "idg",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "IDG Oil Level: Reading the Sight Glass Correctly",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.4",
+    "title": "IDG Oil Level: Reading the Sight Glass Correctly"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After an engine start (hot oil), which sight-glass reading requires NO servicing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Level below the green band"
+   },
+   {
+    "id": "B",
+    "text": "Level within the green or yellow band"
+   },
+   {
+    "id": "C",
+    "text": "Level above the yellow band"
+   },
+   {
+    "id": "D",
+    "text": "Any level, because hot readings are invalid"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.4",
+    "locator": "Visual inspection of the oil level",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hot oil expands: within the green or yellow band, no servicing is needed. Below the green band or above the yellow band, follow the servicing steps.",
+   "whyOthersAreWrong": {
+    "A": "Below the green band is too low in both the cold and hot rules.",
+    "C": "Above the yellow band is overfilled for hot oil and requires servicing.",
+    "D": "Hot readings are valid — they simply use the wider green-or-yellow acceptance."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "idg",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "IDG Servicing and the DPI",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.5",
+    "title": "IDG Servicing and the DPI"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which safety precaution is stated for IDG servicing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Make sure the engines can be started quickly for the motoring check"
+   },
+   {
+    "id": "B",
+    "text": "Open, safety and tag the related circuit breakers so people cannot start the engines"
+   },
+   {
+    "id": "C",
+    "text": "Use any available oil if the approved brand is out of stock"
+   },
+   {
+    "id": "D",
+    "text": "Use a screwdriver to open the overflow drain valve"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.5",
+    "locator": "IDG oil servicing - general warnings and cautions",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The servicing warnings require that people cannot start the engines — open, safety and tag the related circuit breakers — along with care for hot temperature and remaining oil pressure after engine stop.",
+   "whyOthersAreWrong": {
+    "A": "The precaution is the opposite: prevent engine starting during servicing.",
+    "C": "Only approved oil types and brands may be used, from new oil cans.",
+    "D": "Hard metal objects such as screwdrivers can damage the overflow drain valve seat and must not be used on it."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "idg",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "IDG Servicing and the DPI",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.5",
+    "title": "IDG Servicing and the DPI"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During IDG filling, when do you stop the filling procedure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "After exactly one litre has been added"
+   },
+   {
+    "id": "B",
+    "text": "When the quantity of oil collected from the overflow drain hose is above the minimum required"
+   },
+   {
+    "id": "C",
+    "text": "When oil first appears at the pressure fill valve"
+   },
+   {
+    "id": "D",
+    "text": "After five minutes of filling"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.5",
+    "locator": "IDG servicing - filling of the IDG with oil",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Filling is done with filtered oil through the pressure fill valve, respecting the maximum filling pressure, and stops when the overflow drain hose has collected above the minimum required quantity.",
+   "whyOthersAreWrong": {
+    "A": "No fixed one-litre quantity is stated; the overflow quantity is the criterion.",
+    "C": "Oil at the fill valve is not the stop criterion — the overflow collection is.",
+    "D": "Time is not the criterion; collected overflow quantity is."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "idg",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "IDG Servicing and the DPI",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.5",
+    "title": "IDG Servicing and the DPI"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At the end of IDG servicing, what must be done in the cockpit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — servicing ends at the IDG"
+   },
+   {
+    "id": "B",
+    "text": "Reset the oil level sensor by an action on the related generator pushbutton switch, after the final level inspection"
+   },
+   {
+    "id": "C",
+    "text": "Select both generators OFF"
+   },
+   {
+    "id": "D",
+    "text": "Reset the IDG oil filter DPI three times"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.5",
+    "locator": "IDG servicing - oil level inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "After the final oil level inspection, the oil level sensor is reset by an action in the cockpit on the related GEN pushbutton switch — then the IDG has a correct oil level.",
+   "whyOthersAreWrong": {
+    "A": "The cockpit reset of the oil level sensor is a required finishing step.",
+    "C": "Generators are not selected OFF as part of completing the servicing.",
+    "D": "DPI reset is a separate TSM-governed procedure, not a routine servicing finish."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "idg",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A330-M01-019",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A330",
+  "tcSectionCode": "01",
+  "tcSectionTitle": "A330 Familiarization - Electrical Power",
+  "tcTopicCode": "1.5",
+  "tcTopicTitle": "IDG Servicing and the DPI",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "A330 Familiarization - Electrical Power"
+   },
+   {
+    "code": "1.5",
+    "title": "IDG Servicing and the DPI"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The red DPI on the IDG oil filter is found extended. What does the source allow?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Push it back in and make no entry"
+   },
+   {
+    "id": "B",
+    "text": "Refer to the TSM: its alternate procedure allows a DPI reset instead of IDG replacement, maximum 3 resets, with filter replacement at each reset"
+   },
+   {
+    "id": "C",
+    "text": "Replace the IDG immediately in all cases"
+   },
+   {
+    "id": "D",
+    "text": "Ignore it if the oil level is in the green band"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Electrical_Power_01.pdf - A330-200 Freighter TTM, ATA 24",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "1.5",
+    "locator": "Check of IDG oil-filter differential pressure indicator (DPI)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An extended red DPI is checked with a lamp or mirror if needed and handled per the TSM: the alternate procedure permits reset as an alternative to IDG replacement, up to 3 resets, and each reset requires replacement of the oil filter and the IDG oil filter. If the DPI then stays in between two scheduled oil/filter changes, the reset count returns to zero.",
+   "whyOthersAreWrong": {
+    "A": "An undocumented push-back defeats the indication and violates the procedure.",
+    "C": "Replacement is not mandatory in all cases — the TSM reset procedure exists as the alternative.",
+    "D": "Oil level and filter differential pressure are different checks; a correct level does not cancel an extended DPI."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "idg",
+   "dpi",
+   "tsm"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

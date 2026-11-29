@@ -1,0 +1,1281 @@
+[
+ {
+  "id": "FAM-A320-M08-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Fire Protection From Zero: Detection Zones and Automatic Shots",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.1",
+    "title": "Fire Protection From Zero: Detection Zones and Automatic Shots"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which zones have fire protection in the source's list?",
+  "options": [
+   {
+    "id": "A",
+    "text": "APU, both engines, lavatories, avionics bays and cargo compartments"
+   },
+   {
+    "id": "B",
+    "text": "Only the engines"
+   },
+   {
+    "id": "C",
+    "text": "Only the cargo compartments"
+   },
+   {
+    "id": "D",
+    "text": "The passenger seats"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 26",
+    "topic": "8.1",
+    "locator": "Backbone p. 41",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Protection covers APU, engines, lavatories, avionics bays and cargo holds.",
+   "whyOthersAreWrong": {
+    "B": "Engines are one zone among five.",
+    "C": "Cargo is one zone among five.",
+    "D": "Seats have no extinguishing system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "zones"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Fire Protection From Zero: Detection Zones and Automatic Shots",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.1",
+    "title": "Fire Protection From Zero: Detection Zones and Automatic Shots"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An APU fire ON THE GROUND triggers:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing until the crew acts"
+   },
+   {
+    "id": "B",
+    "text": "Automatic extinguishing"
+   },
+   {
+    "id": "C",
+    "text": "Only a warning with no shot"
+   },
+   {
+    "id": "D",
+    "text": "Automatic engine shutdown of both engines"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 26",
+    "topic": "8.1",
+    "locator": "Backbone p. 41",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "APU ground fire = automatic discharge. Lavatory extinguishing is also automatic.",
+   "whyOthersAreWrong": {
+    "A": "The ground APU case is automatic by design.",
+    "C": "A shot is exactly what happens.",
+    "D": "Main engines are not part of the APU fire response."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "apu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Fire Protection From Zero: Detection Zones and Automatic Shots",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.1",
+    "title": "Fire Protection From Zero: Detection Zones and Automatic Shots"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Each Fire Detection Unit (FDU) has how many channels, and how many FDUs are installed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One channel; one FDU"
+   },
+   {
+    "id": "B",
+    "text": "Four channels; one FDU"
+   },
+   {
+    "id": "C",
+    "text": "Two channels per FDU; two FDUs installed"
+   },
+   {
+    "id": "D",
+    "text": "Two channels; four FDUs"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 26",
+    "topic": "8.1",
+    "locator": "Backbone p. 41",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "FDU = control module with 2 channels; total 2 FDUs (plus the APU's separate FDU described in the neo section).",
+   "whyOthersAreWrong": {
+    "A": "Single/single understates the redundancy.",
+    "B": "Four channels is the engine loop-pair count confusion.",
+    "D": "Four FDUs overstates the installation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "fdu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Fire Protection From Zero: Detection Zones and Automatic Shots",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.1",
+    "title": "Fire Protection From Zero: Detection Zones and Automatic Shots"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cargo smoke detection uses how many sensors per compartment?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One per compartment"
+   },
+   {
+    "id": "B",
+    "text": "Four per compartment"
+   },
+   {
+    "id": "C",
+    "text": "Six in forward only"
+   },
+   {
+    "id": "D",
+    "text": "Two in forward cargo, two in aft cargo, two in bulk cargo"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 26",
+    "topic": "8.1",
+    "locator": "Backbone p. 43",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "2 + 2 + 2 sensors across the three cargo areas.",
+   "whyOthersAreWrong": {
+    "A": "One per compartment understates it.",
+    "B": "Four per compartment overstates it.",
+    "C": "The sensors are spread across all three compartments."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "cargo-smoke"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Engine and APU Fire Detection: Loops That Must Agree",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.2",
+    "title": "Engine and APU Fire Detection: Loops That Must Agree"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Each engine on the neo has how many extinguisher bottles?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two"
+   },
+   {
+    "id": "B",
+    "text": "One"
+   },
+   {
+    "id": "C",
+    "text": "Three"
+   },
+   {
+    "id": "D",
+    "text": "None - engines use water"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 26-12",
+    "topic": "8.2",
+    "locator": "Backbone p. 41",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Two extinguisher bottles per engine in the source's neo description.",
+   "whyOthersAreWrong": {
+    "B": "One bottle understates the fit.",
+    "C": "Three overstates it.",
+    "D": "Engine fire extinguishing uses agent bottles, not water."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire",
+   "engines"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Engine and APU Fire Detection: Loops That Must Agree",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.2",
+    "title": "Engine and APU Fire Detection: Loops That Must Agree"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The APU fire detection loop type is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A pneumatic tube"
+   },
+   {
+    "id": "B",
+    "text": "An NTC thermistor loop (negative temperature coefficient)"
+   },
+   {
+    "id": "C",
+    "text": "An optical sensor"
+   },
+   {
+    "id": "D",
+    "text": "A bimetallic strip only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 26-13",
+    "topic": "8.2",
+    "locator": "Backbone p. 41",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU loop is an NTC thermistor type, with its own separate FDU and ground auto-discharge.",
+   "whyOthersAreWrong": {
+    "A": "No pneumatic tube is described.",
+    "C": "Optical sensing is smoke detection territory.",
+    "D": "The loop is a thermistor element."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire",
+   "apu-loop"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Engine and APU Fire Detection: Loops That Must Agree",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.2",
+    "title": "Engine and APU Fire Detection: Loops That Must Agree"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If one fire loop is broken and the other loop senses fire, the indication is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Suppressed - both loops must work"
+   },
+   {
+    "id": "B",
+    "text": "Downgraded to a caution only"
+   },
+   {
+    "id": "C",
+    "text": "Still given as a fire indication"
+   },
+   {
+    "id": "D",
+    "text": "Delayed until landing"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 26",
+    "topic": "8.2",
+    "locator": "Backbone p. 42",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The logic: normally both loops must sense the change, but a broken loop plus a sensing loop still produces the fire indication.",
+   "whyOthersAreWrong": {
+    "A": "The design deliberately does not suppress it.",
+    "B": "It remains a fire indication, not a caution.",
+    "D": "No landing delay is described."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fire",
+   "logic"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Engine and APU Fire Detection: Loops That Must Agree",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.2",
+    "title": "Engine and APU Fire Detection: Loops That Must Agree"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Running the APU automatic extinguishing test with the APU running will:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Do nothing - the test is inhibited"
+   },
+   {
+    "id": "B",
+    "text": "Start the APU"
+   },
+   {
+    "id": "C",
+    "text": "Only log a class 3 message"
+   },
+   {
+    "id": "D",
+    "text": "Shut the APU down"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 26-13",
+    "topic": "8.2",
+    "locator": "Backbone p. 42",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The source warns: the auto-extinguish test with APU running cuts (shuts down) the APU - the test does its real job.",
+   "whyOthersAreWrong": {
+    "A": "The test is not inhibited in that way.",
+    "B": "It stops, not starts, the APU.",
+    "C": "A shutdown is a real event, not just a log entry."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fire",
+   "apu-test"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Avionics Ventilation: The Skin Temperature Logic",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.3",
+    "title": "Avionics Ventilation: The Skin Temperature Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At skin temperatures below about 9 C, the avionics vent inlet and outlet are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Closed"
+   },
+   {
+    "id": "B",
+    "text": "Fully open"
+   },
+   {
+    "id": "C",
+    "text": "Cycling"
+   },
+   {
+    "id": "D",
+    "text": "Partially open"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 21/26",
+    "topic": "8.3",
+    "locator": "Backbone p. 42",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Below 9 C: closed. 9-12 C: cycling. 12-31 C: fully open. Above 31 C: cycling. Above 35 C: fully closed.",
+   "whyOthersAreWrong": {
+    "B": "Fully open is the 12-31 C band.",
+    "C": "Cycling is the 9-12 and above-31 bands.",
+    "D": "Partially open is the in-flight smoke configuration."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "avionics-vent"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Avionics Ventilation: The Skin Temperature Logic",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.3",
+    "title": "Avionics Ventilation: The Skin Temperature Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground, the normal avionics ventilation configuration is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "All valves closed, fans OFF"
+   },
+   {
+    "id": "B",
+    "text": "Inlet open, outlet open, isolation valve closed, blower fan ON, extract fan ON"
+   },
+   {
+    "id": "C",
+    "text": "Isolation valve open, inlet closed"
+   },
+   {
+    "id": "D",
+    "text": "Fans OFF, valves open"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 21",
+    "topic": "8.3",
+    "locator": "Backbone p. 43",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground: inlet/outlet open, isolation closed, both fans ON. Flight reverses the valves and opens the isolation valve.",
+   "whyOthersAreWrong": {
+    "A": "That is no described configuration.",
+    "C": "That is the normal FLIGHT configuration.",
+    "D": "Fans run in both ground and flight normal configurations."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "avionics-vent",
+   "ground"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Avionics Ventilation: The Skin Temperature Logic",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.3",
+    "title": "Avionics Ventilation: The Skin Temperature Logic"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the in-flight smoke configuration for avionics ventilation:",
+  "options": [
+   {
+    "id": "A",
+    "text": "All valves close and fans run faster"
+   },
+   {
+    "id": "B",
+    "text": "The APU starts automatically"
+   },
+   {
+    "id": "C",
+    "text": "BLOWER and EXTRACT show FAULT, both fans go OFF on OVERRIDE selection, isolation valve stays open, inlet/outlet partially open"
+   },
+   {
+    "id": "D",
+    "text": "The cargo fire bottles discharge"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 21/26",
+    "topic": "8.3",
+    "locator": "Backbone p. 43",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Smoke in flight: FAULT on both pushbuttons, OVERRIDE turns both fans OFF, isolation stays open, vents partially open.",
+   "whyOthersAreWrong": {
+    "A": "Fans go OFF, not faster.",
+    "B": "No APU auto-start is described.",
+    "D": "Cargo bottles are a different system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "avionics-vent",
+   "smoke"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Doors and Equipment at Refreshment Level - and an Honest Thin Spot",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.4",
+    "title": "Doors and Equipment at Refreshment Level - and an Honest Thin Spot"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Type 3 doors on this family are considered:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cargo doors"
+   },
+   {
+    "id": "B",
+    "text": "Avionics bay doors"
+   },
+   {
+    "id": "C",
+    "text": "Catering doors"
+   },
+   {
+    "id": "D",
+    "text": "Emergency exits"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 52",
+    "topic": "8.4",
+    "locator": "Backbone p. 38",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Per the backbone's ATA 52 page, Type 3 doors are classed as emergency exits.",
+   "whyOthersAreWrong": {
+    "A": "Cargo doors are a separate ATA 52 topic.",
+    "B": "Avionics compartment doors are service doors.",
+    "C": "Catering uses passenger/service doors, not Type 3 exits."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "doors",
+   "type3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Doors and Equipment at Refreshment Level - and an Honest Thin Spot",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.4",
+    "title": "Doors and Equipment at Refreshment Level - and an Honest Thin Spot"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The REPCU on newer A320s is fitted to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Eliminate residual pressure inside the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Power the cargo doors"
+   },
+   {
+    "id": "C",
+    "text": "Replace the outflow valve computer entirely"
+   },
+   {
+    "id": "D",
+    "text": "Detect smoke in the avionics bay"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 52-40",
+    "topic": "8.4",
+    "locator": "Backbone p. 39",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "REPCU's stated purpose: remove residual pressure from the aircraft.",
+   "whyOthersAreWrong": {
+    "B": "Door power is not its stated function.",
+    "C": "It is a residual-pressure unit, not a full pressurisation replacement.",
+    "D": "Smoke detection is a sensor/FDU function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "doors",
+   "repcu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Doors and Equipment at Refreshment Level - and an Honest Thin Spot",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.4",
+    "title": "Doors and Equipment at Refreshment Level - and an Honest Thin Spot"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does Module 8's doors lesson refuse to give door operating sequences?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Doors never need operating on a transit"
+   },
+   {
+    "id": "B",
+    "text": "The backbone's ATA 25/52 pages are diagram-only, so procedures are not supported by the source and must come from the AMM"
+   },
+   {
+    "id": "C",
+    "text": "Sequences are secret"
+   },
+   {
+    "id": "D",
+    "text": "The author forgot"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 52/25",
+    "topic": "8.4",
+    "locator": "Backbone pp. 36-39",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Releitura discipline: diagram-only source = no invented procedures. The lesson teaches the supported points and says so.",
+   "whyOthersAreWrong": {
+    "A": "Doors are operated daily - via approved data.",
+    "C": "Nothing is secret; the AMM holds the procedures.",
+    "D": "The limitation is stated deliberately, not forgotten."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "doors",
+   "thin-source"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.5",
+    "title": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The CFM LEAP-1A bypass ratio in the source is about:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5:1, most thrust from the core"
+   },
+   {
+    "id": "B",
+    "text": "1:1"
+   },
+   {
+    "id": "C",
+    "text": "11:1, with most thrust from the secondary (bypass) airflow"
+   },
+   {
+    "id": "D",
+    "text": "25:1"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 71",
+    "topic": "8.5",
+    "locator": "Backbone p. 54",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bypass about 11:1 - 'clean thrust' because the bypass stream does most of the work.",
+   "whyOthersAreWrong": {
+    "A": "The ratio and the thrust split are both higher-bypass than this.",
+    "B": "1:1 would be a low-bypass engine.",
+    "D": "25% was the fuel-saving figure mentioned, not a bypass ratio."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "leap",
+   "bypass"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.5",
+    "title": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The LEAP-1A fan has how many blades, made of what?",
+  "options": [
+   {
+    "id": "A",
+    "text": "38 steel blades"
+   },
+   {
+    "id": "B",
+    "text": "18 solid titanium blades"
+   },
+   {
+    "id": "C",
+    "text": "24 aluminium blades"
+   },
+   {
+    "id": "D",
+    "text": "18 blades, carbon-fibre composite with a titanium-alloy leading edge"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 71",
+    "topic": "8.5",
+    "locator": "Backbone p. 52",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "18 composite fan blades with titanium leading edges for impact resistance.",
+   "whyOthersAreWrong": {
+    "A": "Steel/38 does not match.",
+    "B": "The blades are composite; only the leading edge is titanium alloy.",
+    "C": "Aluminium/24 does not match."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "leap",
+   "fan"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.5",
+    "title": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The LEAP-1A N2 shaft carries:",
+  "options": [
+   {
+    "id": "A",
+    "text": "10 HPC stages and 2 HPT stages"
+   },
+   {
+    "id": "B",
+    "text": "3 booster stages and 7 LPT stages"
+   },
+   {
+    "id": "C",
+    "text": "18 fan blades"
+   },
+   {
+    "id": "D",
+    "text": "5 bearings"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 71/72",
+    "topic": "8.5",
+    "locator": "Backbone p. 53",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "N2: 10-stage HPC, 2-stage HPT. N1: fan + 3 booster + 7 LPT.",
+   "whyOthersAreWrong": {
+    "B": "That is the N1 shaft's content.",
+    "C": "The fan is on N1.",
+    "D": "Bearings are counted separately (5 bearings, 3 sumps)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "leap",
+   "spools"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.5",
+    "title": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many EEC channels serve the two engines in total?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two - one per engine"
+   },
+   {
+    "id": "B",
+    "text": "Four - channels A and B per engine"
+   },
+   {
+    "id": "C",
+    "text": "One shared channel"
+   },
+   {
+    "id": "D",
+    "text": "Eight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "area": "ATA 71",
+    "topic": "8.5",
+    "locator": "Backbone p. 52",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each engine's EEC is dual-channel (A/B); two engines = four channels.",
+   "whyOthersAreWrong": {
+    "A": "One per engine omits the dual-channel redundancy.",
+    "C": "Channels are per engine, not shared.",
+    "D": "Eight doubles the fit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "leap",
+   "eec"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-019",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.5",
+    "title": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fan cowl on the A320 family weighs about how much, and when do most cowl losses occur?",
+  "options": [
+   {
+    "id": "A",
+    "text": "About 5 kg; during cruise"
+   },
+   {
+    "id": "B",
+    "text": "About 40 kg; during landing roll"
+   },
+   {
+    "id": "C",
+    "text": "About 40 kg; most occur at take-off, after maintenance had opened the cowls"
+   },
+   {
+    "id": "D",
+    "text": "About 200 kg; during towing"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Airbus Safety First Magazine - Prevent Fan Cowl Door Loss",
+    "area": "ATA 71",
+    "topic": "8.5",
+    "locator": "Safety First Issue 14, pp. 16-17",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Airbus safety data in the source: ~40 kg per cowl, >80% of reported events at take-off, typically after cowl opening for maintenance.",
+   "whyOthersAreWrong": {
+    "A": "Weight and phase are both wrong.",
+    "B": "Landing is not the typical phase.",
+    "D": "200 kg overstates the cowl; towing is not the phase."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fancowl",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M08-020",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A320 Familiarization - Fire, Doors and Powerplant",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A320 Familiarization - Fire, Doors and Powerplant"
+   },
+   {
+    "code": "8.5",
+    "title": "The Neo Powerplant: CFM LEAP-1A and the Fan Cowl Trap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Latches on OPEN fan cowl doors should be left:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Engaged on the hook"
+   },
+   {
+    "id": "B",
+    "text": "Removed and stowed"
+   },
+   {
+    "id": "C",
+    "text": "Taped flush"
+   },
+   {
+    "id": "D",
+    "text": "In the not-engaged position, so they hang down and visibly show an unlatched door when it is closed"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Airbus Safety First Magazine - Prevent Fan Cowl Door Loss",
+    "area": "ATA 71",
+    "topic": "8.5",
+    "locator": "Safety First Issue 14, p. 17",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Leaving open-door latches not engaged makes an unlatched closed door obvious - the magazine's key visual defence.",
+   "whyOthersAreWrong": {
+    "A": "Engaged-but-unfastened is exactly the deceptive state warned against.",
+    "B": "Latches stay with the door.",
+    "C": "Taping defeats the visual check."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fancowl",
+   "latches"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,0 +1,1282 @@
+[
+ {
+  "id": "FAM-B727-M12-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "The Walk-Around",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.1",
+    "title": "The Walk-Around"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the walk-around, you check the pitot tubes. What is the correct 727 picture?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One pitot tube on the nose"
+   },
+   {
+    "id": "B",
+    "text": "Three pitot tubes — one left, two right — not interconnected, each feeding its own user group"
+   },
+   {
+    "id": "C",
+    "text": "Two interconnected tubes"
+   },
+   {
+    "id": "D",
+    "text": "Pitot tubes are on the wingtips"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Pitot Static",
+    "topic": "12.1",
+    "locator": "ATA 34-11-0, Pitot System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Three tubes on the forward fuselage (one left, two right) are not interconnected: left feeds the captain, upper right the first officer, lower right the air data computer, warning switches and recorder.",
+   "whyOthersAreWrong": {
+    "A": "There are three tubes.",
+    "C": "They are deliberately not interconnected.",
+    "D": "They are fuselage-mounted, on the forward fuselage."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "pitot"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "The Walk-Around",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.1",
+    "title": "The Walk-Around"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At the tail, what confirms the center engine cowl panels are secured?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Paint marks only"
+   },
+   {
+    "id": "B",
+    "text": "Hook latch fasteners joined underneath and the safety latches' indicators showing the locked position"
+   },
+   {
+    "id": "C",
+    "text": "The airstair being closed"
+   },
+   {
+    "id": "D",
+    "text": "EPR indication normal"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 71 (Complemento_ATA_71.pdf)",
+    "area": "ATA 71 - Cowls",
+    "topic": "12.1",
+    "locator": "ATA 71, Center Engine Cowl Panels",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Center engine panels are hinged at the top, joined underneath by three hook latch fasteners, and their safety latches trip into the locked position on closing with a locked/unlocked indicator on each latch.",
+   "whyOthersAreWrong": {
+    "A": "The designed confirmation is the latch hardware and its indicators.",
+    "C": "The airstair is a separate door system below the duct.",
+    "D": "EPR is an engine running indication, not a cowl security check."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "cowls"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.2",
+  "tcTopicTitle": "The Transit Check",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.2",
+    "title": "The Transit Check"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After arrival, the operator wants ground power connected while the APU generator is on line. What must you remember?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They can be paralleled freely"
+   },
+   {
+    "id": "B",
+    "text": "The APU generator cannot be operated in parallel with a ground power cart — the change of source is break-before-make"
+   },
+   {
+    "id": "C",
+    "text": "The APU must be shut down for 4 minutes first"
+   },
+   {
+    "id": "D",
+    "text": "Ground power can only be used in flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24 (24_086_1606084275.PDF)",
+    "area": "ATA 24 - Electrical Power",
+    "topic": "12.2",
+    "locator": "ATA 24-00, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU-driven generator cannot be operated in parallel with a ground power cart generator, nor can ground sources parallel the engine-driven generators. Source changes are made without paralleling.",
+   "whyOthersAreWrong": {
+    "A": "Paralleling a cart with the APU generator is expressly not permitted.",
+    "C": "The 4-minute rule belongs to APU ignition precautions, not power transfer.",
+    "D": "Ground power is a ground source by definition."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "electrical"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.2",
+  "tcTopicTitle": "The Transit Check",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.2",
+    "title": "The Transit Check"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For fueling during the transit, the correct combination is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Overwing fueling of all three tanks"
+   },
+   {
+    "id": "B",
+    "text": "Pressure fueling at the underwing station (all tanks or separately), with volumetric top-off stopping each tank at its preset full level; overwing ports exist on tanks 1 and 3 only"
+   },
+   {
+    "id": "C",
+    "text": "Gravity fueling from drums"
+   },
+   {
+    "id": "D",
+    "text": "Fueling through the dripsticks"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 28 (Aula_ATA-28.pdf / Complemento_1_ATA_28.pdf)",
+    "area": "ATA 28 - Fuel",
+    "topic": "12.2",
+    "locator": "ATA 28, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Normal fueling is pressure fueling through the underwing station, simultaneously or per tank, with the volumetric top-off system terminating each tank at nominal full. Only tanks 1 and 3 have overwing ports.",
+   "whyOthersAreWrong": {
+    "A": "Tank 2 has no overwing port.",
+    "C": "Drums are not an airliner fueling method here.",
+    "D": "Dripsticks gage quantity; they are not fueling points."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "fuel"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.2",
+  "tcTopicTitle": "The Transit Check",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.2",
+    "title": "The Transit Check"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hydraulic quantities for all three systems are serviced at:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Three separate stations, one per system"
+   },
+   {
+    "id": "B",
+    "text": "The hydraulic fluid filling station in the aft left fairing area"
+   },
+   {
+    "id": "C",
+    "text": "The nose gear bay"
+   },
+   {
+    "id": "D",
+    "text": "The flight deck"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 29 (29_086.pdf)",
+    "area": "ATA 29 - Hydraulic Power",
+    "topic": "12.2",
+    "locator": "ATA 29, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The hydraulic power system reservoirs are serviced at the hydraulic fluid filling station in the aft left fairing area — the single servicing point for systems A, B and standby.",
+   "whyOthersAreWrong": {
+    "A": "One station serves all three reservoirs.",
+    "C": "The nose gear bay has no hydraulic filling station.",
+    "D": "The flight deck monitors hydraulics but does not service quantities."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "hydraulics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Servicing Recap",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.3",
+    "title": "Servicing Recap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which set of recap numbers is correct for the 727?",
+  "options": [
+   {
+    "id": "A",
+    "text": "AC 28 V / hydraulics 1,500 psi / oil 2 gal per engine"
+   },
+   {
+    "id": "B",
+    "text": "AC 115/200 V 400 Hz, DC 28 V / hydraulics 3,000 psi / oil about 5 US gal per engine"
+   },
+   {
+    "id": "C",
+    "text": "AC 115 V 60 Hz / hydraulics 5,000 psi / oil 10 gal per engine"
+   },
+   {
+    "id": "D",
+    "text": "AC 200 V DC / hydraulics 300 psi / oil 1 gal per engine"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 24/29/79 (see Modules 1, 6, 11 sources)",
+    "area": "ATA 24 / 29 / 79",
+    "topic": "12.3",
+    "locator": "ATA 24-00; ATA 29 General; ATA 79-11-1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The generated power is three-phase 115/200 V at 400 cycles with 28 V DC from T-R units; hydraulics run at 3,000 psi; each JT8D oil tank holds approximately 5 US gallons installed.",
+   "whyOthersAreWrong": {
+    "A": "28 V is the DC product, not the generated AC; hydraulic pressure is 3,000 psi.",
+    "C": "Frequency is 400 Hz, hydraulics 3,000 psi, oil about 5 gallons.",
+    "D": "Every value in this set is wrong for this aircraft."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "recap"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Servicing Recap",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.3",
+    "title": "Servicing Recap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The potable water recap for a transit is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tank 20 gal, toilets primed with 1 gal"
+   },
+   {
+    "id": "B",
+    "text": "Tank volume 46.2 gallons limited to 40 usable gallons; each toilet unit primed with 3 gallons of chemical solution"
+   },
+   {
+    "id": "C",
+    "text": "Tank 100 gal, no priming needed"
+   },
+   {
+    "id": "D",
+    "text": "Water is not serviced at transits"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 38 (Complemento_ATA_38.pdf)",
+    "area": "ATA 38 - Water and Waste",
+    "topic": "12.3",
+    "locator": "ATA 38, Passenger Water Tank; Toilet System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The passenger water tank holds 46.2 gallons with the overflow standpipe limiting usable capacity to 40 gallons, and toilet units are primed initially with 3 gallons of disinfectant/deodorant/dye solution.",
+   "whyOthersAreWrong": {
+    "A": "The figures are 46.2/40 gallons and 3 gallons.",
+    "C": "The tank is 46.2 gallons and priming is required.",
+    "D": "Water and toilet servicing are standard transit tasks."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "water"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Servicing Recap",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.3",
+    "title": "Servicing Recap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bleed air recap: the main air conditioning supply stage and the precooler target are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5th stage; 200°F"
+   },
+   {
+    "id": "B",
+    "text": "8th stage main supply (13th stage supplement from engines 1 and 3); precoolers (engines 1 and 3) reduce bleed to about 350°F"
+   },
+   {
+    "id": "C",
+    "text": "13th stage only; 600°F"
+   },
+   {
+    "id": "D",
+    "text": "Fan air; ambient temperature"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 36 (36_086.pdf)",
+    "area": "ATA 36 - Pneumatics",
+    "topic": "12.3",
+    "locator": "ATA 36, General; Precooler",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air conditioning is supplied mainly from 8th-stage bleed, supplemented by 13th-stage air from engines 1 and 3 when demand requires; their precoolers reduce bleed temperature to approximately 350°F. Engine No. 2 has no precooler.",
+   "whyOthersAreWrong": {
+    "A": "The stages are the 8th and 13th; the precooler target is about 350°F.",
+    "C": "13th stage supplements rather than replaces the 8th, and 600°F is not the controlled value.",
+    "D": "Bleed is compressor bleed, not fan air."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "bleed"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.4",
+  "tcTopicTitle": "Paperwork and the Tech Log",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.4",
+    "title": "Paperwork and the Tech Log"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which tech log entry follows this course's reporting rule?",
+  "options": [
+   {
+    "id": "A",
+    "text": "'Fire loop broken' — a diagnosis stated as fact"
+   },
+   {
+    "id": "B",
+    "text": "'Detector inoperative light, No. 2 engine system A, illuminated during transit check' — the observation, with system and zone"
+   },
+   {
+    "id": "C",
+    "text": "'Something wrong with the tail'"
+   },
+   {
+    "id": "D",
+    "text": "No entry is needed for warning lights"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Engine Fire Detection",
+    "topic": "12.4",
+    "locator": "ATA 26-11-01, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Report what was observed — indication, system, zone — not a guessed diagnosis. The amber detector inoperative light indicates a detector fault (e.g. short circuit) per ATA 26, which the next mechanic will confirm by procedure.",
+   "whyOthersAreWrong": {
+    "A": "A diagnosis stated without testing misleads the next mechanic; observations belong in the log.",
+    "C": "Vague entries cannot be actioned; ATA language exists for precision.",
+    "D": "Warning indications are exactly what the log is for."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "paperwork"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.5",
+  "tcTopicTitle": "727 Gotchas",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.5",
+    "title": "727 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The aircraft arrives after a manual gear extension. The main gear doors are hanging open. Your conclusion?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The doors were damaged during the flight"
+   },
+   {
+    "id": "B",
+    "text": "This is the designed state: in manual extension the main doors drop open and remain open; the nose doors are reclosed by their linkage"
+   },
+   {
+    "id": "C",
+    "text": "The gear is not locked down"
+   },
+   {
+    "id": "D",
+    "text": "The doors must be forced closed immediately"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 32 (Complemento_1_ATA_32.pdf)",
+    "area": "ATA 32 - Manual Extension",
+    "topic": "12.5",
+    "locator": "ATA 32, Manual Extension, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In the manual extension system, the main wheel well doors drop down to the open position and remain open, while the nose gear doors are opened and then closed by the mechanical linkage driven by the nose gear. Gear locked down is confirmed by the down locks set by the crank procedure.",
+   "whyOthersAreWrong": {
+    "A": "Open main doors are the system's signature after manual extension, not damage.",
+    "C": "Down locks are set by the second phase of cranking; door position does not indicate lock state.",
+    "D": "Forcing doors is never a procedure; they are handled per the manual."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "gear"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.5",
+  "tcTopicTitle": "727 Gotchas",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.5",
+    "title": "727 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During flap selection on a control check, the leading edge devices move as well. Why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A rigging fault"
+   },
+   {
+    "id": "B",
+    "text": "The leading edge flaps and slats are controlled by movement of the outboard trailing edge flaps — the whole wing edge moves together by design"
+   },
+   {
+    "id": "C",
+    "text": "Hydraulic cross-talk between systems"
+   },
+   {
+    "id": "D",
+    "text": "The autopilot is moving them"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 27 (27_086.pdf)",
+    "area": "ATA 27 - Flight Controls",
+    "topic": "12.5",
+    "locator": "ATA 27, General, para. 1.B",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Leading edge flaps and slats are controlled by movement of the outboard trailing edge flaps (ATA 27). Coordinated movement of both edges is the designed behaviour.",
+   "whyOthersAreWrong": {
+    "A": "Coordinated movement is the design, not a fault.",
+    "C": "No cross-talk explanation is needed — the drive relationship is intentional.",
+    "D": "The autopilot does not select high-lift devices."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "flaps"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.5",
+  "tcTopicTitle": "727 Gotchas",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.5",
+    "title": "727 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A crew reports the captain's airspeed reads zero in flight while the first officer's is normal. The most likely fam-level explanation is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both pitot systems failed together"
+   },
+   {
+    "id": "B",
+    "text": "A blockage of the left pitot tube (captain's source) — the tubes are independent, so one side can fail alone"
+   },
+   {
+    "id": "C",
+    "text": "The air data computer failed"
+   },
+   {
+    "id": "D",
+    "text": "The static ports are interconnected and blocked"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 34 (34_086_1.pdf)",
+    "area": "ATA 34 - Pitot Static",
+    "topic": "12.5",
+    "locator": "ATA 34-11-0, Pitot System, para. 2",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The left tube supplies the captain's instruments and the upper right tube the first officer's; because the tubes are not interconnected, a single tube blockage corrupts one side only. The computer has its own third tube.",
+   "whyOthersAreWrong": {
+    "A": "Independent sources make a simultaneous dual failure the unlikely explanation.",
+    "C": "The computer is fed by the lower right tube, separate from the captain's left tube.",
+    "D": "The scenario concerns the pitot (dynamic) side; and independence, not interconnection, is the design."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "capstone",
+   "pitot"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.5",
+  "tcTopicTitle": "727 Gotchas",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.5",
+    "title": "727 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No. 1 engine oil quantity reads lower than No. 2 after servicing both to the same procedure. Before declaring a leak, remember:",
+  "options": [
+   {
+    "id": "A",
+    "text": "No. 1 uses a different oil"
+   },
+   {
+    "id": "B",
+    "text": "Engines No. 1 and No. 3 are installed slightly nose-high, so their tanks hold less than the No. 2 engine's tank"
+   },
+   {
+    "id": "C",
+    "text": "The No. 1 dipstick is shorter by design error"
+   },
+   {
+    "id": "D",
+    "text": "Oil quantity is not comparable between engines at all"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 79 (Complemento_ATA_79.pdf)",
+    "area": "ATA 79 - Oil",
+    "topic": "12.5",
+    "locator": "ATA 79-11-1, Oil Tank, Note",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The manual states the No. 1 and No. 3 oil tanks hold less than the No. 2 tank because those engines are installed in a slightly nose high attitude. Installation attitude explains a consistent difference; a leak is a separate finding with its own evidence.",
+   "whyOthersAreWrong": {
+    "A": "All engines use the same oil system design and oil specification per the manual.",
+    "C": "The dipstick is the correct ground check for each engine; attitude, not a defective dipstick, explains the difference.",
+    "D": "Quantities are comparable — with the attitude allowance in mind."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "capstone",
+   "oil"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.2",
+  "tcTopicTitle": "The Transit Check",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.2",
+    "title": "The Transit Check"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before pushback, the interphone check between ground crew and flight deck fails. What is the correct action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Depart using hand signals only, without telling the crew"
+   },
+   {
+    "id": "B",
+    "text": "Treat it as a communications defect to be resolved before departure — the flight/ground crew call and interphone system is the safety link for pushback and servicing"
+   },
+   {
+    "id": "C",
+    "text": "It is a cabin system, not needed on the ground"
+   },
+   {
+    "id": "D",
+    "text": "Use the PA system instead"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 23 (23_086_1632267907.pdf)",
+    "area": "ATA 23 - Communications",
+    "topic": "12.2",
+    "locator": "ATA 23-00, General, para. 1.A",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The service interphone and flight/ground crew call system (ATA 23) is how the ground crew and the three-crew flight deck coordinate pushback, starts and servicing. A failed check is a defect to resolve, not to work around silently.",
+   "whyOthersAreWrong": {
+    "A": "Hand signals are an emergency backup, not a planned substitute for a failed required communication link.",
+    "C": "The ground crew call function exists precisely for ground operations.",
+    "D": "PA addresses the cabin; it does not connect the ground crew to the flight deck."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "comms"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.5",
+  "tcTopicTitle": "727 Gotchas",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.5",
+    "title": "727 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which fire-protection brief to a new ramp agent is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Any fire light means discharge a bottle immediately"
+   },
+   {
+    "id": "B",
+    "text": "Red fire warning lights plus the bell mean a fire condition; an amber detector inoperative light means a detector fault such as a short circuit — report each by its zone and type"
+   },
+   {
+    "id": "C",
+    "text": "Amber lights are more serious than red"
+   },
+   {
+    "id": "D",
+    "text": "The bell only sounds for cargo fires"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Fire Protection",
+    "topic": "12.5",
+    "locator": "ATA 26-00 / 26-11-01",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ATA 26 discriminates: fire conditions operate the red warning lights and the alarm bell; short circuits/faults illuminate the amber detector inoperative lights. Zones (engine, wheel well, APU, overheat areas) are reported by name.",
+   "whyOthersAreWrong": {
+    "A": "Extinguishing is a crew/maintenance procedure decision, not an automatic ramp reaction to any light.",
+    "C": "Red (fire) outranks amber (fault).",
+    "D": "The bell serves engine, wheel well and APU warnings as well."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "fire"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "The Walk-Around",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.1",
+    "title": "The Walk-Around"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which item belongs to the tail section of the walk-around?",
+  "options": [
+   {
+    "id": "A",
+    "text": "External power receptacle check"
+   },
+   {
+    "id": "B",
+    "text": "Thrust reversers confirmed stowed, center inlet duct/airstair area checked, stabilizer and rudders visually sound"
+   },
+   {
+    "id": "C",
+    "text": "Water tank quantity at the galley panel"
+   },
+   {
+    "id": "D",
+    "text": "HF tuner removal"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAM One B727 Module 12 lessons (capstone synthesis of Modules 1-11 sources)",
+    "area": "Capstone - walk-around",
+    "topic": "12.1",
+    "locator": "Module 12, Lesson 12.1",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The tail concentrates the three engines and reversers, the center inlet and airstair, and the stabilizer/rudders. The receptacle is at the nose, water quantity is a cabin/galley check, and the HF tuner (fin tip) is a maintenance task, not a walk-around item.",
+   "whyOthersAreWrong": {
+    "A": "The external power receptacle is near the nose wheel well.",
+    "C": "Water quantity is read on the galley attendant's panel inside.",
+    "D": "Component removal is never a walk-around item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "walkaround"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.4",
+  "tcTopicTitle": "Paperwork and the Tech Log",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.4",
+    "title": "Paperwork and the Tech Log"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A crew reports a start with 'pneumatic pressure OK, no N1 and no N2 indication'. Written that way, the report points the next mechanic first to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fuel control unit"
+   },
+   {
+    "id": "B",
+    "text": "Rotation itself — the starter and drive path (ATA 80/71) — because without N2 rotation, fuel and ignition have nothing to work with"
+   },
+   {
+    "id": "C",
+    "text": "The EPR transmitter"
+   },
+   {
+    "id": "D",
+    "text": "The thrust reverser"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Course, ATA 72/76 Aula slides (Aula_ATA72-76.pdf)",
+    "area": "ATA 76 - Troubleshooting",
+    "topic": "12.4",
+    "locator": "Aula ATA 72-76, 'NO START' example",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Following the source course's troubleshooting example, no rotation with air available puts the starter/valve/drive path first in line. Precise observation language is what makes the report useful.",
+   "whyOthersAreWrong": {
+    "A": "Fuel control is downstream of rotation in the start chain.",
+    "C": "EPR is a running-engine indicating parameter.",
+    "D": "The reverser is unrelated to starting."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "capstone",
+   "troubleshooting"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.3",
+  "tcTopicTitle": "Servicing Recap",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.3",
+    "title": "Servicing Recap"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fire/overheat set-point recap — which trio is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Strut 255°F / lower body 400°F / APU 375°F"
+   },
+   {
+    "id": "B",
+    "text": "Strut areas 400°F / lower body 255°F / APU local 800 (±50)°F"
+   },
+   {
+    "id": "C",
+    "text": "All zones 400°F"
+   },
+   {
+    "id": "D",
+    "text": "Strut 800°F / lower body 255°F / APU 150°F"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 26 (26_086.pdf)",
+    "area": "ATA 26 - Overheat / APU Detection",
+    "topic": "12.3",
+    "locator": "ATA 26-14-0; ATA 26-15-0",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Strut-area overheat elements alarm at 400°F, lower body elements at 255°F, and the APU sensor/responder's discrete element actuates at a local 800 (±50)°F (with overall heating actuation at 375 ±25°F).",
+   "whyOthersAreWrong": {
+    "A": "The strut and lower-body values are swapped in this set.",
+    "C": "Set points differ by zone by design.",
+    "D": "800°F is the APU local figure, not the strut figure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "capstone",
+   "fire"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-019",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.2",
+  "tcTopicTitle": "The Transit Check",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.2",
+    "title": "The Transit Check"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which door check closes the transit's door story?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the forward entry door matters"
+   },
+   {
+    "id": "B",
+    "text": "All doors closed with the electrical door warning system in agreement — the system indicates to the crew that all doors are closed and properly latched"
+   },
+   {
+    "id": "C",
+    "text": "Doors are checked by pulling each handle once"
+   },
+   {
+    "id": "D",
+    "text": "Cargo doors are excluded from checks"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Boeing 727 Maintenance Manual, ATA 52 (Complemento_ATA_52.pdf)",
+    "area": "ATA 52 - Doors",
+    "topic": "12.2",
+    "locator": "ATA 52, General, para. 1.C",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The door warning system indicates to the flight crew that all doors are closed and properly latched before flight (ATA 52) — agreement between the physical doors and the warning system is the transit's closing check.",
+   "whyOthersAreWrong": {
+    "A": "Every door group — passenger, cargo, service — is part of the warning story.",
+    "C": "Handle-pulling is not the verification method; latching and warning agreement are.",
+    "D": "Cargo doors are included in the door groups and seals/warning discipline."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "doors"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B727-M12-020",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B727",
+  "tcSectionCode": "12",
+  "tcSectionTitle": "B727 Familiarization - Ramp and Transit Capstone",
+  "tcTopicCode": "12.5",
+  "tcTopicTitle": "727 Gotchas",
+  "topicPath": [
+   {
+    "code": "12",
+    "title": "B727 Familiarization - Ramp and Transit Capstone"
+   },
+   {
+    "code": "12.5",
+    "title": "727 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A student asks where the 727 oxygen system lesson is. The correct answer is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Module 8 teaches it in full"
+   },
+   {
+    "id": "B",
+    "text": "There is none: the source course's oxygen folder was empty, so this course declares the gap and the approved manual is the only route"
+   },
+   {
+    "id": "C",
+    "text": "Oxygen was deleted from the syllabus because the 727 has none"
+   },
+   {
+    "id": "D",
+    "text": "It is hidden in Module 4"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "SOURCES-REPORT.md (this package)",
+    "area": "Source Module 2 - Oxigênio folder",
+    "topic": "12.5",
+    "locator": "Drive listing: folder 154JflDapRS2Y3SxBcQQRgt6kubyzYWSQ, empty",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Module 8 states the gap openly: the 'Oxigênio' source folder contained no documents, so the course teaches and tests nothing about oxygen. Inventing the content would violate the course's source rule.",
+   "whyOthersAreWrong": {
+    "A": "Module 8 covers ATA 38 and explicitly declares the oxygen gap.",
+    "C": "The gap is in the source set; the course makes no claim about the aircraft's equipment.",
+    "D": "No module contains oxygen material."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "scope"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

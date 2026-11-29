@@ -1,0 +1,642 @@
+[
+ {
+  "id": "FAM-B767-M00-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "What Familiarization Is (and Is Not)",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.1",
+    "title": "What Familiarization Is (and Is Not)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a FAM One familiarization course give you?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A type rating on the Boeing 767"
+   },
+   {
+    "id": "B",
+    "text": "A working map of the aircraft: system layout, panel locations, normal indications and ramp safety habits"
+   },
+   {
+    "id": "C",
+    "text": "Authorization to certify maintenance on the type"
+   },
+   {
+    "id": "D",
+    "text": "A replacement for the Airplane Maintenance Manual"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT contents page (contents.htm)",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.1",
+    "locator": "CBT package title: Boeing 767-300ER Technical Information",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Familiarization is orientation: it teaches where things are, what systems do and how a transit is worked, so that book tasks can be done with understanding. It does not certify or authorize anything.",
+   "whyOthersAreWrong": {
+    "A": "A type rating comes from approved type training, not from a familiarization course.",
+    "C": "Certification privileges come from your licence and approved training, never from this course.",
+    "D": "The AMM remains the authority for every task; the course only helps you use it faster."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "general",
+   "scope"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "What Familiarization Is (and Is Not)",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.1",
+    "title": "What Familiarization Is (and Is Not)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The aircraft covered by the source training package of this course is the:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Boeing 767-200"
+   },
+   {
+    "id": "B",
+    "text": "Boeing 767-300ER"
+   },
+   {
+    "id": "C",
+    "text": "Boeing 777-200"
+   },
+   {
+    "id": "D",
+    "text": "Boeing 757-200"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT contents page (contents.htm)",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.1",
+    "locator": "CBT splash/contents: Boeing 767-300ER",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CBT package is titled Boeing 767-300ER Technical Information, and the whole course is built on that variant's material.",
+   "whyOthersAreWrong": {
+    "A": "The package is built on the -300ER, not the shorter -200.",
+    "C": "The 777 is a different, larger type and is not the subject of the package.",
+    "D": "The 757 appears only in passing notes inside the material; it is not the course aircraft."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "general",
+   "variant"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The ATA System and the 767 Manuals",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.2",
+    "title": "The ATA System and the 767 Manuals"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the ATA chapter system used by this course, ATA 32 always refers to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel"
+   },
+   {
+    "id": "B",
+    "text": "Hydraulics"
+   },
+   {
+    "id": "C",
+    "text": "Landing gear"
+   },
+   {
+    "id": "D",
+    "text": "Flight controls"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "B767 CBT contents page (contents.htm)",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.2",
+    "locator": "CBT system folders follow ATA structure (landing_gear, fuel, hydraulics…)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ATA numbering is standard across types: ATA 32 is landing gear on the 767, just as ATA 28 is fuel and ATA 29 is hydraulics.",
+   "whyOthersAreWrong": {
+    "A": "Fuel is ATA 28.",
+    "B": "Hydraulics is ATA 29.",
+    "D": "Flight controls are ATA 27."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ata",
+   "manuals"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The ATA System and the 767 Manuals",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.2",
+    "title": "The ATA System and the 767 Manuals"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the QRH that the training material quotes for limits and crew actions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The operator's catering handbook"
+   },
+   {
+    "id": "B",
+    "text": "The Quick Reference Handbook of non-normal checklists"
+   },
+   {
+    "id": "C",
+    "text": "The illustrated parts catalogue"
+   },
+   {
+    "id": "D",
+    "text": "The ramp agent's load sheet"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT fuel system pages (fuel folder)",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.2",
+    "locator": "CBT pages headed 'QRH' inside system lessons",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "QRH is the Quick Reference Handbook: the flight crew's book of non-normal checklists. The CBT quotes it where a limit or procedure matters to the mechanic.",
+   "whyOthersAreWrong": {
+    "A": "Catering documentation is not the QRH.",
+    "C": "Parts data lives in the IPC, not the QRH.",
+    "D": "The load sheet is a dispatch document, not a checklist book."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "manuals",
+   "qrh"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "Safety Symbols and How to Read a Lesson",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.3",
+    "title": "Safety Symbols and How to Read a Lesson"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "EICAS messages on the 767 are presented in levels. Which order is correct, most serious first?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Status, advisory, caution, warning"
+   },
+   {
+    "id": "B",
+    "text": "Warning, caution, advisory, status"
+   },
+   {
+    "id": "C",
+    "text": "Advisory, warning, status, caution"
+   },
+   {
+    "id": "D",
+    "text": "Caution, warning, status, advisory"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT warning systems / EICAS pages",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.3",
+    "locator": "CBT EICAS pages in airplane_general and warning_systems folders",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "EICAS ranks its messages: warnings demand immediate action, then cautions, then advisories, with status messages as information about configuration and faults for maintenance awareness.",
+   "whyOthersAreWrong": {
+    "A": "Status messages are the lowest level, not the highest.",
+    "C": "Warnings outrank advisories and status messages.",
+    "D": "A caution never outranks a warning."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "eicas",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "Safety Symbols and How to Read a Lesson",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.3",
+    "title": "Safety Symbols and How to Read a Lesson"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The CBT dimensions page carries its figures in a graphic that does not extract as text. How does this course handle 767 dimension figures?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It invents typical values from memory"
+   },
+   {
+    "id": "B",
+    "text": "It teaches the topic qualitatively and tests no figure the source did not state in words"
+   },
+   {
+    "id": "C",
+    "text": "It copies figures from another aircraft type"
+   },
+   {
+    "id": "D",
+    "text": "It skips the dimensions topic completely"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Airplane General - Dimensions page (dimensions.htm)",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.3",
+    "locator": "Dimensions page content is presented as a graphic panel",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standing rule of this course is: teach only what the source supports, say so in the lesson, and never test an invented fact. Dimensions are therefore taught qualitatively.",
+   "whyOthersAreWrong": {
+    "A": "Invented values are exactly what the rule forbids.",
+    "C": "Another type's figures would be wrong for the 767 and are never used.",
+    "D": "The topic is still taught — at the depth the source supports."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "method",
+   "sources"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.1",
+  "tcTopicTitle": "What Familiarization Is (and Is Not)",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.1",
+    "title": "What Familiarization Is (and Is Not)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "All lessons and questions in this course are written by releitura. What does that mean?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Source text is copied word for word"
+   },
+   {
+    "id": "B",
+    "text": "Source facts are rewritten in the course's own words"
+   },
+   {
+    "id": "C",
+    "text": "Questions are taken from the CBT quiz"
+   },
+   {
+    "id": "D",
+    "text": "Only the headings are changed"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAM One production standard (fam-training-backlog)",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.1",
+    "locator": "Releitura rule: rewritten, never copied",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Releitura means the manual and CBT material is the knowledge source, but every sentence of the course is written fresh from the facts. Nothing is transcribed.",
+   "whyOthersAreWrong": {
+    "A": "Verbatim copying is prohibited by the production rule.",
+    "C": "The CBT quiz is a coverage checklist only; its questions are never reused.",
+    "D": "Rewriting only headings would still be copying the body text."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "method",
+   "releitura"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The ATA System and the 767 Manuals",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.2",
+    "title": "The ATA System and the 767 Manuals"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which document contains the step-by-step procedure for a maintenance task on the 767?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The AMM"
+   },
+   {
+    "id": "B",
+    "text": "The QRH"
+   },
+   {
+    "id": "C",
+    "text": "The load sheet"
+   },
+   {
+    "id": "D",
+    "text": "The CBT contents page"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "B767 CBT system pages (AMM callouts)",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.2",
+    "locator": "CBT pages headed 'AMM' inside system lessons",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Airplane Maintenance Manual (AMM) is the task book: it carries the step-by-step procedures the mechanic works to.",
+   "whyOthersAreWrong": {
+    "B": "The QRH holds crew non-normal checklists, not maintenance task steps.",
+    "C": "The load sheet covers weight and balance for a flight, not task procedures.",
+    "D": "The contents page is only the index of the training package."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "manuals",
+   "amm"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.3",
+  "tcTopicTitle": "Safety Symbols and How to Read a Lesson",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.3",
+    "title": "Safety Symbols and How to Read a Lesson"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Each lesson of this course ends with an 'On the ramp' box. What is it for?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It repeats the lesson word for word"
+   },
+   {
+    "id": "B",
+    "text": "It turns the topic into ramp behaviour: where you stand, what you look at, what you touch"
+   },
+   {
+    "id": "C",
+    "text": "It lists the prices of ground equipment"
+   },
+   {
+    "id": "D",
+    "text": "It replaces the module test"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAM One entry-layer standard (blueprint)",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.3",
+    "locator": "Entry layer: 'On the ramp' box in each lesson",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 'On the ramp' box is the entry-layer bridge between knowledge and the transit: it states what the topic means while you are standing next to the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "The box is a practical summary, not a repetition.",
+    "C": "Ground equipment pricing is not course content.",
+    "D": "The module test is the questions file; the box is part of the lesson."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "method",
+   "entry layer"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M00-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "00",
+  "tcSectionTitle": "B767 Familiarization - Welcome Aboard",
+  "tcTopicCode": "0.2",
+  "tcTopicTitle": "The ATA System and the 767 Manuals",
+  "topicPath": [
+   {
+    "code": "00",
+    "title": "B767 Familiarization - Welcome Aboard"
+   },
+   {
+    "code": "0.2",
+    "title": "The ATA System and the 767 Manuals"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The CBT package is organized into system folders such as air_systems, electrics, fuel, hydraulics and landing_gear. This structure follows:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The operator's route network"
+   },
+   {
+    "id": "B",
+    "text": "The ATA chapter system"
+   },
+   {
+    "id": "C",
+    "text": "Alphabetical order of the mechanics' names"
+   },
+   {
+    "id": "D",
+    "text": "The aircraft's registration"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT 767_tech folder listing",
+    "area": "B767 Familiarization - Welcome Aboard",
+    "topic": "0.2",
+    "locator": "767_tech subfolders: air_systems, electrics, fuel, hydraulics, landing_gear…",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The package mirrors the ATA structure: each folder is one aircraft system, matching the ATA chapters used in the manuals.",
+   "whyOthersAreWrong": {
+    "A": "Route networks have nothing to do with training structure.",
+    "C": "Personnel names do not organize technical training.",
+    "D": "The registration identifies one airframe, not a syllabus."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ata",
+   "structure"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

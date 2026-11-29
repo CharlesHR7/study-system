@@ -1,0 +1,1282 @@
+[
+ {
+  "id": "FAM-B767-M09-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "The Walk-Around, Station by Station",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.1",
+    "title": "The Walk-Around, Station by Station"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At every walk-around station, the three standing questions are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Is it painted, is it polished, is it new?"
+   },
+   {
+    "id": "B",
+    "text": "Is it damaged, is it leaking, is it secure?"
+   },
+   {
+    "id": "C",
+    "text": "Is it electric, is it hydraulic, is it pneumatic?"
+   },
+   {
+    "id": "D",
+    "text": "Is it cheap, is it quick, is it easy?"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 exterior inspection (exterior_inspection folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.1",
+    "locator": "exterior_inspection.rtf station sequence",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Damage, leakage and security are the universal exterior checks — structure, fluids and closure state at every station of the route.",
+   "whyOthersAreWrong": {
+    "A": "Appearance is not an airworthiness check.",
+    "C": "System identity matters in the modules; the walk checks condition.",
+    "D": "Cost and speed are never inspection criteria."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "inspection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.2",
+    "title": "The Transit Check: Chocks On to Chocks Off"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pushback may begin only when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The passengers are seated"
+   },
+   {
+    "id": "B",
+    "text": "The interphone with the flight deck is proven working (or an approved alternative is in place) and the aircraft is confirmed ready to move"
+   },
+   {
+    "id": "C",
+    "text": "The catering truck has left"
+   },
+   {
+    "id": "D",
+    "text": "The fuel truck driver waves"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Communications - Interphone (communications folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.2",
+    "locator": "Interphone page",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Communication is the pushback safety link: a proven interphone and a confirmed-ready aircraft are preconditions for movement.",
+   "whyOthersAreWrong": {
+    "A": "Seating is necessary for departure but is not the mechanic's movement clearance.",
+    "C": "Vehicle departure is part of readiness, not the communication check itself.",
+    "D": "A fuel driver's wave is not a movement clearance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "pushback"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Typical Line Tasks & 767 Gotchas",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.3",
+    "title": "Typical Line Tasks & 767 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which pairing of 767 'gotchas' is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Window lever can read locked while unclosed — trust the decal; centre fuel empties before mains by override-pump pressure"
+   },
+   {
+    "id": "B",
+    "text": "Window lever is always truthful; main tanks empty first"
+   },
+   {
+    "id": "C",
+    "text": "Fire loops fail silently; vibration pop-ups demand shutdown"
+   },
+   {
+    "id": "D",
+    "text": "Centre hydraulics power only the cargo doors; the 1,000 kg line is a tyre limit"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "B767 CBT Doors & Windows; Fuel Description (airplane_general, fuel folders)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.3",
+    "locator": "Window note; override pump paragraphs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Both statements are sourced course facts: the WINDOW NOT CLOSED decal is the real window check, and centre override pumps (about twice main-pump pressure) make centre fuel burn first.",
+   "whyOthersAreWrong": {
+    "B": "Both halves are backwards: the lever can mislead, and centre fuel is used first.",
+    "C": "Fire loops fail toward warning, and pop-ups ask for a log entry, not a shutdown.",
+    "D": "Centre hydraulics power gear/controls/brakes and more; 1,000 kg is the main-tank low-fuel threshold."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "gotchas"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.2",
+    "title": "The Transit Check: Chocks On to Chocks Off"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During servicing, hydraulic state is read from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fuel panel"
+   },
+   {
+    "id": "B",
+    "text": "The EICAS status display: quantities per system, RF below 0.75, RSVR advisories below 0.5"
+   },
+   {
+    "id": "C",
+    "text": "The cargo manifest"
+   },
+   {
+    "id": "D",
+    "text": "The APU exhaust temperature"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.2",
+    "locator": "Quantity/RF/RSVR paragraphs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hydraulic quantity lives on the status display with its own threshold language — RF for refill before dispatch and RSVR light/advisory at low quantity or pressure.",
+   "whyOthersAreWrong": {
+    "A": "The fuel panel reports fuel, not hydraulics.",
+    "C": "The manifest records load, not system quantities.",
+    "D": "APU exhaust state does not report hydraulic quantity."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "hydraulics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "The Walk-Around, Station by Station",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.1",
+    "title": "The Walk-Around, Station by Station"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The tail area of the walk-around includes which two 767 items?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The tailskid and the APU tailcone/exhaust area"
+   },
+   {
+    "id": "B",
+    "text": "The nose gear doors and the radome"
+   },
+   {
+    "id": "C",
+    "text": "The fuel panel and the water panel"
+   },
+   {
+    "id": "D",
+    "text": "The SELCAL antenna and the CVR"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics centre users; Engines APU (hydraulics, engines_and_apu folders)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.1",
+    "locator": "Tailskid in centre users list; APU lesson",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Aft stations combine the tailskid (centre-hydraulic powered, pitch-protection) with the APU in the tailcone and its exhaust danger area.",
+   "whyOthersAreWrong": {
+    "B": "Nose items belong to the forward stations.",
+    "C": "Service panels are belly/side stations amidships.",
+    "D": "SELCAL and CVR are not exterior tail inspection items."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "capstone",
+   "inspection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Typical Line Tasks & 767 Gotchas",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.3",
+    "title": "Typical Line Tasks & 767 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A main tank showing low centre-tank-style behaviour — centre quantity falling first in cruise — is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Proof of a leak"
+   },
+   {
+    "id": "B",
+    "text": "Normal feed logic: centre override pumps out-push the main pumps until centre fuel is used"
+   },
+   {
+    "id": "C",
+    "text": "A quantity probe failure by definition"
+   },
+   {
+    "id": "D",
+    "text": "A sign the surge tanks are blocked"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel - Description (fuel folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.3",
+    "locator": "Override pump paragraphs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Centre-first consumption is the designed feed order, set by override pump pressure. Leaks are proven by unexplained loss and physical evidence, not by normal sequence.",
+   "whyOthersAreWrong": {
+    "A": "Expected sequence is not leak evidence.",
+    "C": "Indications following design logic are not failures.",
+    "D": "Surge tanks drain to centre; they do not set feed order."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "fuel"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.2",
+    "title": "The Transit Check: Chocks On to Chocks Off"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before departure, a door EICAS message is present. The transit-correct action is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Depart — the door 'looked closed'"
+   },
+   {
+    "id": "B",
+    "text": "Stop and find the door that is not closed, latched and locked; the message is a departure blocker until resolved by the book"
+   },
+   {
+    "id": "C",
+    "text": "Ask the passengers to pull it shut from inside"
+   },
+   {
+    "id": "D",
+    "text": "Cancel the message and note it for base"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Doors & Windows (airplane_general folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.2",
+    "locator": "Door EICAS message paragraph",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Door alerting monitors the secured state of entry, emergency, cargo and access doors. An active door message means one of them is not secured — a stop item, physically investigated.",
+   "whyOthersAreWrong": {
+    "A": "Visual impression does not override the alerting system.",
+    "C": "Door security is not a passenger task.",
+    "D": "Cancelling a door message without finding the door defeats the system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "doors"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Paperwork, the Tech Log and Handover",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.4",
+    "title": "Paperwork, the Tech Log and Handover"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The rule that unites vibration pop-up entries and hydraulic quantity reporting is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Round all numbers to the nearest ten"
+   },
+   {
+    "id": "B",
+    "text": "Write what you saw, exactly, while you are the one who saw it — trends and handovers are built from honest single entries"
+   },
+   {
+    "id": "C",
+    "text": "Only warnings deserve entries"
+   },
+   {
+    "id": "D",
+    "text": "Entries can wait until the end of the month"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Engines Vibration; Hydraulics Centre (engines_and_apu, hydraulics folders)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.4",
+    "locator": "Log-book trend entry purpose; quantity reporting",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Trend monitoring and handovers consume individual accurate records. Exact, immediate entries are the mechanic's core paperwork discipline.",
+   "whyOthersAreWrong": {
+    "A": "Rounding destroys trend value.",
+    "C": "Status and awareness data are precisely what trends need.",
+    "D": "Delayed entries lose accuracy and break the handover chain."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "records"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "The Walk-Around, Station by Station",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.1",
+    "title": "The Walk-Around, Station by Station"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is the walk-around flown in a fixed sequence even when the crew is experienced?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tradition only"
+   },
+   {
+    "id": "B",
+    "text": "The sequence is the tired-proofing: the same route every time catches what fatigue and time pressure would otherwise skip"
+   },
+   {
+    "id": "C",
+    "text": "Aircraft cannot be inspected any other way physically"
+   },
+   {
+    "id": "D",
+    "text": "It makes the walk longer"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 exterior inspection (exterior_inspection folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.1",
+    "locator": "Station-by-station structure of exterior_inspection.rtf",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Checklists and fixed routes exist for the worst day, not the best: sequence discipline is what survives fatigue, weather and schedule pressure.",
+   "whyOthersAreWrong": {
+    "A": "The sequence is a safety design, not mere tradition.",
+    "C": "Other orders are physically possible — and measurably worse under pressure.",
+    "D": "Length is not the purpose; completeness is."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "inspection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Typical Line Tasks & 767 Gotchas",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.3",
+    "title": "Typical Line Tasks & 767 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Both APU fire loops faulted during a transit produces:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing at all"
+   },
+   {
+    "id": "B",
+    "text": "A fire warning — the system fails toward warning"
+   },
+   {
+    "id": "C",
+    "text": "An automatic bottle discharge and nothing else"
+   },
+   {
+    "id": "D",
+    "text": "A cargo heat message"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fire Protection - APU (fire_protection/apu.htm)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.3",
+    "locator": "'If both loops indicate a fault, a fire warning is activated'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Double loop fault activates the fire warning by design: detection never fails silent. The finding is reported and worked by the book before departure.",
+   "whyOthersAreWrong": {
+    "A": "The double-fault case is specifically annunciated as a warning.",
+    "C": "The warning, not a discharge, is the stated double-fault result.",
+    "D": "Cargo heat is an unrelated air-system function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "capstone",
+   "fire"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.2",
+    "title": "The Transit Check: Chocks On to Chocks Off"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ground air connected, packs running, engines off. The pneumatic system state is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Safe to open anywhere"
+   },
+   {
+    "id": "B",
+    "text": "Live with hot pressurized air; the source must be disconnected and its panel closed before departure"
+   },
+   {
+    "id": "C",
+    "text": "Fed by the RAT"
+   },
+   {
+    "id": "D",
+    "text": "Only connected to the oxygen system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Air Systems - Pneumatics (air_systems/pneumatics.htm)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.2",
+    "locator": "Ground source supply paragraph",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A ground source pressurizes the manifold like any other source. Live-system respect during servicing and positive disconnection before departure are the transit rules.",
+   "whyOthersAreWrong": {
+    "A": "Pressurized hot air is never casually opened.",
+    "C": "The RAT is a hydraulic source, not a pneumatic feed.",
+    "D": "Oxygen is a separate breathing system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "pneumatics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Paperwork, the Tech Log and Handover",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.4",
+    "title": "Paperwork, the Tech Log and Handover"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "This course, completed, authorizes the student to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Certify 767 maintenance independently"
+   },
+   {
+    "id": "B",
+    "text": "Nothing by itself: it provides familiarization — the AMM and approved training remain the authority for every task"
+   },
+   {
+    "id": "C",
+    "text": "Skip the walk-around on familiar routes"
+   },
+   {
+    "id": "D",
+    "text": "Sign off type-rated work"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAM One scope statement (Module 0)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.4",
+    "locator": "Lesson 0.1: familiarization is not a type course",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Familiarization is a map, not a privilege. Certification comes from licence plus approved type training and operator authorization — the course states this at entry and at completion.",
+   "whyOthersAreWrong": {
+    "A": "Independent certification requires approved type training and authorization.",
+    "C": "Familiarity never cancels inspection requirements.",
+    "D": "Type-rated sign-off is exactly what familiarization does not grant."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "scope"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "The Walk-Around, Station by Station",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.1",
+    "title": "The Walk-Around, Station by Station"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At the engine station of the walk, the mechanic's checks centre on:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Intake clear and undamaged, nacelle condition, reverser area respected, leaks sought"
+   },
+   {
+    "id": "B",
+    "text": "Counting fan blades for entertainment"
+   },
+   {
+    "id": "C",
+    "text": "Opening the EEC bay to browse"
+   },
+   {
+    "id": "D",
+    "text": "Testing the reverser by hand"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "B767 CBT Engines & APU section (engines_and_apu folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.1",
+    "locator": "General/controls/thrust reverse lessons — ramp application",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engine stations are condition stations: clear intakes, sound nacelles, respected reverser zones and leak evidence — with no unbriefed opening or manual testing of powered devices.",
+   "whyOthersAreWrong": {
+    "B": "Blade counts are not the transit check.",
+    "C": "Bays are opened for tasks, not browsing.",
+    "D": "Reversers are never hand-tested on the ramp."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "engines"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.2",
+    "title": "The Transit Check: Chocks On to Chocks Off"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuel, water and waste servicing happening simultaneously is acceptable because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "They use the same panel and crew"
+   },
+   {
+    "id": "B",
+    "text": "They are separated by design and discipline: different panels/connections, fuel by its panel procedure, potable and waste hygienically separated"
+   },
+   {
+    "id": "C",
+    "text": "Speed matters more than separation"
+   },
+   {
+    "id": "D",
+    "text": "One truck does all three"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Fuel Ground Transfer; RT ATA 38 (fuel folder; Students folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.2",
+    "locator": "Panel procedure; ATA 38 water/waste separation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Parallel servicing works because the systems are physically and procedurally separated — the transit coordinates them without ever mixing them.",
+   "whyOthersAreWrong": {
+    "A": "They do not share panels or crews by design.",
+    "C": "Separation outranks speed in every servicing rule of this course.",
+    "D": "Different trucks and equipment serve each system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Typical Line Tasks & 767 Gotchas",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.3",
+    "title": "Typical Line Tasks & 767 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A centre hydraulic quantity that falls between consecutive transits most likely indicates:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Normal consumption — hydraulics burn fluid like fuel"
+   },
+   {
+    "id": "B",
+    "text": "A leak with a schedule: report both readings exactly and let the book hunt it"
+   },
+   {
+    "id": "C",
+    "text": "A gauge that needs ignoring"
+   },
+   {
+    "id": "D",
+    "text": "That the RAT was used"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Hydraulics - Centre System (hydraulics folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.3",
+    "locator": "Quantity/status reporting paragraphs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hydraulic systems do not consume fluid in normal operation. A falling trend is leak evidence — which is why quantities are recorded numerically at every read.",
+   "whyOthersAreWrong": {
+    "A": "Hydraulics recirculate; they do not burn fluid.",
+    "C": "A trending gauge is evidence, not noise.",
+    "D": "RAT use does not consume reservoir quantity in this way."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "capstone",
+   "hydraulics"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Paperwork, the Tech Log and Handover",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.4",
+    "title": "Paperwork, the Tech Log and Handover"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A good tech log entry for an EICAS message contains:",
+  "options": [
+   {
+    "id": "A",
+    "text": "'Hydraulics U/S'"
+   },
+   {
+    "id": "B",
+    "text": "The exact message wording, its level, the system and the readings taken"
+   },
+   {
+    "id": "C",
+    "text": "A guess at the root cause stated as fact"
+   },
+   {
+    "id": "D",
+    "text": "Only the date"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT EICAS pages (all system folders)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.4",
+    "locator": "Per-system EICAS Messages pages",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Exact wording and level, system identity and measured values are what the next mechanic and the book need. Summaries like 'U/S' and guesses stated as fact both destroy information.",
+   "whyOthersAreWrong": {
+    "A": "'U/S' names neither system, message nor value.",
+    "C": "Suspicions are labelled as such; entries record observations.",
+    "D": "A date alone records nothing actionable."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "records"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "The Walk-Around, Station by Station",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.1",
+    "title": "The Walk-Around, Station by Station"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The bulk cargo door is checked at which part of the walk?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The nose station"
+   },
+   {
+    "id": "B",
+    "text": "The aft left side, where the bulk door is located"
+   },
+   {
+    "id": "C",
+    "text": "The right wing root"
+   },
+   {
+    "id": "D",
+    "text": "It has no exterior check"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Doors & Windows (airplane_general folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.1",
+    "locator": "'A bulk cargo door is located in the aft left side of the airplane'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The bulk door sits in the aft left side of the fuselage — the left-aft stations of the walk cover it, opposite the right-side main cargo doors.",
+   "whyOthersAreWrong": {
+    "A": "The nose stations cover flight deck and forward fuselage items.",
+    "C": "The wing root is a centre station, not the bulk door's home.",
+    "D": "Every door is an exterior check item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "cargo"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.2",
+    "title": "The Transit Check: Chocks On to Chocks Off"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Live cargo is on the load sheet for the aft heated compartment. The transit must confirm:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the net condition"
+   },
+   {
+    "id": "B",
+    "text": "The correct compartment and heat selection, with no cargo-heat EICAS message, before departure"
+   },
+   {
+    "id": "C",
+    "text": "That the bulk door is used instead"
+   },
+   {
+    "id": "D",
+    "text": "Nothing — heating is automatic luck"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Air Systems - Cargo Heat (air_systems/cargo_heat.htm)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.2",
+    "locator": "Cargo Heat lesson",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cargo heat is a selected, monitored function: right compartment, right selection, no message — the three-part confirmation Module 2 taught, applied at departure.",
+   "whyOthersAreWrong": {
+    "A": "Nets secure cargo; they do not confirm heating.",
+    "C": "The bulk compartment is hand-loaded and netted; the heated compartment is the planned one.",
+    "D": "Selection and message state are verified, never assumed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "capstone",
+   "cargo"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-019",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Typical Line Tasks & 767 Gotchas",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.3",
+    "title": "Typical Line Tasks & 767 Gotchas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about standby electrical power is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On battery alone, no lights work"
+   },
+   {
+    "id": "B",
+    "text": "On battery alone, nearly all indicator lights work — exceptions: battery switch OFF light and utility bus OFF lights"
+   },
+   {
+    "id": "C",
+    "text": "The HMG is a fuel pump"
+   },
+   {
+    "id": "D",
+    "text": "Load shedding is a fault code"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "B767 CBT Electrics - Battery (electrics folder)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.3",
+    "locator": "Battery-only indicator lights paragraph",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The battery-only indication rule and its two named exceptions come straight from the electrics material — standby power keeps the aircraft talkative, by design.",
+   "whyOthersAreWrong": {
+    "A": "Indication is deliberately preserved on battery power.",
+    "C": "The HMG is a hydraulically driven generator.",
+    "D": "Load shedding is designed automatic behaviour, not a fault."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "capstone",
+   "electrical"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-B767-M09-020",
+  "ratingCode": "FAM",
+  "examCode": "FAM-B767",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "B767 Familiarization - Ramp & Transit Capstone",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Paperwork, the Tech Log and Handover",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "B767 Familiarization - Ramp & Transit Capstone"
+   },
+   {
+    "code": "9.4",
+    "title": "Paperwork, the Tech Log and Handover"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The final act of a well-run transit, before chocks-off, is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Forgetting the paperwork until tomorrow"
+   },
+   {
+    "id": "B",
+    "text": "Confirming panels closed, doors secured with no door message, quantities and defects recorded, and the aircraft handed over in a known state"
+   },
+   {
+    "id": "C",
+    "text": "Removing the chocks first and paperwork later at leisure"
+   },
+   {
+    "id": "D",
+    "text": "Asking the crew to 'keep an eye on' unrecorded items"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAM One capstone synthesis (Modules 1-8)",
+    "area": "B767 Familiarization - Ramp & Transit Capstone",
+    "topic": "9.4",
+    "locator": "Transit sequence, Lesson 9.2",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Departure readiness is a confirmed state: closed, secured, recorded, handed over. Anything less exports the transit's problems into the flight.",
+   "whyOthersAreWrong": {
+    "A": "Paperwork is part of the transit, not an afterthought.",
+    "C": "Sequence matters: confirmation precedes movement.",
+    "D": "Unrecorded items are not a handover."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "capstone",
+   "transit"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

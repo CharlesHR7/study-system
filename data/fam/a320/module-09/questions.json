@@ -1,0 +1,1151 @@
+[
+ {
+  "id": "FAM-A320-M09-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "CFDS Modes: Normal Scanning Versus Menu Dialogue",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.1",
+    "title": "CFDS Modes: Normal Scanning Versus Menu Dialogue"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "CFDS MENU mode is available:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only on the ground, dialoguing with one system computer at a time"
+   },
+   {
+    "id": "B",
+    "text": "In flight and on the ground"
+   },
+   {
+    "id": "C",
+    "text": "Only in flight"
+   },
+   {
+    "id": "D",
+    "text": "Only in the hangar"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.1",
+    "locator": "CFDS.pdf, CFDS Modes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Menu mode is ground-only and interrupts normal mode; in flight the CFDS always runs in normal mode.",
+   "whyOthersAreWrong": {
+    "B": "In flight only normal mode operates.",
+    "C": "Flight is when menu mode is NOT available.",
+    "D": "Any ground location works - it is a phase limit, not a place limit."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cfds",
+   "modes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "CFDS Modes: Normal Scanning Versus Menu Dialogue",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.1",
+    "title": "CFDS Modes: Normal Scanning Versus Menu Dialogue"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In NORMAL mode, the CFDIU:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Talks to one computer only"
+   },
+   {
+    "id": "B",
+    "text": "Continuously scans connected systems and memorises failure messages to build the leg reports"
+   },
+   {
+    "id": "C",
+    "text": "Runs BITE tests on demand"
+   },
+   {
+    "id": "D",
+    "text": "Prints reports automatically"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.1",
+    "locator": "CFDS.pdf, CFDS Modes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Normal mode = automatic scanning and memorisation for the CURRENT/LAST LEG reports.",
+   "whyOthersAreWrong": {
+    "A": "One-at-a-time dialogue is menu mode.",
+    "C": "Tests are menu mode work.",
+    "D": "Printing is a separate ground function of the PFR."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "cfds",
+   "modes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "CFDS Modes: Normal Scanning Versus Menu Dialogue",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.1",
+    "title": "CFDS Modes: Normal Scanning Versus Menu Dialogue"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground, failure memorisation happens:",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the CFDIU only"
+   },
+   {
+    "id": "B",
+    "text": "Nowhere - memorisation stops"
+   },
+   {
+    "id": "C",
+    "text": "Only inside the BITEs, which have flight and ground memory zones"
+   },
+   {
+    "id": "D",
+    "text": "In the printer buffer"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.1",
+    "locator": "CFDS.pdf, Memorization",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground memorisation is BITE-local; full memorisation operates in flight.",
+   "whyOthersAreWrong": {
+    "A": "The CFDIU's report building is the flight pattern.",
+    "B": "Memorisation continues - in the BITEs.",
+    "D": "The printer stores nothing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cfds",
+   "memorisation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Reports: Last Leg, ECAM Report and the PFR",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.2",
+    "title": "The Reports: Last Leg, ECAM Report and the PFR"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Post Flight Report (PFR) is the sum of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two copies of the ECAM report"
+   },
+   {
+    "id": "B",
+    "text": "The last 64 leg reports"
+   },
+   {
+    "id": "C",
+    "text": "The menu mode test results"
+   },
+   {
+    "id": "D",
+    "text": "The Last Leg Report plus the Last Leg ECAM Report"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.2",
+    "locator": "CFDS.pdf, Reports",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "PFR = LAST LEG REPORT + LAST LEG ECAM REPORT, printable only on the ground.",
+   "whyOthersAreWrong": {
+    "A": "The two halves are different documents.",
+    "B": "64 legs is BITE memory depth, not the PFR.",
+    "C": "Test results are not a PFR half."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pfr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Reports: Last Leg, ECAM Report and the PFR",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.2",
+    "title": "The Reports: Last Leg, ECAM Report and the PFR"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the Last Leg Report, the SOURCE is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The system where the failure originated"
+   },
+   {
+    "id": "B",
+    "text": "A system affected by the failure"
+   },
+   {
+    "id": "C",
+    "text": "The printer"
+   },
+   {
+    "id": "D",
+    "text": "The flight phase"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.2",
+    "locator": "CFDS.pdf, Last/Current Leg Report",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "SOURCE = origin system. IDENTIFIER = a system affected by the resulting external failure.",
+   "whyOthersAreWrong": {
+    "B": "An affected system is an IDENTIFIER.",
+    "C": "The printer only outputs the report.",
+    "D": "Phase is a field in each message, not the source."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pfr",
+   "source"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Reports: Last Leg, ECAM Report and the PFR",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.2",
+    "title": "The Reports: Last Leg, ECAM Report and the PFR"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Last Leg ECAM Report can store up to about how many warning lines, and how are repeats shown?",
+  "options": [
+   {
+    "id": "A",
+    "text": "10 lines; repeats are deleted"
+   },
+   {
+    "id": "B",
+    "text": "Up to 40 lines; repeated identical warnings are counted, with the count (max 8) in brackets"
+   },
+   {
+    "id": "C",
+    "text": "40 lines; repeats print in full every time"
+   },
+   {
+    "id": "D",
+    "text": "Unlimited lines"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.2",
+    "locator": "CFDS.pdf, Last/Current Leg ECAM Report",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "CFDIU capacity about 40 warning lines; only the first occurrence is stored, with an occurrence counter up to 8 in brackets.",
+   "whyOthersAreWrong": {
+    "A": "Repeats are counted, not deleted, and capacity is 40.",
+    "C": "Printing every repeat is what the counter avoids.",
+    "D": "Capacity is finite - about 40 lines."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pfr",
+   "ecam-report"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Reports: Last Leg, ECAM Report and the PFR",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.2",
+    "title": "The Reports: Last Leg, ECAM Report and the PFR"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "PFR recording ends when?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At engine shutdown"
+   },
+   {
+    "id": "B",
+    "text": "At gate arrival plus 3 minutes"
+   },
+   {
+    "id": "C",
+    "text": "At aircraft speed below 80 knots plus 30 seconds (after landing)"
+   },
+   {
+    "id": "D",
+    "text": "At the next take-off"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.2",
+    "locator": "CFDS.pdf, Reports",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "End of recording: speed <80 kt + 30 s. Start: first engine start +3 min if flight number was inserted, else at 80 kt.",
+   "whyOthersAreWrong": {
+    "A": "Shutdown is later than the recording end point.",
+    "B": "Gate timing is not the trigger.",
+    "D": "The next flight starts a new leg's recording."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pfr",
+   "recording"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Internal, External and the Three System Types",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.3",
+    "title": "Internal, External and the Three System Types"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An AOA sensor failure is detected by the air data system, and systems A, B and C are affected. The air data system reports:",
+  "options": [
+   {
+    "id": "A",
+    "text": "External; A, B, C report internal"
+   },
+   {
+    "id": "B",
+    "text": "Class 3 for everyone"
+   },
+   {
+    "id": "C",
+    "text": "Nothing - sensors are not monitored"
+   },
+   {
+    "id": "D",
+    "text": "An internal failure; A, B and C report external failures"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.3",
+    "locator": "CFDS.pdf, Internal/External Failures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The manual's own example: origin system = internal, affected systems = external. That split powers the SOURCE/IDENTIFIER correlation.",
+   "whyOthersAreWrong": {
+    "A": "The internal/external assignment is reversed.",
+    "B": "Class is about action, not origin.",
+    "C": "The sensor failure is precisely what is monitored."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "internal-external"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Internal, External and the Three System Types",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.3",
+    "title": "Internal, External and the Three System Types"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Type 1 systems connect to the CFDIU via:",
+  "options": [
+   {
+    "id": "A",
+    "text": "ARINC 429 input and output buses, memorising the last 64 legs"
+   },
+   {
+    "id": "B",
+    "text": "A single discrete wire"
+   },
+   {
+    "id": "C",
+    "text": "The printer bus"
+   },
+   {
+    "id": "D",
+    "text": "Bluetooth"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.3",
+    "locator": "CFDS.pdf, CFDS Aircraft System Types",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Type 1: dual ARINC 429 link and 64-leg memory - the majority of systems.",
+   "whyOthersAreWrong": {
+    "B": "Discretes describe the simple type 3 arrangement.",
+    "C": "No printer bus exists in this architecture.",
+    "D": "Wireless links are not part of the CFDS design."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cfds",
+   "type1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Internal, External and the Three System Types",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.3",
+    "title": "Internal, External and the Three System Types"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the detailed manual, a class 2 failure must be repaired within:",
+  "options": [
+   {
+    "id": "A",
+    "text": "24 hours"
+   },
+   {
+    "id": "B",
+    "text": "10 days"
+   },
+   {
+    "id": "C",
+    "text": "10 flight hours"
+   },
+   {
+    "id": "D",
+    "text": "The next scheduled check, whenever that is"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.3",
+    "locator": "CFDS.pdf, Failure Gravity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Class 2: repair within 10 days. Class 1: immediate action subject to MEL. Class 3: may wait for the next scheduled check.",
+   "whyOthersAreWrong": {
+    "A": "24 hours is not the interval given.",
+    "C": "Flight hours are not the unit used.",
+    "D": "That open-ended timing is class 3."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "failure-classes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Internal, External and the Three System Types",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.3",
+    "title": "Internal, External and the Three System Types"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A simple monitored system (type 3 in the manual, e.g. a TRU) signals its state by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A 64-leg ARINC memory"
+   },
+   {
+    "id": "B",
+    "text": "A printed report"
+   },
+   {
+    "id": "C",
+    "text": "A discrete output showing whether the system is OK, with a discrete input to initiate test or reset"
+   },
+   {
+    "id": "D",
+    "text": "An ECAM page of its own"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.3",
+    "locator": "CFDS.pdf, CFDS Aircraft System Types",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Type 3 pattern: discrete in (test/reset), discrete out (OK / not OK).",
+   "whyOthersAreWrong": {
+    "A": "That is type 1 behaviour.",
+    "B": "Simple systems do not print.",
+    "D": "No dedicated ECAM page is described."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cfds",
+   "type3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "BITE and Operational Tests You Will Actually Run",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.4",
+    "title": "BITE and Operational Tests You Will Actually Run"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which of these is a real CFDS-run test from the exercises source?",
+  "options": [
+   {
+    "id": "A",
+    "text": "BITE test of the cargo doors by hand"
+   },
+   {
+    "id": "B",
+    "text": "Refuelling by measuring sticks"
+   },
+   {
+    "id": "C",
+    "text": "Gravity gear extension"
+   },
+   {
+    "id": "D",
+    "text": "BITE test of the TCAS (AMM 34-43-00-740-001)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "CFDS_Exercises.docx (Drive)",
+    "area": "ATA 31/34",
+    "topic": "9.4",
+    "locator": "CFDS exercises list",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The exercises list is CFDS/AMM test tasks: TCAS BITE, VOR/MKR BITE, weather radar BITE, EIS test, ADR tests and more.",
+   "whyOthersAreWrong": {
+    "A": "That is a manual servicing task, not a CFDS test.",
+    "B": "Stick refuelling is a manual fuel procedure.",
+    "C": "Gravity extension is an operational procedure, not a CFDS test."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "bite",
+   "tests"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "BITE and Operational Tests You Will Actually Run",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.4",
+    "title": "BITE and Operational Tests You Will Actually Run"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The APU ECB self-test in the exercises is an example of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "An operational test run through the CFDS (AMM 49-00-00-710-009-A)"
+   },
+   {
+    "id": "B",
+    "text": "A refuelling procedure"
+   },
+   {
+    "id": "C",
+    "text": "A towing check"
+   },
+   {
+    "id": "D",
+    "text": "A fire bottle discharge"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "CFDS_Exercises.docx (Drive)",
+    "area": "ATA 49",
+    "topic": "9.4",
+    "locator": "CFDS exercises list",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ECB SELF-TEST is listed as an operational test via the CFDS with its AMM task reference.",
+   "whyOthersAreWrong": {
+    "B": "Fuel tasks have ATA 12/28 references, not this.",
+    "C": "Towing is ground handling.",
+    "D": "No bottle is discharged in a self-test."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "bite",
+   "apu-ecb"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "BITE and Operational Tests You Will Actually Run",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.4",
+    "title": "BITE and Operational Tests You Will Actually Run"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ground scanning in the CFDS exercises refers to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Scanning the ramp for FOD"
+   },
+   {
+    "id": "B",
+    "text": "Interrogating a system's current status - e.g. ground scanning of the central warning system or the ADR"
+   },
+   {
+    "id": "C",
+    "text": "A radar weather scan"
+   },
+   {
+    "id": "D",
+    "text": "Scanning documents into the tech log"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "CFDS_Exercises.docx (Drive)",
+    "area": "ATA 31/34",
+    "topic": "9.4",
+    "locator": "CFDS exercises list",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground scanning = CFDS interrogation of present system state (CWS, ADR examples in the list).",
+   "whyOthersAreWrong": {
+    "A": "FOD walks are physical, not CFDS functions.",
+    "C": "Weather radar scanning is a flight function.",
+    "D": "Document scanning is not a maintenance-system function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "cfds",
+   "ground-scanning"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.5",
+  "tcTopicTitle": "TSM Philosophy and No-Fault-Found Discipline",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.5",
+    "title": "TSM Philosophy and No-Fault-Found Discipline"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "NFF (No Fault Found) discipline starts with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Removing the most expensive box first"
+   },
+   {
+    "id": "B",
+    "text": "Clearing all CFDS messages"
+   },
+   {
+    "id": "C",
+    "text": "Reproducing the fault and checking the external-failure correlation before condemning a component"
+   },
+   {
+    "id": "D",
+    "text": "Ordering a replacement unit"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "NFF_A320-A330.pdf",
+    "area": "ATA 45/NFF",
+    "topic": "9.5",
+    "locator": "NFF source, introduction",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "NFF prevention: confirm the fault, follow the correlation (the box may be an IDENTIFIER, not the SOURCE), test before replacing.",
+   "whyOthersAreWrong": {
+    "A": "Cost is not a diagnostic criterion.",
+    "B": "Clearing destroys the evidence.",
+    "D": "Replacement before diagnosis is how NFF is created."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "nff",
+   "tsm"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.5",
+  "tcTopicTitle": "TSM Philosophy and No-Fault-Found Discipline",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.5",
+    "title": "TSM Philosophy and No-Fault-Found Discipline"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The TSM's philosophy, applied on a transit, is best summarised as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Replace first, test later"
+   },
+   {
+    "id": "B",
+    "text": "Ignore class 3 messages entirely"
+   },
+   {
+    "id": "C",
+    "text": "Print the PFR and depart"
+   },
+   {
+    "id": "D",
+    "text": "Confirm the symptom, read all correlated messages, and test before you replace"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TSM - Philosophy and Use.pdf",
+    "area": "ATA 45",
+    "topic": "9.5",
+    "locator": "TSM philosophy source",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Structured troubleshooting beats parts-swapping: symptom, correlation, test, then replace only what the evidence condemns.",
+   "whyOthersAreWrong": {
+    "A": "That order creates NFF removals.",
+    "B": "Class 3 items still require monitoring.",
+    "C": "The PFR informs the decision; it is not the decision."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "tsm",
+   "philosophy"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "CFDS Modes: Normal Scanning Versus Menu Dialogue",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.1",
+    "title": "CFDS Modes: Normal Scanning Versus Menu Dialogue"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does selecting MENU mode on the ground interrupt NORMAL mode, and why does that matter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the CFDIU can only dialogue with one system at a time in menu mode - so you finish interrogation and return, or the automatic scanning/report building is paused"
+   },
+   {
+    "id": "B",
+    "text": "It does not interrupt anything"
+   },
+   {
+    "id": "C",
+    "text": "Because the printer is busy"
+   },
+   {
+    "id": "D",
+    "text": "Because the BITEs shut down"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.1",
+    "locator": "CFDS.pdf, CFDS Modes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Menu mode is a single-system dialogue that suspends the normal scan - a real operational consideration during a transit interrogation.",
+   "whyOthersAreWrong": {
+    "B": "Interruption is stated in the manual.",
+    "C": "The printer is unrelated.",
+    "D": "BITEs stay alive; the CFDIU's mode changes."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "cfds",
+   "modes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A320-M09-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A320",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A320 Familiarization - CFDS and Troubleshooting",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "The Reports: Last Leg, ECAM Report and the PFR",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A320 Familiarization - CFDS and Troubleshooting"
+   },
+   {
+    "code": "9.2",
+    "title": "The Reports: Last Leg, ECAM Report and the PFR"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A failure message appears in the Last Leg Report but no corresponding warning appears in the Last Leg ECAM Report. The best interpretation is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "One of the reports is broken"
+   },
+   {
+    "id": "B",
+    "text": "The system recorded a fault that was not presented to the crew as an ECAM warning - the two reports capture different things"
+   },
+   {
+    "id": "C",
+    "text": "The message is a false recording"
+   },
+   {
+    "id": "D",
+    "text": "The crew missed a warning"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Airbus Single Aisle Technical Training Manual - CFDS (ATA 31)",
+    "area": "ATA 31 CFDS",
+    "topic": "9.2",
+    "locator": "CFDS.pdf, Reports",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Leg report = system failure messages; ECAM report = warnings actually displayed. A mismatch between them is diagnostic information, not an error.",
+   "whyOthersAreWrong": {
+    "A": "Both reports can be correct simultaneously.",
+    "C": "Recording is BITE-based, not guesswork.",
+    "D": "A warning not displayed cannot have been 'missed'."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "pfr",
+   "interpretation"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]
