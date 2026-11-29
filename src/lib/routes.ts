@@ -142,4 +142,6 @@ export const ROUTES = {
 
   licenseLogbook: (licenseId: LicenseWithModules) =>
     `/app/${licenseId}/logbook` as const,
+
+  famCourse: (slug: string) => `/app/fam/${slug}` as const,
 } as const;

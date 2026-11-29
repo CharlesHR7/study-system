@@ -34,7 +34,7 @@ import {
   hasProductPremium,
   type StudentState,
 } from '@/lib/entitlementsClient';
-import { FAM_PRODUCT_KEY } from '@/lib/fam/a220';
+import { FAM_COURSES } from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
 import { ROUTES, type LicenseId } from '@/lib/routes';
 
@@ -332,7 +332,7 @@ export default function StudyChooserPage() {
                   <Badge className="border-[#d7dee8] bg-white text-[#0d213f]" variant="outline">
                     …
                   </Badge>
-                ) : hasProductPremium(student, FAM_PRODUCT_KEY) ? (
+                ) : FAM_COURSES.some((c) => hasProductPremium(student, c.product)) ? (
                   <Badge
                     className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
                     variant="secondary"

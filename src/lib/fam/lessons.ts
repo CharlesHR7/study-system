@@ -1,6 +1,6 @@
 // src/lib/fam/lessons.ts
 //
-// Server-only: reads a FAM module's lessons.md from data/fam/a220/ and
+// Server-only: reads a FAM module's lessons.md from data/fam/<slug>/ and
 // renders it to HTML sections (intro + one section per "## " heading)
 // with `marked`. Used by the lesson reader page.
 
@@ -24,13 +24,16 @@ function slugify(text: string): string {
     .slice(0, 80);
 }
 
-export async function loadLessonSections(moduleNum: number): Promise<LessonSection[]> {
+export async function loadLessonSections(
+  courseSlug: string,
+  moduleNum: number,
+): Promise<LessonSection[]> {
   const id = String(moduleNum).padStart(2, '0');
   const file = path.join(
     process.cwd(),
     'data',
     'fam',
-    'a220',
+    courseSlug,
     `module-${id}`,
     'lessons.md',
   );

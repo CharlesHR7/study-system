@@ -11,9 +11,10 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-import { FAM_COURSE, FAM_MODULES } from '@/lib/fam/a220';
+import { getFamCourse } from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
 import { useFamAccess } from '@/components/fam/FamGate';
+import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -25,9 +26,10 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 
-export default function FamA220CoursePage() {
+export default function CoursePageClient({ slug }: { slug: string }) {
   const { t } = useLang();
-  const { ready, premium, canAccessModule } = useFamAccess();
+  const course = getFamCourse(slug)!;
+  const { ready, premium, canAccessModule } = useFamAccess(course);
 
   return (
     <div className="space-y-6">
@@ -36,24 +38,24 @@ export default function FamA220CoursePage() {
         <div className="space-y-2">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
             <BookOpen className="h-3 w-3" />
-            <span>FAM One · {FAM_COURSE.aircraft}</span>
+            <span>FAM One · {course.aircraft}</span>
           </div>
 
           <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-            {FAM_COURSE.title}
+            {course.title}
           </h1>
 
-          <p className="text-sm text-[#334155] max-w-2xl">{FAM_COURSE.subtitle}</p>
+          <p className="text-sm text-[#334155] max-w-2xl">{course.subtitle}</p>
 
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#334155]">
             <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {FAM_COURSE.moduleCount} {t('fmModules')}
+              {course.moduleCount} {t('fmModules')}
             </span>
             <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {FAM_COURSE.lessonCount} {t('fmLessons')}
+              {course.lessonCount} {t('fmLessons')}
             </span>
             <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {FAM_COURSE.questionCount} {t('fmQuestions')}
+              {course.questionCount} {t('fmQuestions')}
             </span>
             {ready ? (
               premium ? (
@@ -63,7 +65,7 @@ export default function FamA220CoursePage() {
               ) : (
                 <span className="inline-flex items-center gap-1 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-[#92400e]">
                   <Sparkles className="h-3 w-3" /> {t('fmSampleLineA')}{' '}
-                  {FAM_COURSE.price} ({t('fmFoundingWord')} {FAM_COURSE.foundingPrice})
+                  {course.price} ({t('fmFoundingWord')} {course.foundingPrice})
                 </span>
               )
             ) : null}
@@ -78,7 +80,7 @@ export default function FamA220CoursePage() {
 
       {/* Modules */}
       <div className="space-y-4">
-        {FAM_MODULES.map((m) => {
+        {course.modules.map((m) => {
           const open = !ready || canAccessModule(m.num);
           const locked = ready && !open;
 
@@ -144,7 +146,7 @@ export default function FamA220CoursePage() {
                     asChild
                     className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
                   >
-                    <Link href={`/app/fam/a220/${m.id}/lessons`}>
+                    <Link href={`/app/fam/${course.slug}/${m.id}/lessons`}>
                       <BookOpen className="h-4 w-4 mr-2" />
                       {t('fmReadLessons')}
                     </Link>
@@ -155,7 +157,7 @@ export default function FamA220CoursePage() {
                     variant="outline"
                     className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
                   >
-                    <Link href={`/app/fam/a220/${m.id}/test`}>
+                    <Link href={`/app/fam/${course.slug}/${m.id}/test`}>
                       <ClipboardCheck className="h-4 w-4 mr-2" />
                       {t('fmTakeTest')} ({m.questionCount} {t('fmQuestions')})
                     </Link>

@@ -2,7 +2,11 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, BookOpen, ClipboardCheck } from 'lucide-react';
 
-import { getFamModule, parseFamModuleParam, FAM_MODULES } from '@/lib/fam/a220';
+import {
+  getFamCourse,
+  getFamModule,
+  parseFamModuleParam,
+} from '@/lib/fam/courses';
 import { loadLessonSections } from '@/lib/fam/lessons';
 import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
@@ -11,20 +15,23 @@ import FamGate from '@/components/fam/FamGate';
 
 import { Button } from '@/components/ui/button';
 
-// Lesson text is rendered per-request: paid modules (02–12) must never be
-// baked into a static page that any visitor can download (audit A2).
+// Lesson text is rendered per-request: paid modules must never be baked
+// into a static page that any visitor can download (audit A2).
 export const dynamic = 'force-dynamic';
 
 export default async function FamLessonsPage({
   params,
 }: {
-  params: Promise<{ module: string }>;
+  params: Promise<{ course: string; module: string }>;
 }) {
-  const { module: raw } = await params;
-  const num = parseFamModuleParam(raw);
+  const { course: slug, module: raw } = await params;
+  const course = getFamCourse(slug);
+  if (!course) notFound();
+
+  const num = parseFamModuleParam(course, raw);
   if (num === null) notFound();
 
-  const mod = getFamModule(num);
+  const mod = getFamModule(course, num);
   if (!mod) notFound();
 
   // Server-side entitlement gate: the lesson HTML is only loaded (and only
@@ -33,17 +40,17 @@ export default async function FamLessonsPage({
   // content anywhere in the payload.
   const sessionUser = await getSessionUser();
   const access = sessionUser ? await getUserAccess(sessionUser) : null;
-  const entitled = !!access && canAccessFamModule(access, num);
+  const entitled = !!access && canAccessFamModule(access, course, num);
 
   if (!entitled) {
     return (
-      <FamGate moduleNum={num} moduleTitle={mod.title}>
+      <FamGate course={course} moduleNum={num} moduleTitle={mod.title}>
         <div />
       </FamGate>
     );
   }
 
-  const sections = await loadLessonSections(num);
+  const sections = await loadLessonSections(course.slug, num);
 
   // The markdown files open with their own H1 (the module title), which
   // duplicates this page's H1 heading. Strip it render-side — the lesson
@@ -59,11 +66,11 @@ export default async function FamLessonsPage({
       (s) => s.title !== null || s.html.replace(/<[^>]+>/g, '').trim().length > 0,
     );
 
-  const prev = num > 0 ? getFamModule(num - 1) : undefined;
-  const next = num < FAM_MODULES.length - 1 ? getFamModule(num + 1) : undefined;
+  const prev = num > 0 ? getFamModule(course, num - 1) : undefined;
+  const next = num < course.modules.length - 1 ? getFamModule(course, num + 1) : undefined;
 
   return (
-    <FamGate moduleNum={num} moduleTitle={mod.title}>
+    <FamGate course={course} moduleNum={num} moduleTitle={mod.title}>
       {/* Page-scoped typography override: the rendered lesson markdown must
           use the site sans (Inter), never a serif fallback. Scoped here —
           globals.css is intentionally untouched. Code keeps its mono. */}
@@ -90,7 +97,7 @@ export default async function FamLessonsPage({
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
             <BookOpen className="h-3 w-3" />
             <span>
-              FAM One · A220 · <T k="fmModule" /> {mod.id}
+              FAM One · {course.title} · <T k="fmModule" /> {mod.id}
               {mod.free ? (
                 <>
                   {' '}
@@ -115,7 +122,7 @@ export default async function FamLessonsPage({
               size="sm"
               className="shrink-0 border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
-              <Link href={`/app/fam/a220/${mod.id}/test`}>
+              <Link href={`/app/fam/${course.slug}/${mod.id}/test`}>
                 <ClipboardCheck className="h-4 w-4 mr-2" />
                 <T k="fmTakeTest" /> ({mod.questionCount} <T k="fmQuestions" />)
               </Link>
@@ -162,7 +169,7 @@ export default async function FamLessonsPage({
               variant="outline"
               className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
             >
-              <Link href={`/app/fam/a220/${prev.id}/lessons`}>
+              <Link href={`/app/fam/${course.slug}/${prev.id}/lessons`}>
                 <ArrowLeft className="h-4 w-4 mr-2" />
                 <T k="fmModule" /> {prev.id} — {prev.title}
               </Link>
@@ -176,7 +183,7 @@ export default async function FamLessonsPage({
             variant="outline"
             className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
           >
-            <Link href={ROUTES.famA220}>
+            <Link href={ROUTES.famCourse(course.slug)}>
               <T k="fmAllModules" />
             </Link>
           </Button>
@@ -186,7 +193,7 @@ export default async function FamLessonsPage({
               asChild
               className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
-              <Link href={`/app/fam/a220/${next.id}/lessons`}>
+              <Link href={`/app/fam/${course.slug}/${next.id}/lessons`}>
                 <T k="fmModule" /> {next.id} — {next.title}
                 <ArrowRight className="h-4 w-4 ml-2" />
               </Link>

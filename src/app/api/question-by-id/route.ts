@@ -3,6 +3,7 @@ import fs from 'fs/promises';
 import path from 'path';
 
 import { getSessionUser, getUserAccess, canAccessModule, canAccessFamModule } from '@/lib/serverAuth';
+import { getFamCourse, type FamCourse } from '@/lib/fam/courses';
 
 type Normalized = {
   qid: string;
@@ -161,10 +162,14 @@ async function getIndex() {
 }
 
 // Which entitlement scope a question file belongs to, from its path under
-// data/: fam/a220/module-NN/* -> FAM module NN; m|e|s|regs|bregs/* -> licence.
-function scopeForRel(rel: string): { kind: 'fam'; module: number } | { kind: 'licence'; moduleKey: string } | null {
-  const fam = rel.match(/^fam\/a220\/module-(\d{1,2})\//);
-  if (fam) return { kind: 'fam', module: Number(fam[1]) };
+// data/: fam/<slug>/module-NN/* -> that FAM course's module NN;
+// m|e|s|regs|bregs/* -> licence.
+function scopeForRel(rel: string): { kind: 'fam'; course: FamCourse; module: number } | { kind: 'licence'; moduleKey: string } | null {
+  const fam = rel.match(/^fam\/([a-z0-9]+)\/module-(\d{1,2})\//);
+  if (fam) {
+    const course = getFamCourse(fam[1]);
+    if (course) return { kind: 'fam', course, module: Number(fam[2]) };
+  }
   const lic = rel.match(/^(m|e|s|regs|bregs)\//);
   if (lic) {
     const licenseId = lic[1] === 'bregs' ? 'balloons' : lic[1];
@@ -200,7 +205,7 @@ export async function GET(req: Request) {
   const access = await getUserAccess(user);
   const allowed = scope
     ? scope.kind === 'fam'
-      ? canAccessFamModule(access, scope.module)
+      ? canAccessFamModule(access, scope.course, scope.module)
       : canAccessModule(access, scope.moduleKey)
     : access.hasOverride;
   if (!allowed) {

@@ -10,15 +10,15 @@ import {
   hasProductPremium,
   type StudentState,
 } from '@/lib/entitlementsClient';
-import { FAM_COURSE, FAM_PRODUCT_KEY, isFamModuleFree } from '@/lib/fam/a220';
+import { isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
-/** Loads the student snapshot and derives FAM One (fam-a220) access. */
-export function useFamAccess() {
+/** Loads the student snapshot and derives FAM One access for one course. */
+export function useFamAccess(course: FamCourse) {
   const [ready, setReady] = useState(false);
   const [student, setStudent] = useState<StudentState | null>(null);
 
@@ -39,17 +39,25 @@ export function useFamAccess() {
     };
   }, []);
 
-  const premium = hasProductPremium(student, FAM_PRODUCT_KEY);
+  const premium = hasProductPremium(student, course.product);
 
   return {
     ready,
     student,
     premium,
-    canAccessModule: (num: number) => isFamModuleFree(num) || premium,
+    canAccessModule: (num: number) => isFamModuleFree(course, num) || premium,
   };
 }
 
-function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) {
+function LockedCard({
+  course,
+  title,
+  moduleNum,
+}: {
+  course: FamCourse;
+  title: string;
+  moduleNum: number;
+}) {
   const { t } = useLang();
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
@@ -61,7 +69,7 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
       const res = await fetch('/api/checkout', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ licence: FAM_PRODUCT_KEY }),
+        body: JSON.stringify({ licence: course.product }),
       });
       const data = await res.json().catch(() => null);
       if (res.ok && data?.url) {
@@ -91,18 +99,18 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
         <CardContent className="space-y-3 text-sm text-[#334155]">
           <p>
             {t('fmModule')} {moduleNum} {t('fmGateBodyA')}{' '}
-            <strong>FAM One — A220 Familiarization</strong>
+            <strong>FAM One — {course.title}</strong>
             {t('fmGateBodyB')}
           </p>
 
           <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
             <div className="text-sm text-[#0d213f]">
-              <strong>{FAM_COURSE.price}</strong> {t('fmOneTime')} · {t('fmFoundingPrice')}{' '}
-              <strong>{FAM_COURSE.foundingPrice}</strong>
+              <strong>{course.price}</strong> {t('fmOneTime')} · {t('fmFoundingPrice')}{' '}
+              <strong>{course.foundingPrice}</strong>
             </div>
             <div className="text-xs text-[#64748b]">
-              {FAM_COURSE.moduleCount} {t('fmModules')} · {FAM_COURSE.lessonCount}{' '}
-              {t('fmLessons')} · {FAM_COURSE.questionCount} {t('fmQuestions')} ·{' '}
+              {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
+              {t('fmLessons')} · {course.questionCount} {t('fmQuestions')} ·{' '}
               {t('fmYoursToKeep')}
             </div>
           </div>
@@ -125,7 +133,7 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
               className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
               <Unlock className="h-4 w-4 mr-2" />
-              {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${FAM_COURSE.foundingPrice}`}
+              {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${course.foundingPrice}`}
             </Button>
 
             <Button
@@ -133,7 +141,7 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
               variant="outline"
               className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
             >
-              <Link href={ROUTES.famA220}>
+              <Link href={ROUTES.famCourse(course.slug)}>
                 <ArrowLeft className="h-4 w-4 mr-2" />
                 {t('fmBackToCourse')}
               </Link>
@@ -146,19 +154,21 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
 }
 
 export default function FamGate({
+  course,
   moduleNum,
   moduleTitle,
   children,
 }: {
+  course: FamCourse;
   moduleNum: number;
   moduleTitle: string;
   children: React.ReactNode;
 }) {
   const { t } = useLang();
-  const { ready, canAccessModule } = useFamAccess();
+  const { ready, canAccessModule } = useFamAccess(course);
   const title = `${t('fmModule')} ${moduleNum} — ${moduleTitle}`;
 
-  if (isFamModuleFree(moduleNum)) return <>{children}</>;
+  if (isFamModuleFree(course, moduleNum)) return <>{children}</>;
 
   if (!ready) {
     return (
@@ -174,7 +184,7 @@ export default function FamGate({
   }
 
   if (!canAccessModule(moduleNum)) {
-    return <LockedCard title={title} moduleNum={moduleNum} />;
+    return <LockedCard course={course} title={title} moduleNum={moduleNum} />;
   }
 
   return <>{children}</>;

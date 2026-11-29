@@ -16,9 +16,14 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   regs: 'STRIPE_PRICE_REGS',
   bundle: 'STRIPE_PRICE_BUNDLE',
   logbook: 'STRIPE_PRICE_LOGBOOK',
-  // FAM One (linha separada das licenças): curso A220, compra única.
-  // Sem a env definida, o checkout responde "price not configured" (degrada bem).
+  // FAM One (linha separada das licenças): cursos de familiarização,
+  // compra única. Sem a env definida, o checkout responde "price not
+  // configured" (degrada bem).
   'fam-a220': 'STRIPE_PRICE_FAM_A220',
+  'fam-b767': 'STRIPE_PRICE_FAM_B767',
+  'fam-a320': 'STRIPE_PRICE_FAM_A320',
+  'fam-a330': 'STRIPE_PRICE_FAM_A330',
+  'fam-b727': 'STRIPE_PRICE_FAM_B727',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).

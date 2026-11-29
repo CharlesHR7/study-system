@@ -5,6 +5,7 @@ import { cookies } from 'next/headers';
 import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
 import { isAdminEmail } from '@/lib/adminAuth';
+import { FAM_COURSES } from '@/lib/fam/courses';
 
 function norm(s: string) {
   return String(s ?? '').trim().toLowerCase().replace(/_/g, '-');
@@ -104,8 +105,8 @@ export async function GET() {
   }
 
   if (hasOverride) {
-    // O override de validador cobre também a linha FAM One (produto fam-a220).
-    for (const lic of ['m', 'e', 's', 'balloons', 'regs', 'fam-a220']) {
+    // O override de validador cobre também a linha FAM One (todos os cursos).
+    for (const lic of ['m', 'e', 's', 'balloons', 'regs', ...FAM_COURSES.map((c) => c.product)]) {
       licenseEntitlements[lic] = {
         plan: 'premium',
         flashcards: 'unlimited',
@@ -141,16 +142,16 @@ export async function GET() {
     }
   }
 
-  // Linhas de produto fora do modelo de licenças (ex.: FAM One).
-  // fam-a220: premium = compra (LicenseEntitlement 'fam-a220' premium,
-  // gravado pelo webhook do Stripe) OU validador ativo OU admin.
-  const famTier: 'basic' | 'premium' =
-    licenseEntitlements['fam-a220']?.plan === 'premium' || isAdminEmail(me?.email)
-      ? 'premium'
-      : 'basic';
-  const products: Record<string, 'basic' | 'premium'> = {
-    'fam-a220': famTier,
-  };
+  // Linhas de produto fora do modelo de licenças (FAM One).
+  // Cada curso fam-*: premium = compra (LicenseEntitlement '<produto>'
+  // premium, gravado pelo webhook do Stripe) OU validador ativo OU admin.
+  const products: Record<string, 'basic' | 'premium'> = {};
+  for (const course of FAM_COURSES) {
+    products[course.product] =
+      licenseEntitlements[course.product]?.plan === 'premium' || isAdminEmail(me?.email)
+        ? 'premium'
+        : 'basic';
+  }
 
   return NextResponse.json({
     ok: true,

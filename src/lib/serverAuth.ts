@@ -9,8 +9,8 @@
 //   the admin/reviewer override applies (same rule as /api/me/student).
 // - Paid tiers (standard/premium) are granted ONLY by the Stripe webhook,
 //   an admin, or an active ReviewerGrant — never by user-facing endpoints.
-// - FAM One (fam-a220): modules in FAM_FREE_MODULES are open to any
-//   logged-in user; the rest require the fam-a220 premium tier.
+// - FAM One (fam-* products): each course's free modules are open to any
+//   logged-in user; the rest require that course's premium tier.
 
 import 'server-only';
 
@@ -19,7 +19,7 @@ import { cookies } from 'next/headers';
 import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
 import { isAdminEmail } from '@/lib/adminAuth';
-import { FAM_FREE_MODULES } from '@/lib/fam/a220';
+import { FAM_COURSES, isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
 
 export type SessionUser = { id: string; email: string };
 
@@ -45,7 +45,8 @@ export type UserAccess = {
   isAdmin: boolean;
   hasOverride: boolean;
   licenseEntitlements: Record<string, LicenceAccess>;
-  famTier: 'basic' | 'premium';
+  /** Per-course FAM One tiers, keyed by product ("fam-a220", ...). */
+  famTiers: Record<string, 'basic' | 'premium'>;
 };
 
 export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
@@ -78,15 +79,21 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
   }
 
   if (hasOverride) {
-    for (const lic of ['m', 'e', 's', 'balloons', 'regs', 'fam-a220']) {
+    for (const lic of ['m', 'e', 's', 'balloons', 'regs']) {
       licenseEntitlements[lic] = { plan: 'premium', logbook: true };
+    }
+    for (const course of FAM_COURSES) {
+      licenseEntitlements[course.product] = { plan: 'premium', logbook: true };
     }
   }
 
-  const famTier: 'basic' | 'premium' =
-    licenseEntitlements['fam-a220']?.plan === 'premium' ? 'premium' : 'basic';
+  const famTiers: Record<string, 'basic' | 'premium'> = {};
+  for (const course of FAM_COURSES) {
+    famTiers[course.product] =
+      licenseEntitlements[course.product]?.plan === 'premium' ? 'premium' : 'basic';
+  }
 
-  return { user, isAdmin, hasOverride, licenseEntitlements, famTier };
+  return { user, isAdmin, hasOverride, licenseEntitlements, famTiers };
 }
 
 /** Mirror of canAccessModuleFromState (client) — server edition. */
@@ -99,8 +106,14 @@ export function canAccessModule(access: UserAccess, moduleKey: string): boolean 
   return true;
 }
 
-export function canAccessFamModule(access: UserAccess, moduleNum: number): boolean {
-  return FAM_FREE_MODULES.includes(moduleNum) || access.famTier === 'premium';
+export function canAccessFamModule(
+  access: UserAccess,
+  course: FamCourse,
+  moduleNum: number,
+): boolean {
+  return (
+    isFamModuleFree(course, moduleNum) || access.famTiers[course.product] === 'premium'
+  );
 }
 
 /** A logbook is manageable only by the user it is bound to. */

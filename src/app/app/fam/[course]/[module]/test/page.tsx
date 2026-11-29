@@ -10,7 +10,11 @@ import AdvancedEngine, {
 } from '@/components/study/AdvancedEngine';
 import FamGate from '@/components/fam/FamGate';
 
-import { getFamModule, parseFamModuleParam } from '@/lib/fam/a220';
+import {
+  getFamCourse,
+  getFamModule,
+  parseFamModuleParam,
+} from '@/lib/fam/courses';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
@@ -19,21 +23,25 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function FamTestPage() {
   const { t } = useLang();
-  const params = useParams<{ module: string }>();
-  const num = parseFamModuleParam(String(params?.module ?? ''));
-  const mod = num === null ? undefined : getFamModule(num);
+  const params = useParams<{ course: string; module: string }>();
+  const course = getFamCourse(String(params?.course ?? ''));
+  const num =
+    course !== undefined
+      ? parseFamModuleParam(course, String(params?.module ?? ''))
+      : null;
+  const mod = course && num !== null ? getFamModule(course, num) : undefined;
 
-  // Questions come from /api/fam/a220/questions (session + entitlement
-  // checked on the server) — the bank no longer ships in the client bundle.
+  // Questions come from /api/fam/<slug>/questions (session + entitlement
+  // checked on the server) — the bank never ships in the client bundle.
   const [questions, setQuestions] = useState<RawQuestion[] | null>(null);
   const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
-    if (!mod) return;
+    if (!course || !mod) return;
     let alive = true;
     (async () => {
       try {
-        const res = await fetch(`/api/fam/a220/questions?module=${mod.id}`);
+        const res = await fetch(`/api/fam/${course.slug}/questions?module=${mod.id}`);
         const data = await res.json().catch(() => null);
         if (alive && res.ok && data?.ok) setQuestions(data.questions as RawQuestion[]);
         else if (alive) setLoadError(true);
@@ -44,16 +52,16 @@ export default function FamTestPage() {
     return () => {
       alive = false;
     };
-  }, [mod]);
+  }, [course, mod]);
 
   const sections: DeckSection[] = useMemo(() => {
-    if (!mod || !questions) return [];
+    if (!course || !mod || !questions) return [];
     return [
       {
-        id: `fam-a220-m${mod.id}`,
+        id: `fam-${course.slug}-m${mod.id}`,
         title: `${t('fmModule')} ${mod.id} — ${mod.title}`,
         shortTitle: mod.id,
-        subtitle: 'FAM One · Airbus A220 Familiarization',
+        subtitle: `FAM One · ${course.aircraft} Familiarization`,
         topics: mod.lessons
           .filter((l) => l.toLowerCase().startsWith('lesson'))
           .map((l) => l.replace(/^Lesson\s+[\d.]+\s+—\s+/, '')),
@@ -62,9 +70,9 @@ export default function FamTestPage() {
       },
     ];
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mod, questions, t]);
+  }, [course, mod, questions, t]);
 
-  if (!mod) {
+  if (!course || !mod) {
     return (
       <div className="p-4 md:p-8">
         <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
@@ -77,7 +85,9 @@ export default function FamTestPage() {
               asChild
               className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
-              <Link href={ROUTES.famA220}>{t('fmBackToCourse')}</Link>
+              <Link href={course ? ROUTES.famCourse(course.slug) : ROUTES.fam}>
+                {t('fmBackToCourse')}
+              </Link>
             </Button>
           </CardContent>
         </Card>
@@ -88,14 +98,14 @@ export default function FamTestPage() {
   const title = `${t('fmModule')} ${mod.num} — ${mod.title}`;
 
   return (
-    <FamGate moduleNum={mod.num} moduleTitle={mod.title}>
+    <FamGate course={course} moduleNum={mod.num} moduleTitle={mod.title}>
       {questions ? (
         <AdvancedEngine
-          moduleId={`fam-a220-m${mod.id}`}
+          moduleId={`fam-${course.slug}-m${mod.id}`}
           moduleTitle={title}
           moduleDescription={`${t('fmTestDescA')} ${mod.id}${t('fmTestDescB')}`}
           sections={sections}
-          backHref={ROUTES.famA220}
+          backHref={ROUTES.famCourse(course.slug)}
           enableCredits={false}
           examCost={0}
           defaultTestQuestionCount={questions.length}
