@@ -379,6 +379,77 @@ async function buildBregs(): Promise<DeckPayload> {
   };
 }
 
+// --- FAA One · General / Airframe / Powerplant (data/faa-*) -----------------
+// Hidden skeleton (faa-one/DESIGN.md): one deck per written exam, ACS areas
+// as sections via metadata.json (mirrors the data/e metadata shape). No set
+// files are published yet — draft banks live under each folder's drafts/.
+// The /api/study/deck entitlement guard runs BEFORE these builders and the
+// guard keys ('faa.general' etc.) resolve to a licence prefix nobody can
+// hold, so these builders are unreachable in production today; they still
+// tolerate missing metadata/set files by returning empty sections instead
+// of throwing, so a future partial bank can never crash the route.
+async function buildFaaDeck(
+  dir: string,
+  fallbackTitle: string,
+  fallbackDescription: string,
+): Promise<DeckPayload> {
+  let m: ModuleMetadata;
+  try {
+    m = await readJson<ModuleMetadata>(`${dir}/metadata.json`);
+  } catch {
+    return { title: fallbackTitle, description: fallbackDescription, sections: [] };
+  }
+  const sub = m.submodules?.[0];
+
+  const sections: DeckSection[] = [];
+  for (const set of sub?.sets ?? []) {
+    let questions: RawQuestion[] = [];
+    try {
+      questions = await readJson<RawQuestion[]>(`${dir}/${set.file}`);
+    } catch {
+      questions = [];
+    }
+    sections.push({
+      id: set.id,
+      title: set.name,
+      shortTitle: set.shortTitle ?? set.id,
+      subtitle: buildSubtitle(set),
+      weight: set.weight ?? 1,
+      questions,
+    });
+  }
+
+  return {
+    title: m.moduleTitle ?? fallbackTitle,
+    description: m.moduleDescription ?? fallbackDescription,
+    sections,
+  };
+}
+
+async function buildFaaGeneral(): Promise<DeckPayload> {
+  return buildFaaDeck(
+    'faa-general',
+    'General – FAA (AMG)',
+    'FAA Mechanic General written exam (ACS AMG areas): regulations, applied physics and math, drawings, weight and balance, materials, fluid lines, corrosion control, ground operations, inspection and basic electricity.',
+  );
+}
+
+async function buildFaaAirframe(): Promise<DeckPayload> {
+  return buildFaaDeck(
+    'faa-airframe',
+    'Airframe – FAA (AMA)',
+    'FAA Mechanic Airframe written exam (ACS AMA areas): structures and repairs, and airframe systems including hydraulics, landing gear, fuel, electrical, instruments, communications/navigation, ice/rain/fire protection, cabin environment and position/warning.',
+  );
+}
+
+async function buildFaaPowerplant(): Promise<DeckPayload> {
+  return buildFaaDeck(
+    'faa-powerplant',
+    'Powerplant – FAA (AMP)',
+    'FAA Mechanic Powerplant written exam (ACS AMP areas): engine theory and construction, inspection/maintenance/operation, and powerplant systems including induction, exhaust, cooling, lubrication, ignition/starting, fuel metering, engine electrical, fire protection, propellers and APU.',
+  );
+}
+
 // --- Registry ---------------------------------------------------------------
 export type DeckKey = { license: string; module: string; guardModuleKey: string };
 
@@ -392,6 +463,12 @@ const BUILDERS: Record<string, { guardModuleKey: string; build: () => Promise<De
   's/rating-structures': { guardModuleKey: 's.rating-structures', build: buildSRatingStructures },
   'regs/core': { guardModuleKey: 'regs.core', build: buildRegs },
   'balloons/bregs': { guardModuleKey: 'balloons.bregs', build: buildBregs },
+  // FAA One (hidden): pass mark is the engine-wide 70% (AdvancedEngine),
+  // which already matches the FAA written-exam cut — no per-licence cut
+  // config exists or is needed.
+  'faa-general/general': { guardModuleKey: 'faa.general', build: buildFaaGeneral },
+  'faa-airframe/airframe': { guardModuleKey: 'faa.airframe', build: buildFaaAirframe },
+  'faa-powerplant/powerplant': { guardModuleKey: 'faa.powerplant', build: buildFaaPowerplant },
 };
 
 export function getDeckBuilder(license: string, module: string) {

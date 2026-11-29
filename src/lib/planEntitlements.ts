@@ -5,7 +5,17 @@ import type {
   PlanTier,
 } from '@prisma/client';
 
-export type LicenseId = 'm' | 'e' | 's' | 'balloons' | 'regs';
+export type LicenseId =
+  | 'm'
+  | 'e'
+  | 's'
+  | 'balloons'
+  | 'regs'
+  // FAA One (hidden skeleton): recognized so entitlement math never
+  // misbehaves on the id — nothing grants these ids anywhere yet.
+  | 'faa-general'
+  | 'faa-airframe'
+  | 'faa-powerplant';
 
 export type LicenseExperience = {
   plan: PlanTier;

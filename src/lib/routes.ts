@@ -3,7 +3,17 @@
 // -----------------------------
 // New TC-like IDs (modelo definitivo)
 // -----------------------------
-export type LicenseId = 'm' | 'e' | 's' | 'balloons' | 'regs';
+export type LicenseId =
+  | 'm'
+  | 'e'
+  | 's'
+  | 'balloons'
+  | 'regs'
+  // FAA One (hidden skeleton — no pages, no routes, no purchase path yet;
+  // see ~/workspace/hangar101/faa-one/DESIGN.md). Lib-level recognition only.
+  | 'faa-general'
+  | 'faa-airframe'
+  | 'faa-powerplant';
 
 // Submódulos por licença (modelo definitivo)
 export type MModuleId =
@@ -30,6 +40,12 @@ export type BalloonsModuleId = 'hub' | 'bregs' | 'logbook';
 // REGS (global) — modelo atual
 export type RegsModuleId = 'core' | 'cars' | 'standards';
 
+// FAA One — cada prova é um deck único (módulo = a própria prova, áreas
+// do ACS viram sections dentro do deck via metadata).
+export type FaaGeneralModuleId = 'general';
+export type FaaAirframeModuleId = 'airframe';
+export type FaaPowerplantModuleId = 'powerplant';
+
 // União geral (helper tipado)
 export type ModuleIdByLicense = {
   m: MModuleId;
@@ -37,6 +53,9 @@ export type ModuleIdByLicense = {
   s: SModuleId;
   balloons: BalloonsModuleId;
   regs: RegsModuleId;
+  'faa-general': FaaGeneralModuleId;
+  'faa-airframe': FaaAirframeModuleId;
+  'faa-powerplant': FaaPowerplantModuleId;
 };
 
 type LicenseWithModules = Exclude<LicenseId, 'regs'>;

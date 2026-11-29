@@ -48,3 +48,13 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
 // As 5 licenças: o bundle libera todas (decisão do Charles, 28/nov/2026:
 // bundle inclui REGS) e o logbook avulso marca o logbook em todas.
 export const ALL_LICENCES = ['m', 'e', 's', 'balloons', 'regs'];
+
+// FAA One (hidden skeleton): the future "A&P Bundle" = the three FAA
+// written exams. Lib-level constant ONLY — deliberately ABSENT from
+// LICENCE_PRICE_ENV and LICENCE_MONTHLY_PRICE_ENV above, so checkout
+// rejects these ids ("Invalid licence or price not configured" /
+// "Monthly plan is not available for this product"), so no checkout
+// session carrying an FAA licence in its metadata can ever be created
+// for the webhook to grant; the bundle/logbook webhook paths iterate
+// ALL_LICENCES only. No Stripe products exist yet.
+export const ALL_FAA_LICENCES = ['faa-general', 'faa-airframe', 'faa-powerplant'];
