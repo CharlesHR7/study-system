@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -22,40 +23,33 @@ import {
 
 export default function AboutPage() {
   return (
-    <div className="min-h-[100dvh] p-4 md:p-8">
-      <div className="max-w-5xl mx-auto space-y-4">
+    <div className="min-h-[100dvh] flex flex-col">
+      <SiteHeader />
+      <div className="page-shell flex-1 w-full">
         {/* Top bar */}
-        <div className="flex items-center justify-between gap-3">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
-          >
+        <div className="page-topbar">
+          <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.landing}>
               <ArrowLeft className="h-4 w-4 mr-2" />
               Back
             </Link>
           </Button>
 
-          <div className="text-right">
-            <div className="text-sm font-semibold text-[#0d213f]">About AME ONE</div>
-            <div className="text-xs text-[#64748b]">
-              This page does not use credits.
-            </div>
-          </div>
+          <div className="section-tag">About</div>
         </div>
 
         {/* Header */}
-        <div className="rounded-[28px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur p-5 md:p-6">
+        <div className="page-header">
           <div className="flex items-start gap-3">
-            <div className="h-10 w-10 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-              <Info className="h-5 w-5 text-[#0d213f]" />
+            <div className="page-header-icon">
+              <Info className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <h1 className="text-xl md:text-2xl font-semibold text-[#0d213f]">
+              <div className="eyebrow">About</div>
+              <h1 className="page-title">
                 About AME ONE
               </h1>
-              <p className="text-sm text-[#64748b]">
+              <p className="page-intro">
                 A focused, no-nonsense platform built to help AMEs prepare for
                 Transport Canada exams with confidence.
               </p>
@@ -63,9 +57,9 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* Mission */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Target className="h-5 w-5" />
@@ -90,7 +84,7 @@ export default function AboutPage() {
           </Card>
 
           {/* Who it's for */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Users className="h-5 w-5" />
@@ -111,7 +105,7 @@ export default function AboutPage() {
           </Card>
 
           {/* How it works */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <BookOpen className="h-5 w-5" />
@@ -128,7 +122,7 @@ export default function AboutPage() {
                 on their objective.
               </p>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4 space-y-2">
+              <div className="inset-panel space-y-2">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   Study / Practice / Test
                 </div>
@@ -141,7 +135,7 @@ export default function AboutPage() {
           </Card>
 
           {/* Credits philosophy */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Coins className="h-5 w-5" />
@@ -166,7 +160,7 @@ export default function AboutPage() {
         </div>
 
         {/* Disclaimer */}
-        <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+        <Card className="card-std">
           <CardHeader>
             <CardTitle className="text-[#0d213f] flex items-center gap-2">
               <AlertTriangle className="h-5 w-5" />
@@ -177,7 +171,7 @@ export default function AboutPage() {
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="rounded-[22px] border border-amber-200/20 bg-amber-200/10 p-4">
+            <div className="callout-amber">
               <p className="text-sm text-[#0d213f]">
                 AME ONE is an independent educational platform. It is not
                 affiliated with, endorsed by, or officially connected to
@@ -194,18 +188,15 @@ export default function AboutPage() {
 
         {/* CTA */}
         <div className="flex flex-wrap gap-2 justify-end">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
-          >
+          <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.instructions}>App Instructions</Link>
           </Button>
-          <Button asChild>
+          <Button asChild className="btn-amber">
             <Link href={ROUTES.appHub}>Go to Study</Link>
           </Button>
         </div>
       </div>
+      <SiteFooter />
     </div>
   );
 }

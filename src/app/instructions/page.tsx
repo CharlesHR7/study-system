@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -34,42 +35,33 @@ function Bullet({ children }: { children: React.ReactNode }) {
 
 export default function InstructionsPage() {
   return (
-    <div className="min-h-[100dvh] p-4 md:p-8">
-      <div className="max-w-5xl mx-auto space-y-4">
+    <div className="min-h-[100dvh] flex flex-col">
+      <SiteHeader />
+      <div className="page-shell flex-1 w-full">
         {/* Top bar */}
-        <div className="flex items-center justify-between gap-3">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
-          >
+        <div className="page-topbar">
+          <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.landing}>
               <ArrowLeft className="h-4 w-4 mr-2" />
               Back
             </Link>
           </Button>
 
-          <div className="text-right">
-            <div className="text-sm font-semibold text-[#0d213f]">
-              App Instructions / FAQ
-            </div>
-            <div className="text-xs text-[#64748b]">
-              This page does not use credits.
-            </div>
-          </div>
+          <div className="section-tag">Guide · App Instructions</div>
         </div>
 
         {/* Header */}
-        <div className="rounded-[28px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur p-5 md:p-6">
+        <div className="page-header">
           <div className="flex items-start gap-3">
-            <div className="h-10 w-10 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-              <Info className="h-5 w-5 text-[#0d213f]" />
+            <div className="page-header-icon">
+              <Info className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <h1 className="text-xl md:text-2xl font-semibold text-[#0d213f]">
+              <div className="eyebrow">App Instructions / FAQ</div>
+              <h1 className="page-title">
                 How to use AME ONE
               </h1>
-              <p className="text-sm text-[#64748b]">
+              <p className="page-intro">
                 A clear guide to navigate the app, understand Study / Practice /
                 Test, use the Logbook correctly, validate tasks by email
                 signature, and avoid spending credits by mistake.
@@ -79,8 +71,8 @@ export default function InstructionsPage() {
         </div>
 
         {/* OVERVIEW + CREDITS */}
-        <div className="grid gap-4 md:grid-cols-2">
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+        <div className="grid gap-4 md:grid-cols-2 items-start">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <BookOpen className="h-5 w-5" />
@@ -107,7 +99,7 @@ export default function InstructionsPage() {
             </CardContent>
           </Card>
 
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Coins className="h-5 w-5" />
@@ -118,7 +110,7 @@ export default function InstructionsPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   Does NOT use credits
                 </div>
@@ -129,7 +121,7 @@ export default function InstructionsPage() {
                 </ul>
               </div>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   MAY use credits
                 </div>
@@ -144,7 +136,7 @@ export default function InstructionsPage() {
         </div>
 
         {/* STUDY / PRACTICE / TEST */}
-        <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+        <Card className="card-std">
           <CardHeader>
             <CardTitle className="text-[#0d213f] flex items-center gap-2">
               <ClipboardList className="h-5 w-5" />
@@ -155,21 +147,21 @@ export default function InstructionsPage() {
             </CardDescription>
           </CardHeader>
           <CardContent className="grid gap-3 md:grid-cols-3">
-            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+            <div className="inset-panel">
               <div className="text-sm font-semibold text-[#0d213f]">Study</div>
               <p className="text-sm text-[#334155] mt-1">
                 Learn concepts, understand logic, and read explanations.
               </p>
             </div>
 
-            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+            <div className="inset-panel">
               <div className="text-sm font-semibold text-[#0d213f]">Practice</div>
               <p className="text-sm text-[#334155] mt-1">
                 Build repetition, improve retention, and identify weak areas.
               </p>
             </div>
 
-            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+            <div className="inset-panel">
               <div className="text-sm font-semibold text-[#0d213f]">Test</div>
               <p className="text-sm text-[#334155] mt-1">
                 Simulate the real exam with time pressure.
@@ -179,7 +171,7 @@ export default function InstructionsPage() {
         </Card>
 
         {/* LOGBOOK + SIGNATURE */}
-        <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+        <Card className="card-std">
           <CardHeader>
             <CardTitle className="text-[#0d213f] flex items-center gap-2">
               <ClipboardList className="h-5 w-5" />
@@ -199,7 +191,7 @@ export default function InstructionsPage() {
             </p>
 
             {/* What it is */}
-            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+            <div className="inset-panel">
               <div className="text-sm font-semibold text-[#0d213f]">
                 What the Logbook IS
               </div>
@@ -217,7 +209,7 @@ export default function InstructionsPage() {
             </div>
 
             {/* What it is not */}
-            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+            <div className="inset-panel">
               <div className="text-sm font-semibold text-[#0d213f]">
                 What the Logbook is NOT
               </div>
@@ -233,7 +225,7 @@ export default function InstructionsPage() {
             </div>
 
             {/* Navigation */}
-            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+            <div className="inset-panel">
               <div className="text-sm font-semibold text-[#0d213f]">
                 Navigation and usage
               </div>
@@ -252,7 +244,7 @@ export default function InstructionsPage() {
             </div>
 
             {/* Signature by email */}
-            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+            <div className="inset-panel">
               <div className="flex items-center gap-2 text-sm font-semibold text-[#0d213f]">
                 <Mail className="h-4 w-4" />
                 Task validation by email signature
@@ -280,7 +272,7 @@ export default function InstructionsPage() {
                 </Bullet>
               </ul>
 
-              <div className="mt-3 rounded-[18px] border border-amber-200/20 bg-amber-200/10 p-3">
+              <div className="mt-3 callout-amber">
                 <p className="text-sm text-[#0d213f]">
                   <b>Important:</b> Email validation is a supporting record only.
                   It does not replace official signatures, stamps, or approvals
@@ -291,7 +283,7 @@ export default function InstructionsPage() {
             </div>
 
             {/* Responsibility */}
-            <div className="rounded-[22px] border border-amber-200/20 bg-amber-200/10 p-4">
+            <div className="callout-amber">
               <div className="text-sm font-semibold text-[#0d213f]">
                 Responsibility notice
               </div>
@@ -311,8 +303,8 @@ export default function InstructionsPage() {
         </Card>
 
         {/* NAVIGATION + START */}
-        <div className="grid gap-4 md:grid-cols-2">
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+        <div className="grid gap-4 md:grid-cols-2 items-start">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Navigation className="h-5 w-5" />
@@ -337,7 +329,7 @@ export default function InstructionsPage() {
             </CardContent>
           </Card>
 
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <HelpCircle className="h-5 w-5" />
@@ -348,14 +340,14 @@ export default function InstructionsPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">Beginner</div>
                 <p className="text-sm text-[#334155] mt-1">
                   Start with Study mode and build a solid foundation.
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   Experienced AME
                 </div>
@@ -364,7 +356,7 @@ export default function InstructionsPage() {
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   CARs-focused study
                 </div>
@@ -378,18 +370,15 @@ export default function InstructionsPage() {
 
         {/* CTA */}
         <div className="flex flex-wrap gap-2 justify-end">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
-          >
+          <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.help}>Support / Help</Link>
           </Button>
-          <Button asChild>
+          <Button asChild className="btn-amber">
             <Link href={ROUTES.appHub}>Go to Study</Link>
           </Button>
         </div>
       </div>
+      <SiteFooter />
     </div>
   );
 }

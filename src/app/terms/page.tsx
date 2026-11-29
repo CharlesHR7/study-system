@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, FileText } from 'lucide-react';
 
 import {
   Card,
@@ -10,52 +10,52 @@ import {
 } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ROUTES } from '@/lib/routes';
+import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 const LAST_UPDATED = '2026-01-01';
 
-// Classes "theme-safe": funcionam em dark e light
-const glassBtn =
-  'border-border/60 bg-background/60 text-foreground backdrop-blur hover:bg-background/80';
-const glassPanel = 'border-border/50 bg-background/60 backdrop-blur';
-
 export default function TermsPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-primary/5 via-background to-secondary/5 p-4 py-10">
-      <div className="max-w-4xl mx-auto space-y-6">
-        {/* Top */}
-        <div className="flex items-start justify-between gap-4">
-          <div className="space-y-2">
-            <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">
-              Terms of Use
-            </h1>
-            <p className="text-sm text-muted-foreground">
-              Last updated: {LAST_UPDATED}
-            </p>
-          </div>
+    <div className="min-h-screen flex flex-col">
+      <SiteHeader />
+      <div className="page-shell flex-1 w-full">
+        {/* Top bar */}
+        <div className="page-topbar">
+          <Button asChild variant="outline" className="btn-outline-light">
+            <Link href={ROUTES.landing} className="flex items-center gap-2">
+              <ArrowLeft className="h-4 w-4" />
+              Back to Home
+            </Link>
+          </Button>
 
-          <div className="flex items-center gap-2 shrink-0">
-            <Button asChild variant="outline" className={glassBtn}>
-              <Link href={ROUTES.privacy}>Privacy Policy</Link>
-            </Button>
+          <div className="section-tag">Legal</div>
+        </div>
 
-            <Button asChild variant="outline" className={glassBtn}>
-              <Link href={ROUTES.landing} className="flex items-center gap-2">
-                <ArrowLeft className="h-4 w-4" />
-                Back to Home
-              </Link>
-            </Button>
+        {/* Header */}
+        <div className="page-header">
+          <div className="flex items-start gap-3">
+            <div className="page-header-icon">
+              <FileText className="h-5 w-5" />
+            </div>
+            <div className="space-y-1">
+              <div className="eyebrow">Legal</div>
+              <h1 className="page-title">Terms of Use</h1>
+              <p className="page-intro">
+                Last updated: {LAST_UPDATED}
+              </p>
+            </div>
           </div>
         </div>
 
-        <Card className={glassPanel}>
+        <Card className="card-std">
           <CardHeader>
-            <CardTitle>TERMS OF USE — AME ONE</CardTitle>
-            <CardDescription>Effective as of {LAST_UPDATED}</CardDescription>
+            <CardTitle className="font-display text-[#0d213f]">TERMS OF USE — AME ONE</CardTitle>
+            <CardDescription className="text-[#64748b]">Effective as of {LAST_UPDATED}</CardDescription>
           </CardHeader>
 
-          <CardContent className="space-y-8 text-sm leading-relaxed">
+          <CardContent className="space-y-8 text-sm leading-relaxed text-[#334155]">
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Purpose of the App</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Purpose of the App</h2>
               <p>
                 AME ONE is an educational platform designed to help users prepare
                 for aviation maintenance exams, including Transport Canada AME
@@ -68,7 +68,7 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Educational Use Only</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Educational Use Only</h2>
               <p>
                 All content provided in AME ONE is for study and educational
                 purposes only.
@@ -80,7 +80,7 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">User Accounts</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">User Accounts</h2>
               <p>
                 Users are responsible for maintaining the confidentiality of
                 their account.
@@ -93,7 +93,7 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Credits and Payments</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Credits and Payments</h2>
               <p>
                 AME ONE uses a credit-based system to access certain features.
               </p>
@@ -109,7 +109,7 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Intellectual Property</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Intellectual Property</h2>
               <p>
                 All content, including questions, explanations, layouts, and
                 branding, is the property of AME ONE or its content partners.
@@ -121,7 +121,7 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Limitation of Liability</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Limitation of Liability</h2>
               <p>AME ONE is provided “as is”.</p>
               <p>
                 AME ONE is not responsible for exam results, licensing
@@ -130,7 +130,7 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Changes to the Service</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Changes to the Service</h2>
               <p>
                 AME ONE may update features, content, pricing, or these Terms at
                 any time.
@@ -142,19 +142,19 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Governing Law</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Governing Law</h2>
               <p>These Terms are governed by the laws of Canada.</p>
             </section>
 
             {/* Bottom cross-link */}
-            <section className="pt-6 border-t border-border/40">
-              <div className={`rounded-xl border p-4 space-y-3 ${glassPanel}`}>
-                <p className="text-sm text-muted-foreground">
+            <section className="pt-6 border-t border-[#d7dee8]">
+              <div className="inset-panel space-y-3">
+                <p className="text-sm text-[#64748b]">
                   For details on how personal information is collected, used,
                   and protected, please review our Privacy Policy.
                 </p>
 
-                <Button asChild variant="outline" className={glassBtn}>
+                <Button asChild variant="outline" className="btn-outline-light">
                   <Link href={ROUTES.privacy}>View Privacy Policy</Link>
                 </Button>
               </div>
@@ -162,6 +162,7 @@ export default function TermsPage() {
           </CardContent>
         </Card>
       </div>
+      <SiteFooter />
     </div>
   );
 }

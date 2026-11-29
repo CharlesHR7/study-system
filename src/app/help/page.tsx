@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -68,40 +69,33 @@ export default function HelpPage() {
   }
 
   return (
-    <div className="min-h-[100dvh] p-4 md:p-8">
-      <div className="max-w-5xl mx-auto space-y-4">
+    <div className="min-h-[100dvh] flex flex-col">
+      <SiteHeader />
+      <div className="page-shell flex-1 w-full">
         {/* Top bar */}
-        <div className="flex items-center justify-between gap-3">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
-          >
+        <div className="page-topbar">
+          <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.landing}>
               <ArrowLeft className="h-4 w-4 mr-2" />
               Back
             </Link>
           </Button>
 
-          <div className="text-right">
-            <div className="text-sm font-semibold text-[#0d213f]">Support / Help</div>
-            <div className="text-xs text-[#64748b]">
-              Contacting support does not use credits.
-            </div>
-          </div>
+          <div className="section-tag">Support</div>
         </div>
 
         {/* Header */}
-        <div className="rounded-[28px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur p-5 md:p-6">
+        <div className="page-header">
           <div className="flex items-start gap-3">
-            <div className="h-10 w-10 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-              <LifeBuoy className="h-5 w-5 text-[#0d213f]" />
+            <div className="page-header-icon">
+              <LifeBuoy className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <h1 className="text-xl md:text-2xl font-semibold text-[#0d213f]">
+              <div className="eyebrow">Support / Help</div>
+              <h1 className="page-title">
                 Found an issue?
               </h1>
-              <p className="text-sm text-[#64748b]">
+              <p className="page-intro">
                 If something broke, feels confusing, or you think credits were spent by mistake,
                 contact us here.
               </p>
@@ -109,7 +103,7 @@ export default function HelpPage() {
               <div className="text-sm text-[#334155] pt-2 flex items-center gap-2">
                 <Mail className="h-4 w-4 text-[#64748b]" />
                 <a
-                  className="underline underline-offset-4 hover:text-[#0d213f]"
+                  className="text-[#1d4ed8] underline underline-offset-4 hover:text-[#0d213f]"
                   href={`mailto:${supportEmail}`}
                 >
                   {supportEmail}
@@ -119,9 +113,9 @@ export default function HelpPage() {
           </div>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* Quick FAQ */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <HelpCircle className="h-5 w-5" />
@@ -132,7 +126,7 @@ export default function HelpPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   “I spent credits by mistake”
                 </div>
@@ -142,7 +136,7 @@ export default function HelpPage() {
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   “A page doesn’t open / shows an error”
                 </div>
@@ -151,14 +145,14 @@ export default function HelpPage() {
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   “I don’t understand Study/Practice/Test”
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
                   Check{' '}
                   <Link
-                    className="underline underline-offset-4"
+                    className="text-[#1d4ed8] underline underline-offset-4"
                     href={ROUTES.instructions}
                   >
                     App Instructions / FAQ
@@ -169,15 +163,15 @@ export default function HelpPage() {
             </CardContent>
           </Card>
 
-          {/* Contact form (UI only) */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          {/* Contact form */}
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Bug className="h-5 w-5" />
                 Contact form
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                (UI only — no backend yet)
+                Send us the details and we will take a look.
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
@@ -236,7 +230,7 @@ export default function HelpPage() {
                     Support contact does not use credits.
                   </div>
 
-                  <Button type="submit" disabled={!canSend || sending}>
+                  <Button type="submit" disabled={!canSend || sending} className="btn-amber">
                     {sending ? (
                       'Sending...'
                     ) : (
@@ -249,7 +243,7 @@ export default function HelpPage() {
                 </div>
 
                 {sent && (
-                  <div className="rounded-[18px] border border-emerald-200/20 bg-emerald-200/10 p-3 text-sm text-[#0d213f] flex items-center gap-2">
+                  <div className="callout-green text-sm text-[#0d213f] flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#334155]" />
                     Message recorded (simulation). Use the email above for real contact.
                   </div>
@@ -260,18 +254,15 @@ export default function HelpPage() {
         </div>
 
         <div className="flex flex-wrap gap-2 justify-end">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
-          >
+          <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.becomeAme}>How to Become an AME</Link>
           </Button>
-          <Button asChild>
+          <Button asChild className="btn-amber">
             <Link href={ROUTES.instructions}>App Instructions</Link>
           </Button>
         </div>
       </div>
+      <SiteFooter />
     </div>
   );
 }

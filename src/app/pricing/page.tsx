@@ -13,6 +13,7 @@ import {
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
+import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -21,7 +22,7 @@ import { GlassCard, GlassPanel } from '@/components/ui/glass';
 function Feature({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex gap-2 text-sm text-[#334155]">
-      <Check className="h-4 w-4 text-[#334155] shrink-0 mt-0.5" />
+      <Check className="h-4 w-4 text-[#d97706] shrink-0 mt-0.5" />
       <span>{children}</span>
     </div>
   );
@@ -41,7 +42,7 @@ function Plan({
   highlight?: boolean;
 }) {
   return (
-    <GlassCard className={highlight ? 'ring-1 ring-[#f59e0b]' : ''}>
+    <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
       <div className="p-6 space-y-3">
         <div className="flex items-start justify-between gap-3">
           <div>
@@ -65,16 +66,17 @@ function Plan({
 export default function PricingPage() {
   const { t } = useLang();
   return (
-    <div className="min-h-screen">
-      <div className="mx-auto max-w-6xl px-4 py-10 space-y-6">
+    <div className="min-h-screen flex flex-col">
+      <SiteHeader />
+      <div className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 space-y-6">
         <GlassPanel className="p-8">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div className="space-y-3">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
+              <div className="eyebrow flex items-center gap-2">
                 <ShieldCheck className="h-4 w-4" />
                 {t('prBadge')}
               </div>
-              <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-[#0d213f]">
+              <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-[#0d213f]">
                 {t('prH1')}
               </h1>
               <p className="text-[#334155] max-w-2xl">
@@ -83,12 +85,12 @@ export default function PricingPage() {
             </div>
 
             <div className="flex gap-2">
-              <Button asChild className="rounded-2xl">
+              <Button asChild className="btn-amber">
                 <Link href={ROUTES.register}>
                   {t('prCreate')} <ArrowRight className="h-4 w-4 ml-2" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" className="rounded-2xl border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]">
+              <Button asChild variant="outline" className="btn-outline-light">
                 <Link href={ROUTES.login}>{t('prSignIn')}</Link>
               </Button>
             </div>
@@ -96,7 +98,7 @@ export default function PricingPage() {
         </GlassPanel>
 
         {/* Licence tiles */}
-        <div className="grid gap-3 md:grid-cols-5">
+        <div className="grid gap-3 md:grid-cols-5 items-start">
           <GlassCard className="p-5">
             <div className="flex items-center gap-2 text-[#0d213f]">
               <ShieldCheck className="h-4 w-4" />
@@ -126,7 +128,7 @@ export default function PricingPage() {
         </div>
 
         {/* Plans */}
-        <div className="grid gap-4 lg:grid-cols-3">
+        <div className="grid gap-4 lg:grid-cols-3 items-start">
           <Plan
             title="Licence Pass — M, E or S"
             price="C$129"
@@ -219,6 +221,7 @@ export default function PricingPage() {
           </div>
         </div>
       </div>
+      <SiteFooter />
     </div>
   );
 }

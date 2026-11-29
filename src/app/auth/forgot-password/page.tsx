@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Plane } from 'lucide-react';
+import Image from 'next/image';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -11,19 +11,28 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 
 export default function ForgotPasswordPage() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary/5 via-background to-secondary/5 p-4">
-      <Card className="w-full max-w-md rounded-2xl">
+    <div className="min-h-screen flex flex-col items-center justify-center p-4">
+      <div className="mb-5 flex flex-col items-center gap-2 text-center">
+        <div className="h-12 w-12 rounded-2xl bg-[#0b1e3a] flex items-center justify-center overflow-hidden">
+          <Image src="/home/logo.svg" alt="AME ONE" width={30} height={30} priority />
+        </div>
+        <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+          AME ONE
+        </div>
+        <div className="eyebrow">Hangar 101</div>
+      </div>
+
+      <Card className="card-std w-full max-w-md">
         <CardHeader>
-          <CardTitle className="flex items-center gap-2">
-            <Plane className="h-5 w-5" /> Reset de senha
-          </CardTitle>
-          <CardDescription>
-            Reset real entra depois (email + token). Por enquanto, volte ao login.
+          <CardTitle className="font-display text-[#0d213f]">Forgot your password?</CardTitle>
+          <CardDescription className="text-[#64748b]">
+            Password reset by email is not available on this page yet. Please
+            go back to sign in.
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
-          <Button asChild className="w-full">
-            <Link href={ROUTES.login}>Voltar para Login</Link>
+          <Button asChild className="btn-amber w-full">
+            <Link href={ROUTES.login}>Back to sign in</Link>
           </Button>
         </CardContent>
       </Card>

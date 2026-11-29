@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -26,7 +27,7 @@ import {
 
 function Badge({ children }: { children: React.ReactNode }) {
   return (
-    <span className="inline-flex items-center rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs text-[#334155]">
+    <span className="chip-std">
       {children}
     </span>
   );
@@ -34,56 +35,46 @@ function Badge({ children }: { children: React.ReactNode }) {
 
 export default function BecomeAMEPage() {
   return (
-    <div className="min-h-[100dvh] p-4 md:p-8">
-      <div className="max-w-5xl mx-auto space-y-4">
+    <div className="min-h-[100dvh] flex flex-col">
+      <SiteHeader />
+      <div className="page-shell flex-1 w-full">
         {/* Top bar */}
-        <div className="flex items-center justify-between gap-3">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
-          >
+        <div className="page-topbar">
+          <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.landing} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
               <span>Back</span>
             </Link>
           </Button>
 
-          <div className="text-right">
-            <div className="text-sm font-semibold text-[#0d213f]">
-              How to Become an AME (Canada)
-            </div>
-            <div className="text-xs text-[#64748b]">
-              This page does not use credits.
-            </div>
-          </div>
+          <div className="section-tag">Guide · Transport Canada</div>
         </div>
 
         {/* Header */}
-        <div className="rounded-[28px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur p-5 md:p-6">
+        <div className="page-header">
           <div className="flex items-start gap-3">
-            <div className="h-10 w-10 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-              <GraduationCap className="h-5 w-5 text-[#0d213f]" />
+            <div className="page-header-icon">
+              <GraduationCap className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <h1 className="text-xl md:text-2xl font-semibold text-[#0d213f]">
+              <div className="eyebrow">How to become an AME</div>
+              <h1 className="page-title">
                 How to obtain an AME licence in Canada
               </h1>
-              <p className="text-sm text-[#64748b]">
+              <p className="page-intro">
                 Educational overview of the typical path (always confirm with Transport Canada).
               </p>
               <div className="flex flex-wrap gap-2 pt-2">
                 <Badge>No credits</Badge>
                 <Badge>Informational</Badge>
-                <Badge>UX-first</Badge>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2 items-start">
           {/* What is AME */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <ShieldCheck className="h-5 w-5" />
@@ -99,7 +90,7 @@ export default function BecomeAMEPage() {
                 for a given category.
               </p>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   Licence categories
                 </div>
@@ -122,7 +113,7 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Disclaimer */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <AlertTriangle className="h-5 w-5" />
@@ -133,7 +124,7 @@ export default function BecomeAMEPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="rounded-[22px] border border-amber-200/20 bg-amber-200/10 p-4">
+              <div className="callout-amber">
                 <p className="text-sm text-[#0d213f]">
                   <b>Educational information only.</b> Requirements, forms, and policies may change.
                   Always confirm using official Transport Canada sources and your regional office
@@ -148,7 +139,7 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Path for Canadians */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <ListChecks className="h-5 w-5" />
@@ -166,7 +157,7 @@ export default function BecomeAMEPage() {
                 <li>4) Submit application package to Transport Canada</li>
               </ul>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="flex items-center gap-2 text-sm font-semibold text-[#0d213f]">
                   <Clock className="h-4 w-4" />
                   Typical timelines
@@ -180,7 +171,7 @@ export default function BecomeAMEPage() {
           </Card>
 
           {/* Path for foreigners */}
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <FileText className="h-5 w-5" />
@@ -198,7 +189,7 @@ export default function BecomeAMEPage() {
                 <li>4) Submit package and respond to any follow-up requests</li>
               </ul>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   Certified translations (when applicable)
                 </div>
@@ -212,8 +203,8 @@ export default function BecomeAMEPage() {
         </div>
 
         {/* Documents + Form */}
-        <div className="grid gap-4 md:grid-cols-2">
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+        <div className="grid gap-4 md:grid-cols-2 items-start">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <FileText className="h-5 w-5" />
@@ -232,7 +223,7 @@ export default function BecomeAMEPage() {
                 <li>• Certified translations (if applicable)</li>
               </ul>
 
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   Form 26-0638E
                 </div>
@@ -244,7 +235,7 @@ export default function BecomeAMEPage() {
             </CardContent>
           </Card>
 
-          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
+          <Card className="card-std">
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Mail className="h-5 w-5" />
@@ -255,7 +246,7 @@ export default function BecomeAMEPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="inset-panel">
                 <p className="text-sm text-[#334155]">
                   <b>Subject:</b> AME Licence Application – Request for guidance
                 </p>
@@ -283,7 +274,7 @@ export default function BecomeAMEPage() {
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-amber-200/20 bg-amber-200/10 p-4">
+              <div className="callout-amber">
                 <div className="text-sm font-semibold text-[#0d213f]">
                   Important notes
                 </div>
@@ -297,19 +288,16 @@ export default function BecomeAMEPage() {
         </div>
 
         <div className="flex flex-wrap gap-2 justify-end">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
-          >
+          <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.instructions}>App Instructions</Link>
           </Button>
 
-          <Button asChild>
+          <Button asChild className="btn-amber">
             <Link href={ROUTES.help}>Support / Help</Link>
           </Button>
         </div>
       </div>
+      <SiteFooter />
     </div>
   );
 }

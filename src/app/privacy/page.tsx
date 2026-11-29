@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, ShieldCheck } from 'lucide-react';
 
 import {
   Card,
@@ -10,52 +10,52 @@ import {
 } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ROUTES } from '@/lib/routes';
+import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 const LAST_UPDATED = '2026-01-01';
 
-// Classes "theme-safe": funcionam em dark e light
-const glassBtn =
-  'border-border/60 bg-background/60 text-foreground backdrop-blur hover:bg-background/80';
-const glassPanel = 'border-border/50 bg-background/60 backdrop-blur';
-
 export default function PrivacyPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-primary/5 via-background to-secondary/5 p-4 py-10">
-      <div className="max-w-4xl mx-auto space-y-6">
-        {/* Top */}
-        <div className="flex items-start justify-between gap-4">
-          <div className="space-y-2">
-            <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">
-              Privacy Policy
-            </h1>
-            <p className="text-sm text-muted-foreground">
-              Last updated: {LAST_UPDATED}
-            </p>
-          </div>
+    <div className="min-h-screen flex flex-col">
+      <SiteHeader />
+      <div className="page-shell flex-1 w-full">
+        {/* Top bar */}
+        <div className="page-topbar">
+          <Button asChild variant="outline" className="btn-outline-light">
+            <Link href={ROUTES.landing} className="flex items-center gap-2">
+              <ArrowLeft className="h-4 w-4" />
+              Back to Home
+            </Link>
+          </Button>
 
-          <div className="flex items-center gap-2 shrink-0">
-            <Button asChild variant="outline" className={glassBtn}>
-              <Link href={ROUTES.terms}>Terms of Use</Link>
-            </Button>
+          <div className="section-tag">Legal</div>
+        </div>
 
-            <Button asChild variant="outline" className={glassBtn}>
-              <Link href={ROUTES.landing} className="flex items-center gap-2">
-                <ArrowLeft className="h-4 w-4" />
-                Back to Home
-              </Link>
-            </Button>
+        {/* Header */}
+        <div className="page-header">
+          <div className="flex items-start gap-3">
+            <div className="page-header-icon">
+              <ShieldCheck className="h-5 w-5" />
+            </div>
+            <div className="space-y-1">
+              <div className="eyebrow">Legal</div>
+              <h1 className="page-title">Privacy Policy</h1>
+              <p className="page-intro">
+                Last updated: {LAST_UPDATED}
+              </p>
+            </div>
           </div>
         </div>
 
-        <Card className={glassPanel}>
+        <Card className="card-std">
           <CardHeader>
-            <CardTitle>PRIVACY POLICY — AME ONE</CardTitle>
-            <CardDescription>Effective as of {LAST_UPDATED}</CardDescription>
+            <CardTitle className="font-display text-[#0d213f]">PRIVACY POLICY — AME ONE</CardTitle>
+            <CardDescription className="text-[#64748b]">Effective as of {LAST_UPDATED}</CardDescription>
           </CardHeader>
 
-          <CardContent className="space-y-8 text-sm leading-relaxed">
+          <CardContent className="space-y-8 text-sm leading-relaxed text-[#334155]">
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Information We Collect</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Information We Collect</h2>
               <p>
                 We may collect: name and email address, account login
                 information, usage data (modules accessed, progress, credits
@@ -64,7 +64,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">How We Use Information</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">How We Use Information</h2>
               <p>
                 Your data is used to provide and improve the AME ONE service,
                 track study progress, respond to support requests, and improve
@@ -74,7 +74,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">
+              <h2 className="text-base font-semibold text-[#0d213f]">
                 Data Storage &amp; Security
               </h2>
               <p>
@@ -87,7 +87,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Sharing of Information</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Sharing of Information</h2>
               <p>
                 We do not share personal data with third parties, except when
                 required by law or necessary to operate the service (e.g. hosting
@@ -96,7 +96,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">User Rights</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">User Rights</h2>
               <p>
                 Depending on your jurisdiction (including Canada – PIPEDA), you
                 may request access, correction, or deletion of your data, and
@@ -105,7 +105,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Cookies &amp; Analytics</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Cookies &amp; Analytics</h2>
               <p>
                 AME ONE may use cookies or analytics tools to improve user
                 experience.
@@ -114,7 +114,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Changes to This Policy</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Changes to This Policy</h2>
               <p>This Privacy Policy may be updated periodically.</p>
               <p>
                 Continued use of the app indicates acceptance of the updated
@@ -123,23 +123,22 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-base font-semibold">Contact</h2>
+              <h2 className="text-base font-semibold text-[#0d213f]">Contact</h2>
               <p>
                 For privacy-related questions, contact:{' '}
-                <span className="font-medium">privacy@ameone.app</span>
+                <span className="font-medium text-[#0d213f]">privacy@ameone.app</span>
               </p>
-              <p className="text-xs text-muted-foreground">(placeholder)</p>
             </section>
 
             {/* Bottom cross-link */}
-            <section className="pt-6 border-t border-border/40">
-              <div className={`rounded-xl border p-4 space-y-3 ${glassPanel}`}>
-                <p className="text-sm text-muted-foreground">
+            <section className="pt-6 border-t border-[#d7dee8]">
+              <div className="inset-panel space-y-3">
+                <p className="text-sm text-[#64748b]">
                   For general terms and conditions governing the use of AME ONE,
                   please review our Terms of Use.
                 </p>
 
-                <Button asChild variant="outline" className={glassBtn}>
+                <Button asChild variant="outline" className="btn-outline-light">
                   <Link href={ROUTES.terms}>View Terms of Use</Link>
                 </Button>
               </div>
@@ -147,6 +146,7 @@ export default function PrivacyPage() {
           </CardContent>
         </Card>
       </div>
+      <SiteFooter />
     </div>
   );
 }
