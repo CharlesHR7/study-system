@@ -5,13 +5,19 @@ import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine } from 'lucide-re
 import { prisma } from '@/lib/prisma';
 import { getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
 import { Plural, T } from '@/lib/i18n';
+import { hubSeedNoteKey, type HubPinDescriptor } from '@/lib/hub/constants';
 import {
-  HUB_AIRCRAFT,
-  hubAircraftBySlug,
-  type HubPinDescriptor,
-} from '@/lib/hub/constants';
+  getHubAircraftLabels,
+  getHubAircraftList,
+} from '@/lib/hub/aircraft';
 import HubDisclaimer from '@/components/hub/HubDisclaimer';
 import { LevelPins } from '@/components/hub/LevelPin';
+import {
+  ModerationQueue,
+  type AppointedModerator,
+  type QueueFlag,
+  type QueueProposal,
+} from '@/components/hub/ModerationQueue';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -30,6 +36,12 @@ export default async function HubOneIndexPage() {
   if (!user) redirect(ROUTES.login);
 
   const profile = await getHubProfile(user);
+  const [aircraftList, aircraftLabels] = await Promise.all([
+    getHubAircraftList(),
+    getHubAircraftLabels(),
+  ]);
+  const aircraftNames: Record<string, string> = {};
+  for (const a of aircraftList) aircraftNames[a.slug] = a.name;
 
   const [postCounts, validatedCounts, recentValidated] = await Promise.all([
     prisma.hubPost.groupBy({ by: ['aircraft'], _count: { _all: true } }),
@@ -70,7 +82,7 @@ export default async function HubOneIndexPage() {
     await Promise.all(
       [...distinct.entries()].map(async ([id, u]) => {
         const prof = await getHubProfile({ id, email: u.email, username: u.username });
-        recentPinsByAuthor.set(id, hubPinDescriptors(prof, { aircraft: u.aircraft }));
+        recentPinsByAuthor.set(id, hubPinDescriptors(prof, { aircraft: u.aircraft, labels: aircraftLabels }));
       }),
     );
   }
@@ -90,6 +102,72 @@ export default async function HubOneIndexPage() {
   const postsByAircraft: Record<string, number> = {};
   for (const c of postCounts) postsByAircraft[c.aircraft] = c._count._all;
 
+  // Fila de moderação (só moderadores): sinalizações abertas, propostas
+  // de fusão pendentes e moderadores nomeados. try/catch: as tabelas
+  // podem não existir ainda (SQL de produção pendente) — a página segue.
+  let queue: {
+    flags: QueueFlag[];
+    proposals: QueueProposal[];
+    moderators: AppointedModerator[];
+    canAppoint: boolean;
+  } | null = null;
+  if (profile.isModerator) {
+    try {
+      const [flagRows, proposalRows, modRows] = await Promise.all([
+        prisma.hubModerationFlag.findMany({
+          where: { status: 'open' },
+          orderBy: { createdAt: 'asc' },
+          take: 20,
+          include: {
+            post: { select: { id: true, title: true } },
+            reporter: { select: { email: true, username: true } },
+          },
+        }),
+        prisma.hubAircraftMergeProposal.findMany({
+          where: { status: 'pending' },
+          orderBy: { createdAt: 'asc' },
+          take: 20,
+          include: { proposer: { select: { email: true, username: true } } },
+        }),
+        prisma.hubModerator.findMany({
+          where: { revokedAt: null },
+          orderBy: { appointedAt: 'asc' },
+          include: {
+            user: { select: { email: true } },
+            appointedByUser: { select: { email: true, username: true } },
+          },
+        }),
+      ]);
+      queue = {
+        flags: flagRows.map((f) => ({
+          id: f.id,
+          reason: f.reason,
+          createdAtLabel: f.createdAt.toLocaleDateString('en-CA'),
+          postId: f.post.id,
+          postTitle: f.post.title,
+          reporterName: hubDisplayName(f.reporter),
+        })),
+        proposals: proposalRows.map((p) => ({
+          id: p.id,
+          sourceName: aircraftNames[p.sourceSlug] ?? p.sourceSlug,
+          targetName: aircraftNames[p.targetSlug] ?? p.targetSlug,
+          proposerName: hubDisplayName(p.proposer),
+          note: p.note,
+        })),
+        moderators: modRows.map((m) => ({
+          id: m.id,
+          email: m.user.email,
+          appointedByName: hubDisplayName(m.appointedByUser),
+          appointedAtLabel: m.appointedAt.toLocaleDateString('en-CA'),
+          canRevoke: profile.isAdmin || m.appointedBy === user.id,
+        })),
+        canAppoint: profile.isFoundingModerator,
+      };
+    } catch {
+      queue = null;
+    }
+  }
+
   return (
     <div className="space-y-6">
       {/* Header */}
@@ -108,7 +186,13 @@ export default async function HubOneIndexPage() {
           <strong>
             <T k="hbLevelBeginner" />
           </strong>
-          <T k="hbIntroB" />
+          <T k="hbIntroB" />{' '}
+          <Link
+            href="/app/hub-one/como-funciona"
+            className="font-semibold text-[#1d4ed8] underline underline-offset-2"
+          >
+            <T k="hbHowItWorks" />
+          </Link>
         </p>
       </div>
 
@@ -121,7 +205,7 @@ export default async function HubOneIndexPage() {
           <CardTitle className="flex flex-wrap items-center gap-2 text-base text-[#0d213f]">
             <ShieldCheck className="h-5 w-5" />
             <T k="hbMyProfile" /> — {hubDisplayName(user)}
-            <LevelPins pins={hubPinDescriptors(profile)} />
+            <LevelPins pins={hubPinDescriptors(profile, { labels: aircraftLabels })} />
           </CardTitle>
           <CardDescription className="text-xs text-[#334155]">
             <T k="hbLevelsNote" />
@@ -148,7 +232,7 @@ export default async function HubOneIndexPage() {
                 className="inline-flex items-center gap-1.5 rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-3 py-1 text-xs text-[#15803d]"
               >
                 <Plane className="h-3 w-3" /> <T k="hbSpecialist" /> —{' '}
-                {hubAircraftBySlug(slug)?.name ?? slug}
+                {aircraftNames[slug] ?? slug}
               </span>
             ))}
           </div>
@@ -167,13 +251,33 @@ export default async function HubOneIndexPage() {
         </CardContent>
       </Card>
 
+      {/* Fila de moderação — só moderadores */}
+      {queue && (
+        <ModerationQueue
+          flags={queue.flags}
+          proposals={queue.proposals}
+          moderators={queue.moderators}
+          canAppoint={queue.canAppoint}
+        />
+      )}
+
       {/* Aircraft shelves */}
       <div className="space-y-3">
-        <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-          <T k="hbPickAircraft" />
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
+            <T k="hbPickAircraft" />
+          </h2>
+          <Link
+            href="/app/hub-one/new-aircraft"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0d213f] hover:bg-[#f7f8fa]"
+          >
+            <Plane className="h-3.5 w-3.5" /> <T k="hbOpenAircraft" />
+          </Link>
+        </div>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {HUB_AIRCRAFT.map((a) => (
+          {aircraftList.map((a) => {
+            const noteKey = hubSeedNoteKey(a.slug);
+            return (
             <Link key={a.slug} href={`/app/hub-one/${a.slug}`} className="block">
               <Card className="h-full rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
                 <CardHeader className="pb-2">
@@ -182,9 +286,14 @@ export default async function HubOneIndexPage() {
                       <Plane className="h-4 w-4 text-white" />
                     </span>
                     {a.name}
+                    {!a.official && (
+                      <Badge className="border-[#f59e0b] bg-[#fef3c7] text-[#92400e]" variant="outline">
+                        <T k="hbCommunitySpace" />
+                      </Badge>
+                    )}
                   </CardTitle>
                   <CardDescription className="text-xs text-[#64748b]">
-                    <T k={a.noteKey} />
+                    {noteKey ? <T k={noteKey} /> : (a.note ?? '')}
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="pt-0">
@@ -203,7 +312,8 @@ export default async function HubOneIndexPage() {
                 </CardContent>
               </Card>
             </Link>
-          ))}
+            );
+          })}
         </div>
       </div>
 
@@ -227,7 +337,7 @@ export default async function HubOneIndexPage() {
                   <span className="text-sm font-semibold text-[#0d213f]">{v.post.title}</span>
                 </div>
                 <div className="mt-1 text-xs text-[#64748b]">
-                  {hubAircraftBySlug(v.post.aircraft)?.name ?? v.post.aircraft} · <T k="hbBy" />{' '}
+                  {aircraftNames[v.post.aircraft] ?? v.post.aircraft} · <T k="hbBy" />{' '}
                   {hubDisplayName(v.post.author)}{' '}
                   <LevelPins pins={recentPinsByAuthor.get(v.post.authorId) ?? []} />
                 </div>

@@ -35,7 +35,7 @@ export default function MMenuPage() {
 
           <p className="text-sm text-[#334155] max-w-2xl">
             Jump straight into your study modules (STDP, Airframe, Powerplant,
-            REGS) or open the TC-style logbook.
+            REGS) and the TC-style logbook — all inside the M Hub.
           </p>
         </div>
       </div>
@@ -85,14 +85,6 @@ export default function MMenuPage() {
           </Card>
         </Link>
 
-        {/* Logbook (paid module) */}
-        <ModuleShortcutCard
-          title="Logbook (M)"
-          description="Maintenance experience logbook aligned with TC sample tasks."
-          href={ROUTES.mLogbook}
-          moduleKey="m.logbook"
-          icon={<ClipboardList className="h-4 w-4 text-[#0d213f]" />}
-        />
       </div>
 
       {/* Direct module shortcuts */}

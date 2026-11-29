@@ -3,7 +3,7 @@ import { notFound, redirect } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 
 import { getHubUser } from '@/lib/hub/server';
-import { hubAircraftBySlug } from '@/lib/hub/constants';
+import { getHubAircraftBySlug, getHubAircraftList } from '@/lib/hub/aircraft';
 import { T } from '@/lib/i18n';
 import HubDisclaimer from '@/components/hub/HubDisclaimer';
 import { ROUTES } from '@/lib/routes';
@@ -15,15 +15,21 @@ export const dynamic = 'force-dynamic';
 
 export default async function HubNewPostPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ aircraft: string }>;
+  searchParams: Promise<{ kind?: string }>;
 }) {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
 
   const { aircraft } = await params;
-  const meta = hubAircraftBySlug(aircraft);
+  const { kind } = await searchParams;
+  const meta = await getHubAircraftBySlug(aircraft);
   if (!meta) notFound();
+
+  const list = await getHubAircraftList();
+  const isQuestion = kind === 'question';
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
@@ -35,10 +41,10 @@ export default async function HubNewPostPage({
           <ArrowLeft className="h-3 w-3" /> {meta.name}
         </Link>
         <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">
-          <T k="hbShareFix" />
+          {isQuestion ? <T k="hbAskQuestion" /> : <T k="hbShareFix" />}
         </h1>
         <p className="text-sm text-[#334155]">
-          <T k="hbNewIntro" />
+          {isQuestion ? <T k="hbNewQuestionIntro" /> : <T k="hbNewIntro" />}
         </p>
       </div>
 
@@ -47,11 +53,15 @@ export default async function HubNewPostPage({
       <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
         <CardHeader className="pb-2">
           <CardTitle className="text-base text-[#0d213f]">
-            <T k="hbFaultSteps" />
+            {isQuestion ? <T k="hbQuestionSteps" /> : <T k="hbFaultSteps" />}
           </CardTitle>
         </CardHeader>
         <CardContent>
-          <NewPostForm defaultAircraft={aircraft} />
+          <NewPostForm
+            aircraftOptions={list.map((a) => ({ slug: a.slug, name: a.name }))}
+            defaultAircraft={aircraft}
+            initialKind={isQuestion ? 'question' : 'solution'}
+          />
         </CardContent>
       </Card>
     </div>

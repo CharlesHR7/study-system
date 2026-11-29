@@ -4,6 +4,8 @@ import {
   ArrowLeft,
   BadgeCheck,
   BookOpen,
+  CheckCircle2,
+  HelpCircle,
   ShieldCheck,
   Wrench,
   Search,
@@ -12,8 +14,9 @@ import {
 } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
-import { canValidatePost, getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
-import { hubAircraftBySlug, type HubPinDescriptor } from '@/lib/hub/constants';
+import { canPublishAsSolution, canResolveQuestion, canValidatePost, getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
+import type { HubPinDescriptor } from '@/lib/hub/constants';
+import { getHubAircraftBySlug, getHubAircraftLabels } from '@/lib/hub/aircraft';
 import { T, type DictKey } from '@/lib/i18n';
 import HubDisclaimer from '@/components/hub/HubDisclaimer';
 import { LevelPins } from '@/components/hub/LevelPin';
@@ -21,7 +24,14 @@ import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ReplyForm, ValidatePanel, WorkedButton } from '@/components/hub/HubPostActions';
+import {
+  FlagPostButton,
+  MarkWorkedButton,
+  QuestionStateButtons,
+  ReplyForm,
+  ValidatePanel,
+  WorkedButton,
+} from '@/components/hub/HubPostActions';
 
 export const dynamic = 'force-dynamic';
 
@@ -54,13 +64,16 @@ export default async function HubPostPage({
   if (!user) redirect(ROUTES.login);
 
   const { aircraft, postId } = await params;
-  const meta = hubAircraftBySlug(aircraft);
+  const meta = await getHubAircraftBySlug(aircraft);
   if (!meta) notFound();
 
   const post = await prisma.hubPost.findUnique({
     where: { id: postId },
     include: {
       author: { select: { id: true, email: true, username: true } },
+      reporter: { select: { id: true, email: true, username: true } },
+      sourceQuestion: { select: { id: true } },
+      convertedSolution: { select: { id: true } },
       replies: {
         orderBy: { createdAt: 'asc' },
         include: { author: { select: { email: true, username: true } } },
@@ -74,6 +87,22 @@ export default async function HubPostPage({
   });
   if (!post || post.aircraft !== aircraft) notFound();
 
+  const isQuestion = post.kind === 'question';
+  const isResolved = isQuestion && post.status === 'resolved';
+  const winningReply = post.winningReplyId
+    ? (post.replies.find((r) => r.id === post.winningReplyId) ?? null)
+    : null;
+
+  const labels = await getHubAircraftLabels();
+  const myProfile = await getHubProfile(user);
+  // Escada de privilégios: resolver (marcar/reabrir) = quem perguntou,
+  // moderador ou Especialista desta aeronave; publicar como solução =
+  // quem perguntou ou moderador. Sinalizar = Colaborador+ (não o autor).
+  const canResolveQ = canResolveQuestion(user, myProfile, post);
+  const canPublishQ = canPublishAsSolution(user, myProfile, post);
+  const canFlag =
+    post.authorId !== user.id && (myProfile.validatedTotal >= 1 || myProfile.isModerator);
+
   // Histórico completo fica guardado (auditoria): no máximo UMA validação
   // ativa por post; as anuladas aparecem só no aviso de anulação.
   const activeValidation = post.validations.find((v) => !v.annulledAt) ?? null;
@@ -84,11 +113,15 @@ export default async function HubPostPage({
   const myMark = post.workedMarks.some((m) => m.userId === user.id);
 
   // Pins de nível de quem aparece nesta página (autor do post, autores
-  // das respostas, validador) — especialista avaliado NESTA aeronave.
+  // das respostas, validador, relator) — especialista avaliado NESTA
+  // aeronave.
   const pinsByUser = new Map<string, HubPinDescriptor[]>();
   {
     const people = new Map<string, { email: string; username: string | null }>();
     people.set(post.author.id, { email: post.author.email, username: post.author.username });
+    if (post.reporter) {
+      people.set(post.reporter.id, { email: post.reporter.email, username: post.reporter.username });
+    }
     for (const r of post.replies) {
       people.set(r.authorId, { email: r.author.email, username: r.author.username });
     }
@@ -101,20 +134,21 @@ export default async function HubPostPage({
     await Promise.all(
       [...people.entries()].map(async ([id, u]) => {
         const prof = await getHubProfile({ id, email: u.email, username: u.username });
-        pinsByUser.set(id, hubPinDescriptors(prof, { aircraft: post.aircraft }));
+        pinsByUser.set(id, hubPinDescriptors(prof, { aircraft: post.aircraft, labels }));
       }),
     );
   }
 
-  // Painel de validação: só aparece quando ainda não há validação ativa.
+  // Painel de validação: SÓ soluções, e só quando ainda não há validação
+  // ativa. Pergunta nunca se valida (a rota também rejeita).
   let validateUi: React.ReactNode = null;
-  if (!validated) {
-    const profile = await getHubProfile(user);
+  if (!isQuestion && !validated) {
+    const profile = myProfile;
     const replierIds = [...new Set(post.replies.map((r) => r.authorId))];
     const check = await canValidatePost(
       user,
       profile,
-      { authorId: post.authorId, aircraft: post.aircraft },
+      { authorId: post.authorId, aircraft: post.aircraft, reporterId: post.reporterId },
       replierIds,
     );
     if (check.ok) {
@@ -131,14 +165,16 @@ export default async function HubPostPage({
           </CardContent>
         </Card>
       );
-    } else if (profile.isFoundingModerator || profile.specialistAircraft.includes(post.aircraft)) {
+    } else if (profile.isModerator || profile.specialistAircraft.includes(post.aircraft)) {
       // É moderador/especialista, mas está travado pela regra anti-esquema.
       const reasonKey: DictKey =
         check.reasonCode === 'own'
           ? 'hbReasonOwn'
           : check.reasonCode === 'replied'
             ? 'hbReasonReplied'
-            : 'hbReasonRole';
+            : check.reasonCode === 'reporter'
+              ? 'hbReasonReporter'
+              : 'hbReasonRole';
       validateUi = (
         <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3 text-sm text-[#64748b]">
           <T k="hbCannotValidate" /> <T k={reasonKey} />
@@ -157,6 +193,28 @@ export default async function HubPostPage({
           <ArrowLeft className="h-3 w-3" /> {meta.name}
         </Link>
         <div className="flex flex-wrap items-center gap-2">
+          {isQuestion ? (
+            <Badge className="gap-1 border-[#f59e0b] bg-[#fef3c7] text-[#92400e]" variant="outline">
+              <HelpCircle className="h-3 w-3" /> <T k="hbKindQuestion" />
+            </Badge>
+          ) : (
+            <Badge className="gap-1 border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+              <Wrench className="h-3 w-3" /> <T k="hbKindSolution" />
+            </Badge>
+          )}
+          {isQuestion && (
+            <Badge
+              className={
+                isResolved
+                  ? 'gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]'
+                  : 'gap-1 border-[#d7dee8] bg-white text-[#64748b]'
+              }
+              variant="secondary"
+            >
+              <CheckCircle2 className="h-3 w-3" />{' '}
+              <T k={isResolved ? 'hbStatusResolved' : 'hbStatusOpen'} />
+            </Badge>
+          )}
           {validated && (
             <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
               <BadgeCheck className="h-3 w-3" /> <T k="hbValidatedSolution" />
@@ -174,9 +232,50 @@ export default async function HubPostPage({
           <LevelPins pins={pinsByUser.get(post.author.id) ?? []} /> ·{' '}
           {post.createdAt.toLocaleDateString('en-CA')}
         </p>
+        {!isQuestion && post.reporter && (
+          <p className="text-xs text-[#64748b]">
+            <T k="hbCaseReporter" /> {hubDisplayName(post.reporter)}{' '}
+            <LevelPins pins={pinsByUser.get(post.reporter.id) ?? []} />
+          </p>
+        )}
       </div>
 
       <HubDisclaimer />
+
+      {/* Solução convertida: de onde ela veio */}
+      {!isQuestion && post.sourceQuestion && (
+        <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3 text-sm text-[#334155]">
+          <T k="hbFromQuestion" />{' '}
+          <Link
+            href={`/app/hub-one/${aircraft}/${post.sourceQuestion.id}`}
+            className="font-medium text-[#1d4ed8] underline"
+          >
+            <T k="hbViewQuestion" />
+          </Link>
+        </div>
+      )}
+
+      {/* Pergunta resolvida: aviso + estado (publicar/reabrir) */}
+      {isResolved && (
+        <div className="rounded-2xl border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
+          <T k="hbResolvedBanner" />
+        </div>
+      )}
+      {isQuestion && (canResolveQ || canPublishQ) && (
+        <QuestionStateButtons
+          postId={post.id}
+          status={post.status}
+          convertedId={post.convertedSolution?.id ?? null}
+          aircraft={aircraft}
+          canResolve={canResolveQ}
+          canPublish={canPublishQ}
+        />
+      )}
+      {isQuestion && canFlag && (
+        <div>
+          <FlagPostButton postId={post.id} />
+        </div>
+      )}
 
       {/* Validation status */}
       {validated && activeValidation && (
@@ -197,6 +296,12 @@ export default async function HubPostPage({
               {' '}
               <T k="hbPointsZero" />
             </>
+          )}
+          {activeValidation.reporterPointsAwarded > 0 && post.reporter && (
+            <span className="block mt-1 text-[#166534]">
+              <T k="hbCaseReporter" /> {hubDisplayName(post.reporter)}:{' '}
+              <T k="hbPointsAwarded" vars={{ points: activeValidation.reporterPointsAwarded }} />
+            </span>
           )}
           {activeValidation.note && (
             <span className="block mt-1 text-[#166534]">“{activeValidation.note}”</span>
@@ -219,15 +324,24 @@ export default async function HubPostPage({
           <Section icon={<CircleCheck className="h-4 w-4" />} title={<T k="hbSymptom" />}>
             {post.symptom}
           </Section>
-          <Section icon={<Search className="h-4 w-4" />} title={<T k="hbInvestigation" />}>
-            {post.investigation}
-          </Section>
-          <Section icon={<Target className="h-4 w-4" />} title={<T k="hbRootCause" />}>
-            {post.rootCause}
-          </Section>
-          <Section icon={<Wrench className="h-4 w-4" />} title={<T k="hbFix" />}>
-            {post.fix}
-          </Section>
+          {post.investigation && (
+            <Section
+              icon={<Search className="h-4 w-4" />}
+              title={<T k={isQuestion ? 'hbTriedLabel' : 'hbInvestigation'} />}
+            >
+              {post.investigation}
+            </Section>
+          )}
+          {!isQuestion && post.rootCause && (
+            <Section icon={<Target className="h-4 w-4" />} title={<T k="hbRootCause" />}>
+              {post.rootCause}
+            </Section>
+          )}
+          {!isQuestion && post.fix && (
+            <Section icon={<Wrench className="h-4 w-4" />} title={<T k="hbFix" />}>
+              {post.fix}
+            </Section>
+          )}
           {post.reference && (
             <Section icon={<BookOpen className="h-4 w-4" />} title={<T k="hbReference" />}>
               {post.reference}
@@ -236,15 +350,37 @@ export default async function HubPostPage({
         </CardContent>
       </Card>
 
-      {/* Worked-for-me signal */}
-      <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
-        <CardContent className="pt-5 space-y-2">
-          <WorkedButton postId={post.id} initialMarked={myMark} initialCount={post.workedMarks.length} />
-          <p className="text-xs text-[#64748b]">
-            <T k="hbWorkedNote" />
-          </p>
-        </CardContent>
-      </Card>
+      {/* Resposta vencedora fixada (pergunta resolvida) */}
+      {isQuestion && winningReply && (
+        <Card className="rounded-[30px] border-[#bbf7d0] bg-[#f0fdf4] shadow-sm">
+          <CardContent className="space-y-2 pt-5">
+            <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-[#15803d]">
+              <CheckCircle2 className="h-4 w-4" />
+              <T k="hbWinningAnswer" />
+            </h3>
+            <div className="text-xs text-[#64748b]">
+              <span className="font-semibold text-[#0d213f]">{hubDisplayName(winningReply.author)}</span>{' '}
+              <LevelPins pins={pinsByUser.get(winningReply.authorId) ?? []} /> ·{' '}
+              {winningReply.createdAt.toLocaleDateString('en-CA')}
+            </div>
+            <p className="whitespace-pre-wrap text-sm leading-relaxed text-[#334155]">{winningReply.body}</p>
+          </CardContent>
+        </Card>
+      )}
+
+      {/* Worked-for-me signal — só em soluções; na pergunta, o sinal é
+          a resposta marcada como "a que funcionou". */}
+      {!isQuestion && (
+        <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
+          <CardContent className="pt-5 space-y-2">
+            <WorkedButton postId={post.id} initialMarked={myMark} initialCount={post.workedMarks.length} />
+            <p className="text-xs text-[#64748b]">
+              <T k="hbWorkedNote" />
+            </p>
+            {canFlag && <FlagPostButton postId={post.id} />}
+          </CardContent>
+        </Card>
+      )}
 
       {validateUi}
 
@@ -253,16 +389,36 @@ export default async function HubPostPage({
         <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
           <T k="hbReplies" /> ({post.replies.length})
         </h2>
-        {post.replies.map((r) => (
-          <div key={r.id} className="rounded-2xl border border-[#d7dee8] bg-white px-4 py-3">
-            <div className="text-xs text-[#64748b]">
-              <span className="font-semibold text-[#0d213f]">{hubDisplayName(r.author)}</span>{' '}
-              <LevelPins pins={pinsByUser.get(r.authorId) ?? []} /> ·{' '}
-              {r.createdAt.toLocaleDateString('en-CA')}
+        {post.replies.map((r) => {
+          const isWinning = isQuestion && post.winningReplyId === r.id;
+          return (
+            <div
+              key={r.id}
+              className={
+                isWinning
+                  ? 'rounded-2xl border border-[#bbf7d0] bg-[#f0fdf4] px-4 py-3'
+                  : 'rounded-2xl border border-[#d7dee8] bg-white px-4 py-3'
+              }
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="text-xs text-[#64748b]">
+                  <span className="font-semibold text-[#0d213f]">{hubDisplayName(r.author)}</span>{' '}
+                  <LevelPins pins={pinsByUser.get(r.authorId) ?? []} /> ·{' '}
+                  {r.createdAt.toLocaleDateString('en-CA')}
+                  {isWinning && (
+                    <span className="ml-2 font-semibold text-[#15803d]">
+                      · <T k="hbWinningAnswer" />
+                    </span>
+                  )}
+                </div>
+                {isQuestion && !isResolved && canResolveQ && (
+                  <MarkWorkedButton postId={post.id} replyId={r.id} />
+                )}
+              </div>
+              <p className="mt-1 whitespace-pre-wrap text-sm text-[#334155]">{r.body}</p>
             </div>
-            <p className="mt-1 whitespace-pre-wrap text-sm text-[#334155]">{r.body}</p>
-          </div>
-        ))}
+          );
+        })}
         <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
           <CardContent className="pt-5">
             <ReplyForm postId={post.id} />

@@ -20,6 +20,7 @@ const KIND_STYLE: Record<HubPinDescriptor['kind'], string> = {
   contributor: 'border-[#0b1e3a] bg-[#0b1e3a] text-white',
   specialist: 'border-[#d97706] bg-[#f59e0b] text-[#0b1e3a]',
   founding: 'border-[#d97706] bg-[#0b1e3a] text-white',
+  moderator: 'border-[#0b1e3a] bg-[#1e3a5f] text-white',
   admin: 'border-[#0b1e3a] bg-[#0b1e3a] text-[#fbbf24]',
   fam: 'border-[#d97706] bg-[#fffbeb] text-[#0b1e3a]',
 };
@@ -63,6 +64,13 @@ function PinGlyph({ kind }: { kind: HubPinDescriptor['kind'] }) {
           <path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95L12 2.6z" />
         </svg>
       );
+    case 'moderator':
+      // Escudo simples (moderador nomeado)
+      return (
+        <svg viewBox="0 0 24 24" fill="#f59e0b" className={common} aria-hidden="true">
+          <path d="M12 2.5 4.5 5.4v6.1c0 4.6 3.1 8.4 7.5 10 4.4-1.6 7.5-5.4 7.5-10V5.4L12 2.5z" />
+        </svg>
+      );
     case 'admin':
       // Escudo (admin)
       return (
@@ -102,7 +110,9 @@ export function LevelPin({ pin }: { pin: HubPinDescriptor }) {
             ? t('hbLevelSpecialist')
             : pin.kind === 'founding'
               ? t('hbFoundingMod')
-              : t('pinAdmin');
+              : pin.kind === 'moderator'
+                ? t('hbModerator')
+                : t('pinAdmin');
 
   const title =
     pin.kind === 'fam'

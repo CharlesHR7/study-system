@@ -1,13 +1,14 @@
 import "server-only";
 import ModuleGate from "@/lib/ModuleGate";
+import { ROUTES } from "@/lib/routes";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <ModuleGate
-      licenseId="avionics"
-      moduleId="logbook" // 🔁 AJUSTE CONFORME A PASTA
+      licenseId="e"
+      moduleId="logbook"
       title="Avionics"
-      backHref="/avionics"
+      backHref={ROUTES.e}
     >
       {children}
     </ModuleGate>

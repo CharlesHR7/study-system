@@ -21,6 +21,7 @@ type HubItem = {
   name: string;
   desc: string;
   href: string;
+  note?: string;
 };
 
 export default function SHubPage() {
@@ -36,6 +37,13 @@ export default function SHubPage() {
       name: 'S Rating – Structures',
       desc: 'Structures rating (13–20): sheet metal, tubular, wood/fabric, composites, corrosion, NDT, fluid lines and thermoplastics.',
       href: ROUTES.sRatingStructures,
+    },
+    {
+      id: 'logbook',
+      name: 'Logbook – Maintenance Experience',
+      desc: 'Record tasks by ATA, aircraft and signatories.',
+      href: ROUTES.sLogbook,
+      note: 'TC-style experience logbook — sample tasks, signatory management, print / export ready.',
     },
   ];
 
@@ -93,8 +101,8 @@ export default function SHubPage() {
                 </CardHeader>
 
                 <CardContent className="text-xs text-[#334155]">
-                  Practice, flashcards and test mode using the same AdvancedEngine
-                  workflow.
+                  {it.note ??
+                    'Practice, flashcards and test mode using the same AdvancedEngine workflow.'}
                 </CardContent>
 
                 <CardFooter>

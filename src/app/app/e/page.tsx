@@ -2,9 +2,10 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Radio, BookOpen, ClipboardList, FileText } from 'lucide-react';
+import { Radio, BookOpen, ClipboardList, FileText, ShieldCheck } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 
 import {
   Card,
@@ -38,8 +39,8 @@ export default function EMenuPage() {
           </h1>
 
           <p className="text-sm text-[#334155] max-w-2xl">
-            Access your E-rating study modules or open the TC-style avionics
-            logbook.
+            Access your E-rating study modules and the TC-style avionics
+            logbook — all inside the E Hub.
           </p>
         </div>
       </div>
@@ -87,47 +88,26 @@ export default function EMenuPage() {
           </Card>
         </Link>
 
-        {/* Logbook */}
-        <Link href={ROUTES.eLogbook} className="block">
-          <Card
-            className={[
-              glassCard,
-              'h-full transition-all hover:bg-[#e6ebf1] hover:shadow-md cursor-pointer',
-            ].join(' ')}
-          >
-            {glassOverlays}
-            <div className="relative">
-              <CardHeader>
-                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-[#0d213f]">
-                  <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
-                    <ClipboardList className="h-4 w-4 text-[#0d213f]" />
-                  </span>
-                  E Logbook
-                </CardTitle>
-                <CardDescription className="text-xs md:text-sm text-[#334155]">
-                  TC-style experience logbook for the E rating.
-                </CardDescription>
-              </CardHeader>
-
-              <CardContent className="text-xs text-[#334155]">
-                <ul className="list-disc pl-4 space-y-1">
-                  <li>Official TC sample tasks</li>
-                  <li>Signatory management</li>
-                  <li>Print / export ready</li>
-                </ul>
-              </CardContent>
-
-              <CardFooter>
-                {/* Visual label only — the whole card is the Link
-                    (one control per destination). */}
-                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
-                  Open Logbook
-                </div>
-              </CardFooter>
-            </div>
-          </Card>
-        </Link>
       </div>
+
+      {/* REGS — produto universal (M/E/S): uma entitlement só
+          (regs.core) destrava pra todo mundo. Mesmo cartão e mesmo
+          cadeado da home M. (Balloons não usa REGS — tem o BREGS.) */}
+      <section className="space-y-2">
+        <h2 className="text-sm font-semibold tracking-tight text-[#0d213f]">
+          Shared with all licences
+        </h2>
+        <p className="text-xs text-[#64748b]">
+          REGS is one universal module for the M, E and S licences.
+        </p>
+        <ModuleShortcutCard
+          title="Regulatory Requirements (CARs / REGS)"
+          description="Regulations & standards relevant to AME licensing and maintenance."
+          href={ROUTES.regs}
+          moduleKey="regs.core"
+          icon={<ShieldCheck className="h-4 w-4 text-[#0d213f]" />}
+        />
+      </section>
 
       {/* Study note */}
       <Card className={glassCard}>

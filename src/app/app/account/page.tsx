@@ -59,6 +59,7 @@ type AccountData = {
     isAdmin: boolean;
     isFoundingModerator: boolean;
     pins: HubPinDescriptor[];
+    aircraftList?: { slug: string; name: string }[];
   };
   logbooks: {
     licenceKey: string | null;
@@ -464,7 +465,7 @@ export default function MyAccountPage() {
                 {data.hub.validatedTotal === 0 && (
                   <p>0 {t('acnOf')} 1 {t('acnTowardContributor')}</p>
                 )}
-                {HUB_AIRCRAFT.map((ac) => {
+                {(data.hub.aircraftList ?? HUB_AIRCRAFT).map((ac) => {
                   const n = data.hub.validatedByAircraft[ac.slug] ?? 0;
                   if (n <= 0 || n >= HUB_SPECIALIST_THRESHOLD) return null;
                   return (
@@ -474,7 +475,7 @@ export default function MyAccountPage() {
                   );
                 })}
                 {data.hub.specialistAircraft.map((slug) => {
-                  const ac = HUB_AIRCRAFT.find((a) => a.slug === slug);
+                  const ac = (data.hub.aircraftList ?? HUB_AIRCRAFT).find((a) => a.slug === slug);
                   const n = data.hub.validatedByAircraft[slug] ?? 0;
                   return (
                     <p key={slug}>

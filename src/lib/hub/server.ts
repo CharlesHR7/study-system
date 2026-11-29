@@ -5,7 +5,10 @@ import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
 import { isAdminEmail } from '@/lib/adminAuth';
 import {
+  HUB_CONVERTED_AUTHOR_POINTS,
+  HUB_CONVERTED_REPORTER_POINTS,
   HUB_CREDIT_CENTS_PER_POINT,
+  HUB_POINTS_PER_VALIDATION,
   HUB_SPECIALIST_THRESHOLD,
   hubAircraftShortLabel,
 } from '@/lib/hub/constants';
@@ -45,6 +48,19 @@ export async function hasActiveReviewerGrant(email: string): Promise<boolean> {
   return !!grant;
 }
 
+/** Nomeação de moderador do Hub ativa (tabela HubModerator). */
+export async function hasActiveModeratorAppointment(userId: string): Promise<boolean> {
+  try {
+    const row = await prisma.hubModerator.findFirst({
+      where: { userId, revokedAt: null },
+      select: { id: true },
+    });
+    return !!row;
+  } catch {
+    return false; // tabela ainda não existe (SQL de produção pendente)
+  }
+}
+
 export type HubProfile = {
   validatedTotal: number; // validações finais ativas (não anuladas) recebidas
   validatedByAircraft: Record<string, number>;
@@ -54,7 +70,8 @@ export type HubProfile = {
   couponIssuedCents: number;
   postsCount: number;
   isAdmin: boolean;
-  isFoundingModerator: boolean; // grant ativo ou admin
+  isFoundingModerator: boolean; // grant ativo ou admin (os fundadores)
+  isModerator: boolean; // fundador OU moderador nomeado (poderes de moderação)
 };
 
 /**
@@ -62,7 +79,7 @@ export type HubProfile = {
  * nível, badges por aeronave, pontos (ledger) e crédito de cupom.
  */
 export async function getHubProfile(user: HubUser): Promise<HubProfile> {
-  const [validations, ledgerAgg, issuedAgg, postsCount, founding] = await Promise.all([
+  const [validations, ledgerAgg, issuedAgg, postsCount, founding, appointed] = await Promise.all([
     prisma.hubValidation.findMany({
       where: { post: { authorId: user.id }, annulledAt: null },
       select: { post: { select: { aircraft: true } } },
@@ -77,6 +94,7 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
     }),
     prisma.hubPost.count({ where: { authorId: user.id } }),
     hasActiveReviewerGrant(user.email),
+    hasActiveModeratorAppointment(user.id),
   ]);
 
   const validatedByAircraft: Record<string, number> = {};
@@ -96,6 +114,7 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
   const couponCreditCents = Math.max(0, pointsBalance * HUB_CREDIT_CENTS_PER_POINT);
 
   const isAdmin = isAdminEmail(user.email);
+  const isFoundingModerator = isAdmin || founding;
   return {
     validatedTotal: validations.length,
     validatedByAircraft,
@@ -105,7 +124,8 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
     couponIssuedCents,
     postsCount,
     isAdmin,
-    isFoundingModerator: isAdmin || founding,
+    isFoundingModerator,
+    isModerator: isFoundingModerator || appointed,
   };
 }
 
@@ -119,17 +139,19 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
 export type HubPinDescriptor = import('@/lib/hub/constants').HubPinDescriptor;
 
 export function hubPinDescriptors(
-  profile: Pick<HubProfile, 'isAdmin' | 'isFoundingModerator' | 'validatedTotal' | 'specialistAircraft'>,
-  opts?: { aircraft?: string },
+  profile: Pick<HubProfile, 'isAdmin' | 'isFoundingModerator' | 'isModerator' | 'validatedTotal' | 'specialistAircraft'>,
+  opts?: { aircraft?: string; labels?: Record<string, string> },
 ): HubPinDescriptor[] {
+  const label = (slug: string) => opts?.labels?.[slug] ?? hubAircraftShortLabel(slug);
   const pins: HubPinDescriptor[] = [];
 
   if (profile.isAdmin) pins.push({ kind: 'admin' });
   else if (profile.isFoundingModerator) pins.push({ kind: 'founding' });
+  else if (profile.isModerator) pins.push({ kind: 'moderator' });
 
   if (opts?.aircraft) {
     if (profile.specialistAircraft.includes(opts.aircraft)) {
-      pins.push({ kind: 'specialist', aircraft: hubAircraftShortLabel(opts.aircraft) });
+      pins.push({ kind: 'specialist', aircraft: label(opts.aircraft) });
     } else if (profile.validatedTotal >= 1) {
       pins.push({ kind: 'contributor' });
     } else {
@@ -140,7 +162,7 @@ export function hubPinDescriptors(
 
   if (profile.specialistAircraft.length > 0) {
     for (const slug of profile.specialistAircraft) {
-      pins.push({ kind: 'specialist', aircraft: hubAircraftShortLabel(slug) });
+      pins.push({ kind: 'specialist', aircraft: label(slug) });
     }
   } else if (profile.validatedTotal >= 1) {
     pins.push({ kind: 'contributor' });
@@ -155,16 +177,25 @@ export function hubPinDescriptors(
  * admin, moderador fundador (grant ativo) ou Aircraft Specialist DAQUELA
  * aeronave. Anti-esquema: nunca o autor do post, nunca quem respondeu nele.
  */
-export type ValidateBlockCode = 'own' | 'replied' | 'role';
+export type ValidateBlockCode = 'own' | 'replied' | 'role' | 'reporter';
 
 export async function canValidatePost(
   user: HubUser,
   profile: HubProfile,
-  post: { authorId: string; aircraft: string },
+  post: { authorId: string; aircraft: string; reporterId?: string | null },
   replierIds: string[],
 ): Promise<{ ok: boolean; reason?: string; reasonCode?: ValidateBlockCode }> {
   if (post.authorId === user.id) {
     return { ok: false, reason: 'You cannot validate your own post.', reasonCode: 'own' };
+  }
+  if (post.reporterId && post.reporterId === user.id) {
+    // Quem trouxe o caso ganha 1 ponto se a solução for validada (4+1) —
+    // validar o próprio caso seria validar o próprio prêmio.
+    return {
+      ok: false,
+      reason: 'You reported this case, so you cannot validate its solution.',
+      reasonCode: 'reporter',
+    };
   }
   if (replierIds.includes(user.id)) {
     return {
@@ -173,11 +204,83 @@ export async function canValidatePost(
       reasonCode: 'replied',
     };
   }
-  if (profile.isFoundingModerator) return { ok: true };
+  if (profile.isModerator) return { ok: true };
   if (profile.specialistAircraft.includes(post.aircraft)) return { ok: true };
   return {
     ok: false,
     reason: 'Only a moderator or an Aircraft Specialist of this aircraft can give the final validation.',
     reasonCode: 'role',
   };
+}
+
+// =====================================================================
+// PONTO DE DECISÃO — Pergunta → Solução e a divisão 4+1
+// (Charles, 2026-11-29 — TODA a regra de autoria/prêmio da conversão
+// mora aqui; se um dia ele mudar de ideia, é só este bloco que muda.)
+//
+// 1. AUTORIA: a solução convertida nasce no nome de QUEM RESPONDEU com
+//    o conserto (autor da resposta marcada como "a que funcionou").
+//    Quem PERGUNTOU fica registrado como relator do caso (reporterId).
+// 2. PRÊMIO: pergunta não gera ponto; marca "funcionou" é só sinal.
+//    Na VALIDAÇÃO FINAL de uma solução CONVERTIDA, os 5 pontos se
+//    dividem: 4 pro autor da solução + 1 pro relator — "sem a pergunta
+//    não teria a resposta". Os dois prêmios nascem só na validação, na
+//    mesma transação, e o teto mensal de eventos pontuados (5/mês)
+//    vale pra cada recebedor separadamente.
+// 3. Solução DIRETA (não convertida): 5 pontos inteiros pro autor.
+// =====================================================================
+
+export function hubSolutionAuthorFromQuestion(
+  question: { authorId: string },
+  winningReply: { authorId: string },
+): { authorId: string; reporterId: string } {
+  return { authorId: winningReply.authorId, reporterId: question.authorId };
+}
+
+export function hubValidationAwards(args: {
+  isConverted: boolean;
+  authorPointedThisMonth: number;
+  reporterPointedThisMonth: number;
+  monthlyCap: number;
+}): { authorPoints: number; reporterPoints: number } {
+  if (!args.isConverted) {
+    return {
+      authorPoints:
+        args.authorPointedThisMonth >= args.monthlyCap ? 0 : HUB_POINTS_PER_VALIDATION,
+      reporterPoints: 0,
+    };
+  }
+  return {
+    authorPoints:
+      args.authorPointedThisMonth >= args.monthlyCap ? 0 : HUB_CONVERTED_AUTHOR_POINTS,
+    reporterPoints:
+      args.reporterPointedThisMonth >= args.monthlyCap ? 0 : HUB_CONVERTED_REPORTER_POINTS,
+  };
+}
+
+/**
+ * Escada de privilégios (Charles, 2026-11-29) — quem mexe numa PERGUNTA:
+ * - Marcar/desmarcar a resposta que funcionou (resolver/reabrir): quem
+ *   perguntou, moderador (fundador ou nomeado) ou Especialista DAQUELA
+ *   aeronave.
+ * - Publicar como solução: quem perguntou ou moderador.
+ */
+export function canResolveQuestion(
+  user: HubUser,
+  profile: Pick<HubProfile, 'isModerator' | 'specialistAircraft'>,
+  post: { authorId: string; aircraft: string },
+): boolean {
+  return (
+    post.authorId === user.id ||
+    profile.isModerator ||
+    profile.specialistAircraft.includes(post.aircraft)
+  );
+}
+
+export function canPublishAsSolution(
+  user: HubUser,
+  profile: Pick<HubProfile, 'isModerator'>,
+  post: { authorId: string },
+): boolean {
+  return post.authorId === user.id || profile.isModerator;
 }

@@ -3,7 +3,8 @@ import { NextResponse } from 'next/server';
 
 import { getHubUser } from '@/lib/hub/server';
 import { isAdminEmail } from '@/lib/adminAuth';
-import { HUB_CREDIT_CENTS_PER_POINT, hubAircraftBySlug } from '@/lib/hub/constants';
+import { HUB_CREDIT_CENTS_PER_POINT } from '@/lib/hub/constants';
+import { getHubAircraftNames } from '@/lib/hub/aircraft';
 
 // GET /api/hub-one/admin/validations — log completo de validações (admin)
 // + saldos de pontos/crédito por usuário, pra auditoria e emissão de cupom.
@@ -63,6 +64,7 @@ export async function GET() {
     include: { user: { select: { email: true } } },
   });
 
+  const aircraftNames = await getHubAircraftNames();
   return NextResponse.json({
     ok: true,
     validations: validations.map((v) => ({
@@ -70,11 +72,12 @@ export async function GET() {
       postId: v.post.id,
       postTitle: v.post.title,
       aircraft: v.post.aircraft,
-      aircraftName: hubAircraftBySlug(v.post.aircraft)?.name ?? v.post.aircraft,
+      aircraftName: aircraftNames[v.post.aircraft] ?? v.post.aircraft,
       authorEmail: v.post.author.email,
       validatorEmail: v.validator.email,
       note: v.note,
       pointsAwarded: v.pointsAwarded,
+      reporterPointsAwarded: v.reporterPointsAwarded,
       annulledAt: v.annulledAt?.toISOString() ?? null,
       annulReason: v.annulReason,
       createdAt: v.createdAt.toISOString(),

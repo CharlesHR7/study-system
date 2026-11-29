@@ -21,6 +21,7 @@ type HubItem = {
   name: string;
   desc: string;
   href: string;
+  note?: string;
 };
 
 export default function EHubPage() {
@@ -36,6 +37,13 @@ export default function EHubPage() {
       name: 'E Rating – Avionics (Systems & Theory)',
       desc: 'Communication, navigation, surveillance, autopilot, instruments, power distribution and troubleshooting.',
       href: ROUTES.eRatingAvionics,
+    },
+    {
+      id: 'logbook',
+      name: 'Logbook – Maintenance Experience',
+      desc: 'Record tasks by ATA, aircraft and signatories.',
+      href: ROUTES.eLogbook,
+      note: 'TC-style experience logbook — sample tasks, signatory management, print / export ready.',
     },
   ];
 
@@ -93,8 +101,8 @@ export default function EHubPage() {
                 </CardHeader>
 
                 <CardContent className="text-xs text-[#334155]">
-                  Practice, flashcards and test mode using the same AdvancedEngine
-                  workflow.
+                  {it.note ??
+                    'Practice, flashcards and test mode using the same AdvancedEngine workflow.'}
                 </CardContent>
 
                 <CardFooter>

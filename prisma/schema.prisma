@@ -24,6 +24,12 @@ model User {
   feedbacks Feedback[]
   reviewerGrants ReviewerGrant[]
   hubPosts HubPost[]
+  hubReportedPosts HubPost[] @relation("HubPostReporter")
+  hubAircraftCreated HubAircraft[]
+  hubFlagsMade HubModerationFlag[]
+  hubMergeProposalsMade HubAircraftMergeProposal[]
+  hubModeratorAppointment HubModerator? @relation("HubModeratorUser")
+  hubModeratorAppointmentsMade HubModerator[] @relation("HubModeratorAppointedBy")
   hubReplies HubReply[]
   hubWorkedMarks HubWorkedMark[]
   hubValidationsGiven HubValidation[] @relation("HubValidationValidator")
@@ -273,24 +279,67 @@ model ReviewerGrant {
 // Pontos NUNCA vêm de volume: só da validação final de um moderador.
 // Toda movimentação de pontos passa pelo HubPointsLedger (auditoria total).
 //
+// Espaço de aeronave do Hub One. A lista nasceu como constante de código
+// (HUB_AIRCRAFT) e virou tabela em 2026-11-29: qualquer usuário logado pode
+// abrir um espaço novo (entra no ar na hora); moderador renomeia/funde/
+// desativa. Os 6 espaços originais são a semente (official = true).
+// HubPost.aircraft continua sendo o SLUG (string, sem FK) — fundir dois
+// espaços = reescrever o slug nos posts + desativar a origem.
+model HubAircraft {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  name         String
+  shortLabel   String   // rótulo curto pros pins (ex.: "A220")
+  manufacturer String?
+  note         String?  // descrição livre (espaços da comunidade)
+  official     Boolean  @default(false)
+  active       Boolean  @default(true)
+  createdById  String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  createdBy User? @relation(fields: [createdById], references: [id], onDelete: SetNull)
+
+  @@index([active])
+}
+
 model HubPost {
   id            String   @id @default(cuid())
-  aircraft      String   // slug: "a220" | "a320" | "b767" | "a330" | "b727" | "other"
+  aircraft      String   // slug: "a220" | "a320" | "b767" | "a330" | "b727" | "other" | slug de espaço da comunidade
+  // kind: "solution" (fluxo original) | "question" (Pergunta — Charles, 2026-11-29)
+  kind          String   @default("solution")
+  // status: perguntas usam "open" → "resolved"; soluções ficam "open".
+  status        String   @default("open")
   title         String
   ataChapter    String?
   symptom       String
-  investigation String
-  rootCause     String
-  fix           String
+  // Numa PERGUNTA: investigation = "o que já foi tentado"; rootCause/fix
+  // ficam nulos até existir resposta. Numa SOLUÇÃO continuam obrigatórios
+  // pela validação da API (o banco aceita nulo pra pergunta existir).
+  investigation String?
+  rootCause     String?
+  fix           String?
   reference     String?  // AMM / manual reference (opcional)
   authorId      String
+  // Pergunta resolvida: resposta marcada como "a que funcionou".
+  winningReplyId String?
+  // Solução CONVERTIDA de uma pergunta: quem trouxe o caso (autor da
+  // pergunta). É ele quem recebe 1 dos 5 pontos na validação final (4+1).
+  reporterId    String?
+  // Pergunta de origem desta solução (único: uma pergunta gera no máximo
+  // uma solução convertida).
+  sourceQuestionId String? @unique
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
   author      User            @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  reporter    User?           @relation("HubPostReporter", fields: [reporterId], references: [id], onDelete: SetNull)
+  sourceQuestion HubPost?     @relation("QuestionConversion", fields: [sourceQuestionId], references: [id], onDelete: SetNull)
+  convertedSolution HubPost? @relation("QuestionConversion")
   replies     HubReply[]
   workedMarks HubWorkedMark[]
   validations HubValidation[]
+  flags       HubModerationFlag[]
 
   @@index([aircraft, createdAt])
   @@index([authorId])
@@ -331,7 +380,8 @@ model HubValidation {
   postId        String
   validatorId   String
   note          String?
-  pointsAwarded Int       @default(0) // 0 quando o teto mensal já foi atingido
+  pointsAwarded Int       @default(0) // pontos do AUTOR (0 com o teto mensal atingido); solução convertida: 4
+  reporterPointsAwarded Int @default(0) // solução convertida: 1 pro relator do caso (divisão 4+1)
   annulledAt    DateTime?
   annulledBy    String?
   annulReason   String?
@@ -375,4 +425,61 @@ model HubCouponIssuance {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
+}
+
+// Sinalização de problema pra moderação (Colaborador+; escada de
+// privilégios, Charles 2026-11-29). Fila simples: open → resolved.
+model HubModerationFlag {
+  id         String    @id @default(cuid())
+  postId     String
+  reporterId String
+  reason     String
+  status     String    @default("open") // open | resolved
+  createdAt  DateTime  @default(now())
+  resolvedBy String?
+  resolvedAt DateTime?
+
+  post     HubPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+  reporter User    @relation(fields: [reporterId], references: [id], onDelete: Cascade)
+
+  @@index([status, createdAt])
+  @@index([postId])
+}
+
+// Proposta de fusão de espaço duplicado (Colaborador propõe; moderador
+// executa pela gestão do espaço ou pela fila). pending → done | dismissed.
+model HubAircraftMergeProposal {
+  id         String    @id @default(cuid())
+  sourceSlug String
+  targetSlug String
+  proposerId String
+  note       String?
+  status     String    @default("pending") // pending | done | dismissed
+  createdAt  DateTime  @default(now())
+  resolvedBy String?
+  resolvedAt DateTime?
+
+  proposer User @relation(fields: [proposerId], references: [id], onDelete: Cascade)
+
+  @@index([status, createdAt])
+}
+
+// Moderador do Hub NOMEADO (Charles, 2026-11-29): nomeação SÓ por
+// moderador fundador ou Admin, e o nomeado precisa ser Especialista em
+// pelo menos uma aeronave. Toda nomeação/revogação fica registrada
+// (quem, quem, quando). Admin pode revogar qualquer um a qualquer
+// momento. (Os fundadores são os 8 ReviewerGrant — mecanismo separado.)
+model HubModerator {
+  id          String    @id @default(cuid())
+  userId      String    @unique
+  email       String    // snapshot do e-mail na nomeação
+  appointedBy String    // userId de quem nomeou (fundador ou admin)
+  appointedAt DateTime  @default(now())
+  revokedAt   DateTime?
+  revokedBy   String?
+
+  user        User @relation("HubModeratorUser", fields: [userId], references: [id], onDelete: Cascade)
+  appointedByUser User @relation("HubModeratorAppointedBy", fields: [appointedBy], references: [id], onDelete: Cascade)
+
+  @@index([revokedAt])
 }

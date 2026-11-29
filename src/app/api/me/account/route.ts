@@ -5,6 +5,7 @@ import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
 import { getStripe } from '@/lib/stripe';
 import { getHubProfile, hubPinDescriptors } from '@/lib/hub/server';
+import { getHubAircraftLabels, getHubAircraftList } from '@/lib/hub/aircraft';
 import { hubLevelLabel } from '@/lib/hub/constants';
 
 // Painel completo do usuário ("My Account"): agrega SOMENTE o que o
@@ -135,7 +136,8 @@ export async function GET() {
       postsCount: hubProfile.postsCount,
       isAdmin: hubProfile.isAdmin,
       isFoundingModerator: hubProfile.isFoundingModerator,
-      pins: hubPinDescriptors(hubProfile),
+      pins: hubPinDescriptors(hubProfile, { labels: await getHubAircraftLabels() }),
+      aircraftList: (await getHubAircraftList()).map((a) => ({ slug: a.slug, name: a.name })),
     },
     logbooks: logbookRows.map((lb) => ({
       licenceKey: lb.licenceKey,
