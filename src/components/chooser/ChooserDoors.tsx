@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ChevronRight } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -10,14 +11,24 @@ import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { FAM_COURSES } from '@/lib/fam/courses';
 import type { HubPinDescriptor } from '@/lib/hub/constants';
 import { LevelPins } from '@/components/hub/LevelPin';
-import {
-  EagleEmblem,
-  EasaEmblem,
-  FamEmblem,
-  HarpyEmblem,
-  HubEmblem,
-  MapleLeafEmblem,
-} from '@/components/chooser/Emblems';
+/**
+ * Medalhões das portas (Charles, 2026-11-29): moedas em cores
+ * nacionais com aro dourado, extraídas da arte de referência dele —
+ * substituem os emblemas de linha SVG, que ele reprovou como
+ * amadores. Um medalhão por mundo, no slot de 48px do cartão.
+ */
+function Medallion({ src, alt }: { src: string; alt: string }) {
+  return (
+    <Image
+      src={src}
+      alt={alt}
+      width={48}
+      height={48}
+      className="h-12 w-12 shrink-0"
+      aria-hidden
+    />
+  );
+}
 
 const LICENCE_LABEL: Record<string, string> = {
   m: 'M',
@@ -139,7 +150,7 @@ export default function ChooserDoors({
       {/* AME One — no ar */}
       <Link href={ROUTES.appHub} className="block transition hover:-translate-y-0.5">
         <DoorShell>
-          <DoorHead emblem={<MapleLeafEmblem />} name="AME One" />
+          <DoorHead emblem={<Medallion src="/emblems/ame.png" alt="AME One" />} name="AME One" />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAmeDesc')}</p>
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">{ameState}</p>
         </DoorShell>
@@ -148,7 +159,7 @@ export default function ChooserDoors({
       {/* FAM One — no ar */}
       <Link href={ROUTES.fam} className="block transition hover:-translate-y-0.5">
         <DoorShell>
-          <DoorHead emblem={<FamEmblem />} name="FAM One" />
+          <DoorHead emblem={<Medallion src="/emblems/fam.png" alt="FAM One" />} name="FAM One" />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFamDesc')}</p>
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">{famState}</p>
         </DoorShell>
@@ -163,7 +174,7 @@ export default function ChooserDoors({
         className="block transition hover:-translate-y-0.5"
       >
         <DoorShell>
-          <DoorHead emblem={<HubEmblem />} name="Hub One" />
+          <DoorHead emblem={<Medallion src="/emblems/hub.png" alt="Hub One" />} name="Hub One" />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chHubDesc')}</p>
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <LevelPins pins={hubPins} />
@@ -180,7 +191,7 @@ export default function ChooserDoors({
       {/* FAA One — em breve (porta visível, sem clique) */}
       <div aria-disabled="true">
         <DoorShell muted>
-          <DoorHead emblem={<EagleEmblem />} name="FAA One" badge={t('fmComingSoon')} />
+          <DoorHead emblem={<Medallion src="/emblems/faa.png" alt="FAA One" />} name="FAA One" badge={t('fmComingSoon')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
         </DoorShell>
       </div>
@@ -188,7 +199,7 @@ export default function ChooserDoors({
       {/* ANAC One — em breve */}
       <div aria-disabled="true">
         <DoorShell muted>
-          <DoorHead emblem={<HarpyEmblem />} name="ANAC One" badge={t('fmComingSoon')} />
+          <DoorHead emblem={<Medallion src="/emblems/anac.png" alt="ANAC One" />} name="ANAC One" badge={t('fmComingSoon')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
         </DoorShell>
       </div>
@@ -196,7 +207,7 @@ export default function ChooserDoors({
       {/* EASA One — em breve, o último da fila */}
       <div aria-disabled="true">
         <DoorShell muted>
-          <DoorHead emblem={<EasaEmblem />} name="EASA One" badge={t('fmComingSoon')} />
+          <DoorHead emblem={<Medallion src="/emblems/easa.png" alt="EASA One" />} name="EASA One" badge={t('fmComingSoon')} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
         </DoorShell>
       </div>

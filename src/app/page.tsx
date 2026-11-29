@@ -13,7 +13,6 @@ import {
   BookOpen,
   PenLine,
   FileCheck2,
-  Users,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -488,9 +487,14 @@ export default function HomePage() {
         {/* Hub One teaser */}
         <section className="flex flex-wrap items-center gap-4 rounded-[28px] border-2 border-dashed border-[#d7dee8] bg-[#f7f8fa] p-6 md:p-8">
           <div className="flex items-center gap-4">
-            <div className="h-12 w-12 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
-              <Users className="h-6 w-6 text-[#fbbf24]" />
-            </div>
+            <Image
+              src="/emblems/hub.png"
+              alt="Hub One"
+              width={48}
+              height={48}
+              className="h-12 w-12 shrink-0"
+              aria-hidden
+            />
             <div>
               <div className="font-extrabold text-[#0d213f]">
                 Hub One <span className="ml-1 rounded-full bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold text-[#92400e]">{t('hmHubSoon')}</span>

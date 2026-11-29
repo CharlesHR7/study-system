@@ -1,8 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { redirect } from 'next/navigation';
-import { Landmark, Newspaper } from 'lucide-react';
-
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
 import { getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
@@ -94,9 +92,14 @@ export default async function AppHomePage() {
           <Link href={ROUTES.news} className="block transition hover:-translate-y-0.5">
             <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
               <div className="flex items-center gap-2.5">
-                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0b1e3a]">
-                  <Newspaper className="h-4.5 w-4.5 text-[#f59e0b]" />
-                </span>
+                <Image
+                  src="/emblems/news.png"
+                  alt="Aviation News"
+                  width={48}
+                  height={48}
+                  className="h-12 w-12 shrink-0"
+                  aria-hidden
+                />
                 <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
                   Aviation News
                 </div>
@@ -123,9 +126,14 @@ export default async function AppHomePage() {
           <Link href={ROUTES.history} className="block transition hover:-translate-y-0.5">
             <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
               <div className="flex items-center gap-2.5">
-                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0b1e3a]">
-                  <Landmark className="h-4.5 w-4.5 text-[#f59e0b]" />
-                </span>
+                <Image
+                  src="/emblems/history.png"
+                  alt="History of Aviation"
+                  width={48}
+                  height={48}
+                  className="h-12 w-12 shrink-0"
+                  aria-hidden
+                />
                 <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
                   History of Aviation
                 </div>
