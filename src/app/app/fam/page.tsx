@@ -45,14 +45,14 @@ export default function FamCatalogPage() {
       {/* Live course */}
       <Link href={ROUTES.famA220} className="block">
         <Card className="relative h-full cursor-pointer overflow-hidden rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">
-          <CardHeader className="pb-2">
+          <CardHeader className="px-5 pt-5 pb-1">
             <CardTitle className="flex items-center justify-between gap-2 text-base text-[#0d213f]">
               <span className="flex items-center gap-2">
                 <span className="h-9 w-9 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
                   <Plane className="h-4 w-4 text-white" />
                 </span>
                 <span className="leading-tight">
-                  {FAM_COURSE.aircraft} — {FAM_COURSE.title}
+                  {FAM_COURSE.aircraft} Familiarization
                 </span>
               </span>
               <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
@@ -64,7 +64,7 @@ export default function FamCatalogPage() {
             </CardDescription>
           </CardHeader>
 
-          <CardContent className="pt-0 text-[13px] text-[#334155] space-y-2">
+          <CardContent className="px-5 pt-0 pb-2 text-[13px] text-[#334155] space-y-2">
             <div className="flex flex-wrap gap-2">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs">
                 <BookOpen className="h-3 w-3" /> {FAM_COURSE.moduleCount} modules ·{' '}
@@ -84,7 +84,7 @@ export default function FamCatalogPage() {
             </p>
           </CardContent>
 
-          <CardFooter className="pt-0 flex items-center justify-between gap-3">
+          <CardFooter className="px-5 pt-0 pb-5 flex items-center justify-between gap-3">
             <div className="text-sm text-[#0d213f]">
               <strong>{FAM_COURSE.price}</strong> one-time{' '}
               <span className="text-[#64748b]">

@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Radio, ArrowRight, BookOpen } from 'lucide-react';
+import { Radio, ArrowRight, BookOpen } from 'lucide-react';
 
 import {
   Card,
@@ -66,13 +66,6 @@ export default function EHubPage() {
             Choose what you want to study first.
           </p>
         </div>
-
-        <Button asChild variant="outline" size="sm" className={outlineBtn}>
-          <Link href={ROUTES.e} className="flex items-center gap-2">
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
-        </Button>
       </div>
 
       {/* Hub options */}

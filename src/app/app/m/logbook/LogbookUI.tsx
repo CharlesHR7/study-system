@@ -616,7 +616,7 @@ export default function LogbookUI({ logbookId }: { logbookId: string }) {
           <div className="px-3 pb-2">
             <div className="flex items-center justify-between text-[11px] text-gray-700">
               <div>
-                Progress: <strong>{signedCount}</strong> signed out of{' '}
+                Progress: <strong>{signedCount}</strong> signed off{' '}
                 <strong>{totalApplicable}</strong> applicable
               </div>
               <div>

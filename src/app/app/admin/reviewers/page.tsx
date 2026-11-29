@@ -1,6 +1,10 @@
 'use client';
 
 import React, { Suspense, useCallback, useEffect, useState } from 'react';
+import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
+
+import { ROUTES } from '@/lib/routes';
 
 type Grant = {
   id: string;
@@ -14,6 +18,7 @@ type Grant = {
 
 function ReviewersAdmin() {
   const [grants, setGrants] = useState<Grant[]>([]);
+  const [loading, setLoading] = useState(true);
   const [forbidden, setForbidden] = useState(false);
   const [email, setEmail] = useState('');
   const [days, setDays] = useState(30);
@@ -22,10 +27,14 @@ function ReviewersAdmin() {
   const [msg, setMsg] = useState('');
 
   const load = useCallback(async () => {
-    const r = await fetch('/api/admin/reviewer-grants');
-    if (r.status === 403) { setForbidden(true); return; }
-    const j = await r.json();
-    if (j.ok) setGrants(j.grants);
+    try {
+      const r = await fetch('/api/admin/reviewer-grants');
+      if (r.status === 403) { setForbidden(true); return; }
+      const j = await r.json();
+      if (j.ok) setGrants(j.grants);
+    } finally {
+      setLoading(false);
+    }
   }, []);
 
   useEffect(() => { load(); }, [load]);
@@ -51,14 +60,14 @@ function ReviewersAdmin() {
 
   const [inviteState, setInviteState] = useState<Record<string, string>>({});
   async function invite(email: string) {
-    setInviteState((s) => ({ ...s, [email]: 'Enviando…' }));
+    setInviteState((s) => ({ ...s, [email]: 'Sending…' }));
     const r = await fetch('/api/admin/reviewer-grants/invite', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ email }),
     });
     const j = await r.json().catch(() => ({}));
-    setInviteState((s) => ({ ...s, [email]: j.ok ? 'Convite enviado ✓' : `Falhou: ${j.error ?? 'erro'}` }));
+    setInviteState((s) => ({ ...s, [email]: j.ok ? 'Invite sent ✓' : `Failed: ${j.error ?? 'error'}` }));
   }
 
   if (forbidden) {
@@ -71,6 +80,14 @@ function ReviewersAdmin() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
+      <Link
+        href={ROUTES.appHome}
+        className="inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+      >
+        <ArrowLeft className="h-4 w-4" />
+        <span className="text-sm">Back</span>
+      </Link>
+
       <div>
         <h1 className="text-xl font-bold text-[#0d213f]">Reviewer access</h1>
         <p className="text-sm text-[#64748b]">
@@ -81,12 +98,22 @@ function ReviewersAdmin() {
       </div>
 
       <form onSubmit={grant} className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4 space-y-3">
-        <div className="grid gap-3 sm:grid-cols-[1fr_110px]">
-          <input value={email} onChange={(e) => setEmail(e.target.value)} required type="email"
-            placeholder="colleague@email.com"
-            className="rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]" />
-          <input value={days} onChange={(e) => setDays(Number(e.target.value))} type="number" min={1} max={365}
-            className="rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f]" />
+        <div className="grid gap-3 sm:grid-cols-[1fr_150px]">
+          <div>
+            <label htmlFor="reviewer-email" className="block text-xs font-semibold uppercase tracking-wide text-[#64748b] mb-1">
+              Colleague e-mail
+            </label>
+            <input id="reviewer-email" value={email} onChange={(e) => setEmail(e.target.value)} required type="email"
+              placeholder="colleague@email.com"
+              className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]" />
+          </div>
+          <div>
+            <label htmlFor="reviewer-days" className="block text-xs font-semibold uppercase tracking-wide text-[#64748b] mb-1">
+              Duration (days)
+            </label>
+            <input id="reviewer-days" value={days} onChange={(e) => setDays(Number(e.target.value))} type="number" min={1} max={365}
+              className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f]" />
+          </div>
         </div>
         <input value={note} onChange={(e) => setNote(e.target.value)}
           placeholder="Note (e.g. name — who is this?)"
@@ -114,7 +141,7 @@ function ReviewersAdmin() {
               <>
                 <button onClick={() => invite(g.email)}
                   className="rounded-lg bg-[#0b1e3a] px-3 py-1 text-xs font-semibold text-white hover:bg-[#122e56]">
-                  Enviar convite
+                  Send invite
                 </button>
                 <button onClick={() => revoke(g.id)}
                   className="rounded-lg border border-[#d7dee8] px-3 py-1 text-xs text-[#334155] hover:bg-[#f7f8fa]">
@@ -127,7 +154,11 @@ function ReviewersAdmin() {
             )}
           </div>
         ))}
-        {grants.length === 0 && <p className="text-sm text-[#64748b]">No reviewer access granted yet.</p>}
+        {loading ? (
+          <p className="text-sm text-[#64748b]">Loading reviewer access…</p>
+        ) : grants.length === 0 ? (
+          <p className="text-sm text-[#64748b]">No reviewer access granted yet.</p>
+        ) : null}
       </div>
     </div>
   );

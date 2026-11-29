@@ -1,14 +1,14 @@
 // src/app/app/m/hub/page.tsx
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Plane, Lock, Unlock } from 'lucide-react';
+import { ArrowRight, Plane, Lock, Unlock } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import {
+  canAccessModuleFromState,
   getStudentState,
-  hasModuleFromState,
   type StudentState,
 } from '@/lib/entitlementsClient';
 
@@ -33,6 +33,12 @@ type ModuleItem = {
 export default function MHubPage() {
   const [ready, setReady] = useState(false);
   const [student, setStudent] = useState<StudentState | null>(null);
+
+  const load = useCallback(async (force = false) => {
+    const s = await getStudentState({ force });
+    setStudent(s);
+    setReady(true);
+  }, []);
 
   useEffect(() => {
     let alive = true;
@@ -87,9 +93,13 @@ export default function MHubPage() {
     },
   ];
 
+  // Licence-based check — the SAME source the student area and the module
+  // pages (EntitlementGuard) use. This page previously read the legacy flat
+  // module-grant list, which the reviewer/admin override never populated,
+  // so entitled users saw "Locked" here while modules opened fine.
   const hasModule = (key: string) => {
     if (!ready || !student) return false;
-    return hasModuleFromState(student, key);
+    return canAccessModuleFromState(student, key);
   };
 
   return (
@@ -109,18 +119,6 @@ export default function MHubPage() {
             Unlock modules individually as you need them.
           </p>
         </div>
-
-        <Button
-          asChild
-          size="sm"
-          className="border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-          variant="outline"
-        >
-          <Link href={ROUTES.m} className="flex items-center gap-2">
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
-        </Button>
       </div>
 
       {/* Modules card (dark/glass) */}
@@ -135,13 +133,41 @@ export default function MHubPage() {
         </CardHeader>
 
         <CardContent className="relative space-y-2">
-          {modules.map((m) => {
+          {!ready ? (
+            // Neutral skeleton — no Locked/Unlocked states before data settles.
+            <div className="space-y-2" aria-busy="true">
+              {modules.map((m) => (
+                <div
+                  key={m.id}
+                  className="flex items-center justify-between gap-3 rounded-2xl border border-[#d7dee8] bg-white p-4"
+                >
+                  <div>
+                    <div className="h-4 w-48 animate-pulse rounded bg-[#e6ebf1]" />
+                    <div className="mt-2 h-3 w-64 max-w-full animate-pulse rounded bg-[#eef1f5]" />
+                  </div>
+                  <div className="h-8 w-20 animate-pulse rounded-full bg-[#eef1f5]" />
+                </div>
+              ))}
+            </div>
+          ) : !student ? (
+            <div className="space-y-3 text-sm text-[#64748b]">
+              <p>We could not load your access. Check your connection and try again.</p>
+              <Button
+                size="sm"
+                className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                onClick={() => load(true)}
+              >
+                Try again
+              </Button>
+            </div>
+          ) : (
+            modules.map((m) => {
             const unlocked = hasModule(m.moduleKey);
 
             return (
               <div
                 key={m.id}
-                className="flex flex-col gap-3 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4 md:flex-row md:items-center md:justify-between"
+                className="flex flex-col gap-3 rounded-2xl border border-[#d7dee8] bg-white p-4 md:flex-row md:items-center md:justify-between"
               >
                 <div className="space-y-1">
                   <p className="font-medium text-sm text-[#0d213f]">{m.name}</p>
@@ -150,7 +176,7 @@ export default function MHubPage() {
 
                 <div className="flex items-center justify-between gap-3 md:justify-end">
                   {/* Status badge */}
-                  {!ready ? null : unlocked ? (
+                  {unlocked ? (
                     <Badge className="gap-1 border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]">
                       <Unlock className="h-3 w-3" />
                       Unlocked
@@ -188,7 +214,8 @@ export default function MHubPage() {
                 </div>
               </div>
             );
-          })}
+            })
+          )}
         </CardContent>
       </Card>
     </div>

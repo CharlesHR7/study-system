@@ -3,7 +3,6 @@
 import React from 'react';
 import Link from 'next/link';
 import {
-  ArrowLeft,
   BookOpen,
   ClipboardCheck,
   Lock,
@@ -13,7 +12,6 @@ import {
 } from 'lucide-react';
 
 import { FAM_COURSE, FAM_MODULES } from '@/lib/fam/a220';
-import { ROUTES } from '@/lib/routes';
 import { useFamAccess } from '@/components/fam/FamGate';
 
 import { Badge } from '@/components/ui/badge';
@@ -69,18 +67,6 @@ export default function FamA220CoursePage() {
             ) : null}
           </div>
         </div>
-
-        <Button
-          asChild
-          variant="outline"
-          size="sm"
-          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-        >
-          <Link href={ROUTES.fam} className="flex items-center gap-2">
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
-        </Button>
       </div>
 
       {/* Modules */}
@@ -94,7 +80,7 @@ export default function FamA220CoursePage() {
               key={m.id}
               className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm overflow-hidden"
             >
-              <CardHeader className="pb-2">
+              <CardHeader className="px-5 pt-5 pb-2">
                 <CardTitle className="flex items-center justify-between gap-2 text-base text-[#0d213f]">
                   <span className="leading-tight">
                     <span className="text-[#64748b] font-mono text-sm mr-2">
@@ -133,7 +119,7 @@ export default function FamA220CoursePage() {
                 </CardDescription>
               </CardHeader>
 
-              <CardContent className="space-y-3">
+              <CardContent className="space-y-3 px-5 pb-5 pt-0">
                 <details className="group">
                   <summary className="inline-flex cursor-pointer items-center gap-1 text-xs font-medium text-[#1d4ed8] hover:underline list-none">
                     <ChevronDown className="h-3.5 w-3.5 transition-transform group-open:rotate-180" />
@@ -164,7 +150,7 @@ export default function FamA220CoursePage() {
                   >
                     <Link href={`/app/fam/a220/${m.id}/test`}>
                       <ClipboardCheck className="h-4 w-4 mr-2" />
-                      Take the test ({m.questionCount} Q)
+                      Take the test ({m.questionCount} questions)
                     </Link>
                   </Button>
                 </div>

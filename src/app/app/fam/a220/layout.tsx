@@ -1,17 +1,9 @@
 import 'server-only';
-import AppShell from '@/components/AppShell';
-import { ROUTES } from '@/lib/routes';
 
+// Passthrough on purpose: the parent FAM layout already renders the single
+// AppShell (one back link, one header) for the whole /app/fam subtree.
+// This layout previously rendered a SECOND nested AppShell, which gave the
+// A220 pages three back buttons and nested-card blank bands.
 export default function FamA220Layout({ children }: { children: React.ReactNode }) {
-  return (
-    <AppShell
-      title="FAM One — A220"
-      subtitle="Airbus A220 familiarization: lessons + tests"
-      backHref={ROUTES.fam}
-      backLabel="Back to FAM One"
-      maxWidthClass="max-w-6xl"
-    >
-      {children}
-    </AppShell>
-  );
+  return <>{children}</>;
 }

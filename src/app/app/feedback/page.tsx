@@ -1,8 +1,11 @@
 'use client';
 
 import React, { Suspense, useState } from 'react';
+import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
 import { useSearchParams } from 'next/navigation';
 import { useLang } from '@/lib/i18n';
+import { ROUTES } from '@/lib/routes';
 
 type Tab = 'question' | 'exam' | 'general';
 
@@ -63,24 +66,42 @@ function FeedbackForm() {
 
   if (sent) {
     return (
-      <div className="max-w-xl mx-auto p-6 space-y-3">
-        <h1 className="text-xl font-bold">{t('fbThanksTitle')}</h1>
-        <p className="text-sm opacity-80">
-          {t('fbThanksBody')}
-        </p>
+      <div className="max-w-xl mx-auto p-6">
+        <div className="rounded-[30px] border border-[#d7dee8] bg-white shadow-sm p-6 space-y-3">
+          <h1 className="text-xl font-bold text-[#0d213f]">{t('fbThanksTitle')}</h1>
+          <p className="text-sm text-[#64748b]">
+            {t('fbThanksBody')}
+          </p>
+          <Link
+            href={ROUTES.appHome}
+            className="inline-flex items-center gap-2 text-sm font-medium text-[#0d213f] hover:underline"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Back
+          </Link>
+        </div>
       </div>
     );
   }
 
   const inputCls =
-    'w-full rounded-lg bg-[#f7f8fa] border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder-white/40';
+    'w-full rounded-lg bg-[#f7f8fa] border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]';
   const labelCls = 'block text-xs font-semibold uppercase tracking-wide opacity-70 mb-1';
 
   return (
-    <div className="max-w-xl mx-auto p-6 space-y-5">
+    <div className="max-w-xl mx-auto p-6">
+      <Link
+        href={ROUTES.appHome}
+        className="mb-4 inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+      >
+        <ArrowLeft className="h-4 w-4" />
+        <span className="text-sm">Back</span>
+      </Link>
+
+      <div className="rounded-[30px] border border-[#d7dee8] bg-white shadow-sm p-6 space-y-5">
       <div>
-        <h1 className="text-xl font-bold">{t('fbTitle')}</h1>
-        <p className="text-sm opacity-80">
+        <h1 className="text-xl font-bold text-[#0d213f]">{t('fbTitle')}</h1>
+        <p className="text-sm text-[#64748b]">
           {t('fbSubtitle')}
         </p>
       </div>
@@ -215,7 +236,7 @@ function FeedbackForm() {
           />
         </div>
 
-        {error && <p className="text-sm text-red-400">{error}</p>}
+        {error && <p className="text-sm text-red-600">{error}</p>}
 
         <button
           type="submit"
@@ -225,6 +246,7 @@ function FeedbackForm() {
           {busy ? t('fbSending') : t('fbSend')}
         </button>
       </form>
+      </div>
     </div>
   );
 }

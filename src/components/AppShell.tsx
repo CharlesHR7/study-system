@@ -1,5 +1,5 @@
 import React from "react";
-import Link from "next/link";
+import AppShellHeader from "@/components/AppShellHeader";
 
 type AppShellProps = {
   title?: string;
@@ -32,28 +32,12 @@ export default function AppShell({
             {/* Scroll area */}
             <div className="flex-1 overflow-y-auto overflow-x-hidden scrollbar-none">
               <div className="p-5 md:p-8 space-y-4">
-                {(title || subtitle) && (
-                  <div className="flex items-center justify-between gap-3">
-                    <Link
-                      href={backHref}
-                      className="inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-                    >
-                      <span className="text-sm">←</span>
-                      <span className="text-sm">{backLabel}</span>
-                    </Link>
-
-                    <div className="text-right">
-                      {title && (
-                        <div className="text-sm font-semibold text-[#0d213f]">
-                          {title}
-                        </div>
-                      )}
-                      {subtitle && (
-                        <div className="text-xs text-[#64748b]">{subtitle}</div>
-                      )}
-                    </div>
-                  </div>
-                )}
+                <AppShellHeader
+                  title={title}
+                  subtitle={subtitle}
+                  backHref={backHref}
+                  backLabel={backLabel}
+                />
 
                 {children}
 

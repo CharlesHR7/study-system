@@ -85,11 +85,14 @@ export async function GET() {
 
   // Acesso temporário de validador: grant ativo (por e-mail, sem revogação,
   // dentro do prazo) eleva todas as licenças a premium enquanto durar.
+  // Admin (ADMIN_EMAILS) recebe o mesmo override — determinístico, sem
+  // depender de linhas legadas no banco.
   const me = await prisma.user.findUnique({
     where: { id: userId },
     select: { email: true },
   });
   let reviewer: { active: boolean; expiresAt?: string } = { active: false };
+  let hasOverride = isAdminEmail(me?.email);
   if (me?.email) {
     const grant = await prisma.reviewerGrant.findFirst({
       where: {
@@ -101,16 +104,45 @@ export async function GET() {
     });
     if (grant) {
       reviewer = { active: true, expiresAt: grant.expiresAt.toISOString() };
-      // O override de validador cobre também a linha FAM One (produto fam-a220).
-      for (const lic of ['m', 'e', 's', 'balloons', 'regs', 'fam-a220']) {
-        licenseEntitlements[lic] = {
-          plan: 'premium',
-          flashcards: 'unlimited',
-          practice: 'unlimited',
-          test: 'unlimited',
-          logbook: true,
-        };
-      }
+      hasOverride = true;
+    }
+  }
+
+  if (hasOverride) {
+    // O override de validador cobre também a linha FAM One (produto fam-a220).
+    for (const lic of ['m', 'e', 's', 'balloons', 'regs', 'fam-a220']) {
+      licenseEntitlements[lic] = {
+        plan: 'premium',
+        flashcards: 'unlimited',
+        practice: 'unlimited',
+        test: 'unlimited',
+        logbook: true,
+      };
+    }
+
+    // IMPORTANTE (consistência): consumidores legados leem a lista plana
+    // `entitlements` (linhas Entitlement criadas pelo fluxo antigo de
+    // créditos), enquanto o restante do app lê `licenseEntitlements`.
+    // Sem sintetizar a lista plana aqui, o MESMO usuário premium aparecia
+    // "Unlocked" nas páginas de módulo e "Locked" nos hubs de licença.
+    // Com o override, emitimos as duas visões — sempre idênticas.
+    const OVERRIDE_MODULE_KEYS = [
+      'regs.core',
+      'm.standard-practices',
+      'm.airframe',
+      'm.powerplant',
+      'm.logbook',
+      'e.standard-practices',
+      'e.rating-avionics',
+      'e.logbook',
+      's.standard-practices',
+      's.rating-structures',
+      's.logbook',
+      'balloons.bregs',
+      'balloons.logbook',
+    ];
+    for (const k of OVERRIDE_MODULE_KEYS) {
+      if (!entitlements.includes(k)) entitlements.push(k);
     }
   }
 

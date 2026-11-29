@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, BookOpen, Wrench } from 'lucide-react';
+import { ArrowRight, BookOpen, Wrench } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -66,13 +66,6 @@ export default function SHubPage() {
             Choose what you want to study first.
           </p>
         </div>
-
-        <Button asChild variant="outline" size="sm" className={outlineBtn}>
-          <Link href={ROUTES.s} className="flex items-center gap-2">
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
-        </Button>
       </div>
 
       {/* Hub options */}

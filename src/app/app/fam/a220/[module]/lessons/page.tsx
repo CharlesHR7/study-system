@@ -27,6 +27,20 @@ export default async function FamLessonsPage({
 
   const sections = await loadLessonSections(num);
 
+  // The markdown files open with their own H1 (the module title), which
+  // duplicates this page's H1 heading. Strip it render-side — the lesson
+  // content files themselves are not edited.
+  const displaySections = sections
+    .map((s) =>
+      s.title === null
+        ? { ...s, html: s.html.replace(/<h1[^>]*>[\s\S]*?<\/h1>/, '') }
+        : s,
+    )
+    // If an intro was only the H1, don't render an empty card for it.
+    .filter(
+      (s) => s.title !== null || s.html.replace(/<[^>]+>/g, '').trim().length > 0,
+    );
+
   const prev = num > 0 ? getFamModule(num - 1) : undefined;
   const next = num < FAM_MODULES.length - 1 ? getFamModule(num + 1) : undefined;
 
@@ -34,9 +48,29 @@ export default async function FamLessonsPage({
 
   return (
     <FamGate moduleNum={num} title={title}>
-      <div className="space-y-6">
+      {/* Page-scoped typography override: the rendered lesson markdown must
+          use the site sans (Inter), never a serif fallback. Scoped here —
+          globals.css is intentionally untouched. Code keeps its mono. */}
+      <style>{`
+        .fam-lessons .lesson-prose,
+        .fam-lessons .lesson-prose p,
+        .fam-lessons .lesson-prose li,
+        .fam-lessons .lesson-prose h1,
+        .fam-lessons .lesson-prose h2,
+        .fam-lessons .lesson-prose h3,
+        .fam-lessons .lesson-prose h4,
+        .fam-lessons .lesson-prose td,
+        .fam-lessons .lesson-prose th,
+        .fam-lessons .lesson-prose blockquote {
+          font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        }
+        .fam-lessons .lesson-prose code {
+          font-family: 'IBM Plex Mono', ui-monospace, monospace;
+        }
+      `}</style>
+      <div className="fam-lessons space-y-6">
         {/* Header */}
-        <div className="space-y-2">
+        <div className="space-y-3">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
             <BookOpen className="h-3 w-3" />
             <span>
@@ -49,31 +83,31 @@ export default async function FamLessonsPage({
             {mod.title}
           </h1>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="text-sm text-[#334155]">
               {mod.lessonCount} lessons · then check yourself with the module test.
             </p>
             <Button
               asChild
               size="sm"
-              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              className="shrink-0 border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
               <Link href={`/app/fam/a220/${mod.id}/test`}>
                 <ClipboardCheck className="h-4 w-4 mr-2" />
-                Take the test ({mod.questionCount} Q)
+                Take the test ({mod.questionCount} questions)
               </Link>
             </Button>
           </div>
 
           {/* Section index */}
-          <div className="flex flex-wrap gap-1.5 pt-1">
-            {sections
+          <div className="flex flex-wrap gap-1.5 pt-1 pb-1">
+            {displaySections
               .filter((s) => s.title)
               .map((s) => (
                 <a
                   key={s.id}
                   href={`#${s.id}`}
-                  className="rounded-full border border-[#d7dee8] bg-white px-2.5 py-1 text-[11px] text-[#334155] hover:bg-[#f7f8fa]"
+                  className="max-w-[240px] truncate whitespace-nowrap rounded-full border border-[#d7dee8] bg-white px-2.5 py-1 text-[11px] text-[#334155] hover:bg-[#f7f8fa]"
                 >
                   {s.title!.replace(/^Lesson\s+/, '')}
                 </a>
@@ -83,7 +117,7 @@ export default async function FamLessonsPage({
 
         {/* Lesson sections */}
         <div className="space-y-6">
-          {sections.map((s) => (
+          {displaySections.map((s) => (
             <section
               key={s.id}
               id={s.id}

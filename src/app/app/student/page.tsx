@@ -106,7 +106,7 @@ function ChoosePlan({
   return (
     <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
       <div className="mb-2 text-xs text-[#64748b]">
-        Choose plan (dev / no billing yet)
+        Choose plan
       </div>
 
       <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
@@ -174,8 +174,7 @@ export default function StudentPage() {
   }, [student]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-primary/5 via-background to-secondary/5 p-4 py-8">
-      <div className="mx-auto w-full max-w-5xl space-y-4">
+    <div className="mx-auto w-full max-w-5xl space-y-4">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <div className="text-sm text-[#64748b]">Student Area</div>
@@ -193,7 +192,7 @@ export default function StudentPage() {
               variant="outline"
               className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
               onClick={() => refresh(true)}
-              disabled={refreshing}
+              disabled={!ready || refreshing}
             >
               {refreshing ? 'Refreshing…' : 'Refresh'}
             </Button>
@@ -207,13 +206,47 @@ export default function StudentPage() {
           </div>
         </div>
 
-        <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-          <CardContent className="p-4 text-sm text-[#64748b]">
+        {/* While entitlements load, show a neutral skeleton — never render
+            ownership / "Not owned" / "Locked" states before the data settles. */}
+        {!ready ? (
+          <div className="space-y-4" aria-busy="true">
+            <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+              <CardContent className="px-5 py-4 text-sm text-[#64748b]">
+                Loading your licences…
+              </CardContent>
+            </Card>
+            {LICENSES.map((lic) => (
+              <Card
+                key={lic.id}
+                className="rounded-[30px] border-[#d7dee8] bg-white"
+              >
+                <CardContent className="px-5 py-4">
+                  <div className="h-4 w-44 animate-pulse rounded bg-[#e6ebf1]" />
+                  <div className="mt-2 h-3 w-72 max-w-full animate-pulse rounded bg-[#eef1f5]" />
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        ) : !student ? (
+          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+            <CardContent className="space-y-3 px-5 py-4 text-sm text-[#64748b]">
+              <p>We could not load your licences. Check your connection and try again.</p>
+              <Button
+                size="sm"
+                className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                onClick={() => refresh(true)}
+                disabled={refreshing}
+              >
+                {refreshing ? 'Refreshing…' : 'Try again'}
+              </Button>
+            </CardContent>
+          </Card>
+        ) : (
+          <>
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <CardContent className="px-5 py-3 text-sm text-[#64748b]">
             Owned licences:{' '}
             <span className="text-[#0d213f]">{ownedCount}</span> / {LICENSES.length}
-            {ready ? null : (
-              <span className="ml-2 text-[#64748b]">Loading…</span>
-            )}
           </CardContent>
         </Card>
 
@@ -229,9 +262,9 @@ export default function StudentPage() {
             return (
               <Card
                 key={lic.id}
-                className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md"
+                className="rounded-[30px] border-[#d7dee8] bg-white"
               >
-                <CardHeader className="pb-2">
+                <CardHeader className="px-5 pt-4 pb-2">
                   <div className="flex items-start justify-between gap-3">
                     <div>
                       <CardTitle className="flex items-center gap-2 text-[#0d213f]">
@@ -288,7 +321,7 @@ export default function StudentPage() {
                   </div>
                 </CardHeader>
 
-                <CardContent className="space-y-3">
+                <CardContent className="space-y-3 px-5 pb-4 pt-0">
                   {!owned ? (
                     <ChoosePlan licenseId={lic.id} onDone={() => refresh(true)} />
                   ) : (
@@ -315,7 +348,8 @@ export default function StudentPage() {
             );
           })}
         </div>
-      </div>
+          </>
+        )}
     </div>
   );
 }

@@ -20,6 +20,7 @@ export type StudentState = {
 
 let _cache: StudentState | null = null;
 let _inflight: Promise<StudentState | null> | null = null;
+let _reqSeq = 0;
 
 function normKey(s: string) {
   return String(s ?? '').trim().toLowerCase().replace(/_/g, '-');
@@ -41,7 +42,13 @@ export async function getStudentState(opts?: { force?: boolean }): Promise<Stude
   const force = !!opts?.force;
 
   if (!force && _cache) return _cache;
-  if (!force && _inflight) return _inflight;
+  // Dedupe: concurrent callers (forced or not) share ONE in-flight request.
+  // Previously a forced call started a second fetch that raced the first to
+  // write _cache, so two components mounting together could settle on
+  // different snapshots of the same account.
+  if (_inflight) return _inflight;
+
+  const reqId = ++_reqSeq;
 
   _inflight = (async () => {
     try {
@@ -73,12 +80,15 @@ export async function getStudentState(opts?: { force?: boolean }): Promise<Stude
         products,
       };
 
-      _cache = next;
+      // Only the most recent request may populate the cache, and a failed
+      // fetch (null) never does — a transient failure must not poison the
+      // snapshot other components read.
+      if (reqId === _reqSeq) _cache = next;
       return next;
     } catch {
       return null;
     } finally {
-      _inflight = null;
+      if (_inflight !== null) _inflight = null;
     }
   })();
 
@@ -130,6 +140,7 @@ export async function hasModule(moduleKey: string): Promise<boolean> {
 export function clearStudentCache() {
   _cache = null;
   _inflight = null;
+  _reqSeq++; // invalidate any in-flight request so it cannot refill the cache
 }
 
 export function getLicenseExperience(state: StudentState | null, licenseId: string) {

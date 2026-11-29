@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Wind, FileText, ArrowLeft, BookOpen, ClipboardList } from 'lucide-react';
+import { Wind, FileText, BookOpen, ClipboardList } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -36,18 +36,6 @@ export default function BalloonsMenuPage() {
             experience logbook for the B rating.
           </p>
         </div>
-
-        <Button
-          asChild
-          variant="outline"
-          size="sm"
-          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-        >
-          <Link href={ROUTES.appHub} className="flex items-center gap-2">
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
-        </Button>
       </div>
 
       {/* Primary actions */}
