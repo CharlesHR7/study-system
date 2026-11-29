@@ -40,13 +40,25 @@ function ReviewersAdmin() {
     });
     const j = await r.json().catch(() => ({}));
     setBusy(false);
-    if (j.ok) { setMsg(`Access granted to ${email} for ${days} days.`); setEmail(''); setNote(''); load(); }
+    if (j.ok) { setMsg(`Access granted to ${email} for ${days} days.${j.inviteSent ? ' Invite email sent.' : ''}`); setEmail(''); setNote(''); load(); }
     else setMsg(j.error ?? 'Something went wrong.');
   }
 
   async function revoke(id: string) {
     await fetch(`/api/admin/reviewer-grants?id=${id}`, { method: 'DELETE' });
     load();
+  }
+
+  const [inviteState, setInviteState] = useState<Record<string, string>>({});
+  async function invite(email: string) {
+    setInviteState((s) => ({ ...s, [email]: 'Enviando…' }));
+    const r = await fetch('/api/admin/reviewer-grants/invite', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email }),
+    });
+    const j = await r.json().catch(() => ({}));
+    setInviteState((s) => ({ ...s, [email]: j.ok ? 'Convite enviado ✓' : `Falhou: ${j.error ?? 'erro'}` }));
   }
 
   if (forbidden) {
@@ -99,10 +111,19 @@ function ReviewersAdmin() {
               {status(g)}
             </span>
             {status(g) === 'Active' && (
-              <button onClick={() => revoke(g.id)}
-                className="rounded-lg border border-[#d7dee8] px-3 py-1 text-xs text-[#334155] hover:bg-[#f7f8fa]">
-                Revoke
-              </button>
+              <>
+                <button onClick={() => invite(g.email)}
+                  className="rounded-lg bg-[#0b1e3a] px-3 py-1 text-xs font-semibold text-white hover:bg-[#122e56]">
+                  Enviar convite
+                </button>
+                <button onClick={() => revoke(g.id)}
+                  className="rounded-lg border border-[#d7dee8] px-3 py-1 text-xs text-[#334155] hover:bg-[#f7f8fa]">
+                  Revoke
+                </button>
+                {inviteState[g.email] && (
+                  <span className="w-full text-xs text-[#64748b]">{inviteState[g.email]}</span>
+                )}
+              </>
             )}
           </div>
         ))}

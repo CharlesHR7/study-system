@@ -3,6 +3,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { cookies } from 'next/headers';
 import { verifySignedSession } from '@/lib/auth';
 import { isAdminEmail } from '@/lib/adminAuth';
+import { sendModeratorInvite } from '@/lib/moderatorInvite';
 
 // Admin: concede, lista e revoga acessos temporários de validador.
 async function adminUser() {
@@ -45,7 +46,8 @@ export async function POST(req: NextRequest) {
       expiresAt: new Date(Date.now() + days * 24 * 60 * 60 * 1000),
     },
   });
-  return NextResponse.json({ ok: true, grant });
+  const invite = await sendModeratorInvite(grant.email, grant.expiresAt);
+  return NextResponse.json({ ok: true, grant, inviteSent: invite.ok, inviteError: invite.ok ? undefined : invite.error });
 }
 
 export async function DELETE(req: NextRequest) {
