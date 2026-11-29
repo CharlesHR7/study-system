@@ -4,15 +4,16 @@ import { ArrowLeft, ArrowRight, BookOpen, ClipboardCheck } from 'lucide-react';
 
 import { getFamModule, parseFamModuleParam, FAM_MODULES } from '@/lib/fam/a220';
 import { loadLessonSections } from '@/lib/fam/lessons';
+import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import FamGate from '@/components/fam/FamGate';
 
 import { Button } from '@/components/ui/button';
 
-export function generateStaticParams() {
-  return FAM_MODULES.map((m) => ({ module: m.id }));
-}
+// Lesson text is rendered per-request: paid modules (02–12) must never be
+// baked into a static page that any visitor can download (audit A2).
+export const dynamic = 'force-dynamic';
 
 export default async function FamLessonsPage({
   params,
@@ -25,6 +26,22 @@ export default async function FamLessonsPage({
 
   const mod = getFamModule(num);
   if (!mod) notFound();
+
+  // Server-side entitlement gate: the lesson HTML is only loaded (and only
+  // sent to the browser) when this session may access the module. For
+  // everyone else the FamGate locked card renders instead — with no lesson
+  // content anywhere in the payload.
+  const sessionUser = await getSessionUser();
+  const access = sessionUser ? await getUserAccess(sessionUser) : null;
+  const entitled = !!access && canAccessFamModule(access, num);
+
+  if (!entitled) {
+    return (
+      <FamGate moduleNum={num} moduleTitle={mod.title}>
+        <div />
+      </FamGate>
+    );
+  }
 
   const sections = await loadLessonSections(num);
 

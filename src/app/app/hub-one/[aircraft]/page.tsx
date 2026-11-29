@@ -32,7 +32,7 @@ export default async function HubAircraftPage({
     take: 100,
     include: {
       author: { select: { email: true, username: true } },
-      validation: { select: { annulledAt: true } },
+      validations: { select: { annulledAt: true } },
       _count: { select: { replies: true, workedMarks: true } },
     },
   });
@@ -75,7 +75,7 @@ export default async function HubAircraftPage({
       ) : (
         <div className="space-y-2">
           {posts.map((p) => {
-            const validated = !!p.validation && !p.validation.annulledAt;
+            const validated = p.validations.some((v) => !v.annulledAt);
             return (
               <Link
                 key={p.id}

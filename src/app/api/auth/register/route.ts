@@ -12,6 +12,13 @@ export async function POST(req: Request) {
     );
   }
 
+  if (String(password).length < 8) {
+    return NextResponse.json(
+      { message: 'Password must be at least 8 characters.' },
+      { status: 400 },
+    );
+  }
+
   const normalizedEmail = String(email).trim().toLowerCase();
   const normalizedUsername = username ? String(username).trim() : null;
 
@@ -27,8 +34,6 @@ export async function POST(req: Request) {
       email: normalizedEmail,
       username: normalizedUsername,
       passwordHash,
-      creditAccount: { create: { balance: 10 } },
-      creditLedger: { create: { delta: 10, reason: 'Welcome credits' } },
       // Default plan experience (does NOT unlock any modules by itself)
       licenseEntitlements: {
         createMany: {

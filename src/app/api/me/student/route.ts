@@ -33,11 +33,6 @@ export async function GET() {
 
   const userId = session.userId;
 
-  const acct = await prisma.creditAccount.findUnique({
-    where: { userId },
-    select: { balance: true },
-  });
-
   const entRows = await prisma.entitlement.findMany({
     where: { userId, granted: true },
     select: { moduleKey: true },
@@ -159,7 +154,6 @@ export async function GET() {
 
   return NextResponse.json({
     ok: true,
-    credits: acct?.balance ?? 0,
     entitlements,
     licenseEntitlements,
     products,

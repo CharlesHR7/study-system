@@ -1,9 +1,20 @@
 import { NextResponse } from 'next/server';
-import crypto from 'crypto';
 import { prisma } from '@/lib/prisma';
+import { generateRawToken, hashToken } from '@/lib/token';
 import { resend } from '@/lib/resend';
+import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
 
+// Pre-launch audit A3: sending a verification invite requires a session
+// AND ownership of the signatory's logbook, and the token is now stored
+// HASHED only (the raw token exists solely in the emailed link), matching
+// the legacy family's pattern. The verify route accepts the hash lookup,
+// so the flow is unchanged for the signatory.
 export async function POST(req: Request) {
+  const user = await getSessionUser();
+  if (!user) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
   const body = await req.json().catch(() => null);
   if (!body) return NextResponse.json({ error: 'Invalid JSON' }, { status: 400 });
 
@@ -13,17 +24,23 @@ export async function POST(req: Request) {
   const signatory = await prisma.signatory.findUnique({ where: { id: signatoryId } });
   if (!signatory) return NextResponse.json({ error: 'Signatory not found' }, { status: 404 });
 
+  const { owned } = await getOwnedLogbook(user.id, signatory.logbookId);
+  if (!owned) {
+    return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+  }
+
   const email = (signatory.email || '').trim();
   if (!email) return NextResponse.json({ error: 'Signatory email missing' }, { status: 400 });
 
-  // gera token
-  const token = crypto.randomBytes(24).toString('hex');
+  // gera token (bruto só no link; no banco fica o hash)
+  const token = generateRawToken();
   const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 7); // 7 dias
 
   await prisma.signatoryVerificationRequest.create({
     data: {
       signatoryId: signatory.id,
-      token,
+      token: null,
+      tokenHash: hashToken(token),
       expiresAt,
       status: 'SENT',
     },

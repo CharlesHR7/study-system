@@ -31,7 +31,6 @@ import {
 import {
   canAccessModuleFromState,
   getStudentState,
-  hasModuleFromState,
   hasProductPremium,
   type StudentState,
 } from '@/lib/entitlementsClient';
@@ -154,13 +153,10 @@ export default function StudyChooserPage() {
     };
   }, []);
 
-  // Credits system is deprecated in the licence-first model.
-
+  // Access comes ONLY from the licence-plan map (single source of truth).
   const calcStatus = (keys: string[]) => {
     if (!ready) return { unlocked: 0, total: keys.length };
-    const unlocked = keys.filter(
-      (k) => canAccessModuleFromState(student, k) || hasModuleFromState(student, k)
-    ).length;
+    const unlocked = keys.filter((k) => canAccessModuleFromState(student, k)).length;
     return { unlocked, total: keys.length };
   };
 

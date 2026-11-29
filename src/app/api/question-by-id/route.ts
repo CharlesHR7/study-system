@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 import fs from 'fs/promises';
 import path from 'path';
 
+import { getSessionUser, getUserAccess, canAccessModule, canAccessFamModule } from '@/lib/serverAuth';
+
 type Normalized = {
   qid: string;
   examCode?: string;
@@ -118,11 +120,13 @@ function normalizeQuestion(raw: any): Normalized | null {
   return null;
 }
 
-let cache: Map<string, Normalized> | null = null;
+type IndexedQuestion = { q: Normalized; rel: string };
+
+let cache: Map<string, IndexedQuestion> | null = null;
 let builtAt = 0;
 
 async function buildIndex() {
-  const map = new Map<string, Normalized>();
+  const map = new Map<string, IndexedQuestion>();
   const files = await listJsonFilesRecursive(DATA_DIR);
 
   for (const file of files) {
@@ -130,13 +134,14 @@ async function buildIndex() {
       const rawText = await fs.readFile(file, 'utf-8');
       const parsed = JSON.parse(rawText);
       const items = Array.isArray(parsed) ? parsed : [parsed];
+      const rel = path.relative(DATA_DIR, file).split(path.sep).join('/');
 
       for (const it of items) {
         const norm = normalizeQuestion(it);
         if (!norm) continue;
 
         const key = normalizeKey(norm.qid);
-        if (!map.has(key)) map.set(key, norm);
+        if (!map.has(key)) map.set(key, { q: norm, rel });
       }
     } catch {
       // ignore
@@ -155,7 +160,28 @@ async function getIndex() {
   return cache;
 }
 
+// Which entitlement scope a question file belongs to, from its path under
+// data/: fam/a220/module-NN/* -> FAM module NN; m|e|s|regs|bregs/* -> licence.
+function scopeForRel(rel: string): { kind: 'fam'; module: number } | { kind: 'licence'; moduleKey: string } | null {
+  const fam = rel.match(/^fam\/a220\/module-(\d{1,2})\//);
+  if (fam) return { kind: 'fam', module: Number(fam[1]) };
+  const lic = rel.match(/^(m|e|s|regs|bregs)\//);
+  if (lic) {
+    const licenseId = lic[1] === 'bregs' ? 'balloons' : lic[1];
+    return { kind: 'licence', moduleKey: `${licenseId}.core` };
+  }
+  return null;
+}
+
 export async function GET(req: Request) {
+  // Pre-launch audit A2: this endpoint used to answer ANY id — correct
+  // answer and explanation included — with no login at all. It now follows
+  // the same session + entitlement rule as the study decks.
+  const user = await getSessionUser();
+  if (!user) {
+    return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
+  }
+
   const { searchParams } = new URL(req.url);
   const id = searchParams.get('id');
   if (!id) {
@@ -170,5 +196,16 @@ export async function GET(req: Request) {
     return NextResponse.json({ ok: false, error: 'Not found' }, { status: 404 });
   }
 
-  return NextResponse.json({ ok: true, question: found });
+  const scope = scopeForRel(found.rel);
+  const access = await getUserAccess(user);
+  const allowed = scope
+    ? scope.kind === 'fam'
+      ? canAccessFamModule(access, scope.module)
+      : canAccessModule(access, scope.moduleKey)
+    : access.hasOverride;
+  if (!allowed) {
+    return NextResponse.json({ ok: false, error: 'Locked for your current plan' }, { status: 403 });
+  }
+
+  return NextResponse.json({ ok: true, question: found.q });
 }

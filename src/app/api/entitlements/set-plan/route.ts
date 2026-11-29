@@ -25,10 +25,20 @@ export async function POST(req: Request) {
   const tier = String(plan || '').trim();
 
   const allowedLicenses = new Set(['m', 'e', 's', 'balloons', 'regs']);
-  const allowedPlans = new Set(['basic', 'standard', 'premium']);
 
-  if (!allowedLicenses.has(lid) || !allowedPlans.has(tier)) {
+  if (!allowedLicenses.has(lid)) {
     return NextResponse.json({ message: 'Invalid payload' }, { status: 400 });
+  }
+
+  // SECURITY (pre-launch audit A1): this endpoint may ONLY select the free
+  // BASIC tier. Paid tiers (standard/premium) are granted exclusively by
+  // the Stripe webhook, an admin, or an active ReviewerGrant — a logged-in
+  // user must never be able to self-promote to premium here.
+  if (tier !== 'basic') {
+    return NextResponse.json(
+      { message: 'Paid plans are activated through checkout only.' },
+      { status: 403 },
+    );
   }
 
   const exp = defaultLicenseExperience(tier as any);

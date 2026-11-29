@@ -23,6 +23,11 @@ export async function POST(req: NextRequest) {
 
   if (event.type === 'checkout.session.completed') {
     const s: any = event.data.object;
+    // Só concede com o pagamento efetivamente confirmado (sessões com
+    // métodos assíncronos podem "completar" ainda não pagas).
+    if (s?.payment_status !== 'paid') {
+      return NextResponse.json({ ok: true, received: true, granted: false });
+    }
     const userId = s?.metadata?.userId;
     const licence = s?.metadata?.licence;
     if (userId && licence === 'logbook') {

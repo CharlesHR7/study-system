@@ -1,0 +1,111 @@
+// src/lib/serverAuth.ts
+//
+// Server-side session + access resolution — the single source used by API
+// routes that serve paid content or mutate account-owned resources.
+//
+// Access model (licence-first):
+// - A licence is accessible when the user owns a LicenseEntitlement row for
+//   it (any plan — basic is the free tier created at registration), OR when
+//   the admin/reviewer override applies (same rule as /api/me/student).
+// - Paid tiers (standard/premium) are granted ONLY by the Stripe webhook,
+//   an admin, or an active ReviewerGrant — never by user-facing endpoints.
+// - FAM One (fam-a220): modules in FAM_FREE_MODULES are open to any
+//   logged-in user; the rest require the fam-a220 premium tier.
+
+import 'server-only';
+
+import { cookies } from 'next/headers';
+
+import { prisma } from '@/lib/prisma';
+import { verifySignedSession } from '@/lib/auth';
+import { isAdminEmail } from '@/lib/adminAuth';
+import { FAM_FREE_MODULES } from '@/lib/fam/a220';
+
+export type SessionUser = { id: string; email: string };
+
+export async function getSessionUser(): Promise<SessionUser | null> {
+  const raw = (await cookies()).get('ameone_session')?.value;
+  const sessionId = verifySignedSession(raw);
+  if (!sessionId) return null;
+
+  const session = await prisma.session.findUnique({ where: { id: sessionId } });
+  if (!session || session.expiresAt.getTime() < Date.now()) return null;
+
+  const user = await prisma.user.findUnique({
+    where: { id: session.userId },
+    select: { id: true, email: true },
+  });
+  return user ?? null;
+}
+
+export type LicenceAccess = { plan: string; logbook: boolean };
+
+export type UserAccess = {
+  user: SessionUser;
+  isAdmin: boolean;
+  hasOverride: boolean;
+  licenseEntitlements: Record<string, LicenceAccess>;
+  famTier: 'basic' | 'premium';
+};
+
+export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
+  const rows = await prisma.licenseEntitlement.findMany({
+    where: { userId: user.id },
+    select: { licenseId: true, plan: true, logbook: true },
+  });
+
+  const licenseEntitlements: Record<string, LicenceAccess> = {};
+  for (const r of rows) {
+    licenseEntitlements[String(r.licenseId).trim().toLowerCase()] = {
+      plan: r.plan,
+      logbook: !!r.logbook,
+    };
+  }
+
+  const isAdmin = isAdminEmail(user.email);
+  let hasOverride = isAdmin;
+  if (!hasOverride && user.email) {
+    const grant = await prisma.reviewerGrant.findFirst({
+      where: {
+        email: user.email.toLowerCase(),
+        revokedAt: null,
+        expiresAt: { gt: new Date() },
+      },
+      orderBy: { expiresAt: 'desc' },
+      select: { id: true },
+    });
+    hasOverride = !!grant;
+  }
+
+  if (hasOverride) {
+    for (const lic of ['m', 'e', 's', 'balloons', 'regs', 'fam-a220']) {
+      licenseEntitlements[lic] = { plan: 'premium', logbook: true };
+    }
+  }
+
+  const famTier: 'basic' | 'premium' =
+    licenseEntitlements['fam-a220']?.plan === 'premium' ? 'premium' : 'basic';
+
+  return { user, isAdmin, hasOverride, licenseEntitlements, famTier };
+}
+
+/** Mirror of canAccessModuleFromState (client) — server edition. */
+export function canAccessModule(access: UserAccess, moduleKey: string): boolean {
+  const raw = String(moduleKey ?? '').trim().toLowerCase().replace(/_/g, '-');
+  const [licenseId, moduleId] = raw.includes('.') ? raw.split('.') : [raw, ''];
+  const exp = access.licenseEntitlements[licenseId];
+  if (!exp) return false;
+  if (moduleId === 'logbook') return !!exp.logbook;
+  return true;
+}
+
+export function canAccessFamModule(access: UserAccess, moduleNum: number): boolean {
+  return FAM_FREE_MODULES.includes(moduleNum) || access.famTier === 'premium';
+}
+
+/** A logbook is manageable only by the user it is bound to. */
+export async function getOwnedLogbook(userId: string, logbookId: string) {
+  const logbook = await prisma.logbook.findUnique({ where: { id: logbookId } });
+  if (!logbook) return { logbook: null, owned: false };
+  return { logbook, owned: logbook.userId === userId };
+}

@@ -5,14 +5,33 @@ import { LanguageProvider } from '@/lib/i18n';
 
 const inter = Inter({ subsets: ['latin'] });
 
+const SITE_TITLE = 'Hangar 101 — AME One';
+const SITE_DESCRIPTION =
+  'Study for your Transport Canada AME licence exams: 1,400+ commented practice questions, a permanent electronic logbook, A220 familiarization training (FAM One) and the Hub One mechanics community.';
+
 export const metadata: Metadata = {
+  metadataBase: new URL('https://hangar101.app'),
   title: {
-    default: 'AME ONE',
+    default: SITE_TITLE,
     template: '%s • AME ONE',
   },
-  description: 'Aircraft Maintenance Engineer Study Platform',
+  description: SITE_DESCRIPTION,
   icons: {
     icon: '/home/logo.svg',
+  },
+  openGraph: {
+    type: 'website',
+    siteName: 'Hangar 101',
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    url: 'https://hangar101.app',
+    images: [{ url: '/mascot.webp', alt: 'Hangar 101 mascot — the meerkat mechanic' }],
+  },
+  twitter: {
+    card: 'summary',
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: ['/mascot.webp'],
   },
 };
 

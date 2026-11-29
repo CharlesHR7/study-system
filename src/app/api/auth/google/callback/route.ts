@@ -48,8 +48,6 @@ export async function GET(req: NextRequest) {
         email,
         username: String(info?.name ?? email.split('@')[0]).slice(0, 60),
         passwordHash: hashPassword(crypto.randomBytes(24).toString('hex')),
-        creditAccount: { create: { balance: 10 } },
-        creditLedger: { create: { delta: 10, reason: 'Welcome credits' } },
         licenseEntitlements: {
           createMany: {
             data: [

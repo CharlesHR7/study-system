@@ -26,8 +26,6 @@ export default function MyAccountPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const credits = student?.credits ?? 0;
-
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
@@ -68,9 +66,6 @@ export default function MyAccountPage() {
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="flex flex-wrap items-center gap-3">
-              <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
-                Credits (dev): <span className="ml-1 font-semibold">{ready ? credits : '…'}</span>
-              </Badge>
               <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
                 Entitlements: <span className="ml-1 font-semibold">{ready ? (student?.entitlements?.length ?? 0) : '…'}</span>
               </Badge>
@@ -124,9 +119,6 @@ export default function MyAccountPage() {
               </ul>
             </div>
 
-            <div className="text-xs text-[#0d213f]/55">
-              For now, module unlock still uses credits while the subscription model is being finalized.
-            </div>
           </CardContent>
         </div>
       </Card>

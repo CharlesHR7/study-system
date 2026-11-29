@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 
 import { prisma } from '@/lib/prisma';
 import { hashPassword } from '@/lib/auth';
+import { hashToken } from '@/lib/token';
 
 export async function POST(req: Request) {
   const { token, newPassword } = await req.json().catch(() => ({}));
@@ -16,8 +17,9 @@ export async function POST(req: Request) {
     return NextResponse.json({ message: 'Password must be at least 8 characters.' }, { status: 400 });
   }
 
+  // Tokens are stored hashed (see forgot-password): look up by hash.
   const row = await prisma.passwordResetToken.findUnique({
-    where: { token: t },
+    where: { token: hashToken(t) },
     select: { id: true, userId: true, expiresAt: true, usedAt: true },
   });
 

@@ -6,12 +6,10 @@ import type { LicenseExperience } from '@/lib/planEntitlements';
  * Client-side student snapshot
  *
  * Backend returns:
- * - credits: number
  * - entitlements: flat list of moduleKeys ("m.powerplant", "regs.core"...)
  * - licenseEntitlements: map by licenseId -> experience object
  */
 export type StudentState = {
-  credits: number;
   entitlements: string[];
   licenseEntitlements: Record<string, LicenseExperience>;
   /** Product-line tiers for non-licence products (ex.: "fam-a220"). */
@@ -35,7 +33,7 @@ export function normalizeModuleKey(moduleKey: string): string {
 }
 
 function emptyState(): StudentState {
-  return { credits: 0, entitlements: [], licenseEntitlements: {}, products: {} };
+  return { entitlements: [], licenseEntitlements: {}, products: {} };
 }
 
 export async function getStudentState(opts?: { force?: boolean }): Promise<StudentState | null> {
@@ -74,7 +72,6 @@ export async function getStudentState(opts?: { force?: boolean }): Promise<Stude
         productsRaw && typeof productsRaw === 'object' ? productsRaw : {};
 
       const next: StudentState = {
-        credits: Number(data?.credits ?? 0),
         entitlements,
         licenseEntitlements,
         products,

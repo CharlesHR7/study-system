@@ -15,8 +15,8 @@ type Q = {
   category?: string;
 };
 
-function getBaseUrl() {
-  const h = headers();
+async function getBaseUrl() {
+  const h = await headers();
   const host = h.get('host') || 'localhost:3000';
 
   // Em dev é http, em produção normalmente https
@@ -27,11 +27,15 @@ function getBaseUrl() {
 }
 
 async function getQuestion(id: string): Promise<Q | null> {
-  const baseUrl = getBaseUrl();
+  const baseUrl = await getBaseUrl();
+
+  // /api/question-by-id exige sessão + entitlement (auditoria A2): repassa
+  // o cookie do visitante para a chamada server-side.
+  const cookie = (await headers()).get('cookie') ?? '';
 
   const res = await fetch(
     `${baseUrl}/api/question-by-id?id=${encodeURIComponent(id)}`,
-    { cache: 'no-store' }
+    { cache: 'no-store', headers: { cookie } }
   );
 
   if (!res.ok) return null;

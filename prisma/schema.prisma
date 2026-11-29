@@ -282,7 +282,7 @@ model HubPost {
   author      User            @relation(fields: [authorId], references: [id], onDelete: Cascade)
   replies     HubReply[]
   workedMarks HubWorkedMark[]
-  validation  HubValidation?
+  validations HubValidation[]
 
   @@index([aircraft, createdAt])
   @@index([authorId])
@@ -320,7 +320,7 @@ model HubWorkedMark {
 // Anulável pelo admin (annulledAt) — a anulação estorna os pontos no ledger.
 model HubValidation {
   id            String    @id @default(cuid())
-  postId        String    @unique
+  postId        String
   validatorId   String
   note          String?
   pointsAwarded Int       @default(0) // 0 quando o teto mensal já foi atingido
@@ -332,6 +332,7 @@ model HubValidation {
   post      HubPost @relation(fields: [postId], references: [id], onDelete: Cascade)
   validator User    @relation("HubValidationValidator", fields: [validatorId], references: [id], onDelete: Cascade)
 
+  @@index([postId])
   @@index([validatorId])
 }
 

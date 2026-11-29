@@ -24,18 +24,21 @@ export function hubAircraftBySlug(slug: string): HubAircraft | null {
 }
 
 // --- Pontos e cupons (documentado) ---------------------------------------
-// 1 solução com validação final = 10 pontos pro autor do post.
-// 1 ponto = C$1 de crédito de cupom → 1 solução validada = C$10 de crédito.
-// Teto anti-esquema: no máximo 10 posts validados POR AUTOR POR MÊS geram
-// pontos; validações além do teto ficam registradas com 0 pontos.
-export const HUB_POINTS_PER_VALIDATION = 10;
+// Progressão DESACELERADA (Charles, 2026-11-28 ~20:22 — substitui os
+// números iniciais de 10 pontos/C$10, teto 10/mês, especialista 3):
+// 1 solução com validação final = 5 pontos pro autor do post.
+// 1 ponto = C$1 de crédito de cupom → 1 solução validada = C$5 de crédito.
+// Teto anti-esquema: no máximo 5 posts validados POR AUTOR POR MÊS geram
+// pontos (máx. C$25/mês); validações além do teto ficam registradas com
+// 0 pontos.
+export const HUB_POINTS_PER_VALIDATION = 5;
 export const HUB_CREDIT_CENTS_PER_POINT = 100; // 1 ponto = C$1
-export const HUB_MONTHLY_POINTED_CAP = 10; // posts/mês que geram pontos
+export const HUB_MONTHLY_POINTED_CAP = 5; // posts/mês que geram pontos
 
 // Escada de níveis (por contribuição CONFIRMADA, nunca por volume):
 // Beginner → Contributor (1ª validação final) → Aircraft Specialist
-// (3+ soluções validadas NAQUELA aeronave; badge por aeronave).
-export const HUB_SPECIALIST_THRESHOLD = 3;
+// (5+ soluções validadas NAQUELA aeronave; badge por aeronave).
+export const HUB_SPECIALIST_THRESHOLD = 5;
 
 export type HubLevel = 'Beginner' | 'Contributor' | 'Aircraft Specialist';
 

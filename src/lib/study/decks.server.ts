@@ -1,0 +1,359 @@
+// src/lib/study/decks.server.ts
+//
+// SERVER-ONLY deck builders (pre-launch audit A2).
+//
+// The question banks used to be statically imported by client pages, which
+// shipped the entire bank — answers included — in the JS bundles to anyone.
+// Now the banks are read from disk on the server and served only through
+// /api/study/deck, which requires a session + licence entitlement.
+//
+// Each builder replicates, line for line, the section-building logic that
+// previously lived in the corresponding study page, so the study UX is
+// unchanged.
+
+import 'server-only';
+
+import fs from 'fs/promises';
+import path from 'path';
+
+import type { DeckSection, RawQuestion } from '@/components/study/AdvancedEngine';
+
+export type DeckPayload = {
+  title: string;
+  description: string;
+  sections: DeckSection[];
+};
+
+const DATA_DIR = path.join(process.cwd(), 'data');
+
+const cache = new Map<string, unknown>();
+
+async function readJson<T>(rel: string): Promise<T> {
+  const hit = cache.get(rel);
+  if (hit !== undefined) return hit as T;
+  const raw = await fs.readFile(path.join(DATA_DIR, rel), 'utf-8');
+  const parsed = JSON.parse(raw) as T;
+  cache.set(rel, parsed);
+  return parsed;
+}
+
+type RefItem = { label: string; ref: string };
+
+type SetMeta = {
+  id: string;
+  name: string;
+  shortTitle?: string;
+  subtitle?: string;
+  file: string;
+  weight?: number;
+  outline?: string[];
+  references?: RefItem[];
+  topics?: string[];
+};
+
+type ModuleMetadata = {
+  module: string;
+  moduleTitle?: string;
+  moduleDescription?: string;
+  submodules?: {
+    id: string;
+    name: string;
+    folder?: string;
+    sets: SetMeta[];
+  }[];
+};
+
+function buildSubtitle(set: SetMeta) {
+  const base = set.subtitle ?? '';
+  const bullets =
+    set.outline && set.outline.length ? `• ${set.outline.slice(0, 4).join('\n• ')}` : '';
+  const refs =
+    set.references && set.references.length
+      ? `Refs: ${set.references.map((r) => `${r.label} ${r.ref}`).join(' | ')}`
+      : '';
+
+  return [base, bullets, refs].filter(Boolean).join('\n');
+}
+
+async function loadFileMap(dir: string, files: string[]): Promise<Record<string, RawQuestion[]>> {
+  const map: Record<string, RawQuestion[]> = {};
+  for (const f of files) {
+    map[f] = await readJson<RawQuestion[]>(`${dir}/${f}`);
+  }
+  return map;
+}
+
+// --- M · Standard Practices (data/m/standard_practices) -------------------
+async function buildMStandardPractices(): Promise<DeckPayload> {
+  const dir = 'm/standard_practices';
+  const m = await readJson<ModuleMetadata>(`${dir}/metadata.json`);
+  const files = Array.from({ length: 10 }, (_, i) => `${i + 1}.json`);
+  const fileMap = await loadFileMap(dir, files);
+  const sub = m.submodules?.[0];
+
+  const sections: DeckSection[] =
+    sub?.sets?.map((set) => ({
+      id: set.id,
+      title: set.name,
+      shortTitle: set.shortTitle ?? set.id,
+      subtitle: buildSubtitle(set),
+      weight: set.weight ?? 1,
+      questions: fileMap[set.file] ?? [],
+    })) ?? [];
+
+  return {
+    title: (m.moduleTitle ?? 'Standard Practices – M').replace('M1/M2', 'M'),
+    description: (m.moduleDescription ?? '').replace('M1/M2', 'M'),
+    sections,
+  };
+}
+
+// --- M · Airframe (data/m/airframe) ---------------------------------------
+async function buildMAirframe(): Promise<DeckPayload> {
+  const dir = 'm/airframe';
+  const m = await readJson<ModuleMetadata>(`${dir}/metadata.json`);
+  const files = Array.from({ length: 20 }, (_, i) => `${i + 11}.json`);
+  const fileMap = await loadFileMap(dir, files);
+  const sub = m.submodules?.[0];
+
+  const sections: DeckSection[] =
+    sub?.sets?.map((set) => ({
+      id: set.id,
+      title: set.name,
+      shortTitle: set.shortTitle ?? set.id,
+      subtitle: set.subtitle ?? '',
+      topics: set.topics ?? [],
+      weight: set.weight ?? 1,
+      questions: fileMap[set.file] ?? [],
+    })) ?? [];
+
+  return {
+    title: m.moduleTitle ?? 'Airframe – M',
+    description:
+      m.moduleDescription ?? 'Structures, aerodynamics, systems and repairs for AME M.',
+    sections,
+  };
+}
+
+// --- M · Powerplant (data/m/powerplant) -----------------------------------
+async function buildMPowerplant(): Promise<DeckPayload> {
+  const dir = 'm/powerplant';
+  const m = await readJson<ModuleMetadata>(`${dir}/metadata.json`);
+  const files = Array.from({ length: 12 }, (_, i) => `${i + 31}.json`);
+  const fileMap = await loadFileMap(dir, files);
+  const sub = m.submodules?.[0];
+
+  const sections: DeckSection[] =
+    sub?.sets?.map((set) => {
+      const questions = fileMap[set.file] ?? [];
+      return {
+        id: set.id,
+        title: set.name,
+        shortTitle: set.shortTitle ?? set.id,
+        subtitle: buildSubtitle(set),
+        weight: set.weight ?? 1,
+        questions,
+      };
+    }) ?? [];
+
+  return {
+    title: (m.moduleTitle ?? 'Powerplant – M').replace('M1/M2', 'M'),
+    description: (m.moduleDescription ?? '').replace('M1/M2', 'M'),
+    sections,
+  };
+}
+
+// --- E · Standard Practices (data/e/standardpractices) --------------------
+async function buildEStandardPractices(): Promise<DeckPayload> {
+  const dir = 'e/standardpractices';
+  const meta: [string, string, string, string][] = [
+    ['sp01', '01 – Science & Math', 'Science/Math', 'Basic physics and math for avionics standard practices.'],
+    ['sp02', '02 – Wiring Practices', 'Wiring', 'Wiring installation, routing, protection and terminations.'],
+    ['sp03', '03 – Hardware', 'Hardware', 'Fasteners, connectors and other avionics hardware.'],
+    ['sp04', '04 – Tools & Measuring Devices', 'Tools', 'Hand tools, measuring devices and proper use.'],
+    ['sp05', '05 – Basic Aircraft Systems', 'Systems', 'Overview of aircraft systems relevant to avionics.'],
+    ['sp06', '06 – Basic Electricity', 'Electricity', 'Basic electrical concepts, laws and circuit theory.'],
+    ['sp07', '07 – Basic Electronics', 'Electronics', 'Semiconductors, logic and basic electronic circuits.'],
+    ['sp08', '08 – Corrosion & Prevention', 'Corrosion', 'Corrosion theory, detection and protection methods.'],
+    ['sp09', '09 – NDT – Non-Destructive Testing', 'NDT', 'Non-destructive inspection methods applicable to avionics.'],
+  ];
+
+  const sections: DeckSection[] = [];
+  for (let i = 0; i < meta.length; i++) {
+    const [id, title, shortTitle, subtitle] = meta[i];
+    sections.push({
+      id,
+      title,
+      shortTitle,
+      subtitle,
+      weight: 1,
+      questions: await readJson<RawQuestion[]>(`${dir}/${i + 1}.json`),
+    });
+  }
+
+  return {
+    title: 'Standard Practices – Avionics (E)',
+    description:
+      'Build a deck by selecting Standard Practices subjects and study in Flashcard, Practice, or Test mode.',
+    sections,
+  };
+}
+
+// --- E · Rating Avionics (data/e/e-rating) --------------------------------
+async function buildERatingAvionics(): Promise<DeckPayload> {
+  const dir = 'e/e-rating';
+  const meta: [string, string, string][] = [
+    ['24', '24.0 – Navigation and Communication Systems', 'Radio waves/signals, antennas, communications, radio-nav, radio altimeter, weather radar, RMI, GPWS, compass, TCAS.'],
+    ['25', '25.0 – Autoflight Systems', 'Autopilot, flight management, autothrottle/thrust management, automatic landing, mach trim.'],
+    ['26', '26.0 – Electrical Systems', 'Safety procedures, DC/AC generation, batteries, distribution, digital ICs, troubleshooting, wiring diagrams, starter generator.'],
+    ['27', '27.0 – Recording and Emergency Systems', 'CVR, FDR, ELT, underwater location device (ULD) – theory, components, inspection/test.'],
+    ['28', '28.0 – Instrument Systems', 'Flight instruments and Air Data Computer – theory, construction and inspection.'],
+  ];
+
+  const sections: DeckSection[] = [];
+  for (const [id, title, subtitle] of meta) {
+    sections.push({
+      id,
+      title,
+      shortTitle: id,
+      subtitle,
+      weight: 1,
+      questions: await readJson<RawQuestion[]>(`${dir}/${id}.json`),
+    });
+  }
+
+  return {
+    title: 'E Rating – Avionics (Systems & Theory)',
+    description:
+      'Select one or more TC sections (24–28) and study them in Flashcard, Practice, or Test mode.',
+    sections,
+  };
+}
+
+// --- S · shared metadata (data/s/metadata.json) ---------------------------
+type StructuresSetMeta = {
+  id: string;
+  name: string;
+  shortTitle: string;
+  subtitle: string;
+  file: string;
+  weight?: number;
+};
+
+type StructuresMetadata = {
+  module: string;
+  moduleTitle?: string;
+  moduleDescription?: string;
+  submodules: {
+    id: string;
+    name: string;
+    folder: string;
+    sets: StructuresSetMeta[];
+  }[];
+};
+
+async function buildSStructures(prefix: 'standardPractices/' | 'systems/'): Promise<DeckSection[]> {
+  const metadata = await readJson<StructuresMetadata>('s/metadata.json');
+  const allSets = metadata.submodules?.[0]?.sets ?? [];
+  const sets = allSets.filter((s) => s.file?.startsWith(prefix));
+
+  const sections: DeckSection[] = [];
+  for (const set of sets) {
+    let questions: RawQuestion[] = [];
+    if (prefix === 'standardPractices/') {
+      // "standardPractices/01_standard_practices.json" -> data/s/standardpractices/1.json
+      const base = set.file.slice(prefix.length);
+      const num = parseInt(base, 10);
+      if (Number.isFinite(num)) {
+        questions = await readJson<RawQuestion[]>(`s/standardpractices/${num}.json`);
+      }
+    } else {
+      // "systems/13_sheet_metal.json" -> data/s/s-rating/13_sheet_metal.json
+      const base = set.file.slice(prefix.length);
+      questions = await readJson<RawQuestion[]>(`s/s-rating/${base}`);
+    }
+    sections.push({
+      id: set.id,
+      title: set.name,
+      shortTitle: set.shortTitle,
+      subtitle: set.subtitle,
+      weight: set.weight ?? 1,
+      questions,
+    });
+  }
+  return sections;
+}
+
+async function buildSStandardPractices(): Promise<DeckPayload> {
+  return {
+    title: 'S – Standard Practices',
+    description:
+      'Select one or more Standard Practices sections (01–12) and study them in Flashcard, Practice, or Test mode.',
+    sections: await buildSStructures('standardPractices/'),
+  };
+}
+
+async function buildSRatingStructures(): Promise<DeckPayload> {
+  return {
+    title: 'S Rating – Structures',
+    description:
+      'Select one or more Structures rating sections (13–20) and study them in Flashcard, Practice, or Test mode.',
+    sections: await buildSStructures('systems/'),
+  };
+}
+
+// --- REGS (data/regs) ------------------------------------------------------
+function extractSectionCode(setName: string, fallback?: string) {
+  const match = setName.match(/^(\d{1,2}\.0)\b/);
+  return match?.[1] ?? fallback ?? '';
+}
+
+async function buildRegs(): Promise<DeckPayload> {
+  const m = await readJson<ModuleMetadata>('regs/metadata.json');
+  const carsQ = await readJson<RawQuestion[]>('regs/CARs.json');
+  const stdQ = await readJson<RawQuestion[]>('regs/Standards.json');
+  const sub = m.submodules?.[0];
+
+  const sections: DeckSection[] =
+    sub?.sets?.map((set) => {
+      const all = set.file === 'CARs.json' ? carsQ : stdQ;
+      const sectionCode = extractSectionCode(set.name, set.shortTitle);
+      const questions = sectionCode
+        ? (all as any[]).filter((q) => (q?.tcSectionCode ?? '') === sectionCode)
+        : [];
+      return {
+        id: set.id,
+        title: set.name,
+        shortTitle: set.shortTitle ?? set.id,
+        subtitle: set.subtitle ?? '',
+        weight: set.weight ?? 1,
+        questions: questions as RawQuestion[],
+      };
+    }) ?? [];
+
+  return {
+    title: m.moduleTitle ?? 'Regulatory Requirements – M',
+    description:
+      m.moduleDescription ??
+      'Transport Canada CARs and Standards applicable to the M rating (based on the TC guide).',
+    sections,
+  };
+}
+
+// --- Registry ---------------------------------------------------------------
+export type DeckKey = { license: string; module: string; guardModuleKey: string };
+
+const BUILDERS: Record<string, { guardModuleKey: string; build: () => Promise<DeckPayload> }> = {
+  'm/standard-practices': { guardModuleKey: 'm.standard-practices', build: buildMStandardPractices },
+  'm/airframe': { guardModuleKey: 'm.airframe', build: buildMAirframe },
+  'm/powerplant': { guardModuleKey: 'm.powerplant', build: buildMPowerplant },
+  'e/standard-practices': { guardModuleKey: 'e.standard-practices', build: buildEStandardPractices },
+  'e/rating-avionics': { guardModuleKey: 'e.rating-avionics', build: buildERatingAvionics },
+  's/standard-practices': { guardModuleKey: 's.standard-practices', build: buildSStandardPractices },
+  's/rating-structures': { guardModuleKey: 's.rating-structures', build: buildSRatingStructures },
+  'regs/core': { guardModuleKey: 'regs.core', build: buildRegs },
+};
+
+export function getDeckBuilder(license: string, module: string) {
+  return BUILDERS[`${license}/${module}`] ?? null;
+}

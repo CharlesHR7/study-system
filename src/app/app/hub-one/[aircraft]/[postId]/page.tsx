@@ -65,14 +65,21 @@ export default async function HubPostPage({
         include: { author: { select: { email: true, username: true } } },
       },
       workedMarks: { select: { userId: true } },
-      validation: {
+      validations: {
+        orderBy: { createdAt: 'desc' },
         include: { validator: { select: { email: true, username: true } } },
       },
     },
   });
   if (!post || post.aircraft !== aircraft) notFound();
 
-  const validated = !!post.validation && !post.validation.annulledAt;
+  // Histórico completo fica guardado (auditoria): no máximo UMA validação
+  // ativa por post; as anuladas aparecem só no aviso de anulação.
+  const activeValidation = post.validations.find((v) => !v.annulledAt) ?? null;
+  const annulledValidation = activeValidation
+    ? null
+    : (post.validations.find((v) => v.annulledAt) ?? null);
+  const validated = !!activeValidation;
   const myMark = post.workedMarks.some((m) => m.userId === user.id);
 
   // Painel de validação: só aparece quando ainda não há validação ativa.
@@ -147,17 +154,17 @@ export default async function HubPostPage({
       <HubDisclaimer />
 
       {/* Validation status */}
-      {validated && post.validation && (
+      {validated && activeValidation && (
         <div className="rounded-2xl border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
           <span className="font-semibold">
             <T k="hbFinallyValidated" />
           </span>{' '}
-          <T k="hbBy" /> {hubDisplayName(post.validation.validator)} <T k="hbOn" />{' '}
-          {post.validation.createdAt.toLocaleDateString('en-CA')}
-          {post.validation.pointsAwarded > 0 ? (
+          <T k="hbBy" /> {hubDisplayName(activeValidation.validator)} <T k="hbOn" />{' '}
+          {activeValidation.createdAt.toLocaleDateString('en-CA')}
+          {activeValidation.pointsAwarded > 0 ? (
             <>
               {' '}
-              <T k="hbPointsAwarded" vars={{ points: post.validation.pointsAwarded }} />
+              <T k="hbPointsAwarded" vars={{ points: activeValidation.pointsAwarded }} />
             </>
           ) : (
             <>
@@ -165,12 +172,12 @@ export default async function HubPostPage({
               <T k="hbPointsZero" />
             </>
           )}
-          {post.validation.note && (
-            <span className="block mt-1 text-[#166534]">“{post.validation.note}”</span>
+          {activeValidation.note && (
+            <span className="block mt-1 text-[#166534]">“{activeValidation.note}”</span>
           )}
         </div>
       )}
-      {post.validation?.annulledAt && (
+      {annulledValidation && (
         <div className="rounded-2xl border border-[#fecaca] bg-[#fee2e2] px-4 py-3 text-sm text-[#7f1d1d]">
           <T k="hbAnnulledA" />{' '}
           <strong>

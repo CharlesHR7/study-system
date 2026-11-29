@@ -1,19 +1,38 @@
 import { prisma } from '@/lib/prisma';
 import { NextResponse } from 'next/server';
+import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
 
-export async function POST(req: Request, { params }: { params: { id: string } }) {
-  const body = await req.json();
-  const { name, email, licenceOrAuthNo, initials } = body;
+// Pre-launch audit A3: editing a signatory (including changing the email
+// that receives verification links) is owner-only.
+export async function POST(
+  req: Request,
+  { params }: { params: Promise<{ id: string }> },
+) {
+  const user = await getSessionUser();
+  if (!user) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
 
-  const existing = await prisma.signatory.findUnique({ where: { id: params.id } });
+  const { id } = await params;
+  const body = await req.json().catch(() => null);
+  if (!body) return NextResponse.json({ error: 'Invalid JSON' }, { status: 400 });
+  const { name, email, licenceOrAuthNo, licenceNumber, initials } = body;
+
+  const existing = await prisma.signatory.findUnique({ where: { id } });
   if (!existing) return NextResponse.json({ error: 'Not found' }, { status: 404 });
 
+  const { owned } = await getOwnedLogbook(user.id, existing.logbookId);
+  if (!owned) {
+    return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+  }
+
   const signatory = await prisma.signatory.update({
-    where: { id: params.id },
+    where: { id },
     data: {
       name: name ?? existing.name,
       email: email ?? existing.email,
-      licenceOrAuthNo: licenceOrAuthNo ?? existing.licenceOrAuthNo,
+      // Schema field is licenceNumber (licenceOrAuthNo never existed).
+      licenceNumber: licenceNumber ?? licenceOrAuthNo ?? existing.licenceNumber,
       initials: initials ?? existing.initials,
       status: 'NEEDS_REVERIFY',
     },

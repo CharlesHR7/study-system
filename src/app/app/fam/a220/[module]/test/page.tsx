@@ -1,11 +1,12 @@
 'use client';
 
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 
 import AdvancedEngine, {
   type DeckSection,
+  type RawQuestion,
 } from '@/components/study/AdvancedEngine';
 import FamGate from '@/components/fam/FamGate';
 
@@ -22,8 +23,29 @@ export default function FamTestPage() {
   const num = parseFamModuleParam(String(params?.module ?? ''));
   const mod = num === null ? undefined : getFamModule(num);
 
+  // Questions come from /api/fam/a220/questions (session + entitlement
+  // checked on the server) — the bank no longer ships in the client bundle.
+  const [questions, setQuestions] = useState<RawQuestion[] | null>(null);
+
+  useEffect(() => {
+    if (!mod) return;
+    let alive = true;
+    (async () => {
+      try {
+        const res = await fetch(`/api/fam/a220/questions?module=${mod.id}`);
+        const data = await res.json().catch(() => null);
+        if (alive && res.ok && data?.ok) setQuestions(data.questions as RawQuestion[]);
+      } catch {
+        // FamGate renders the locked state on its own.
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [mod]);
+
   const sections: DeckSection[] = useMemo(() => {
-    if (!mod) return [];
+    if (!mod || !questions) return [];
     return [
       {
         id: `fam-a220-m${mod.id}`,
@@ -34,11 +56,11 @@ export default function FamTestPage() {
           .filter((l) => l.toLowerCase().startsWith('lesson'))
           .map((l) => l.replace(/^Lesson\s+[\d.]+\s+—\s+/, '')),
         weight: 1,
-        questions: mod.questions,
+        questions,
       },
     ];
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mod, t]);
+  }, [mod, questions, t]);
 
   if (!mod) {
     return (
@@ -65,16 +87,20 @@ export default function FamTestPage() {
 
   return (
     <FamGate moduleNum={mod.num} moduleTitle={mod.title}>
-      <AdvancedEngine
-        moduleId={`fam-a220-m${mod.id}`}
-        moduleTitle={title}
-        moduleDescription={`${t('fmTestDescA')} ${mod.id}${t('fmTestDescB')}`}
-        sections={sections}
-        backHref={ROUTES.famA220}
-        enableCredits={false}
-        examCost={0}
-        defaultTestQuestionCount={mod.questions.length}
-      />
+      {questions ? (
+        <AdvancedEngine
+          moduleId={`fam-a220-m${mod.id}`}
+          moduleTitle={title}
+          moduleDescription={`${t('fmTestDescA')} ${mod.id}${t('fmTestDescB')}`}
+          sections={sections}
+          backHref={ROUTES.famA220}
+          enableCredits={false}
+          examCost={0}
+          defaultTestQuestionCount={questions.length}
+        />
+      ) : (
+        <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
+      )}
     </FamGate>
   );
 }

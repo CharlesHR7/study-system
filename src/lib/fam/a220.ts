@@ -1,28 +1,15 @@
 // src/lib/fam/a220.ts
 //
 // FAM One — A220 Familiarization course registry (client-safe).
-// Question banks live in data/fam/a220/module-XX/questions.json and are
-// statically imported here, the same way licence pages import their banks.
 // Course metadata (titles, lesson lists, counts) lives in
-// data/fam/a220/metadata.json.
-
-import type { RawQuestion } from '@/components/study/AdvancedEngine';
+// data/fam/a220/metadata.json and is safe to ship to the client.
+//
+// The question banks are NOT here anymore (pre-launch audit A2): they are
+// served by /api/fam/a220/questions, which checks session + entitlement on
+// the server. Lesson texts for paid modules are likewise gated server-side
+// by the lessons page.
 
 import metadata from '../../../data/fam/a220/metadata.json';
-
-import q00 from '../../../data/fam/a220/module-00/questions.json';
-import q01 from '../../../data/fam/a220/module-01/questions.json';
-import q02 from '../../../data/fam/a220/module-02/questions.json';
-import q03 from '../../../data/fam/a220/module-03/questions.json';
-import q04 from '../../../data/fam/a220/module-04/questions.json';
-import q05 from '../../../data/fam/a220/module-05/questions.json';
-import q06 from '../../../data/fam/a220/module-06/questions.json';
-import q07 from '../../../data/fam/a220/module-07/questions.json';
-import q08 from '../../../data/fam/a220/module-08/questions.json';
-import q09 from '../../../data/fam/a220/module-09/questions.json';
-import q10 from '../../../data/fam/a220/module-10/questions.json';
-import q11 from '../../../data/fam/a220/module-11/questions.json';
-import q12 from '../../../data/fam/a220/module-12/questions.json';
 
 export const FAM_PRODUCT_KEY = 'fam-a220';
 
@@ -40,25 +27,7 @@ export type FamModuleMeta = {
   free: boolean;
 };
 
-export type FamModule = FamModuleMeta & {
-  questions: RawQuestion[];
-};
-
-const QUESTIONS_BY_NUM: Record<number, RawQuestion[]> = {
-  0: q00 as RawQuestion[],
-  1: q01 as RawQuestion[],
-  2: q02 as RawQuestion[],
-  3: q03 as RawQuestion[],
-  4: q04 as RawQuestion[],
-  5: q05 as RawQuestion[],
-  6: q06 as RawQuestion[],
-  7: q07 as RawQuestion[],
-  8: q08 as RawQuestion[],
-  9: q09 as RawQuestion[],
-  10: q10 as RawQuestion[],
-  11: q11 as RawQuestion[],
-  12: q12 as RawQuestion[],
-};
+export type FamModule = FamModuleMeta;
 
 export const FAM_COURSE = {
   product: FAM_PRODUCT_KEY,
@@ -73,12 +42,7 @@ export const FAM_COURSE = {
   questionCount: (metadata as any).questionCount as number,
 };
 
-export const FAM_MODULES: FamModule[] = ((metadata as any).modules as FamModuleMeta[]).map(
-  (m) => ({
-    ...m,
-    questions: QUESTIONS_BY_NUM[m.num] ?? [],
-  }),
-);
+export const FAM_MODULES: FamModule[] = (metadata as any).modules as FamModuleMeta[];
 
 export function getFamModule(num: number): FamModule | undefined {
   return FAM_MODULES.find((m) => m.num === num);

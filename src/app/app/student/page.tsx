@@ -84,18 +84,35 @@ function ChoosePlan({
     setLoading(true);
     setErr(null);
     try {
-      const res = await fetch('/api/entitlements/set-plan', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ licenseId, plan: tier }),
-      });
-      const data = await res.json().catch(() => null);
-      if (!res.ok || !data?.ok) {
-        throw new Error(data?.error || 'Failed to set plan');
+      // BASIC is the free tier: selecting it is a plain plan choice.
+      // Paid tiers go through Stripe checkout — premium is granted by the
+      // webhook after payment, never by a client-side plan switch.
+      if (tier === 'basic') {
+        const res = await fetch('/api/entitlements/set-plan', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ licenseId, plan: 'basic' }),
+        });
+        const data = await res.json().catch(() => null);
+        if (!res.ok || !data?.ok) {
+          throw new Error(data?.message || data?.error || 'Failed to set plan');
+        }
+
+        clearStudentCache();
+        onDone();
+        return;
       }
 
-      clearStudentCache();
-      onDone();
+      const res = await fetch('/api/checkout', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ licence: licenseId }),
+      });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.url) {
+        throw new Error(data?.error || 'Checkout is not available yet');
+      }
+      window.location.href = data.url as string;
     } catch (e: any) {
       setErr(String(e?.message || e));
     } finally {
@@ -170,7 +187,12 @@ export default function StudentPage() {
 
   const ownedCount = useMemo(() => {
     if (!student) return 0;
-    return LICENSES.filter((l) => hasLicenseFromState(student, l.id)).length;
+    // "Owned" = a paid (premium) pass. Every account carries basic
+    // entitlement rows for all licences (the free tier), so counting rows
+    // would tell a free user they own 5/5 licences.
+    return LICENSES.filter(
+      (l) => getLicenseExperience(student, l.id)?.plan === 'premium',
+    ).length;
   }, [student]);
 
   return (

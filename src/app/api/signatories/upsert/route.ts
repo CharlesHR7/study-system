@@ -1,7 +1,17 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
+import { getSessionUser, getOwnedLogbook } from '@/lib/serverAuth';
 
+// Pre-launch audit A3: writing a signatory slot requires a session AND
+// ownership of the logbook. (This was the first link in the takeover
+// chain: anyone could rewrite a victim signatory's email and then
+// "verify" themselves into the logbook.)
 export async function POST(req: Request) {
+  const user = await getSessionUser();
+  if (!user) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
   const body = await req.json().catch(() => null);
   if (!body) return NextResponse.json({ error: 'Invalid JSON' }, { status: 400 });
 
@@ -10,6 +20,14 @@ export async function POST(req: Request) {
 
   if (!logbookId || !Number.isInteger(slotNumber) || slotNumber < 1 || slotNumber > 15) {
     return NextResponse.json({ error: 'Missing/invalid logbookId or slotNumber' }, { status: 400 });
+  }
+
+  const { logbook, owned } = await getOwnedLogbook(user.id, logbookId);
+  if (!logbook) {
+    return NextResponse.json({ error: 'Logbook not found' }, { status: 404 });
+  }
+  if (!owned) {
+    return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
 
   const data = {

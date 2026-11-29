@@ -1,13 +1,14 @@
 import { NextResponse } from 'next/server';
 
-import crypto from 'crypto';
 import { prisma } from '@/lib/prisma';
+import { generateRawToken, hashToken } from '@/lib/token';
 import { Resend } from 'resend';
 
-function randomToken() {
-  return crypto.randomBytes(32).toString('hex');
-}
-
+// Pre-launch audit B3: the reset token is stored HASHED (the raw token
+// exists only in the emailed link) and the reset URL is NEVER returned
+// in the API response — the old code handed it to anyone who asked
+// whenever Resend or NEXT_PUBLIC_APP_URL was unset, which is a full
+// account-takeover primitive.
 export async function POST(req: Request) {
   const { email } = await req.json().catch(() => ({}));
   const normalizedEmail = String(email || '').trim().toLowerCase();
@@ -22,13 +23,13 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true });
   }
 
-  const token = randomToken();
+  const token = generateRawToken();
   const expiresAt = new Date(Date.now() + 1000 * 60 * 30); // 30 minutes
 
   await prisma.passwordResetToken.create({
     data: {
       userId: user.id,
-      token,
+      token: hashToken(token),
       expiresAt,
     },
   });
@@ -36,7 +37,6 @@ export async function POST(req: Request) {
   const baseUrl = process.env.NEXT_PUBLIC_APP_URL || '';
   const resetUrl = `${baseUrl || ''}/auth/reset-password?token=${token}`;
 
-  // If RESEND is configured, send email (production-ready), otherwise fall back to dev link.
   const resendKey = process.env.RESEND_API_KEY;
   const from = process.env.MAIL_FROM || 'AME ONE <no-reply@ameone.app>';
   if (resendKey && baseUrl) {
@@ -57,8 +57,5 @@ export async function POST(req: Request) {
     }
   }
 
-  // DEV behavior: return the link so you can test without email.
-  // Production: wire a mail provider and remove this.
-  const includeLink = process.env.NODE_ENV !== 'production' || !resendKey || !baseUrl;
-  return NextResponse.json({ ok: true, ...(includeLink ? { resetUrl } : {}) });
+  return NextResponse.json({ ok: true });
 }

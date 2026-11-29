@@ -10,7 +10,10 @@ import {
 // POST /api/hub-one/posts/[id]/validate — VALIDAÇÃO FINAL de um post.
 // Só moderador (fundador/grant ou admin) ou Aircraft Specialist daquela
 // aeronave. Anti-esquema: autor não se valida; quem respondeu não valida;
-// teto de 10 posts pontuados por autor por mês; tudo fica no ledger.
+// teto de 5 posts pontuados por autor por mês; tudo fica no ledger.
+// Trilha de auditoria: uma validação ANULADA nunca é apagada — ela fica
+// no histórico do post (e não conta pro teto); revalidar cria uma linha
+// NOVA ao lado dela.
 export async function POST(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> },
@@ -22,12 +25,13 @@ export async function POST(
   const post = await prisma.hubPost.findUnique({
     where: { id },
     include: {
-      validation: true,
+      validations: true,
       replies: { select: { authorId: true } },
     },
   });
   if (!post) return NextResponse.json({ ok: false, error: 'Post not found' }, { status: 404 });
-  if (post.validation && !post.validation.annulledAt) {
+  const activeValidation = post.validations.find((v) => !v.annulledAt);
+  if (activeValidation) {
     return NextResponse.json({ ok: false, error: 'This post is already validated.' }, { status: 409 });
   }
 
@@ -47,6 +51,7 @@ export async function POST(
   const note = String(body?.note ?? '').trim().slice(0, 500) || null;
 
   // Teto mensal: quantos posts DESTE AUTOR já geraram pontos neste mês.
+  // Validações anuladas NÃO contam (o prêmio foi revertido no ledger).
   const monthStart = new Date();
   monthStart.setDate(1);
   monthStart.setHours(0, 0, 0, 0);
@@ -54,6 +59,7 @@ export async function POST(
     where: {
       post: { authorId: post.authorId },
       pointsAwarded: { gt: 0 },
+      annulledAt: null,
       createdAt: { gte: monthStart },
     },
   });
@@ -61,10 +67,8 @@ export async function POST(
     pointedThisMonth >= HUB_MONTHLY_POINTED_CAP ? 0 : HUB_POINTS_PER_VALIDATION;
 
   const result = await prisma.$transaction(async (tx) => {
-    // Se havia uma validação anulada, ela é substituída (postId é único).
-    if (post.validation) {
-      await tx.hubValidation.delete({ where: { id: post.validation.id } });
-    }
+    // A validação anulada (se houver) PERMANECE no histórico — nunca se
+    // apaga a trilha; a nova validação é uma linha nova.
     const validation = await tx.hubValidation.create({
       data: {
         postId: post.id,
