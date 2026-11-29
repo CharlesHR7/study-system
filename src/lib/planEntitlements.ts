@@ -15,7 +15,13 @@ export type LicenseId =
   // misbehaves on the id — nothing grants these ids anywhere yet.
   | 'faa-general'
   | 'faa-airframe'
-  | 'faa-powerplant';
+  | 'faa-powerplant'
+  // ANAC One (hidden skeleton): recognized so entitlement math never
+  // misbehaves on the id — nothing grants these ids anywhere yet.
+  | 'anac-basico'
+  | 'anac-cel'
+  | 'anac-gmp'
+  | 'anac-avi';
 
 export type LicenseExperience = {
   plan: PlanTier;

@@ -10,6 +10,10 @@ import type {
   FaaGeneralModuleId,
   FaaAirframeModuleId,
   FaaPowerplantModuleId,
+  AnacBasicoModuleId,
+  AnacCelModuleId,
+  AnacGmpModuleId,
+  AnacAviModuleId,
 } from '@/lib/routes';
 
 export type ModuleStatus = 'active' | 'coming_soon' | 'maintenance';
@@ -31,6 +35,12 @@ export const licenseFlags: Record<LicenseId, Flag> = {
   'faa-general': { status: 'coming_soon', message: 'Coming soon.' },
   'faa-airframe': { status: 'coming_soon', message: 'Coming soon.' },
   'faa-powerplant': { status: 'coming_soon', message: 'Coming soon.' },
+  // ANAC One (hidden skeleton): flagged coming_soon so any gate that ever
+  // resolves these ids renders "Coming soon", never the content.
+  'anac-basico': { status: 'coming_soon', message: 'Coming soon.' },
+  'anac-cel': { status: 'coming_soon', message: 'Coming soon.' },
+  'anac-gmp': { status: 'coming_soon', message: 'Coming soon.' },
+  'anac-avi': { status: 'coming_soon', message: 'Coming soon.' },
 };
 
 export const moduleFlags: {
@@ -42,6 +52,10 @@ export const moduleFlags: {
   'faa-general': Record<FaaGeneralModuleId, Flag>;
   'faa-airframe': Record<FaaAirframeModuleId, Flag>;
   'faa-powerplant': Record<FaaPowerplantModuleId, Flag>;
+  'anac-basico': Record<AnacBasicoModuleId, Flag>;
+  'anac-cel': Record<AnacCelModuleId, Flag>;
+  'anac-gmp': Record<AnacGmpModuleId, Flag>;
+  'anac-avi': Record<AnacAviModuleId, Flag>;
 } = {
   m: {
     hub: { status: 'active' },
@@ -88,6 +102,21 @@ export const moduleFlags: {
   },
   'faa-powerplant': {
     powerplant: { status: 'coming_soon', message: 'Coming soon.' },
+  },
+
+  // ANAC One (hidden skeleton): modules exist only so the flag maps stay
+  // exhaustive — status coming_soon keeps every gate closed.
+  'anac-basico': {
+    basico: { status: 'coming_soon', message: 'Coming soon.' },
+  },
+  'anac-cel': {
+    cel: { status: 'coming_soon', message: 'Coming soon.' },
+  },
+  'anac-gmp': {
+    gmp: { status: 'coming_soon', message: 'Coming soon.' },
+  },
+  'anac-avi': {
+    avi: { status: 'coming_soon', message: 'Coming soon.' },
   },
 };
 

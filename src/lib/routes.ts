@@ -13,7 +13,13 @@ export type LicenseId =
   // see ~/workspace/hangar101/faa-one/DESIGN.md). Lib-level recognition only.
   | 'faa-general'
   | 'faa-airframe'
-  | 'faa-powerplant';
+  | 'faa-powerplant'
+  // ANAC One (hidden skeleton — no pages, no routes, no purchase path yet;
+  // see ~/workspace/hangar101/anac-one/DESIGN.md). Lib-level recognition only.
+  | 'anac-basico'
+  | 'anac-cel'
+  | 'anac-gmp'
+  | 'anac-avi';
 
 // Submódulos por licença (modelo definitivo)
 export type MModuleId =
@@ -46,6 +52,14 @@ export type FaaGeneralModuleId = 'general';
 export type FaaAirframeModuleId = 'airframe';
 export type FaaPowerplantModuleId = 'powerplant';
 
+// ANAC One — cada trilha é um deck único (módulo = a própria trilha, as
+// matérias do blueprint da ANAC viram sections dentro do deck via metadata).
+// O Básico é o módulo comum, pré-requisito das habilitações CEL/GMP/AVI.
+export type AnacBasicoModuleId = 'basico';
+export type AnacCelModuleId = 'cel';
+export type AnacGmpModuleId = 'gmp';
+export type AnacAviModuleId = 'avi';
+
 // União geral (helper tipado)
 export type ModuleIdByLicense = {
   m: MModuleId;
@@ -56,6 +70,10 @@ export type ModuleIdByLicense = {
   'faa-general': FaaGeneralModuleId;
   'faa-airframe': FaaAirframeModuleId;
   'faa-powerplant': FaaPowerplantModuleId;
+  'anac-basico': AnacBasicoModuleId;
+  'anac-cel': AnacCelModuleId;
+  'anac-gmp': AnacGmpModuleId;
+  'anac-avi': AnacAviModuleId;
 };
 
 type LicenseWithModules = Exclude<LicenseId, 'regs'>;

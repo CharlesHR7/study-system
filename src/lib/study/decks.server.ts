@@ -450,6 +450,87 @@ async function buildFaaPowerplant(): Promise<DeckPayload> {
   );
 }
 
+// --- ANAC One · Básico / Célula / GMP / Aviônicos (data/anac-*) -------------
+// Hidden skeleton (anac-one/DESIGN.md): one deck per track, blueprint
+// subjects as sections via metadata.json (mirrors the data/faa-* shape).
+// The ANAC area is PT-BR by design — fallback titles/descriptions are in
+// Portuguese. No set files are published yet — draft banks live under
+// each folder's drafts/. The /api/study/deck entitlement guard runs
+// BEFORE these builders and the guard keys ('anac.basico' etc.) resolve
+// to a licence prefix nobody can hold, so these builders are unreachable
+// in production today; they still tolerate missing metadata/set files by
+// returning empty sections instead of throwing, so a future partial bank
+// can never crash the route.
+async function buildAnacDeck(
+  dir: string,
+  fallbackTitle: string,
+  fallbackDescription: string,
+): Promise<DeckPayload> {
+  let m: ModuleMetadata;
+  try {
+    m = await readJson<ModuleMetadata>(`${dir}/metadata.json`);
+  } catch {
+    return { title: fallbackTitle, description: fallbackDescription, sections: [] };
+  }
+  const sub = m.submodules?.[0];
+
+  const sections: DeckSection[] = [];
+  for (const set of sub?.sets ?? []) {
+    let questions: RawQuestion[] = [];
+    try {
+      questions = await readJson<RawQuestion[]>(`${dir}/${set.file}`);
+    } catch {
+      questions = [];
+    }
+    sections.push({
+      id: set.id,
+      title: set.name,
+      shortTitle: set.shortTitle ?? set.id,
+      subtitle: buildSubtitle(set),
+      weight: set.weight ?? 1,
+      questions,
+    });
+  }
+
+  return {
+    title: m.moduleTitle ?? fallbackTitle,
+    description: m.moduleDescription ?? fallbackDescription,
+    sections,
+  };
+}
+
+async function buildAnacBasico(): Promise<DeckPayload> {
+  return buildAnacDeck(
+    'anac-basico',
+    'Básico – MMA (ANAC)',
+    'Módulo comum do RBAC 65, pré-requisito das habilitações CEL/GMP/AVI: matemática, ciências aplicadas, desenho técnico, inglês técnico, materiais e processos, corrosão e proteção, eletricidade básica, peso e balanceamento, metrologia/ferramentas/inspeção e regulamentação da aviação civil.',
+  );
+}
+
+async function buildAnacCel(): Promise<DeckPayload> {
+  return buildAnacDeck(
+    'anac-cel',
+    'Célula (CEL) – MMA (ANAC)',
+    'Habilitação Célula do MMA (RBAC 65): estruturas e revestimentos, sistemas hidráulicos e pneumáticos, trem de pouso, comandos de voo, pressurização e ar condicionado, proteção contra gelo/chuva/fogo e sistema de combustível (célula).',
+  );
+}
+
+async function buildAnacGmp(): Promise<DeckPayload> {
+  return buildAnacDeck(
+    'anac-gmp',
+    'Grupo Motopropulsor (GMP) – MMA (ANAC)',
+    'Habilitação Grupo Motopropulsor do MMA (RBAC 65): motores a pistão, motores a turbina, hélices e rotores, sistema de combustível (motor), ignição e partida, lubrificação e arrefecimento, admissão/escape e proteção contra fogo.',
+  );
+}
+
+async function buildAnacAvi(): Promise<DeckPayload> {
+  return buildAnacDeck(
+    'anac-avi',
+    'Aviônicos (AVI) – MMA (ANAC)',
+    'Habilitação Aviônicos do MMA (RBAC 65): eletricidade e eletrônica avançada, instrumentos de voo, comunicação, navegação, sistemas digitais e barramentos de dados, piloto automático e vigilância/radar/transponder.',
+  );
+}
+
 // --- Registry ---------------------------------------------------------------
 export type DeckKey = { license: string; module: string; guardModuleKey: string };
 
@@ -469,6 +550,13 @@ const BUILDERS: Record<string, { guardModuleKey: string; build: () => Promise<De
   'faa-general/general': { guardModuleKey: 'faa.general', build: buildFaaGeneral },
   'faa-airframe/airframe': { guardModuleKey: 'faa.airframe', build: buildFaaAirframe },
   'faa-powerplant/powerplant': { guardModuleKey: 'faa.powerplant', build: buildFaaPowerplant },
+  // ANAC One (hidden): the ANAC theoretical-exam cut is nota ≥ 7 (70%),
+  // which the engine-wide 70% pass mark (AdvancedEngine) already matches
+  // — no per-licence cut config exists or is needed.
+  'anac-basico/basico': { guardModuleKey: 'anac.basico', build: buildAnacBasico },
+  'anac-cel/cel': { guardModuleKey: 'anac.cel', build: buildAnacCel },
+  'anac-gmp/gmp': { guardModuleKey: 'anac.gmp', build: buildAnacGmp },
+  'anac-avi/avi': { guardModuleKey: 'anac.avi', build: buildAnacAvi },
 };
 
 export function getDeckBuilder(license: string, module: string) {
