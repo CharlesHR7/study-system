@@ -15,6 +15,7 @@ const dict = {
   en: {
     studentArea: 'Student Area',
     myAccount: 'My Account',
+    navWorlds: 'Worlds',
     platformTagline: 'AME Study Platform',
     fbTitle: 'Help us improve',
     fbSubtitle:
@@ -903,6 +904,7 @@ const dict = {
   pt: {
     studentArea: 'Área do Aluno',
     myAccount: 'Minha Conta',
+    navWorlds: 'Mundos',
     platformTagline: 'Plataforma de Estudos AME',
     fbTitle: 'Ajude a gente a melhorar',
     fbSubtitle:
@@ -1791,6 +1793,7 @@ const dict = {
   es: {
     studentArea: 'Área del Alumno',
     myAccount: 'Mi Cuenta',
+    navWorlds: 'Mundos',
     platformTagline: 'Plataforma de Estudios AME',
     fbTitle: 'Ayúdanos a mejorar',
     fbSubtitle:

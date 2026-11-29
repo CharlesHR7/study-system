@@ -17,7 +17,6 @@ import {
 } from 'lucide-react';
 
 import TickerTips from '@/components/TickerTips';
-import PlansSection from '@/components/student/PlansSection';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -63,6 +62,16 @@ type FindResult =
 
 export default function StudyChooserPage() {
   const { t, lang } = useLang();
+
+  // Legado: "Meus Planos" morava no fim desta página (âncora #plans) e
+  // mudou pra dentro de Minha Conta em 29/nov/2026. Links antigos pra
+  // /app/hub#plans (favoritos, e-mails) caem direto na casa nova.
+  useEffect(() => {
+    if (window.location.hash === '#plans') {
+      window.location.replace(ROUTES.plans);
+    }
+  }, []);
+
   const [ready, setReady] = useState(false);
   const [student, setStudent] = useState<StudentState | null>(null);
 
@@ -237,9 +246,9 @@ export default function StudyChooserPage() {
 
   return (
     <div className="space-y-6">
-      {/* Top actions + status — "My Plans" lives only in the global
-          header (one button per destination per screen); this bar keeps
-          the page's own Refresh action and any load error. */}
+      {/* Top actions + status — this bar keeps only the page's own
+          Refresh action and any load error (one button per destination
+          per screen; "My Plans" lives inside My Account). */}
       <div className="flex items-center justify-between">
         <div className="text-xs text-[#334155]">
           {ready ? (
@@ -333,7 +342,7 @@ export default function StudyChooserPage() {
                   variant="outline"
                   className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
                 >
-                  <a href="#plans">{t('myPlans')}</a>
+                  <Link href={ROUTES.plans}>{t('myPlans')}</Link>
                 </Button>
               </>
             ) : (
@@ -536,9 +545,10 @@ export default function StudyChooserPage() {
         </Link>
       </div>
 
-      {/* My plans — plan management folded in from the former Student
-          Area, so the hub is the single door. */}
-      <PlansSection />
+      {/* "Meus Planos" NÃO mora mais aqui: mudou pra dentro de Minha
+          Conta (/app/account#plans) em 29/nov/2026 — esta página é só
+          as portas de estudo. Links antigos com #plans são tratados
+          no efeito no topo do componente. */}
     </div>
   );
 }

@@ -3,12 +3,19 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { User, CreditCard, Users, Bell } from 'lucide-react';
+import { User, Bell, ChevronDown, LayoutGrid } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu';
 import LogoutButton from '@/components/auth/LogoutButton';
 import { LanguageSwitcher, useLang } from '@/lib/i18n';
 
@@ -55,6 +62,63 @@ function NotificationBell() {
         )}
       </Link>
     </Button>
+  );
+}
+
+// Menu dos MUNDOS do Hangar 101 (Charles, 2026-11-29): o Hub One saiu
+// da barra como botão solto e "Meus Planos" foi pra dentro de Minha
+// Conta — trocar de mundo é ESTE dropdown, o único controle pra isso
+// (a ante-sala /app continua sendo a casa/porteiro). Ordem dele: Hub,
+// FAM, AME no ar; FAA, ANAC e EASA visíveis como "em breve", sem entrar
+// (espelha a ante-sala).
+function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' }) {
+  const { t } = useLang();
+  const live: { name: string; href: string; active: boolean }[] = [
+    { name: 'Hub One', href: ROUTES.hubOne, active: area === 'hub' },
+    { name: 'FAM One', href: ROUTES.fam, active: area === 'fam' },
+    { name: 'AME One', href: ROUTES.appHub, active: area === 'ame' },
+  ];
+  const soon = ['FAA One', 'ANAC One', 'EASA One'];
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button
+          variant="ghost"
+          size="sm"
+          className="text-white/80 hover:text-white hover:bg-white/10"
+          aria-label={t('navWorlds')}
+        >
+          <LayoutGrid className="h-4 w-4 sm:mr-1" />
+          <span className="hidden sm:inline">{t('navWorlds')}</span>
+          <ChevronDown className="h-3.5 w-3.5 sm:ml-0.5 opacity-70" />
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end" className="min-w-52">
+        {live.map((w) => (
+          <DropdownMenuItem
+            key={w.name}
+            asChild
+            className={w.active ? 'font-semibold text-[#0b1e3a]' : undefined}
+          >
+            <Link href={w.href}>
+              {w.name}
+              {w.active && (
+                <span className="ml-auto h-1.5 w-1.5 rounded-full bg-[#f59e0b]" />
+              )}
+            </Link>
+          </DropdownMenuItem>
+        ))}
+        <DropdownMenuSeparator />
+        {soon.map((name) => (
+          <DropdownMenuItem key={name} disabled>
+            {name}
+            <span className="ml-auto pl-4 text-[10px] font-bold uppercase tracking-wide text-[#64748b]">
+              {t('fmComingSoon')}
+            </span>
+          </DropdownMenuItem>
+        ))}
+      </DropdownMenuContent>
+    </DropdownMenu>
   );
 }
 
@@ -155,29 +219,7 @@ export default function AppLayout({
           <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 min-w-0">
             <NotificationBell />
 
-            <Button
-              variant="ghost"
-              size="sm"
-              asChild
-              className="text-white/80 hover:text-white hover:bg-white/10"
-            >
-              <Link href={ROUTES.hubOne}>
-                <Users className="h-4 w-4 mr-1" />
-                Hub One
-              </Link>
-            </Button>
-
-            <Button
-              variant="ghost"
-              size="sm"
-              asChild
-              className="text-white/80 hover:text-white hover:bg-white/10"
-            >
-              <Link href={`${ROUTES.appHub}#plans`}>
-                <User className="h-4 w-4 mr-1" />
-                {t('myPlans')}
-              </Link>
-            </Button>
+            <WorldsMenu area={area} />
 
             <Button
               variant="ghost"
@@ -186,7 +228,7 @@ export default function AppLayout({
               className="text-white/80 hover:text-white hover:bg-white/10"
             >
               <Link href={ROUTES.account}>
-                <CreditCard className="h-4 w-4 mr-1" />
+                <User className="h-4 w-4 mr-1" />
                 {t('myAccount')}
               </Link>
             </Button>

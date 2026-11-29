@@ -108,6 +108,10 @@ export const ROUTES = {
   appHub: '/app/hub',
   student: '/app/student',
   account: '/app/account',
+  // "Meus Planos" mora DENTRO de Minha Conta (a seção PlansSection tem
+  // id="plans" na página da conta). Links antigos pra /app/hub#plans são
+  // redirecionados pela própria página do hub.
+  plans: '/app/account#plans',
 
   // -----------------------------
   // TC-like — logged

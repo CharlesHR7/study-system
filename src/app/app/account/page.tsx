@@ -11,6 +11,7 @@ import { completedFamCourses } from '@/lib/fam/completion';
 import { HUB_AIRCRAFT, HUB_SPECIALIST_THRESHOLD, hubAircraftShortLabel, type HubPinDescriptor } from '@/lib/hub/constants';
 import { loadLogbookEntries } from '@/lib/logbookStorage';
 import { LevelPins } from '@/components/hub/LevelPin';
+import PlansSection from '@/components/student/PlansSection';
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -279,7 +280,7 @@ export default function MyAccountPage() {
 
       <div>
         <h1 className="text-2xl font-semibold text-[#0d213f]">{t('myAccount')}</h1>
-        <p className="text-sm text-[#64748b]">{t('acnAccountSection')} · {t('acnAccessTitle')} · {t('acnBillingTitle')} · {t('acnHubTitle')}</p>
+        <p className="text-sm text-[#64748b]">{t('myPlans')} · {t('acnAccountSection')} · {t('acnAccessTitle')} · {t('acnBillingTitle')} · {t('acnHubTitle')}</p>
       </div>
 
       {!ready ? (
@@ -301,6 +302,13 @@ export default function MyAccountPage() {
         </Card>
       ) : (
         <>
+          {/* ── MY PLANS (TOPO) ───────────────────────────────────
+              "Meus Planos" mora aqui dentro desde 29/nov/2026 (antes
+              ficava no fim do Study Hub) e abre a página — ordem do
+              Charles: os cards das licenças primeiro. Estado dos
+              passes + compra, no componente PlansSection (id="plans"). */}
+          <PlansSection />
+
           {/* ── ACCOUNT ─────────────────────────────────────────── */}
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">
             <CardHeader className="pb-2">

@@ -52,7 +52,7 @@ const LICENSE_HREF: Record<LicenseId, string> = {
   balloons: ROUTES.balloons,
 };
 
-const LICENSE_IDS: LicenseId[] = ['regs', 'm', 'e', 's', 'balloons'];
+const LICENSE_IDS: LicenseId[] = ['m', 'e', 's', 'balloons', 'regs'];
 
 function PlanPill({ tier }: { tier: PlanTier }) {
   const label = tier.toUpperCase();
@@ -141,8 +141,9 @@ function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
 }
 
 /**
- * "My plans" — the plan-management half of the former Student Area, folded
- * into the Study Hub so the app has a single door. Plan state + purchase:
+ * "My plans" — the plan-management half of the former Student Area.
+ * Desde 29/nov/2026 mora DENTRO de Minha Conta (/app/account, seção com
+ * id="plans"); antes ficava no fim do Study Hub. Plan state + purchase:
  * quem não tem o passe premium vê os botões de compra (único fundador ou
  * mensal, via Stripe checkout); quem tem vê o estado e desde quando.
  * Navigation to the licences lives on the Study Hub cards (one button
@@ -302,44 +303,6 @@ export default function PlansSection() {
           </Card>
 
           <div className="grid grid-cols-1 gap-4">
-            {/* Pacote: as 5 licenças + logbook num passe só. Botões de
-                compra enquanto a conta não tem as 5 em premium; depois
-                disso, só o estado adquirido. */}
-            <Card className="rounded-[30px] border-[#d7dee8] bg-white">
-              <CardHeader className="px-5 pt-4 pb-2">
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <CardTitle className="flex items-center gap-2 text-[#0d213f]">
-                      {t('hmPlanBundle')}
-                      {allPremium && <PlanPill tier="premium" />}
-                    </CardTitle>
-
-                    <div className="mt-1 text-sm text-[#64748b]">
-                      {t('prF5')} • {t('prF7')}
-                    </div>
-
-                    {allPremium && (
-                      <div className="mt-1 text-xs font-medium text-emerald-700">
-                        {t('plBundleOwned')}
-                        {bundleSince && (
-                          <>
-                            {' '}
-                            • {t('acnActiveSince')} {fmtDate(bundleSince)}
-                          </>
-                        )}
-                      </div>
-                    )}
-                  </div>
-                </div>
-              </CardHeader>
-
-              {!allPremium && (
-                <CardContent className="space-y-3 px-5 pb-4 pt-0">
-                  <BuyPlan licenseId="bundle" />
-                </CardContent>
-              )}
-            </Card>
-
             {licenses.map((lic) => {
               const exp = getLicenseExperience(student, lic.id);
               const tier = (exp?.plan || 'basic') as PlanTier;
@@ -407,6 +370,46 @@ export default function PlansSection() {
                 </Card>
               );
             })}
+
+            {/* Pacote: as 5 licenças + logbook num passe só — renderiza POR
+                ÚLTIMO, depois dos cards das licenças (ordem do Charles,
+                29/nov/2026: "os cards das licenças primeiro"). Botões de
+                compra enquanto a conta não tem as 5 em premium; depois
+                disso, só o estado adquirido. */}
+            <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+              <CardHeader className="px-5 pt-4 pb-2">
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+                      {t('hmPlanBundle')}
+                      {allPremium && <PlanPill tier="premium" />}
+                    </CardTitle>
+
+                    <div className="mt-1 text-sm text-[#64748b]">
+                      {t('prF5')} • {t('prF7')}
+                    </div>
+
+                    {allPremium && (
+                      <div className="mt-1 text-xs font-medium text-emerald-700">
+                        {t('plBundleOwned')}
+                        {bundleSince && (
+                          <>
+                            {' '}
+                            • {t('acnActiveSince')} {fmtDate(bundleSince)}
+                          </>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </CardHeader>
+
+              {!allPremium && (
+                <CardContent className="space-y-3 px-5 pb-4 pt-0">
+                  <BuyPlan licenseId="bundle" />
+                </CardContent>
+              )}
+            </Card>
           </div>
         </>
       )}
