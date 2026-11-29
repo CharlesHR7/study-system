@@ -38,12 +38,14 @@ function PlanCard({
   title,
   price,
   subtitle,
+  monthly,
   features,
   highlight,
 }: {
   title: string;
   price: string;
   subtitle: string;
+  monthly?: string;
   features: string[];
   highlight?: boolean;
 }) {
@@ -57,6 +59,9 @@ function PlanCard({
           </Badge>
         </div>
         <CardDescription className="text-[#64748b]">{subtitle}</CardDescription>
+        {monthly ? (
+          <div className="text-sm font-semibold text-[#b45309]">{monthly}</div>
+        ) : null}
       </CardHeader>
       <CardContent className="space-y-2">
         {features.map((f) => (
@@ -245,8 +250,8 @@ export default function HomePage() {
           {/* Stats strip */}
           <div className="mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 md:grid-cols-4">
             {[
-              ['1,441+', t('hmStatQuestions')],
-              ['5 + REGS', t('hmStatLicences')],
+              ['1,441', t('hmStatQuestions')],
+              ['5', t('hmStatLicences')],
               ['1,166', t('hmStatFam')],
               ['100%', t('hmStatLogbook')],
             ].map(([num, label]) => (
@@ -315,14 +320,30 @@ export default function HomePage() {
               title={t('hmPlanLicence')}
               price="C$129"
               subtitle={t('prSub99')}
+              monthly={t('prOrMonthly1199')}
               features={[t('prF1'), t('prF2'), t('prF3'), t('prF4')]}
             />
             <PlanCard
               title={t('hmPlanBundle')}
               price="C$249"
               subtitle={t('prSub199')}
+              monthly={t('prOrMonthly2199')}
               highlight
               features={[t('prF5'), t('prF6'), t('prF7'), t('prF8')]}
+            />
+            <PlanCard
+              title={t('hmPlanRegs')}
+              price="C$49"
+              subtitle={t('prSub39')}
+              monthly={t('prOrMonthly499')}
+              features={[t('prF9'), t('prF10'), t('prF11')]}
+            />
+            <PlanCard
+              title={t('hmPlanBalloons')}
+              price="C$49"
+              subtitle={t('prSub39')}
+              monthly={t('prOrMonthly499')}
+              features={[t('prF12'), t('prF2'), t('prF11')]}
             />
             <PlanCard
               title={t('hmPlanLogbook')}
@@ -334,22 +355,6 @@ export default function HomePage() {
           <p className="text-sm font-medium text-[#b45309]">
             {t('foundingEndsNote')}
           </p>
-          <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-[#d7dee8] bg-white px-5 py-4">
-            <div className="flex items-center gap-3">
-              <div className="h-10 w-10 rounded-2xl bg-[#fef3c7] flex items-center justify-center">
-                <Radio className="h-5 w-5 text-[#92400e]" />
-              </div>
-              <div className="text-sm">
-                <span className="font-bold text-[#0d213f]">{t('hmRegsStripA')}</span>{' '}
-                <span className="text-[#64748b]">
-                  {t('hmRegsStripB')}
-                </span>
-              </div>
-            </div>
-            <Button asChild variant="outline" className="ml-auto rounded-full border-[#d7dee8] text-[#0d213f]">
-              <Link href={ROUTES.pricing}>{t('hmSeePricing')}</Link>
-            </Button>
-          </div>
         </section>
 
         {/* Why it works */}
