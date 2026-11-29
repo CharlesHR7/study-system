@@ -67,11 +67,37 @@ export async function POST(req: NextRequest) {
       typeof s?.amount_total === 'number' ? s.amount_total : null;
     const currency: string | null = typeof s?.currency === 'string' ? s.currency : null;
 
+    // Perfil de faturamento (WS3): grava o customer id do Stripe na
+    // conta — resolve o comprador cujo e-mail no Stripe difere do
+    // e-mail da conta (ex.: Stripe Link). Defensivo: tabela pode ainda
+    // não existir em produção (SQL separado) — nunca bloqueia a concessão.
+    if (userId && typeof s?.customer === 'string' && s.customer) {
+      try {
+        await prisma.billingProfile.upsert({
+          where: { userId },
+          update: {
+            stripeCustomerId: s.customer,
+            email: s?.customer_details?.email ?? s?.customer_email ?? null,
+          },
+          create: {
+            userId,
+            stripeCustomerId: s.customer,
+            email: s?.customer_details?.email ?? s?.customer_email ?? null,
+          },
+        });
+      } catch { /* tabela ausente = comportamento de hoje */ }
+    }
+
+    // Vigência espelhada no histórico de compras (WS2), calculada nos
+    // ramos de concessão abaixo.
+    let purchaseExpiresAt: Date | null = null;
+
     if (userId && licence === 'logbook') {
       // Plano avulso do logbook (assinatura anual): liga o logbook em
       // todas as licenças, sem mudar o plano de estudos de nenhuma, e
       // grava o fim do período vigente no relógio próprio do logbook.
       const logbookExpiresAt = await retrievePeriodEnd(stripe, s?.subscription);
+      purchaseExpiresAt = logbookExpiresAt;
       for (const licenseId of ALL_LICENCES) {
         await prisma.licenseEntitlement.upsert({
           where: { userId_licenseId: { userId, licenseId } },
@@ -91,6 +117,7 @@ export async function POST(req: NextRequest) {
       } else {
         expiresAt = plusTwelveMonths(now);
       }
+      purchaseExpiresAt = expiresAt;
       for (const licenseId of targets) {
         const existing = await prisma.licenseEntitlement.findUnique({
           where: { userId_licenseId: { userId, licenseId } },
@@ -127,6 +154,46 @@ export async function POST(req: NextRequest) {
         });
       }
     }
+
+    // Histórico de compras (WS2): uma linha por sessão de checkout,
+    // idempotente pelo id da sessão. Defensivo como o perfil de
+    // faturamento: se a tabela ainda não existir em produção, a
+    // concessão acima já aconteceu e o webhook segue respondendo 200.
+    if (userId && licence && amountCents !== null && typeof s?.id === 'string') {
+      try {
+        let stripeInvoiceId: string | null = null;
+        let invoiceUrl: string | null = null;
+        let stripeChargeId: string | null = null;
+        if (typeof s?.invoice === 'string' && s.invoice) {
+          stripeInvoiceId = s.invoice;
+          try {
+            const inv: any = await stripe.invoices.retrieve(s.invoice);
+            invoiceUrl = typeof inv?.hosted_invoice_url === 'string' ? inv.hosted_invoice_url : null;
+            stripeChargeId = typeof inv?.charge === 'string' ? inv.charge : null;
+          } catch { /* sem fatura legível: a linha nasce sem o link */ }
+        }
+        const purchaseData = {
+          userId,
+          productKey: licence,
+          planType,
+          amountCents,
+          currency: currency ?? 'cad',
+          status: 'active',
+          expiresAt: purchaseExpiresAt,
+          stripeCustomerId: typeof s?.customer === 'string' ? s.customer : null,
+          stripePaymentIntentId: typeof s?.payment_intent === 'string' ? s.payment_intent : null,
+          stripeSubscriptionId: typeof s?.subscription === 'string' ? s.subscription : null,
+          stripeChargeId,
+          stripeInvoiceId,
+          invoiceUrl,
+        };
+        await prisma.purchase.upsert({
+          where: { stripeCheckoutSessionId: s.id },
+          update: purchaseData,
+          create: { ...purchaseData, stripeCheckoutSessionId: s.id },
+        });
+      } catch { /* tabela ausente = concessão vale, histórico nasce depois */ }
+    }
   }
 
   if (event.type === 'customer.subscription.updated') {
@@ -150,6 +217,16 @@ export async function POST(req: NextRequest) {
           data: { expiresAt: periodEnd },
         });
       }
+    }
+    // Histórico de compras (WS2): a vigência da compra acompanha o novo
+    // fim de período da assinatura. Defensivo (tabela pode não existir).
+    if (periodEnd && typeof sub?.id === 'string' && sub.id) {
+      try {
+        await prisma.purchase.updateMany({
+          where: { stripeSubscriptionId: sub.id },
+          data: { expiresAt: periodEnd },
+        });
+      } catch { /* tabela ausente = comportamento de hoje */ }
     }
   }
 
@@ -177,6 +254,37 @@ export async function POST(req: NextRequest) {
         data: { logbook: false, logbookExpiresAt: null },
       });
     }
+    // Histórico de compras (WS2): compras ativas desta assinatura viram
+    // "cancelled". Defensivo (tabela pode ainda não existir).
+    if (typeof sub?.id === 'string' && sub.id) {
+      try {
+        await prisma.purchase.updateMany({
+          where: { stripeSubscriptionId: sub.id, status: 'active' },
+          data: { status: 'cancelled' },
+        });
+      } catch { /* tabela ausente = comportamento de hoje */ }
+    }
+  }
+
+  if (event.type === 'charge.refunded') {
+    // Reembolso (WS2): marca a compra como "refunded", casando pela
+    // charge ou pelo payment_intent gravados no checkout. Defensivo.
+    // NOTA: o endpoint do webhook no dashboard do Stripe precisa ter o
+    // evento charge.refunded habilitado pra este ramo disparar.
+    const charge: any = event.data.object;
+    try {
+      const or: any[] = [];
+      if (typeof charge?.id === 'string' && charge.id) or.push({ stripeChargeId: charge.id });
+      if (typeof charge?.payment_intent === 'string' && charge.payment_intent) {
+        or.push({ stripePaymentIntentId: charge.payment_intent });
+      }
+      if (or.length > 0) {
+        await prisma.purchase.updateMany({
+          where: { OR: or },
+          data: { status: 'refunded' },
+        });
+      }
+    } catch { /* tabela ausente = comportamento de hoje */ }
   }
 
   return NextResponse.json({ ok: true, received: true });

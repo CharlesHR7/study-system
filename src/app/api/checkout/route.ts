@@ -62,7 +62,9 @@ export async function POST(req: NextRequest) {
     metadata: { userId: session.userId, licence, planType },
     ...(mode === 'subscription'
       ? { subscription_data: { metadata: { userId: session.userId, licence, planType } } }
-      : {}),
+      : // Compras únicas também geram fatura no Stripe (assinatura já
+        // fatura automaticamente) — é a fatura do histórico de compras.
+        { invoice_creation: { enabled: true } }),
   });
 
   return NextResponse.json({ ok: true, url: checkout.url });
