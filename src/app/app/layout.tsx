@@ -92,9 +92,9 @@ export default function AppLayout({
               asChild
               className="text-white/80 hover:text-white hover:bg-white/10"
             >
-              <Link href={ROUTES.student}>
+              <Link href={`${ROUTES.appHub}#plans`}>
                 <User className="h-4 w-4 mr-1" />
-                {t('studentArea')}
+                {t('myPlans')}
               </Link>
             </Button>
 

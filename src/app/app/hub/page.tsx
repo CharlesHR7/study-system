@@ -9,13 +9,16 @@ import {
   Wind,
   Lock,
   Unlock,
-  User,
+  CreditCard,
   RefreshCw,
+  Search,
   ShieldCheck,
   Users,
+  X,
 } from 'lucide-react';
 
 import TickerTips from '@/components/TickerTips';
+import PlansSection from '@/components/student/PlansSection';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -47,6 +50,18 @@ type Item = {
   badgeText?: string;
 };
 
+type FoundQuestion = {
+  qid: string;
+  examCode?: string;
+  topicTitle?: string;
+  question: string;
+};
+
+type FindResult =
+  | { status: 'loading' }
+  | { status: 'ok'; q: FoundQuestion }
+  | { status: 'notfound' | 'locked' | 'error' };
+
 export default function StudyChooserPage() {
   const { t, lang } = useLang();
   const [ready, setReady] = useState(false);
@@ -54,6 +69,59 @@ export default function StudyChooserPage() {
 
   const [error, setError] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
+
+  // "Find a Question (by ID)" on the /app home pushes /app/hub?find=<id>.
+  // Consume the param here: look the ID up through the existing
+  // session + entitlement-gated /api/question-by-id endpoint and surface
+  // the found question at the top of the hub.
+  const [findId, setFindId] = useState<string | null>(null);
+  const [findResult, setFindResult] = useState<FindResult | null>(null);
+
+  useEffect(() => {
+    const id = new URLSearchParams(window.location.search).get('find');
+    if (!id) return;
+
+    let alive = true;
+    setFindId(id);
+    setFindResult({ status: 'loading' });
+
+    (async () => {
+      try {
+        const res = await fetch(
+          `/api/question-by-id?id=${encodeURIComponent(id)}`,
+          { cache: 'no-store' },
+        );
+        if (!alive) return;
+        if (res.status === 404) {
+          setFindResult({ status: 'notfound' });
+        } else if (res.status === 403) {
+          setFindResult({ status: 'locked' });
+        } else if (!res.ok) {
+          setFindResult({ status: 'error' });
+        } else {
+          const data = await res.json().catch(() => null);
+          if (data?.ok && data.question) {
+            setFindResult({ status: 'ok', q: data.question as FoundQuestion });
+          } else {
+            setFindResult({ status: 'error' });
+          }
+        }
+      } catch {
+        if (alive) setFindResult({ status: 'error' });
+      }
+    })();
+
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  function dismissFind() {
+    setFindId(null);
+    setFindResult(null);
+    // Strip ?find= so a refresh does not re-run the lookup.
+    window.history.replaceState(null, '', ROUTES.appHub);
+  }
 
   const tips = useMemo(
     () => [t('apTip1'), t('apTip2'), t('apTip3'), t('apTip4'), t('apTip5')],
@@ -175,7 +243,11 @@ export default function StudyChooserPage() {
         <div className="text-xs text-[#334155]">
           {ready ? (
             <>
-              {t('apPlansNote')} <span className="text-[#0d213f]">{t('studentArea')}</span>.
+              {t('apPlansNote')}{' '}
+              <a href="#plans" className="text-[#0d213f] underline">
+                {t('myPlans')}
+              </a>
+              .
               {error ? <span className="ml-3 text-red-700">{error}</span> : null}
             </>
           ) : (
@@ -203,13 +275,89 @@ export default function StudyChooserPage() {
             size="sm"
             className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
           >
-            <Link href={ROUTES.student} className="flex items-center gap-2">
-              <User className="h-4 w-4" />
-              {t('studentArea')}
-            </Link>
+            <a href="#plans" className="flex items-center gap-2">
+              <CreditCard className="h-4 w-4" />
+              {t('myPlans')}
+            </a>
           </Button>
         </div>
       </div>
+
+      {/* Find a Question (by ID) result — consumes ?find= from the home */}
+      {findId && findResult ? (
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+          <CardHeader className="pb-2">
+            <CardTitle className="flex items-center justify-between gap-2 text-sm text-[#0d213f]">
+              <span className="flex items-center gap-2">
+                <Search className="h-4 w-4" />
+                {t('fbQuestionId')}:{' '}
+                <span className="font-mono">{findId}</span>
+              </span>
+              <button
+                type="button"
+                onClick={dismissFind}
+                aria-label="Dismiss"
+                className="rounded-full p-1 text-[#64748b] hover:bg-[#f7f8fa] hover:text-[#0d213f]"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </CardTitle>
+          </CardHeader>
+
+          <CardContent className="space-y-3 text-sm text-[#334155]">
+            {findResult.status === 'loading' ? (
+              <p>{t('fqSearching')}</p>
+            ) : findResult.status === 'ok' ? (
+              <>
+                <div className="flex flex-wrap items-center gap-2 text-xs text-[#64748b]">
+                  <Badge
+                    className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
+                    variant="secondary"
+                  >
+                    {t('fqFound')}
+                  </Badge>
+                  {findResult.q.examCode ? (
+                    <span>{findResult.q.examCode}</span>
+                  ) : null}
+                  {findResult.q.topicTitle ? (
+                    <span>• {findResult.q.topicTitle}</span>
+                  ) : null}
+                </div>
+
+                <p className="text-[#0d213f]">{findResult.q.question}</p>
+
+                <Button
+                  asChild
+                  size="sm"
+                  className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+                >
+                  <Link
+                    href={`/question/${encodeURIComponent(findResult.q.qid)}`}
+                  >
+                    {t('fqOpen')}
+                  </Link>
+                </Button>
+              </>
+            ) : findResult.status === 'notfound' ? (
+              <p>{t('fqNotFound')}</p>
+            ) : findResult.status === 'locked' ? (
+              <>
+                <p>{t('fqLocked')}</p>
+                <Button
+                  asChild
+                  size="sm"
+                  variant="outline"
+                  className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+                >
+                  <a href="#plans">{t('myPlans')}</a>
+                </Button>
+              </>
+            ) : (
+              <p>{t('fqError')}</p>
+            )}
+          </CardContent>
+        </Card>
+      ) : null}
 
       {/* Ticker */}
       <div className="rounded-[22px] border border-[#d7dee8] bg-white backdrop-blur-md p-2 shadow-sm">
@@ -403,6 +551,10 @@ export default function StudyChooserPage() {
           </Card>
         </Link>
       </div>
+
+      {/* My plans — plan management folded in from the former Student
+          Area, so the hub is the single door. */}
+      <PlansSection />
     </div>
   );
 }

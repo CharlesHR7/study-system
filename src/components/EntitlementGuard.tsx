@@ -182,7 +182,7 @@ export default function EntitlementGuard({
                 asChild
                 className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
               >
-                <Link href={ROUTES.student}>Open Student Area</Link>
+                <Link href={`${ROUTES.appHub}#plans`}>Open My Plans</Link>
               </Button>
 
               <Button
@@ -226,7 +226,7 @@ export default function EntitlementGuard({
                 asChild
                 className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
               >
-                <Link href={ROUTES.student}>Open Student Area</Link>
+                <Link href={`${ROUTES.appHub}#plans`}>Open My Plans</Link>
               </Button>
 
               <Button

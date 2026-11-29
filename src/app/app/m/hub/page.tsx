@@ -206,7 +206,7 @@ export default function MHubPage() {
                       size="sm"
                       className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
                     >
-                      <Link href={ROUTES.student} className="flex items-center">
+                      <Link href={`${ROUTES.appHub}#plans`} className="flex items-center">
                         Unlock <ArrowRight className="ml-1 h-4 w-4" />
                       </Link>
                     </Button>

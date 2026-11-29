@@ -86,7 +86,7 @@ export default function ModuleShortcutCard({
   const canOpen = !!unlocked && !disabled;
 
   // Decide CTA target + label
-  const ctaHref = canOpen ? href : ROUTES.student;
+  const ctaHref = canOpen ? href : `${ROUTES.appHub}#plans`;
   const ctaLabel = !ready
     ? 'Loading…'
     : canOpen

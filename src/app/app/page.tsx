@@ -5,10 +5,10 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 
 import {
   BookOpen,
-  User,
   ClipboardList,
   Info,
   Search,
@@ -16,7 +16,6 @@ import {
   ChevronRight,
   X,
   LifeBuoy,
-  GraduationCap,
 } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
@@ -105,6 +104,7 @@ function TipsTicker() {
 // --------------------------------------------------------
 
 export default function AppHomePage() {
+  const { t } = useLang();
   const router = useRouter();
   const [showSearch, setShowSearch] = useState(false);
   const [q, setQ] = useState('');
@@ -137,20 +137,9 @@ export default function AppHomePage() {
               variant="outline"
               className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
             >
-              <Link href={ROUTES.student}>
-                <User className="h-4 w-4 mr-2" />
-                Student
-              </Link>
-            </Button>
-
-            <Button
-              asChild
-              variant="outline"
-              className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
-            >
               <Link href={ROUTES.appHub}>
                 <BookOpen className="h-4 w-4 mr-2" />
-                Study
+                {t('apGoStudy')}
               </Link>
             </Button>
           </div>
@@ -169,13 +158,7 @@ export default function AppHomePage() {
             <CardContent className="space-y-3">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <PillButton
-                  title="Go to Student Area"
-                  href={ROUTES.student}
-                  icon={<GraduationCap className="h-5 w-5 text-[#0d213f]" />}
-                />
-
-                <PillButton
-                  title="Go to Study"
+                  title={t('apGoStudy')}
                   href={ROUTES.appHub}
                   icon={<BookOpen className="h-5 w-5 text-[#0d213f]" />}
                 />
