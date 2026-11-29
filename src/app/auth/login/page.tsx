@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { useRouter, useSearchParams } from 'next/navigation';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -18,6 +19,7 @@ import {
 } from '@/components/ui/card';
 
 function LoginPageForm() {
+  const { t } = useLang();
   const router = useRouter();
   const searchParams = useSearchParams();
 
@@ -33,7 +35,7 @@ function LoginPageForm() {
 
     const cleanEmail = email.trim().toLowerCase();
     if (!cleanEmail || !password) {
-      setError('Email and password are required.');
+      setError(t('auErrRequired'));
       return;
     }
 
@@ -50,7 +52,7 @@ function LoginPageForm() {
 
     if (!res.ok) {
       const data = await res.json().catch(() => ({}));
-      setError(data?.message ?? 'Invalid credentials.');
+      setError(data?.message ?? t('auErrInvalid'));
       return;
     }
 
@@ -73,14 +75,14 @@ function LoginPageForm() {
 
       <Card className="card-std w-full max-w-md">
         <CardHeader>
-          <CardTitle className="font-display text-[#0d213f]">Sign in</CardTitle>
-          <CardDescription className="text-[#64748b]">Sign in to access the app.</CardDescription>
+          <CardTitle className="font-display text-[#0d213f]">{t('prSignIn')}</CardTitle>
+          <CardDescription className="text-[#64748b]">{t('auSignInSub')}</CardDescription>
         </CardHeader>
 
         <CardContent>
           <form onSubmit={onSubmit} className="space-y-3">
             <div className="space-y-1">
-              <label className="text-sm text-[#64748b]">Email</label>
+              <label className="text-sm text-[#64748b]">{t('auEmail')}</label>
               <Input
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
@@ -91,7 +93,7 @@ function LoginPageForm() {
             </div>
 
             <div className="space-y-1">
-              <label className="text-sm text-[#64748b]">Password</label>
+              <label className="text-sm text-[#64748b]">{t('auPassword')}</label>
               <Input
                 type="password"
                 value={password}
@@ -104,7 +106,7 @@ function LoginPageForm() {
             {error && <p className="text-sm text-red-600">{error}</p>}
 
             <Button className="btn-amber w-full" disabled={loading}>
-              {loading ? 'Signing in...' : 'Sign in'}
+              {loading ? t('auSigningIn') : t('prSignIn')}
             </Button>
 
             <div className="flex items-center justify-between text-sm pt-2">
@@ -112,20 +114,20 @@ function LoginPageForm() {
                 className="text-[#1d4ed8] hover:underline underline-offset-4"
                 href="/auth/forgot-password"
               >
-                Forgot password
+                {t('auForgot')}
               </Link>
               <Link
                 className="text-[#1d4ed8] hover:underline underline-offset-4"
                 href={ROUTES.register}
               >
-                Create account
+                {t('prCreate')}
               </Link>
             </div>
           </form>
 
           <div className="flex items-center gap-3 pt-4">
             <span className="h-px flex-1 bg-[#d7dee8]" />
-            <span className="text-xs text-[#64748b]">or</span>
+            <span className="text-xs text-[#64748b]">{t('auOr')}</span>
             <span className="h-px flex-1 bg-[#d7dee8]" />
           </div>
 
@@ -133,7 +135,7 @@ function LoginPageForm() {
             href="/api/auth/google"
             className="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-[#d7dee8] bg-white px-4 py-2 text-sm font-medium text-[#0d213f] hover:bg-[#f7f8fa]"
           >
-            Continue with Google
+            {t('auGoogle')}
           </a>
         </CardContent>
       </Card>

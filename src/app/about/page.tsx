@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { T } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
@@ -31,11 +32,13 @@ export default function AboutPage() {
           <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.landing}>
               <ArrowLeft className="h-4 w-4 mr-2" />
-              Back
+              <T k="stBack" />
             </Link>
           </Button>
 
-          <div className="section-tag">About</div>
+          <div className="section-tag">
+            <T k="abTag" />
+          </div>
         </div>
 
         {/* Header */}
@@ -45,13 +48,14 @@ export default function AboutPage() {
               <Info className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <div className="eyebrow">About</div>
+              <div className="eyebrow">
+                <T k="abTag" />
+              </div>
               <h1 className="page-title">
-                About AME ONE
+                <T k="abTitle" />
               </h1>
               <p className="page-intro">
-                A focused, no-nonsense platform built to help AMEs prepare for
-                Transport Canada exams with confidence.
+                <T k="abIntro" />
               </p>
             </div>
           </div>
@@ -63,22 +67,18 @@ export default function AboutPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Target className="h-5 w-5" />
-                Our mission
+                <T k="abMissionT" />
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                Why AME ONE exists.
+                <T k="abMissionD" />
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <p className="text-sm text-[#334155]">
-                AME ONE was created to simplify and optimize exam preparation
-                for Aircraft Maintenance Engineers. The goal is not to overwhelm
-                users with theory, but to help them focus on what actually
-                matters for real exams.
+                <T k="abMissionP1" />
               </p>
               <p className="text-sm text-[#334155]">
-                The platform is designed to be practical, objective, and aligned
-                with how AMEs really study and work.
+                <T k="abMissionP2" />
               </p>
             </CardContent>
           </Card>
@@ -88,18 +88,26 @@ export default function AboutPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Users className="h-5 w-5" />
-                Who AME ONE is for
+                <T k="abWhoT" />
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                Designed with real users in mind.
+                <T k="abWhoD" />
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <ul className="text-sm text-[#334155] space-y-2">
-                <li>• AMEs preparing for Transport Canada written exams</li>
-                <li>• Foreign AMEs transitioning to the Canadian system</li>
-                <li>• Students in approved or independent training paths</li>
-                <li>• Licensed AMEs refreshing knowledge before exams</li>
+                <li>
+                  • <T k="abWho1" />
+                </li>
+                <li>
+                  • <T k="abWho2" />
+                </li>
+                <li>
+                  • <T k="abWho3" />
+                </li>
+                <li>
+                  • <T k="abWho4" />
+                </li>
               </ul>
             </CardContent>
           </Card>
@@ -109,26 +117,23 @@ export default function AboutPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <BookOpen className="h-5 w-5" />
-                How AME ONE works
+                <T k="abHowT" />
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                Simple structure, clear intent.
+                <T k="abHowD" />
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <p className="text-sm text-[#334155]">
-                AME ONE organizes questions and study material by module and
-                topic, allowing users to study using different modes depending
-                on their objective.
+                <T k="abHowP1" />
               </p>
 
               <div className="inset-panel space-y-2">
                 <div className="text-sm font-semibold text-[#0d213f]">
-                  Study / Practice / Test
+                  <T k="abHowModes" />
                 </div>
                 <p className="text-sm text-[#334155]">
-                  Each mode serves a different purpose, from learning and
-                  repetition to realistic exam simulation.
+                  <T k="abHowModesP" />
                 </p>
               </div>
             </CardContent>
@@ -139,21 +144,26 @@ export default function AboutPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Coins className="h-5 w-5" />
-                Credits & transparency
+                <T k="abCreditsT" />
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                No hidden tricks.
+                <T k="abCreditsD" />
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <p className="text-sm text-[#334155]">
-                AME ONE uses a credit-based system for certain features, but
-                transparency is a core principle.
+                <T k="abCreditsP1" />
               </p>
               <ul className="text-sm text-[#334155] space-y-2">
-                <li>• Institutional pages never use credits</li>
-                <li>• Credit usage should always be clearly explained</li>
-                <li>• The user must confirm before spending credits</li>
+                <li>
+                  • <T k="abCredits1" />
+                </li>
+                <li>
+                  • <T k="abCredits2" />
+                </li>
+                <li>
+                  • <T k="abCredits3" />
+                </li>
               </ul>
             </CardContent>
           </Card>
@@ -164,23 +174,19 @@ export default function AboutPage() {
           <CardHeader>
             <CardTitle className="text-[#0d213f] flex items-center gap-2">
               <AlertTriangle className="h-5 w-5" />
-              Important disclaimer
+              <T k="abDiscT" />
             </CardTitle>
             <CardDescription className="text-[#64748b]">
-              Please read carefully.
+              <T k="abDiscD" />
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
             <div className="callout-amber">
               <p className="text-sm text-[#0d213f]">
-                AME ONE is an independent educational platform. It is not
-                affiliated with, endorsed by, or officially connected to
-                Transport Canada.
+                <T k="abDiscP1" />
               </p>
               <p className="text-sm text-[#0d213f] mt-2">
-                Exam requirements, regulations, and interpretations may change.
-                Users are responsible for confirming all official information
-                with Transport Canada.
+                <T k="abDiscP2" />
               </p>
             </div>
           </CardContent>
@@ -189,10 +195,14 @@ export default function AboutPage() {
         {/* CTA */}
         <div className="flex flex-wrap gap-2 justify-end">
           <Button asChild variant="outline" className="btn-outline-light">
-            <Link href={ROUTES.instructions}>App Instructions</Link>
+            <Link href={ROUTES.instructions}>
+              <T k="pgAppInstructions" />
+            </Link>
           </Button>
           <Button asChild className="btn-amber">
-            <Link href={ROUTES.appHub}>Go to Study</Link>
+            <Link href={ROUTES.appHub}>
+              <T k="pgGoToStudy" />
+            </Link>
           </Button>
         </div>
       </div>

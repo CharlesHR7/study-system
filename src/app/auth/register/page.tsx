@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -18,6 +19,7 @@ import {
 } from '@/components/ui/card';
 
 export default function RegisterPage() {
+  const { t } = useLang();
   const router = useRouter();
 
   const [email, setEmail] = useState('');
@@ -33,7 +35,7 @@ export default function RegisterPage() {
 
     const cleanEmail = email.trim().toLowerCase();
     if (!cleanEmail || !password) {
-      setError('Email and password are required.');
+      setError(t('auErrRequired'));
       return;
     }
 
@@ -54,7 +56,7 @@ export default function RegisterPage() {
 
     if (!res.ok) {
       const data = await res.json().catch(() => ({}));
-      setError(data?.message ?? 'Unable to create account.');
+      setError(data?.message ?? t('auErrUnable'));
       return;
     }
 
@@ -76,16 +78,16 @@ export default function RegisterPage() {
 
       <Card className="card-std w-full max-w-md">
         <CardHeader>
-          <CardTitle className="font-display text-[#0d213f]">Create account</CardTitle>
+          <CardTitle className="font-display text-[#0d213f]">{t('prCreate')}</CardTitle>
           <CardDescription className="text-[#64748b]">
-            Create your account to access the platform.
+            {t('auCreateSub')}
           </CardDescription>
         </CardHeader>
 
         <CardContent>
           <form onSubmit={onSubmit} className="space-y-3">
             <div className="space-y-1">
-              <label className="text-sm text-[#64748b]">Email</label>
+              <label className="text-sm text-[#64748b]">{t('auEmail')}</label>
               <Input
                 type="email"
                 value={email}
@@ -97,7 +99,7 @@ export default function RegisterPage() {
 
             <div className="space-y-1">
               <label className="text-sm text-[#64748b]">
-                Username <span className="opacity-60">(optional)</span>
+                {t('auUsername')} <span className="opacity-60">{t('auOptional')}</span>
               </label>
               <Input
                 value={username}
@@ -108,7 +110,7 @@ export default function RegisterPage() {
             </div>
 
             <div className="space-y-1">
-              <label className="text-sm text-[#64748b]">Password</label>
+              <label className="text-sm text-[#64748b]">{t('auPassword')}</label>
               <Input
                 type="password"
                 value={password}
@@ -121,7 +123,7 @@ export default function RegisterPage() {
             {error && <p className="text-sm text-red-600">{error}</p>}
 
             <Button className="btn-amber w-full" disabled={loading}>
-              {loading ? 'Creating account...' : 'Create account'}
+              {loading ? t('auCreating') : t('prCreate')}
             </Button>
 
             <div className="flex items-center justify-between text-sm pt-2">
@@ -129,14 +131,14 @@ export default function RegisterPage() {
                 className="text-[#1d4ed8] hover:underline underline-offset-4"
                 href={ROUTES.login}
               >
-                Already have an account?
+                {t('auHaveAccount')}
               </Link>
 
               <Link
                 className="text-[#1d4ed8] hover:underline underline-offset-4"
                 href={ROUTES.landing}
               >
-                Back to landing
+                {t('auBackLanding')}
               </Link>
             </div>
           </form>

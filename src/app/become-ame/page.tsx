@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
@@ -34,6 +35,8 @@ function Badge({ children }: { children: React.ReactNode }) {
 }
 
 export default function BecomeAMEPage() {
+  const { t } = useLang();
+
   return (
     <div className="min-h-[100dvh] flex flex-col">
       <SiteHeader />
@@ -43,11 +46,11 @@ export default function BecomeAMEPage() {
           <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.landing} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
-              <span>Back</span>
+              <span>{t('stBack')}</span>
             </Link>
           </Button>
 
-          <div className="section-tag">Guide · Transport Canada</div>
+          <div className="section-tag">{t('baTag')}</div>
         </div>
 
         {/* Header */}
@@ -57,16 +60,16 @@ export default function BecomeAMEPage() {
               <GraduationCap className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <div className="eyebrow">How to become an AME</div>
+              <div className="eyebrow">{t('baEyebrow')}</div>
               <h1 className="page-title">
-                How to obtain an AME licence in Canada
+                {t('baTitle')}
               </h1>
               <p className="page-intro">
-                Educational overview of the typical path (always confirm with Transport Canada).
+                {t('baIntro')}
               </p>
               <div className="flex flex-wrap gap-2 pt-2">
-                <Badge>No credits</Badge>
-                <Badge>Informational</Badge>
+                <Badge>{t('baBadgeFree')}</Badge>
+                <Badge>{t('baBadgeInfo')}</Badge>
               </div>
             </div>
           </div>
@@ -78,34 +81,33 @@ export default function BecomeAMEPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <ShieldCheck className="h-5 w-5" />
-                What is an AME licence?
+                {t('baWhatT')}
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                Certification to sign and release aircraft maintenance in Canada (within scope).
+                {t('baWhatD')}
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <p className="text-sm text-[#334155]">
-                An AME licence confirms you meet experience, knowledge, and competency requirements
-                for a given category.
+                {t('baWhatP')}
               </p>
 
               <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
-                  Licence categories
+                  {t('baCats')}
                 </div>
                 <ul className="mt-2 text-sm text-[#334155] space-y-1">
                   <li>
-                    <b>M1</b> — smaller aircraft (per category scope)
+                    <b>M1</b> {t('baCatM1')}
                   </li>
                   <li>
-                    <b>M2</b> — larger/complex aircraft (per category scope)
+                    <b>M2</b> {t('baCatM2')}
                   </li>
                   <li>
-                    <b>E</b> — Avionics
+                    <b>E</b> {t('baCatE')}
                   </li>
                   <li>
-                    <b>S</b> — Structures
+                    <b>S</b> {t('baCatS')}
                   </li>
                 </ul>
               </div>
@@ -117,23 +119,20 @@ export default function BecomeAMEPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <AlertTriangle className="h-5 w-5" />
-                Disclaimer (important)
+                {t('baDiscT')}
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                Read before taking action.
+                {t('baDiscD')}
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <div className="callout-amber">
                 <p className="text-sm text-[#0d213f]">
-                  <b>Educational information only.</b> Requirements, forms, and policies may change.
-                  Always confirm using official Transport Canada sources and your regional office
-                  guidance before making decisions.
+                  <b>{t('baDiscBold')}</b> {t('baDiscP')}
                 </p>
               </div>
               <p className="text-sm text-[#334155]">
-                Tip: keep a well-organized “dossier” with documents, translations, experience evidence,
-                and training history to reduce back-and-forth.
+                {t('baDiscTip')}
               </p>
             </CardContent>
           </Card>
@@ -143,28 +142,27 @@ export default function BecomeAMEPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <ListChecks className="h-5 w-5" />
-                Typical path for Canadians
+                {t('baCanT')}
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                High-level overview (varies by case).
+                {t('baCanD')}
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <ul className="text-sm text-[#334155] space-y-2">
-                <li>1) Complete applicable training (e.g., approved school/program when required)</li>
-                <li>2) Build documented practical experience</li>
-                <li>3) Meet exam/knowledge requirements</li>
-                <li>4) Submit application package to Transport Canada</li>
+                <li>{t('baCan1')}</li>
+                <li>{t('baCan2')}</li>
+                <li>{t('baCan3')}</li>
+                <li>{t('baCan4')}</li>
               </ul>
 
               <div className="inset-panel">
                 <div className="flex items-center gap-2 text-sm font-semibold text-[#0d213f]">
                   <Clock className="h-4 w-4" />
-                  Typical timelines
+                  {t('baTimeT')}
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">
-                  Timelines depend on region, office workload, and how complete/clear your package is.
-                  A strong package usually moves faster.
+                  {t('baTimeP')}
                 </p>
               </div>
             </CardContent>
@@ -175,27 +173,26 @@ export default function BecomeAMEPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <FileText className="h-5 w-5" />
-                Typical path for foreign applicants
+                {t('baForT')}
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                The focus is proving equivalency through documentation.
+                {t('baForD')}
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <ul className="text-sm text-[#334155] space-y-2">
-                <li>1) Organize work history (companies, aircraft types, scope of tasks)</li>
-                <li>2) Gather training evidence (certificates, courses, logbooks, letters)</li>
-                <li>3) Obtain certified translations when applicable</li>
-                <li>4) Submit package and respond to any follow-up requests</li>
+                <li>{t('baFor1')}</li>
+                <li>{t('baFor2')}</li>
+                <li>{t('baFor3')}</li>
+                <li>{t('baFor4')}</li>
               </ul>
 
               <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
-                  Certified translations (when applicable)
+                  {t('baTransT')}
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">
-                  If documents are not in English or French, you may need certified translations
-                  accepted by authorities. Confirm requirements with your regional office.
+                  {t('baTransP')}
                 </p>
               </div>
             </CardContent>
@@ -208,19 +205,19 @@ export default function BecomeAMEPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <FileText className="h-5 w-5" />
-                Document checklist (common items)
+                {t('baDocsT')}
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                Adjust based on your case and official guidance.
+                {t('baDocsD')}
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <ul className="text-sm text-[#334155] space-y-2">
-                <li>• Valid identification</li>
-                <li>• Experience evidence (letters, records, logbook)</li>
-                <li>• Training certificates and course records</li>
-                <li>• Task evidence (ATA/scope when available)</li>
-                <li>• Certified translations (if applicable)</li>
+                <li>• {t('baDocs1')}</li>
+                <li>• {t('baDocs2')}</li>
+                <li>• {t('baDocs3')}</li>
+                <li>• {t('baDocs4')}</li>
+                <li>• {t('baDocs5')}</li>
               </ul>
 
               <div className="inset-panel">
@@ -228,8 +225,7 @@ export default function BecomeAMEPage() {
                   Form 26-0638E
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">
-                  Include it when required/requested. The correct version and usage may change—
-                  confirm with Transport Canada.
+                  {t('baFormP')}
                 </p>
               </div>
             </CardContent>
@@ -239,48 +235,45 @@ export default function BecomeAMEPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Mail className="h-5 w-5" />
-                Example email to Transport Canada
+                {t('baMailT')}
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                Copy, edit, and personalize.
+                {t('baMailD')}
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <div className="inset-panel">
                 <p className="text-sm text-[#334155]">
-                  <b>Subject:</b> AME Licence Application – Request for guidance
+                  <b>{t('baMailSubjectL')}</b> {t('baMailSubject')}
                 </p>
                 <p className="mt-3 text-sm text-[#334155]">
-                  Hello,
+                  {t('baMailHello')}
                   <br />
                   <br />
-                  I would like to request guidance regarding the process and documentation required
-                  to apply for an AME licence in Canada (category: M1/M2/E/S).
+                  {t('baMailP1')}
                   <br />
                   <br />
-                  I can provide my work experience records, training certificates, and any other
-                  supporting documentation as required. Could you please confirm the current
-                  requirements, forms to submit (including 26-0638E if applicable), and the
-                  recommended next steps?
+                  {t('baMailP2')}
                   <br />
                   <br />
-                  Thank you,
+                  {t('baMailThanks')}
                   <br />
-                  [Your full name]
+                  {t('baMailName')}
                   <br />
-                  [Phone]
+                  {t('baMailPhone')}
                   <br />
-                  [City/Province]
+                  {t('baMailCity')}
                 </p>
               </div>
 
               <div className="callout-amber">
                 <div className="text-sm font-semibold text-[#0d213f]">
-                  Important notes
+                  {t('baNotesT')}
                 </div>
                 <p className="mt-2 text-sm text-[#0d213f]">
-                  Some regions may have <b>pilot projects</b>, specific local interpretations,
-                  and requirements about <b>approved schools/programs</b>. Always confirm.
+                  {t('baNotesA')} <b>{t('baNotesPilot')}</b>
+                  {t('baNotesB')} <b>{t('baNotesSchools')}</b>
+                  {t('baNotesC')}
                 </p>
               </div>
             </CardContent>
@@ -289,11 +282,11 @@ export default function BecomeAMEPage() {
 
         <div className="flex flex-wrap gap-2 justify-end">
           <Button asChild variant="outline" className="btn-outline-light">
-            <Link href={ROUTES.instructions}>App Instructions</Link>
+            <Link href={ROUTES.instructions}>{t('pgAppInstructions')}</Link>
           </Button>
 
           <Button asChild className="btn-amber">
-            <Link href={ROUTES.help}>Support / Help</Link>
+            <Link href={ROUTES.help}>{t('pgSupportHelp')}</Link>
           </Button>
         </div>
       </div>

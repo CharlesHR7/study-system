@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang, type DictKey } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
@@ -25,21 +26,22 @@ import {
   CardContent,
 } from '@/components/ui/card';
 
-const MODULES = [
-  'General',
-  'Study / Practice / Test',
-  'CARs / REGS',
-  'Standard Practices',
-  'Airframe',
-  'Powerplant',
-  'Avionics (E)',
-  'Structures (S)',
-  'Balloons (B)',
-  'Logbook',
-  'Billing / Credits',
+const MODULES: { value: string; labelKey: DictKey }[] = [
+  { value: 'General', labelKey: 'hpModGeneral' },
+  { value: 'Study / Practice / Test', labelKey: 'hpModModes' },
+  { value: 'CARs / REGS', labelKey: 'hpModRegs' },
+  { value: 'Standard Practices', labelKey: 'hpModStd' },
+  { value: 'Airframe', labelKey: 'hpModAirframe' },
+  { value: 'Powerplant', labelKey: 'hpModPowerplant' },
+  { value: 'Avionics (E)', labelKey: 'hpModAvionics' },
+  { value: 'Structures (S)', labelKey: 'hpModStructures' },
+  { value: 'Balloons (B)', labelKey: 'hpModBalloons' },
+  { value: 'Logbook', labelKey: 'hpModLogbook' },
+  { value: 'Billing / Credits', labelKey: 'hpModBilling' },
 ];
 
 export default function HelpPage() {
+  const { t } = useLang();
   const supportEmail = 'support@ameone.app';
 
   const [subject, setSubject] = useState('');
@@ -77,11 +79,11 @@ export default function HelpPage() {
           <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.landing}>
               <ArrowLeft className="h-4 w-4 mr-2" />
-              Back
+              {t('stBack')}
             </Link>
           </Button>
 
-          <div className="section-tag">Support</div>
+          <div className="section-tag">{t('hpTag')}</div>
         </div>
 
         {/* Header */}
@@ -91,13 +93,12 @@ export default function HelpPage() {
               <LifeBuoy className="h-5 w-5" />
             </div>
             <div className="space-y-1">
-              <div className="eyebrow">Support / Help</div>
+              <div className="eyebrow">{t('hpEyebrow')}</div>
               <h1 className="page-title">
-                Found an issue?
+                {t('hpTitle')}
               </h1>
               <p className="page-intro">
-                If something broke, feels confusing, or you think credits were spent by mistake,
-                contact us here.
+                {t('hpIntro')}
               </p>
 
               <div className="text-sm text-[#334155] pt-2 flex items-center gap-2">
@@ -119,45 +120,44 @@ export default function HelpPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <HelpCircle className="h-5 w-5" />
-                Quick FAQ
+                {t('hpFaqT')}
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                The most common issues.
+                {t('hpFaqD')}
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
-                  “I spent credits by mistake”
+                  {t('hpFaq1T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
-                  Send as many details as possible (what you clicked, which module, and approximate time).
-                  We will investigate.
+                  {t('hpFaq1P')}
                 </p>
               </div>
 
               <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
-                  “A page doesn’t open / shows an error”
+                  {t('hpFaq2T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
-                  Tell us your device and what you see. A screenshot helps a lot.
+                  {t('hpFaq2P')}
                 </p>
               </div>
 
               <div className="inset-panel">
                 <div className="text-sm font-semibold text-[#0d213f]">
-                  “I don’t understand Study/Practice/Test”
+                  {t('hpFaq3T')}
                 </div>
                 <p className="mt-1 text-sm text-[#334155]">
-                  Check{' '}
+                  {t('hpFaq3A')}{' '}
                   <Link
                     className="text-[#1d4ed8] underline underline-offset-4"
                     href={ROUTES.instructions}
                   >
-                    App Instructions / FAQ
+                    {t('hpFaq3Link')}
                   </Link>
-                  , and if you still need help, message us here.
+                  {t('hpFaq3B')}
                 </p>
               </div>
             </CardContent>
@@ -168,45 +168,45 @@ export default function HelpPage() {
             <CardHeader>
               <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Bug className="h-5 w-5" />
-                Contact form
+                {t('hpFormT')}
               </CardTitle>
               <CardDescription className="text-[#64748b]">
-                Send us the details and we will take a look.
+                {t('hpFormD')}
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <form onSubmit={handleSubmit} className="space-y-3">
                 <div className="space-y-1">
-                  <div className="text-xs text-[#64748b]">Subject</div>
+                  <div className="text-xs text-[#64748b]">{t('hpSubject')}</div>
                   <Input
                     value={subject}
                     onChange={(e) => setSubject(e.target.value)}
-                    placeholder="e.g., Bug when opening Practice"
+                    placeholder={t('hpSubjectPh')}
                     className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
                   />
                 </div>
 
                 <div className="space-y-1">
-                  <div className="text-xs text-[#64748b]">Issue description</div>
+                  <div className="text-xs text-[#64748b]">{t('hpDesc')}</div>
                   <textarea
                     value={desc}
                     onChange={(e) => setDesc(e.target.value)}
-                    placeholder="What did you try to do? What happened? (include IDs, module, and approximate time)"
+                    placeholder={t('hpDescPh')}
                     className="w-full min-h-[120px] rounded-md bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8] p-3 text-sm outline-none focus:ring-2 focus:ring-[#2563eb]/30"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   <div className="space-y-1">
-                    <div className="text-xs text-[#64748b]">Related module</div>
+                    <div className="text-xs text-[#64748b]">{t('hpModule')}</div>
                     <select
                       value={module}
                       onChange={(e) => setModule(e.target.value)}
                       className="w-full rounded-md bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] p-2 text-sm outline-none"
                     >
                       {MODULES.map((m) => (
-                        <option key={m} value={m} className="bg-white">
-                          {m}
+                        <option key={m.value} value={m.value} className="bg-white">
+                          {t(m.labelKey)}
                         </option>
                       ))}
                     </select>
@@ -214,7 +214,7 @@ export default function HelpPage() {
 
                   <div className="space-y-1">
                     <div className="text-xs text-[#64748b]">
-                      Your email (optional)
+                      {t('hpEmail')}
                     </div>
                     <Input
                       value={userEmail}
@@ -227,16 +227,16 @@ export default function HelpPage() {
 
                 <div className="flex items-center justify-between gap-3">
                   <div className="text-xs text-[#64748b]">
-                    Support contact does not use credits.
+                    {t('hpNote')}
                   </div>
 
                   <Button type="submit" disabled={!canSend || sending} className="btn-amber">
                     {sending ? (
-                      'Sending...'
+                      t('hpSending')
                     ) : (
                       <>
                         <Send className="h-4 w-4 mr-2" />
-                        Send
+                        {t('hpSend')}
                       </>
                     )}
                   </Button>
@@ -245,7 +245,7 @@ export default function HelpPage() {
                 {sent && (
                   <div className="callout-green text-sm text-[#0d213f] flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#334155]" />
-                    Message recorded (simulation). Use the email above for real contact.
+                    {t('hpSent')}
                   </div>
                 )}
               </form>
@@ -255,10 +255,10 @@ export default function HelpPage() {
 
         <div className="flex flex-wrap gap-2 justify-end">
           <Button asChild variant="outline" className="btn-outline-light">
-            <Link href={ROUTES.becomeAme}>How to Become an AME</Link>
+            <Link href={ROUTES.becomeAme}>{t('pgHowToBecome')}</Link>
           </Button>
           <Button asChild className="btn-amber">
-            <Link href={ROUTES.instructions}>App Instructions</Link>
+            <Link href={ROUTES.instructions}>{t('pgAppInstructions')}</Link>
           </Button>
         </div>
       </div>
