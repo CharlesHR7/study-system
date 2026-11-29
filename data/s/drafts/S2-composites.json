@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "ST-160-019",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a composite laminate, the fibres carry most of the load. What is the main function of the resin matrix?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To hold the fibres in position, transfer load between them and protect them from the environment"
+      },
+      {
+        "id": "B",
+        "text": "To provide all of the tensile strength of the laminate"
+      },
+      {
+        "id": "C",
+        "text": "To make the laminate electrically conductive"
+      },
+      {
+        "id": "D",
+        "text": "To act as the release film during cure"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "The matrix binds and supports the fibres, distributes load and shields them; the fibres provide the principal strength and stiffness.",
+      "whyOthersAreWrong": {
+        "B": "Tensile strength comes mainly from the fibres, not the resin.",
+        "C": "Most structural resins are electrical insulators.",
+        "D": "Release film is a consumable bagging material, not the cured matrix."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "matrix"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-020",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A laminate made with all plies oriented at 0 degrees will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equally strong in all directions"
+      },
+      {
+        "id": "B",
+        "text": "Very strong and stiff along the fibre direction but weak across it"
+      },
+      {
+        "id": "C",
+        "text": "Stronger in bending than a quasi-isotropic layup in every case"
+      },
+      {
+        "id": "D",
+        "text": "Unable to carry any shear load at all"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Unidirectional layups concentrate properties along the fibres and are weak transverse to them, so practical layups combine orientations.",
+      "whyOthersAreWrong": {
+        "A": "Equal properties in all directions describes a quasi-isotropic layup.",
+        "C": "No layup is best in every loading case.",
+        "D": "It carries some shear through the matrix, but poorly compared with ±45 plies."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "layup"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-021",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Plies oriented at plus and minus 45 degrees in a laminate are mainly effective for carrying:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only axial tensile loads"
+      },
+      {
+        "id": "B",
+        "text": "Bearing loads at bolt holes only"
+      },
+      {
+        "id": "C",
+        "text": "Shear and torsion loads"
+      },
+      {
+        "id": "D",
+        "text": "Through-thickness compression only"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "±45° plies align fibres with the principal stresses produced by shear and torsion, stiffening the laminate for those loads.",
+      "whyOthersAreWrong": {
+        "A": "Axial tension is carried best by 0° plies.",
+        "B": "Bolt bearing needs a mix of orientations, not ±45 alone.",
+        "D": "Through-thickness properties are matrix-dominated, not set by ±45 plies."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "layup"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-022",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is a quasi-isotropic layup?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A laminate made from a single ply repeated many times"
+      },
+      {
+        "id": "B",
+        "text": "A core material used inside a sandwich panel"
+      },
+      {
+        "id": "C",
+        "text": "A resin system that cures at room temperature"
+      },
+      {
+        "id": "D",
+        "text": "A layup with balanced plies at 0, 90 and ±45 degrees giving nearly equal in-plane properties in all directions"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Combining 0/90/±45 plies in balanced proportions approximates isotropic in-plane behaviour, common for repaired and bolted structure.",
+      "whyOthersAreWrong": {
+        "A": "Repeating one orientation gives a unidirectional, highly directional laminate.",
+        "B": "Cores are separate materials such as honeycomb or foam.",
+        "C": "Cure temperature is a resin property, unrelated to the term."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "layup"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-023",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must a laminate layup be balanced and symmetric about its mid-plane for most structural parts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To prevent warping and bending-stretching coupling when the part is cured and loaded"
+      },
+      {
+        "id": "B",
+        "text": "To make the part heavier on one side for balance checks"
+      },
+      {
+        "id": "C",
+        "text": "So that only one surface needs painting"
+      },
+      {
+        "id": "D",
+        "text": "To allow the part to be cured without a mould"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Asymmetric or unbalanced layups distort on cure as the resin shrinks and can bend under in-plane load; symmetry avoids this.",
+      "whyOthersAreWrong": {
+        "B": "The purpose is dimensional stability, not weight distribution.",
+        "C": "Both surfaces still receive finish as specified.",
+        "D": "Mould/tooling requirements are separate from layup symmetry."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "composites",
+      "layup"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-024",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Glass fibre (fiberglass) reinforcement is often chosen instead of carbon fibre when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The highest possible stiffness-to-weight ratio is required"
+      },
+      {
+        "id": "B",
+        "text": "Lower cost, electrical transparency or impact tolerance matters more than maximum stiffness"
+      },
+      {
+        "id": "C",
+        "text": "The part must conduct electricity to dissipate lightning"
+      },
+      {
+        "id": "D",
+        "text": "The part operates continuously above the resin's limits"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Glass fibre is cheaper, tougher and transparent to radio frequencies, while carbon wins on stiffness and strength per weight.",
+      "whyOthersAreWrong": {
+        "A": "Maximum stiffness-to-weight is carbon fibre's advantage.",
+        "C": "Glass is an insulator and does not provide a lightning path.",
+        "D": "Temperature capability is set mainly by the resin system for both."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "fibres"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-025",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Aramid fibre (Kevlar) laminates are known for excellent impact and abrasion resistance, but a known weakness is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It dissolves in jet fuel"
+      },
+      {
+        "id": "B",
+        "text": "It cannot be bonded with epoxy resin"
+      },
+      {
+        "id": "C",
+        "text": "Low compressive strength compared with its tensile strength"
+      },
+      {
+        "id": "D",
+        "text": "It is heavier than steel of the same volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Aramid fibres perform superbly in tension and impact but kink in compression, limiting compressive strength.",
+      "whyOthersAreWrong": {
+        "A": "Aramid is resistant to fuels in normal service.",
+        "B": "It bonds readily with standard epoxy systems.",
+        "D": "Aramid is much lighter than steel."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "fibres"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-026",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A hybrid laminate combining carbon and glass plies is used in order to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid using any resin in the part"
+      },
+      {
+        "id": "B",
+        "text": "Make the laminate repairable without heat"
+      },
+      {
+        "id": "C",
+        "text": "Eliminate the need for damage inspection"
+      },
+      {
+        "id": "D",
+        "text": "Combine carbon's stiffness with glass fibre's impact tolerance and lower cost"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Hybridisation blends fibre properties — stiffness from carbon, toughness and economy from glass — in one laminate.",
+      "whyOthersAreWrong": {
+        "A": "All structural laminates require a resin matrix.",
+        "B": "Repair method still depends on the resin and damage, not hybridisation.",
+        "C": "Hybrid parts need the same damage inspection discipline."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "fibres"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-027",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Prepreg material must be stored in a freezer mainly to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slow the resin's curing reaction so the material stays within its out-life until it is used"
+      },
+      {
+        "id": "B",
+        "text": "Make the fibres stronger when thawed"
+      },
+      {
+        "id": "C",
+        "text": "Remove moisture that is already cured into the part"
+      },
+      {
+        "id": "D",
+        "text": "Change the fibre orientation before layup"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Prepreg resin is partially advanced; cold storage retards the cure so tack and out-time remain within specification.",
+      "whyOthersAreWrong": {
+        "B": "Freezing does not change fibre strength.",
+        "C": "Moisture control is by sealed bags and thaw procedure, not the freezer itself.",
+        "D": "Fibre orientation is set during layup by the technician."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "prepreg"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-028",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The 'out-life' (out-time) of a prepreg is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The time a cured part may stay in service"
+      },
+      {
+        "id": "B",
+        "text": "The cumulative time the material may spend out of the freezer before its working properties expire"
+      },
+      {
+        "id": "C",
+        "text": "The duration of the vacuum bag leak check"
+      },
+      {
+        "id": "D",
+        "text": "The shelf life of the mixed adhesive in the pot"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Out-life tracks room-temperature exposure of prepreg; exceeding it degrades tack and cured properties, so exposure is logged.",
+      "whyOthersAreWrong": {
+        "A": "Service life of a cured part is a design/certification value.",
+        "C": "Leak checks take minutes and are unrelated.",
+        "D": "Pot life applies to mixed two-part adhesives, a different limit."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "composites",
+      "prepreg"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-029",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before frozen prepreg is opened for use, it must be allowed to thaw sealed in its bag. Why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To make the resin runny enough to pour"
+      },
+      {
+        "id": "B",
+        "text": "So the fibres can be separated by hand"
+      },
+      {
+        "id": "C",
+        "text": "To prevent moisture from condensing on the cold material and contaminating the laminate"
+      },
+      {
+        "id": "D",
+        "text": "To activate the resin without an oven"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Opening a cold bag lets humid air condense on the material; thawing sealed keeps the prepreg dry until it reaches room temperature.",
+      "whyOthersAreWrong": {
+        "A": "Prepreg resin is never poured.",
+        "B": "Fibres stay in their fabric/prepreg form for layup.",
+        "D": "Thawing does not cure or activate the resin for use without the cure cycle."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "prepreg"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-030",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a sandwich panel, the core's main structural jobs are to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carry all the bending tension in the panel"
+      },
+      {
+        "id": "B",
+        "text": "Provide the aerodynamic surface finish"
+      },
+      {
+        "id": "C",
+        "text": "Act as the adhesive between the plies of each face"
+      },
+      {
+        "id": "D",
+        "text": "Separate the face sheets, carry shear and stabilise the faces against buckling"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "The core keeps the stiff faces apart (giving bending stiffness), transmits shear between them and prevents face wrinkling.",
+      "whyOthersAreWrong": {
+        "A": "Bending tension and compression are carried by the face sheets.",
+        "B": "The outer face provides the aerodynamic surface.",
+        "C": "Adhesive bonds core to faces; the core itself is not the adhesive."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "sandwich"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-031",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Honeycomb core is described by cell size, foil material and density. Increasing core density generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases strength and stiffness but also increases weight"
+      },
+      {
+        "id": "B",
+        "text": "Decreases weight while increasing strength"
+      },
+      {
+        "id": "C",
+        "text": "Makes the core transparent to radar"
+      },
+      {
+        "id": "D",
+        "text": "Eliminates the need for face-sheet bonding checks"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Denser honeycomb has more material per volume: stronger and stiffer, at a weight penalty — a classic trade-off.",
+      "whyOthersAreWrong": {
+        "B": "Density and weight rise together; strength does not come free.",
+        "C": "Radar transparency depends on materials, not density alone.",
+        "D": "Bond integrity must still be verified regardless of core density."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "core"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-032",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Foam core is often used in place of honeycomb in some sandwich parts because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is always stronger than honeycomb of equal weight"
+      },
+      {
+        "id": "B",
+        "text": "Is easy to shape, bonds over its whole surface and is not prone to water ingression cell by cell"
+      },
+      {
+        "id": "C",
+        "text": "Conducts heat away from the faces"
+      },
+      {
+        "id": "D",
+        "text": "Can be left unsealed at cut edges in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Foam gives continuous support and simple forming, and does not trap water in open cells the way damaged honeycomb can.",
+      "whyOthersAreWrong": {
+        "A": "Honeycomb generally gives higher stiffness per weight than foam.",
+        "C": "Foam is an insulator, not a heat conductor.",
+        "D": "Cut edges still need sealing against fluids in service."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "core"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-033",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Water found inside a honeycomb panel is a serious finding because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Improves the panel's damping and strength"
+      },
+      {
+        "id": "B",
+        "text": "Only affects the panel's paint colour"
+      },
+      {
+        "id": "C",
+        "text": "Adds weight, can freeze and expand, corrodes metallic core and degrades the face-to-core bond"
+      },
+      {
+        "id": "D",
+        "text": "Will evaporate harmlessly through the faces"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Trapped water is a classic sandwich-panel defect: freeze-thaw damage, corrosion and bond loss follow if it is not dried and repaired.",
+      "whyOthersAreWrong": {
+        "A": "Water adds harmful weight and damage, never strength.",
+        "B": "Discoloration is the least of the problems listed.",
+        "D": "Composite faces are not vapour paths that dry a wet core in service."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "composites",
+      "sandwich"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-034",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Barely visible impact damage (BVID) in a composite part is dangerous because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It always causes immediate failure of the part"
+      },
+      {
+        "id": "B",
+        "text": "It can only be found by removing the part from the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "It changes the colour of the laminate dramatically"
+      },
+      {
+        "id": "D",
+        "text": "Significant internal delamination can exist under a surface that shows almost no mark"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Low-energy impacts can crush core and delaminate plies internally while the surface springs back nearly unmarked, hiding strength loss.",
+      "whyOthersAreWrong": {
+        "A": "BVID parts do not fail immediately; the risk is undetected residual strength loss.",
+        "B": "It is found by inspection methods such as tap test and NDT in place.",
+        "C": "The point of BVID is that visible signs are minimal or absent."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "damage"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-035",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A dent in a composite panel is measured for depth and diameter during damage assessment because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allowable-damage limits in the SRM are stated in terms of damage size, depth and location"
+      },
+      {
+        "id": "B",
+        "text": "Deep dents are always acceptable if they are round"
+      },
+      {
+        "id": "C",
+        "text": "Dent size determines the colour of the repair patch"
+      },
+      {
+        "id": "D",
+        "text": "Only the diameter matters; depth is never limited"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Disposition — allowable, repairable or not repairable — is read from SRM limits that use measured size, depth and zone.",
+      "whyOthersAreWrong": {
+        "B": "Depth is a primary limit; deep dents can exceed allowable damage.",
+        "C": "Colour plays no part in structural disposition.",
+        "D": "Both depth and diameter (and location) are assessed together."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "damage"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-036",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Delamination within a laminate means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The surface gel coat has faded in sunlight"
+      },
+      {
+        "id": "B",
+        "text": "Separation between plies where the bond between layers has failed"
+      },
+      {
+        "id": "C",
+        "text": "A ply has been printed with the wrong orientation mark"
+      },
+      {
+        "id": "D",
+        "text": "The core has been crushed by a dropped tool"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Delamination is an interply separation from impact, fatigue or poor bonding, reducing compressive strength of the laminate.",
+      "whyOthersAreWrong": {
+        "A": "Fading is a cosmetic finish issue.",
+        "C": "Orientation marks are manufacturing aids, not damage.",
+        "D": "Crushed core is a different damage type (core damage)."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "damage"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-037",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fibre breakage in a laminate is more serious than matrix cracking alone because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibre breakage cannot be detected by any method"
+      },
+      {
+        "id": "B",
+        "text": "Matrix cracks always lead to immediate failure"
+      },
+      {
+        "id": "C",
+        "text": "Broken fibres remove the laminate's primary load path in that area"
+      },
+      {
+        "id": "D",
+        "text": "Broken fibres heal during the next cure cycle"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Strength lives in the fibres; once they are broken the section loses its designed load capability and needs structural repair.",
+      "whyOthersAreWrong": {
+        "A": "Fibre breakage is detectable by visual and NDT methods.",
+        "B": "Matrix cracking alone is often minor; fibre failure is the severe case.",
+        "D": "Curing does not rejoin broken fibres."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "damage"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-038",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When damaged composite material is removed for a scarf repair, the scarf ratio (such as 20:1 or 50:1) controls:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The colour gradient of the finished repair"
+      },
+      {
+        "id": "B",
+        "text": "The number of rivets needed around the patch"
+      },
+      {
+        "id": "C",
+        "text": "The freezer temperature for the repair material"
+      },
+      {
+        "id": "D",
+        "text": "How gradually the repair plies step down to the parent laminate, spreading load transfer over the taper"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "A shallow scarf gives a long bond line over which load transfers gradually from parent laminate into the repair plies.",
+      "whyOthersAreWrong": {
+        "A": "Scarf ratio is a geometry/strength parameter, not cosmetic.",
+        "B": "Scarfed bonded repairs are not sized by rivet counts.",
+        "C": "Storage temperature is set by the material specification."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "composites",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-039",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is surface preparation (abrasion and cleaning) of the bond area so critical before a bonded composite repair?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bond strength depends on a clean, properly abraded surface; contamination or gloss causes weak, unreliable joints"
+      },
+      {
+        "id": "B",
+        "text": "Abrading is done only to make the repair visible later"
+      },
+      {
+        "id": "C",
+        "text": "A glossy surface bonds better because it is smoother"
+      },
+      {
+        "id": "D",
+        "text": "Preparation is optional if extra adhesive is applied"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Adhesion needs surface energy and mechanical key: peel-ply texture or controlled abrasion plus strict contamination control.",
+      "whyOthersAreWrong": {
+        "B": "Visibility is not the purpose of preparation.",
+        "C": "Glossy, contaminated surfaces are the classic cause of bond failure.",
+        "D": "Extra adhesive cannot compensate for a contaminated interface."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-040",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Peel ply is used on a laminate surface that will later be bonded because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adds structural strength to the finished laminate"
+      },
+      {
+        "id": "B",
+        "text": "Leaves a clean, textured, bond-ready surface when it is peeled off just before bonding"
+      },
+      {
+        "id": "C",
+        "text": "Seals the laminate permanently against moisture"
+      },
+      {
+        "id": "D",
+        "text": "Coloured the resin so cure can be judged visually"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Peel ply is a sacrificial fabric removed at bonding time, exposing a fresh, roughened surface free of contamination.",
+      "whyOthersAreWrong": {
+        "A": "It is removed before service and adds no strength.",
+        "C": "It is temporary, not a moisture seal.",
+        "D": "Cure is verified by cycle records and tests, not peel-ply colour."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-041",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A wet layup repair uses:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prepreg that must be kept frozen until cure"
+      },
+      {
+        "id": "B",
+        "text": "A metal patch riveted over the damage"
+      },
+      {
+        "id": "C",
+        "text": "Dry fabric impregnated with mixed liquid resin at the time of the repair"
+      },
+      {
+        "id": "D",
+        "text": "Resin film that needs no mixing or weighing"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Wet layup wets out dry reinforcement with hand-mixed resin on site; it suits many field repairs within its approved limits.",
+      "whyOthersAreWrong": {
+        "A": "Frozen storage defines prepreg, the alternative material form.",
+        "B": "A riveted metal patch is a different, bolted repair concept.",
+        "D": "Film adhesives are supplied ready-made but are not wet layup."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-042",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why do repair instructions specify the resin mixing ratio by weight so precisely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ratio only changes the colour of the cured resin"
+      },
+      {
+        "id": "B",
+        "text": "Extra hardener makes the repair stronger and faster in all cases"
+      },
+      {
+        "id": "C",
+        "text": "Ratio errors are corrected automatically during cure"
+      },
+      {
+        "id": "D",
+        "text": "Off-ratio mixes cure incompletely, leaving the repair with reduced strength and temperature resistance"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Two-part resin chemistry needs the designed stoichiometry; off-ratio resin stays soft or brittle and fails property requirements.",
+      "whyOthersAreWrong": {
+        "A": "Colour change is a side effect, not the concern.",
+        "B": "Excess hardener degrades properties and can cause exotherm problems.",
+        "C": "The cure cannot fix a wrongly proportioned mix."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-043",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Excessive exotherm during cure of a thick laminate or large resin mix is a hazard because it can:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overheat, degrade or even char the resin and create voids and weak properties"
+      },
+      {
+        "id": "B",
+        "text": "Make the laminate stronger than designed"
+      },
+      {
+        "id": "C",
+        "text": "Freeze the resin before it gels"
+      },
+      {
+        "id": "D",
+        "text": "Turn the fibres into a different material"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Curing is exothermic; too much resin mass traps heat, which can scorch the laminate and ruin its properties.",
+      "whyOthersAreWrong": {
+        "B": "Overheating degrades, never improves, the cured properties.",
+        "C": "Exotherm is excess heat, the opposite of freezing.",
+        "D": "Fibres are unchanged; the resin matrix is what suffers."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "composites",
+      "cure"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-044",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A hot bonder used for a field composite repair provides:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only a vacuum source, with heat left to the hangar temperature"
+      },
+      {
+        "id": "B",
+        "text": "Controlled heat and vacuum, following a programmed cure cycle with thermocouple feedback"
+      },
+      {
+        "id": "C",
+        "text": "A flame for local heating of the repair area"
+      },
+      {
+        "id": "D",
+        "text": "Radiographic inspection of the cured repair"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Hot bonders run the specified ramp/soak/cool cycle and monitor thermocouples while holding vacuum on the repair.",
+      "whyOthersAreWrong": {
+        "A": "Heat control is the bonder's main function, not vacuum alone.",
+        "C": "Open flame is prohibited for controlled cures.",
+        "D": "Inspection after cure is a separate NDT task."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "cure"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-045",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thermocouples are placed around a repair during cure in order to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measure the thickness of the repair plies"
+      },
+      {
+        "id": "B",
+        "text": "Detect delamination after the cure is finished"
+      },
+      {
+        "id": "C",
+        "text": "Verify that all areas of the repair actually reach and hold the required cure temperature"
+      },
+      {
+        "id": "D",
+        "text": "Replace the need for a vacuum bag"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Temperature varies across a repair; multiple thermocouples prove the coldest spot still met the cure cycle.",
+      "whyOthersAreWrong": {
+        "A": "Thickness is measured with gauges, not thermocouples.",
+        "B": "Delamination checks come after cure, by inspection/NDT.",
+        "D": "Vacuum bagging is still required with thermocouples."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "cure"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-046",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Post-curing a repair at elevated temperature after an initial room-temperature cure is done to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remove the repair from the mould more easily"
+      },
+      {
+        "id": "B",
+        "text": "Dissolve the fibres into the resin"
+      },
+      {
+        "id": "C",
+        "text": "Make a second vacuum bag unnecessary for storage"
+      },
+      {
+        "id": "D",
+        "text": "Complete the cross-linking and raise the repair's temperature resistance (glass transition) to specification"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Post-cure advances the resin chemistry so the repair achieves its full mechanical and hot/wet properties.",
+      "whyOthersAreWrong": {
+        "A": "Demoulding happens before post-cure in most procedures.",
+        "B": "Fibres remain distinct reinforcement; they never dissolve.",
+        "C": "Storage protection is unrelated to post-cure."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "cure"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-047",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In vacuum bagging, the vacuum film (bag) and sealant tape together serve to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Create an airtight envelope so atmospheric pressure consolidates the layup and removes air"
+      },
+      {
+        "id": "B",
+        "text": "Heat the repair to its cure temperature"
+      },
+      {
+        "id": "C",
+        "text": "Colour-code the repair for later inspection"
+      },
+      {
+        "id": "D",
+        "text": "Replace the release film in the layup stack"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "The sealed bag lets vacuum draw air out and lets atmospheric pressure compact the plies during cure.",
+      "whyOthersAreWrong": {
+        "B": "Heating comes from a bonder, blanket or oven, not the bag.",
+        "C": "The bag is a process consumable, not an inspection marker.",
+        "D": "Release film is a separate layer inside the stack."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "bagging"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-048",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A vacuum leak in the bag during cure is a rejectable process problem because it can leave the repair with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A smoother surface than specified"
+      },
+      {
+        "id": "B",
+        "text": "Porosity and poor consolidation, reducing the strength of the cured laminate"
+      },
+      {
+        "id": "C",
+        "text": "Extra resin forced into the fibres"
+      },
+      {
+        "id": "D",
+        "text": "Fibres aligned in the wrong direction"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Loss of vacuum lets air remain in the layup, producing voids and porosity that cut laminate strength.",
+      "whyOthersAreWrong": {
+        "A": "Leaks degrade the surface and structure, not improve them.",
+        "C": "Leaks reduce compaction; resin content control is lost, not improved in a useful way.",
+        "D": "Fibre orientation is set at layup and not changed by a leak."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "composites",
+      "bagging"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-049",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Composite dust created by sanding or drilling requires respiratory and eye protection and dust extraction mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The dust is explosive in any quantity in open air"
+      },
+      {
+        "id": "B",
+        "text": "The dust improves paint adhesion if left in place"
+      },
+      {
+        "id": "C",
+        "text": "Fine fibre and resin dust is a health hazard and also contaminates bond surfaces and avionics"
+      },
+      {
+        "id": "D",
+        "text": "Only carbon dust is hazardous; glass dust is harmless"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Composite machining dust irritates lungs, skin and eyes, and loose dust ruins bonding and fouls equipment, so it is controlled at source.",
+      "whyOthersAreWrong": {
+        "A": "The primary stated hazard is health and contamination, not explosion in open air.",
+        "B": "Dust left on a surface destroys bond quality.",
+        "D": "Glass fibre dust is also an irritant requiring protection."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-050",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When drilling carbon-fibre laminate, why are special drill geometries and backing support used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To make the hole larger than the fastener for easy assembly"
+      },
+      {
+        "id": "B",
+        "text": "Because carbon cannot be drilled with rotating tools"
+      },
+      {
+        "id": "C",
+        "text": "To melt the resin and seal the hole edges"
+      },
+      {
+        "id": "D",
+        "text": "To avoid delaminating the exit plies and splintering the fibres as the drill breaks through"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Breakthrough pushes the last plies apart; sharp, correct-geometry drills and backing keep holes clean and delamination-free.",
+      "whyOthersAreWrong": {
+        "A": "Holes are drilled to the specified fit, not oversize.",
+        "B": "Carbon is drilled routinely with proper tooling.",
+        "C": "Drilling heat damages resin; melting is a defect, not a goal."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "machining"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-051",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fastener holes in composite structure need correct edge distance and torque control because composites:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can fail by bearing, net-tension or shear-out at holes, and are damaged by over-torquing"
+      },
+      {
+        "id": "B",
+        "text": "Are stronger than metal in every hole failure mode"
+      },
+      {
+        "id": "C",
+        "text": "Never require sealant at fasteners"
+      },
+      {
+        "id": "D",
+        "text": "Use only adhesive, never mechanical fasteners"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Bolted composite joints are designed against bearing and shear-out failures, and excess torque crushes the laminate locally.",
+      "whyOthersAreWrong": {
+        "B": "Composites are generally weaker than metals in bearing and through-thickness modes.",
+        "C": "Fasteners in composites often require sealing, especially in fuel areas.",
+        "D": "Mechanical fasteners are widely used in composite assemblies."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "fasteners"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-052",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Lightning protection is built into composite fuselage and wing skins (for example with metal mesh or foil) because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Composite conducts lightning better than aluminum"
+      },
+      {
+        "id": "B",
+        "text": "The composite itself is a poor conductor and lightning current must be given a safe path"
+      },
+      {
+        "id": "C",
+        "text": "The mesh is only a decorative finish"
+      },
+      {
+        "id": "D",
+        "text": "Lightning never attaches to composite aircraft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Carbon laminate conducts poorly compared with metal skin, so an embedded conductive layer carries strike current and limits damage.",
+      "whyOthersAreWrong": {
+        "A": "That is the opposite of the design problem being solved.",
+        "C": "The mesh is functional protection, not decoration.",
+        "D": "Composite aircraft are struck just as metal ones are."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "lightning"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-053",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A composite part that has been exposed to a paint stripper not approved for composites must be treated with suspicion because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paint stripper always improves composite strength"
+      },
+      {
+        "id": "B",
+        "text": "Only the paint colour is affected by chemicals"
+      },
+      {
+        "id": "C",
+        "text": "Aggressive chemicals can attack the resin matrix and weaken the laminate without obvious surface signs"
+      },
+      {
+        "id": "D",
+        "text": "Composites are immune to all solvents"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Some strippers and solvents soften or degrade epoxy matrices, so only approved products may contact composite structure.",
+      "whyOthersAreWrong": {
+        "A": "Chemical attack weakens, never strengthens, the matrix.",
+        "B": "Damage can be structural, not merely cosmetic.",
+        "D": "Composites resist many fluids but are not immune to all solvents."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "composites",
+      "chemicals"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-054",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Repairs to a radome require special care with materials and finish because the radome must remain:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electrically conductive over its whole surface"
+      },
+      {
+        "id": "B",
+        "text": "Painted with metallic paint for strength"
+      },
+      {
+        "id": "C",
+        "text": "Heavier than the original to balance the nose"
+      },
+      {
+        "id": "D",
+        "text": "Transparent to radar signals; wrong materials or moisture change its transmission and can distort the radar picture"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Radomes are RF windows: repairs must preserve dielectric properties, and absorbed water or wrong filler degrades radar performance.",
+      "whyOthersAreWrong": {
+        "A": "A radome must not conduct across its aperture.",
+        "B": "Metallic paint would block the radar and is prohibited.",
+        "C": "Weight is controlled, but transmission is the special repair concern."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "radome"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-055",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Honeycomb core splices in a repair are made with foaming adhesive in many procedures because foaming adhesive:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Expands during cure to fill the gap between core ends and bond them across the splice"
+      },
+      {
+        "id": "B",
+        "text": "Dissolves the old core so new core can be poured in"
+      },
+      {
+        "id": "C",
+        "text": "Is the only adhesive that cures at room temperature"
+      },
+      {
+        "id": "D",
+        "text": "Prevents the face sheets from needing bonding"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Core ends cannot be butted perfectly; expanding foaming adhesive bridges the joint and transfers shear across the splice.",
+      "whyOthersAreWrong": {
+        "B": "Old core is cut out mechanically, never dissolved.",
+        "C": "Several adhesives cure at room temperature; expansion is the point here.",
+        "D": "Face sheets are bonded separately with film or paste adhesive."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-056",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Potting compound is used around inserts and fastener locations in sandwich panels to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Make the whole panel waterproof from the inside"
+      },
+      {
+        "id": "B",
+        "text": "Fill the core cells locally with a solid that can carry the fastener clamping and bearing loads"
+      },
+      {
+        "id": "C",
+        "text": "Replace the face sheets where they are damaged"
+      },
+      {
+        "id": "D",
+        "text": "Glue the panel to the aircraft frame"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "16.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Crushable honeycomb cannot take bolt loads; potted inserts create a hard point that spreads fastener loads into the panel.",
+      "whyOthersAreWrong": {
+        "A": "Potting is local to fittings, not a whole-panel seal.",
+        "C": "Face damage is repaired with plies, not potting.",
+        "D": "Attachment to the frame uses the fittings themselves."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "composites",
+      "sandwich"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-057",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After a bonded repair has cured, the minimum verification before returning the part to service includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only confirming that the surface paint matches"
+      },
+      {
+        "id": "B",
+        "text": "Flying the aircraft to test the repair under load"
+      },
+      {
+        "id": "C",
+        "text": "Visual inspection of the repair and, where specified, NDT and a check that the cure cycle records met the procedure"
+      },
+      {
+        "id": "D",
+        "text": "No verification if the technician followed the steps"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Bonded repairs are verified by inspection, records review and specified NDT, because bond quality cannot be assumed from appearance alone.",
+      "whyOthersAreWrong": {
+        "A": "Paint match is cosmetic and proves nothing structurally.",
+        "B": "Flight is never used as the first test of a repair.",
+        "D": "Process compliance must still be documented and verified."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "composites",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-160-058",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "16.0",
+    "tcSectionTitle": "Composite Structures",
+    "tcTopicCode": "16.1",
+    "tcTopicTitle": "Composite Structures",
+    "topicPath": [
+      {
+        "code": "16.0",
+        "title": "Composite Structures"
+      },
+      {
+        "code": "16.1",
+        "title": "Composite Structures"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A resin injection repair is limited to certain delaminations because injection:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is stronger than a scarfed ply repair in all cases"
+      },
+      {
+        "id": "B",
+        "text": "Works on damage that extends through the skin"
+      },
+      {
+        "id": "C",
+        "text": "Removes the need to dry the part first"
+      },
+      {
+        "id": "D",
+        "text": "Can fill a separation with resin but cannot restore broken fibres or guarantee full original strength"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "Airframe",
+        "topic": "16.0",
+        "locator": "FAA-H-8083-31B, Chapter 7 — Advanced Composite Materials",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Injection is a limited, often temporary-class repair for specific delamination sizes; fibre damage needs ply replacement.",
+      "whyOthersAreWrong": {
+        "A": "Scarfed structural repairs restore more strength than injection.",
+        "B": "Through-damage exceeds injection repair scope.",
+        "C": "Moisture must still be removed before any bonded repair."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "composites",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-019",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Coin (tap) testing is most effective for detecting:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shallow disbonds and delaminations near the surface of thin laminates and sandwich panels"
+      },
+      {
+        "id": "B",
+        "text": "Deep internal cracks in thick steel forgings"
+      },
+      {
+        "id": "C",
+        "text": "Corrosion inside sealed fuel tanks"
+      },
+      {
+        "id": "D",
+        "text": "Cracks under thick paint on steel tubes"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "The tap test response changes over near-surface separations in thin structure; it has little depth capability.",
+      "whyOthersAreWrong": {
+        "B": "Thick forgings need ultrasonic or magnetic methods.",
+        "C": "Sealed tanks cannot be tap tested meaningfully from outside for corrosion.",
+        "D": "Paint and steel tubing are outside its effective application."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ndt",
+      "tap-test"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-020",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ultrasonic inspection of a composite panel shows a strong loss of back-wall echo in one area. This most likely indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The panel is thicker than the drawing in that area"
+      },
+      {
+        "id": "B",
+        "text": "A delamination or disbond that is blocking or scattering the sound before it reaches the back wall"
+      },
+      {
+        "id": "C",
+        "text": "The couplant was applied too thickly everywhere"
+      },
+      {
+        "id": "D",
+        "text": "The part has passed with no defects"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "An internal separation reflects the pulse early and starves the back-wall signal — the classic through-transmission/pulse-echo indication of delamination.",
+      "whyOthersAreWrong": {
+        "A": "Extra thickness would delay, not eliminate, the back-wall echo.",
+        "C": "Couplant problems affect the whole scan, not one local area.",
+        "D": "Loss of back wall is a defect indication, not a pass."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ndt",
+      "ultrasonic"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-021",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bond testers (mechanical impedance / resonance instruments) are used on sandwich structure to detect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The exact chemical composition of the resin"
+      },
+      {
+        "id": "B",
+        "text": "Cracks in the underlying metal frame only"
+      },
+      {
+        "id": "C",
+        "text": "Disbonds between the face sheet and the core and between plies"
+      },
+      {
+        "id": "D",
+        "text": "The moisture content of the paint"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Bond testers sense stiffness changes where faces or plies have separated, mapping disbond areas on sandwich and laminate parts.",
+      "whyOthersAreWrong": {
+        "A": "Composition analysis is laboratory work, not bond testing.",
+        "B": "Their target is the bond line condition of the composite itself.",
+        "D": "Paint moisture is not what these instruments measure."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ndt",
+      "bond-test"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-022",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thermography (infrared inspection) finds defects in composite structure because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The defects glow in the dark without any heating"
+      },
+      {
+        "id": "B",
+        "text": "It measures the electrical resistance of the fibres"
+      },
+      {
+        "id": "C",
+        "text": "It only works on parts painted black"
+      },
+      {
+        "id": "D",
+        "text": "Disbonds and trapped water change how heat flows through the part, showing as temperature differences on the surface"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Applying heat and watching the surface temperature pattern reveals areas where internal defects interrupt heat conduction.",
+      "whyOthersAreWrong": {
+        "A": "A heat stimulus is applied; defects do not glow by themselves.",
+        "B": "Resistance measurement is a different (electrical) method.",
+        "C": "Surface colour is managed with technique; the method is not limited to black parts."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ndt",
+      "thermography"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-023",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Shearography detects composite defects by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Imaging surface strain patterns under a small applied stress (often vacuum), revealing anomalies over disbonds"
+      },
+      {
+        "id": "B",
+        "text": "Cutting a small sample from the part for microscopy"
+      },
+      {
+        "id": "C",
+        "text": "Weighing the part before and after heating"
+      },
+      {
+        "id": "D",
+        "text": "Listening to the part with a stethoscope"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Shearography is an optical, full-field method: stressed disbonded areas strain differently and show as fringe anomalies.",
+      "whyOthersAreWrong": {
+        "B": "It is non-destructive; no sample is cut.",
+        "C": "Weight change is not the measured quantity.",
+        "D": "Listening describes simple acoustic/tap methods, not shearography."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "ndt",
+      "shearography"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-024",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is radiography of limited use for finding delaminations in composite laminates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radiography cannot be used on any non-metal"
+      },
+      {
+        "id": "B",
+        "text": "Delaminations lie parallel to the surface and produce almost no change in material thickness along the beam"
+      },
+      {
+        "id": "C",
+        "text": "The X-rays are absorbed completely by carbon fibre"
+      },
+      {
+        "id": "D",
+        "text": "Delaminations are always visible on radiographs"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Radiography images density/thickness changes along the beam; a flat separation changes neither, so it is a poor delamination detector.",
+      "whyOthersAreWrong": {
+        "A": "Radiography is used on composites for other defects such as core damage and water.",
+        "C": "Carbon does not block the beam completely.",
+        "D": "If they were always visible, radiography would be the preferred method — it is not."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ndt",
+      "radiography"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-025",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Eddy current inspection can be used on carbon-fibre composite because carbon is electrically conductive, but its main composite application is limited because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon composite is a perfect insulator"
+      },
+      {
+        "id": "B",
+        "text": "Eddy current gives a complete picture of every ply in thick laminates"
+      },
+      {
+        "id": "C",
+        "text": "The fibre architecture produces complex signals, so it is used mainly for specific tasks such as damage and fibre-orientation checks"
+      },
+      {
+        "id": "D",
+        "text": "It replaces ultrasonic inspection for all composite parts"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Conductivity makes eddy current possible on CFRP, but weave and layup complicate interpretation, so ultrasonics remain the general tool.",
+      "whyOthersAreWrong": {
+        "A": "If it were an insulator, eddy current would be impossible, not limited.",
+        "B": "Thick-laminate ply-by-ply imaging is beyond eddy current capability.",
+        "D": "Ultrasonic methods stay primary for composite volumetric inspection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ndt",
+      "eddy-current"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-026",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A reference standard (calibration block) for composite ultrasonic inspection must be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any block of aluminum from the tool store"
+      },
+      {
+        "id": "B",
+        "text": "A piece of the same colour paint as the part"
+      },
+      {
+        "id": "C",
+        "text": "Unnecessary if the instrument was calibrated last year"
+      },
+      {
+        "id": "D",
+        "text": "Made of the same material and layup type, with known artificial defects representing the damage to be found"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Composite UT response depends on layup and material, so standards replicate the part and contain known reflectors for setup.",
+      "whyOthersAreWrong": {
+        "A": "Aluminum response differs completely from composite response.",
+        "B": "Colour has no acoustic meaning.",
+        "C": "Calibration is per-inspection with the proper standard, not an annual event."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ndt",
+      "ultrasonic"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-027",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Moisture in a honeycomb panel can be detected by which combination of methods?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radiography or thermography can reveal trapped water, confirmed during the repair opening"
+      },
+      {
+        "id": "B",
+        "text": "Only by weighing the aircraft on jacks"
+      },
+      {
+        "id": "C",
+        "text": "Only by magnetic particle inspection"
+      },
+      {
+        "id": "D",
+        "text": "Moisture cannot be detected until the panel fails"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Water in cells changes X-ray density and thermal behaviour, making radiography and thermography the recognised detection routes.",
+      "whyOthersAreWrong": {
+        "B": "Aircraft weighing is far too coarse to find panel water.",
+        "C": "Magnetic particle works only on ferromagnetic metals.",
+        "D": "Several NDT methods detect water long before failure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ndt",
+      "moisture"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-180-028",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "18.0",
+    "tcSectionTitle": "Nondestructive Testing (NDT)",
+    "tcTopicCode": "18.1",
+    "tcTopicTitle": "Nondestructive Testing (NDT)",
+    "topicPath": [
+      {
+        "code": "18.0",
+        "title": "Nondestructive Testing (NDT)"
+      },
+      {
+        "code": "18.1",
+        "title": "Nondestructive Testing (NDT)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After an NDT inspection finds damage within allowable limits, the finding must still be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Left unrecorded because it is allowable"
+      },
+      {
+        "id": "B",
+        "text": "Recorded with its size, location and disposition so its growth can be monitored at later inspections"
+      },
+      {
+        "id": "C",
+        "text": "Repaired immediately with the largest available patch"
+      },
+      {
+        "id": "D",
+        "text": "Covered with filler so it cannot be seen again"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "18.0",
+        "locator": "AC 43.13-1B, Chapter 5 — Nondestructive Inspection",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Allowable damage is documented and re-inspected on the program's intervals; records are how growth is caught.",
+      "whyOthersAreWrong": {
+        "A": "Allowable does not mean undocumented.",
+        "C": "Repair is not required for damage inside allowable limits.",
+        "D": "Hiding damage with filler defeats the monitoring requirement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "ndt",
+      "records"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-019",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Acrylic transparencies should be cleaned with mild soap and water and a soft cloth because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Soap makes the acrylic stronger after each wash"
+      },
+      {
+        "id": "B",
+        "text": "Acrylic dissolves instantly in plain water"
+      },
+      {
+        "id": "C",
+        "text": "Abrasive cleaners and harsh solvents scratch or craze the plastic surface"
+      },
+      {
+        "id": "D",
+        "text": "Only distilled water may ever touch a window"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Acrylic is soft and solvent-sensitive; gentle washing avoids the scratches and crazing that ruin optical quality.",
+      "whyOthersAreWrong": {
+        "A": "Cleaning does not change the material's strength.",
+        "B": "Plain water is the safe medium, not a solvent for acrylic.",
+        "D": "Distilled water is not mandated; clean tap water and mild soap are standard."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "plastics",
+      "cleaning"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-020",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must gasoline, jet fuel and aromatic solvents be kept off acrylic windows?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They polish the surface too smoothly"
+      },
+      {
+        "id": "B",
+        "text": "They make the window electrically conductive"
+      },
+      {
+        "id": "C",
+        "text": "They only change the tint of the plastic"
+      },
+      {
+        "id": "D",
+        "text": "They attack the plastic and cause crazing and loss of strength and transparency"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Hydrocarbon and aromatic fluids craze acrylic rapidly, so spills are removed at once with approved cleaners only.",
+      "whyOthersAreWrong": {
+        "A": "The attack is chemical damage, not polishing.",
+        "B": "Conductivity is not the issue with window contamination.",
+        "C": "Crazing is structural/optical damage, not a tint change."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "plastics",
+      "chemicals"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-021",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When forming a compound (double-curvature) curve in acrylic sheet, the usual method is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stretch forming or pressure/vacuum forming of the heated sheet over a shaped mould"
+      },
+      {
+        "id": "B",
+        "text": "Cold bending with a sheet-metal brake"
+      },
+      {
+        "id": "C",
+        "text": "Cutting the sheet into flat strips and cementing them"
+      },
+      {
+        "id": "D",
+        "text": "Hammering the cold sheet over a sandbag"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Double curvature needs the heated sheet stretched or drawn over a form; simple cold bending only makes single curvature.",
+      "whyOthersAreWrong": {
+        "B": "A brake would crack acrylic and cannot make compound curves.",
+        "C": "Cemented strips would not produce an acceptable transparency.",
+        "D": "Cold hammering shatters or stress-cracks acrylic."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "plastics",
+      "forming"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-022",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A replacement window panel is drilled with oversized holes and installed with shoulder washers/spacers. This practice allows for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The panel to be removed without tools"
+      },
+      {
+        "id": "B",
+        "text": "Thermal expansion and contraction of the plastic, which is much greater than that of the metal frame"
+      },
+      {
+        "id": "C",
+        "text": "Water to drain through the bolt holes"
+      },
+      {
+        "id": "D",
+        "text": "Using bolts one size smaller than specified"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Plastics expand far more than metal; clearance holes and compliant mounting prevent stress cracking around fasteners.",
+      "whyOthersAreWrong": {
+        "A": "Tools are still needed for removal.",
+        "C": "Holes are sealed, not used as drains.",
+        "D": "Fastener size follows the design; clearance is in the hole, not a smaller bolt."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "plastics",
+      "installation"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-023",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Polycarbonate differs from acrylic in aircraft transparency use mainly because polycarbonate:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is completely immune to all chemicals"
+      },
+      {
+        "id": "B",
+        "text": "Cannot be formed into curved shapes"
+      },
+      {
+        "id": "C",
+        "text": "Has much higher impact resistance but is softer and more easily scratched and attacked by solvents"
+      },
+      {
+        "id": "D",
+        "text": "Is heavier than glass of the same thickness"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Polycarbonate's toughness suits impact-prone applications, traded against scratch and chemical sensitivity needing protective coatings.",
+      "whyOthersAreWrong": {
+        "A": "Polycarbonate is notably solvent-sensitive, not immune.",
+        "B": "It is readily thermoformed.",
+        "D": "It is lighter than glass, like other plastics."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "plastics",
+      "materials"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-024",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Scratches on an acrylic windshield are assessed before blending/polishing because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polishing is prohibited on all aircraft windows"
+      },
+      {
+        "id": "B",
+        "text": "Scratch depth does not matter if the scratch is short"
+      },
+      {
+        "id": "C",
+        "text": "Any scratch means the panel must be replaced"
+      },
+      {
+        "id": "D",
+        "text": "Removing material reduces thickness, and the panel must stay above its minimum allowable thickness and optical limits"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Minor scratches can be polished out only within thickness and distortion limits given in the maintenance data.",
+      "whyOthersAreWrong": {
+        "A": "Polishing within limits is an approved standard practice.",
+        "B": "Both depth and resulting thickness matter.",
+        "C": "Many scratches are repairable; replacement is not automatic."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "plastics",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-025",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cementing (solvent bonding) of acrylic works by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The solvent softening the mating surfaces so the polymer chains intermingle and harden into a joint"
+      },
+      {
+        "id": "B",
+        "text": "Melting both parts completely with a torch"
+      },
+      {
+        "id": "C",
+        "text": "Gluing with a separate structural adhesive layer of epoxy"
+      },
+      {
+        "id": "D",
+        "text": "Welding the parts with ultrasonic vibration in all cases"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Solvent cement dissolves a thin surface layer of each part; as it evaporates the joint solidifies as one piece of plastic.",
+      "whyOthersAreWrong": {
+        "B": "Torch melting would destroy the transparency.",
+        "C": "Solvent cementing is not an epoxy adhesive joint.",
+        "D": "Ultrasonic welding is a different joining process."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "plastics",
+      "cementing"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-026",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Transparent plastic sheets are stored vertically, slightly inclined, rather than in tall flat stacks, because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertical storage increases the strength of the sheets"
+      },
+      {
+        "id": "B",
+        "text": "Weight in a tall stack can cause the sheets to stick, warp and be damaged by trapped heat"
+      },
+      {
+        "id": "C",
+        "text": "Flat storage makes the sheets electrically charged"
+      },
+      {
+        "id": "D",
+        "text": "The masking paper only works in the vertical position"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Standard practice limits flat stacking and prefers near-vertical storage to avoid pressure damage and heat build-up between sheets.",
+      "whyOthersAreWrong": {
+        "A": "Storage position does not change material strength.",
+        "C": "Static charge is not the reason for the storage rule.",
+        "D": "Masking protects in either orientation; the rule is about load and heat."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "plastics",
+      "storage"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-027",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When cutting acrylic sheet with a band saw or circular saw, the blade and feed must be chosen to avoid:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Making the edge too smooth to cement"
+      },
+      {
+        "id": "B",
+        "text": "Producing any dust at all"
+      },
+      {
+        "id": "C",
+        "text": "Overheating the cut edge, which melts, gums the blade and can crack the material"
+      },
+      {
+        "id": "D",
+        "text": "Cutting faster than the marked line"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Friction heat melts thermoplastic at the cut; correct blades and steady feed keep edges clean and crack-free.",
+      "whyOthersAreWrong": {
+        "A": "A smooth edge is desirable for cementing, not a problem.",
+        "B": "Some dust is unavoidable and managed normally.",
+        "D": "Feed is controlled for heat and finish, not for line-following alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "plastics",
+      "cutting"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ST-200-028",
+    "ratingCode": "S",
+    "examCode": "ST",
+    "tcSectionCode": "20.0",
+    "tcSectionTitle": "Thermoplastics & Transparencies",
+    "tcTopicCode": "20.1",
+    "tcTopicTitle": "Thermoplastics & Transparencies",
+    "topicPath": [
+      {
+        "code": "20.0",
+        "title": "Thermoplastics & Transparencies"
+      },
+      {
+        "code": "20.1",
+        "title": "Thermoplastics & Transparencies"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A stop-drilled crack in a side window is considered a temporary repair because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The drilled hole makes the window stronger than new"
+      },
+      {
+        "id": "B",
+        "text": "Stop drilling is the final approved repair for windshields in all cases"
+      },
+      {
+        "id": "C",
+        "text": "The hole can be left open permanently without a patch"
+      },
+      {
+        "id": "D",
+        "text": "Drilling the crack tip only slows its growth; the panel still requires permanent repair or replacement per the manual"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "AC 43.13-1B",
+        "area": "Structures",
+        "topic": "20.0",
+        "locator": "AC 43.13-1B, Chapter 3 — Fiberglass and Plastic Structures",
+        "note": "Draft for in-app validation."
+      }
+    ],
+    "explanation": {
+      "correct": "Stop drilling blunts the crack tip to delay propagation until the specified permanent action is accomplished.",
+      "whyOthersAreWrong": {
+        "A": "The panel is weakened, not strengthened, by the crack and hole.",
+        "B": "Windshield cracks have stricter rules and stop drilling is not universally final.",
+        "C": "Open holes must be sealed/finished as the data directs."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "plastics",
+      "repair"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
