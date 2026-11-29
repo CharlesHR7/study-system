@@ -1,266 +1,143 @@
-'use client';
-
-import React, { useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import Image from 'next/image';
+import { redirect } from 'next/navigation';
+import { Landmark, Newspaper } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
-import { useLang } from '@/lib/i18n';
+import { T } from '@/lib/i18n';
+import { getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
+import { formatEditorialDate, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
+import ChooserDoors from '@/components/chooser/ChooserDoors';
 
-import {
-  BookOpen,
-  ClipboardList,
-  Info,
-  Search,
-  MessageSquare,
-  ChevronRight,
-  X,
-  LifeBuoy,
-} from 'lucide-react';
+export const dynamic = 'force-dynamic';
 
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from '@/components/ui/card';
+/**
+ * ANTE-SALA do Hangar 101 (Charles, 2026-11-29): o destino pós-login.
+ * Antes, quem logava caía direto dentro do AME One; agora cai no
+ * saguão do guarda-chuva e ESCOLHE a porta — AME, FAM e Hub no ar;
+ * FAA, ANAC e EASA visíveis como "em breve", sem clique. Uma conta,
+ * um login; cada One é a sua própria área (portaria da família).
+ *
+ * A ante-sala também é a porta da vida editorial do site: Aviation
+ * News (últimas manchetes) e History of Aviation vivem no nível do
+ * Hangar 101 e se entra por aqui. Superfícies editoriais são inglês
+ * fixo (regra dele); o resto da cromagem segue o i18n EN/PT/ES.
+ *
+ * Nenhuma URL muda: /app continua /app — o que muda é o DESTINO do
+ * login (e o conteúdo desta home), não os endereços das áreas.
+ */
+export default async function AppHomePage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
 
-// --------------------------------------------------------
-// Helpers UI
-// --------------------------------------------------------
+  const [profile, headlines, timeline] = await Promise.all([
+    getHubProfile(user),
+    getLatestNews(3),
+    getHistoryTimeline(),
+  ]);
+  const hubPins = hubPinDescriptors(profile);
 
-function PillButton({
-  title,
-  href,
-  onClick,
-  icon,
-}: {
-  title: string;
-  href?: string;
-  onClick?: () => void;
-  icon: React.ReactNode;
-}) {
-  const content = (
-    <div className="flex items-center gap-3 px-4 py-3">
-      <div className="shrink-0">{icon}</div>
-      <div className="flex-1 text-left">
-        <div className="font-semibold text-[#0d213f] leading-tight">{title}</div>
-      </div>
-      <ChevronRight className="h-5 w-5 text-[#64748b]" />
-    </div>
-  );
+  const historyLine =
+    timeline.length === 0
+      ? 'The timeline is being built — the first entries are coming.'
+      : timeline.length === 1
+        ? `From ${timeline[0].year} — the first entry is on the timeline.`
+        : `From ${timeline[0].year} to ${timeline[timeline.length - 1].year} · ${timeline.length} entries on the timeline.`;
 
-  if (href) {
-    return (
-      <Link
-        href={href}
-        className="block rounded-[18px] border border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa] transition"
-      >
-        {content}
-      </Link>
-    );
-  }
-
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className="w-full rounded-[18px] border border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa] transition"
-    >
-      {content}
-    </button>
-  );
-}
-
-function TipsTicker() {
-  const tips = [
-    'Tip: Use Test Mode (25Q/50Q) pra simular Transport Canada.',
-    'Tip: Se travar num tópico, faça “Study focus + Copy” e revise.',
-    'Tip: Most missed topics first = ganho rápido de nota.',
-  ];
-
-  const [idx, setIdx] = useState(0);
-
-  React.useEffect(() => {
-    const t = setInterval(() => {
-      setIdx((v) => (v + 1) % tips.length);
-    }, 3800);
-    return () => clearInterval(t);
-  }, []);
-
-  return (
-    <div className="rounded-[18px] px-4 py-3 text-[#334155] text-sm">
-      <span className="text-[#64748b] mr-2">•</span>
-      {tips[idx]}
-    </div>
-  );
-}
-
-// --------------------------------------------------------
-// Page
-// --------------------------------------------------------
-
-export default function AppHomePage() {
-  const { t } = useLang();
-  const router = useRouter();
-  const [showSearch, setShowSearch] = useState(false);
-  const [q, setQ] = useState('');
-
-  const footerLinks: Array<{ label: string; href: string }> = [
+  const utilityLinks: Array<{ label: string; href: string }> = [
+    { label: 'How to Become an AME (Canada)', href: ROUTES.becomeAme },
+    { label: 'App Instructions / FAQ', href: ROUTES.instructions },
+    { label: 'Help / Support', href: ROUTES.help },
+    { label: 'Send Feedback', href: ROUTES.feedback },
+    { label: 'About', href: ROUTES.about },
     { label: 'Terms', href: ROUTES.terms },
     { label: 'Privacy', href: ROUTES.privacy },
   ];
 
   return (
     <div className="py-2">
-      <div className="max-w-6xl mx-auto space-y-6">
-        {/* Header — the single "Go to Study" control lives in Quick
-            Actions below (one button per destination per screen). */}
-        <div className="space-y-1">
-          <div className="text-[#0d213f] text-2xl font-semibold tracking-tight">
-            AME ONE
+      <div className="mx-auto max-w-6xl space-y-8">
+        {/* Cabeçalho do saguão — o suricato recebe; os emblemas marcam os mundos. */}
+        <div className="flex items-center gap-4">
+          <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-sm">
+            <Image src="/mascot.webp" alt="Hangar 101" width={64} height={64} priority />
           </div>
-          <div className="text-[#64748b] text-sm">
-            Your study cockpit — faster, cleaner, more consistent.
+          <div className="space-y-0.5">
+            <div className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">
+              HANGAR 101
+            </div>
+            <div className="text-sm text-[#64748b]">
+              <T k="chSub" />
+            </div>
+            <div className="text-base font-semibold text-[#0d213f]">
+              <T k="chChoose" />
+            </div>
           </div>
         </div>
 
-        {/* Hero */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-          <Card className="lg:col-span-2 overflow-hidden rounded-[26px] border-[#d7dee8] bg-white shadow-sm">
-            <CardHeader className="space-y-2">
-              <CardTitle className="text-[#0d213f] text-xl">Quick Actions</CardTitle>
-              <CardDescription className="text-[#64748b]">
-                Navigate the app faster (and keep routes consistent).
-              </CardDescription>
-            </CardHeader>
+        {/* As portas — um controle por destino. */}
+        <ChooserDoors
+          hubPins={hubPins}
+          hubPoints={profile.pointsBalance}
+          hubValidated={profile.validatedTotal}
+        />
 
-            <CardContent className="space-y-3">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <PillButton
-                  title={t('apGoStudy')}
-                  href={ROUTES.appHub}
-                  icon={<BookOpen className="h-5 w-5 text-[#0d213f]" />}
-                />
-
-                <PillButton
-                  title="M Logbook"
-                  href={ROUTES.mLogbook}
-                  icon={<ClipboardList className="h-5 w-5 text-[#0d213f]" />}
-                />
-
-                <PillButton
-                  title="Find a Question (by ID)"
-                  icon={
-                    showSearch ? (
-                      <X className="h-5 w-5 text-[#0d213f]" />
-                    ) : (
-                      <Search className="h-5 w-5 text-[#0d213f]" />
-                    )
-                  }
-                  onClick={() => {
-                    setShowSearch((v) => !v);
-                  }}
-                />
-              </div>
-
-              {showSearch && (
-                <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
-                  <div className="text-[#334155] text-sm mb-2">
-                    Paste a Question ID (example: E-RA-001)
-                  </div>
-                  <div className="flex flex-col md:flex-row gap-2">
-                    <Input
-                      value={q}
-                      onChange={(e) => setQ(e.target.value)}
-                      placeholder="Question ID..."
-                      className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
-                    />
-                    <Button
-                      className="bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-                      onClick={() => {
-                        const id = q.trim();
-                        if (!id) return;
-                        router.push(
-                          `${ROUTES.appHub}?find=${encodeURIComponent(id)}`
-                        );
-                      }}
-                    >
-                      Search
-                    </Button>
-                  </div>
+        {/* Vida editorial — inglês fixo, nível Hangar 101. */}
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+          <Link href={ROUTES.news} className="block transition hover:-translate-y-0.5">
+            <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0b1e3a]">
+                  <Newspaper className="h-4.5 w-4.5 text-[#f59e0b]" />
+                </span>
+                <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+                  Aviation News
                 </div>
+              </div>
+              {headlines.length === 0 ? (
+                <p className="mt-3 text-sm leading-relaxed text-[#64748b]">
+                  No news yet — the first stories from the world of aviation are on their way.
+                </p>
+              ) : (
+                <ul className="mt-3 space-y-2.5">
+                  {headlines.map((h) => (
+                    <li key={h.id} className="flex items-baseline gap-3">
+                      <span className="shrink-0 text-xs font-bold uppercase tracking-wide text-[#d97706]">
+                        {formatEditorialDate(h.publishedAt ?? h.createdAt)}
+                      </span>
+                      <span className="text-sm font-semibold leading-snug text-[#0d213f]">{h.title}</span>
+                    </li>
+                  ))}
+                </ul>
               )}
-            </CardContent>
-          </Card>
+            </div>
+          </Link>
 
-          {/* Right panel — Support (cartão branco padrão Vitrine) */}
-          <Card className="overflow-hidden rounded-[26px] border-[#d7dee8] bg-white shadow-sm">
-            <div className="h-full">
-              <div className="p-5 space-y-4">
-                <div className="flex items-center gap-2">
-                  <LifeBuoy className="h-5 w-5 text-[#0d213f]" />
-                  <div className="text-[#0d213f] font-semibold">Support</div>
-                </div>
-
-                <div className="space-y-2">
-                  <PillButton
-                    title="How to Become an AME (Canada)"
-                    href={ROUTES.becomeAme}
-                    icon={<Info className="h-5 w-5 text-[#0d213f]" />}
-                  />
-                  <PillButton
-                    title="Send Feedback"
-                    href={ROUTES.feedback}
-                    icon={<MessageSquare className="h-5 w-5 text-[#0d213f]" />}
-                  />
-                  <PillButton
-                    title="App Instructions / FAQ"
-                    href={ROUTES.instructions}
-                    icon={<Info className="h-5 w-5 text-[#0d213f]" />}
-                  />
-                  <PillButton
-                    title="Help / Support"
-                    href={ROUTES.help}
-                    icon={<LifeBuoy className="h-5 w-5 text-[#0d213f]" />}
-                  />
-                  <PillButton
-                    title="About"
-                    href={ROUTES.about}
-                    icon={<Info className="h-5 w-5 text-[#0d213f]" />}
-                  />
+          <Link href={ROUTES.history} className="block transition hover:-translate-y-0.5">
+            <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0b1e3a]">
+                  <Landmark className="h-4.5 w-4.5 text-[#f59e0b]" />
+                </span>
+                <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+                  History of Aviation
                 </div>
               </div>
+              <p className="mt-3 text-sm leading-relaxed text-[#64748b]">
+                Manufacturers and aircraft, in chronological order.
+              </p>
+              <p className="mt-2 text-sm font-semibold text-[#0d213f]">{historyLine}</p>
             </div>
-          </Card>
+          </Link>
         </div>
 
-        {/* Footer */}
-        <div className="max-w-6xl mx-auto">
-          <div className="rounded-[26px] border border-[#d7dee8] bg-white shadow-sm overflow-hidden">
-            <div className="shrink-0 p-3 md:p-4 border-t border-[#d7dee8] bg-white space-y-2">
-              <div className="flex flex-wrap gap-1.5 text-[#334155]">
-                {footerLinks.map(({ label, href }) => (
-                  <Button
-                    key={label}
-                    asChild
-                    variant="outline"
-                    size="sm"
-                    className="h-8 px-3 border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
-                  >
-                    <Link href={href}>{label}</Link>
-                  </Button>
-                ))}
-              </div>
-
-              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur p-2">
-                <TipsTicker />
-              </div>
-            </div>
-          </div>
+        {/* Utilidades — os mesmos destinos que a home antiga oferecia. */}
+        <div className="flex flex-wrap gap-x-4 gap-y-1 border-t border-[#d7dee8] pt-4 text-[13px] text-[#64748b]">
+          {utilityLinks.map((l) => (
+            <Link key={l.href} href={l.href} className="hover:text-[#0d213f] hover:underline">
+              {l.label}
+            </Link>
+          ))}
         </div>
       </div>
     </div>

@@ -159,6 +159,10 @@ export const ROUTES = {
   hubOne: '/app/hub-one',
   hubOneAdmin: '/app/admin/hub',
 
+  // Vida editorial do Hangar 101 (nível do guarda-chuva, conteúdo em inglês)
+  news: '/app/news',
+  history: '/app/history',
+
   // (deprecated – se ainda existir link antigo não quebra build)
   regsCertification: '/app/regs/certification',
   regsMaintenancePrm: '/app/regs/maintenance-prm',

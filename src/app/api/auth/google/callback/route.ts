@@ -63,10 +63,12 @@ export async function GET(req: NextRequest) {
     });
   }
 
-  // Sessão igual à do login normal (30d, cookie assinado)
+  // Sessão igual à do login normal (30d, cookie assinado). O destino
+  // pós-login é a ANTE-SALA (/app): quem loga escolhe a porta — não cai
+  // mais direto dentro do AME One (Charles, 2026-11-29).
   const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30);
   const session = await prisma.session.create({ data: { userId: user.id, expiresAt } });
-  const res = NextResponse.redirect(`${appUrl}/app/hub`);
+  const res = NextResponse.redirect(`${appUrl}/app`);
   res.cookies.set('ameone_session', signSessionId(session.id), {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',

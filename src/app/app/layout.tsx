@@ -27,13 +27,19 @@ export default function AppLayout({
   // cabeçalho — é a da área onde a pessoa está:
   //   /app/hub-one/* → HUB ONE (porta: a home do Hub)
   //   /app/fam/*     → FAM ONE (porta: a vitrine FAM)
-  //   /app/admin, /app/account → HANGAR 101 (serviços da família inteira)
+  //   /app (a ante-sala), /app/admin, /app/account, /app/news e
+  //   /app/history (vida editorial) → HANGAR 101 (a casa e os serviços
+  //   da família inteira)
   //   o resto        → AME ONE (as áreas de estudo das licenças)
   const area = pathname?.startsWith('/app/hub-one')
     ? 'hub'
     : pathname?.startsWith('/app/fam')
       ? 'fam'
-      : pathname?.startsWith('/app/admin') || pathname?.startsWith('/app/account')
+      : pathname === '/app' ||
+          pathname?.startsWith('/app/admin') ||
+          pathname?.startsWith('/app/account') ||
+          pathname?.startsWith('/app/news') ||
+          pathname?.startsWith('/app/history')
         ? 'hangar'
         : 'ame';
   const brand =

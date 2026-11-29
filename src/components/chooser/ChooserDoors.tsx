@@ -1,0 +1,192 @@
+'use client';
+
+import React, { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { ChevronRight } from 'lucide-react';
+
+import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
+import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
+import { FAM_COURSES } from '@/lib/fam/courses';
+import type { HubPinDescriptor } from '@/lib/hub/constants';
+import { LevelPins } from '@/components/hub/LevelPin';
+import {
+  EagleEmblem,
+  EasaEmblem,
+  FamEmblem,
+  HarpyEmblem,
+  HubEmblem,
+  MapleLeafEmblem,
+} from '@/components/chooser/Emblems';
+
+const LICENCE_LABEL: Record<string, string> = {
+  m: 'M',
+  e: 'E',
+  s: 'S',
+  balloons: 'Balloons',
+  regs: 'REGS',
+};
+
+function fill(template: string, vars: Record<string, string | number>): string {
+  let s = template;
+  for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
+  return s;
+}
+
+function DoorShell({
+  children,
+  muted,
+}: {
+  children: React.ReactNode;
+  muted?: boolean;
+}) {
+  return (
+    <div
+      className={`h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm ${
+        muted ? 'opacity-75' : ''
+      }`}
+    >
+      {children}
+    </div>
+  );
+}
+
+function DoorHead({
+  emblem,
+  name,
+  badge,
+}: {
+  emblem: React.ReactNode;
+  name: string;
+  badge?: string;
+}) {
+  return (
+    <div className="flex items-start justify-between gap-3">
+      <div className="flex items-center gap-3">
+        {emblem}
+        <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+          {name}
+        </div>
+      </div>
+      {badge ? (
+        <span className="rounded-full bg-[#eef1f5] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#64748b]">
+          {badge}
+        </span>
+      ) : (
+        <ChevronRight className="mt-1 h-5 w-5 shrink-0 text-[#94a3b8]" />
+      )}
+    </div>
+  );
+}
+
+export default function ChooserDoors({
+  hubPins,
+  hubPoints,
+  hubValidated,
+}: {
+  hubPins: HubPinDescriptor[];
+  hubPoints: number;
+  hubValidated: number;
+}) {
+  const { t } = useLang();
+  const [state, setState] = useState<StudentState | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    getStudentState().then((s) => {
+      if (alive) setState(s);
+    });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  // Estado real da porta AME: licenças com plano pago (premium/standard
+  // gravado no entitlement) — a MESMA fonte que /api/me/student serve.
+  const premiumLicences = state
+    ? Object.keys(LICENCE_LABEL).filter((id) => {
+        const plan = state.licenseEntitlements?.[id]?.plan;
+        return plan && plan !== 'basic';
+      })
+    : [];
+  const ameState = !state
+    ? ' '
+    : premiumLicences.length > 0
+      ? fill(t('chAmeActive'), { list: premiumLicences.map((id) => LICENCE_LABEL[id]).join(', ') })
+      : t('chAmeFree');
+
+  // Estado real da porta FAM: cursos com premium no mapa de produtos.
+  const famOwned = state
+    ? FAM_COURSES.filter((c) => state.products?.[c.product] === 'premium').length
+    : 0;
+  const famState = !state
+    ? ' '
+    : famOwned === 1
+      ? t('chFamOne')
+      : famOwned > 1
+        ? fill(t('chFamMany'), { count: famOwned })
+        : t('chFamFree');
+
+  const hubStats = fill(t(hubValidated === 1 ? 'chHubStats1' : 'chHubStatsN'), {
+    points: hubPoints,
+    validated: hubValidated,
+  });
+
+  return (
+    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {/* AME One — no ar */}
+      <Link href={ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead emblem={<MapleLeafEmblem />} name="AME One" />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAmeDesc')}</p>
+          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{ameState}</p>
+        </DoorShell>
+      </Link>
+
+      {/* FAM One — no ar */}
+      <Link href={ROUTES.fam} className="block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead emblem={<FamEmblem />} name="FAM One" />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFamDesc')}</p>
+          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{famState}</p>
+        </DoorShell>
+      </Link>
+
+      {/* Hub One — porta própria, direto pra comunidade */}
+      <Link href={ROUTES.hubOne} className="block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead emblem={<HubEmblem />} name="Hub One" />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chHubDesc')}</p>
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <LevelPins pins={hubPins} />
+            <span className="text-sm font-semibold text-[#0d213f]">{hubStats}</span>
+          </div>
+        </DoorShell>
+      </Link>
+
+      {/* FAA One — em breve (porta visível, sem clique) */}
+      <div aria-disabled="true">
+        <DoorShell muted>
+          <DoorHead emblem={<EagleEmblem />} name="FAA One" badge={t('fmComingSoon')} />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
+        </DoorShell>
+      </div>
+
+      {/* ANAC One — em breve */}
+      <div aria-disabled="true">
+        <DoorShell muted>
+          <DoorHead emblem={<HarpyEmblem />} name="ANAC One" badge={t('fmComingSoon')} />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
+        </DoorShell>
+      </div>
+
+      {/* EASA One — em breve, o último da fila */}
+      <div aria-disabled="true">
+        <DoorShell muted>
+          <DoorHead emblem={<EasaEmblem />} name="EASA One" badge={t('fmComingSoon')} />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+        </DoorShell>
+      </div>
+    </div>
+  );
+}
