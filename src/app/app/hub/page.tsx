@@ -36,6 +36,7 @@ import {
   type StudentState,
 } from '@/lib/entitlementsClient';
 import { FAM_PRODUCT_KEY } from '@/lib/fam/a220';
+import { useLang } from '@/lib/i18n';
 import { ROUTES, type LicenseId } from '@/lib/routes';
 
 type Item = {
@@ -48,6 +49,7 @@ type Item = {
 };
 
 export default function StudyChooserPage() {
+  const { t, lang } = useLang();
   const [ready, setReady] = useState(false);
   const [student, setStudent] = useState<StudentState | null>(null);
 
@@ -55,30 +57,25 @@ export default function StudyChooserPage() {
   const [refreshing, setRefreshing] = useState(false);
 
   const tips = useMemo(
-    () => [
-      'Bring pencil, eraser and a basic calculator to the exam.',
-      'Read the full question first, then read ALL options.',
-      'Eliminate the most incorrect answers before choosing.',
-      'Study official Transport Canada references for deep understanding.',
-      'Use flashcards for memory + practice mode for speed.',
-    ],
-    []
+    () => [t('apTip1'), t('apTip2'), t('apTip3'), t('apTip4'), t('apTip5')],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [lang]
   );
 
   const items: Item[] = useMemo(
     () => [
       {
         licenseId: 'regs',
-        name: 'REGS (Global)',
-        desc: 'Unlock once → CARs + Standards (shared across licences).',
+        name: `REGS (${t('prGlobal')})`,
+        desc: t('apRegsDesc'),
         href: ROUTES.regs,
         statusKeys: ['regs.core'],
-        badgeText: 'Global',
+        badgeText: t('prGlobal'),
       },
       {
         licenseId: 'm',
-        name: 'M — Airplane & Helicopter',
-        desc: 'Standard Practices, Airframe, Powerplant and Logbook',
+        name: t('apMName'),
+        desc: t('apMDesc'),
         href: ROUTES.m,
         statusKeys: [
           'm.standard-practices',
@@ -89,8 +86,8 @@ export default function StudyChooserPage() {
       },
       {
         licenseId: 'e',
-        name: 'E — Avionics',
-        desc: 'Standard Practices, Rating (Avionics) and Logbook',
+        name: t('apEName'),
+        desc: t('apEDesc'),
         href: ROUTES.e,
         statusKeys: [
           'e.standard-practices',
@@ -100,8 +97,8 @@ export default function StudyChooserPage() {
       },
       {
         licenseId: 's',
-        name: 'S — Structures',
-        desc: 'Standard Practices, Rating (Structures) and Logbook',
+        name: t('apSName'),
+        desc: t('apSDesc'),
         href: ROUTES.s,
         statusKeys: [
           's.standard-practices',
@@ -111,13 +108,14 @@ export default function StudyChooserPage() {
       },
       {
         licenseId: 'balloons',
-        name: 'Balloons',
-        desc: 'BREGS and Logbook',
+        name: t('hmBalloons'),
+        desc: t('apBDesc'),
         href: ROUTES.balloons,
         statusKeys: ['balloons.bregs', 'balloons.logbook'],
       },
     ],
-    []
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [lang]
   );
 
   async function refreshStudent() {
@@ -128,7 +126,7 @@ export default function StudyChooserPage() {
       setStudent(s);
       setReady(true);
     } catch {
-      setError('Failed to refresh student state');
+      setError(t('apRefreshError'));
       setReady(true);
     } finally {
       setRefreshing(false);
@@ -146,7 +144,7 @@ export default function StudyChooserPage() {
         setReady(true);
       } catch {
         if (!alive) return;
-        setError('Failed to load student state');
+        setError(t('apLoadError'));
         setReady(true);
       }
     })();
@@ -181,11 +179,11 @@ export default function StudyChooserPage() {
         <div className="text-xs text-[#334155]">
           {ready ? (
             <>
-              Plans are per licence. Manage access in <span className="text-[#0d213f]">Student Area</span>.
+              {t('apPlansNote')} <span className="text-[#0d213f]">{t('studentArea')}</span>.
               {error ? <span className="ml-3 text-red-700">{error}</span> : null}
             </>
           ) : (
-            'Loading…'
+            t('fbLoading')
           )}
         </div>
 
@@ -200,7 +198,7 @@ export default function StudyChooserPage() {
             <RefreshCw
               className={`h-4 w-4 mr-2 ${refreshing ? 'animate-spin' : ''}`}
             />
-            Refresh
+            {t('apRefresh')}
           </Button>
 
           <Button
@@ -211,7 +209,7 @@ export default function StudyChooserPage() {
           >
             <Link href={ROUTES.student} className="flex items-center gap-2">
               <User className="h-4 w-4" />
-              Student Area
+              {t('studentArea')}
             </Link>
           </Button>
         </div>
@@ -265,7 +263,7 @@ export default function StudyChooserPage() {
                           variant="secondary"
                         >
                           <Unlock className="h-3 w-3" />
-                          Unlocked
+                          {t('apUnlocked')}
                         </Badge>
                       ) : (
                         <Badge
@@ -297,21 +295,13 @@ export default function StudyChooserPage() {
                   <CardFooter className="pt-0">
                     {/* Button is visual; Link already wraps the card */}
                     <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
-                      Open
+                      {t('apOpen')}
                     </div>
                   </CardFooter>
 
                   <CardContent className="pt-0 text-[12px] text-[#334155] space-y-2">
-                    <p>
-                      Some questions are inspired by real exam style. For best
-                      results, always study the official Transport Canada
-                      materials for deeper understanding.
-                    </p>
-                    <p>
-                      Strategy: read the full question, read all options,
-                      eliminate the most incorrect answers, then choose the best
-                      remaining option.
-                    </p>
+                    <p>{t('apCardNote1')}</p>
+                    <p>{t('apCardNote2')}</p>
                   </CardContent>
                 </div>
               </Card>
@@ -324,10 +314,10 @@ export default function StudyChooserPage() {
       <div className="space-y-3">
         <div className="flex items-center gap-2">
           <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-            FAM One — Aircraft Familiarization
+            {t('apFamHeading')}
           </h2>
           <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
-            Separate line
+            {t('apSeparateLine')}
           </Badge>
         </div>
 
@@ -339,7 +329,7 @@ export default function StudyChooserPage() {
                   <span className="h-8 w-8 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
                     <Plane className="h-4 w-4 text-white" />
                   </span>
-                  <span className="leading-tight">FAM One — Course Catalog</span>
+                  <span className="leading-tight">{t('apFamCatalog')}</span>
                 </span>
 
                 {!ready ? (
@@ -352,24 +342,23 @@ export default function StudyChooserPage() {
                     variant="secondary"
                   >
                     <Unlock className="h-3 w-3" />
-                    Unlocked
+                    {t('apUnlocked')}
                   </Badge>
                 ) : (
                   <Badge className="gap-1 border-[#f59e0b] bg-[#fef3c7] text-[#92400e]" variant="outline">
-                    Free sample
+                    {t('apFreeSample')}
                   </Badge>
                 )}
               </CardTitle>
 
               <CardDescription className="text-xs text-[#0d213f]">
-                Learn one aircraft at a time: short lessons + a test on the same engine.
-                First course: Airbus A220 (Modules 0–1 free).
+                {t('apFamCardDesc')}
               </CardDescription>
             </CardHeader>
 
             <CardFooter className="pt-0">
               <div className="w-full rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm py-2 text-center">
-                Open FAM One
+                {t('apOpenFam')}
               </div>
             </CardFooter>
           </Card>
@@ -380,10 +369,10 @@ export default function StudyChooserPage() {
       <div className="space-y-3">
         <div className="flex items-center gap-2">
           <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-            Hub One — Community by Aircraft
+            {t('hbCommunityTitle')}
           </h2>
           <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
-            Community
+            {t('apCommunity')}
           </Badge>
         </div>
 
@@ -395,25 +384,24 @@ export default function StudyChooserPage() {
                   <span className="h-8 w-8 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
                     <Users className="h-4 w-4 text-white" />
                   </span>
-                  <span className="leading-tight">Hub One — Faults &amp; Fixes</span>
+                  <span className="leading-tight">{t('apHubCardTitle')}</span>
                 </span>
                 <Badge
                   className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
                   variant="secondary"
                 >
-                  Included with your account
+                  {t('apHubIncluded')}
                 </Badge>
               </CardTitle>
 
               <CardDescription className="text-xs text-[#0d213f]">
-                Real faults and how they were fixed, organized by aircraft. Validated
-                solutions earn points and coupon credit.
+                {t('apHubCardDesc')}
               </CardDescription>
             </CardHeader>
 
             <CardFooter className="pt-0">
               <div className="w-full rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm py-2 text-center">
-                Open Hub One
+                {t('apOpenHub')}
               </div>
             </CardFooter>
           </Card>

@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, BookOpen, ClipboardCheck } from 'lucide-react';
 
 import { getFamModule, parseFamModuleParam, FAM_MODULES } from '@/lib/fam/a220';
 import { loadLessonSections } from '@/lib/fam/lessons';
+import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import FamGate from '@/components/fam/FamGate';
 
@@ -44,10 +45,8 @@ export default async function FamLessonsPage({
   const prev = num > 0 ? getFamModule(num - 1) : undefined;
   const next = num < FAM_MODULES.length - 1 ? getFamModule(num + 1) : undefined;
 
-  const title = `Module ${mod.num} — ${mod.title}`;
-
   return (
-    <FamGate moduleNum={num} title={title}>
+    <FamGate moduleNum={num} moduleTitle={mod.title}>
       {/* Page-scoped typography override: the rendered lesson markdown must
           use the site sans (Inter), never a serif fallback. Scoped here —
           globals.css is intentionally untouched. Code keeps its mono. */}
@@ -74,8 +73,15 @@ export default async function FamLessonsPage({
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
             <BookOpen className="h-3 w-3" />
             <span>
-              FAM One · A220 · Module {mod.id}
-              {mod.free ? ' · Free sample' : ''}
+              FAM One · A220 · <T k="fmModule" /> {mod.id}
+              {mod.free ? (
+                <>
+                  {' '}
+                  · <T k="fmFreeSample" />
+                </>
+              ) : (
+                ''
+              )}
             </span>
           </div>
 
@@ -85,7 +91,7 @@ export default async function FamLessonsPage({
 
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="text-sm text-[#334155]">
-              {mod.lessonCount} lessons · then check yourself with the module test.
+              {mod.lessonCount} <T k="fmLessonsThenTest" />
             </p>
             <Button
               asChild
@@ -94,7 +100,7 @@ export default async function FamLessonsPage({
             >
               <Link href={`/app/fam/a220/${mod.id}/test`}>
                 <ClipboardCheck className="h-4 w-4 mr-2" />
-                Take the test ({mod.questionCount} questions)
+                <T k="fmTakeTest" /> ({mod.questionCount} <T k="fmQuestions" />)
               </Link>
             </Button>
           </div>
@@ -141,7 +147,7 @@ export default async function FamLessonsPage({
             >
               <Link href={`/app/fam/a220/${prev.id}/lessons`}>
                 <ArrowLeft className="h-4 w-4 mr-2" />
-                Module {prev.id} — {prev.title}
+                <T k="fmModule" /> {prev.id} — {prev.title}
               </Link>
             </Button>
           ) : (
@@ -153,7 +159,9 @@ export default async function FamLessonsPage({
             variant="outline"
             className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
           >
-            <Link href={ROUTES.famA220}>All modules</Link>
+            <Link href={ROUTES.famA220}>
+              <T k="fmAllModules" />
+            </Link>
           </Button>
 
           {next ? (
@@ -162,7 +170,7 @@ export default async function FamLessonsPage({
               className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
               <Link href={`/app/fam/a220/${next.id}/lessons`}>
-                Module {next.id} — {next.title}
+                <T k="fmModule" /> {next.id} — {next.title}
                 <ArrowRight className="h-4 w-4 ml-2" />
               </Link>
             </Button>

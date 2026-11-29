@@ -104,7 +104,7 @@ export default function PricingPage() {
               <ShieldCheck className="h-4 w-4" />
               <span className="font-semibold">REGS</span>
               <Badge className="ml-auto border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
-                Global
+                {t('prGlobal')}
               </Badge>
             </div>
             <p className="text-sm text-[#64748b] mt-2">{t('prRegsTile')}</p>
@@ -122,7 +122,7 @@ export default function PricingPage() {
             <p className="text-sm text-[#64748b] mt-2">{t('prSTile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
-            <div className="flex items-center gap-2 text-[#0d213f]"><Wind className="h-4 w-4" /><span className="font-semibold">Balloons</span></div>
+            <div className="flex items-center gap-2 text-[#0d213f]"><Wind className="h-4 w-4" /><span className="font-semibold">{t('hmBalloons')}</span></div>
             <p className="text-sm text-[#64748b] mt-2">{t('prBTile')}</p>
           </GlassCard>
         </div>
@@ -130,7 +130,7 @@ export default function PricingPage() {
         {/* Plans */}
         <div className="grid gap-4 lg:grid-cols-3 items-start">
           <Plan
-            title="Licence Pass — M, E or S"
+            title={t('hmPlanLicence')}
             price="C$129"
             subtitle={t('prSub99')}
             features={[
@@ -141,7 +141,7 @@ export default function PricingPage() {
             ]}
           />
           <Plan
-            title="All Licences Bundle"
+            title={t('hmPlanBundle')}
             price="C$249"
             subtitle={t('prSub199')}
             highlight
@@ -153,7 +153,7 @@ export default function PricingPage() {
             ]}
           />
           <Plan
-            title="REGS Pass"
+            title={t('hmPlanRegs')}
             price="C$49"
             subtitle={t('prSub39')}
             features={[
@@ -163,7 +163,7 @@ export default function PricingPage() {
             ]}
           />
           <Plan
-            title="Balloons Pass"
+            title={t('hmPlanBalloons')}
             price="C$49"
             subtitle={t('prSub39')}
             features={[
@@ -173,7 +173,7 @@ export default function PricingPage() {
             ]}
           />
           <Plan
-            title="Logbook (standalone)"
+            title={t('hmPlanLogbook')}
             price={`C$49 ${t('prPerYear')}`}
             subtitle={t('prSubLogbook')}
             features={[

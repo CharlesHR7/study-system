@@ -229,7 +229,7 @@ export default function HomePage() {
               <div className="overflow-hidden rounded-[28px] border border-white/15 bg-white/5 shadow-2xl">
                 <Image
                   src="/mascot.webp"
-                  alt="Hangar 101 mascot — your mechanic study partner"
+                  alt={t('hmMascotAlt')}
                   width={880}
                   height={880}
                   className="h-auto w-full object-cover"
@@ -245,10 +245,10 @@ export default function HomePage() {
           {/* Stats strip */}
           <div className="mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 md:grid-cols-4">
             {[
-              ['1,441+', 'exam questions, all explained'],
-              ['5 + REGS', 'licences: M · E · S · Balloons'],
-              ['244', 'A220 familiarization questions'],
-              ['100%', 'logbook records kept forever'],
+              ['1,441+', t('hmStatQuestions')],
+              ['5 + REGS', t('hmStatLicences')],
+              ['244', t('hmStatFam')],
+              ['100%', t('hmStatLogbook')],
             ].map(([num, label]) => (
               <div key={label} className="text-center md:text-left">
                 <div className="font-mono text-xl font-bold text-[#fbbf24] md:text-2xl">{num}</div>
@@ -263,30 +263,30 @@ export default function HomePage() {
         {/* How it works */}
         <section className="space-y-6">
           <SectionTitle
-            eyebrow="How it works"
+            eyebrow={t('hmHowEyebrow')}
             title={
               <>
-                Learn it. Drill it. <span className="text-[#d97706]">Pass it.</span>
+                {t('hmHowTitleA')} <span className="text-[#d97706]">{t('hmHowTitleB')}</span>
               </>
             }
-            sub="Every licence runs the same ladder — the way real exam prep works."
+            sub={t('hmHowSub')}
           />
           <div className="grid gap-4 md:grid-cols-3">
             {[
               {
                 icon: BookOpen,
-                step: '01 · Flashcards',
-                text: 'Meet each fact the fast way, topic by topic, in Transport Canada syllabus order.',
+                step: t('hmStep1'),
+                text: t('hmStep1Text'),
               },
               {
                 icon: PenLine,
-                step: '02 · Practice',
-                text: 'Answer with full explanations — why the right answer is right, and why each other one is wrong.',
+                step: t('hmStep2'),
+                text: t('hmStep2Text'),
               },
               {
                 icon: FileCheck2,
-                step: '03 · Test',
-                text: 'Exam conditions with a 70% pass mark, per-topic results, and a review of only what you missed.',
+                step: t('hmStep3'),
+                text: t('hmStep3Text'),
               },
             ].map((s) => (
               <GlassCard key={s.step} className="p-6 space-y-3">
@@ -306,26 +306,26 @@ export default function HomePage() {
             eyebrow={t('hmPlanExamples')}
             title={
               <>
-                One pass per licence. <span className="text-[#d97706]">No surprises.</span>
+                {t('hmPlansTitleA')} <span className="text-[#d97706]">{t('hmPlansTitleB')}</span>
               </>
             }
           />
           <div className="grid gap-4 md:grid-cols-3 items-start">
             <PlanCard
-              title="Licence Pass — M, E or S"
+              title={t('hmPlanLicence')}
               price="C$129"
               subtitle={t('prSub99')}
               features={[t('prF1'), t('prF2'), t('prF3'), t('prF4')]}
             />
             <PlanCard
-              title="All Licences Bundle"
+              title={t('hmPlanBundle')}
               price="C$249"
               subtitle={t('prSub199')}
               highlight
               features={[t('prF5'), t('prF6'), t('prF7'), t('prF8')]}
             />
             <PlanCard
-              title="Logbook (standalone)"
+              title={t('hmPlanLogbook')}
               price={`C$49 ${t('prPerYear')}`}
               subtitle={t('prSubLogbook')}
               features={[t('prF13'), t('prF14'), t('prF15')]}
@@ -337,9 +337,9 @@ export default function HomePage() {
                 <Radio className="h-5 w-5 text-[#92400e]" />
               </div>
               <div className="text-sm">
-                <span className="font-bold text-[#0d213f]">REGS — the CARs module.</span>{' '}
+                <span className="font-bold text-[#0d213f]">{t('hmRegsStripA')}</span>{' '}
                 <span className="text-[#64748b]">
-                  Unlock once for C$49 (founding C$39) and it is shared across every licence you own.
+                  {t('hmRegsStripB')}
                 </span>
               </div>
             </div>
@@ -392,25 +392,23 @@ export default function HomePage() {
         <section className="grid gap-6 md:grid-cols-[1fr_auto] items-center rounded-[28px] border border-[#d7dee8] bg-white p-6 md:p-8">
           <div className="space-y-3">
             <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#d97706]">
-              Digital logbook
+              {t('hmLogEyebrow')}
             </div>
             <h2 className="text-2xl font-extrabold tracking-tight text-[#0d213f]">
-              Your experience record, signed and sealed —{' '}
-              <span className="text-[#d97706]">and never deleted.</span>
+              {t('hmLogTitleA')}{' '}
+              <span className="text-[#d97706]">{t('hmLogTitleB')}</span>
             </h2>
             <p className="text-[#64748b] max-w-2xl">
-              Supervisors sign your tasks electronically, wherever they are — even from
-              another country, by phone. Cancel a study plan and your logbook stays:
-              viewable and exportable forever. It is your record, not ours.
+              {t('hmLogBody')}
             </p>
           </div>
           <div className="text-center md:text-right space-y-2">
             <div className="font-mono text-3xl font-bold text-[#0d213f]">
-              C$49<span className="text-base text-[#64748b]"> /year</span>
+              C$49<span className="text-base text-[#64748b]">{t('prPerYear')}</span>
             </div>
-            <div className="text-xs text-[#64748b]">Included free in every licence pass</div>
+            <div className="text-xs text-[#64748b]">{t('hmLogIncluded')}</div>
             <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
-              <Link href={ROUTES.pricing}>See the logbook</Link>
+              <Link href={ROUTES.pricing}>{t('hmLogCta')}</Link>
             </Button>
           </div>
         </section>
@@ -418,21 +416,21 @@ export default function HomePage() {
         {/* FAM One — separate product line */}
         <section className="space-y-6">
           <SectionTitle
-            eyebrow="FAM One — a separate line from the licence passes"
+            eyebrow={t('hmFamEyebrow')}
             title={
               <>
-                Aircraft Familiarization,{' '}
-                <span className="text-[#d97706]">one aircraft at a time.</span>
+                {t('hmFamTitleA')}{' '}
+                <span className="text-[#d97706]">{t('hmFamTitleB')}</span>
               </>
             }
-            sub="Licence passes prepare you for the exam. FAM One teaches you the aircraft itself — familiarization, ramp & transit, line & base. Short lessons first, then a test on the same study engine, with a free sample before you pay anything."
+            sub={t('hmFamSub')}
           />
           <div className="grid gap-6 md:grid-cols-[1fr_auto] items-start">
             <div className="space-y-4">
               <div className="grid gap-3 sm:grid-cols-2">
                 {[
-                  ['For working AMEs', 'Know the aircraft you are signing for — systems, servicing, hazards, walkaround.'],
-                  ['For students', 'Start from zero: orientation, glossary and the basics, connected to your licence studies.'],
+                  [t('hmFamAmeTitle'), t('hmFamAmeText')],
+                  [t('hmFamStudentTitle'), t('hmFamStudentText')],
                 ].map(([h, p]) => (
                   <div key={h} className="rounded-2xl border border-[#d7dee8] bg-white p-5 space-y-1">
                     <div className="font-bold text-[#0d213f]">{h}</div>
@@ -443,7 +441,7 @@ export default function HomePage() {
               <div className="flex flex-wrap items-center gap-3">
                 <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
                   <Link href={ROUTES.fam} className="flex items-center gap-2">
-                    Explore FAM One <ArrowRight className="h-4 w-4" />
+                    {t('hmFamExplore')} <ArrowRight className="h-4 w-4" />
                   </Link>
                 </Button>
                 <Button
@@ -452,21 +450,21 @@ export default function HomePage() {
                   variant="outline"
                   className="rounded-full border-[#0b1e3a] text-[#0b1e3a] hover:bg-[#0b1e3a] hover:text-white"
                 >
-                  <Link href={ROUTES.register}>Start the free sample</Link>
+                  <Link href={ROUTES.register}>{t('hmFamSample')}</Link>
                 </Button>
               </div>
             </div>
             <div className="w-full md:w-[380px]">
               <PlanCard
-                title="FAM One — Airbus A220 Familiarization"
+                title={t('hmFamCardTitle')}
                 price="C$39"
-                subtitle="One-time purchase · Founding price C$29 · No subscription"
+                subtitle={t('hmFamCardSub')}
                 highlight
                 features={[
-                  '13 modules · 82 lessons · 244 questions',
-                  'Modules 0–1 fully free — lessons and test',
-                  'Built for AMEs and students heading for their licence',
-                  'More aircraft in production: A320, 767, A330, 727',
+                  t('hmFamF1'),
+                  t('hmFamF2'),
+                  t('hmFamF3'),
+                  t('hmFamF4'),
                 ]}
               />
             </div>
@@ -481,11 +479,10 @@ export default function HomePage() {
             </div>
             <div>
               <div className="font-extrabold text-[#0d213f]">
-                Hub One <span className="ml-1 rounded-full bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold text-[#92400e]">COMING SOON</span>
+                Hub One <span className="ml-1 rounded-full bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold text-[#92400e]">{t('hmHubSoon')}</span>
               </div>
               <p className="text-sm text-[#64748b] max-w-xl">
-                The community by aircraft: real faults, real fixes, validated by specialists
-                of each aircraft. Experience that no manual teaches.
+                {t('hmHubTeaser')}
               </p>
             </div>
           </div>
@@ -494,10 +491,10 @@ export default function HomePage() {
         {/* Final CTA */}
         <section className="text-center space-y-4 py-4">
           <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight text-[#0d213f]">
-            Start free. <span className="text-[#d97706]">Upgrade when it counts.</span>
+            {t('hmCtaTitleA')} <span className="text-[#d97706]">{t('hmCtaTitleB')}</span>
           </h2>
           <p className="text-[#64748b]">
-            Create your account and study the free tier today — no card required.
+            {t('hmCtaBody')}
           </p>
           <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
             <Link href={ROUTES.register} className="flex items-center gap-2">

@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { CheckCircle2 } from 'lucide-react';
 
+import { useLang } from '@/lib/i18n';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 
@@ -16,6 +17,7 @@ export function WorkedButton({
   initialMarked: boolean;
   initialCount: number;
 }) {
+  const { t } = useLang();
   const [marked, setMarked] = useState(initialMarked);
   const [count, setCount] = useState(initialCount);
   const [busy, setBusy] = useState(false);
@@ -45,16 +47,17 @@ export function WorkedButton({
         }
       >
         <CheckCircle2 className="h-4 w-4 mr-2" />
-        {marked ? 'Worked for me ✓' : 'This worked for me'}
+        {marked ? t('hbWorkedBtnDone') : t('hbWorkedBtn')}
       </Button>
       <span className="text-xs text-[#64748b]">
-        {count} {count === 1 ? 'mechanic confirms' : 'mechanics confirm'} this worked
+        {count} {t(count === 1 ? 'hbMechConfirmOne' : 'hbMechConfirmMany')} {t('hbThisWorked')}
       </span>
     </div>
   );
 }
 
 export function ReplyForm({ postId }: { postId: string }) {
+  const { t } = useLang();
   const router = useRouter();
   const [body, setBody] = useState('');
   const [busy, setBusy] = useState(false);
@@ -76,7 +79,7 @@ export function ReplyForm({ postId }: { postId: string }) {
       setBody('');
       router.refresh();
     } else {
-      setMsg(j.error ?? 'Something went wrong.');
+      setMsg(j.error ?? t('hbSomethingWrong'));
     }
   }
 
@@ -86,7 +89,7 @@ export function ReplyForm({ postId }: { postId: string }) {
         value={body}
         onChange={(e) => setBody(e.target.value)}
         rows={3}
-        placeholder="Add what you saw on the aircraft, a different cause, a caution…"
+        placeholder={t('hbReplyPh')}
         className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]"
       />
       <div className="flex items-center gap-3">
@@ -95,7 +98,7 @@ export function ReplyForm({ postId }: { postId: string }) {
           disabled={busy || !body.trim()}
           className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#122e56] disabled:opacity-50"
         >
-          {busy ? 'Posting…' : 'Reply'}
+          {busy ? t('hbPosting') : t('hbReply')}
         </Button>
         {msg && <span className="text-sm text-red-700">{msg}</span>}
       </div>
@@ -104,6 +107,7 @@ export function ReplyForm({ postId }: { postId: string }) {
 }
 
 export function ValidatePanel({ postId }: { postId: string }) {
+  const { t } = useLang();
   const router = useRouter();
   const [note, setNote] = useState('');
   const [busy, setBusy] = useState(false);
@@ -122,7 +126,7 @@ export function ValidatePanel({ postId }: { postId: string }) {
     if (j.ok) {
       router.refresh();
     } else {
-      setMsg(j.error ?? 'Something went wrong.');
+      setMsg(j.error ?? t('hbSomethingWrong'));
     }
   }
 
@@ -132,7 +136,7 @@ export function ValidatePanel({ postId }: { postId: string }) {
         value={note}
         onChange={(e) => setNote(e.target.value)}
         rows={2}
-        placeholder="Validation note (optional) — what did you check?"
+        placeholder={t('hbValidatePh')}
         className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]"
       />
       <div className="flex items-center gap-3">
@@ -142,13 +146,12 @@ export function ValidatePanel({ postId }: { postId: string }) {
           disabled={busy}
           className="rounded-full bg-[#15803d] text-white px-4 py-2 text-sm font-semibold hover:bg-[#166534] disabled:opacity-50"
         >
-          {busy ? 'Validating…' : 'Give final validation'}
+          {busy ? t('hbValidating') : t('hbGiveValidation')}
         </Button>
         {msg && <span className="text-sm text-red-700">{msg}</span>}
       </div>
       <p className="text-xs text-[#64748b]">
-        Final validation awards the author points and coupon credit. It is recorded
-        (who, when, which post) and the admin can annul it.
+        {t('hbValidateNote')}
       </p>
     </div>
   );

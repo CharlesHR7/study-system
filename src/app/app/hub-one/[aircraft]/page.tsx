@@ -1,10 +1,12 @@
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
-import { ArrowLeft, BadgeCheck, CheckCircle2, MessageSquare, PenLine, AlertTriangle } from 'lucide-react';
+import { ArrowLeft, BadgeCheck, CheckCircle2, MessageSquare, PenLine } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
 import { getHubUser, hubDisplayName } from '@/lib/hub/server';
-import { HUB_DISCLAIMER, hubAircraftBySlug } from '@/lib/hub/constants';
+import { hubAircraftBySlug } from '@/lib/hub/constants';
+import { Plural, T } from '@/lib/i18n';
+import HubDisclaimer from '@/components/hub/HubDisclaimer';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -42,7 +44,7 @@ export default async function HubAircraftPage({
           href="/app/hub-one"
           className="inline-flex items-center gap-1 text-xs font-medium text-[#64748b] hover:text-[#0d213f]"
         >
-          <ArrowLeft className="h-3 w-3" /> All aircraft
+          <ArrowLeft className="h-3 w-3" /> <T k="hbAllAircraft" />
         </Link>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
@@ -50,23 +52,24 @@ export default async function HubAircraftPage({
           </h1>
           <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
             <Link href={`/app/hub-one/${aircraft}/new`}>
-              <PenLine className="h-4 w-4 mr-2" /> Share a fix
+              <PenLine className="h-4 w-4 mr-2" /> <T k="hbShareFix" />
             </Link>
           </Button>
         </div>
-        <p className="text-sm text-[#334155] max-w-2xl">{meta.note}</p>
+        <p className="text-sm text-[#334155] max-w-2xl">
+          <T k={meta.noteKey} />
+        </p>
       </div>
 
-      <div className="flex items-start gap-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 text-sm text-[#92400e]">
-        <AlertTriangle className="h-4 w-4 mt-0.5 shrink-0" />
-        <span>{HUB_DISCLAIMER}</span>
-      </div>
+      <HubDisclaimer />
 
       {posts.length === 0 ? (
         <div className="rounded-[30px] border border-dashed border-[#d7dee8] bg-[#f7f8fa] px-6 py-10 text-center">
-          <p className="text-sm font-semibold text-[#0d213f]">No posts on this aircraft yet.</p>
+          <p className="text-sm font-semibold text-[#0d213f]">
+            <T k="hbNoPosts" />
+          </p>
           <p className="mt-1 text-sm text-[#64748b]">
-            Be the first to share how a real fault was solved.
+            <T k="hbNoPostsSub" />
           </p>
         </div>
       ) : (
@@ -82,7 +85,7 @@ export default async function HubAircraftPage({
                 <div className="flex flex-wrap items-center gap-2">
                   {validated && (
                     <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
-                      <BadgeCheck className="h-3 w-3" /> Validated
+                      <BadgeCheck className="h-3 w-3" /> <T k="hbValidatedBadge" />
                     </Badge>
                   )}
                   {p.ataChapter && (
@@ -93,13 +96,16 @@ export default async function HubAircraftPage({
                   <span className="text-sm font-semibold text-[#0d213f]">{p.title}</span>
                 </div>
                 <div className="mt-1 flex flex-wrap items-center gap-3 text-xs text-[#64748b]">
-                  <span>by {hubDisplayName(p.author)}</span>
+                  <span>
+                    <T k="hbBy" /> {hubDisplayName(p.author)}
+                  </span>
                   <span>{p.createdAt.toLocaleDateString('en-CA')}</span>
                   <span className="inline-flex items-center gap-1">
                     <MessageSquare className="h-3 w-3" /> {p._count.replies}
                   </span>
                   <span className="inline-flex items-center gap-1">
-                    <CheckCircle2 className="h-3 w-3" /> {p._count.workedMarks} worked
+                    <CheckCircle2 className="h-3 w-3" />{' '}
+                    <Plural count={p._count.workedMarks} one="hbConfirmOne" many="hbConfirmMany" />
                   </span>
                 </div>
               </Link>

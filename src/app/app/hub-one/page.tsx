@@ -1,15 +1,15 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { Users, Plane, BadgeCheck, Coins, ShieldCheck, AlertTriangle, PenLine } from 'lucide-react';
+import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
 import { getHubProfile, getHubUser, hubDisplayName } from '@/lib/hub/server';
+import { Plural, T, type DictKey } from '@/lib/i18n';
 import {
   HUB_AIRCRAFT,
-  HUB_DISCLAIMER,
   hubAircraftBySlug,
-  hubLevelLabel,
 } from '@/lib/hub/constants';
+import HubDisclaimer from '@/components/hub/HubDisclaimer';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -28,7 +28,12 @@ export default async function HubOneIndexPage() {
   if (!user) redirect(ROUTES.login);
 
   const profile = await getHubProfile(user);
-  const level = hubLevelLabel(profile);
+  const levelKey: DictKey =
+    profile.specialistAircraft.length > 0
+      ? 'hbLevelSpecialist'
+      : profile.validatedTotal >= 1
+        ? 'hbLevelContributor'
+        : 'hbLevelBeginner';
 
   const [postCounts, validatedCounts, recentValidated] = await Promise.all([
     prisma.hubPost.groupBy({ by: ['aircraft'], _count: { _all: true } }),
@@ -75,75 +80,78 @@ export default async function HubOneIndexPage() {
       <div className="space-y-2">
         <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
           <Users className="h-3 w-3" />
-          <span>Hub One — Community by Aircraft</span>
+          <span>
+            <T k="hbCommunityTitle" />
+          </span>
         </div>
         <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-          How was that fault fixed?
+          <T k="hbH1" />
         </h1>
         <p className="text-sm text-[#334155] max-w-2xl">
-          Real faults, real fixes — shared by the mechanics who solved them, organized by
-          aircraft. Your account already includes Hub access: you start as a{' '}
-          <strong>Beginner</strong>, and confirmed solutions move you up.
+          <T k="hbIntroA" />{' '}
+          <strong>
+            <T k="hbLevelBeginner" />
+          </strong>
+          <T k="hbIntroB" />
         </p>
       </div>
 
       {/* Disclaimer */}
-      <div className="flex items-start gap-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 text-sm text-[#92400e]">
-        <AlertTriangle className="h-4 w-4 mt-0.5 shrink-0" />
-        <span>{HUB_DISCLAIMER}</span>
-      </div>
+      <HubDisclaimer />
 
       {/* My Hub profile */}
       <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
         <CardHeader className="pb-2">
           <CardTitle className="flex flex-wrap items-center gap-2 text-base text-[#0d213f]">
             <ShieldCheck className="h-5 w-5" />
-            My Hub profile — {hubDisplayName(user)}
+            <T k="hbMyProfile" /> — {hubDisplayName(user)}
             <Badge className="bg-[#0b1e3a] text-white" variant="secondary">
-              {level}
+              <T k={levelKey} />
             </Badge>
             {profile.isFoundingModerator && (
               <Badge className="bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
-                Founding moderator
+                <T k="hbFoundingMod" />
               </Badge>
             )}
           </CardTitle>
           <CardDescription className="text-xs text-[#334155]">
-            Levels come from confirmed contributions only — never from post volume.
+            <T k="hbLevelsNote" />
           </CardDescription>
         </CardHeader>
         <CardContent className="pt-0 text-sm text-[#334155]">
           <div className="flex flex-wrap gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs">
-              <BadgeCheck className="h-3 w-3" /> {profile.validatedTotal} validated solution
-              {profile.validatedTotal === 1 ? '' : 's'}
+              <BadgeCheck className="h-3 w-3" />{' '}
+              <Plural count={profile.validatedTotal} one="hbValidatedOne" many="hbValidatedMany" />
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs">
-              <PenLine className="h-3 w-3" /> {profile.postsCount} post
-              {profile.postsCount === 1 ? '' : 's'}
+              <PenLine className="h-3 w-3" />{' '}
+              <Plural count={profile.postsCount} one="hbPostOne" many="hbPostMany" />
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-xs text-[#92400e]">
-              <Coins className="h-3 w-3" /> {profile.pointsBalance} points · C$
-              {(profile.couponCreditCents / 100).toFixed(2)} coupon credit
+              <Coins className="h-3 w-3" />{' '}
+              <Plural count={profile.pointsBalance} one="hbPointOne" many="hbPointMany" /> · C$
+              {(profile.couponCreditCents / 100).toFixed(2)} <T k="hbCouponCredit" />
             </span>
             {profile.specialistAircraft.map((slug) => (
               <span
                 key={slug}
                 className="inline-flex items-center gap-1.5 rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-3 py-1 text-xs text-[#15803d]"
               >
-                <Plane className="h-3 w-3" /> Specialist — {hubAircraftBySlug(slug)?.name ?? slug}
+                <Plane className="h-3 w-3" /> <T k="hbSpecialist" /> —{' '}
+                {hubAircraftBySlug(slug)?.name ?? slug}
               </span>
             ))}
           </div>
           {profile.couponIssuedCents > 0 && (
             <p className="mt-2 text-xs text-[#64748b]">
-              Coupons already issued to you: C${(profile.couponIssuedCents / 100).toFixed(2)}.
+              <T k="hbCouponsIssued" /> C${(profile.couponIssuedCents / 100).toFixed(2)}.
             </p>
           )}
           {profile.isAdmin && (
             <p className="mt-3 text-xs">
               <Link href="/app/admin/hub" className="font-semibold text-[#1d4ed8] underline">
-                Open the Hub admin log (validations, annulments, coupon issuance)
+                <T k="hbAdminLog" />
               </Link>
             </p>
           )}
@@ -153,7 +161,7 @@ export default async function HubOneIndexPage() {
       {/* Aircraft shelves */}
       <div className="space-y-3">
         <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-          Pick an aircraft
+          <T k="hbPickAircraft" />
         </h2>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {HUB_AIRCRAFT.map((a) => (
@@ -166,15 +174,21 @@ export default async function HubOneIndexPage() {
                     </span>
                     {a.name}
                   </CardTitle>
-                  <CardDescription className="text-xs text-[#64748b]">{a.note}</CardDescription>
+                  <CardDescription className="text-xs text-[#64748b]">
+                    <T k={a.noteKey} />
+                  </CardDescription>
                 </CardHeader>
                 <CardContent className="pt-0">
                   <div className="flex gap-2 text-xs text-[#334155]">
                     <span className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-2.5 py-1">
-                      {postsByAircraft[a.slug] ?? 0} posts
+                      <Plural count={postsByAircraft[a.slug] ?? 0} one="hbPostOne" many="hbPostMany" />
                     </span>
                     <span className="rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-2.5 py-1 text-[#15803d]">
-                      {validatedByAircraft[a.slug] ?? 0} validated
+                      <Plural
+                        count={validatedByAircraft[a.slug] ?? 0}
+                        one="hbValidatedOneW"
+                        many="hbValidatedManyW"
+                      />
                     </span>
                   </div>
                 </CardContent>
@@ -188,7 +202,7 @@ export default async function HubOneIndexPage() {
       {recentValidated.length > 0 && (
         <div className="space-y-3">
           <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-            Recently validated solutions
+            <T k="hbRecent" />
           </h2>
           <div className="space-y-2">
             {recentValidated.map((v) => (
@@ -199,12 +213,12 @@ export default async function HubOneIndexPage() {
               >
                 <div className="flex flex-wrap items-center gap-2">
                   <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
-                    <BadgeCheck className="h-3 w-3" /> Validated
+                    <BadgeCheck className="h-3 w-3" /> <T k="hbValidatedBadge" />
                   </Badge>
                   <span className="text-sm font-semibold text-[#0d213f]">{v.post.title}</span>
                 </div>
                 <div className="mt-1 text-xs text-[#64748b]">
-                  {hubAircraftBySlug(v.post.aircraft)?.name ?? v.post.aircraft} · by{' '}
+                  {hubAircraftBySlug(v.post.aircraft)?.name ?? v.post.aircraft} · <T k="hbBy" />{' '}
                   {hubDisplayName(v.post.author)}
                 </div>
               </Link>

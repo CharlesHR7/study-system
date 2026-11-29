@@ -1,7 +1,10 @@
+'use client';
+
 import Link from 'next/link';
 import { Plane, Lock, ArrowRight, BookOpen, ClipboardCheck, Sparkles } from 'lucide-react';
 
 import { FAM_COURSE } from '@/lib/fam/a220';
+import { useLang, type DictKey } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -14,31 +17,30 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 
-const COMING_SOON: { aircraft: string; note: string }[] = [
-  { aircraft: 'Airbus A320 Family', note: 'Ramp & transit refreshment material is in the library — course in production.' },
-  { aircraft: 'Boeing 767', note: 'CBT material inventoried — course in production.' },
-  { aircraft: 'Airbus A330', note: 'Refreshment material inventoried — course in production.' },
-  { aircraft: 'Boeing 727', note: 'Full course material in the library — in production.' },
+const COMING_SOON: { aircraft: string; noteKey: DictKey }[] = [
+  { aircraft: 'Airbus A320 Family', noteKey: 'fmSoonA320' },
+  { aircraft: 'Boeing 767', noteKey: 'fmSoonB767' },
+  { aircraft: 'Airbus A330', noteKey: 'fmSoonA330' },
+  { aircraft: 'Boeing 727', noteKey: 'fmSoonB727' },
 ];
 
 export default function FamCatalogPage() {
+  const { t } = useLang();
   return (
     <div className="space-y-6">
       {/* Header */}
       <div className="space-y-2">
         <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
           <Plane className="h-3 w-3" />
-          <span>FAM One — Aircraft Familiarization</span>
+          <span>{t('fmCatalogChip')}</span>
         </div>
 
         <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-          Learn the aircraft, not just the exam
+          {t('fmCatalogH1')}
         </h1>
 
         <p className="text-sm text-[#334155] max-w-2xl">
-          FAM One is Hangar 101&apos;s familiarization line — a separate shelf from the AME One
-          licence passes. Each course teaches one aircraft the way the ramp teaches it:
-          short lessons first, then a test on the same engine as the licences.
+          {t('fmCatalogIntro')}
         </p>
       </div>
 
@@ -56,7 +58,7 @@ export default function FamCatalogPage() {
                 </span>
               </span>
               <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
-                Live
+                {t('fmLive')}
               </Badge>
             </CardTitle>
             <CardDescription className="text-xs text-[#334155]">
@@ -67,32 +69,30 @@ export default function FamCatalogPage() {
           <CardContent className="px-5 pt-0 pb-2 text-[13px] text-[#334155] space-y-2">
             <div className="flex flex-wrap gap-2">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs">
-                <BookOpen className="h-3 w-3" /> {FAM_COURSE.moduleCount} modules ·{' '}
-                {FAM_COURSE.lessonCount} lessons
+                <BookOpen className="h-3 w-3" /> {FAM_COURSE.moduleCount} {t('fmModules')} ·{' '}
+                {FAM_COURSE.lessonCount} {t('fmLessons')}
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs">
-                <ClipboardCheck className="h-3 w-3" /> {FAM_COURSE.questionCount} questions
+                <ClipboardCheck className="h-3 w-3" /> {FAM_COURSE.questionCount} {t('fmQuestions')}
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-xs text-[#92400e]">
-                <Sparkles className="h-3 w-3" /> Modules 0–1 free sample
+                <Sparkles className="h-3 w-3" /> {t('fmFreeSampleChip')}
               </span>
             </div>
             <p>
-              Built for licensed AMEs staying sharp on the type and for students still in
-              school: every module starts from zero, with a glossary and an “on the ramp”
-              angle — then the test checks exactly what the lessons taught.
+              {t('fmCatalogBody')}
             </p>
           </CardContent>
 
           <CardFooter className="px-5 pt-0 pb-5 flex items-center justify-between gap-3">
             <div className="text-sm text-[#0d213f]">
-              <strong>{FAM_COURSE.price}</strong> one-time{' '}
+              <strong>{FAM_COURSE.price}</strong> {t('fmOneTime')}{' '}
               <span className="text-[#64748b]">
-                · founding {FAM_COURSE.foundingPrice}
+                · {t('fmFoundingWord')} {FAM_COURSE.foundingPrice}
               </span>
             </div>
             <div className="rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm px-4 py-2 inline-flex items-center gap-2">
-              Open course <ArrowRight className="h-4 w-4" />
+              {t('fmOpenCourse')} <ArrowRight className="h-4 w-4" />
             </div>
           </CardFooter>
         </Card>
@@ -101,7 +101,7 @@ export default function FamCatalogPage() {
       {/* More aircraft coming */}
       <div className="space-y-3">
         <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-          More aircraft coming
+          {t('fmMoreComing')}
         </h2>
         <div className="grid gap-4 md:grid-cols-2">
           {COMING_SOON.map((c) => (
@@ -118,10 +118,10 @@ export default function FamCatalogPage() {
                     {c.aircraft}
                   </span>
                   <Badge className="gap-1 border-[#d7dee8] bg-white text-[#64748b]" variant="outline">
-                    <Lock className="h-3 w-3" /> Coming soon
+                    <Lock className="h-3 w-3" /> {t('fmComingSoon')}
                   </Badge>
                 </CardTitle>
-                <CardDescription className="text-xs text-[#64748b]">{c.note}</CardDescription>
+                <CardDescription className="text-xs text-[#64748b]">{t(c.noteKey)}</CardDescription>
               </CardHeader>
             </Card>
           ))}

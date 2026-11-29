@@ -2,19 +2,21 @@
 // Regras aprovadas (Charles, 2026-11-28): ponto só nasce de VALIDAÇÃO FINAL
 // de moderador; marca "funcionou" é só sinal; teto mensal anti-esquema.
 
+import type { DictKey } from '@/lib/i18n';
+
 export type HubAircraft = {
   slug: string;
   name: string;
-  note: string;
+  noteKey: DictKey;
 };
 
 export const HUB_AIRCRAFT: HubAircraft[] = [
-  { slug: 'a220', name: 'Airbus A220', note: 'The first FAM One type — CSeries heritage, PW1500G.' },
-  { slug: 'a320', name: 'Airbus A320 Family', note: 'A318–A321, ceo and neo.' },
-  { slug: 'b767', name: 'Boeing 767', note: 'Passenger and freighter variants.' },
-  { slug: 'a330', name: 'Airbus A330', note: 'ceo and neo, passenger and freighter.' },
-  { slug: 'b727', name: 'Boeing 727', note: 'The classic trijet — legacy fleet knowledge.' },
-  { slug: 'other', name: 'Other Aircraft', note: 'Anything that does not fit the shelves above.' },
+  { slug: 'a220', name: 'Airbus A220', noteKey: 'hbNoteA220' },
+  { slug: 'a320', name: 'Airbus A320 Family', noteKey: 'hbNoteA320' },
+  { slug: 'b767', name: 'Boeing 767', noteKey: 'hbNoteB767' },
+  { slug: 'a330', name: 'Airbus A330', noteKey: 'hbNoteA330' },
+  { slug: 'b727', name: 'Boeing 727', noteKey: 'hbNoteB727' },
+  { slug: 'other', name: 'Other Aircraft', noteKey: 'hbNoteOther' },
 ];
 
 export function hubAircraftBySlug(slug: string): HubAircraft | null {
@@ -39,6 +41,8 @@ export type HubLevel = 'Beginner' | 'Contributor' | 'Aircraft Specialist';
 
 export const HUB_DISCLAIMER =
   'Hub One is peer experience shared by mechanics. It is NOT a substitute for the AMM or any official manual — always work from approved data.';
+// A interface exibe o disclaimer traduzido (chave hbDisclaimer, via
+// <HubDisclaimer />); esta constante fica como texto-fonte em inglês.
 
 export function hubLevelLabel(args: {
   validatedTotal: number;

@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 
 import { HUB_AIRCRAFT } from '@/lib/hub/constants';
+import { useLang } from '@/lib/i18n';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -13,6 +14,7 @@ const inputCls =
 const labelCls = 'block text-xs font-semibold uppercase tracking-wide text-[#0d213f] mb-1';
 
 export default function NewPostForm({ defaultAircraft }: { defaultAircraft: string }) {
+  const { t } = useLang();
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
@@ -46,7 +48,7 @@ export default function NewPostForm({ defaultAircraft }: { defaultAircraft: stri
       router.push(`/app/hub-one/${j.aircraft}/${j.id}`);
       router.refresh();
     } else {
-      setMsg(j.error ?? 'Something went wrong.');
+      setMsg(j.error ?? t('hbSomethingWrong'));
     }
   }
 
@@ -54,7 +56,7 @@ export default function NewPostForm({ defaultAircraft }: { defaultAircraft: stri
     <form onSubmit={submit} className="space-y-4">
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <label className={labelCls}>Aircraft</label>
+          <label className={labelCls}>{t('hbAircraft')}</label>
           <select value={form.aircraft} onChange={set('aircraft')} className={inputCls}>
             {HUB_AIRCRAFT.map((a) => (
               <option key={a.slug} value={a.slug}>
@@ -64,48 +66,48 @@ export default function NewPostForm({ defaultAircraft }: { defaultAircraft: stri
           </select>
         </div>
         <div>
-          <label className={labelCls}>ATA chapter (optional)</label>
-          <Input value={form.ataChapter} onChange={set('ataChapter')} placeholder="e.g. 32 — Landing Gear" className={inputCls} />
+          <label className={labelCls}>{t('hbAtaOptional')}</label>
+          <Input value={form.ataChapter} onChange={set('ataChapter')} placeholder={t('hbAtaPh')} className={inputCls} />
         </div>
       </div>
 
       <div>
-        <label className={labelCls}>Title</label>
+        <label className={labelCls}>{t('hbTitle')}</label>
         <Input
           value={form.title}
           onChange={set('title')}
           required
-          placeholder="Short and searchable — e.g. 'EEC fault after engine wash, no dispatch'"
+          placeholder={t('hbTitlePh')}
           className={inputCls}
         />
       </div>
 
       <div>
-        <label className={labelCls}>Symptom — what did the aircraft do?</label>
+        <label className={labelCls}>{t('hbSymptomLabel')}</label>
         <Textarea value={form.symptom} onChange={set('symptom')} required rows={3} className={inputCls} />
       </div>
 
       <div>
-        <label className={labelCls}>Investigation — what did you check, in what order?</label>
+        <label className={labelCls}>{t('hbInvestigationLabel')}</label>
         <Textarea value={form.investigation} onChange={set('investigation')} required rows={4} className={inputCls} />
       </div>
 
       <div>
-        <label className={labelCls}>Root cause — what was actually wrong?</label>
+        <label className={labelCls}>{t('hbRootCauseLabel')}</label>
         <Textarea value={form.rootCause} onChange={set('rootCause')} required rows={3} className={inputCls} />
       </div>
 
       <div>
-        <label className={labelCls}>Fix — what solved it?</label>
+        <label className={labelCls}>{t('hbFixLabel')}</label>
         <Textarea value={form.fix} onChange={set('fix')} required rows={4} className={inputCls} />
       </div>
 
       <div>
-        <label className={labelCls}>AMM / manual reference (optional)</label>
+        <label className={labelCls}>{t('hbReferenceLabel')}</label>
         <Input
           value={form.reference}
           onChange={set('reference')}
-          placeholder="e.g. AMM TASK 32-31-00-710-001"
+          placeholder={t('hbReferencePh')}
           className={inputCls}
         />
       </div>
@@ -116,7 +118,7 @@ export default function NewPostForm({ defaultAircraft }: { defaultAircraft: stri
           disabled={busy}
           className="rounded-full bg-[#0b1e3a] text-white px-5 py-2 text-sm font-semibold hover:bg-[#122e56] disabled:opacity-50"
         >
-          {busy ? 'Publishing…' : 'Publish post'}
+          {busy ? t('hbPublishing') : t('hbPublish')}
         </Button>
         {msg && <span className="text-sm text-red-700">{msg}</span>}
       </div>

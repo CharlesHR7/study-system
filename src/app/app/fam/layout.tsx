@@ -1,14 +1,17 @@
-import 'server-only';
+'use client';
+
 import AppShell from '@/components/AppShell';
+import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
 export default function FamLayout({ children }: { children: React.ReactNode }) {
+  const { t } = useLang();
   return (
     <AppShell
       title="FAM One"
-      subtitle="Aircraft familiarization courses — a separate line from the licences"
+      subtitle={t('fmShellSubtitle')}
       backHref={ROUTES.appHub}
-      backLabel="Back to Study"
+      backLabel={t('fmBackToStudy')}
       maxWidthClass="max-w-6xl"
     >
       {children}

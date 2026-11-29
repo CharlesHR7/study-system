@@ -11,6 +11,7 @@ import {
   type StudentState,
 } from '@/lib/entitlementsClient';
 import { FAM_COURSE, FAM_PRODUCT_KEY, isFamModuleFree } from '@/lib/fam/a220';
+import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
 import { Button } from '@/components/ui/button';
@@ -49,6 +50,7 @@ export function useFamAccess() {
 }
 
 function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) {
+  const { t } = useLang();
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
 
@@ -68,13 +70,9 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
       }
       // Preço/checkout ainda não configurado (Stripe live vem depois):
       // degrada sem quebrar a página.
-      setNote(
-        'Checkout opens soon — FAM One sales are not live yet. Modules 0 and 1 stay fully open as your free sample.',
-      );
+      setNote(t('fmCheckoutSoon'));
     } catch {
-      setNote(
-        'Checkout opens soon — FAM One sales are not live yet. Modules 0 and 1 stay fully open as your free sample.',
-      );
+      setNote(t('fmCheckoutSoon'));
     } finally {
       setBusy(false);
     }
@@ -92,19 +90,20 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
 
         <CardContent className="space-y-3 text-sm text-[#334155]">
           <p>
-            Module {moduleNum} is part of the full <strong>FAM One — A220 Familiarization</strong>{' '}
-            course. Modules 0 and 1 are free for everyone; the full course unlocks every module,
-            lesson and test.
+            {t('fmModule')} {moduleNum} {t('fmGateBodyA')}{' '}
+            <strong>FAM One — A220 Familiarization</strong>
+            {t('fmGateBodyB')}
           </p>
 
           <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
             <div className="text-sm text-[#0d213f]">
-              <strong>{FAM_COURSE.price}</strong> one-time · Founding price{' '}
+              <strong>{FAM_COURSE.price}</strong> {t('fmOneTime')} · {t('fmFoundingPrice')}{' '}
               <strong>{FAM_COURSE.foundingPrice}</strong>
             </div>
             <div className="text-xs text-[#64748b]">
-              {FAM_COURSE.moduleCount} modules · {FAM_COURSE.lessonCount} lessons ·{' '}
-              {FAM_COURSE.questionCount} questions · yours to keep, no subscription.
+              {FAM_COURSE.moduleCount} {t('fmModules')} · {FAM_COURSE.lessonCount}{' '}
+              {t('fmLessons')} · {FAM_COURSE.questionCount} {t('fmQuestions')} ·{' '}
+              {t('fmYoursToKeep')}
             </div>
           </div>
 
@@ -121,7 +120,7 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
               className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
               <Unlock className="h-4 w-4 mr-2" />
-              {busy ? 'Opening checkout…' : `Unlock the full course — ${FAM_COURSE.price}`}
+              {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${FAM_COURSE.price}`}
             </Button>
 
             <Button
@@ -131,7 +130,7 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
             >
               <Link href={ROUTES.famA220}>
                 <ArrowLeft className="h-4 w-4 mr-2" />
-                Back to the course
+                {t('fmBackToCourse')}
               </Link>
             </Button>
           </div>
@@ -143,14 +142,16 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
 
 export default function FamGate({
   moduleNum,
-  title,
+  moduleTitle,
   children,
 }: {
   moduleNum: number;
-  title: string;
+  moduleTitle: string;
   children: React.ReactNode;
 }) {
+  const { t } = useLang();
   const { ready, canAccessModule } = useFamAccess();
+  const title = `${t('fmModule')} ${moduleNum} — ${moduleTitle}`;
 
   if (isFamModuleFree(moduleNum)) return <>{children}</>;
 
@@ -161,7 +162,7 @@ export default function FamGate({
           <CardHeader>
             <CardTitle className="text-[#0d213f]">{title}</CardTitle>
           </CardHeader>
-          <CardContent className="text-[#334155] text-sm">Loading…</CardContent>
+          <CardContent className="text-[#334155] text-sm">{t('fbLoading')}</CardContent>
         </Card>
       </div>
     );

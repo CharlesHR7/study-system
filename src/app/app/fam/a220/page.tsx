@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 
 import { FAM_COURSE, FAM_MODULES } from '@/lib/fam/a220';
+import { useLang } from '@/lib/i18n';
 import { useFamAccess } from '@/components/fam/FamGate';
 
 import { Badge } from '@/components/ui/badge';
@@ -25,6 +26,7 @@ import {
 } from '@/components/ui/card';
 
 export default function FamA220CoursePage() {
+  const { t } = useLang();
   const { ready, premium, canAccessModule } = useFamAccess();
 
   return (
@@ -45,23 +47,23 @@ export default function FamA220CoursePage() {
 
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#334155]">
             <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {FAM_COURSE.moduleCount} modules
+              {FAM_COURSE.moduleCount} {t('fmModules')}
             </span>
             <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {FAM_COURSE.lessonCount} lessons
+              {FAM_COURSE.lessonCount} {t('fmLessons')}
             </span>
             <span className="rounded-full border border-[#d7dee8] bg-white px-3 py-1">
-              {FAM_COURSE.questionCount} questions
+              {FAM_COURSE.questionCount} {t('fmQuestions')}
             </span>
             {ready ? (
               premium ? (
                 <span className="inline-flex items-center gap-1 rounded-full border border-[#bbf7d0] bg-[#dcfce7] px-3 py-1 text-[#15803d]">
-                  <Unlock className="h-3 w-3" /> Full course unlocked
+                  <Unlock className="h-3 w-3" /> {t('fmFullUnlocked')}
                 </span>
               ) : (
                 <span className="inline-flex items-center gap-1 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-[#92400e]">
-                  <Sparkles className="h-3 w-3" /> Free sample: Modules 0–1 · Full course{' '}
-                  {FAM_COURSE.price} (founding {FAM_COURSE.foundingPrice})
+                  <Sparkles className="h-3 w-3" /> {t('fmSampleLineA')}{' '}
+                  {FAM_COURSE.price} ({t('fmFoundingWord')} {FAM_COURSE.foundingPrice})
                 </span>
               )
             ) : null}
@@ -98,24 +100,24 @@ export default function FamA220CoursePage() {
                       className="gap-1 border-[#f59e0b] bg-[#fef3c7] text-[#92400e]"
                       variant="outline"
                     >
-                      <Sparkles className="h-3 w-3" /> Free sample
+                      <Sparkles className="h-3 w-3" /> {t('fmFreeSample')}
                     </Badge>
                   ) : locked ? (
                     <Badge className="gap-1 border-[#d7dee8] bg-white text-[#0d213f]" variant="outline">
-                      <Lock className="h-3 w-3" /> Locked
+                      <Lock className="h-3 w-3" /> {t('fmLocked')}
                     </Badge>
                   ) : (
                     <Badge
                       className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
                       variant="secondary"
                     >
-                      <Unlock className="h-3 w-3" /> Unlocked
+                      <Unlock className="h-3 w-3" /> {t('fmUnlocked')}
                     </Badge>
                   )}
                 </CardTitle>
 
                 <CardDescription className="text-xs text-[#334155]">
-                  {m.lessonCount} lessons · {m.questionCount} questions
+                  {m.lessonCount} {t('fmLessons')} · {m.questionCount} {t('fmQuestions')}
                 </CardDescription>
               </CardHeader>
 
@@ -123,7 +125,7 @@ export default function FamA220CoursePage() {
                 <details className="group">
                   <summary className="inline-flex cursor-pointer items-center gap-1 text-xs font-medium text-[#1d4ed8] hover:underline list-none">
                     <ChevronDown className="h-3.5 w-3.5 transition-transform group-open:rotate-180" />
-                    Lessons in this module
+                    {t('fmLessonsInModule')}
                   </summary>
                   <ul className="mt-2 space-y-1 text-[13px] text-[#334155] list-disc pl-5">
                     {m.lessons.map((l) => (
@@ -139,7 +141,7 @@ export default function FamA220CoursePage() {
                   >
                     <Link href={`/app/fam/a220/${m.id}/lessons`}>
                       <BookOpen className="h-4 w-4 mr-2" />
-                      Read the lessons
+                      {t('fmReadLessons')}
                     </Link>
                   </Button>
 
@@ -150,7 +152,7 @@ export default function FamA220CoursePage() {
                   >
                     <Link href={`/app/fam/a220/${m.id}/test`}>
                       <ClipboardCheck className="h-4 w-4 mr-2" />
-                      Take the test ({m.questionCount} questions)
+                      {t('fmTakeTest')} ({m.questionCount} {t('fmQuestions')})
                     </Link>
                   </Button>
                 </div>

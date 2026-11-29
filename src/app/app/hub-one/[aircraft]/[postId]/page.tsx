@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
 import {
   ArrowLeft,
-  AlertTriangle,
   BadgeCheck,
   BookOpen,
   ShieldCheck,
@@ -14,7 +13,9 @@ import {
 
 import { prisma } from '@/lib/prisma';
 import { canValidatePost, getHubProfile, getHubUser, hubDisplayName } from '@/lib/hub/server';
-import { HUB_DISCLAIMER, hubAircraftBySlug } from '@/lib/hub/constants';
+import { hubAircraftBySlug } from '@/lib/hub/constants';
+import { T, type DictKey } from '@/lib/i18n';
+import HubDisclaimer from '@/components/hub/HubDisclaimer';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -29,7 +30,7 @@ function Section({
   children,
 }: {
   icon: React.ReactNode;
-  title: string;
+  title: React.ReactNode;
   children: React.ReactNode;
 }) {
   return (
@@ -91,7 +92,7 @@ export default async function HubPostPage({
           <CardHeader className="pb-2">
             <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
               <ShieldCheck className="h-5 w-5 text-[#15803d]" />
-              Moderator — final validation
+              <T k="hbModeratorPanel" />
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -101,9 +102,15 @@ export default async function HubPostPage({
       );
     } else if (profile.isFoundingModerator || profile.specialistAircraft.includes(post.aircraft)) {
       // É moderador/especialista, mas está travado pela regra anti-esquema.
+      const reasonKey: DictKey =
+        check.reasonCode === 'own'
+          ? 'hbReasonOwn'
+          : check.reasonCode === 'replied'
+            ? 'hbReasonReplied'
+            : 'hbReasonRole';
       validateUi = (
         <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3 text-sm text-[#64748b]">
-          You are a moderator for this area, but you cannot validate this post: {check.reason}
+          <T k="hbCannotValidate" /> <T k={reasonKey} />
         </div>
       );
     }
@@ -121,7 +128,7 @@ export default async function HubPostPage({
         <div className="flex flex-wrap items-center gap-2">
           {validated && (
             <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
-              <BadgeCheck className="h-3 w-3" /> Validated solution
+              <BadgeCheck className="h-3 w-3" /> <T k="hbValidatedSolution" />
             </Badge>
           )}
           {post.ataChapter && (
@@ -132,24 +139,32 @@ export default async function HubPostPage({
         </div>
         <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">{post.title}</h1>
         <p className="text-xs text-[#64748b]">
-          by {hubDisplayName(post.author)} · {post.createdAt.toLocaleDateString('en-CA')}
+          <T k="hbBy" /> {hubDisplayName(post.author)} ·{' '}
+          {post.createdAt.toLocaleDateString('en-CA')}
         </p>
       </div>
 
-      <div className="flex items-start gap-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 text-sm text-[#92400e]">
-        <AlertTriangle className="h-4 w-4 mt-0.5 shrink-0" />
-        <span>{HUB_DISCLAIMER}</span>
-      </div>
+      <HubDisclaimer />
 
       {/* Validation status */}
       {validated && post.validation && (
         <div className="rounded-2xl border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
-          <span className="font-semibold">Finally validated</span> by{' '}
-          {hubDisplayName(post.validation.validator)} on{' '}
+          <span className="font-semibold">
+            <T k="hbFinallyValidated" />
+          </span>{' '}
+          <T k="hbBy" /> {hubDisplayName(post.validation.validator)} <T k="hbOn" />{' '}
           {post.validation.createdAt.toLocaleDateString('en-CA')}
-          {post.validation.pointsAwarded > 0
-            ? ` — ${post.validation.pointsAwarded} points awarded to the author.`
-            : ' — recorded with 0 points (author at the monthly cap).'}
+          {post.validation.pointsAwarded > 0 ? (
+            <>
+              {' '}
+              <T k="hbPointsAwarded" vars={{ points: post.validation.pointsAwarded }} />
+            </>
+          ) : (
+            <>
+              {' '}
+              <T k="hbPointsZero" />
+            </>
+          )}
           {post.validation.note && (
             <span className="block mt-1 text-[#166534]">“{post.validation.note}”</span>
           )}
@@ -157,28 +172,31 @@ export default async function HubPostPage({
       )}
       {post.validation?.annulledAt && (
         <div className="rounded-2xl border border-[#fecaca] bg-[#fee2e2] px-4 py-3 text-sm text-[#7f1d1d]">
-          A previous validation of this post was <strong>annulled by the admin</strong> and its
-          points were reversed. The post can be validated again.
+          <T k="hbAnnulledA" />{' '}
+          <strong>
+            <T k="hbAnnulledStrong" />
+          </strong>{' '}
+          <T k="hbAnnulledB" />
         </div>
       )}
 
       {/* Structured body */}
       <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
         <CardContent className="space-y-5 pt-6">
-          <Section icon={<CircleCheck className="h-4 w-4" />} title="Symptom">
+          <Section icon={<CircleCheck className="h-4 w-4" />} title={<T k="hbSymptom" />}>
             {post.symptom}
           </Section>
-          <Section icon={<Search className="h-4 w-4" />} title="Investigation">
+          <Section icon={<Search className="h-4 w-4" />} title={<T k="hbInvestigation" />}>
             {post.investigation}
           </Section>
-          <Section icon={<Target className="h-4 w-4" />} title="Root cause">
+          <Section icon={<Target className="h-4 w-4" />} title={<T k="hbRootCause" />}>
             {post.rootCause}
           </Section>
-          <Section icon={<Wrench className="h-4 w-4" />} title="Fix">
+          <Section icon={<Wrench className="h-4 w-4" />} title={<T k="hbFix" />}>
             {post.fix}
           </Section>
           {post.reference && (
-            <Section icon={<BookOpen className="h-4 w-4" />} title="AMM / manual reference">
+            <Section icon={<BookOpen className="h-4 w-4" />} title={<T k="hbReference" />}>
               {post.reference}
             </Section>
           )}
@@ -190,8 +208,7 @@ export default async function HubPostPage({
         <CardContent className="pt-5 space-y-2">
           <WorkedButton postId={post.id} initialMarked={myMark} initialCount={post.workedMarks.length} />
           <p className="text-xs text-[#64748b]">
-            This mark is a community signal only — points and coupon credit come exclusively
-            from a moderator&apos;s final validation.
+            <T k="hbWorkedNote" />
           </p>
         </CardContent>
       </Card>
@@ -201,7 +218,7 @@ export default async function HubPostPage({
       {/* Replies */}
       <div className="space-y-3">
         <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
-          Replies ({post.replies.length})
+          <T k="hbReplies" /> ({post.replies.length})
         </h2>
         {post.replies.map((r) => (
           <div key={r.id} className="rounded-2xl border border-[#d7dee8] bg-white px-4 py-3">

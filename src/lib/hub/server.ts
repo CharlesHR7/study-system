@@ -113,22 +113,29 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
  * admin, moderador fundador (grant ativo) ou Aircraft Specialist DAQUELA
  * aeronave. Anti-esquema: nunca o autor do post, nunca quem respondeu nele.
  */
+export type ValidateBlockCode = 'own' | 'replied' | 'role';
+
 export async function canValidatePost(
   user: HubUser,
   profile: HubProfile,
   post: { authorId: string; aircraft: string },
   replierIds: string[],
-): Promise<{ ok: boolean; reason?: string }> {
+): Promise<{ ok: boolean; reason?: string; reasonCode?: ValidateBlockCode }> {
   if (post.authorId === user.id) {
-    return { ok: false, reason: 'You cannot validate your own post.' };
+    return { ok: false, reason: 'You cannot validate your own post.', reasonCode: 'own' };
   }
   if (replierIds.includes(user.id)) {
-    return { ok: false, reason: 'You replied to this post, so you cannot validate it.' };
+    return {
+      ok: false,
+      reason: 'You replied to this post, so you cannot validate it.',
+      reasonCode: 'replied',
+    };
   }
   if (profile.isFoundingModerator) return { ok: true };
   if (profile.specialistAircraft.includes(post.aircraft)) return { ok: true };
   return {
     ok: false,
     reason: 'Only a moderator or an Aircraft Specialist of this aircraft can give the final validation.',
+    reasonCode: 'role',
   };
 }
