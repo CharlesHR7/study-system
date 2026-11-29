@@ -211,6 +211,36 @@ function shuffleQuestionOptions(question: Question): Question {
   };
 }
 
+// "Why the other options are incorrect" list — shared by the flashcard
+// explanation block, the Practice feedback panel and the end-of-session
+// wrong-answer review, so the rendering stays identical everywhere.
+// (Post-session / feedback contexts only — never mid-test in Test mode.)
+function WhyOthersIncorrect({ question }: { question: Question }) {
+  const why = question.explanation?.whyOthersAreWrong;
+  if (!why) return null;
+
+  return (
+    <div className="text-[#334155] text-xs space-y-1">
+      <p className="font-semibold text-[#0d213f]">
+        Why the other options are incorrect
+      </p>
+
+      {(['A', 'B', 'C', 'D'] as const)
+        .filter((k) => k !== question.correctAnswer)
+        .map((k) => {
+          const txt = why[k];
+
+          return (
+            <p key={k} className="whitespace-pre-wrap">
+              <span className="font-semibold text-[#0d213f]">{k}:</span>{' '}
+              {txt && txt.trim().length > 0 ? txt : '—'}
+            </p>
+          );
+        })}
+    </div>
+  );
+}
+
 function formatTime(seconds: number) {
   const m = Math.floor(seconds / 60);
   const s = seconds % 60;
@@ -1578,26 +1608,7 @@ function AdvancedEngine({
 </p>
                       )}
 
-                      {currentQuestion.explanation?.whyOthersAreWrong && (
-  <div className="text-[#334155] text-xs space-y-1">
-    <p className="font-semibold text-[#0d213f]">
-      Why the other options are incorrect
-    </p>
-
-    {(['A', 'B', 'C', 'D'] as const)
-      .filter((k) => k !== currentQuestion.correctAnswer)
-      .map((k) => {
-        const txt = currentQuestion.explanation?.whyOthersAreWrong?.[k];
-
-        return (
-          <p key={k} className="whitespace-pre-wrap">
-            <span className="font-semibold text-[#0d213f]">{k}:</span>{' '}
-            {txt && txt.trim().length > 0 ? txt : '—'}
-          </p>
-        );
-      })}
-  </div>
-)}
+                      <WhyOthersIncorrect question={currentQuestion} />
                     </div>
                   )}
 
@@ -1699,6 +1710,12 @@ function AdvancedEngine({
                           <p className="mt-2 text-xs text-[#334155]">
                             {currentQuestion.explanation.correct}
                           </p>
+                        )}
+
+                        {currentQuestion.explanation?.whyOthersAreWrong && (
+                          <div className="mt-2">
+                            <WhyOthersIncorrect question={currentQuestion} />
+                          </div>
                         )}
 
                         {primaryRef?.locator && (
@@ -1871,6 +1888,16 @@ function AdvancedEngine({
                               {question.options[question.correctAnswer]}
                             </span>
                           </p>
+                          {question.explanation?.correct && (
+                            <p className="mb-1 text-[#334155]">
+                              {question.explanation.correct}
+                            </p>
+                          )}
+                          {question.explanation?.whyOthersAreWrong && (
+                            <div className="mb-1">
+                              <WhyOthersIncorrect question={question} />
+                            </div>
+                          )}
                           {primaryRef?.locator && (
                             <p className="text-[11px] text-[#64748b]">
                               Reference: {primaryRef.locator}
