@@ -23,6 +23,12 @@ model User {
   logbooks Logbook[]
   feedbacks Feedback[]
   reviewerGrants ReviewerGrant[]
+  hubPosts HubPost[]
+  hubReplies HubReply[]
+  hubWorkedMarks HubWorkedMark[]
+  hubValidationsGiven HubValidation[] @relation("HubValidationValidator")
+  hubPointsLedger HubPointsLedger[]
+  hubCouponIssuances HubCouponIssuance[]
 }
 
 model Session {
@@ -252,4 +258,112 @@ model ReviewerGrant {
   user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
 
   @@index([email])
+}
+
+//
+// Hub One — comunidade por aeronave (panes reais e como foram resolvidas).
+// Pontos NUNCA vêm de volume: só da validação final de um moderador.
+// Toda movimentação de pontos passa pelo HubPointsLedger (auditoria total).
+//
+model HubPost {
+  id            String   @id @default(cuid())
+  aircraft      String   // slug: "a220" | "a320" | "b767" | "a330" | "b727" | "other"
+  title         String
+  ataChapter    String?
+  symptom       String
+  investigation String
+  rootCause     String
+  fix           String
+  reference     String?  // AMM / manual reference (opcional)
+  authorId      String
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  author      User            @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  replies     HubReply[]
+  workedMarks HubWorkedMark[]
+  validation  HubValidation?
+
+  @@index([aircraft, createdAt])
+  @@index([authorId])
+}
+
+model HubReply {
+  id        String   @id @default(cuid())
+  postId    String
+  authorId  String
+  body      String
+  createdAt DateTime @default(now())
+
+  post   HubPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+  author User    @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  @@index([postId])
+  @@index([authorId])
+}
+
+// Marca "funcionou pra mim" — é só um SINAL. Não gera ponto nem cupom.
+model HubWorkedMark {
+  id        String   @id @default(cuid())
+  postId    String
+  userId    String
+  createdAt DateTime @default(now())
+
+  post HubPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+  user User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([postId, userId])
+  @@index([userId])
+}
+
+// Validação final (moderador). É ela que libera pontos pro autor do post.
+// Anulável pelo admin (annulledAt) — a anulação estorna os pontos no ledger.
+model HubValidation {
+  id            String    @id @default(cuid())
+  postId        String    @unique
+  validatorId   String
+  note          String?
+  pointsAwarded Int       @default(0) // 0 quando o teto mensal já foi atingido
+  annulledAt    DateTime?
+  annulledBy    String?
+  annulReason   String?
+  createdAt     DateTime  @default(now())
+
+  post      HubPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+  validator User    @relation("HubValidationValidator", fields: [validatorId], references: [id], onDelete: Cascade)
+
+  @@index([validatorId])
+}
+
+// Livro-razão de pontos: cada prêmio, estorno e baixa de cupom passa aqui.
+model HubPointsLedger {
+  id           String   @id @default(cuid())
+  userId       String   // dono dos pontos (autor premiado / quem usa o cupom)
+  delta        Int      // +prêmio, −estorno, −baixa de cupom
+  reason       String   // VALIDATION_AWARD | VALIDATION_ANNULLED | COUPON_ISSUED
+  postId       String?
+  validationId String?
+  createdBy    String?  // validador ou admin responsável pelo lançamento
+  createdAt    DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([validationId])
+}
+
+// Emissão manual de cupom pelo admin (o código Stripe entra quando o
+// Stripe live for ativado; aqui fica o registro completo da baixa).
+model HubCouponIssuance {
+  id          String   @id @default(cuid())
+  userId      String
+  amountCents Int      // crédito baixado do saldo do usuário
+  code        String   // código do cupom registrado pelo admin
+  issuedBy    String   // userId do admin
+  note        String?
+  createdAt   DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
 }

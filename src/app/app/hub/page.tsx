@@ -12,6 +12,7 @@ import {
   User,
   RefreshCw,
   ShieldCheck,
+  Users,
 } from 'lucide-react';
 
 import TickerTips from '@/components/TickerTips';
@@ -369,6 +370,50 @@ export default function StudyChooserPage() {
             <CardFooter className="pt-0">
               <div className="w-full rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm py-2 text-center">
                 Open FAM One
+              </div>
+            </CardFooter>
+          </Card>
+        </Link>
+      </div>
+
+      {/* Hub One — community by aircraft (separate line) */}
+      <div className="space-y-3">
+        <div className="flex items-center gap-2">
+          <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
+            Hub One — Community by Aircraft
+          </h2>
+          <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+            Community
+          </Badge>
+        </div>
+
+        <Link href={ROUTES.hubOne} className="block">
+          <Card className="relative h-full cursor-pointer overflow-hidden rounded-[30px] border-[#d7dee8] bg-white backdrop-blur-md transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+            <CardHeader className="pb-2">
+              <CardTitle className="flex items-center justify-between gap-2 text-sm text-[#0d213f]">
+                <span className="flex items-center gap-2">
+                  <span className="h-8 w-8 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+                    <Users className="h-4 w-4 text-white" />
+                  </span>
+                  <span className="leading-tight">Hub One — Faults &amp; Fixes</span>
+                </span>
+                <Badge
+                  className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
+                  variant="secondary"
+                >
+                  Included with your account
+                </Badge>
+              </CardTitle>
+
+              <CardDescription className="text-xs text-[#0d213f]">
+                Real faults and how they were fixed, organized by aircraft. Validated
+                solutions earn points and coupon credit.
+              </CardDescription>
+            </CardHeader>
+
+            <CardFooter className="pt-0">
+              <div className="w-full rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm py-2 text-center">
+                Open Hub One
               </div>
             </CardFooter>
           </Card>

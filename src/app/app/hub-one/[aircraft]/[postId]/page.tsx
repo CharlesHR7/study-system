@@ -1,0 +1,223 @@
+import Link from 'next/link';
+import { notFound, redirect } from 'next/navigation';
+import {
+  ArrowLeft,
+  AlertTriangle,
+  BadgeCheck,
+  BookOpen,
+  ShieldCheck,
+  Wrench,
+  Search,
+  Target,
+  CircleCheck,
+} from 'lucide-react';
+
+import { prisma } from '@/lib/prisma';
+import { canValidatePost, getHubProfile, getHubUser, hubDisplayName } from '@/lib/hub/server';
+import { HUB_DISCLAIMER, hubAircraftBySlug } from '@/lib/hub/constants';
+import { ROUTES } from '@/lib/routes';
+
+import { Badge } from '@/components/ui/badge';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { ReplyForm, ValidatePanel, WorkedButton } from '@/components/hub/HubPostActions';
+
+export const dynamic = 'force-dynamic';
+
+function Section({
+  icon,
+  title,
+  children,
+}: {
+  icon: React.ReactNode;
+  title: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className="space-y-1">
+      <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-[#0d213f]">
+        {icon}
+        {title}
+      </h3>
+      <p className="whitespace-pre-wrap text-sm leading-relaxed text-[#334155]">{children}</p>
+    </div>
+  );
+}
+
+export default async function HubPostPage({
+  params,
+}: {
+  params: Promise<{ aircraft: string; postId: string }>;
+}) {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
+
+  const { aircraft, postId } = await params;
+  const meta = hubAircraftBySlug(aircraft);
+  if (!meta) notFound();
+
+  const post = await prisma.hubPost.findUnique({
+    where: { id: postId },
+    include: {
+      author: { select: { id: true, email: true, username: true } },
+      replies: {
+        orderBy: { createdAt: 'asc' },
+        include: { author: { select: { email: true, username: true } } },
+      },
+      workedMarks: { select: { userId: true } },
+      validation: {
+        include: { validator: { select: { email: true, username: true } } },
+      },
+    },
+  });
+  if (!post || post.aircraft !== aircraft) notFound();
+
+  const validated = !!post.validation && !post.validation.annulledAt;
+  const myMark = post.workedMarks.some((m) => m.userId === user.id);
+
+  // Painel de validação: só aparece quando ainda não há validação ativa.
+  let validateUi: React.ReactNode = null;
+  if (!validated) {
+    const profile = await getHubProfile(user);
+    const replierIds = [...new Set(post.replies.map((r) => r.authorId))];
+    const check = await canValidatePost(
+      user,
+      profile,
+      { authorId: post.authorId, aircraft: post.aircraft },
+      replierIds,
+    );
+    if (check.ok) {
+      validateUi = (
+        <Card className="rounded-[30px] border-[#bbf7d0] bg-white shadow-sm">
+          <CardHeader className="pb-2">
+            <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
+              <ShieldCheck className="h-5 w-5 text-[#15803d]" />
+              Moderator — final validation
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <ValidatePanel postId={post.id} />
+          </CardContent>
+        </Card>
+      );
+    } else if (profile.isFoundingModerator || profile.specialistAircraft.includes(post.aircraft)) {
+      // É moderador/especialista, mas está travado pela regra anti-esquema.
+      validateUi = (
+        <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3 text-sm text-[#64748b]">
+          You are a moderator for this area, but you cannot validate this post: {check.reason}
+        </div>
+      );
+    }
+  }
+
+  return (
+    <div className="mx-auto max-w-3xl space-y-6">
+      <div className="space-y-2">
+        <Link
+          href={`/app/hub-one/${aircraft}`}
+          className="inline-flex items-center gap-1 text-xs font-medium text-[#64748b] hover:text-[#0d213f]"
+        >
+          <ArrowLeft className="h-3 w-3" /> {meta.name}
+        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          {validated && (
+            <Badge className="gap-1 bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
+              <BadgeCheck className="h-3 w-3" /> Validated solution
+            </Badge>
+          )}
+          {post.ataChapter && (
+            <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+              ATA {post.ataChapter}
+            </Badge>
+          )}
+        </div>
+        <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">{post.title}</h1>
+        <p className="text-xs text-[#64748b]">
+          by {hubDisplayName(post.author)} · {post.createdAt.toLocaleDateString('en-CA')}
+        </p>
+      </div>
+
+      <div className="flex items-start gap-2 rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 text-sm text-[#92400e]">
+        <AlertTriangle className="h-4 w-4 mt-0.5 shrink-0" />
+        <span>{HUB_DISCLAIMER}</span>
+      </div>
+
+      {/* Validation status */}
+      {validated && post.validation && (
+        <div className="rounded-2xl border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
+          <span className="font-semibold">Finally validated</span> by{' '}
+          {hubDisplayName(post.validation.validator)} on{' '}
+          {post.validation.createdAt.toLocaleDateString('en-CA')}
+          {post.validation.pointsAwarded > 0
+            ? ` — ${post.validation.pointsAwarded} points awarded to the author.`
+            : ' — recorded with 0 points (author at the monthly cap).'}
+          {post.validation.note && (
+            <span className="block mt-1 text-[#166534]">“{post.validation.note}”</span>
+          )}
+        </div>
+      )}
+      {post.validation?.annulledAt && (
+        <div className="rounded-2xl border border-[#fecaca] bg-[#fee2e2] px-4 py-3 text-sm text-[#7f1d1d]">
+          A previous validation of this post was <strong>annulled by the admin</strong> and its
+          points were reversed. The post can be validated again.
+        </div>
+      )}
+
+      {/* Structured body */}
+      <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+        <CardContent className="space-y-5 pt-6">
+          <Section icon={<CircleCheck className="h-4 w-4" />} title="Symptom">
+            {post.symptom}
+          </Section>
+          <Section icon={<Search className="h-4 w-4" />} title="Investigation">
+            {post.investigation}
+          </Section>
+          <Section icon={<Target className="h-4 w-4" />} title="Root cause">
+            {post.rootCause}
+          </Section>
+          <Section icon={<Wrench className="h-4 w-4" />} title="Fix">
+            {post.fix}
+          </Section>
+          {post.reference && (
+            <Section icon={<BookOpen className="h-4 w-4" />} title="AMM / manual reference">
+              {post.reference}
+            </Section>
+          )}
+        </CardContent>
+      </Card>
+
+      {/* Worked-for-me signal */}
+      <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
+        <CardContent className="pt-5 space-y-2">
+          <WorkedButton postId={post.id} initialMarked={myMark} initialCount={post.workedMarks.length} />
+          <p className="text-xs text-[#64748b]">
+            This mark is a community signal only — points and coupon credit come exclusively
+            from a moderator&apos;s final validation.
+          </p>
+        </CardContent>
+      </Card>
+
+      {validateUi}
+
+      {/* Replies */}
+      <div className="space-y-3">
+        <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
+          Replies ({post.replies.length})
+        </h2>
+        {post.replies.map((r) => (
+          <div key={r.id} className="rounded-2xl border border-[#d7dee8] bg-white px-4 py-3">
+            <div className="text-xs text-[#64748b]">
+              <span className="font-semibold text-[#0d213f]">{hubDisplayName(r.author)}</span> ·{' '}
+              {r.createdAt.toLocaleDateString('en-CA')}
+            </div>
+            <p className="mt-1 whitespace-pre-wrap text-sm text-[#334155]">{r.body}</p>
+          </div>
+        ))}
+        <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] shadow-sm">
+          <CardContent className="pt-5">
+            <ReplyForm postId={post.id} />
+          </CardContent>
+        </Card>
+      </div>
+    </div>
+  );
+}

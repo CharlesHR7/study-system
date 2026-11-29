@@ -118,6 +118,10 @@ export const ROUTES = {
   fam: '/app/fam',
   famA220: '/app/fam/a220',
 
+  // Hub One (comunidade por aeronave)
+  hubOne: '/app/hub-one',
+  hubOneAdmin: '/app/admin/hub',
+
   // (deprecated – se ainda existir link antigo não quebra build)
   regsCertification: '/app/regs/certification',
   regsMaintenancePrm: '/app/regs/maintenance-prm',

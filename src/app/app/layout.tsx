@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { User, CreditCard } from 'lucide-react';
+import { User, CreditCard, Users } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -43,6 +43,18 @@ export default function AppLayout({
 
           {/* Right: Actions */}
           <div className="flex items-center gap-2">
+            <Button
+              variant="ghost"
+              size="sm"
+              asChild
+              className="text-white/80 hover:text-white hover:bg-white/10"
+            >
+              <Link href={ROUTES.hubOne}>
+                <Users className="h-4 w-4 mr-1" />
+                Hub One
+              </Link>
+            </Button>
+
             <Button
               variant="ghost"
               size="sm"
