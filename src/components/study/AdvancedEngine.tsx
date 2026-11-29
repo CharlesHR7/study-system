@@ -255,7 +255,7 @@ function GlassCard({
 const outlineBtn =
   'border border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]';
 const primaryBtn =
-  'border border-[#0b1e3a] bg-[#0b1e3a] text-[#0d213f] hover:bg-[#122e56]';
+  'border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]';
 
 function QuestionScoreIndicator({ score }: { score: number }) {
   const max = 5;
@@ -749,7 +749,7 @@ function AdvancedEngine({
       if (modeToUse === 'flashcard') {
         const used = readUsage('flashcards');
         const remaining = caps.flashcardsPerDay - used;
-        if (!Number.isFinite(remaining) || remaining <= 0) {
+        if (Number.isFinite(remaining) && remaining <= 0) {
           alert('Flashcards limit reached for today. Upgrade your plan to study unlimited.');
           return;
         }
@@ -1266,13 +1266,24 @@ function AdvancedEngine({
                             type="button"
                             onClick={() => handleToggleSection(section.id)}
                             className={[
-                              'w-full flex items-center justify-between rounded-2xl border px-4 py-3 text-left transition',
+                              'w-full flex items-center justify-between rounded-2xl px-4 py-3 text-left transition',
                               isActive
-                                ? 'bg-[#e6ebf1] text-[#0d213f] border-[#d7dee8]'
-                                : 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8] hover:bg-[#f7f8fa]',
+                                ? 'bg-[#e6ebf1] text-[#0d213f] border-2 border-[#0b1e3a]'
+                                : 'bg-[#f7f8fa] text-[#0d213f] border border-[#d7dee8] hover:bg-[#f7f8fa]',
                             ].join(' ')}
                           >
-                            <div>
+                            <span
+                              aria-hidden="true"
+                              className={[
+                                'mr-3 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition',
+                                isActive
+                                  ? 'border-[#f59e0b] bg-[#f59e0b] text-white'
+                                  : 'border-[#94a3b8] bg-white text-transparent',
+                              ].join(' ')}
+                            >
+                              <Check className="h-3.5 w-3.5" strokeWidth={3} />
+                            </span>
+                            <div className="flex-1">
   <div className="text-sm font-semibold">
     {section.shortTitle || section.title}
   </div>
@@ -1346,6 +1357,12 @@ function AdvancedEngine({
             </CardHeader>
 
             <CardContent className="space-y-4">
+              {totalQuestionsSelected === 0 && (
+                <p className="text-xs font-medium text-[#b45309]">
+                  Select at least one section above to start a session.
+                </p>
+              )}
+
               <div className="flex items-center justify-between gap-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
                 <div>
                   <p className="font-semibold text-[#0d213f]">{t('stFlash')}</p>

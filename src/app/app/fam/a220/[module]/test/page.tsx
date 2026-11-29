@@ -26,6 +26,7 @@ export default function FamTestPage() {
   // Questions come from /api/fam/a220/questions (session + entitlement
   // checked on the server) — the bank no longer ships in the client bundle.
   const [questions, setQuestions] = useState<RawQuestion[] | null>(null);
+  const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
     if (!mod) return;
@@ -35,8 +36,9 @@ export default function FamTestPage() {
         const res = await fetch(`/api/fam/a220/questions?module=${mod.id}`);
         const data = await res.json().catch(() => null);
         if (alive && res.ok && data?.ok) setQuestions(data.questions as RawQuestion[]);
+        else if (alive) setLoadError(true);
       } catch {
-        // FamGate renders the locked state on its own.
+        if (alive) setLoadError(true);
       }
     })();
     return () => {
@@ -98,6 +100,20 @@ export default function FamTestPage() {
           examCost={0}
           defaultTestQuestionCount={questions.length}
         />
+      ) : loadError ? (
+        <div className="p-4 md:p-8 space-y-3">
+          <p className="text-sm text-[#334155]">
+            The questions could not be loaded. Please check your connection
+            and try again.
+          </p>
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            className="rounded-full border border-[#0b1e3a] bg-[#0b1e3a] px-4 py-2 text-sm font-semibold text-white hover:bg-[#122e56]"
+          >
+            Reload
+          </button>
+        </div>
       ) : (
         <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
       )}

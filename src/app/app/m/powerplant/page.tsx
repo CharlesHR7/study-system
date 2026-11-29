@@ -11,6 +11,7 @@ type Deck = { title: string; description: string; sections: DeckSection[] };
 // the server) — the bank no longer ships in the client bundle.
 export default function PowerplantPage() {
   const [deck, setDeck] = useState<Deck | null>(null);
+  const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -19,8 +20,9 @@ export default function PowerplantPage() {
         const res = await fetch('/api/study/deck?license=m&module=powerplant');
         const data = await res.json().catch(() => null);
         if (alive && res.ok && data?.ok) setDeck(data.deck as Deck);
+        else if (alive) setLoadError(true);
       } catch {
-        // Guard renders the locked/loading state on its own.
+        if (alive) setLoadError(true);
       }
     })();
     return () => {
@@ -43,6 +45,20 @@ export default function PowerplantPage() {
           examCost={0}
           defaultTestQuestionCount={50}
         />
+      ) : loadError ? (
+        <div className="p-4 md:p-8 space-y-3">
+          <p className="text-sm text-[#334155]">
+            The questions could not be loaded. Please check your connection
+            and try again.
+          </p>
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            className="rounded-full border border-[#0b1e3a] bg-[#0b1e3a] px-4 py-2 text-sm font-semibold text-white hover:bg-[#122e56]"
+          >
+            Reload
+          </button>
+        </div>
       ) : (
         <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
       )}
