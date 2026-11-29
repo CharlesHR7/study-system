@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 
 import { ROUTES } from '@/lib/routes';
@@ -82,7 +81,6 @@ function TipsTicker() {
     'Tip: Use Test Mode (25Q/50Q) pra simular Transport Canada.',
     'Tip: Se travar num tópico, faça “Study focus + Copy” e revise.',
     'Tip: Most missed topics first = ganho rápido de nota.',
-    'Tip: Faça hard reset de vez em quando pra validar estado real.',
   ];
 
   const [idx, setIdx] = useState(0);
@@ -120,7 +118,7 @@ export default function AppHomePage() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#050a14] via-[#061427] to-[#050a14] p-4 py-8">
+    <div className="py-2">
       <div className="max-w-6xl mx-auto space-y-6">
         {/* Header */}
         <div className="flex items-start justify-between gap-3">
@@ -160,7 +158,7 @@ export default function AppHomePage() {
 
         {/* Hero */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-          <Card className="lg:col-span-2 overflow-hidden rounded-[26px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur">
+          <Card className="lg:col-span-2 overflow-hidden rounded-[26px] border-[#d7dee8] bg-white shadow-sm">
             <CardHeader className="space-y-2">
               <CardTitle className="text-[#0d213f] text-xl">Quick Actions</CardTitle>
               <CardDescription className="text-[#64748b]">
@@ -228,29 +226,15 @@ export default function AppHomePage() {
                       Search
                     </Button>
                   </div>
-                  <div className="text-[#64748b] text-xs mt-2">
-                    (Note: this keeps query-param navigation; route stays under
-                    /app.)
-                  </div>
                 </div>
               )}
             </CardContent>
           </Card>
 
-          {/* Right panel */}
-          <Card className="overflow-hidden rounded-[26px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur">
-            <div className="relative h-full">
-              <div className="absolute inset-0">
-                <Image
-                  src="/home/bg.png"
-                  alt=""
-                  fill
-                  className="object-cover opacity-40"
-                  priority
-                />
-              </div>
-
-              <div className="relative p-5 space-y-4">
+          {/* Right panel — Support (cartão branco padrão Vitrine) */}
+          <Card className="overflow-hidden rounded-[26px] border-[#d7dee8] bg-white shadow-sm">
+            <div className="h-full">
+              <div className="p-5 space-y-4">
                 <div className="flex items-center gap-2">
                   <LifeBuoy className="h-5 w-5 text-[#0d213f]" />
                   <div className="text-[#0d213f] font-semibold">Support</div>
@@ -283,11 +267,6 @@ export default function AppHomePage() {
                     icon={<Info className="h-5 w-5 text-[#0d213f]" />}
                   />
                 </div>
-
-                <div className="text-[#64748b] text-xs">
-                  Public pages (outside /app) are kept as-is until we add them to
-                  ROUTES.
-                </div>
               </div>
             </div>
           </Card>
@@ -295,8 +274,8 @@ export default function AppHomePage() {
 
         {/* Footer */}
         <div className="max-w-6xl mx-auto">
-          <div className="rounded-[26px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur overflow-hidden">
-            <div className="shrink-0 p-3 md:p-4 border-t border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md space-y-2">
+          <div className="rounded-[26px] border border-[#d7dee8] bg-white shadow-sm overflow-hidden">
+            <div className="shrink-0 p-3 md:p-4 border-t border-[#d7dee8] bg-white space-y-2">
               <div className="flex flex-wrap gap-1.5 text-[#334155]">
                 {footerLinks.map(({ label, href }) => (
                   <Button
