@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { usePathname, useRouter } from 'next/navigation';
 import { User, CreditCard, Users } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -17,6 +18,36 @@ export default function AppLayout({
   children: React.ReactNode;
 }) {
   const { t } = useLang();
+  const router = useRouter();
+  const pathname = usePathname();
+
+  // Session guard. The middleware only runs on real requests, so a tab the
+  // browser restores from its snapshot (Android Chrome does this
+  // aggressively) can render this shell — header, Logout and all — with a
+  // session that is already dead, and the user only finds out when the
+  // first tap bounces to /auth/login. Ask the session endpoint the app
+  // already exposes (/api/auth/me — 401 for a missing/expired/dead
+  // session) and resolve a dead session immediately, keeping the
+  // middleware's next= convention so login returns the user to this page.
+  // A network failure must never log anyone out: only an explicit 401
+  // redirects.
+  React.useEffect(() => {
+    let alive = true;
+    (async () => {
+      try {
+        const res = await fetch('/api/auth/me', { cache: 'no-store' });
+        if (!alive || res.status !== 401) return;
+        const next = pathname || ROUTES.appHome;
+        router.replace(`${ROUTES.login}?next=${encodeURIComponent(next)}`);
+      } catch {
+        // offline / transient — leave the page as it is
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [pathname, router]);
+
   return (
     <div className="min-h-screen relative">
       {/* Top App Header */}

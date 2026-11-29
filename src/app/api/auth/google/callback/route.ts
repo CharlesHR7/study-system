@@ -63,8 +63,8 @@ export async function GET(req: NextRequest) {
     });
   }
 
-  // Sessão igual à do login normal (12h, cookie assinado)
-  const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 12);
+  // Sessão igual à do login normal (30d, cookie assinado)
+  const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30);
   const session = await prisma.session.create({ data: { userId: user.id, expiresAt } });
   const res = NextResponse.redirect(`${appUrl}/app/hub`);
   res.cookies.set('ameone_session', signSessionId(session.id), {

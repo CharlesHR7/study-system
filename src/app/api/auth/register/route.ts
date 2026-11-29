@@ -49,7 +49,7 @@ export async function POST(req: Request) {
     },
   });
 
-  const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 12); // 12h
+  const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30); // 30d
   const session = await prisma.session.create({
     data: { userId: user.id, expiresAt },
   });

@@ -29,7 +29,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ message: 'Invalid credentials.' }, { status: 401 });
   }
 
-  const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 12);
+  // 30 days: a study app is used daily for weeks — a 12h hard expiry made
+  // every overnight session dead by morning. The DB row stays the single
+  // revocation point (serverAuth checks expiresAt on every API call).
+  const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30);
 
   const session = await prisma.session.create({
     data: { userId: user.id, expiresAt },
@@ -46,7 +49,7 @@ export async function POST(req: Request) {
     sameSite: 'lax',
     path: '/',
     expires: expiresAt,
-    maxAge: 60 * 60 * 12, // 12h
+    maxAge: 60 * 60 * 24 * 30, // 30d (matches the DB session)
   });
 
   return res;
