@@ -269,6 +269,59 @@ export default function HomePage() {
           </GlassCard>
         </div>
 
+        {/* FAM One — separate product line (aircraft familiarization) */}
+        <section className="blueprint-navy overflow-hidden rounded-[30px] text-white">
+          <div className="grid gap-8 p-6 md:grid-cols-[1.1fr_0.9fr] md:p-8 items-start">
+            <div className="space-y-4">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
+                <Plane className="h-4 w-4" />
+                FAM One — a separate line from the licence passes
+              </div>
+
+              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight text-white">
+                Aircraft Familiarization,
+                <span className="block text-[#fbbf24]">one aircraft at a time.</span>
+              </h2>
+
+              <p className="text-white/75 max-w-xl">
+                Licence passes prepare you for the exam. FAM One teaches you the aircraft
+                itself — familiarization, ramp &amp; transit, line &amp; base. Short lessons
+                first, then a test on the same study engine, with a free sample before you
+                pay anything.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3">
+                <Button asChild size="lg" className="rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+                  <Link href={ROUTES.fam} className="flex items-center gap-2">
+                    Explore FAM One <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </Button>
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="rounded-full border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
+                >
+                  <Link href={ROUTES.register}>Start the free sample</Link>
+                </Button>
+              </div>
+            </div>
+
+            <PlanCard
+              title="FAM One — Airbus A220 Familiarization"
+              price="C$39"
+              subtitle="One-time purchase · Founding price C$29 · No subscription"
+              highlight
+              features={[
+                '13 modules · 82 lessons · 244 questions',
+                'Modules 0–1 fully free — lessons and test',
+                'Built for AMEs and students heading for their licence',
+                'More aircraft in production: A320, 767, A330, 727',
+              ]}
+            />
+          </div>
+        </section>
+
       </main>
 
       {/* Footer — navy band */}

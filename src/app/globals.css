@@ -136,6 +136,125 @@
   display: block;
 }
 
+/* ===============================
+   FAM ONE — lesson reader (rendered markdown)
+================================ */
+.lesson-prose {
+  color: #334155;
+  font-size: 0.925rem;
+  line-height: 1.7;
+}
+
+.lesson-prose h1 {
+  color: #0d213f;
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 0.75rem;
+}
+
+.lesson-prose h2 {
+  color: #0d213f;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 0.6rem;
+}
+
+.lesson-prose h3 {
+  color: #0d213f;
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1.1rem 0 0.4rem;
+}
+
+.lesson-prose p {
+  margin: 0 0 0.8rem;
+}
+
+.lesson-prose ul,
+.lesson-prose ol {
+  margin: 0 0 0.9rem;
+  padding-left: 1.35rem;
+}
+
+.lesson-prose ul {
+  list-style: disc;
+}
+
+.lesson-prose ol {
+  list-style: decimal;
+}
+
+.lesson-prose li {
+  margin-bottom: 0.3rem;
+}
+
+.lesson-prose strong {
+  color: #0d213f;
+  font-weight: 600;
+}
+
+.lesson-prose em {
+  color: #334155;
+}
+
+.lesson-prose a {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.lesson-prose blockquote {
+  border-left: 3px solid #f59e0b;
+  background: #fef3c7;
+  border-radius: 0 12px 12px 0;
+  padding: 0.6rem 0.9rem;
+  margin: 0 0 0.9rem;
+  color: #92400e;
+}
+
+.lesson-prose blockquote p {
+  margin: 0;
+}
+
+.lesson-prose code {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.82em;
+  background: #f7f8fa;
+  border: 1px solid #d7dee8;
+  border-radius: 6px;
+  padding: 0.05rem 0.3rem;
+}
+
+.lesson-prose hr {
+  border: none;
+  border-top: 1px solid #d7dee8;
+  margin: 1.1rem 0;
+}
+
+.lesson-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.lesson-prose th,
+.lesson-prose td {
+  border: 1px solid #d7dee8;
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.lesson-prose th {
+  background: #f7f8fa;
+  color: #0d213f;
+  font-weight: 600;
+}
+
 .print-only {
   display: none;
 }

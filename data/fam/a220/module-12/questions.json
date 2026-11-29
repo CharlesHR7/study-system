@@ -1,0 +1,1609 @@
+[
+  {
+    "id": "FAM-A220-M12-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "The Walk-Around, Station by Station",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "The Walk-Around, Station by Station"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where does the A220 external walk-around check start and finish?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the nose gear, finishing at the tail"
+      },
+      {
+        "id": "B",
+        "text": "At the forward passenger door, working around the aircraft and finishing back at the forward passenger door"
+      },
+      {
+        "id": "C",
+        "text": "At the left main gear, finishing at the right main gear"
+      },
+      {
+        "id": "D",
+        "text": "At any point — the order does not matter"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "General - Walk-Around Route",
+        "topic": "12.1",
+        "locator": "WalkAround Check R4.1, p. 1",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The walk-around follows a fixed sequence: it starts at the forward passenger door, continues around the aircraft in the direction of the sequence, and finishes back at the forward passenger door.",
+      "whyOthersAreWrong": {
+        "A": "The nose gear is an early station on the route, not the start/finish point.",
+        "C": "The main gears are mid-route stations on each side.",
+        "D": "The fixed order is the point of the check — it guarantees nothing is skipped."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "walkaround",
+      "route"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "The Walk-Around, Station by Station",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "The Walk-Around, Station by Station"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the walk-around, which of these is part of the standard check at every area of the aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Checking for FOD, fluid leaks, skin damage, unsecured panels and obstructed vents, ports and intakes"
+      },
+      {
+        "id": "B",
+        "text": "Opening every access panel to inspect inside"
+      },
+      {
+        "id": "C",
+        "text": "Removing all covers and plugs and leaving them on the ground"
+      },
+      {
+        "id": "D",
+        "text": "Testing each flight control surface by pushing it by hand"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "General - Walk-Around Check Items",
+        "topic": "12.1",
+        "locator": "WalkAround Check R4.1, p. 1",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The general check covers: area free of FOD, flight controls unobstructed, vents/ports/intakes/exhausts unobstructed, covers and plugs removed, no evidence of fluid leaks, skin condition, and all applicable panels and doors secured.",
+      "whyOthersAreWrong": {
+        "B": "The walk-around is a visual check from the ground; panels are checked secured, not opened.",
+        "C": "Covers and plugs are removed before flight, but they are tracked items — removed and accounted for, not left on the ground.",
+        "D": "Flight controls are checked unobstructed visually; they are not pushed by hand."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "walkaround",
+      "general"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "The Walk-Around, Station by Station",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "The Walk-Around, Station by Station"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the left forward fuselage station, what must the oxygen overboard discharge indication show, and what else is checked at that station?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The indication is not checked there; only the radome is"
+      },
+      {
+        "id": "B",
+        "text": "The indicator must be red; the oxygen service door may be open"
+      },
+      {
+        "id": "C",
+        "text": "The indicator must be green, the oxygen service door closed, and the AOA vane, TAT probe, ice detector and pitot probes checked"
+      },
+      {
+        "id": "D",
+        "text": "The indicator must be green, and the refuel panel must be open"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "Left Forward Fuselage",
+        "topic": "12.1",
+        "locator": "WalkAround Check R4.1, p. 2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The left forward fuselage station includes: oxygen overboard discharge indication green, oxygen service door closed, AOA vane, TAT probe and ice detector checked, pitot probes clear, windshield/windows and the radome checked.",
+      "whyOthersAreWrong": {
+        "A": "The radome is checked at this station, but so are the oxygen indication and the probes.",
+        "B": "Green is the required indication, and the oxygen service door must be closed.",
+        "D": "The refuel/defuel panel is a right-side station item, and it must be closed, not open."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "walkaround",
+      "oxygen",
+      "probes"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "The Walk-Around, Station by Station",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "The Walk-Around, Station by Station"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the nose wheel and gear station, which items are checked?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the chocks"
+      },
+      {
+        "id": "B",
+        "text": "Gear doors closed, wheel well, taxi/takeoff lights, wheels and tires, gear structure, lines and wiring, oleo extension, and the gear pin as required"
+      },
+      {
+        "id": "C",
+        "text": "The fan blades and the thrust reverser"
+      },
+      {
+        "id": "D",
+        "text": "The fuel drain valve and the surge tank inlet"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "Nose Wheel and Gear",
+        "topic": "12.1",
+        "locator": "WalkAround Check R4.1, p. 2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The nose gear station covers chocks as required, gear doors closed, the wheel well, taxi and takeoff lights, wheel and tire condition, nose gear structure with its hydraulic lines and wiring, oleo extension, and the gear pin as required.",
+      "whyOthersAreWrong": {
+        "A": "Chocks are only one item of a longer station list.",
+        "C": "Fan blades and reverser are engine station items.",
+        "D": "The fuel drain valve and surge tank inlet belong to the wing leading edge station."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "walkaround",
+      "nosegear"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "The Walk-Around, Station by Station",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "The Walk-Around, Station by Station"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At an engine station on the walk-around, which set of checks is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cowls open, fan locked, reverser deployed"
+      },
+      {
+        "id": "B",
+        "text": "Fan and reverser cowls closed and latched, inlet and fan blades checked with the fan rotating freely, reverser stowed, drain mast with no leak, exhaust clear"
+      },
+      {
+        "id": "C",
+        "text": "Oil access door open, pressure relief door open"
+      },
+      {
+        "id": "D",
+        "text": "Only the inlet is checked; the rest is a hangar task"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "Engine 2",
+        "topic": "12.1",
+        "locator": "WalkAround Check R4.1, p. 3",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The engine station requires: fan cowl and reverser cowls closed/latched, engine inlet and fan blades checked (fan rotates freely), P2/T2 probe checked, thrust reverser stowed, drain mast with no leak, pylon panels and pressure relief door closed, turbine exhaust clear, oil access door closed and vent inlet clear.",
+      "whyOthersAreWrong": {
+        "A": "For flight the cowls are latched, the fan must rotate freely, and the reverser must be stowed.",
+        "C": "The oil access and pressure relief doors must be closed for flight.",
+        "D": "The full engine station list is part of the transit walk-around, not only hangar work."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "walkaround",
+      "engine"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "The Walk-Around, Station by Station",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "The Walk-Around, Station by Station"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the right main gear station, the brake-related item on the checklist is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydraulic brake lines and brake wear pins"
+      },
+      {
+        "id": "B",
+        "text": "Brake cooling fans"
+      },
+      {
+        "id": "C",
+        "text": "Electrical brake harnesses"
+      },
+      {
+        "id": "D",
+        "text": "Anti-skid control box"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "Right Main Gear",
+        "topic": "12.1",
+        "locator": "WalkAround Check R4.1, p. 4",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The A220 has electric wheel brakes, so the main gear station calls for the condition of the electrical brake harnesses — along with chocks, gear doors, strut and oleo extension, wheels and tires, torque link damper, gear pin removed and the wheel well.",
+      "whyOthersAreWrong": {
+        "A": "There are no hydraulic brake units or lines at the wheels on this aircraft.",
+        "B": "Brake cooling fans are not a walk-around item on the A220 main gear.",
+        "D": "The anti-skid function is part of the brake control system, not a gear-station visual item; the harnesses are."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "walkaround",
+      "gear",
+      "brakes"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "The Walk-Around, Station by Station",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "The Walk-Around, Station by Station"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Halfway through your walk-around you are called away for ten minutes. When you come back, what is the correct way to continue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pick up roughly where you think you left off — the main items were done"
+      },
+      {
+        "id": "B",
+        "text": "Start again from the forward passenger door in all cases"
+      },
+      {
+        "id": "C",
+        "text": "Go back to the last station you completed and resume the route from there"
+      },
+      {
+        "id": "D",
+        "text": "Skip to the departure items only — pins and panels"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "General - Walk-Around Route",
+        "topic": "12.1",
+        "locator": "WalkAround Check R4.1, p. 1",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The fixed sequence is the memory aid of the check. After an interruption, resuming from the last completed station guarantees no station is silently skipped; guessing a restart point is how items get missed.",
+      "whyOthersAreWrong": {
+        "A": "'Roughly where I left off' is exactly how stations get skipped without anyone noticing.",
+        "B": "A full restart is safe but not required; resuming from the last completed station preserves the sequence without repeating finished work.",
+        "D": "The remaining stations still hold their full check items; a departure-only shortcut abandons the check."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "walkaround",
+      "discipline"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "The Walk-Around, Station by Station",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "The Walk-Around, Station by Station"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "You find a small puddle of fluid on the ground under a fuselage drain area during the walk-around. What is the correct attitude?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ignore it — drains are supposed to drip"
+      },
+      {
+        "id": "B",
+        "text": "Give it extra attention: fluid on or about the aircraft can indicate a hydraulic, engine, fuel or water system failure or malfunction, and it must be identified and reported"
+      },
+      {
+        "id": "C",
+        "text": "Wipe it up so the next checker is not confused"
+      },
+      {
+        "id": "D",
+        "text": "Note it only if it is still there at the next transit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "General - Walk-Around Check Items",
+        "topic": "12.1",
+        "locator": "WalkAround Check R4.1, p. 1",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The walk-around instructions single out liquids for extra attention: any fluid on or about the aircraft may indicate a hydraulic, engine, fuel or water system failure or malfunction. It is identified and reported, not dismissed.",
+      "whyOthersAreWrong": {
+        "A": "Some drains exist, but the rule is that unexplained fluid is a defect signal until identified.",
+        "C": "Wiping it up destroys the evidence before anyone identifies the source.",
+        "D": "A leak found now is actioned now; waiting a full cycle lets a small failure grow."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "walkaround",
+      "leaks"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.2",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The aircraft has just parked and the engines are shutting down. When is it safe to approach and start the arrival routine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As soon as the aircraft stops moving"
+      },
+      {
+        "id": "B",
+        "text": "Only after the engines have spooled down and the anti-collision beacon is off; then chocks in and the aircraft grounded"
+      },
+      {
+        "id": "C",
+        "text": "As soon as the parking brake is set, even with the beacon on"
+      },
+      {
+        "id": "D",
+        "text": "When the passengers start leaving"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 12 - Servicing",
+        "topic": "12.2",
+        "locator": "TTM Module 1, ATA 12, p. 12-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Arrival discipline: nobody enters the hazard areas while engines are running or the beacon is on. Once the engines are spooled down and the beacon is off, the aircraft is chocked and grounded, and ground power can be connected.",
+      "whyOthersAreWrong": {
+        "A": "A stopped aircraft can still have spooling engines and a live beacon — both mean stay clear.",
+        "C": "The beacon is the warning that engines are running or about to start; it must be off before approach.",
+        "D": "Passenger movement says nothing about engine state; the beacon and spool-down do."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "transit",
+      "arrival",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.2",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the turnaround, which side of the aircraft is used for what?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passengers left, catering and cargo on the right — cargo low, below the floor line"
+      },
+      {
+        "id": "B",
+        "text": "Everything on the left, to keep the right side clear"
+      },
+      {
+        "id": "C",
+        "text": "Passengers right, cargo left"
+      },
+      {
+        "id": "D",
+        "text": "Cargo through the left passenger doors"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 01 - Aircraft General",
+        "topic": "12.2",
+        "locator": "TTM Module 1, ATA 01, p. 01-8",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The A220 layout fixes the routine: passenger doors on the left, service (catering) doors on the right above the floor line, and cargo doors on the right below the floor line.",
+      "whyOthersAreWrong": {
+        "B": "Servicing is deliberately split so loading, catering and boarding can happen in parallel.",
+        "C": "This reverses the actual door layout of the aircraft.",
+        "D": "Cargo compartments are below the cabin floor with their own right-side doors."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "transit",
+      "doors"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.2",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Put the transit flow in the right order: (1) servicing — fuel, water, waste, oil; (2) arrival — chocks, grounding, ground power; (3) final walk-around and departure preparation; (4) the transit check — walk-around, messages, quantities.",
+    "options": [
+      {
+        "id": "A",
+        "text": "2, 4, 1, 3"
+      },
+      {
+        "id": "B",
+        "text": "1, 2, 3, 4"
+      },
+      {
+        "id": "C",
+        "text": "4, 1, 2, 3"
+      },
+      {
+        "id": "D",
+        "text": "2, 1, 4, 3"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 12 - Servicing",
+        "topic": "12.2",
+        "locator": "TTM Module 1, ATA 12, p. 12-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A transit is a chain: arrival safety first (chocks, grounding, power), then the check that tells you what the aircraft needs, then the servicing that provides it, and finally the departure walk-around that confirms the aircraft is ready to go.",
+      "whyOthersAreWrong": {
+        "B": "Servicing cannot come before the aircraft is safely parked, chocked and grounded.",
+        "C": "The check cannot be done before arrival is complete, and servicing follows the check.",
+        "D": "The check (4) must precede servicing (1) — you service against known quantities and known defects."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "transit",
+      "flow"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "The Transit Check: Chocks On to Chocks Off",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.2",
+        "title": "The Transit Check: Chocks On to Chocks Off"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the specific purpose of the final walk-around just before departure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To repeat the full transit check from zero"
+      },
+      {
+        "id": "B",
+        "text": "To catch what the turnaround itself may have created: panels unlatched, caps off, tools or FOD left behind, covers or pins still installed"
+      },
+      {
+        "id": "C",
+        "text": "To check the passengers are seated"
+      },
+      {
+        "id": "D",
+        "text": "To measure the fuel again with the gauges"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 12 - Servicing",
+        "topic": "12.2",
+        "locator": "TTM Module 1, ATA 12, p. 12-4",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The final walk-around is a shorter, sharper check aimed at servicing-created defects: every opened panel latched, caps on, no tools or FOD, covers and plugs removed, and gear pins out for flight.",
+      "whyOthersAreWrong": {
+        "A": "The full check was already done; the final look has a different, narrower target.",
+        "C": "Passenger seating is a cabin crew responsibility, confirmed through the crew — not a walk-around item.",
+        "D": "Fuel quantity is read from the refuel panel and flight deck indications during servicing, not re-measured on the final walk."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "transit",
+      "departure"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Servicing Recap",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.3",
+        "title": "Servicing Recap"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is fuel stored on the A220, and which tank is the biggest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two wing tanks only; the left is the biggest"
+      },
+      {
+        "id": "B",
+        "text": "Three tanks — one in each wing and a center tank in the center wing box; the center tank is by far the biggest"
+      },
+      {
+        "id": "C",
+        "text": "One center tank only"
+      },
+      {
+        "id": "D",
+        "text": "Four tanks, including a tail tank"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 28 - Fuel",
+        "topic": "12.3",
+        "locator": "TTM Module 1, ATA 28, p. 28-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The A220 has an integral tank in each wing (about 3,800 L each on the CS100) and a large center tank in the center wing box (about 14,190 L on the CS100) — roughly 21,800 L in total, with the center tank holding most of it.",
+      "whyOthersAreWrong": {
+        "A": "There are three tanks, not two, and the center tank is the largest.",
+        "C": "The center tank is the biggest of three, not the only one.",
+        "D": "There is no tail tank on the A220."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "servicing",
+      "fuel"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Servicing Recap",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.3",
+        "title": "Servicing Recap"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where are the potable water and waste service doors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both on the right rear fuselage"
+      },
+      {
+        "id": "B",
+        "text": "Water on the left forward fuselage; waste on the right forward fuselage"
+      },
+      {
+        "id": "C",
+        "text": "Potable water service door on the right rear fuselage; waste service door on the left rear fuselage"
+      },
+      {
+        "id": "D",
+        "text": "Both under the nose"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "Right Rear Fuselage",
+        "topic": "12.3",
+        "locator": "WalkAround Check R4.1, p. 4",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The walk-around confirms the potable water service door closed at the right rear fuselage station, and the waste service door closed at the left rear fuselage station — a fill/drain pair at opposite rear corners.",
+      "whyOthersAreWrong": {
+        "A": "The waste door is on the left rear, not the right.",
+        "B": "Both doors are at the rear of the aircraft, not the forward fuselage.",
+        "D": "Neither servicing door is under the nose."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "servicing",
+      "water",
+      "waste"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Servicing Recap",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.3",
+        "title": "Servicing Recap"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a green oxygen overboard discharge indicator tell you, and where is the crew oxygen serviced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Green means the oxygen bottle is empty; serviced through the right forward door"
+      },
+      {
+        "id": "B",
+        "text": "Green means the system has not discharged overboard; crew oxygen is serviced through the oxygen service door on the left forward fuselage"
+      },
+      {
+        "id": "C",
+        "text": "Green means the passenger oxygen is armed; serviced from the cabin"
+      },
+      {
+        "id": "D",
+        "text": "The indicator is decorative and not part of servicing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "Left Forward Fuselage",
+        "topic": "12.3",
+        "locator": "WalkAround Check R4.1, p. 2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The green disc at the left forward fuselage station shows the crew oxygen system has not blown its charge overboard. Servicing is through the oxygen service door at the same station, using aviator's breathing oxygen only, kept clean and free of contaminants.",
+      "whyOthersAreWrong": {
+        "A": "Green is the normal, charged indication — a discharged system is the abnormal case the indicator exists to reveal.",
+        "C": "The indicator and the service door belong to the crew oxygen system, not the passenger system.",
+        "D": "It is a walk-around check item precisely because it carries real information."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "servicing",
+      "oxygen"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Servicing Recap",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.3",
+        "title": "Servicing Recap"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where are the two hydraulic service doors, and what is their walk-around status?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No. 1 on the right rear, No. 2 on the left rear; both open for ventilation"
+      },
+      {
+        "id": "B",
+        "text": "No. 1 hydraulic service door on the left rear fuselage, No. 2 on the right rear fuselage; both confirmed closed"
+      },
+      {
+        "id": "C",
+        "text": "Both inside the forward equipment bay"
+      },
+      {
+        "id": "D",
+        "text": "Hydraulics are serviced through the refuel panel"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "CAE A220 WalkAround Check R4.1",
+        "area": "Right Rear Fuselage",
+        "topic": "12.3",
+        "locator": "WalkAround Check R4.1, p. 4",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The No. 2 hydraulic service door is a right rear fuselage walk-around item and the No. 1 door is its left rear counterpart; after servicing, both must be closed — and the walk-around verifies exactly that.",
+      "whyOthersAreWrong": {
+        "A": "The numbering follows the system sides: No. 1 left rear, No. 2 right rear — and the doors are closed for flight, not open.",
+        "C": "The hydraulic service doors are external fuselage doors at the rear, not inside the equipment bay.",
+        "D": "The refuel panel is for fuel only; hydraulics have their own service doors."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "servicing",
+      "hydraulics"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Servicing Recap",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.3",
+        "title": "Servicing Recap"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before pressure refuelling begins, which combination is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aircraft grounded, correct fuel verified against the panel placard (JET FUEL ONLY), refuel panel operated per procedure, and panel and coupling doors latched afterwards"
+      },
+      {
+        "id": "B",
+        "text": "Grounding is optional for pressure refuelling; any jet fuel truck may be used without checking the placard"
+      },
+      {
+        "id": "C",
+        "text": "The aircraft may remain ungrounded if the fuel truck is grounded"
+      },
+      {
+        "id": "D",
+        "text": "The refuel coupling door is left open after fuelling to vent the tank"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 12 - Servicing",
+        "topic": "12.3",
+        "locator": "TTM Module 1, ATA 12, p. 12-6",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Fuelling discipline combines all of it: the aircraft is electrically grounded for servicing such as refuelling, the placard at the panel specifies JET FUEL ONLY, and the job is only finished when the refuel/defuel panel and the refuel coupling access door are closed and latched — which the walk-around then verifies.",
+      "whyOthersAreWrong": {
+        "B": "Grounding is required, and the placard check is part of using the correct fuel.",
+        "C": "The aircraft itself must be grounded; the truck's grounding does not replace it.",
+        "D": "The coupling door is a walk-around item precisely because it must be closed after fuelling."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "servicing",
+      "fuel",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Messages, Paperwork and the Tech Log",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.4",
+        "title": "Messages, Paperwork and the Tech Log"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a transit you power the flight deck and see an amber message on the EICAS. What level is it, and what does it demand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A status message — no action ever required"
+      },
+      {
+        "id": "B",
+        "text": "An advisory — information only"
+      },
+      {
+        "id": "C",
+        "text": "A caution — the crew must be aware now and action follows; it is a logbook item to be actioned or properly deferred, not cleared and forgotten"
+      },
+      {
+        "id": "D",
+        "text": "A warning — the aircraft can never depart"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 31 - Indicating/Recording Systems",
+        "topic": "12.4",
+        "locator": "TTM Module 1, ATA 31, p. 31-38",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Amber is the caution level: immediate crew awareness with subsequent action required. On the ground it becomes a tech log entry that maintenance actions or formally defers — clearing the display does not clear the defect.",
+      "whyOthersAreWrong": {
+        "A": "Status messages are white, not amber.",
+        "B": "Advisories are cyan and carry no aural alert; amber is a caution.",
+        "D": "Red is the warning level; an amber caution is serious but is handled by action or approved deferral, not an automatic permanent grounding."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "paperwork",
+      "eicas"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-019",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Messages, Paperwork and the Tech Log",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.4",
+        "title": "Messages, Paperwork and the Tech Log"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The crew's logbook write-up says only 'EICAS message in climb'. What does the OMS give you to turn that into a troubleshooting start?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing — the OMS only stores fuel data"
+      },
+      {
+        "id": "B",
+        "text": "The post flight summary and the automatic correlation of the flight deck effect to the underlying fault messages"
+      },
+      {
+        "id": "C",
+        "text": "A passenger load sheet"
+      },
+      {
+        "id": "D",
+        "text": "The FMS flight plan for the next leg"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 45 - Central Maintenance System",
+        "topic": "12.4",
+        "locator": "TTM Module 1, ATA 45, p. 45-10",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "From the maintenance menu (HMU panel in MAINT), the post flight summary leads to the flight deck effects and fault messages, and the OMS automatically correlates the effect the crew saw with the fault behind it — the starting point for troubleshooting.",
+      "whyOthersAreWrong": {
+        "A": "Fault collection and FDE correlation are core OMS functions.",
+        "C": "Load sheets are operations documents, not OMS output.",
+        "D": "The FMS flight plan does not explain a fault; the OMS fault history does."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "paperwork",
+      "oms"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-020",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Messages, Paperwork and the Tech Log",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.4",
+        "title": "Messages, Paperwork and the Tech Log"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A defect is mentioned on the interphone during the transit but never written in the technical log. What is its status?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is recorded, because the conversation happened on a recorded line"
+      },
+      {
+        "id": "B",
+        "text": "It does not formally exist: if it is not written in the tech log, it did not happen — every defect must be entered, then closed or properly deferred before flight, with the authorized signature"
+      },
+      {
+        "id": "C",
+        "text": "It becomes the next crew's problem automatically"
+      },
+      {
+        "id": "D",
+        "text": "It is fine, as long as the mechanic remembers it"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 01 - Aircraft General",
+        "topic": "12.4",
+        "locator": "TTM Module 1, ATA 01, p. 01-50",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The tech log is the legal record of the aircraft's condition. A defect that lives only in conversation is undocumented; the rule is: written in the log, actioned or deferred under the approved process, and signed by the appropriately authorized person.",
+      "whyOthersAreWrong": {
+        "A": "Interphone conversations are not the aircraft's legal maintenance record.",
+        "C": "Nothing transfers automatically — undocumented defects are how aircraft depart with unknown faults.",
+        "D": "Memory is not a recording system; the log is."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "paperwork",
+      "techlog"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-021",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Messages, Paperwork and the Tech Log",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.4",
+        "title": "Messages, Paperwork and the Tech Log"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At departure time an amber caution is still displayed and the underlying fault is confirmed present. Which course of action is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clear the message and let the aircraft go — cautions are advisory in nature"
+      },
+      {
+        "id": "B",
+        "text": "Ask the crew to accept it verbally and note nothing"
+      },
+      {
+        "id": "C",
+        "text": "Action the defect, or defer it formally under the operator's approved process with the entry signed in the tech log — the aircraft does not depart on an undocumented or unassessed fault"
+      },
+      {
+        "id": "D",
+        "text": "Pull the circuit breaker so the message disappears"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 45 - Central Maintenance System",
+        "topic": "12.4",
+        "locator": "TTM Module 1, ATA 45, p. 45-10",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A live caution with a confirmed fault leaves two legal paths: fix it, or defer it through the approved process with a signed tech log entry. Clearing the display, verbal acceptance, or pulling a breaker all hide the defect instead of dispositioning it.",
+      "whyOthersAreWrong": {
+        "A": "Cautions are not advisories; amber demands awareness and action, and clearing the message does not clear the fault.",
+        "B": "Verbal acceptance creates no record and no approved deferral.",
+        "D": "Pulling a breaker to hide a message falsifies the aircraft's state — the fault remains and is now undocumented."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "paperwork",
+      "eicas",
+      "deferral"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-022",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.5",
+    "tcTopicTitle": "A220 Gotchas",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.5",
+        "title": "A220 Gotchas"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A mechanic new to the A220 reports 'no brake hydraulic lines visible at the wheels — possible leak'. What is the correct response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ground the aircraft until the missing lines are found"
+      },
+      {
+        "id": "B",
+        "text": "That is normal: the A220 has electric wheel brakes — there are no hydraulic brake units at the wheels; check the electric brake harnesses instead"
+      },
+      {
+        "id": "C",
+        "text": "The lines are inside the tires"
+      },
+      {
+        "id": "D",
+        "text": "Top up the hydraulic reservoir and continue"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 32 - Landing Gear",
+        "topic": "12.5",
+        "locator": "TTM Module 1, ATA 32, p. 32-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Electric brakes are one of the A220's signature differences: braking at the wheel is electrical, so there are no hydraulic brake lines to leak at the gear. The walk-around item is the condition of the electrical brake harnesses.",
+      "whyOthersAreWrong": {
+        "A": "Nothing is missing — the design has no wheel brake hydraulics to find.",
+        "C": "Brake actuation is by electric actuators at the wheels, not anything inside the tires.",
+        "D": "Topping up hydraulics treats a system that is not connected to the wheel brakes."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "gotchas",
+      "brakes"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-023",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.5",
+    "tcTopicTitle": "A220 Gotchas",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.5",
+        "title": "A220 Gotchas"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The gear lock pins are not installed. Where should they be?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the ramp tool locker"
+      },
+      {
+        "id": "B",
+        "text": "In the aft cargo compartment"
+      },
+      {
+        "id": "C",
+        "text": "In their stowage box above the observer seat in the flight deck"
+      },
+      {
+        "id": "D",
+        "text": "Hanging on the nose gear towbar fitting"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 09 - Towing and Taxiing",
+        "topic": "12.5",
+        "locator": "TTM Module 1, ATA 09, p. 09-4",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The landing gear lock pins have one home when not installed: the stowage box above the observer seat in the flight deck. Pins in for maintenance and jacking; pins out, stowed, with their REMOVE BEFORE FLIGHT flags accounted for, before flight.",
+      "whyOthersAreWrong": {
+        "A": "A locker copy is how pins get lost; the aircraft carries its own stowage.",
+        "B": "The cargo compartment is not the pins' stowage and risks them travelling as loose cargo.",
+        "D": "The towbar fitting is a towing connection, not pin stowage."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "gotchas",
+      "pins"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-024",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.5",
+    "tcTopicTitle": "A220 Gotchas",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.5",
+        "title": "A220 Gotchas"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What must the nose gear strut extension be for towing, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any extension is acceptable"
+      },
+      {
+        "id": "B",
+        "text": "Between 5.7 cm (2.25 in) and 38.1 cm (15 in) — outside that range, towing can damage strut seals and centering cams"
+      },
+      {
+        "id": "C",
+        "text": "Fully compressed, to lower the aircraft"
+      },
+      {
+        "id": "D",
+        "text": "Between 20 cm and 25 cm only"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 09 - Towing and Taxiing",
+        "topic": "12.5",
+        "locator": "TTM Module 1, ATA 09, p. 09-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The towing limits specify a nose gear strut extension window of 5.7 cm to 38.1 cm (2.25–15 in). It is checked on the walk-around (oleo extension) and again before a tow, because towing outside the window risks seal and centering cam damage.",
+      "whyOthersAreWrong": {
+        "A": "The limit exists precisely because extension matters to the strut's internal parts.",
+        "C": "A fully compressed strut is below the minimum and a damage risk, not a towing technique.",
+        "D": "The approved window is wider: 5.7–38.1 cm, not 20–25 cm."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "gotchas",
+      "towing"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M12-025",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "12",
+    "tcSectionTitle": "A220 Familiarization - Ramp & Transit Capstone",
+    "tcTopicCode": "12.5",
+    "tcTopicTitle": "A220 Gotchas",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "A220 Familiarization - Ramp & Transit Capstone"
+      },
+      {
+        "code": "12.5",
+        "title": "A220 Gotchas"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "You are called to tow the aircraft. The towing panel shows a red NO TOW light, but the tug driver says the aircraft 'moved fine like this yesterday'. What do you do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tow slowly — the driver has experience"
+      },
+      {
+        "id": "B",
+        "text": "Do not move the aircraft: red NO TOW means steering or parking brake is not in the towing state; find and correct the cause until the green TOWING indication shows"
+      },
+      {
+        "id": "C",
+        "text": "Tow, but only rearward"
+      },
+      {
+        "id": "D",
+        "text": "Disconnect the light and tow"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 09 - Towing and Taxiing",
+        "topic": "12.5",
+        "locator": "TTM Module 1, ATA 09, p. 09-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The towing lights are logic, not decoration: green TOWING means nose steering off AND parking brake off — the only safe-to-tow state. Red NO TOW means that state is not achieved. Yesterday's luck is not a procedure; the aircraft does not move on red.",
+      "whyOthersAreWrong": {
+        "A": "Speed does not change the state the red light is reporting — brake or steering still engaged against the tow.",
+        "C": "Direction is irrelevant; the prohibition is on moving the aircraft at all in that state.",
+        "D": "Defeating an indication to move an aircraft is falsifying its state and risks gear and brake damage."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "gotchas",
+      "towing",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,142 @@
+import { notFound } from 'next/navigation';
+import Link from 'next/link';
+import { ArrowLeft, ArrowRight, BookOpen, ClipboardCheck } from 'lucide-react';
+
+import { getFamModule, parseFamModuleParam, FAM_MODULES } from '@/lib/fam/a220';
+import { loadLessonSections } from '@/lib/fam/lessons';
+import { ROUTES } from '@/lib/routes';
+import FamGate from '@/components/fam/FamGate';
+
+import { Button } from '@/components/ui/button';
+
+export function generateStaticParams() {
+  return FAM_MODULES.map((m) => ({ module: m.id }));
+}
+
+export default async function FamLessonsPage({
+  params,
+}: {
+  params: Promise<{ module: string }>;
+}) {
+  const { module: raw } = await params;
+  const num = parseFamModuleParam(raw);
+  if (num === null) notFound();
+
+  const mod = getFamModule(num);
+  if (!mod) notFound();
+
+  const sections = await loadLessonSections(num);
+
+  const prev = num > 0 ? getFamModule(num - 1) : undefined;
+  const next = num < FAM_MODULES.length - 1 ? getFamModule(num + 1) : undefined;
+
+  const title = `Module ${mod.num} — ${mod.title}`;
+
+  return (
+    <FamGate moduleNum={num} title={title}>
+      <div className="space-y-6">
+        {/* Header */}
+        <div className="space-y-2">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
+            <BookOpen className="h-3 w-3" />
+            <span>
+              FAM One · A220 · Module {mod.id}
+              {mod.free ? ' · Free sample' : ''}
+            </span>
+          </div>
+
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+            {mod.title}
+          </h1>
+
+          <div className="flex flex-wrap items-center gap-3">
+            <p className="text-sm text-[#334155]">
+              {mod.lessonCount} lessons · then check yourself with the module test.
+            </p>
+            <Button
+              asChild
+              size="sm"
+              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+            >
+              <Link href={`/app/fam/a220/${mod.id}/test`}>
+                <ClipboardCheck className="h-4 w-4 mr-2" />
+                Take the test ({mod.questionCount} Q)
+              </Link>
+            </Button>
+          </div>
+
+          {/* Section index */}
+          <div className="flex flex-wrap gap-1.5 pt-1">
+            {sections
+              .filter((s) => s.title)
+              .map((s) => (
+                <a
+                  key={s.id}
+                  href={`#${s.id}`}
+                  className="rounded-full border border-[#d7dee8] bg-white px-2.5 py-1 text-[11px] text-[#334155] hover:bg-[#f7f8fa]"
+                >
+                  {s.title!.replace(/^Lesson\s+/, '')}
+                </a>
+              ))}
+          </div>
+        </div>
+
+        {/* Lesson sections */}
+        <div className="space-y-6">
+          {sections.map((s) => (
+            <section
+              key={s.id}
+              id={s.id}
+              className="scroll-mt-24 rounded-[30px] border border-[#d7dee8] bg-white p-5 md:p-7 shadow-sm"
+            >
+              <div
+                className="lesson-prose"
+                dangerouslySetInnerHTML={{ __html: s.html }}
+              />
+            </section>
+          ))}
+        </div>
+
+        {/* Prev / next */}
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          {prev ? (
+            <Button
+              asChild
+              variant="outline"
+              className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+            >
+              <Link href={`/app/fam/a220/${prev.id}/lessons`}>
+                <ArrowLeft className="h-4 w-4 mr-2" />
+                Module {prev.id} — {prev.title}
+              </Link>
+            </Button>
+          ) : (
+            <span />
+          )}
+
+          <Button
+            asChild
+            variant="outline"
+            className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+          >
+            <Link href={ROUTES.famA220}>All modules</Link>
+          </Button>
+
+          {next ? (
+            <Button
+              asChild
+              className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+            >
+              <Link href={`/app/fam/a220/${next.id}/lessons`}>
+                Module {next.id} — {next.title}
+                <ArrowRight className="h-4 w-4 ml-2" />
+              </Link>
+            </Button>
+          ) : (
+            <span />
+          )}
+        </div>
+      </div>
+    </FamGate>
+  );
+}

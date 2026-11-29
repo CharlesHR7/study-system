@@ -114,6 +114,10 @@ export const ROUTES = {
   regsCars: '/app/regs/cars',
   regsStandards: '/app/regs/standards',
 
+  // FAM One (linha separada das licenças)
+  fam: '/app/fam',
+  famA220: '/app/fam/a220',
+
   // (deprecated – se ainda existir link antigo não quebra build)
   regsCertification: '/app/regs/certification',
   regsMaintenancePrm: '/app/regs/maintenance-prm',

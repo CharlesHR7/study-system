@@ -14,6 +14,8 @@ export type StudentState = {
   credits: number;
   entitlements: string[];
   licenseEntitlements: Record<string, LicenseExperience>;
+  /** Product-line tiers for non-licence products (ex.: "fam-a220"). */
+  products: Record<string, 'basic' | 'premium'>;
 };
 
 let _cache: StudentState | null = null;
@@ -32,7 +34,7 @@ export function normalizeModuleKey(moduleKey: string): string {
 }
 
 function emptyState(): StudentState {
-  return { credits: 0, entitlements: [], licenseEntitlements: {} };
+  return { credits: 0, entitlements: [], licenseEntitlements: {}, products: {} };
 }
 
 export async function getStudentState(opts?: { force?: boolean }): Promise<StudentState | null> {
@@ -60,10 +62,15 @@ export async function getStudentState(opts?: { force?: boolean }): Promise<Stude
       const licenseEntitlements: Record<string, LicenseExperience> =
         leRaw && typeof leRaw === 'object' ? leRaw : {};
 
+      const productsRaw = data?.products;
+      const products: Record<string, 'basic' | 'premium'> =
+        productsRaw && typeof productsRaw === 'object' ? productsRaw : {};
+
       const next: StudentState = {
         credits: Number(data?.credits ?? 0),
         entitlements,
         licenseEntitlements,
+        products,
       };
 
       _cache = next;
@@ -128,4 +135,20 @@ export function clearStudentCache() {
 export function getLicenseExperience(state: StudentState | null, licenseId: string) {
   if (!state) return null;
   return state.licenseEntitlements?.[licenseId] ?? null;
+}
+
+/**
+ * Product-line tier check (non-licence products, ex.: FAM One courses).
+ * Missing product = 'basic'.
+ */
+export function getProductTier(
+  state: StudentState | null,
+  productKey: string,
+): 'basic' | 'premium' {
+  if (!state) return 'basic';
+  return state.products?.[productKey] === 'premium' ? 'premium' : 'basic';
+}
+
+export function hasProductPremium(state: StudentState | null, productKey: string): boolean {
+  return getProductTier(state, productKey) === 'premium';
 }

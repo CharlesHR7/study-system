@@ -31,8 +31,10 @@ import {
   canAccessModuleFromState,
   getStudentState,
   hasModuleFromState,
+  hasProductPremium,
   type StudentState,
 } from '@/lib/entitlementsClient';
+import { FAM_PRODUCT_KEY } from '@/lib/fam/a220';
 import { ROUTES, type LicenseId } from '@/lib/routes';
 
 type Item = {
@@ -315,6 +317,62 @@ export default function StudyChooserPage() {
             </Link>
           );
         })}
+      </div>
+
+      {/* FAM One — separate product line (aircraft familiarization) */}
+      <div className="space-y-3">
+        <div className="flex items-center gap-2">
+          <h2 className="text-sm font-semibold tracking-wide text-[#0d213f] uppercase">
+            FAM One — Aircraft Familiarization
+          </h2>
+          <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+            Separate line
+          </Badge>
+        </div>
+
+        <Link href={ROUTES.fam} className="block">
+          <Card className="relative h-full cursor-pointer overflow-hidden rounded-[30px] border-[#f59e0b] bg-white backdrop-blur-md transition-all hover:bg-[#fef3c7]/40 hover:shadow-md">
+            <CardHeader className="pb-2">
+              <CardTitle className="flex items-center justify-between gap-2 text-sm text-[#0d213f]">
+                <span className="flex items-center gap-2">
+                  <span className="h-8 w-8 rounded-2xl bg-[#0b1e3a] flex items-center justify-center">
+                    <Plane className="h-4 w-4 text-white" />
+                  </span>
+                  <span className="leading-tight">FAM One — Course Catalog</span>
+                </span>
+
+                {!ready ? (
+                  <Badge className="border-[#d7dee8] bg-white text-[#0d213f]" variant="outline">
+                    …
+                  </Badge>
+                ) : hasProductPremium(student, FAM_PRODUCT_KEY) ? (
+                  <Badge
+                    className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
+                    variant="secondary"
+                  >
+                    <Unlock className="h-3 w-3" />
+                    Unlocked
+                  </Badge>
+                ) : (
+                  <Badge className="gap-1 border-[#f59e0b] bg-[#fef3c7] text-[#92400e]" variant="outline">
+                    Free sample
+                  </Badge>
+                )}
+              </CardTitle>
+
+              <CardDescription className="text-xs text-[#0d213f]">
+                Learn one aircraft at a time: short lessons + a test on the same engine.
+                First course: Airbus A220 (Modules 0–1 free).
+              </CardDescription>
+            </CardHeader>
+
+            <CardFooter className="pt-0">
+              <div className="w-full rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm py-2 text-center">
+                Open FAM One
+              </div>
+            </CardFooter>
+          </Card>
+        </Link>
       </div>
     </div>
   );

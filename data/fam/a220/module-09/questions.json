@@ -1,0 +1,1413 @@
+[
+  {
+    "id": "FAM-A220-M09-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Integrated Avionics From Zero",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.1",
+        "title": "Integrated Avionics From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the basic idea of integrated modular avionics (IMA) on the A220?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A small number of shared computing cabinets run many aircraft functions as software"
+      },
+      {
+        "id": "B",
+        "text": "Every function has its own dedicated black box, as on older airliners"
+      },
+      {
+        "id": "C",
+        "text": "All avionics are installed in the flight deck, behind the pilots"
+      },
+      {
+        "id": "D",
+        "text": "The displays compute all aircraft functions by themselves"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 31 - Indicating/Recording Systems",
+        "topic": "9.1",
+        "locator": "TTM Module 1, ATA 31, p. 31-12",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "IMA replaces the older one-box-per-function approach: shared cabinets (IPCs and DMCs) run many functions at the same time as software applications, connected by the AFDX network.",
+      "whyOthersAreWrong": {
+        "B": "That describes the older federated architecture that IMA replaced.",
+        "C": "The IMA cabinets live in the equipment bays, not behind the pilots.",
+        "D": "The display units show information; the processing is done in the cabinets and modules."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ima",
+      "architecture"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Integrated Avionics From Zero",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.1",
+        "title": "Integrated Avionics From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the main job of the data concentrator unit module cabinets (DMCs)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They display the primary flight information to the pilots"
+      },
+      {
+        "id": "B",
+        "text": "They interface aircraft systems and sensors with the avionics network, collecting and converting their data"
+      },
+      {
+        "id": "C",
+        "text": "They record cockpit audio for accident investigation"
+      },
+      {
+        "id": "D",
+        "text": "They store the aircraft's configuration and installed options"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 31 - Indicating/Recording Systems",
+        "topic": "9.1",
+        "locator": "TTM Module 1, ATA 31, p. 31-12",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The data concentration system is the primary interface between the aircraft systems and the avionics suite: the DMCs collect data from sensors and systems, convert it for the AFDX network, and carry commands back.",
+      "whyOthersAreWrong": {
+        "A": "That is the job of the display units (DUs).",
+        "C": "Cockpit audio recording is the cockpit voice recorder (CVR), ATA 23.",
+        "D": "Configuration and installed options are held in the aircraft personality module (APM)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ima",
+      "dmc"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Integrated Avionics From Zero",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.1",
+        "title": "Integrated Avionics From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the aircraft personality module (APM) provide to the avionics suite?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engine trend snapshots and exceedance records"
+      },
+      {
+        "id": "B",
+        "text": "The navigation database for the FMS"
+      },
+      {
+        "id": "C",
+        "text": "Information on this aircraft's applications, configuration, installed options and preferences"
+      },
+      {
+        "id": "D",
+        "text": "Backup attitude and heading for the standby instrument"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 31 - Indicating/Recording Systems",
+        "topic": "9.1",
+        "locator": "TTM Module 1, ATA 31, p. 31-12",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The APM is a flash memory device that tells the suite what this specific aircraft is — its configuration, installed options and preferences — so common software can serve different aircraft.",
+      "whyOthersAreWrong": {
+        "A": "Engine trends and exceedances are stored by the onboard maintenance system (OMS).",
+        "B": "The navigation database is loaded into the FMS through the information system (ATA 46).",
+        "D": "Backup attitude comes from the standby flight instrument system and the IRS, not the APM."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ima",
+      "apm"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Displays and Crew Alerting",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.2",
+        "title": "Displays and Crew Alerting"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the normal layout, what do the outboard display units DU 1 and DU 4 show?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The EICAS primary page"
+      },
+      {
+        "id": "B",
+        "text": "Multifunction windows with charts"
+      },
+      {
+        "id": "C",
+        "text": "The primary flight displays (PFDs)"
+      },
+      {
+        "id": "D",
+        "text": "Synoptic pages only"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 31 - Indicating/Recording Systems",
+        "topic": "9.2",
+        "locator": "TTM Module 1, ATA 31, p. 31-23",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "DU 1 and DU 4 are the primary flight displays: attitude in the upper half, heading display below, airspeed tape on the left and altitude tape on the right. In normal operation the PFD fills the whole DU.",
+      "whyOthersAreWrong": {
+        "A": "The EICAS window is normally on the inboard half of DU 2.",
+        "B": "Charts appear in multifunction windows on the inboard and lower DUs.",
+        "D": "Synoptics can be selected on any multifunction window; they are not fixed to DU 1 and DU 4."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "displays",
+      "pfd"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Displays and Crew Alerting",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.2",
+        "title": "Displays and Crew Alerting"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A red EICAS message appears in flight. What does the red colour tell the crew?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a status message about a non-normal selection"
+      },
+      {
+        "id": "B",
+        "text": "It is an advisory — awareness only, no action needed"
+      },
+      {
+        "id": "C",
+        "text": "It is a caution — act when convenient"
+      },
+      {
+        "id": "D",
+        "text": "It is a warning — the most urgent level, needing immediate recognition and action"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 31 - Indicating/Recording Systems",
+        "topic": "9.2",
+        "locator": "TTM Module 1, ATA 31, p. 31-38",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Red messages are warnings, the highest alert level: immediate recognition and corrective action are required, and a warning cannot simply be cleared while the failure is still present.",
+      "whyOthersAreWrong": {
+        "A": "Status messages are white.",
+        "B": "Advisory messages are cyan and carry no aural alert.",
+        "C": "Caution messages are amber; they sit below warnings in priority."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "eicas",
+      "alerting"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Displays and Crew Alerting",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.2",
+        "title": "Displays and Crew Alerting"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is an EICAS synoptic page?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A simplified picture-diagram of one system, showing component positions and values, selectable on a multifunction window"
+      },
+      {
+        "id": "B",
+        "text": "A printed report of the last flight's faults"
+      },
+      {
+        "id": "C",
+        "text": "The list of red warning messages for the current flight"
+      },
+      {
+        "id": "D",
+        "text": "A page that only maintenance can open, on the ground only"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 31 - Indicating/Recording Systems",
+        "topic": "9.2",
+        "locator": "TTM Module 1, ATA 31, p. 31-37",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A synoptic page is a graphical representation of a single system — for example electrical, hydraulic or fuel — that shows what the components are doing in a drawing of the system. It can be shown on any multifunction window.",
+      "whyOthersAreWrong": {
+        "B": "Printed fault reports come from the OMS through the flight deck printer, not from a synoptic.",
+        "C": "Alert messages appear on the EICAS primary page, not on synoptics.",
+        "D": "Synoptics are a normal crew display in flight as well as on the ground."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "eicas",
+      "synoptic"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Autoflight in Fam Terms",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.3",
+        "title": "Autoflight in Fam Terms"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where does the crew mainly control the autoflight system, and where do they read what it is doing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Control on the center pedestal; read on the EICAS page"
+      },
+      {
+        "id": "B",
+        "text": "Control on the flight control panel (FCP) on the glareshield; modes and status read on the PFD"
+      },
+      {
+        "id": "C",
+        "text": "Control on the control tuning panels; read on DU 5"
+      },
+      {
+        "id": "D",
+        "text": "Control by voice; read on the synoptic pages"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 22 - Autoflight",
+        "topic": "9.3",
+        "locator": "TTM Module 1, ATA 22, p. 22-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The flight control panel on the glareshield is the primary crew interface for autoflight selections, and guidance modes and status are presented on the primary flight displays.",
+      "whyOthersAreWrong": {
+        "A": "The pedestal carries other controls (for example the parking brake switch); autoflight selections are on the FCP.",
+        "C": "The control tuning panels tune radios and navigation receivers, not autoflight modes.",
+        "D": "Autoflight is selected with FCP pushbuttons and selectors, not by voice."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "autoflight",
+      "fcp"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Autoflight in Fam Terms",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.3",
+        "title": "Autoflight in Fam Terms"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does the A220 autopilot move the flight controls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Through dedicated autopilot servos fitted at each control surface"
+      },
+      {
+        "id": "B",
+        "text": "Through hydraulic actuators driven directly by the FCP"
+      },
+      {
+        "id": "C",
+        "text": "It has no dedicated servos: the autopilot function runs in the primary flight control computers and works through the fly-by-wire system"
+      },
+      {
+        "id": "D",
+        "text": "It moves the sidesticks, and the sidesticks move the surfaces mechanically"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 22 - Autoflight",
+        "topic": "9.3",
+        "locator": "TTM Module 1, ATA 22, p. 22-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The dual-axis autopilot receives flight guidance commands and integrates them into the FBW flight control system from inside the PFCCs — there are no dedicated autopilot servos.",
+      "whyOthersAreWrong": {
+        "A": "That is the older-aircraft arrangement; the A220 has no dedicated autopilot servos.",
+        "B": "The FCP is only the crew's selection panel; it does not drive actuators.",
+        "D": "The sidesticks are input devices only; they are not driven by the autopilot to move surfaces."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "autoflight",
+      "autopilot",
+      "fbw"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Autoflight in Fam Terms",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.3",
+        "title": "Autoflight in Fam Terms"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What autoland capability does the basic A220 installation provide, and what does the optional installation add?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basic: CAT 2. Optional: CAT 3A"
+      },
+      {
+        "id": "B",
+        "text": "Basic: CAT 3A. Optional, with triple redundant inputs: CAT 3B"
+      },
+      {
+        "id": "C",
+        "text": "Basic: CAT 3B. Optional: automatic takeoff"
+      },
+      {
+        "id": "D",
+        "text": "Autoland is not available on the A220"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 22 - Autoflight",
+        "topic": "9.3",
+        "locator": "TTM Module 1, ATA 22, p. 22-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The basic autoland installation uses dual redundant navigation and sensor inputs and provides CAT 3A capability. The optional installation has triple redundant inputs and allows CAT 3B autoland.",
+      "whyOthersAreWrong": {
+        "A": "The basic installation is already CAT 3A, not CAT 2.",
+        "C": "CAT 3B is the optional capability, not the basic one, and autoland does not include automatic takeoff.",
+        "D": "Autoland — guidance through approach, flare, touchdown and rollout — is a standard AFCS function on the A220."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "autoflight",
+      "autoland"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Communications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.4",
+        "title": "Communications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many VHF communication transceivers does the A220 have, and what are they mainly used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One, used only for emergency frequencies"
+      },
+      {
+        "id": "B",
+        "text": "Two, used only for data link"
+      },
+      {
+        "id": "C",
+        "text": "Three, for everyday air-to-ground voice communication with ATC"
+      },
+      {
+        "id": "D",
+        "text": "Four, one per display unit"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 23 - Communication",
+        "topic": "9.4",
+        "locator": "TTM Module 1, ATA 23, p. 23-14",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The VHF-COM system has three transceivers and is the normal voice link between the aircraft and ATC, transmitting and receiving between 118.000 and 136.975 MHz.",
+      "whyOthersAreWrong": {
+        "A": "There are three VHF transceivers, and they carry normal traffic, not only emergencies.",
+        "B": "VHF voice is the primary role; data link uses VHF 3 as one of its paths.",
+        "D": "The number of radios has nothing to do with the five display units."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "communications",
+      "vhf"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Communications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.4",
+        "title": "Communications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the A220, data link communication (ACARS, CPDLC) is available from which radio path?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VHF 1 only"
+      },
+      {
+        "id": "B",
+        "text": "Any VHF radio the crew selects"
+      },
+      {
+        "id": "C",
+        "text": "VHF 3 only (and SATCOM, when installed)"
+      },
+      {
+        "id": "D",
+        "text": "The HF radios only"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 23 - Communication",
+        "topic": "9.4",
+        "locator": "TTM Module 1, ATA 23, p. 23-18",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The airborne data link system provides ACARS and FANS/CPDLC messaging over VHF data link and SATCOM — and on this aircraft data link communications are available from VHF 3 only.",
+      "whyOthersAreWrong": {
+        "A": "VHF 1 is a voice radio; it does not carry the data link.",
+        "B": "The crew cannot move the data link to another VHF radio; it is wired to VHF 3.",
+        "D": "HF is a long-range voice system (optional), not the data link path."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "communications",
+      "datalink",
+      "acars"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Communications",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.4",
+        "title": "Communications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of the SELCAL system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It records flight deck audio"
+      },
+      {
+        "id": "B",
+        "text": "It alerts the crew with a chime and a CAS indication when a ground station calls the aircraft's preset code, so the crew need not monitor a noisy frequency continuously"
+      },
+      {
+        "id": "C",
+        "text": "It selects which VHF radio transmits"
+      },
+      {
+        "id": "D",
+        "text": "It prints data link messages on the flight deck printer"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 23 - Communication",
+        "topic": "9.4",
+        "locator": "TTM Module 1, ATA 23, p. 23-16",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "SELCAL is a ground-to-air selective calling system: when the aircraft's preset four-letter code is received on a VHF or HF radio, an aural alert sounds and a crew alerting indication appears.",
+      "whyOthersAreWrong": {
+        "A": "Flight deck audio recording is the CVR's job.",
+        "C": "Radio selection and tuning belong to the radio management system and the tuning panels.",
+        "D": "Printing is done by the flight deck printer, fed by the data link, IFIS and OMS."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "communications",
+      "selcal"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Navigation",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.5",
+        "title": "Navigation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the air data system (ADS) measure and supply?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It measures pressures, total air temperature and angle of attack, and supplies air data to the displays and many other systems"
+      },
+      {
+        "id": "B",
+        "text": "It measures the aircraft's position from satellites"
+      },
+      {
+        "id": "C",
+        "text": "It measures height above the ground directly below the aircraft"
+      },
+      {
+        "id": "D",
+        "text": "It measures distance to a ground beacon"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 34 - Navigation",
+        "topic": "9.5",
+        "locator": "TTM Module 1, ATA 34, p. 34-4",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The ADS uses probes on the forward fuselage, a TAT sensor and AOA sensors to measure pressure, temperature and angle of attack, and provides air data to the DUs, the standby instrument, the flight controls, slats/flaps, landing gear and other users.",
+      "whyOthersAreWrong": {
+        "B": "Satellite position comes from the GNSS.",
+        "C": "Height above ground is the radio altimeter's measurement.",
+        "D": "Distance to a ground station is DME."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "navigation",
+      "airdata"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Navigation",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.5",
+        "title": "Navigation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about the inertial reference system (IRS) is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is one IRS, aligned by the crew with knobs on the overhead panel before every flight"
+      },
+      {
+        "id": "B",
+        "text": "There are three IRSs; they compute attitude, heading and position from internal motion sensing, use GNSS inputs for hybrid outputs, and need no pilot controls in normal operation"
+      },
+      {
+        "id": "C",
+        "text": "The IRS only works when GPS signals are available"
+      },
+      {
+        "id": "D",
+        "text": "The IRS provides radio navigation guidance to the ILS"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 34 - Navigation",
+        "topic": "9.5",
+        "locator": "TTM Module 1, ATA 34, p. 34-6",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Three inertial reference systems are installed. They output attitude, heading, rates, accelerations and present position, refine the position with GNSS inputs, and have no pilot controls for normal operation.",
+      "whyOthersAreWrong": {
+        "A": "There are three IRSs, and normal operation needs no crew alignment controls.",
+        "C": "Inertial sensing works without satellites; GNSS only refines the inertial output.",
+        "D": "ILS guidance comes from the VHF navigation receivers, not the IRS."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "navigation",
+      "irs"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.5",
+    "tcTopicTitle": "Navigation",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.5",
+        "title": "Navigation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In normal conditions, which air data probes feed which instruments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ADSP 1 feeds everything; the others are spares"
+      },
+      {
+        "id": "B",
+        "text": "ADSP 1 and 2 feed the standby instrument; ADSP 3 and 4 feed the PFDs"
+      },
+      {
+        "id": "C",
+        "text": "ADSP 1 feeds the left PFD, ADSP 2 the right displays, and ADSP 3 and 4 are the primary and secondary sources for the standby flight instrument"
+      },
+      {
+        "id": "D",
+        "text": "All four probes are averaged into a single air data output"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 34 - Navigation",
+        "topic": "9.5",
+        "locator": "TTM Module 1, ATA 34, p. 34-4",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In normal conditions ADSP 1 is the air data source for the left PFD, ADSP 2 supplies the right display unit, and ADSP 3 and ADSP 4 are the primary and secondary sources for the standby flight instrument system.",
+      "whyOthersAreWrong": {
+        "A": "Each probe has an assigned normal user; they are not one source plus spares.",
+        "B": "This reverses the actual assignment — the PFDs are fed by ADSP 1 and 2.",
+        "D": "The probes feed separate users for redundancy; there is no single averaged output."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "navigation",
+      "airdata"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.6",
+    "tcTopicTitle": "Flight Management",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.6",
+        "title": "Flight Management"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of these is something the crew enters into the FMS, rather than something the FMS computes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The predicted fuel at destination"
+      },
+      {
+        "id": "B",
+        "text": "The blended aircraft position from all navigation sources"
+      },
+      {
+        "id": "C",
+        "text": "The route: origin, destination, airways, waypoints and procedures"
+      },
+      {
+        "id": "D",
+        "text": "The time at each waypoint along the route"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 34 - Navigation",
+        "topic": "9.6",
+        "locator": "TTM Module 1, ATA 34, p. 34-36",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The crew builds the flight in the FMS — origin and destination, route, procedures, cruise altitude, weights and fuel. The FMS then computes the position, the lateral and vertical profile, and the time and fuel predictions.",
+      "whyOthersAreWrong": {
+        "A": "Destination fuel is an FMS prediction, computed from the entered data.",
+        "B": "Position blending of IRS, GNSS, DME and VOR inputs is done by the FMS itself.",
+        "D": "Waypoint times are predictions the FMS computes, not entries."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "fms",
+      "navigation"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.6",
+    "tcTopicTitle": "Flight Management",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.6",
+        "title": "Flight Management"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where does the A220 flight management system physically exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In a dedicated FMS box under the flight deck floor"
+      },
+      {
+        "id": "B",
+        "text": "As a software application running on common computing modules inside the integrated processing cabinets — two FMSs in total"
+      },
+      {
+        "id": "C",
+        "text": "Inside the display units"
+      },
+      {
+        "id": "D",
+        "text": "In the aft equipment bay, next to the APU controller"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 34 - Navigation",
+        "topic": "9.6",
+        "locator": "TTM Module 1, ATA 34, p. 34-36",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The aircraft has a dual flight management system, and each FMS is a software application hosted on common computing modules in the integrated processing cabinets — an IMA function, not a separate box.",
+      "whyOthersAreWrong": {
+        "A": "There is no dedicated FMS LRU; the FMS follows the IMA shared-computing model.",
+        "C": "The DUs display FMS pages but do not host the FMS application.",
+        "D": "The FMS runs in the IPCs (forward/mid equipment areas), not in the aft bay."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "fms",
+      "ima"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.7",
+    "tcTopicTitle": "Central Maintenance System — ATA 45",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.7",
+        "title": "Central Maintenance System — ATA 45"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After a flight, where does a line mechanic start in the onboard maintenance system (OMS)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The post flight summary, which leads to the flight deck effects and fault messages for that flight"
+      },
+      {
+        "id": "B",
+        "text": "The utility functions menu"
+      },
+      {
+        "id": "C",
+        "text": "The configuration page for LRU part numbers"
+      },
+      {
+        "id": "D",
+        "text": "The printer test page"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 45 - Central Maintenance System",
+        "topic": "9.7",
+        "locator": "TTM Module 1, ATA 45, p. 45-10",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The maintenance main menu's post flight summary is the one-stop starting point after a flight; from there the mechanic views the flight deck effects and the fault messages recorded for the flight.",
+      "whyOthersAreWrong": {
+        "B": "Utility functions modify stored data and are password protected — not a starting point for reading faults.",
+        "C": "Configuration shows part numbers and software versions; useful later, not the entry point for a write-up.",
+        "D": "A printer test tells nothing about the flight's faults."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "cms",
+      "oms"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-019",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.7",
+    "tcTopicTitle": "Central Maintenance System — ATA 45",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.7",
+        "title": "Central Maintenance System — ATA 45"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the OMS do with a flight deck effect (FDE) the crew reports?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It deletes it once the aircraft departs"
+      },
+      {
+        "id": "B",
+        "text": "It automatically correlates the FDE to the underlying fault messages, so troubleshooting starts from the recorded fault behind the crew's observation"
+      },
+      {
+        "id": "C",
+        "text": "It converts it into a passenger announcement"
+      },
+      {
+        "id": "D",
+        "text": "It sends it only to the printer"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 45 - Central Maintenance System",
+        "topic": "9.7",
+        "locator": "TTM Module 1, ATA 45, p. 45-2",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The OMS provides automatic correlation of flight deck effects to each fault message, specifically so faults recorded in the aircraft logbook can be answered with the real underlying fault.",
+      "whyOthersAreWrong": {
+        "A": "FDEs and faults are stored history, not deleted at departure.",
+        "C": "The OMS is a maintenance system; it has no passenger announcement function.",
+        "D": "Printing is only one of several output paths (also ACARS downlink, laptop and USB download)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "cms",
+      "oms",
+      "fde"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-020",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.7",
+    "tcTopicTitle": "Central Maintenance System — ATA 45",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.7",
+        "title": "Central Maintenance System — ATA 45"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does the OMS become available on a multifunction window?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always available, in flight and on the ground"
+      },
+      {
+        "id": "B",
+        "text": "Only after both engines are shut down and the parking brake is set"
+      },
+      {
+        "id": "C",
+        "text": "The HMU maintenance panel rotary switch must be selected to MAINT, which makes the MAINTENANCE entry appear in the MFW menu"
+      },
+      {
+        "id": "D",
+        "text": "By entering a password on the control tuning panel"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 45 - Central Maintenance System",
+        "topic": "9.7",
+        "locator": "TTM Module 1, ATA 45, p. 45-8",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The OMS is displayed by selecting MAINTENANCE from the MFW menu — and that menu entry only appears when the HMU maintenance panel AIRCRAFT rotary switch is selected to MAINT. Navigation is then done with the cursor control panel and the multifunction keyboard panel.",
+      "whyOthersAreWrong": {
+        "A": "Without the maintenance panel in MAINT, the MAINTENANCE entry is not offered in the menu.",
+        "B": "Engine state and parking brake are not the access condition; the maintenance panel selection is.",
+        "D": "Passwords protect the OMS utility functions, not the opening of the OMS itself."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "cms",
+      "oms"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-021",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.8",
+    "tcTopicTitle": "Information Systems — ATA 46",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.8",
+        "title": "Information Systems — ATA 46"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does the onboard data loader (ODL) get new software and databases into the aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By satellite, automatically, whenever a new version exists"
+      },
+      {
+        "id": "B",
+        "text": "From a USB stick: files are encrypted, stored on the IMS internal drive, then uploaded to the target LRUs and modules"
+      },
+      {
+        "id": "C",
+        "text": "The crew types the data in on the FMS pages"
+      },
+      {
+        "id": "D",
+        "text": "By swapping the aircraft personality module"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 46 - Information Systems",
+        "topic": "9.8",
+        "locator": "TTM Module 1, ATA 46, p. 46-4",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The IMS hosts the onboard data loader, which uploads software to multiple LRUs and line replaceable modules from a USB stick. For security the files on the USB are encrypted; the IMS stores them and makes them available for loading.",
+      "whyOthersAreWrong": {
+        "A": "Loading is a controlled ground maintenance task from local media, not an automatic satellite push.",
+        "C": "Databases are loaded, not typed; manual entry is only for things like waypoints.",
+        "D": "The APM holds configuration identity; it is not the loading medium for software and databases."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "infosys",
+      "dataload"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A220-M09-022",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "09",
+    "tcSectionTitle": "A220 Familiarization - Avionics & Maintenance Systems",
+    "tcTopicCode": "9.8",
+    "tcTopicTitle": "Information Systems — ATA 46",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "A220 Familiarization - Avionics & Maintenance Systems"
+      },
+      {
+        "code": "9.8",
+        "title": "Information Systems — ATA 46"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the health management unit (HMU) do, and how can its reports be obtained?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It tunes the navigation radios; reports come only from the printer"
+      },
+      {
+        "id": "B",
+        "text": "It records aircraft and engine data and generates health reports, viewable on a display unit or downloaded to a laptop or USB stick through the aircraft Ethernet ports"
+      },
+      {
+        "id": "C",
+        "text": "It computes the flight plan; reports are shown on the PFD"
+      },
+      {
+        "id": "D",
+        "text": "It controls the maintenance mode switch for the whole aircraft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 46 - Information Systems",
+        "topic": "9.8",
+        "locator": "TTM Module 1, ATA 46, p. 46-6",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The HMU provides aircraft and engine health monitoring and data recording. Its reports are generated through a display unit or remotely through a laptop connected to a maintenance panel, and data can be downloaded via Ethernet ports, laptop or USB (wireless is an option).",
+      "whyOthersAreWrong": {
+        "A": "Radio tuning belongs to the radio management system and tuning panels, ATA 23.",
+        "C": "Flight planning is the FMS's function, ATA 34.",
+        "D": "Maintenance mode is selected on the HMU maintenance panel; the HMU itself is the recording/reporting unit."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "infosys",
+      "hmu"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]
