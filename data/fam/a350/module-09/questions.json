@@ -1,0 +1,1158 @@
+[
+ {
+  "id": "FAM-A350-M09-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Auto Flight: FGES, PRIMs and Flight Management",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.1",
+    "title": "Auto Flight: FGES, PRIMs and Flight Management"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the Flight Guidance and Envelope System (FGES) hosted, and which functions does it group?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the display units; display, recording and warning"
+   },
+   {
+    "id": "B",
+    "text": "In each PRIM; Flight Envelope, Autopilot, Flight Director and Autothrust"
+   },
+   {
+    "id": "C",
+    "text": "In the radio panels; tuning, audio and data link"
+   },
+   {
+    "id": "D",
+    "text": "In the maintenance system; BITE, reports and data loading"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 22 - Auto Flight",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.1",
+    "locator": "The FGES is hosted in each PRIMary flight control Computer (PRIM); functions: Flight Envelope (FE), Autopilot (AP), Flight Director (FD), Autothrust (A/THR)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each PRIM hosts the FGES, which combines envelope protection computations with the autopilot, flight director and autothrust functions.",
+   "whyOthersAreWrong": {
+    "A": "The display units present auto flight data; they do not host the FGES.",
+    "C": "Radio panels control communications, not flight guidance.",
+    "D": "BITE, reports and data loading belong to the onboard maintenance system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "auto flight",
+   "fges"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Auto Flight: FGES, PRIMs and Flight Management",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.1",
+    "title": "Auto Flight: FGES, PRIMs and Flight Management"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the Flight Control Unit (FCU) or an EFIS control panel fails, how can the flight crew's auto-flight orders still be transmitted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They cannot; auto flight is lost"
+   },
+   {
+    "id": "B",
+    "text": "Through the standby compass"
+   },
+   {
+    "id": "C",
+    "text": "Through two EFIS/FCU backup applications hosted in two CPIOMs"
+   },
+   {
+    "id": "D",
+    "text": "Through the cockpit voice recorder"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 22 - Auto Flight",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.1",
+    "locator": "There are two EFIS/FCU backup applications hosted in two CPIOMs; they transmit the auto-flight orders of the flight crew if there is a failure of a FCU or EFIS control panel",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Backup EFIS/FCU applications hosted in two CPIOMs take over the transmission of the crew's auto-flight orders when an FCU or EFIS control panel fails.",
+   "whyOthersAreWrong": {
+    "A": "A designed backup path exists precisely so auto flight orders survive the panel failure.",
+    "B": "The standby compass is a navigation instrument, not a control path.",
+    "D": "The voice recorder records audio; it transmits no control orders."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "auto flight",
+   "backup"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Auto Flight: FGES, PRIMs and Flight Management",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.1",
+    "title": "Auto Flight: FGES, PRIMs and Flight Management"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What makes the Weight and Balance Backup Computation (WBBC) a backup?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It estimates aircraft weight and CG independently of the fuel system, to consolidate fuel data or replace it if the fuel system fails"
+   },
+   {
+    "id": "B",
+    "text": "It copies the fuel system data exactly"
+   },
+   {
+    "id": "C",
+    "text": "It is only used on the ground for loading"
+   },
+   {
+    "id": "D",
+    "text": "It replaces the load sheet paperwork only"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 22 - Auto Flight",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.1",
+    "locator": "The WBBC calculates its own estimation of the A/C weight and CG independently of the fuel system; used to consolidate the fuel system data, or if there is a fuel system failure",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Carried by the FCDCs, the WBBC computes its own weight and CG estimate without relying on the fuel system, so flight control and guidance still have trusted data after a fuel system failure.",
+   "whyOthersAreWrong": {
+    "B": "Its value is independence — it does not simply copy the fuel system.",
+    "C": "It feeds flight control and guidance functions, not just ground loading.",
+    "D": "It is a computation for aircraft systems, not a paperwork substitute."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "auto flight",
+   "wbbc"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "Communications: Radios, Audio, SATCOM and Data Link",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.2",
+    "title": "Communications: Radios, Audio, SATCOM and Data Link"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are the three VHF channels used on the A350?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All three are data channels"
+   },
+   {
+    "id": "B",
+    "text": "VHF 3 is a spare that is never used"
+   },
+   {
+    "id": "C",
+    "text": "All three are tuned by the passengers' entertainment system"
+   },
+   {
+    "id": "D",
+    "text": "VHF 1 and VHF 2 are used for flight crew voice communication; VHF 3 transmits and receives data"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 23 - Communications",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.2",
+    "locator": "The VHF 1 and VHF 2 channels are used for voice communication of the flight crew; the VHF 3 channel transmits/receives data",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Two MVDRs provide the VHF channels: channels 1 and 2 carry crew voice, while channel 3 is the data-link channel.",
+   "whyOthersAreWrong": {
+    "A": "Only VHF 3 is a data channel.",
+    "B": "VHF 3 works continuously as the data channel; it is not an unused spare.",
+    "C": "The entertainment system has no role in VHF tuning."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "communications",
+   "vhf"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "Communications: Radios, Audio, SATCOM and Data Link",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.2",
+    "title": "Communications: Radios, Audio, SATCOM and Data Link"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the Avionics Communication Router (ACR) do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It routes data-link messages between aircraft applications and the ground via HF, VHF or SATCOM, tuning the VHF 3 channel itself for data link"
+   },
+   {
+    "id": "B",
+    "text": "It records cockpit voice"
+   },
+   {
+    "id": "C",
+    "text": "It tunes the navigation receivers"
+   },
+   {
+    "id": "D",
+    "text": "It displays weather radar"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 23 - Communications",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.2",
+    "locator": "The primary function of the ACR is the routing of data from/to the A/C data link applications through the HF, VHF or SATCOM communication systems; the ACR tunes the VHF 3 channel",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hosted as an application in a CPIOM, the ACR picks the available bearer — HF, VHF or SATCOM (and WACS on the ground) — and routes data-link traffic, including tuning VHF 3 directly.",
+   "whyOthersAreWrong": {
+    "B": "Cockpit voice recording is the CVRS function.",
+    "C": "Navigation receiver tuning belongs to the FMS and RMPs, not the ACR.",
+    "D": "Weather radar is a surveillance function of the AESS."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "communications",
+   "acr",
+   "datalink"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "Communications: Radios, Audio, SATCOM and Data Link",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.2",
+    "title": "Communications: Radios, Audio, SATCOM and Data Link"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about the Emergency Locator Transmitter (ELT) is correct for normal operation and maintenance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It transmits continuously in normal operation"
+   },
+   {
+    "id": "B",
+    "text": "It is normally ARMED and starts transmitting automatically when its G-switch senses sufficient force; it must be deactivated before maintenance or to stop an unwanted transmission"
+   },
+   {
+    "id": "C",
+    "text": "It must be left ON during maintenance"
+   },
+   {
+    "id": "D",
+    "text": "It is controlled by the entertainment system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 23 - Communications",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.2",
+    "locator": "In automatic mode the ELT starts to operate automatically when the G-switch senses a sufficient force; control switches in the ARMED position; it is necessary to deactivate the ELT system before you do maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Both ELT switches sit in ARMED in service, so an impact starts transmission after its self-test and standby period; for maintenance, or to silence an unwanted transmission, the system is deactivated first.",
+   "whyOthersAreWrong": {
+    "A": "In ARMED it waits silently; it transmits only when triggered, tested or switched on.",
+    "C": "Leaving it active for maintenance risks an unwanted distress transmission — deactivation is required.",
+    "D": "The ELT is a standalone safety system with its own switches and BITE self-test."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "communications",
+   "elt",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Indicating and Recording: CDS, ECAM and Flight Warning",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.3",
+    "title": "Indicating and Recording: CDS, ECAM and Flight Warning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the Control and Display System (CDS) consist of?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One central computer with six different screens"
+   },
+   {
+    "id": "B",
+    "text": "Two display units only"
+   },
+   {
+    "id": "C",
+    "text": "The ECAM control panel alone"
+   },
+   {
+    "id": "D",
+    "text": "Six identical Display Units and two Keyboard and Cursor Control Units"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 31 - Indicating/Recording Systems",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.3",
+    "locator": "The Control and Display System (CDS) has: six identical Display Units (DUs); two Keyboard and Cursor Control Units (KCCUs)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Six identical smart DUs do all display functions — the function shown depends on the DU's position — and two KCCUs give the crew keyboard and cursor control of the interactive pages.",
+   "whyOthersAreWrong": {
+    "A": "The DUs are identical and smart, each holding all CDS functions; they are not six different screens on one computer.",
+    "B": "Six DUs are fitted, not two.",
+    "C": "The ECP is one control panel that works with the CDS; it is not the whole system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "indicating",
+   "cds"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Indicating and Recording: CDS, ECAM and Flight Warning",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.3",
+    "title": "Indicating and Recording: CDS, ECAM and Flight Warning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In abnormal operation, what does ECAM present to the crew, and where do the alerts come from?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only a red light; alerts come from each system separately with no central logic"
+   },
+   {
+    "id": "B",
+    "text": "A maintenance report for the next ground stop"
+   },
+   {
+    "id": "C",
+    "text": "The failure together with visual warnings and cautions, related procedures, limitations and memos — all given by the Flight Warning System"
+   },
+   {
+    "id": "D",
+    "text": "Nothing; ECAM is a normal-operation monitoring tool only"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 31 - Indicating/Recording Systems",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.3",
+    "locator": "In abnormal system operation, the ECAM function helps the flight crew with visual warnings and cautions given by the FWS, and related procedures, limitations and memos also given by the FWS",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ECAM is the FWS's display support: when a system fails, the crew gets the warning or caution plus the procedure, limitations and memos the FWS attaches to it.",
+   "whyOthersAreWrong": {
+    "A": "Alerting is centralized in the FWS and presented in full on ECAM, not reduced to a single light.",
+    "B": "Maintenance reports are the CMS/PFR world, not ECAM's flight function.",
+    "D": "Abnormal operation is exactly where ECAM earns its place."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "indicating",
+   "ecam",
+   "fws"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Indicating and Recording: CDS, ECAM and Flight Warning",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.3",
+    "title": "Indicating and Recording: CDS, ECAM and Flight Warning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the Flight Warning System (FWS) itself protected against failure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is not protected"
+   },
+   {
+    "id": "B",
+    "text": "It runs as two fully redundant flight warning applications hosted in two CPIOMs, doing the same computation in parallel"
+   },
+   {
+    "id": "C",
+    "text": "By a paper checklist"
+   },
+   {
+    "id": "D",
+    "text": "By the standby compass computer"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 31 - Indicating/Recording Systems",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.3",
+    "locator": "Two fully redundant flight warning applications hosted in two same CPIOMs, which do the same computation in parallel",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The central alerting function is duplicated: two FWS applications in two CPIOMs compute in parallel, so one hosting failure does not silence the aircraft's warnings.",
+   "whyOthersAreWrong": {
+    "A": "Redundancy is a deliberate design feature of the FWS.",
+    "C": "Paper checklists are procedures, not system redundancy.",
+    "D": "The standby navigation system plays no part in flight warning."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fws",
+   "redundancy"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Navigation: ADIRS, Receivers and Surveillance",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.4",
+    "title": "Navigation: ADIRS, Receivers and Surveillance"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does each of the three ADIRUs combine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "An Air Data Reference part computing air data from the probes, and an Inertial Reference part computing attitude, heading, speed and position"
+   },
+   {
+    "id": "B",
+    "text": "A radio receiver and a display"
+   },
+   {
+    "id": "C",
+    "text": "A GPS receiver and a weather radar"
+   },
+   {
+    "id": "D",
+    "text": "A VOR receiver and a DME interrogator"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 34 - Navigation",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.4",
+    "locator": "The ADR part of the ADIRUs computes the air data and the IR part of the ADIRUs computes the inertial data; ADIRS is made of three ADIRUs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Every ADIRU is two systems in one box: ADR for the air data measured by its probes, IR for the inertial picture — three such units give the aircraft its autonomous navigation reference.",
+   "whyOthersAreWrong": {
+    "B": "Receivers and displays are separate systems that use ADIRS data.",
+    "C": "GNSS comes from the MMRs and weather from the AESS; neither is inside an ADIRU.",
+    "D": "VOR and DME are dependent radio navigation systems, not parts of an ADIRU."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "navigation",
+   "adirs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Navigation: ADIRS, Receivers and Surveillance",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.4",
+    "title": "Navigation: ADIRS, Receivers and Surveillance"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the Multi-Mode Receiver (MMR) receive?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only VHF voice"
+   },
+   {
+    "id": "B",
+    "text": "HF data link messages"
+   },
+   {
+    "id": "C",
+    "text": "GNSS satellite signals and ILS localizer and glide slope signals, and it supports satellite-based GLS approaches"
+   },
+   {
+    "id": "D",
+    "text": "Cabin video signals"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 34 - Navigation",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.4",
+    "locator": "The Multi-Mode Receivers (MMRs) give Global Navigation Satellite System data; ILS, GLS and satellite landing system precision approach capability; GNSS antenna connected to each MMR",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each MMR combines satellite navigation with precision approach reception — ILS and GLS — which is why 'multi-mode' is in its name.",
+   "whyOthersAreWrong": {
+    "A": "VHF voice belongs to the MVDR communication radios.",
+    "B": "HF data link is a communications function routed by the ACR.",
+    "D": "Video reaches the displays by optical fibre through the video concentrators, not the MMR."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "navigation",
+   "mmr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Navigation: ADIRS, Receivers and Surveillance",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.4",
+    "title": "Navigation: ADIRS, Receivers and Surveillance"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which three surveillance functions are integrated in the two AESUs of the Aircraft Environment Surveillance System (AESS)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "VOR, DME and ADF"
+   },
+   {
+    "id": "B",
+    "text": "SATCOM, HF and VHF"
+   },
+   {
+    "id": "C",
+    "text": "CVR, FDR and ELT"
+   },
+   {
+    "id": "D",
+    "text": "TCAS, weather radar with predictive windshear and turbulence detection, and TAWS"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 34 - Navigation",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.4",
+    "locator": "The two AESUs do the functions: TCAS to avoid potential airborne collisions; Weather and Predictive WindShear (PWS)/TURB detection; Terrain Awareness and Warning System (TAWS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The AESS concentrates the hazard-watch functions — traffic, weather and terrain — in two AESUs whose alerts are prioritized by the FWS.",
+   "whyOthersAreWrong": {
+    "A": "VOR, DME and ADF are dependent navigation aids, not surveillance functions.",
+    "B": "Those are communication bearers, not surveillance.",
+    "C": "Recording and locating are ATA 23/31 functions, not AESS surveillance."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "navigation",
+   "aess",
+   "surveillance"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.5",
+  "tcTopicTitle": "Integrated Modular Avionics and the AFDX Network",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.5",
+    "title": "Integrated Modular Avionics and the AFDX Network"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the general function of Integrated Modular Avionics (IMA)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To organize shared resources and supply a centralized computing and data communication capability for hosted applications"
+   },
+   {
+    "id": "B",
+    "text": "To give every system its own dedicated computer"
+   },
+   {
+    "id": "C",
+    "text": "To replace the flight controls"
+   },
+   {
+    "id": "D",
+    "text": "To record flight data"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 42 - Integrated Modular Avionics",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.5",
+    "locator": "The general function of the IMA is: to organize shared resources; to supply a centralized computing and data communication capability",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "IMA replaces the one-box-per-function idea with shared computing: several system applications run in common modules, saving weight and wiring.",
+   "whyOthersAreWrong": {
+    "B": "Dedicated boxes per function are the conventional architecture IMA replaces.",
+    "C": "Flight controls use the platform but are not replaced by it.",
+    "D": "Recording is an ATA 31 function, not the purpose of IMA."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ima",
+   "avionics platform"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.5",
+  "tcTopicTitle": "Integrated Modular Avionics and the AFDX Network",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.5",
+    "title": "Integrated Modular Avionics and the AFDX Network"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the role of the Common Remote Data Concentrators (CRDCs)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They host the main avionics applications"
+   },
+   {
+    "id": "B",
+    "text": "They generate electrical power for remote areas"
+   },
+   {
+    "id": "C",
+    "text": "They are spare CPIOMs"
+   },
+   {
+    "id": "D",
+    "text": "They collect, convert and exchange data between the AFDX network and equipment without AFDX capability — and they host no avionics application"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 42 - Integrated Modular Avionics",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.5",
+    "locator": "The CRDCs collect, convert and exchange data between the AFDX network and the equipment without AFDX capability; the CRDCs host no avionics application",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 29 CRDCs are gateways at the edges of the network: sensors, switches and panels that speak ARINC, CAN, analog or discrete reach the AFDX network through them, but no system application lives in a CRDC.",
+   "whyOthersAreWrong": {
+    "A": "Applications are hosted in CPIOMs, never in CRDCs.",
+    "B": "CRDCs move data, not electrical power.",
+    "C": "A CRDC is a different, simpler module type than a CPIOM, not a spare for one."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ima",
+   "crdc"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.5",
+  "tcTopicTitle": "Integrated Modular Avionics and the AFDX Network",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.5",
+    "title": "Integrated Modular Avionics and the AFDX Network"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the AFDX network achieve its redundancy?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By a single network with very fast switches"
+   },
+   {
+    "id": "B",
+    "text": "By two identical networks, A and B, with seven switches each; subscribers can send the same frame over both networks and the first frame received is used"
+   },
+   {
+    "id": "C",
+    "text": "By a ring of ARINC 429 buses"
+   },
+   {
+    "id": "D",
+    "text": "By duplicating every LRU"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 42 - Integrated Modular Avionics",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.5",
+    "locator": "The AFDX network is divided into two identical networks: Network A, Network B; each network contains seven interconnected switches (14 switches for the two networks); subscribers can transmit the same AFDX data frame through the two networks at the same time (first one received is used)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AFDX is Ethernet adapted for aviation: two complete, identical switched networks carry the same frames in parallel, so a single network failure loses nothing.",
+   "whyOthersAreWrong": {
+    "A": "One fast network would still be a single point of failure.",
+    "C": "AFDX is a switched Ethernet design, not an ARINC 429 ring.",
+    "D": "Redundancy is in the networks, not by fitting every LRU twice."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "afdx",
+   "network"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.6",
+  "tcTopicTitle": "Onboard Maintenance and Information Systems: OMS, CMS, Dataloading and OIS",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.6",
+    "title": "Onboard Maintenance and Information Systems: OMS, CMS, Dataloading and OIS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What distinguishes the two operating modes of the Central Maintenance System (CMS)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both modes work only in flight"
+   },
+   {
+    "id": "B",
+    "text": "Interactive mode is for passengers"
+   },
+   {
+    "id": "C",
+    "text": "Normal mode monitors continuously in flight and on ground; interactive mode, on ground only, runs interactive system tests, ground scanning and report history"
+   },
+   {
+    "id": "D",
+    "text": "Normal mode is used only during overhaul"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 45 - Onboard Maintenance System",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.6",
+    "locator": "The CMS has two operating modes: the normal mode (on ground and in-flight); the interactive mode (only on ground); interactive mode does interactive system tests, system ground scanning, maintenance report history",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CMS never stops watching — normal mode centralizes BITE failures whenever the aircraft is powered — but hands-on testing is a ground-only, interactive activity.",
+   "whyOthersAreWrong": {
+    "A": "Interactive testing is deliberately ground-only.",
+    "B": "The CMS is a maintenance system; passengers never use it.",
+    "D": "Normal mode is the everyday line and flight mode, not an overhaul tool."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "oms",
+   "cms"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.6",
+  "tcTopicTitle": "Onboard Maintenance and Information Systems: OMS, CMS, Dataloading and OIS",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.6",
+    "title": "Onboard Maintenance and Information Systems: OMS, CMS, Dataloading and OIS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the Data Loading and Configuration System (DLCS) manage?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cargo loading"
+   },
+   {
+    "id": "B",
+    "text": "Field loadable software: import from a USB device or the ground, uploading into the aircraft computers, repository management, and configuration reporting and storage"
+   },
+   {
+    "id": "C",
+    "text": "Passenger load sheets"
+   },
+   {
+    "id": "D",
+    "text": "Fuel loading"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 45 - Onboard Maintenance System",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.6",
+    "locator": "Dataloading system: field loadable software import from a USB device or from the ground; field loadable software uploading in the A/C computers; configuration reporting and storage; repository-management",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "On an aircraft whose functions are software, the DLCS is the controlled path for every load — in, up into the target computers, and recorded in the configuration report.",
+   "whyOthersAreWrong": {
+    "A": "Cargo loading is a ground handling and ATA 50 topic, not data loading.",
+    "C": "Load sheets are operational documents, not field loadable software.",
+    "D": "Fuel loading belongs to the fuel system and refuelling procedures."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "dataloading",
+   "dlcs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M09-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "09",
+  "tcSectionTitle": "A350 Familiarization - Avionics & Maintenance Systems",
+  "tcTopicCode": "9.6",
+  "tcTopicTitle": "Onboard Maintenance and Information Systems: OMS, CMS, Dataloading and OIS",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "A350 Familiarization - Avionics & Maintenance Systems"
+   },
+   {
+    "code": "9.6",
+    "title": "Onboard Maintenance and Information Systems: OMS, CMS, Dataloading and OIS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the Onboard Information System (OIS), and where does it live?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It replaces onboard paper documentation with electronic documentation and applications for flight, cabin and maintenance operations, hosted in the ASFC and OSFC cabinets with EFB laptops for the flight crew"
+   },
+   {
+    "id": "B",
+    "text": "It is a passenger entertainment system in the cabin seats"
+   },
+   {
+    "id": "C",
+    "text": "It replaces the flight warning system"
+   },
+   {
+    "id": "D",
+    "text": "It is a ground-only airline office system"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 46 - Information Systems",
+    "area": "A350 Familiarization - Avionics & Maintenance Systems",
+    "topic": "9.6",
+    "locator": "The function of the OIS is to replace the onboard paper documentation with electronic documentation and applications; hosted in the ASFC and OSFC cabinets; two EFB laptops",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The OIS is the aircraft's electronic library and application host for flight, cabin and maintenance work, served from the two server cabinets and reached through cockpit displays, the maintenance terminal and the EFB laptops — with firewall interfaces protecting the avionics side.",
+   "whyOthersAreWrong": {
+    "B": "Entertainment is a cabin system; the OIS serves operations, cabin crew work and maintenance.",
+    "C": "Warnings remain the FWS/ECAM function; the OIS does not replace them.",
+    "D": "The OIS is onboard equipment that also exchanges data with the ground; it is not an office system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ois",
+   "information systems"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

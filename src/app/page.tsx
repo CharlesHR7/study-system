@@ -247,7 +247,7 @@ export default function HomePage() {
             {[
               ['1,441+', t('hmStatQuestions')],
               ['5 + REGS', t('hmStatLicences')],
-              ['948', t('hmStatFam')],
+              ['1,166', t('hmStatFam')],
               ['100%', t('hmStatLogbook')],
             ].map(([num, label]) => (
               <div key={label} className="text-center md:text-left">

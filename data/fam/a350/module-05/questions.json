@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "FAM-A350-M05-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Two Systems: Green and Yellow",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.1",
+    "title": "Two Systems: Green and Yellow"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do the A350 Green and Yellow hydraulic systems relate to each other?",
+  "options": [
+   {
+    "id": "A",
+    "text": "There are two main systems that operate at the same time, each operating independently, with no hydraulic fluid flow between them"
+   },
+   {
+    "id": "B",
+    "text": "They are one system with two names"
+   },
+   {
+    "id": "C",
+    "text": "Yellow is only a ground servicing system and never operates in flight"
+   },
+   {
+    "id": "D",
+    "text": "Green feeds Yellow through a cross-flow valve in normal operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.1",
+    "locator": "two main hydraulic-power systems, the Green and the Yellow - operate at the same time - no hydraulic fluid flow between them",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Green and Yellow run together but independently. No fluid flows between them, so each keeps its own reservoir, pumps and users.",
+   "whyOthersAreWrong": {
+    "B": "They are two separate systems, not one system with two names.",
+    "C": "Yellow is a full flight system with its own flight control and door users.",
+    "D": "There is no normal cross-flow of fluid between the systems."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "hydraulics",
+   "green",
+   "yellow"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Two Systems: Green and Yellow",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.1",
+    "title": "Two Systems: Green and Yellow"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "To what pressure do the engine driven pumps pressurise the A350 hydraulic systems?",
+  "options": [
+   {
+    "id": "A",
+    "text": "3,000 psi"
+   },
+   {
+    "id": "B",
+    "text": "4,000 psi"
+   },
+   {
+    "id": "C",
+    "text": "5,000 psi"
+   },
+   {
+    "id": "D",
+    "text": "70 psi"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.1",
+    "locator": "EDPs will pressurize the hydraulic systems to 5000 psi",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The EDPs pressurise the Green and Yellow systems to 5,000 psi.",
+   "whyOthersAreWrong": {
+    "A": "The system pressure stated for the EDPs is higher than 3,000 psi.",
+    "B": "The system pressure stated for the EDPs is higher than 4,000 psi.",
+    "D": "70 psi is the bootstrap reservoir pressure, not the system delivery pressure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "hydraulics",
+   "pressure",
+   "edp"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Two Systems: Green and Yellow",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.1",
+    "title": "Two Systems: Green and Yellow"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which pairing of users is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Green supplies only the Yellow brake group and Yellow supplies only the Green group"
+   },
+   {
+    "id": "B",
+    "text": "Both systems supply the cargo doors and neither supplies steering"
+   },
+   {
+    "id": "C",
+    "text": "Neither system supplies any brakes"
+   },
+   {
+    "id": "D",
+    "text": "Green supplies the normal and parking brakes of the Green group, and Yellow supplies the normal and parking brakes of the Yellow group; Yellow also supplies nose wheel steering, nose gear extension/retraction and the cargo door actuation system"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.1",
+    "locator": "normal and parking brakes - The Green group - The Yellow group - Nose Wheel Steering (NWS) - Cargo Door Actuation System (CDAS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each system feeds its own brake group. The Yellow list also includes nose wheel steering, nose gear extension/retraction and the forward and aft cargo door actuation system.",
+   "whyOthersAreWrong": {
+    "A": "Each system feeds its own brake group, not the other system's group.",
+    "C": "Both systems do supply normal and parking brakes, each to its own group.",
+    "B": "Yellow supplies the cargo door actuation and nose wheel steering; the pairing in this option is wrong."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "hydraulics",
+   "users",
+   "brakes"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Two Systems: Green and Yellow",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.1",
+    "title": "Two Systems: Green and Yellow"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the Green system, what does the priority valve do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It gives priority to the cargo doors over the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "It pressurises the reservoir to 70 psi"
+   },
+   {
+    "id": "C",
+    "text": "It gives priority to the primary flight controls and isolates the heavy load user, the main landing gear extension/retraction system, if hydraulic pressure is low"
+   },
+   {
+    "id": "D",
+    "text": "It filters the return flow before the reservoir"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.1",
+    "locator": "priority valve gives priority to the primary flight controls. It isolates the heavy load user (MLG extension/retraction) if there is low hydraulic pressure",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When pressure is low, the Green priority valve protects the primary flight controls first and isolates the heavy main gear extension/retraction load.",
+   "whyOthersAreWrong": {
+    "A": "Priority goes to the flight controls, not to the cargo doors.",
+    "B": "Reservoir pressurisation is a bootstrap reservoir function, not the priority valve's job.",
+    "D": "Return filtering is done by the low-pressure return filter manifold."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "hydraulics",
+   "priority valve",
+   "green"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.2",
+    "title": "Pumps, Reservoirs and Accumulators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is each A350 hydraulic reservoir pressurised, and to what value?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By bleed air, to 20 psi"
+   },
+   {
+    "id": "B",
+    "text": "It is self-pressurised (bootstrap type) to 70 psi, to prevent pump cavitation and keep air out of the system"
+   },
+   {
+    "id": "C",
+    "text": "By the cross bleed valve, to 90 psi"
+   },
+   {
+    "id": "D",
+    "text": "It is not pressurised at all"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.2",
+    "locator": "reservoirs are self-pressurized (bootstrap type) to 70 psi. This is to prevent pump cavitations",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each reservoir is a bootstrap, self-pressurised type held at 70 psi. That pressure feeds the pumps positively, prevents cavitation and helps keep air from entering through seals.",
+   "whyOthersAreWrong": {
+    "A": "The A350 reservoirs in this manual are bootstrap self-pressurised, not bleed-air pressurised, and the value is 70 psi.",
+    "C": "90 psi is the pneumatic overpressure shut-off limit, not reservoir pressure.",
+    "D": "The reservoirs are pressurised; an unpressurised reservoir would risk pump cavitation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "reservoir",
+   "bootstrap"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.2",
+    "title": "Pumps, Reservoirs and Accumulators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about the engine driven pumps (EDPs) is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each EDP is a pressure-compensated, variable-displacement axial-piston pump driven from the engine accessory gearbox; there are two EDPs for each engine, one for each hydraulic system, and an EDP normally runs whenever its engine runs"
+   },
+   {
+    "id": "B",
+    "text": "There is one EDP in total, driven by the APU"
+   },
+   {
+    "id": "C",
+    "text": "The EDPs run only on the ground"
+   },
+   {
+    "id": "D",
+    "text": "The EDPs are driven by the Ram Air Turbine"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.2",
+    "locator": "pressure-compensated, variable-displacement axial-piston pump installed and powered by the Accessory Gear Box (AGB) - two EDPs for each engine, one for each hydraulic system",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An EDP is a variable-displacement axial-piston pump on the engine accessory gearbox. Each engine carries two, one feeding Green and one feeding Yellow, so an EDP normally turns with its engine.",
+   "whyOthersAreWrong": {
+    "B": "There are two EDPs per engine, engine-driven, not a single APU-driven pump.",
+    "C": "EDPs are the primary in-flight hydraulic source, not a ground-only device.",
+    "D": "EDPs are driven by the engine gearbox, not by the Ram Air Turbine."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "edp",
+   "pumps"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.2",
+    "title": "Pumps, Reservoirs and Accumulators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When may the electric motor pumps (EMPs) supply hydraulic power?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At any time, including in flight with the engines running"
+   },
+   {
+    "id": "B",
+    "text": "Only when the Ram Air Turbine is deployed"
+   },
+   {
+    "id": "C",
+    "text": "Only during take-off"
+   },
+   {
+    "id": "D",
+    "text": "On the ground only, with the engines not in operation: for cargo door operation (Yellow only), brake accumulator refill (Green and Yellow) and maintenance operations"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.2",
+    "locator": "On ground only and with the engines not in operation, the EMPs supply hydraulic fluid: For cargo door operations (Yellow system only) - For brake accumulator refill - For maintenance operations",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "EMPs are a ground source. With the engines stopped they can work the Yellow cargo doors, refill the brake accumulators on both systems, and support maintenance tasks.",
+   "whyOthersAreWrong": {
+    "A": "EMP operation is inhibited when the engines are running; it is a ground-only source.",
+    "C": "Take-off is an engine-running flight phase, so the EMPs do not supply power then.",
+    "B": "EMP use does not depend on Ram Air Turbine deployment."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "emp",
+   "pumps",
+   "ground"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.2",
+    "title": "Pumps, Reservoirs and Accumulators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What type of accumulator is fitted in each hydraulic system, and what does it do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A piston accumulator charged with nitrogen that must be serviced weekly"
+   },
+   {
+    "id": "B",
+    "text": "A metal-bellow accumulator pre-charged with helium, of servicing-free type, which acts as a power source, absorbs pump pulsations and surges, and compensates for pump response time at high flow demand"
+   },
+   {
+    "id": "C",
+    "text": "A rubber bladder accumulator used only for braking"
+   },
+   {
+    "id": "D",
+    "text": "There is no accumulator; the reservoir does all of this work"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.2",
+    "locator": "accumulator is a metal-bellow type, pre-charged with helium (servicing-free type) - absorbs the delivery pulsations and pressure surges of the pumps",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each system has one metal-bellow, helium pre-charged, servicing-free accumulator. It stores power, smooths pump pulsations and surges, and covers the short gap while a pump responds to a sudden demand.",
+   "whyOthersAreWrong": {
+    "A": "The unit is a helium metal-bellow type described as servicing-free, not a weekly-serviced nitrogen piston unit.",
+    "C": "The accumulator serves the whole hydraulic system, not braking alone.",
+    "D": "An accumulator is fitted in each system, separate from the reservoir."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "accumulator"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Servicing, Ground Panels and Protection",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.3",
+    "title": "Servicing, Ground Panels and Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are reservoir filling and quantity checking centred, and how can a reservoir be filled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Filling is done only from the cockpit, by a switch"
+   },
+   {
+    "id": "B",
+    "text": "Filling is done through the pneumatic ground connectors"
+   },
+   {
+    "id": "C",
+    "text": "The main filling components are on the Green ground service panel, including the filling selector valve and level gage; a reservoir can be filled from a hydraulic ground cart through the coupling or from a container with the hand pump"
+   },
+   {
+    "id": "D",
+    "text": "Reservoirs can never be refilled on the line"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.3",
+    "locator": "primary components of the reservoir filling system are installed on the Green GSP - From a hydraulic ground cart - From a hydraulic fluid container with the A/C hand pump",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Reservoir filling is centred on the Green ground service panel, where the selector valve chooses the reservoir and the gage shows its level. Filling is by ground cart through the coupling, or by hand pump from a container.",
+   "whyOthersAreWrong": {
+    "A": "Filling is a ground panel task with a selector valve and gage, not a cockpit switch action.",
+    "B": "Pneumatic ground connectors supply air, not hydraulic fluid to the reservoirs.",
+    "D": "Both a cart method and a hand-pump method are provided for line filling."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "servicing",
+   "reservoir",
+   "gsp"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Servicing, Ground Panels and Protection",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.3",
+    "title": "Servicing, Ground Panels and Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens if reservoir pressure falls low, and what is the warning threshold given in the control and indicating section?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A warning appears when reservoir pressure is below 22 psi, asking for the EDPs and/or EMPs to be switched off; starting an engine with a low-pressure reservoir can lead to pump cavitation"
+   },
+   {
+    "id": "B",
+    "text": "Nothing is monitored"
+   },
+   {
+    "id": "C",
+    "text": "A warning appears only above 5,000 psi"
+   },
+   {
+    "id": "D",
+    "text": "The reservoir automatically fills itself with pneumatic air"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.3",
+    "locator": "warning HYD G (Y) RSVR PRESS LO appears - reservoir pressure is below a certain threshold (22psi) - might lead to Engine Pump cavitation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Low reservoir pressure is warned at below 22 psi, with a message to switch off the EDPs and/or EMPs. Running an engine pump from a low-pressure reservoir risks cavitation, so the EMP is used first to repressurise on the ground.",
+   "whyOthersAreWrong": {
+    "B": "Reservoir pressure is monitored and warned.",
+    "C": "5,000 psi is system delivery pressure, not the reservoir low-pressure threshold.",
+    "D": "The reservoirs are bootstrap self-pressurised; they are not filled with pneumatic air."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "reservoir",
+   "warning",
+   "cavitation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Servicing, Ground Panels and Protection",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.3",
+    "title": "Servicing, Ground Panels and Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What do the hydraulic fuses do, and how are they reset?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They increase flow during a leak and reset automatically in flight"
+   },
+   {
+    "id": "B",
+    "text": "They close the hydraulic lines if there is a large leak to prevent loss of the system; a fuse cannot be reset in flight and resets on the ground when the system is depressurised and the pressure difference falls below 30 psi"
+   },
+   {
+    "id": "C",
+    "text": "They filter the fluid and are reset by changing the filter"
+   },
+   {
+    "id": "D",
+    "text": "They pressurise the system to 5,000 psi"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 29 - Hydraulic Power",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.3",
+    "locator": "hydraulic fuses close the hydraulic lines if there is a large leak - not possible to set the fuse again in flight - fuse will set itself when the pressure difference is less than 30 psi",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A fuse shuts its line when leak flow is excessive, protecting the rest of the system. It stays shut while upstream pressure exceeds downstream by more than 30 psi, so resetting needs a depressurised system on the ground.",
+   "whyOthersAreWrong": {
+    "A": "Fuses close to stop leak flow, and they cannot be reset in flight.",
+    "C": "Filtering is done by the system filters, not by the fuses.",
+    "D": "Pressurisation is the pumps' job, not the fuses'."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fuses",
+   "leak",
+   "protection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Pneumatic Sources and Distribution",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.4",
+    "title": "Pneumatic Sources and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the pneumatic air sources for the A350 Pneumatic Air Distribution System (PADS)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The hydraulic reservoirs and the fuel tanks"
+   },
+   {
+    "id": "B",
+    "text": "Only the Ram Air Turbine"
+   },
+   {
+    "id": "C",
+    "text": "Only the APU, with no ground option"
+   },
+   {
+    "id": "D",
+    "text": "The engines and the APU as primary bleed sources, plus an external high-pressure ground cart through two High Pressure Ground Connectors (HPGCs) on the ground"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 36 - Pneumatic",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.4",
+    "locator": "engines and the APU are the primary bleed air sources. On ground, an external HP ground cart can be used - through two High Pressure Ground Connectors (HPGCs)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In flight the engines and APU supply bleed air. On the ground a high-pressure cart can also feed the system through the two HPGCs.",
+   "whyOthersAreWrong": {
+    "A": "Hydraulics and fuel are not pneumatic air sources.",
+    "C": "The engines are also primary sources, and a ground cart option exists.",
+    "B": "The Ram Air Turbine is not a pneumatic source in this system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pneumatics",
+   "pads",
+   "sources"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Pneumatic Sources and Distribution",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.4",
+    "title": "Pneumatic Sources and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the cross bleed valve do, and how can it be operated if electrical power is lost?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It drains the pneumatic ducts overboard and cannot be moved without power"
+   },
+   {
+    "id": "B",
+    "text": "It connects or isolates the left-hand and right-hand bleed ducts; it has two independent electrical motors and can also be operated manually, without electrical power, by a manual override lever, with a visual position indicator"
+   },
+   {
+    "id": "C",
+    "text": "It regulates engine bleed pressure to 90 psi"
+   },
+   {
+    "id": "D",
+    "text": "It cools the bleed air in the precooler"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 36 - Pneumatic",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.4",
+    "locator": "function of the cross bleed valve is to isolate or to connect the LH and the RH bleed ducts - manually activated without electrical power with a manual override lever",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The cross bleed valve joins or separates the left and right bleed ducts from its position in the belly fairing. Two independent motors drive it normally, and a manual override lever allows operation with no electrical power.",
+   "whyOthersAreWrong": {
+    "A": "Its job is duct connection and isolation, and manual operation without power is provided.",
+    "C": "Pressure regulation is an engine bleed (EBAS) valve function, not the cross bleed valve's job.",
+    "D": "Cooling is done by the precooler and fan air valve, not by the cross bleed valve."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pneumatics",
+   "cross bleed valve"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Pneumatic Sources and Distribution",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.4",
+    "title": "Pneumatic Sources and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the job of the APU check valve in the pneumatic distribution system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To cool APU bleed air before it reaches the packs"
+   },
+   {
+    "id": "B",
+    "text": "To pressurise the hydraulic reservoirs"
+   },
+   {
+    "id": "C",
+    "text": "To prevent reverse flow to the APU during engine bleed air or high-pressure ground cart operation"
+   },
+   {
+    "id": "D",
+    "text": "To detect hot air leaks in the wings"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 36 - Pneumatic",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.4",
+    "locator": "APU check valve prevents reverse flow to the APU during engine bleed air or HP air ground cart operation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the engines or a ground cart are pressurising the ducts, the APU check valve stops air flowing backwards into the APU.",
+   "whyOthersAreWrong": {
+    "A": "Cooling is a precooler function on the engine bleed side.",
+    "B": "A350 hydraulic reservoirs are bootstrap self-pressurised, not fed by this valve.",
+    "D": "Leak detection is the overheat detection system's job."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pneumatics",
+   "apu",
+   "check valve"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Engine Bleed, Regulation and Leak Protection",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.5",
+    "title": "Engine Bleed, Regulation and Leak Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which valves and limit define engine bleed overpressure protection in the EBAS?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the cross bleed valve, limited to 20 psi"
+   },
+   {
+    "id": "B",
+    "text": "The Manifold Pressure Valve (MPV) and HP Bleed Valve (HPV) regulate and can isolate the bleed supply, and if MPV regulation fails the overpressure shut-off valve limits downstream pressure to a maximum of 90 psi"
+   },
+   {
+    "id": "C",
+    "text": "The fan air valve alone limits pressure to 70 psi"
+   },
+   {
+    "id": "D",
+    "text": "No overpressure protection is fitted"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 36 - Pneumatic",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.5",
+    "locator": "MPV is a pressure regulating and shut-off valve - If the MPV pressure regulation fails, the overpressure shut-off valve limits the downstream pressure to a maximum value (90 psi)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The MPV and HPV regulate and isolate the engine bleed supply. As a back-up, the overpressure shut-off valve in the pylon caps downstream pressure at 90 psi if MPV regulation fails.",
+   "whyOthersAreWrong": {
+    "A": "The cross bleed valve connects the two sides; 20 psi is the ground supply display threshold, not the overpressure limit.",
+    "C": "The fan air valve regulates temperature by controlling fan air to the precooler, not the 90 psi pressure limit.",
+    "D": "Electronic closure plus the pneumatic 90 psi back-up are both described."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ebas",
+   "bleed",
+   "overpressure"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M05-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "05",
+  "tcSectionTitle": "A350 Familiarization - Hydraulics & Pneumatics",
+  "tcTopicCode": "5.5",
+  "tcTopicTitle": "Engine Bleed, Regulation and Leak Protection",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "A350 Familiarization - Hydraulics & Pneumatics"
+   },
+   {
+    "code": "5.5",
+    "title": "Engine Bleed, Regulation and Leak Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the OverHeat Detection System (OHDS) detect a hot air leak, and what does it do with the result?",
+  "options": [
+   {
+    "id": "A",
+    "text": "With a single loop monitored by one unit, for indication only"
+   },
+   {
+    "id": "B",
+    "text": "With two independent detection loops (A and B) of sensing elements in each zone, monitored by the two BOMUs; on detection it requests isolation and warnings, can give leak location data through the CMS for maintenance, and tries up to two isolation attempts before requesting manual crew isolation"
+   },
+   {
+    "id": "C",
+    "text": "With smoke detectors in the cargo compartments only"
+   },
+   {
+    "id": "D",
+    "text": "By watching hydraulic fluid temperature"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 36 - Pneumatic",
+    "area": "A350 Familiarization - Hydraulics & Pneumatics",
+    "topic": "5.5",
+    "locator": "two independent detection loops (A and B): Loop detection A is monitored by BOMU 1 - Loop detection B is monitored by BOMU 2 - Leak detection - Leak isolation - Leak location",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each zone has two independent sensing loops, one watched by each BOMU. The system detects the leak, drives isolation, warns the crew, and provides location data through the CMS. If two automatic isolation attempts fail, manual crew isolation is requested.",
+   "whyOthersAreWrong": {
+    "A": "Detection uses two independent loops and two BOMUs, and it drives isolation, not indication alone.",
+    "C": "The loops run near hot air ducts in the fuselage, wings and pylons, not only in cargo compartments.",
+    "D": "The OHDS senses hot air leaks near ducts; hydraulic temperature is a hydraulic system topic."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ohds",
+   "leak detection",
+   "bomu"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

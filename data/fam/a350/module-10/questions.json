@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "FAM-A350-M10-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Packs and Flow Control",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.1",
+    "title": "Packs and Flow Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the ozone converter in each flow control subsystem do to the hot bleed air?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It cools the air to cabin temperature"
+   },
+   {
+    "id": "B",
+    "text": "It changes ozone in the hot bleed air into oxygen"
+   },
+   {
+    "id": "C",
+    "text": "It raises the air pressure for the packs"
+   },
+   {
+    "id": "D",
+    "text": "It removes water from the air"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.1",
+    "locator": "'An ozone converter changes ozone in the hot bleed air'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The converter treats the hot bleed air from the pneumatic system by converting its ozone into oxygen before the air reaches the flow control valves.",
+   "whyOthersAreWrong": {
+    "A": "Cooling is done later in the pack heat exchangers, not by the ozone converter.",
+    "C": "Pressure rise happens in the air cycle machine compressor, not here.",
+    "D": "Water removal is the job of the pack water extraction loop."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "air conditioning",
+   "flow control"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Packs and Flow Control",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.1",
+    "title": "Packs and Flow Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For each pack, how do the two Flow Control Valves (FCVs) work in normal operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both are fully open at all times"
+   },
+   {
+    "id": "B",
+    "text": "Neither is ever active on the ground"
+   },
+   {
+    "id": "C",
+    "text": "Only one is active; if it fails, the adjacent FCV takes over"
+   },
+   {
+    "id": "D",
+    "text": "They only operate during engine starting"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.1",
+    "locator": "'For each Pack, there are two Flow Control Valves (FCVs). Only one is active'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each pack has two FCVs but only one is active at a time, regulating bleed flow into the pack and the trim air manifold. The other takes over if the active one fails.",
+   "whyOthersAreWrong": {
+    "A": "Flow is regulated, not left fully open.",
+    "B": "Packs run on the ground on APU or ground air, so the FCVs do work there.",
+    "D": "The FCVs regulate pack airflow generally, not only engine starting."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "air conditioning",
+   "flow control"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Packs and Flow Control",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.1",
+    "title": "Packs and Flow Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "With the AIR FLOW selector in LO, the pack flow demand is set at:",
+  "options": [
+   {
+    "id": "A",
+    "text": "50% of the NORM setting"
+   },
+   {
+    "id": "B",
+    "text": "100% of the NORM setting"
+   },
+   {
+    "id": "C",
+    "text": "A fixed manual default value"
+   },
+   {
+    "id": "D",
+    "text": "80% of the NORM setting"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.1",
+    "locator": "'LOw: the PACK flow demand is set at 80% of NORMal setting flow'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "LO gives 80% of the normal flow. NORM is calculated automatically from flight condition, cargo options, recirculation setting, cabin layout and passenger count; MAN gives a default value.",
+   "whyOthersAreWrong": {
+    "A": "The manual gives 80%, not 50%.",
+    "B": "100% corresponds to the normal calculated demand, not LO.",
+    "C": "A default value describes the MAN position, not LO."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "air conditioning",
+   "controls"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Temperature Control, Recirculation and Distribution",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.2",
+    "title": "Temperature Control, Recirculation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the pack, after the primary heat exchanger the air passes through the compressor of the Air Cycle Machine (ACM), then through:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The main heat exchanger and the water extraction loop"
+   },
+   {
+    "id": "B",
+    "text": "The ozone converter"
+   },
+   {
+    "id": "C",
+    "text": "The cabin mixer directly, with no further cooling"
+   },
+   {
+    "id": "D",
+    "text": "The outflow valve"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.2",
+    "locator": "'the air flows through the main heat exchanger'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pack air is cooled in the primary heat exchanger by ram air, compressed in the ACM, cooled again in the main heat exchanger, then dried in the reheater, condenser and water extractor loop.",
+   "whyOthersAreWrong": {
+    "B": "The ozone converter sits upstream of the FCVs, before the pack.",
+    "C": "Air still needs main heat exchanger cooling and water extraction first.",
+    "D": "Outflow valves belong to pressurization, not the pack cycle."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "packs",
+   "air cycle machine"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Temperature Control, Recirculation and Distribution",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.2",
+    "title": "Temperature Control, Recirculation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Temperature Control Valve (TCV) regulates pack outlet temperature by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stopping the ACM turbine"
+   },
+   {
+    "id": "B",
+    "text": "Closing both outflow valves"
+   },
+   {
+    "id": "C",
+    "text": "Switching off the recirculation fans"
+   },
+   {
+    "id": "D",
+    "text": "Adjusting how much hot air is mixed with the cold air from the turbine"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.2",
+    "locator": "'The temperature control valve adjusts the quantity of hot air mixed with cold air'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The TCV blends a controlled amount of hot air with the cold turbine outlet air, setting the temperature of the air leaving the pack toward the mixer unit.",
+   "whyOthersAreWrong": {
+    "A": "The ACM keeps running; temperature is set by hot-air blending.",
+    "B": "Outflow valves control cabin pressure, not pack temperature.",
+    "C": "Recirculation fans move cabin air and are not the pack temperature control."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "packs",
+   "temperature control"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Temperature Control, Recirculation and Distribution",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.2",
+    "title": "Temperature Control, Recirculation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The recirculation fans stop when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The DITCHING pushbutton is pushed or the CAB FANS pushbutton is set to OFF"
+   },
+   {
+    "id": "B",
+    "text": "Any single pack is switched off"
+   },
+   {
+    "id": "C",
+    "text": "The aircraft reaches cruise altitude"
+   },
+   {
+    "id": "D",
+    "text": "A cabin zone temperature is changed on the FAP"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.2",
+    "locator": "'The recirculation fans stop when: - The DITCHING P/BSW is pushed'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The manual lists two stop conditions for the recirculation fans: ditching selected, or the cabin fans control selected off.",
+   "whyOthersAreWrong": {
+    "B": "A single pack failure does not by itself stop the recirculation fans.",
+    "C": "The fans run in flight to recirculate cabin air.",
+    "D": "Zone temperature changes are made with trim air, not by stopping the fans."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "recirculation",
+   "ventilation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Cabin Pressure Control and Ventilation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.3",
+    "title": "Cabin Pressure Control and Ventilation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Cabin Pressure Control System (CPCS) regulates cabin pressure by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Modulating discharge airflow overboard through two Outflow Valves (OFVs)"
+   },
+   {
+    "id": "B",
+    "text": "Opening the passenger doors slightly in flight"
+   },
+   {
+    "id": "C",
+    "text": "Controlling the pack temperature valves"
+   },
+   {
+    "id": "D",
+    "text": "Running the vacuum generator"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.3",
+    "locator": "'regulates the cabin air pressure by modulation of a discharge airflow overboard through two Outflow Valves'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pressurization is controlled by how much air is let out: the CPCS modulates two outflow valves to hold the scheduled cabin pressure.",
+   "whyOthersAreWrong": {
+    "B": "Doors stay closed and sealed; they are never a pressure control.",
+    "C": "Pack temperature valves control air temperature, not cabin pressure.",
+    "D": "The vacuum generator belongs to the waste system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "pressurization",
+   "CPCS"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Cabin Pressure Control and Ventilation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.3",
+    "title": "Cabin Pressure Control and Ventilation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In CPCS AUTO mode, control uses:",
+  "options": [
+   {
+    "id": "A",
+    "text": "One manual handle and no computers"
+   },
+   {
+    "id": "B",
+    "text": "Two CPCS applications in CPIOMs and two Outflow Valve Control Units (OCUs)"
+   },
+   {
+    "id": "C",
+    "text": "The Semi-Automatic Control Unit only"
+   },
+   {
+    "id": "D",
+    "text": "The CIDS directors"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.3",
+    "locator": "'In AUTO mode the CPCS uses two CPCS application in CPIOMs and two Outflow valve Control Units'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AUTO mode is computer control: two CPCS applications hosted in CPIOMs work through two OCUs. The Semi-Automatic Control Unit belongs to the MAN/semi-automatic mode.",
+   "whyOthersAreWrong": {
+    "A": "Normal control is automatic and computer-based.",
+    "C": "The SACU is used in MAN/semi-automatic mode, not AUTO.",
+    "D": "CIDS is the cabin communication system, not pressurization control."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pressurization",
+   "CPCS"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Cabin Pressure Control and Ventilation",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.3",
+    "title": "Cabin Pressure Control and Ventilation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The two negative relief valves in the CPCS provide:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Normal cruise pressure scheduling"
+   },
+   {
+    "id": "B",
+    "text": "Extra oxygen in a decompression"
+   },
+   {
+    "id": "C",
+    "text": "Smoke extraction from the avionics bay"
+   },
+   {
+    "id": "D",
+    "text": "Last protection against excessive negative pressure"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 21 - Air Conditioning",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.3",
+    "locator": "'The two negative relief valves are necessary to provide the negative-pressure relief function as last protection'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "If outside pressure exceeds cabin pressure beyond limits, the negative relief valves act as the last protection for the fuselage.",
+   "whyOthersAreWrong": {
+    "A": "Scheduling is done by the outflow valves under CPCS control.",
+    "B": "Relief valves move air; they do not supply oxygen.",
+    "C": "Smoke extraction is a ventilation function, not a relief valve job."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "pressurization",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.4",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an A350 ice detector sense icing conditions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A camera watches the wing leading edge"
+   },
+   {
+    "id": "B",
+    "text": "Ice builds up on its sensing probe and changes the probe vibration frequency"
+   },
+   {
+    "id": "C",
+    "text": "It measures fuel temperature"
+   },
+   {
+    "id": "D",
+    "text": "It counts rain drops on the windshield"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 30 - Ice and Rain Protection",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.4",
+    "locator": "'When there is an accumulation of ice on the sensing probe, the frequency'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each detector (one on each side of the nose fuselage) has a sensing probe that vibrates at a set frequency. Ice accretion changes that frequency; the probe is then heated so it can detect again.",
+   "whyOthersAreWrong": {
+    "A": "Detection is by probe vibration, not cameras.",
+    "C": "Fuel temperature is not the ice detection signal.",
+    "D": "Rain counting plays no part in ice detection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ice protection",
+   "detection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.4",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Wing Ice Protection System (WIPS) protects the wing by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Spraying de-icing fluid over the slats"
+   },
+   {
+    "id": "B",
+    "text": "Electrically heating the whole wing"
+   },
+   {
+    "id": "C",
+    "text": "Releasing hot air through piccolo tubes in the forward area of movable slats 3, 4 and 5"
+   },
+   {
+    "id": "D",
+    "text": "Vibrating the leading edge to shake ice off"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 30 - Ice and Rain Protection",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.4",
+    "locator": "'Piccolo tubes release hot air into the FWD area of the moveable slats'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "WIPS uses bleed air: hot air is fed through piccolo tubes inside the protected slats (three, four and five), with a modulating wing ice protection valve for each wing.",
+   "whyOthersAreWrong": {
+    "A": "No de-icing fluid system is described for the wing.",
+    "B": "Wing protection is hot bleed air, not whole-wing electric heating.",
+    "D": "Vibration is the ice detector principle, not wing protection."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ice protection",
+   "wing"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Ice and Rain Protection",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.4",
+    "title": "Ice and Rain Protection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine nacelle anti-icing (NAI) uses:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hot bleed air from the engine compressor HP3 bleed port, with one independent system for each engine"
+   },
+   {
+    "id": "B",
+    "text": "Electric mats powered by the RAT"
+   },
+   {
+    "id": "C",
+    "text": "Hot air taken from the opposite engine only"
+   },
+   {
+    "id": "D",
+    "text": "Cabin exhaust air"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 30 - Ice and Rain Protection",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.4",
+    "locator": "'prevents ice build-up by using hot bleed air from the engine compressor (HP3) bleed port'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each engine has its own independent nacelle anti-ice system using hot bleed air from its HP3 compressor bleed port, because inlet ice can seriously affect engine operation or cause loss of power.",
+   "whyOthersAreWrong": {
+    "B": "NAI is a bleed-air system, not electric mats.",
+    "C": "Each engine system is independent, as the manual describes it.",
+    "D": "Cabin exhaust air is not the NAI source."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "ice protection",
+   "engine"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.5",
+  "tcTopicTitle": "Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.5",
+    "title": "Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The two flight crew oxygen masks in the cockpit are best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Simple plastic masks hanging beside each seat"
+   },
+   {
+    "id": "B",
+    "text": "Full-face quick-donning masks stowed in oxygen-mask stowage boxes"
+   },
+   {
+    "id": "C",
+    "text": "Masks built into the seat headrests"
+   },
+   {
+    "id": "D",
+    "text": "Portable masks carried only by the cabin crew"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 35 - Oxygen",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.5",
+    "locator": "'Two full-face quick-donning oxygen masks which are stowed in the oxygen-mask stowage boxes, in the cockpit'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The crew system gives the flight crew full-face quick-donning masks, kept ready in stowage boxes in the cockpit, protecting breathing and eyes in decompression or smoke.",
+   "whyOthersAreWrong": {
+    "A": "They are full-face quick-donning masks, not simple plastic masks.",
+    "C": "They are stowed in boxes, not in the headrests.",
+    "D": "Cockpit crew masks belong to the fixed crew system, separate from portable equipment."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "oxygen",
+   "crew"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.5",
+  "tcTopicTitle": "Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.5",
+    "title": "Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The basic chemical passenger oxygen system provides autonomy for a minimum of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 minutes"
+   },
+   {
+    "id": "B",
+    "text": "45 minutes"
+   },
+   {
+    "id": "C",
+    "text": "15 minutes"
+   },
+   {
+    "id": "D",
+    "text": "2 hours"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 35 - Oxygen",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.5",
+    "locator": "'passenger oxygen system is a chemical oxygen system with 15 minutes'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The chemical passenger system is sized for a minimum of 15 minutes, with a 22-minute option. That time covers an emergency descent to a breathable altitude.",
+   "whyOthersAreWrong": {
+    "A": "Five minutes is below the stated minimum autonomy.",
+    "B": "45 minutes is more than the stated basic autonomy.",
+    "D": "Two hours is far beyond the stated chemical system autonomy."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "oxygen",
+   "passenger"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.5",
+  "tcTopicTitle": "Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.5",
+    "title": "Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Passenger oxygen is triggered in a decompression event when cabin altitude is higher than about:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5,000 ft"
+   },
+   {
+    "id": "B",
+    "text": "8,000 ft"
+   },
+   {
+    "id": "C",
+    "text": "18,500 ft"
+   },
+   {
+    "id": "D",
+    "text": "13,800 ft"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 35 - Oxygen",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.5",
+    "locator": "'decompression event if the cabin altitude is higher than (13800 ft)'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The passenger system responds to a decompression event when cabin altitude rises above about 13,800 ft (the manual also gives the 13,800-14,000 ft band).",
+   "whyOthersAreWrong": {
+    "A": "5,000 ft is within a normal cabin altitude range; no deployment occurs.",
+    "B": "8,000 ft is around a normal maximum cabin altitude, not the trigger.",
+    "C": "18,500 ft is well above the stated trigger value."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "oxygen",
+   "passenger"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.6",
+  "tcTopicTitle": "Fire Protection: Detection and Extinguishing",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.6",
+    "title": "Fire Protection: Detection and Extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For engine fire protection, each engine has:",
+  "options": [
+   {
+    "id": "A",
+    "text": "One extinguisher bottle shared with the APU"
+   },
+   {
+    "id": "B",
+    "text": "Two fire-extinguisher bottles"
+   },
+   {
+    "id": "C",
+    "text": "No bottles - detection only"
+   },
+   {
+    "id": "D",
+    "text": "Four bottles, two of them for the cargo compartment"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 26 - Fire Protection",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.6",
+    "locator": "'Two fire-extinguisher bottles for each engine'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engine fire protection combines detection (monitoring for fire or overheat) with extinguishing, and each engine has two extinguisher bottles so a second discharge is available.",
+   "whyOthersAreWrong": {
+    "A": "The APU has its own single bottle; engines do not share it.",
+    "C": "Engines have both detection and extinguishing subsystems.",
+    "D": "Cargo extinguishing is a separate system with its own bottles."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "fire protection",
+   "engines"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.6",
+  "tcTopicTitle": "Fire Protection: Detection and Extinguishing",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.6",
+    "title": "Fire Protection: Detection and Extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The APU fire extinguishing system has how many extinguisher bottles?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One"
+   },
+   {
+    "id": "B",
+    "text": "None"
+   },
+   {
+    "id": "C",
+    "text": "Two, like each engine"
+   },
+   {
+    "id": "D",
+    "text": "Three"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 26 - Fire Protection",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.6",
+    "locator": "'The primary components of the system are: - One fire extinguisher bottle' (APU)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Unlike the engines, which have two bottles each, the APU fire extinguishing system works with one extinguisher bottle.",
+   "whyOthersAreWrong": {
+    "B": "The APU does have extinguishing, with its bottle.",
+    "D": "No three-bottle arrangement is described for the APU.",
+    "C": "Two bottles each is the engine arrangement, not the APU one."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "fire protection",
+   "APU"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M10-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "10",
+  "tcSectionTitle": "A350 Familiarization - Air Systems & Protection",
+  "tcTopicCode": "10.6",
+  "tcTopicTitle": "Fire Protection: Detection and Extinguishing",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "A350 Familiarization - Air Systems & Protection"
+   },
+   {
+    "code": "10.6",
+    "title": "Fire Protection: Detection and Extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the cabin and lavatories, fire extinguishing is provided by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the cargo extinguishing bottles"
+   },
+   {
+    "id": "B",
+    "text": "Portable fire-extinguisher bottles for the cabin, plus extinguisher bottles for the lavatory waste bins"
+   },
+   {
+    "id": "C",
+    "text": "Water spray from the potable water system"
+   },
+   {
+    "id": "D",
+    "text": "The packs blowing air at high flow"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 26 - Fire Protection",
+    "area": "A350 Familiarization - Air Systems & Protection",
+    "topic": "10.6",
+    "locator": "'The cabin and lavatory Fire Extinguishing System (FES) has: - Portable fire-extinguisher bottles'",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin firefighting relies on portable extinguishers, and the lavatory waste bins have their own extinguisher bottles, backed by a smoke detector in each lavatory.",
+   "whyOthersAreWrong": {
+    "A": "Cargo bottles discharge into cargo compartments only.",
+    "C": "Potable water is never used as a fire extinguishing spray.",
+    "D": "Pack airflow does not extinguish cabin fires."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "fire protection",
+   "cabin"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

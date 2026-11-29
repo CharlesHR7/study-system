@@ -14,6 +14,7 @@ import b767Meta from '../../../data/fam/b767/metadata.json';
 import a320Meta from '../../../data/fam/a320/metadata.json';
 import a330Meta from '../../../data/fam/a330/metadata.json';
 import b727Meta from '../../../data/fam/b727/metadata.json';
+import a350Meta from '../../../data/fam/a350/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -71,6 +72,7 @@ export const FAM_COURSES: FamCourse[] = [
   toCourse('a320', a320Meta),
   toCourse('a330', a330Meta),
   toCourse('b727', b727Meta),
+  toCourse('a350', a350Meta),
 ];
 
 export function getFamCourse(slug: string): FamCourse | undefined {

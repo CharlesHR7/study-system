@@ -24,6 +24,7 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   'fam-a320': 'STRIPE_PRICE_FAM_A320',
   'fam-a330': 'STRIPE_PRICE_FAM_A330',
   'fam-b727': 'STRIPE_PRICE_FAM_B727',
+  'fam-a350': 'STRIPE_PRICE_FAM_A350',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).

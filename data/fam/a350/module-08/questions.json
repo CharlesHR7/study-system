@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "FAM-A350-M08-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "AC Normal Generation: VFGs, APU Starter Generator and Ground Power",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.1",
+    "title": "AC Normal Generation: VFGs, APU Starter Generator and Ground Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many Variable Frequency Generators (VFGs) are fitted on the A350, and what is each one rated at?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two, at 150 kVA each"
+   },
+   {
+    "id": "B",
+    "text": "Four, at 100 kVA, 230 VAC each"
+   },
+   {
+    "id": "C",
+    "text": "Four, at 60 kVA each"
+   },
+   {
+    "id": "D",
+    "text": "Six, at 90 kVA each"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.1",
+    "locator": "Four VFGs; maximum continuous power of 100 kVA; 230VAC",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Four VFGs — two driven by each engine gearbox — each deliver up to 100 kVA at 230 VAC, with frequency varying with engine speed.",
+   "whyOthersAreWrong": {
+    "A": "Two is the number per engine, not the aircraft total, and 150 kVA is the APU starter generator rating.",
+    "C": "60 kVA is the rating of an Auto Transformer Unit, not a VFG.",
+    "D": "Six generators are not fitted, and 90 kVA is the minimum GPU rating."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "generation",
+   "vfg"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "AC Normal Generation: VFGs, APU Starter Generator and Ground Power",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.1",
+    "title": "AC Normal Generation: VFGs, APU Starter Generator and Ground Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An A350 is powered on the ground by a single GPU connected to one external power receptacle. What should the crew and ground staff expect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The whole network can be supplied, but automatic shedding inhibits some commercial cabin loads"
+   },
+   {
+    "id": "B",
+    "text": "Only half of the aircraft can ever be powered"
+   },
+   {
+    "id": "C",
+    "text": "The GPU must be rated at least 150 kVA"
+   },
+   {
+    "id": "D",
+    "text": "The batteries are disconnected automatically"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.1",
+    "locator": "If only one GPU is used, it can supply all of the aircraft electrical network but the automatic shedding inhibits some commercial (cabin) loads",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "One GPU of at least 90 kVA can feed the entire aircraft network through the transfer circuit; the system protects it by shedding some cabin commercial loads automatically.",
+   "whyOthersAreWrong": {
+    "B": "A single GPU can supply the whole network, not just half of it.",
+    "C": "The minimum rating of each GPU is 90 kVA; 150 kVA is the APU starter generator's ground rating.",
+    "D": "The batteries stay connected to their HOT BUSes; nothing disconnects them."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ground power",
+   "gpu"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "AC Normal Generation: VFGs, APU Starter Generator and Ground Power",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.1",
+    "title": "AC Normal Generation: VFGs, APU Starter Generator and Ground Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the four main Auto Transformer Units (ATUs)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To convert 230 VAC to 28 VDC"
+   },
+   {
+    "id": "B",
+    "text": "To change engine speed into constant frequency"
+   },
+   {
+    "id": "C",
+    "text": "To start the APU"
+   },
+   {
+    "id": "D",
+    "text": "To change 230 VAC into 115 VAC or 115 VAC into 230 VAC, at unchanged frequency"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.1",
+    "locator": "The function of the ATUs is to change the 230VAC into 115VAC or the 115VAC into 230VAC",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The four identical 60 kVA ATUs convert between the 230 VAC and 115 VAC networks in either direction, and the output frequency stays the same as the input frequency.",
+   "whyOthersAreWrong": {
+    "A": "AC-to-DC conversion is the job of the Transformer Rectifiers.",
+    "B": "Nothing changes the VFG frequency; the network accepts 360 to 800 Hz as it comes.",
+    "C": "APU starting is a function of the starter generator and the batteries, not the ATUs."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "atu",
+   "generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "AC Normal Generation: VFGs, APU Starter Generator and Ground Power",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.1",
+    "title": "AC Normal Generation: VFGs, APU Starter Generator and Ground Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about the APU starter generator is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is a starter motor only; a separate generator is fitted"
+   },
+   {
+    "id": "B",
+    "text": "It generates 115 VAC variable frequency"
+   },
+   {
+    "id": "C",
+    "text": "The same machine starts the APU and then generates up to 150 kVA at 230 VAC, 400 Hz constant frequency on the ground"
+   },
+   {
+    "id": "D",
+    "text": "It is managed by a VFG Generator Control Unit"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.1",
+    "locator": "The SG has a start function and an electrical power-generation function; maximum continuous power of 150 kVA on ground; 230VAC; 400Hz constant frequency",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU's single starter generator cranks the APU in start mode and supplies up to 150 kVA at 230 VAC, constant 400 Hz, in generate mode, under its SGCU.",
+   "whyOthersAreWrong": {
+    "A": "Starting and generating are two modes of the same machine.",
+    "B": "It generates 230 VAC at constant frequency, not 115 VAC variable frequency.",
+    "D": "It is managed by the Starter Generator Control Unit (SGCU), not a VFG GCU."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "apu",
+   "generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "DC Normal Generation: Transformer Rectifiers and Batteries",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.2",
+    "title": "DC Normal Generation: Transformer Rectifiers and Batteries"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the normal 28 VDC supply produced on the A350?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By two Transformer Rectifiers converting 230 VAC into 28 VDC for busbars DC 1 and DC 2"
+   },
+   {
+    "id": "B",
+    "text": "Directly by the VFGs"
+   },
+   {
+    "id": "C",
+    "text": "By two batteries only"
+   },
+   {
+    "id": "D",
+    "text": "By the static inverter"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.2",
+    "locator": "Two Transformer Rectifiers (TRs) that supply their related 28VDC busbars DC1 and DC2; conversion of the 230VAC into 28VDC",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Two identical TRs convert 230 VAC into 28 VDC, each feeding its own DC busbar, DC 1 or DC 2.",
+   "whyOthersAreWrong": {
+    "B": "The VFGs produce 230 VAC; they do not output DC.",
+    "C": "The batteries bridge transfers and cover specific ground tasks; the TRs are the normal DC source.",
+    "D": "The static inverter works the other way — it makes AC from DC in the emergency network."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "dc generation",
+   "tr"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "DC Normal Generation: Transformer Rectifiers and Batteries",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.2",
+    "title": "DC Normal Generation: Transformer Rectifiers and Batteries"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which group of tasks belongs to the two main batteries?",
+  "options": [
+   {
+    "id": "A",
+    "text": "RAT deployment, wing anti-ice and galley power"
+   },
+   {
+    "id": "B",
+    "text": "No Break Power Transfer for DC 1 and DC 2, APU starting with no AC source available, and power for refuel-on-battery and towing-on-battery procedures"
+   },
+   {
+    "id": "C",
+    "text": "Engine starting, pack cooling and cargo loading"
+   },
+   {
+    "id": "D",
+    "text": "Only emergency lighting"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.2",
+    "locator": "NBPT to keep the 28VDC available; start of the APU when no AC main power source is available; supply for refuel on BAT and towing on BAT procedures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The main batteries hold the DC buses without a break during transfers, start the APU when no AC source is available, and power part of the DC network for refuelling and towing on battery.",
+   "whyOthersAreWrong": {
+    "A": "The RAT has its own deployment power from the emergency hot buses, and the other loads listed are not battery tasks.",
+    "C": "Engines are not started by the main batteries, and packs and cargo systems are AC users.",
+    "D": "Emergency lighting is only a small part of what the batteries support."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "batteries",
+   "dc generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "DC Normal Generation: Transformer Rectifiers and Batteries",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.2",
+    "title": "DC Normal Generation: Transformer Rectifiers and Batteries"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the closed position of a battery exhaust valve — part of the protection against battery thermal runaway — recognized from outside the aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By a green placard on the battery"
+   },
+   {
+    "id": "B",
+    "text": "By a red streamer"
+   },
+   {
+    "id": "C",
+    "text": "By a reflective orange color visible from outside the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "It cannot be recognized externally"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.2",
+    "locator": "The closed position of the valve (when no overpressure occurred), is shown with a reflective orange color visible from out of the aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The exhaust valve vents thermal-runaway gas out of the fuselage; with no overpressure it stays closed, and that closed position shows reflective orange, visible externally.",
+   "whyOthersAreWrong": {
+    "A": "No green placard is used for this indication.",
+    "B": "No streamer is fitted to the exhaust valve.",
+    "D": "The indication is deliberately visible from outside the aircraft."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "batteries",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Emergency Generation: RAT, Static Inverter and Emergency Batteries",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.3",
+    "title": "Emergency Generation: RAT, Static Inverter and Emergency Batteries"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In flight, the Ram Air Turbine (RAT) deploys automatically for which conditions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Any single generator failure"
+   },
+   {
+    "id": "B",
+    "text": "Loss of one DC busbar"
+   },
+   {
+    "id": "C",
+    "text": "APU failure only"
+   },
+   {
+    "id": "D",
+    "text": "Total Engine Flame Out (TEFO) or Loss of Main Electrical Supply (LMES)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.3",
+    "locator": "RAT is deployed automatically, if there is one of the emergency conditions: LMES, related to a loss of the four main AC busbars, or TEFO, related to a loss of the two engines",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Automatic deployment is reserved for the two emergency conditions: TEFO — loss of both engines — and LMES — loss of the four main AC busbars.",
+   "whyOthersAreWrong": {
+    "A": "A single generator failure is handled by network reconfiguration, not RAT deployment.",
+    "B": "One DC busbar loss does not trigger the RAT.",
+    "C": "An APU failure alone is not a RAT deployment condition."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "rat",
+   "emergency generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Emergency Generation: RAT, Static Inverter and Emergency Batteries",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.3",
+    "title": "Emergency Generation: RAT, Static Inverter and Emergency Batteries"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before maintenance work in the RAT area, what must be done, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing special; a stowed RAT is inert"
+   },
+   {
+    "id": "B",
+    "text": "The RAT safety pin must be put in position, because the RAT can deploy on the ground even on a de-energized aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Both GPUs must be connected first"
+   },
+   {
+    "id": "D",
+    "text": "The APU must be running"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.3",
+    "locator": "It is possible to deploy the RAT on the ground, even on a de-energized aircraft because the auto/manual solenoid is supplied from EMER HOT BUS 2; you must put the RAT safety pin in position",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The auto/manual deployment solenoid is powered from EMER HOT BUS 2, so the RAT can deploy even with the aircraft de-energized. The safety pin goes in before any work in the area.",
+   "whyOthersAreWrong": {
+    "A": "A stowed RAT is a live stored-energy hazard for maintenance, not an inert one.",
+    "C": "Connecting GPUs is unrelated to RAT safety and does not prevent deployment.",
+    "D": "APU operation has nothing to do with protecting the RAT area."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "rat",
+   "safety"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Emergency Generation: RAT, Static Inverter and Emergency Batteries",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.3",
+    "title": "Emergency Generation: RAT, Static Inverter and Emergency Batteries"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the static inverter do in the emergency electrical network?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It converts 230 VAC into 28 VDC for the emergency buses"
+   },
+   {
+    "id": "B",
+    "text": "It charges emergency battery 1"
+   },
+   {
+    "id": "C",
+    "text": "It deploys the RAT"
+   },
+   {
+    "id": "D",
+    "text": "It converts 28 VDC from emergency battery 1 into single-phase 115 VAC, 400 Hz, keeping busbar INV AC1 supplied until the RAT generator connects"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.3",
+    "locator": "The static inverter changes the 28VDC from emergency battery 1 into single phase 115VAC 400Hz; rated to 500 VA; keeps AC power available during RAT deployment time",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rated at 500 VA, the inverter turns emergency battery 1 DC into 115 VAC for the INV AC1 busbar, bridging the seconds until the RAT is deployed and its generator is connected — and it can do the same on the ground with BAT EMER 1 selected.",
+   "whyOthersAreWrong": {
+    "A": "AC-to-DC emergency conversion is done by the emergency TRs.",
+    "B": "Battery charging is done by each battery's own electronic part, not by the inverter.",
+    "C": "RAT deployment is commanded by the EPDC through deployment solenoids."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "static inverter",
+   "emergency generation"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Distribution: EPDCs, Circuit Breaker Panels and Secondary Boxes",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.4",
+    "title": "Distribution: EPDCs, Circuit Breaker Panels and Secondary Boxes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Each side of the Electrical Power Distribution System (EPDS) contains:",
+  "options": [
+   {
+    "id": "A",
+    "text": "One EPDC, one CBP and six SPDBs — four cabin and two cargo"
+   },
+   {
+    "id": "B",
+    "text": "Two EPDCs and no secondary boxes"
+   },
+   {
+    "id": "C",
+    "text": "One SPDB for the whole aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Only circuit breakers, with no distribution centre"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.4",
+    "locator": "Each side of the EPDS has: one EPDC, one CBP, six SPDBs: four cabin SPDBs and two cargo SPDBs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The EPDS is symmetrical: each side has one EPDC and one CBP in the avionics compartment, plus six SPDBs — four cabin and two cargo — out in the aircraft.",
+   "whyOthersAreWrong": {
+    "B": "There is one EPDC per side, and secondary boxes are a core part of the design.",
+    "C": "Twelve SPDBs in total serve the two sides, not one for the aircraft.",
+    "D": "The EPDC is precisely a distribution centre holding contactors, RCCBs, breakers and SSPC cards."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "distribution",
+   "epdc"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Distribution: EPDCs, Circuit Breaker Panels and Secondary Boxes",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.4",
+    "title": "Distribution: EPDCs, Circuit Breaker Panels and Secondary Boxes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the Electrical Load Management Function (ELMF), and where is it hosted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It logs passenger loads; it is hosted in the cabin system"
+   },
+   {
+    "id": "B",
+    "text": "It regulates VFG voltage; it is hosted in each GCU"
+   },
+   {
+    "id": "C",
+    "text": "It prevents generator overload by automatically shedding cabin loads; it is hosted in two CPIOMs"
+   },
+   {
+    "id": "D",
+    "text": "It controls seat power only; it is hosted in the SPDBs"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.4",
+    "locator": "The ELMF is hosted in two CPIOMs; the ELMF manages the automatic shedding of some cabin loads to prevent overload of the EPGS generators",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hosted in two CPIOMs, the ELMF watches source availability and sheds cabin loads automatically — for example before a high-consumption user such as a hydraulic electric motor pump starts.",
+   "whyOthersAreWrong": {
+    "A": "The ELMF manages electrical loads, not passenger data, and lives in the avionics platform.",
+    "B": "Voltage regulation belongs to the GCUs and SGCU, not the ELMF.",
+    "D": "Seat power has its own function in the SPDBs; the ELMF protects the generators aircraft-wide."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "distribution",
+   "load shedding"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Distribution: EPDCs, Circuit Breaker Panels and Secondary Boxes",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.4",
+    "title": "Distribution: EPDCs, Circuit Breaker Panels and Secondary Boxes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the EPDS, what separates primary distribution from secondary distribution?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primary is AC only and secondary is DC only"
+   },
+   {
+    "id": "B",
+    "text": "Primary is on side 1 and secondary is on side 2"
+   },
+   {
+    "id": "C",
+    "text": "There is no difference; the terms are interchangeable"
+   },
+   {
+    "id": "D",
+    "text": "Primary feeds loads above 15 A through contactors, RCCBs and circuit breakers; secondary feeds loads of 15 A or less through SSPCs and circuit breakers"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.4",
+    "locator": "Primary distribution supplies technical loads of more than 15 A; secondary distribution supplies technical loads of less than or equal to 15 A through SSPCs and circuit breakers",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 15 A line divides the system: bigger technical loads are switched and protected in the EPDC primary part, while loads of 15 A or less are fed through SSPCs and breakers in the secondary parts and SPDBs.",
+   "whyOthersAreWrong": {
+    "A": "Both primary and secondary parts carry AC and DC.",
+    "B": "Each side of the aircraft has its own primary and secondary parts.",
+    "C": "The current threshold and the device types make the two parts clearly different."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "distribution",
+   "sspc"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "Controls, Indicating and Servicing: ELEC Pages, PDMI and VFG Oil",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.5",
+    "title": "Controls, Indicating and Servicing: ELEC Pages, PDMI and VFG Oil"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the crew display the ELEC AC and ELEC DC pages, and how is the circuit-breaker page reached?",
+  "options": [
+   {
+    "id": "A",
+    "text": "With a dedicated C/B key for all three pages"
+   },
+   {
+    "id": "B",
+    "text": "Only through the maintenance terminal"
+   },
+   {
+    "id": "C",
+    "text": "The ELEC pages come from the EL/AC and EL/DC keys of the ECAM Control Panel; the C/B page is reached with the SD rotary knob, as there is no dedicated C/B key"
+   },
+   {
+    "id": "D",
+    "text": "The pages cannot be selected manually"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.5",
+    "locator": "The ECP through the EL/AC and EL/DC keys gives access to the ELEC AC and ELEC DC pages; there is no dedicated C/B key on the A350 ECP, access is given through the SD rotary knob",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electrical synoptics are selected on the ECAM Control Panel with the EL/AC and EL/DC keys; the C/B page has no key of its own and is selected with the SD rotary knob.",
+   "whyOthersAreWrong": {
+    "A": "There is deliberately no dedicated C/B key on this ECP.",
+    "B": "The pages are normal cockpit displays on the system display, not maintenance-terminal-only items.",
+    "D": "Both the ELEC pages and the C/B page are manually selectable."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "control and indicating",
+   "ecam"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "Controls, Indicating and Servicing: ELEC Pages, PDMI and VFG Oil",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.5",
+    "title": "Controls, Indicating and Servicing: ELEC Pages, PDMI and VFG Oil"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about the Power Distribution Maintenance Interface (PDMI) is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It can be used in flight"
+   },
+   {
+    "id": "B",
+    "text": "It is ground-only; SSPCs and RCCBs are controlled and monitored, circuit breakers are only monitored, and PDMI on BAT lasts about 30 minutes while battery charge stays above 20%"
+   },
+   {
+    "id": "C",
+    "text": "Plain circuit breakers are controlled and monitored through it"
+   },
+   {
+    "id": "D",
+    "text": "It replaces the ELEC AC and DC pages"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.5",
+    "locator": "The PDMI can be operated only on the ground; the circuit breakers are only monitored; the SSPCs and RCCBs are controlled and monitored; autonomy of PDMI on BAT is approximately 30 minutes; SOC more than 20%",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The PDMI is a ground maintenance tool run with the REMOTE C/B CTL pushbutton ON: it controls and monitors SSPCs and RCCBs, only monitors plain breakers, and on battery power it runs about 30 minutes down to a 20% charge limit.",
+   "whyOthersAreWrong": {
+    "A": "The PDMI is inhibited in flight; its enabling pushbutton is for on-ground use only and must be reset before release.",
+    "C": "Plain circuit breakers are monitored only — they cannot be driven by the PDMI.",
+    "D": "The PDMI complements the ECAM pages; protection status also appears on the ECAM C/B page."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pdmi",
+   "maintenance"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M08-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "08",
+  "tcSectionTitle": "A350 Familiarization - Electrical Power",
+  "tcTopicCode": "8.5",
+  "tcTopicTitle": "Controls, Indicating and Servicing: ELEC Pages, PDMI and VFG Oil",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "A350 Familiarization - Electrical Power"
+   },
+   {
+    "code": "8.5",
+    "title": "Controls, Indicating and Servicing: ELEC Pages, PDMI and VFG Oil"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is VFG oil condition monitored, and where do the signals go?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A Remote Oil Level Sensor starts its low-level check on the ground six minutes after engine shutdown, and a delta-pressure switch watches the filter; the GCU sends low oil level to the FWS and filter clogging to the CMS"
+   },
+   {
+    "id": "B",
+    "text": "There is no monitoring; the oil is checked at overhaul only"
+   },
+   {
+    "id": "C",
+    "text": "The crew reads oil pressure in flight only"
+   },
+   {
+    "id": "D",
+    "text": "Oil data goes only to the ELEC DC page"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 24 - Electrical Power",
+    "area": "A350 Familiarization - Electrical Power",
+    "topic": "8.5",
+    "locator": "The sensing process starts on the ground six minutes after engine shutdown; the GCU sends this data to the FWS for low oil level, and CMS for filter clogging",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ROLS low-level check runs after shutdown, when the oil has settled; filter clogging is sensed by differential pressure. Through the GCU, low level becomes a flight warning item and clogging a maintenance item.",
+   "whyOthersAreWrong": {
+    "B": "Level and filter are both monitored continuously as a system function.",
+    "C": "The key level check is a ground check after shutdown, backed by the sight glass.",
+    "D": "The signals are routed to the warning and maintenance systems, not just shown on one page."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "vfg oil",
+   "servicing"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

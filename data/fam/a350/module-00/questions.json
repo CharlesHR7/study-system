@@ -1,0 +1,646 @@
+[
+  {
+    "id": "FAM-A350-M00-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.1",
+    "tcTopicTitle": "What Familiarization Is (and Is Not)",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.1",
+        "title": "What Familiarization Is (and Is Not)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "According to its own front matter, the A350 Technical Training Manual must be used:",
+    "options": [
+      {
+        "id": "A",
+        "text": "As the reference for certifying maintenance work"
+      },
+      {
+        "id": "B",
+        "text": "For training purposes only"
+      },
+      {
+        "id": "C",
+        "text": "As a substitute for AirN@v LINE on the line"
+      },
+      {
+        "id": "D",
+        "text": "Only by flight crew"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A350 TTM Maintenance Course T1+T2 - RR Trent XWB (front matter)",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.1",
+        "locator": "'This document must be used for training purposes only'",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Airbus states in the front matter of every TTM chapter that the document is for training purposes only.",
+      "whyOthersAreWrong": {
+        "A": "The front matter forbids using it as a reference for real work.",
+        "C": "Live maintenance uses the current AirN@v LINE data, not the training manual.",
+        "D": "It is a maintenance course manual, written for maintenance training."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "familiarization",
+      "training manual"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.1",
+    "tcTopicTitle": "What Familiarization Is (and Is Not)",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.1",
+        "title": "What Familiarization Is (and Is Not)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Completing this familiarization course gives you:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A type rating on the A350"
+      },
+      {
+        "id": "B",
+        "text": "Authority to release A350 maintenance to service"
+      },
+      {
+        "id": "C",
+        "text": "An Airbus T1+T2 qualification"
+      },
+      {
+        "id": "D",
+        "text": "A working orientation map of the aircraft — not certification on the type"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A350 TTM Maintenance Course T1+T2 - RR Trent XWB (front matter)",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.1",
+        "locator": "'MAINTENANCE COURSE - T1+T2 - RR Trent XWB' (training course title page)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Familiarization is orientation-level knowledge: layout, locations, normal indications and safety habits. It does not certify you on the type.",
+      "whyOthersAreWrong": {
+        "A": "A type rating comes from approved type training, not from a familiarization course.",
+        "B": "Release authority comes from your licence and the operator's approvals, not from this course.",
+        "C": "This course is built from the T1+T2 manual but is not that qualification."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "familiarization",
+      "scope"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.1",
+    "tcTopicTitle": "What Familiarization Is (and Is Not)",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.1",
+        "title": "What Familiarization Is (and Is Not)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The TTM front matter also states that the manual will not be updated. What does that mean for real maintenance work?",
+    "options": [
+      {
+        "id": "A",
+        "text": "You must work from the operator's current approved data, not from the training manual"
+      },
+      {
+        "id": "B",
+        "text": "The A350 never changes, so the manual stays valid forever"
+      },
+      {
+        "id": "C",
+        "text": "Only the first issue of any manual may be used on the line"
+      },
+      {
+        "id": "D",
+        "text": "Training material becomes approved data after one year"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A350 TTM Maintenance Course T1+T2 - RR Trent XWB (front matter)",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.1",
+        "locator": "'It will not be updated' / 'Under no circumstances should this document be used as a reference'",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Because the training manual is a frozen snapshot, real work always follows the current, approved and updated data.",
+      "whyOthersAreWrong": {
+        "B": "Aircraft and procedures do change; that is exactly why an un-updated book cannot be a reference.",
+        "C": "The rule is the opposite: on the line you use the latest approved issue.",
+        "D": "Time does not turn training material into approved data."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "training manual",
+      "approved data"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.1",
+    "tcTopicTitle": "What Familiarization Is (and Is Not)",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.1",
+        "title": "What Familiarization Is (and Is Not)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The source manual behind this course is best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The A350 Flight Crew Operating Manual"
+      },
+      {
+        "id": "B",
+        "text": "A cabin crew training package"
+      },
+      {
+        "id": "C",
+        "text": "The Airbus Maintenance Course T1+T2 for the RR Trent XWB-powered A350"
+      },
+      {
+        "id": "D",
+        "text": "The A350 illustrated parts catalogue"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A350 TTM Maintenance Course T1+T2 - RR Trent XWB (front matter)",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.1",
+        "locator": "'A350 TECHNICAL TRAINING MANUAL / MAINTENANCE COURSE - T1+T2 - RR Trent XWB'",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Every chapter of the source carries the title 'A350 Technical Training Manual, Maintenance Course - T1+T2 - RR Trent XWB'.",
+      "whyOthersAreWrong": {
+        "A": "The FCOM is a flight crew operational document held in the OIS library, not this maintenance training manual.",
+        "B": "The manual is maintenance training material, not cabin crew material.",
+        "D": "Illustrated part data is one data type inside the documentation set, not the manual itself."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "source",
+      "TTM"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.2",
+    "tcTopicTitle": "The ATA System and the A350 Documentation Set",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.2",
+        "title": "The ATA System and the A350 Documentation Set"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What replaces the classic concept of separate manuals (AMM, TSM, …) in the A350 documentation concept?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data modules organized in business categories, following the S1000D standard"
+      },
+      {
+        "id": "B",
+        "text": "One single printed manual for the whole aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Video-only documentation"
+      },
+      {
+        "id": "D",
+        "text": "The operator's own in-house manuals"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A350 TTM Executive General Familiarization",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.2",
+        "locator": "'New Concept for Documentation - Presentation' (Aircraft Documentation Introduction)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "For the A350 XWB, Airbus replaced the manual concept with S1000D business categories made of data modules related directly to the job.",
+      "whyOthersAreWrong": {
+        "B": "The change is away from standalone manuals, not towards a bigger one.",
+        "C": "The documentation is electronic data modules, not video.",
+        "D": "Airbus supplies the data modules; they are not written by each operator."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "documentation",
+      "S1000D",
+      "data modules"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.2",
+    "tcTopicTitle": "The ATA System and the A350 Documentation Set",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.2",
+        "title": "The ATA System and the A350 Documentation Set"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which three search routes does Documentation Part I present for AirN@V Line Maintenance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By part number, by serial number and by operator"
+      },
+      {
+        "id": "B",
+        "text": "By flight number, by date and by crew report"
+      },
+      {
+        "id": "C",
+        "text": "By aircraft breakdown, by data modules and by FIN menu"
+      },
+      {
+        "id": "D",
+        "text": "By chapter title, by page number and by revision"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A350 TTM Documentation part I",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.2",
+        "locator": "'AirN@V Line Maintenance - Search by Aircraft Breakdown / Search by Data Modules / Search by FIN Menu'",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Part I presents three searches in AirN@V Line Maintenance: by aircraft breakdown, by data modules and by FIN menu.",
+      "whyOthersAreWrong": {
+        "A": "Part numbers belong to parts data; they are not one of the three presented search routes.",
+        "B": "Those are operational filters, not the documentation searches presented in Part I.",
+        "D": "Page and revision searches belong to the paper-manual world the A350 concept replaces."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "AirN@V LINE",
+      "search",
+      "FIN"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.2",
+    "tcTopicTitle": "The ATA System and the A350 Documentation Set",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.2",
+        "title": "The ATA System and the A350 Documentation Set"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the S1000D documentation concept, the Maintenance Planning Document (MPD) is replaced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The electronic logbook"
+      },
+      {
+        "id": "B",
+        "text": "The scheduled tasks business category"
+      },
+      {
+        "id": "C",
+        "text": "AirN@V Dispatch"
+      },
+      {
+        "id": "D",
+        "text": "The fault isolation procedures"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A350 TTM Executive General Familiarization",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.2",
+        "locator": "'The MPD … is also replaced in the S1000D standard by the scheduled tasks business category'",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Airbus states that the MPD, formerly a manual in AirN@V planning, becomes the scheduled tasks business category under S1000D.",
+      "whyOthersAreWrong": {
+        "A": "The electronic logbook records work and defects; it does not carry the scheduled maintenance programme.",
+        "C": "AirN@V Dispatch is the dispatch environment presented in Part I, not the MPD's replacement.",
+        "D": "Fault isolation procedures are troubleshooting data modules, not scheduled maintenance planning."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "documentation",
+      "MPD",
+      "S1000D"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.3",
+    "tcTopicTitle": "Notices, Fault Isolation and How to Read a Lesson",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.3",
+        "title": "Notices, Fault Isolation and How to Read a Lesson"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Documentation Part II presents fault isolation as a process with two possible accesses. One of them is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Access through the operator's call centre"
+      },
+      {
+        "id": "B",
+        "text": "Access through the parts catalogue"
+      },
+      {
+        "id": "C",
+        "text": "Access through the training manual index"
+      },
+      {
+        "id": "D",
+        "text": "Access through cockpit effect"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A350 TTM Documentation part II",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.3",
+        "locator": "'Fault Isolation Process - Two possible accesses' / 'Access through cockpit effect'",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Part II presents two accesses into fault isolation, and dedicates a section to access through the cockpit effect — starting from what the crew observed.",
+      "whyOthersAreWrong": {
+        "A": "No call centre appears in the fault isolation process presented in Part II.",
+        "B": "Parts data supports a job after isolation; it is not an access into fault isolation.",
+        "C": "The training manual is not a troubleshooting entry point."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "fault isolation",
+      "cockpit effect"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.3",
+    "tcTopicTitle": "Notices, Fault Isolation and How to Read a Lesson",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.3",
+        "title": "Notices, Fault Isolation and How to Read a Lesson"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the AirN@V Line Maintenance fault isolation process, fault confirmation is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Included in the fault isolation procedure"
+      },
+      {
+        "id": "B",
+        "text": "Done only by the flight crew on the next sector"
+      },
+      {
+        "id": "C",
+        "text": "Optional when the turnaround is short"
+      },
+      {
+        "id": "D",
+        "text": "Replaced by a BITE test alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A350 TTM Documentation part II",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.3",
+        "locator": "'Fault confirmation included in the fault isolation procedure'",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Part II presents fault confirmation as a step built into the fault isolation procedure itself — the job ends by confirming the fault, not by guessing.",
+      "whyOthersAreWrong": {
+        "B": "Confirmation is part of the maintenance procedure, not deferred to a later flight.",
+        "C": "A short turnaround never makes a built-in procedure step optional.",
+        "D": "BITE is a tool inside troubleshooting; the procedure still includes explicit fault confirmation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "fault isolation",
+      "fault confirmation"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAM-A350-M00-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A350",
+    "tcSectionCode": "00",
+    "tcSectionTitle": "A350 Familiarization - Welcome",
+    "tcTopicCode": "0.3",
+    "tcTopicTitle": "Notices, Fault Isolation and How to Read a Lesson",
+    "topicPath": [
+      {
+        "code": "00",
+        "title": "A350 Familiarization - Welcome"
+      },
+      {
+        "code": "0.3",
+        "title": "Notices, Fault Isolation and How to Read a Lesson"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which set of supporting data types does Documentation Part II present for AirN@V Line Maintenance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Load sheet, trim sheet, fuel slip and weather report"
+      },
+      {
+        "id": "B",
+        "text": "Schematic diagram, wiring diagram, aircraft wiring list and illustrated part data"
+      },
+      {
+        "id": "C",
+        "text": "Type certificate, airworthiness directives and service bulletins only"
+      },
+      {
+        "id": "D",
+        "text": "Crew licences, dispatch release and MEL extracts"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A350 TTM Documentation part II",
+        "area": "A350 Familiarization - Welcome",
+        "topic": "0.3",
+        "locator": "'AirN@V Line Maintenance - Schematic Diagram / Wiring Diagram / Aircraft Wiring List / Illustrated Part Data'",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Part II presents, one by one, the schematic diagram, the wiring diagram, the aircraft wiring list and the illustrated part data.",
+      "whyOthersAreWrong": {
+        "A": "Those are flight dispatch documents, not the maintenance data types presented in Part II.",
+        "C": "Regulatory documents are not the supporting data set Part II walks through.",
+        "D": "Crew and dispatch paperwork does not help isolate a fault or identify a part."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "documentation",
+      "diagrams",
+      "illustrated part data"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

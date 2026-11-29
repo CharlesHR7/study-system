@@ -1,0 +1,1160 @@
+[
+ {
+  "id": "FAM-A350-M04-001",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "The PFCS in One Picture",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.1",
+    "title": "The PFCS in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which surfaces does the A350 Primary Flight Control System (PFCS) include?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the ailerons and elevators"
+   },
+   {
+    "id": "B",
+    "text": "The landing gear doors and the rudder only"
+   },
+   {
+    "id": "C",
+    "text": "Only the slats and flaps"
+   },
+   {
+    "id": "D",
+    "text": "Ailerons, spoilers, elevators, rudder and the Trimmable Horizontal Stabilizer (THS)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.1",
+    "locator": "control surfaces such as ailerons, spoilers, elevators, rudder and Trimmable Horizontal Stabilizer (THS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The PFCS covers the ailerons, spoilers, elevators, rudder and THS, together with their computers and related functions.",
+   "whyOthersAreWrong": {
+    "A": "Ailerons and elevators are only part of the PFCS surface set.",
+    "C": "Slats and flaps belong to the High Lift System, not the PFCS surface list given here.",
+    "B": "Landing gear doors are not PFCS surfaces, and the rudder alone is incomplete."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "flight controls",
+   "pfcs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-002",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "The PFCS in One Picture",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.1",
+    "title": "The PFCS in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the PFCS organised by control axis in the manual?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Into lateral functions (roll and yaw) and a vertical function (pitch)"
+   },
+   {
+    "id": "B",
+    "text": "Into hydraulic and pneumatic functions only"
+   },
+   {
+    "id": "C",
+    "text": "Into take-off functions and cruise functions only"
+   },
+   {
+    "id": "D",
+    "text": "Into captain functions and first officer functions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.1",
+    "locator": "Lateral functions (roll and yaw) - Vertical function (pitch)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The PFCS is classified by axis: lateral functions cover roll and yaw, and the vertical function covers pitch.",
+   "whyOthersAreWrong": {
+    "B": "Hydraulics and pneumatics are power systems, not the PFCS axis classification.",
+    "C": "Flight phase is not the axis division used for the PFCS.",
+    "D": "The division is by axis, not by which pilot is flying."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "flight controls",
+   "pfcs"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-003",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "The PFCS in One Picture",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.1",
+    "title": "The PFCS in One Picture"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which three blocks make up the PFCS architecture?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel, hydraulic and electrical blocks"
+   },
+   {
+    "id": "B",
+    "text": "Cockpit, cargo and wing blocks"
+   },
+   {
+    "id": "C",
+    "text": "Control inputs, computer group and actuation group"
+   },
+   {
+    "id": "D",
+    "text": "Normal, alternate and direct blocks"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.1",
+    "locator": "Control inputs - The computer group - The actuation group",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The architecture has three blocks: the pilot control inputs, the computer group that computes orders, and the actuation group that moves the surfaces.",
+   "whyOthersAreWrong": {
+    "A": "Those are aircraft power systems, not the three PFCS blocks.",
+    "B": "Those are locations, not functional blocks of the PFCS.",
+    "D": "Normal, alternate and direct are control law levels, not architecture blocks."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "flight controls",
+   "architecture"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-004",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Computers and Control Laws",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.2",
+    "title": "Computers and Control Laws"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many PRIM and SEC computers does the A350 flight control computer group use?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One PRIM and one SEC"
+   },
+   {
+    "id": "B",
+    "text": "Two PRIMs and two SECs"
+   },
+   {
+    "id": "C",
+    "text": "Three PRIMs and three SECs"
+   },
+   {
+    "id": "D",
+    "text": "Five PRIMs and no SECs"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.2",
+    "locator": "Three PRIMs - Three SECs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "There are three primary computers (PRIMs) and three secondary computers (SECs), and either type can control the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "The group is larger: three of each type.",
+    "B": "The count is three PRIMs and three SECs, not two of each.",
+    "D": "SECs are fitted, and there are three PRIMs, not five."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "computers",
+   "prim",
+   "sec"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-005",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Computers and Control Laws",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.2",
+    "title": "Computers and Control Laws"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In nominal condition, which computer is the law master that sends command orders to the other computers?",
+  "options": [
+   {
+    "id": "A",
+    "text": "SEC3"
+   },
+   {
+    "id": "B",
+    "text": "The Backup Control Module (BCM)"
+   },
+   {
+    "id": "C",
+    "text": "PRIM1"
+   },
+   {
+    "id": "D",
+    "text": "A Flight Control Data Concentrator (FCDC) application"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.2",
+    "locator": "only PRIM1 sends command orders to the others computers. It is the law master computer",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In nominal condition PRIM1 is the law master. It computes the objective and generates the surface orders for the other computers.",
+   "whyOthersAreWrong": {
+    "A": "SEC3 is a secondary computer in a PRIM/SEC pair, not the nominal law master.",
+    "B": "The BCM is the backup module used after loss of the PRIMs and SECs, not the nominal master.",
+    "D": "The FCDC applications concentrate data and feed displays and warnings; they do not act as law master."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "computers",
+   "prim"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-006",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Computers and Control Laws",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.2",
+    "title": "Computers and Control Laws"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do the PRIM control law levels compare in terms of protection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Direct law has the most protection and normal law has none"
+   },
+   {
+    "id": "B",
+    "text": "Alternate law has more protection than normal law"
+   },
+   {
+    "id": "C",
+    "text": "All three levels give exactly the same protection"
+   },
+   {
+    "id": "D",
+    "text": "Normal law has the highest level of protection, alternate has less, and direct has no protection"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.2",
+    "locator": "normal control law has the highest level of protections while the alternate law has less protections and the direct law has no protection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Protection reduces with law level: normal gives the most, alternate gives less, and direct gives none.",
+   "whyOthersAreWrong": {
+    "A": "This reverses the order stated for the three law levels.",
+    "C": "The levels differ precisely in how much protection they provide.",
+    "B": "Normal, not alternate, carries the highest level of protection."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "control laws",
+   "protection"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-007",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Computers and Control Laws",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.2",
+    "title": "Computers and Control Laws"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does direct control law do, and where is it the only law available?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It deflects the surfaces in direct proportion to sidestick or pedal deflection, and on the ground only direct laws are available"
+   },
+   {
+    "id": "B",
+    "text": "It deflects the surfaces opposite to the sidestick, and it is used only in cruise"
+   },
+   {
+    "id": "C",
+    "text": "It holds the surfaces fixed, and it is used only at high altitude"
+   },
+   {
+    "id": "D",
+    "text": "It is an autopilot-only law that never responds to the sidesticks"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.2",
+    "locator": "direct control law deflects the surfaces directly proportional to the side-stick or rudder pedals deflection. On ground, only the direct control laws are available",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In direct law the surface movement follows the sidestick or pedal input in direct proportion. On the ground, direct law is the only law available.",
+   "whyOthersAreWrong": {
+    "B": "Direct law follows the input proportionally, not in the opposite sense, and it is the ground law.",
+    "C": "Direct law still moves the surfaces; it does not lock them.",
+    "D": "Direct law is a manual proportional law, not an autopilot-only mode."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "control laws",
+   "direct law"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-008",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Actuation: Servo-Controls, EHAs and EBHAs",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.3",
+    "title": "Actuation: Servo-Controls, EHAs and EBHAs"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement correctly matches actuator type to power source on the A350?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Conventional servo-controls use hydraulic power, EHAs use electrical power, and EBHAs can use hydraulic or electrical power"
+   },
+   {
+    "id": "B",
+    "text": "All three types use fuel pressure"
+   },
+   {
+    "id": "C",
+    "text": "EHAs use hydraulic power only and servo-controls use electrical power only"
+   },
+   {
+    "id": "D",
+    "text": "EBHAs use pneumatic power only"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.3",
+    "locator": "Conventional servo-control actuators that use hydraulic power - Electro-Hydrostatic Actuators (EHAs) that use electrical power - Electrical Backup Hydraulic Actuators (EBHAs) that use hydraulic or electrical power",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Servo-controls are hydraulically powered, EHAs are electrically powered, and EBHAs can work from either hydraulic or electrical power.",
+   "whyOthersAreWrong": {
+    "B": "None of these flight control actuators is powered by fuel pressure.",
+    "C": "This swaps the servo-control and EHA power sources.",
+    "D": "EBHAs work from hydraulic or electrical power, not pneumatics alone."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "actuation",
+   "eha",
+   "ebha"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-009",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Actuation: Servo-Controls, EHAs and EBHAs",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.3",
+    "title": "Actuation: Servo-Controls, EHAs and EBHAs"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the stated reason for using EHAs and EBHAs on the A350?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To remove one hydraulic circuit and so reduce aircraft weight"
+   },
+   {
+    "id": "B",
+    "text": "To increase the number of hydraulic circuits"
+   },
+   {
+    "id": "C",
+    "text": "To replace the sidesticks with a control column"
+   },
+   {
+    "id": "D",
+    "text": "To allow the spoilers to work as landing gear doors"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.3",
+    "locator": "EHAs and EBHAs are used to delete one hydraulic circuit thus to decrease the A/C weight",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Because EHAs and EBHAs can move surfaces electrically, one hydraulic circuit can be deleted, which saves weight.",
+   "whyOthersAreWrong": {
+    "B": "The aim is the opposite: fewer hydraulic circuits, not more.",
+    "C": "Actuator choice does not change the cockpit control inceptors.",
+    "D": "Spoilers keep their flight control and lift-dump roles."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "actuation",
+   "weight"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-010",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Actuation: Servo-Controls, EHAs and EBHAs",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.3",
+    "title": "Actuation: Servo-Controls, EHAs and EBHAs"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do the flight control computers communicate with the actuators, and what does the actuator module do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By cable and pulley, with no electronics at the actuator"
+   },
+   {
+    "id": "B",
+    "text": "Through a full digital MIL 1553 architecture; the FCRM or electronic module converts digital data for the actuator and converts actuator signals back to digital data"
+   },
+   {
+    "id": "C",
+    "text": "By pneumatic signal lines only"
+   },
+   {
+    "id": "D",
+    "text": "Through the fuel quantity system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.3",
+    "locator": "full digital architecture (MIL 1553) does the communication between the computers and the actuators",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Computers and actuators talk over MIL 1553. At each actuator, an FCRM or electronic module turns digital commands into the signals the actuator needs and turns its feedback into digital data.",
+   "whyOthersAreWrong": {
+    "A": "The A350 PFCS is fly-by-wire with digital communication, not cable and pulley.",
+    "C": "The link is digital MIL 1553, not pneumatic signalling.",
+    "D": "The fuel system plays no part in flight control communication."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "actuation",
+   "mil 1553",
+   "fcrm"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-011",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Lateral and Vertical Functions",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.4",
+    "title": "Lateral and Vertical Functions"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At high speed, how are the outboard ailerons treated for roll control?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are driven to full deflection"
+   },
+   {
+    "id": "B",
+    "text": "They are removed from roll control at all speeds"
+   },
+   {
+    "id": "C",
+    "text": "They are kept at the neutral position above 240 kt, while the inboard ailerons are used"
+   },
+   {
+    "id": "D",
+    "text": "They droop 10 degrees whenever speed increases"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.4",
+    "locator": "At high speed, the outboard ailerons are kept at neutral position (above 240 kts)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "At low speed all ailerons work for roll. At high speed only the inboard ailerons are used and the outboard ailerons stay neutral above 240 kt.",
+   "whyOthersAreWrong": {
+    "A": "At high speed the outboard ailerons are held neutral, not driven hard.",
+    "B": "Outboard ailerons are used at low speed; they are only parked at high speed.",
+    "D": "The 10-degree droop is the flap-extended case, not a high-speed action."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "roll",
+   "ailerons"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-012",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Lateral and Vertical Functions",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.4",
+    "title": "Lateral and Vertical Functions"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the flaps are extended, what happens to the ailerons?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are locked in the neutral position"
+   },
+   {
+    "id": "B",
+    "text": "Only the rudder moves; the ailerons do nothing"
+   },
+   {
+    "id": "C",
+    "text": "They are moved up 10 degrees to dump lift"
+   },
+   {
+    "id": "D",
+    "text": "All ailerons are moved down 10 degrees to give more lift for take-off and landing"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.4",
+    "locator": "When the flaps are extended, all ailerons are moved down 10 degrees",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With flaps extended, all ailerons droop down 10 degrees, adding lift for take-off and landing.",
+   "whyOthersAreWrong": {
+    "A": "The ailerons droop rather than locking neutral when flaps are extended.",
+    "C": "They move down to add lift, not up to dump it.",
+    "B": "The ailerons themselves move; this is not a rudder-only function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "ailerons",
+   "flaps",
+   "droop"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-013",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Lateral and Vertical Functions",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.4",
+    "title": "Lateral and Vertical Functions"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do the elevators and the THS share the pitch task?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The elevators do the long-term work and the THS does the short-term work"
+   },
+   {
+    "id": "B",
+    "text": "The elevators are used for short-term activity and the THS for long-term activity"
+   },
+   {
+    "id": "C",
+    "text": "Both are used only on the ground"
+   },
+   {
+    "id": "D",
+    "text": "The THS is used only for yaw"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.4",
+    "locator": "elevators are used for a short term activity and the THS for a long term activity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pitch uses the elevators for short-term response and the THS for the long-term, trimmed condition.",
+   "whyOthersAreWrong": {
+    "A": "This reverses the short-term and long-term roles.",
+    "C": "Both work in flight as the pitch control pair.",
+    "D": "The THS is a pitch device, not a yaw device."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "pitch",
+   "elevator",
+   "ths"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-014",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Lateral and Vertical Functions",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.4",
+    "title": "Lateral and Vertical Functions"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens to rudder travel as aircraft speed increases, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases, to give more structural load"
+   },
+   {
+    "id": "B",
+    "text": "It is progressively reduced, to prevent too much load on the aircraft structure"
+   },
+   {
+    "id": "C",
+    "text": "It stays fixed at all speeds"
+   },
+   {
+    "id": "D",
+    "text": "It is reduced only on the ground"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.4",
+    "locator": "rudder travel range is proportional to the A/C speed. It is progressively reduced when the speed increases to prevent too much loads",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rudder travel is scheduled with speed and is progressively reduced as speed rises, protecting the structure from excessive loads.",
+   "whyOthersAreWrong": {
+    "A": "Travel reduces with speed; it does not increase.",
+    "C": "Travel is speed-dependent, not fixed.",
+    "D": "The reduction is an in-flight, high-speed protection, not a ground-only feature."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "yaw",
+   "rudder"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-015",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.5",
+  "tcTopicTitle": "Speed Brakes, Ground Spoilers and the Backup System",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.5",
+    "title": "Speed Brakes, Ground Spoilers and the Backup System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which spoilers are used for the speed brake function, and which surfaces join the lift-dump function on the ground?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All spoilers 1 to 7 are used for speed brake, and for ground lift dumping all spoilers and all ailerons are used"
+   },
+   {
+    "id": "B",
+    "text": "Only spoiler 5 is used for both functions"
+   },
+   {
+    "id": "C",
+    "text": "Only spoilers 3 to 7 are used for speed brake, and no ailerons are used on the ground"
+   },
+   {
+    "id": "D",
+    "text": "The elevators are used as speed brakes"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.5",
+    "locator": "All the spoilers (1 to 7) are used for the speed brake function - all the ailerons are used for the lift dumping function (ground spoilers)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In flight, spoilers 1 to 7 provide the speed brake function. On the ground, lift dumping uses all the spoilers together with all the ailerons.",
+   "whyOthersAreWrong": {
+    "B": "Speed brake uses the full spoiler set, not a single panel.",
+    "C": "Spoilers 3 to 7 are the roll-assist set; speed brake uses 1 to 7, and ailerons do join ground lift dumping.",
+    "D": "Elevators are pitch surfaces, not speed brakes."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "spoilers",
+   "speed brake",
+   "ground spoilers"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-016",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.5",
+  "tcTopicTitle": "Speed Brakes, Ground Spoilers and the Backup System",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.5",
+    "title": "Speed Brakes, Ground Spoilers and the Backup System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which two conditions are both necessary to activate the ground spoiler function?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pre-selection of the ground spoilers and a confirmed ground condition"
+   },
+   {
+    "id": "B",
+    "text": "Full flaps and reverse thrust at maximum"
+   },
+   {
+    "id": "C",
+    "text": "Autopilot engaged and gear retracted"
+   },
+   {
+    "id": "D",
+    "text": "Speed brake lever at zero and one engine shut down"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.5",
+    "locator": "Pre-selection of the ground spoilers - Ground condition",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground spoilers need both pre-selection and a confirmed ground condition before they deploy.",
+   "whyOthersAreWrong": {
+    "B": "Neither full flaps nor maximum reverse is the stated pair of conditions.",
+    "C": "Ground spoilers work on the ground, with the gear down and compressed, not retracted in flight.",
+    "D": "A lever at zero is not pre-selection, and engine shutdown is not the ground condition."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "ground spoilers"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-017",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.5",
+  "tcTopicTitle": "Speed Brakes, Ground Spoilers and the Backup System",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.5",
+    "title": "Speed Brakes, Ground Spoilers and the Backup System"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the Backup Control Module (BCM) is active, which surfaces does it control, and what can it not control?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It controls every PFCS surface including the THS"
+   },
+   {
+    "id": "B",
+    "text": "It controls the left and right elevators, the rudder and the left and right inboard ailerons, using servo-control actuators only; it cannot control the THS actuator"
+   },
+   {
+    "id": "C",
+    "text": "It controls only the spoilers"
+   },
+   {
+    "id": "D",
+    "text": "It controls only the THS and the slats"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.5",
+    "locator": "Left elevator - Right elevator - Rudder - Left and right inboard ailerons. The BCM cannot control the THS actuator",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In backup, the BCM drives a reduced set through servo-control actuators only: both elevators, the rudder and both inboard ailerons. It cannot control the THS.",
+   "whyOthersAreWrong": {
+    "A": "Backup control is a reduced set, and the THS is explicitly excluded.",
+    "C": "Spoilers are not the backup set listed for the BCM.",
+    "D": "The THS is the one surface the BCM cannot control, and slats are a high lift function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "backup",
+   "bcm"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAM-A350-M04-018",
+  "ratingCode": "FAM",
+  "examCode": "FAM-A350",
+  "tcSectionCode": "04",
+  "tcSectionTitle": "A350 Familiarization - Flight Controls",
+  "tcTopicCode": "4.6",
+  "tcTopicTitle": "High Lift: Slats, Flaps and the SFCCs",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "A350 Familiarization - Flight Controls"
+   },
+   {
+    "code": "4.6",
+    "title": "High Lift: Slats, Flaps and the SFCCs"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about the high lift power control units (PCUs) is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both the slat and flap PCUs are purely pneumatic"
+   },
+   {
+    "id": "B",
+    "text": "The slat PCU is a hybrid unit with an electric motor and a hydraulic motor, while the flap PCU has two hydraulic motors; in normal operation both motors run together in an active/active, speed-summing arrangement"
+   },
+   {
+    "id": "C",
+    "text": "The flap PCU has no motors and is moved by cables"
+   },
+   {
+    "id": "D",
+    "text": "Only one motor ever runs, with no speed summing"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "A350 TTM ATA 27 - Flight Controls",
+    "area": "A350 Familiarization - Flight Controls",
+    "topic": "4.6",
+    "locator": "slat PCU is a hybrid design type and is composed of an electric motor and a hydraulic motor - flap PCU includes two hydraulic motors - active/active concept: speed summing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The slat PCU mixes one electric and one hydraulic motor. The flap PCU uses two hydraulic motors. In normal operation the pair run together, summing their speeds through a differential gearbox.",
+   "whyOthersAreWrong": {
+    "A": "Both PCUs are motor-driven units, not pneumatic units.",
+    "C": "The flap PCU is motor-driven through a differential gearbox, not cable-driven.",
+    "D": "Normal operation is active/active with both motors contributing, not a single-motor arrangement."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "high lift",
+   "pcu",
+   "sfcc"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]
