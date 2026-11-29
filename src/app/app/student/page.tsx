@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 
 import { ROUTES } from '@/lib/routes';
+import { useLang } from '@/lib/i18n';
 import {
   clearStudentCache,
   getLicenseExperience,
@@ -18,6 +19,16 @@ import { Badge } from '@/components/ui/badge';
 
 type LicenseId = 'regs' | 'm' | 'e' | 's' | 'balloons';
 type PlanTier = 'basic' | 'standard' | 'premium';
+
+// Preço fundador MENSAL exibido no botão (espelha os preços aprovados no
+// Stripe; o valor cobrado é o do price ID configurado no servidor).
+const MONTHLY_PRICE: Record<LicenseId, string> = {
+  m: 'C$11.99',
+  e: 'C$11.99',
+  s: 'C$11.99',
+  balloons: 'C$4.99',
+  regs: 'C$4.99',
+};
 
 const LICENSES: {
   id: LicenseId;
@@ -76,11 +87,12 @@ function ChoosePlan({
   licenseId: LicenseId;
   onDone: () => void;
 }) {
+  const { t } = useLang();
   const [tier, setTier] = useState<PlanTier>('basic');
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState<string | null>(null);
 
-  async function submit() {
+  async function submit(monthly = false) {
     setLoading(true);
     setErr(null);
     try {
@@ -103,10 +115,16 @@ function ChoosePlan({
         return;
       }
 
+      // Mensal: mesma rota, com plan='monthly' (assinatura). Se o preço
+      // mensal ainda não estiver configurado no servidor, a rota responde
+      // erro e ele aparece abaixo — a página não quebra (padrão FamGate).
       const res = await fetch('/api/checkout', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ licence: licenseId }),
+        body: JSON.stringify({
+          licence: licenseId,
+          plan: monthly ? 'monthly' : 'one-time',
+        }),
       });
       const data = await res.json().catch(() => null);
       if (!res.ok || !data?.url) {
@@ -149,14 +167,29 @@ function ChoosePlan({
 
         <div className="flex-1" />
 
-        <Button
-          size="sm"
-          className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-          onClick={submit}
-          disabled={loading}
-        >
-          {loading ? 'Saving…' : 'Confirm'}
-        </Button>
+        <div className="flex gap-2">
+          {tier !== 'basic' && (
+            <Button
+              size="sm"
+              variant="outline"
+              className="border-[#d97706] bg-white font-semibold text-[#b45309] hover:bg-[#fef3c7]"
+              onClick={() => submit(true)}
+              disabled={loading}
+            >
+              {t('stMonthly')} — {MONTHLY_PRICE[licenseId]}
+              {t('stPerMonth')}
+            </Button>
+          )}
+
+          <Button
+            size="sm"
+            className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+            onClick={() => submit(false)}
+            disabled={loading}
+          >
+            {loading ? 'Saving…' : 'Confirm'}
+          </Button>
+        </div>
       </div>
 
       {!!err && <div className="mt-2 text-xs text-red-700">{err}</div>}

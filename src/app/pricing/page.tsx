@@ -33,12 +33,14 @@ function Plan({
   title,
   price,
   subtitle,
+  monthly,
   features,
   highlight,
 }: {
   title: string;
   price: string;
   subtitle: string;
+  monthly?: string;
   features: string[];
   highlight?: boolean;
 }) {
@@ -49,6 +51,9 @@ function Plan({
           <div>
             <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
             <div className="text-[#64748b] text-sm">{subtitle}</div>
+            {monthly ? (
+              <div className="text-sm font-semibold text-[#b45309] mt-0.5">{monthly}</div>
+            ) : null}
           </div>
           <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
             {price}
@@ -163,6 +168,7 @@ export default function PricingPage() {
             title={t('hmPlanLicence')}
             price="C$129"
             subtitle={t('prSub99')}
+            monthly={t('prOrMonthly1199')}
             features={[
               t('prF1'),
               t('prF2'),
@@ -174,6 +180,7 @@ export default function PricingPage() {
             title={t('hmPlanBundle')}
             price="C$249"
             subtitle={t('prSub199')}
+            monthly={t('prOrMonthly2199')}
             highlight
             features={[
               t('prF5'),
@@ -186,6 +193,7 @@ export default function PricingPage() {
             title={t('hmPlanRegs')}
             price="C$49"
             subtitle={t('prSub39')}
+            monthly={t('prOrMonthly499')}
             features={[
               t('prF9'),
               t('prF10'),
@@ -196,6 +204,7 @@ export default function PricingPage() {
             title={t('hmPlanBalloons')}
             price="C$49"
             subtitle={t('prSub39')}
+            monthly={t('prOrMonthly499')}
             features={[
               t('prF12'),
               t('prF2'),

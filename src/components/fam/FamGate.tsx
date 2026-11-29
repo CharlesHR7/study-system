@@ -125,7 +125,7 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
               className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
               <Unlock className="h-4 w-4 mr-2" />
-              {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${FAM_COURSE.price}`}
+              {busy ? t('fmOpeningCheckout') : `${t('fmUnlockFull')} — ${FAM_COURSE.foundingPrice}`}
             </Button>
 
             <Button

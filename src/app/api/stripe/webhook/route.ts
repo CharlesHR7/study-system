@@ -55,7 +55,22 @@ export async function POST(req: NextRequest) {
   if (event.type === 'customer.subscription.deleted') {
     const sub: any = event.data.object;
     const userId = sub?.metadata?.userId;
-    if (userId) {
+    const licence = sub?.metadata?.licence;
+    if (userId && (licence === 'bundle' || ALL_LICENCES.includes(licence))) {
+      // Assinatura MENSAL de passe encerrada: rebaixa a(s) licença(s) dela
+      // pra basic (bundle → as 5). Só o `plan` muda: o logbook NÃO é tocado
+      // aqui (o conteúdo do logbook é permanente e o acesso avulso dele tem
+      // o ramo próprio abaixo). Limitação conhecida: se o usuário também
+      // tem passe único da mesma licença, o schema atual não distingue a
+      // origem do premium — o rebaixamento vale pra licença inteira.
+      const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
+      await prisma.licenseEntitlement.updateMany({
+        where: { userId, licenseId: { in: targets } },
+        data: { plan: 'basic' },
+      });
+    } else if (userId && (!licence || licence === 'logbook')) {
+      // Comportamento original: assinatura do logbook avulso encerrada —
+      // desliga o logbook das linhas basic (quem tem passe premium mantém).
       await prisma.licenseEntitlement.updateMany({
         where: { userId, plan: 'basic' },
         data: { logbook: false },
