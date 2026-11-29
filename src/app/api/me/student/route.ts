@@ -4,7 +4,12 @@ import { cookies } from 'next/headers';
 
 import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
-import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
+import {
+  GRANT_LICENCE_KEYS,
+  GRANT_LOGBOOK_KEY,
+  getReviewerGrantScope,
+} from '@/lib/grants';
 import { defaultLicenseExperience, effectiveEntitlement } from '@/lib/planEntitlements';
 import { FAM_COURSES } from '@/lib/fam/courses';
 
@@ -137,37 +142,45 @@ export async function GET() {
     select: { email: true },
   });
   let reviewer: { active: boolean; expiresAt?: string } = { active: false };
-  let hasOverride = isAdminEmail(me?.email);
-  if (me?.email) {
-    const grant = await prisma.reviewerGrant.findFirst({
-      where: {
-        email: me.email.toLowerCase(),
-        revokedAt: null,
-        expiresAt: { gt: new Date() },
-      },
-      orderBy: { expiresAt: 'desc' },
-    });
-    if (grant) {
-      reviewer = { active: true, expiresAt: grant.expiresAt.toISOString() };
-      hasOverride = true;
-    }
+  let hasOverride = await isSiteAdmin(me?.email);
+  // Concessão de validador com ESCOPO por produto (extensão 3 do painel):
+  // plena (legado) = override total, como sempre; com escopo = só os
+  // produtos escolhidos, sintetizados abaixo sem ligar o override global.
+  const grantScope = await getReviewerGrantScope(me?.email);
+  if (grantScope.kind !== 'none') {
+    reviewer = { active: true, expiresAt: grantScope.expiresAt.toISOString() };
+    if (grantScope.kind === 'blanket') hasOverride = true;
   }
+
+  const premiumEntry = (logbook: boolean) => ({
+    plan: 'premium' as const,
+    flashcards: 'unlimited' as const,
+    practice: 'unlimited' as const,
+    test: 'unlimited' as const,
+    logbook,
+    grantedAt: null,
+    planType: null,
+    expiresAt: null,
+    amountCents: null,
+    currency: null,
+  });
+
+  // Chaves planas de módulo por licença (a lista legada que os hubs leem).
+  const MODULE_KEYS_BY_LICENCE: Record<string, string[]> = {
+    regs: ['regs.core'],
+    m: ['m.standard-practices', 'm.airframe', 'm.powerplant'],
+    e: ['e.standard-practices', 'e.rating-avionics'],
+    s: ['s.standard-practices', 's.rating-structures'],
+    balloons: ['balloons.bregs'],
+  };
+  const pushKey = (k: string) => {
+    if (!entitlements.includes(k)) entitlements.push(k);
+  };
 
   if (hasOverride) {
     // O override de validador cobre também a linha FAM One (todos os cursos).
     for (const lic of ['m', 'e', 's', 'balloons', 'regs', ...FAM_COURSES.map((c) => c.product)]) {
-      licenseEntitlements[lic] = {
-        plan: 'premium',
-        flashcards: 'unlimited',
-        practice: 'unlimited',
-        test: 'unlimited',
-        logbook: true,
-        grantedAt: null,
-        planType: null,
-        expiresAt: null,
-        amountCents: null,
-        currency: null,
-      };
+      licenseEntitlements[lic] = premiumEntry(true);
     }
 
     // IMPORTANTE (consistência): consumidores legados leem a lista plana
@@ -176,23 +189,28 @@ export async function GET() {
     // Sem sintetizar a lista plana aqui, o MESMO usuário premium aparecia
     // "Unlocked" nas páginas de módulo e "Locked" nos hubs de licença.
     // Com o override, emitimos as duas visões — sempre idênticas.
-    const OVERRIDE_MODULE_KEYS = [
-      'regs.core',
-      'm.standard-practices',
-      'm.airframe',
-      'm.powerplant',
-      'm.logbook',
-      'e.standard-practices',
-      'e.rating-avionics',
-      'e.logbook',
-      's.standard-practices',
-      's.rating-structures',
-      's.logbook',
-      'balloons.bregs',
-      'balloons.logbook',
-    ];
-    for (const k of OVERRIDE_MODULE_KEYS) {
-      if (!entitlements.includes(k)) entitlements.push(k);
+    for (const lic of GRANT_LICENCE_KEYS) {
+      for (const k of MODULE_KEYS_BY_LICENCE[lic]) pushKey(k);
+      // A lista legada não tinha 'regs.logbook' (REGS não tem logbook
+      // próprio) — manter exatamente o mesmo conjunto de chaves.
+      if (lic !== 'regs') pushKey(`${lic}.logbook`);
+    }
+  } else if (grantScope.kind === 'scoped') {
+    const p = grantScope.products;
+    const withLogbook = p.has(GRANT_LOGBOOK_KEY);
+    for (const lic of GRANT_LICENCE_KEYS) {
+      if (!p.has(lic)) continue;
+      licenseEntitlements[lic] = premiumEntry(withLogbook);
+      for (const k of MODULE_KEYS_BY_LICENCE[lic]) pushKey(k);
+      if (withLogbook && lic !== 'regs') pushKey(`${lic}.logbook`);
+    }
+    for (const course of FAM_COURSES) {
+      if (p.has(course.product)) {
+        licenseEntitlements[course.product] = premiumEntry(withLogbook);
+      }
+    }
+    if (withLogbook) {
+      licenseEntitlements[GRANT_LOGBOOK_KEY] = premiumEntry(true);
     }
   }
 
@@ -202,7 +220,7 @@ export async function GET() {
   const products: Record<string, 'basic' | 'premium'> = {};
   for (const course of FAM_COURSES) {
     products[course.product] =
-      licenseEntitlements[course.product]?.plan === 'premium' || isAdminEmail(me?.email)
+      licenseEntitlements[course.product]?.plan === 'premium' || hasOverride
         ? 'premium'
         : 'basic';
   }

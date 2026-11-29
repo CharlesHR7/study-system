@@ -2,7 +2,7 @@ import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
 import { cookies } from 'next/headers';
 import { verifySignedSession } from '@/lib/auth';
-import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
 
 const TYPES = ['QUESTION_REPORT', 'EXAM_REPORT', 'GENERAL'];
 
@@ -50,7 +50,7 @@ export async function POST(req: NextRequest) {
 
 export async function GET() {
   const user = await currentUser();
-  if (!user || !isAdminEmail(user.email)) {
+  if (!user || !(await isSiteAdmin(user.email))) {
     return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
   }
   const items = await prisma.feedback.findMany({

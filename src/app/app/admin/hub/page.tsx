@@ -1,7 +1,7 @@
 import { redirect } from 'next/navigation';
 
 import { getHubUser } from '@/lib/hub/server';
-import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
 import { ROUTES } from '@/lib/routes';
 
 import AdminHubPanel from '@/components/hub/AdminHubPanel';
@@ -11,7 +11,7 @@ export const dynamic = 'force-dynamic';
 export default async function AdminHubPage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
-  if (!isAdminEmail(user.email)) {
+  if (!(await isSiteAdmin(user.email))) {
     return <div className="p-6 text-[#334155]">This page is for the site admin only.</div>;
   }
 

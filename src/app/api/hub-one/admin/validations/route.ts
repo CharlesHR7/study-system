@@ -2,7 +2,7 @@ import { prisma } from '@/lib/prisma';
 import { NextResponse } from 'next/server';
 
 import { getHubUser } from '@/lib/hub/server';
-import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
 import { HUB_CREDIT_CENTS_PER_POINT } from '@/lib/hub/constants';
 import { getHubAircraftNames } from '@/lib/hub/aircraft';
 
@@ -10,7 +10,7 @@ import { getHubAircraftNames } from '@/lib/hub/aircraft';
 // + saldos de pontos/crédito por usuário, pra auditoria e emissão de cupom.
 export async function GET() {
   const user = await getHubUser();
-  if (!user || !isAdminEmail(user.email)) {
+  if (!user || !(await isSiteAdmin(user.email))) {
     return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
   }
 

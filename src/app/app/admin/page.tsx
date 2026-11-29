@@ -1,0 +1,95 @@
+import Link from 'next/link';
+import { redirect } from 'next/navigation';
+
+import { getHubUser } from '@/lib/hub/server';
+import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
+import { ROUTES } from '@/lib/routes';
+
+export const dynamic = 'force-dynamic';
+
+/**
+ * Painel do dono (Charles, 2026-11-29): a porta única de TODOS os
+ * controles de admin. Cada cartão é UM destino (regra dele: um controle
+ * por destino) — o painel não duplica funcionalidade, só reúne as
+ * ferramentas que já existiam espalhadas + os controles novos
+ * (especialistas, moderadores, admins). Não é linkado em nenhuma
+ * navegação: quem não é admin nem sabe que isto existe.
+ *
+ * Gate: admin do site (ADMIN_EMAILS ou AdminGrant ativo). O cartão
+ * "Admin access" só aparece pro DONO (ADMIN_EMAILS) — conceder admin
+ * é o controle mais protegido da casa.
+ */
+export default async function AdminPanelPage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
+  if (!(await isSiteAdmin(user.email))) {
+    return <div className="p-6 text-[#334155]">This page is for the site admin only.</div>;
+  }
+  const isOwner = isAdminEmail(user.email);
+
+  const cards: { href: string; title: string; body: string; ownerOnly?: boolean }[] = [
+    {
+      href: '/app/admin/reviewers',
+      title: 'Access grants',
+      body: 'Grant premium access per product (licences, FAM courses, logbook) or full reviewer access, with the duration you set. See who has what, when it expires and who has gone inactive — and revoke per person.',
+    },
+    {
+      href: '/app/admin/specialists',
+      title: 'Hub Specialists',
+      body: 'Designate Aircraft Specialists per aircraft (the founding designations). A designated Specialist validates and marks winning replies in that aircraft, exactly like an earned one.',
+    },
+    {
+      href: '/app/admin/moderators',
+      title: 'Hub Moderators',
+      body: 'Appoint and revoke Hub One moderators. The ladder stands: a moderator is appointed from the Specialists (earned or designated).',
+    },
+    {
+      href: '/app/admin/hub',
+      title: 'Hub admin log',
+      body: 'Every final validation, logged (who, which post, when, points). Annul a validation to reverse its points, and issue coupons against a member’s credit balance.',
+    },
+    {
+      href: '/app/hub-one',
+      title: 'Hub moderation queue',
+      body: 'Flags, aircraft merge proposals and space management — the live moderation queue inside Hub One.',
+    },
+    {
+      href: '/admin/modules',
+      title: 'Module control',
+      body: 'Licence and module flags (active / coming soon / maintenance) for the whole family of products.',
+    },
+    {
+      href: '/app/admin/admins',
+      title: 'Admin access',
+      body: 'Owner only: grant or revoke the admin role itself. Every grant and revoke is logged. One day, this is how a new admin is promoted.',
+      ownerOnly: true,
+    },
+  ];
+
+  return (
+    <div className="mx-auto max-w-4xl space-y-6">
+      <div>
+        <h1 className="text-xl font-bold text-[#0d213f]">Admin panel</h1>
+        <p className="text-sm text-[#64748b]">
+          One front door for every owner control. Signed in as {user.email}
+          {isOwner ? ' (owner)' : ' (admin)'}.
+        </p>
+      </div>
+      <div className="grid gap-4 sm:grid-cols-2">
+        {cards
+          .filter((c) => !c.ownerOnly || isOwner)
+          .map((c) => (
+            <Link
+              key={c.href}
+              href={c.href}
+              className="block rounded-[30px] border border-[#d7dee8] bg-white p-5 shadow-sm transition hover:border-[#0d213f]/40 hover:shadow"
+            >
+              <div className="text-base font-bold text-[#0d213f]">{c.title}</div>
+              <p className="mt-1 text-sm text-[#64748b]">{c.body}</p>
+            </Link>
+          ))}
+      </div>
+    </div>
+  );
+}

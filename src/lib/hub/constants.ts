@@ -16,6 +16,7 @@ export const HUB_AIRCRAFT: HubAircraft[] = [
   { slug: 'b767', name: 'Boeing 767', noteKey: 'hbNoteB767' },
   { slug: 'a330', name: 'Airbus A330', noteKey: 'hbNoteA330' },
   { slug: 'b727', name: 'Boeing 727', noteKey: 'hbNoteB727' },
+  { slug: 'e-jets', name: 'Embraer E-Jets Family (E1/E2)', noteKey: 'hbNoteEJets' },
   { slug: 'other', name: 'Other Aircraft', noteKey: 'hbNoteOther' },
 ];
 
@@ -38,6 +39,7 @@ export const HUB_AIRCRAFT_SEEDS: {
   { slug: 'b767', name: 'Boeing 767', shortLabel: 'B767', manufacturer: 'Boeing', noteKey: 'hbNoteB767' },
   { slug: 'a330', name: 'Airbus A330', shortLabel: 'A330', manufacturer: 'Airbus', noteKey: 'hbNoteA330' },
   { slug: 'b727', name: 'Boeing 727', shortLabel: 'B727', manufacturer: 'Boeing', noteKey: 'hbNoteB727' },
+  { slug: 'e-jets', name: 'Embraer E-Jets Family (E1/E2)', shortLabel: 'E-Jets', manufacturer: 'Embraer', noteKey: 'hbNoteEJets' },
   { slug: 'other', name: 'Other Aircraft', shortLabel: 'Other', manufacturer: null, noteKey: 'hbNoteOther' },
 ];
 
@@ -125,6 +127,7 @@ export function hubAircraftShortLabel(slug: string): string {
     b767: 'B767',
     a330: 'A330',
     b727: 'B727',
+    'e-jets': 'E-Jets',
     other: 'Other',
   };
   return known[slug] ?? slug.toUpperCase();

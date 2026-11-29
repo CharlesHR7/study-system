@@ -7,6 +7,7 @@ import { getStripe } from '@/lib/stripe';
 import { getHubProfile, hubPinDescriptors } from '@/lib/hub/server';
 import { getHubAircraftLabels, getHubAircraftList } from '@/lib/hub/aircraft';
 import { hubLevelLabel } from '@/lib/hub/constants';
+import { getReviewerGrantScope } from '@/lib/grants';
 
 // Painel completo do usuário ("My Account"): agrega SOMENTE o que o
 // schema realmente guarda — conta, acessos/compras (entitlements e
@@ -44,6 +45,7 @@ export async function GET() {
     return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
   }
 
+  const grantScope = await getReviewerGrantScope(user.email);
   const [accessRows, reviewerGrant, logbookRows, hubProfile] = await Promise.all([
     prisma.licenseEntitlement.findMany({
       where: { userId },
@@ -120,6 +122,10 @@ export async function GET() {
           active: true,
           grantedAt: reviewerGrant.createdAt.toISOString(),
           expiresAt: reviewerGrant.expiresAt.toISOString(),
+          // Escopo da concessão (extensão 3 do painel): plena = todos os
+          // produtos; com escopo, só os listados destravam.
+          blanket: grantScope.kind === 'blanket',
+          products: grantScope.kind === 'scoped' ? [...grantScope.products] : null,
         }
       : { active: false },
     hub: {

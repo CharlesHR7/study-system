@@ -3,13 +3,13 @@ import { notFound } from "next/navigation";
 
 import { licenseFlags, moduleFlags } from "@/lib/moduleFlags";
 import { getUserEmailServer } from "@/lib/getUserEmailServer";
-import { isAdminEmail } from "@/lib/adminAuth";
+import { isSiteAdmin } from "@/lib/siteAdmin";
 
 import AdminModulesClient from "../ui/AdminModulesClient";
 
 export default async function AdminModulesPage() {
   const email = await getUserEmailServer();
-  if (!isAdminEmail(email)) notFound();
+  if (!(await isSiteAdmin(email))) notFound();
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-primary/10 via-background to-secondary/10 p-4 py-10">

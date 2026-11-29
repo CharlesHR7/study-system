@@ -2,7 +2,7 @@ import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
 
 import { getHubUser } from '@/lib/hub/server';
-import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
 import { HUB_CREDIT_CENTS_PER_POINT } from '@/lib/hub/constants';
 
 // POST /api/hub-one/admin/coupon — admin emite um cupom contra o saldo de
@@ -12,7 +12,7 @@ import { HUB_CREDIT_CENTS_PER_POINT } from '@/lib/hub/constants';
 // Valores em dólares inteiros (1 ponto = C$1) pra manter o ledger exato.
 export async function POST(req: NextRequest) {
   const user = await getHubUser();
-  if (!user || !isAdminEmail(user.email)) {
+  if (!user || !(await isSiteAdmin(user.email))) {
     return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
   }
 

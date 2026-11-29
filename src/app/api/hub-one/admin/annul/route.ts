@@ -2,7 +2,7 @@ import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
 
 import { getHubUser } from '@/lib/hub/server';
-import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
 
 // POST /api/hub-one/admin/annul — admin anula uma validação final.
 // Os pontos que ela gerou são estornados no ledger (trilha completa:
@@ -10,7 +10,7 @@ import { isAdminEmail } from '@/lib/adminAuth';
 // ficam visíveis e reversíveis).
 export async function POST(req: NextRequest) {
   const user = await getHubUser();
-  if (!user || !isAdminEmail(user.email)) {
+  if (!user || !(await isSiteAdmin(user.email))) {
     return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
   }
 

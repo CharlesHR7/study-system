@@ -2,7 +2,7 @@ import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
 import { cookies } from 'next/headers';
 import { verifySignedSession } from '@/lib/auth';
-import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
 import { sendModeratorInvite } from '@/lib/moderatorInvite';
 
 // Admin: (re)envia o e-mail de convite de moderador para uma concessão ativa.
@@ -13,7 +13,7 @@ async function adminUser() {
   const session = await prisma.session.findUnique({ where: { id: sessionId } });
   if (!session || session.expiresAt.getTime() < Date.now()) return null;
   const user = await prisma.user.findUnique({ where: { id: session.userId } });
-  if (!user || !isAdminEmail(user.email)) return null;
+  if (!user || !(await isSiteAdmin(user.email))) return null;
   return user;
 }
 

@@ -18,7 +18,12 @@ import { cookies } from 'next/headers';
 
 import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
-import { isAdminEmail } from '@/lib/adminAuth';
+import { isSiteAdmin } from '@/lib/siteAdmin';
+import {
+  GRANT_LICENCE_KEYS,
+  GRANT_LOGBOOK_KEY,
+  getReviewerGrantScope,
+} from '@/lib/grants';
 import { effectiveEntitlement } from '@/lib/planEntitlements';
 import { FAM_COURSES, isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
 
@@ -72,20 +77,14 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
     }
   }
 
-  const isAdmin = isAdminEmail(user.email);
+  const isAdmin = await isSiteAdmin(user.email);
   let hasOverride = isAdmin;
-  if (!hasOverride && user.email) {
-    const grant = await prisma.reviewerGrant.findFirst({
-      where: {
-        email: user.email.toLowerCase(),
-        revokedAt: null,
-        expiresAt: { gt: new Date() },
-      },
-      orderBy: { expiresAt: 'desc' },
-      select: { id: true },
-    });
-    hasOverride = !!grant;
-  }
+  // Concessão de validador com ESCOPO por produto (extensão 3 do painel):
+  // plena (legado, products NULL) destrava tudo como sempre; com escopo,
+  // destrava só os produtos escolhidos pelo dono — e NÃO liga o
+  // hasOverride global (que é ferramenta de validador pleno).
+  const grantScope = await getReviewerGrantScope(user.email);
+  if (grantScope.kind === 'blanket') hasOverride = true;
 
   if (hasOverride) {
     for (const lic of ['m', 'e', 's', 'balloons', 'regs']) {
@@ -93,6 +92,22 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
     }
     for (const course of FAM_COURSES) {
       licenseEntitlements[course.product] = { plan: 'premium', logbook: true };
+    }
+  } else if (grantScope.kind === 'scoped') {
+    const p = grantScope.products;
+    const withLogbook = p.has(GRANT_LOGBOOK_KEY);
+    for (const lic of GRANT_LICENCE_KEYS) {
+      if (p.has(lic)) {
+        licenseEntitlements[lic] = { plan: 'premium', logbook: withLogbook };
+      }
+    }
+    for (const course of FAM_COURSES) {
+      if (p.has(course.product)) {
+        licenseEntitlements[course.product] = { plan: 'premium', logbook: withLogbook };
+      }
+    }
+    if (withLogbook) {
+      licenseEntitlements[GRANT_LOGBOOK_KEY] = { plan: 'premium', logbook: true };
     }
   }
 

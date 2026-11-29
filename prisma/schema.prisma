@@ -35,6 +35,8 @@ model User {
   hubValidationsGiven HubValidation[] @relation("HubValidationValidator")
   hubPointsLedger HubPointsLedger[]
   hubCouponIssuances HubCouponIssuance[]
+  hubSpecialistGrants HubSpecialistGrant[]
+  adminGrants AdminGrant[]
 }
 
 model Session {
@@ -268,6 +270,12 @@ model ReviewerGrant {
   expiresAt DateTime
   revokedAt DateTime?
   createdAt DateTime  @default(now())
+  // Escopo por produto (extensão 3 do painel, 2026-11-29): JSON array de
+  // chaves de produto ('m','e','s','balloons','regs','fam-a220',...,
+  // 'logbook'). NULL = concessão PLENA (todas as licenças + logbook +
+  // todos os FAM) — o formato de todas as concessões legadas, que seguem
+  // valendo sem migração. Só a plena dá status de moderador fundador.
+  products  String?
 
   user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
 
@@ -481,5 +489,55 @@ model HubModerator {
   user        User @relation("HubModeratorUser", fields: [userId], references: [id], onDelete: Cascade)
   appointedByUser User @relation("HubModeratorAppointedBy", fields: [appointedBy], references: [id], onDelete: Cascade)
 
+  @@index([revokedAt])
+}
+
+// Especialista DESIGNADO pelo dono (Charles, 2026-11-29): além do caminho
+// conquistado (5 soluções validadas numa aeronave), o dono pode designar
+// um Especialista fundador por aeronave. A designação é por E-MAIL (como
+// o ReviewerGrant): vale mesmo antes da conta existir e passa a valer no
+// primeiro login com aquele e-mail. Os direitos fluem pela MESMA lista
+// HubProfile.specialistAircraft do caminho conquistado — validação final
+// naquela aeronave, marcar a resposta vencedora e o pin de Especialista
+// não distinguem a origem. Revogável a qualquer momento pelo painel admin.
+model HubSpecialistGrant {
+  id        String    @id @default(cuid())
+  userId    String?
+  email     String    // snapshot (minúsculas) — a chave de casamento
+  aircraft  String    // slug do espaço (ex.: "a320", "e-jets")
+  grantedBy String    // e-mail do admin que designou
+  note      String?
+  expiresAt DateTime? // null = sem prazo (designação fundadora)
+  revokedAt DateTime?
+  revokedBy String?
+  createdAt DateTime  @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([email])
+  @@index([userId])
+  @@index([aircraft])
+  @@index([revokedAt])
+}
+
+// Papel de ADMIN no banco (Charles, 2026-11-29): além dos donos-bootstrap
+// do ADMIN_EMAILS (env), o dono pode conceder acesso de admin a outra
+// conta pelo painel. A concessão/revogação É o log (grantedBy, createdAt,
+// revokedAt, revokedBy em cada linha). Quem NÃO é dono-bootstrap não
+// concede nem revoga admin: o endpoint de gestão é só do dono. Casamento
+// por e-mail, como o ReviewerGrant.
+model AdminGrant {
+  id        String    @id @default(cuid())
+  userId    String?
+  email     String    // snapshot (minúsculas) — a chave de casamento
+  grantedBy String    // e-mail do dono que concedeu
+  note      String?
+  revokedAt DateTime?
+  revokedBy String?
+  createdAt DateTime  @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([email])
   @@index([revokedAt])
 }

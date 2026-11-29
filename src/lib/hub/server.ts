@@ -4,6 +4,8 @@ import { cookies } from 'next/headers';
 import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
 import { isAdminEmail } from '@/lib/adminAuth';
+import { hasActiveAdminGrant } from '@/lib/siteAdmin';
+import { hasBlanketReviewerGrant } from '@/lib/grants';
 import {
   HUB_CONVERTED_AUTHOR_POINTS,
   HUB_CONVERTED_REPORTER_POINTS,
@@ -35,17 +37,14 @@ export async function getHubUser(): Promise<HubUser | null> {
   return { id: user.id, email: user.email, username: user.username };
 }
 
-/** Grant de validador ativo (moderador fundador) para um e-mail. */
+/**
+ * Grant de validador PLENO ativo (moderador fundador) para um e-mail.
+ * Desde a extensão 3 do painel (escopo por produto), só a concessão
+ * PLENA (products NULL, o formato legado) dá status de fundador —
+ * concessão com escopo destrava produtos, não poderes de moderação.
+ */
 export async function hasActiveReviewerGrant(email: string): Promise<boolean> {
-  const grant = await prisma.reviewerGrant.findFirst({
-    where: {
-      email: email.toLowerCase(),
-      revokedAt: null,
-      expiresAt: { gt: new Date() },
-    },
-    select: { id: true },
-  });
-  return !!grant;
+  return hasBlanketReviewerGrant(email);
 }
 
 /** Nomeação de moderador do Hub ativa (tabela HubModerator). */
@@ -61,10 +60,33 @@ export async function hasActiveModeratorAppointment(userId: string): Promise<boo
   }
 }
 
+/**
+ * Aeronaves onde o usuário é Especialista DESIGNADO pelo dono
+ * (tabela HubSpecialistGrant, casamento por e-mail como o ReviewerGrant).
+ * Designação e conquista se somam: os direitos são os mesmos.
+ */
+export async function getGrantedSpecialistAircraft(email: string): Promise<string[]> {
+  try {
+    const rows = await prisma.hubSpecialistGrant.findMany({
+      where: {
+        email: email.toLowerCase(),
+        revokedAt: null,
+        OR: [{ expiresAt: null }, { expiresAt: { gt: new Date() } }],
+      },
+      select: { aircraft: true },
+    });
+    return [...new Set(rows.map((r) => r.aircraft))];
+  } catch {
+    return []; // tabela ainda não existe (SQL de produção pendente)
+  }
+}
+
 export type HubProfile = {
   validatedTotal: number; // validações finais ativas (não anuladas) recebidas
   validatedByAircraft: Record<string, number>;
-  specialistAircraft: string[]; // slugs onde é Aircraft Specialist
+  specialistAircraft: string[]; // slugs onde é Aircraft Specialist (conquistado OU designado — direitos idênticos)
+  earnedSpecialistAircraft: string[]; // só o caminho conquistado (5 validações)
+  grantedSpecialistAircraft: string[]; // só designações ativas do dono
   pointsBalance: number; // saldo do ledger (prêmios − estornos − baixas)
   couponCreditCents: number; // saldo de pontos convertido − cupons já emitidos
   couponIssuedCents: number;
@@ -79,7 +101,7 @@ export type HubProfile = {
  * nível, badges por aeronave, pontos (ledger) e crédito de cupom.
  */
 export async function getHubProfile(user: HubUser): Promise<HubProfile> {
-  const [validations, ledgerAgg, issuedAgg, postsCount, founding, appointed] = await Promise.all([
+  const [validations, ledgerAgg, issuedAgg, postsCount, founding, appointed, grantedAircraft, dbAdmin] = await Promise.all([
     prisma.hubValidation.findMany({
       where: { post: { authorId: user.id }, annulledAt: null },
       select: { post: { select: { aircraft: true } } },
@@ -95,6 +117,8 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
     prisma.hubPost.count({ where: { authorId: user.id } }),
     hasActiveReviewerGrant(user.email),
     hasActiveModeratorAppointment(user.id),
+    getGrantedSpecialistAircraft(user.email),
+    hasActiveAdminGrant(user.email),
   ]);
 
   const validatedByAircraft: Record<string, number> = {};
@@ -102,9 +126,12 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
     const a = v.post.aircraft;
     validatedByAircraft[a] = (validatedByAircraft[a] ?? 0) + 1;
   }
-  const specialistAircraft = Object.entries(validatedByAircraft)
+  const earnedSpecialistAircraft = Object.entries(validatedByAircraft)
     .filter(([, n]) => n >= HUB_SPECIALIST_THRESHOLD)
     .map(([slug]) => slug);
+  // Designado e conquistado têm exatamente os mesmos direitos: a lista
+  // que TODOS os consumidores leem (validação, resolver, pins) é a união.
+  const specialistAircraft = [...new Set([...earnedSpecialistAircraft, ...grantedAircraft])];
 
   const pointsBalance = ledgerAgg._sum.delta ?? 0;
   const couponIssuedCents = issuedAgg._sum.amountCents ?? 0;
@@ -113,12 +140,14 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
   // saldo convertido, nunca abaixo de zero.
   const couponCreditCents = Math.max(0, pointsBalance * HUB_CREDIT_CENTS_PER_POINT);
 
-  const isAdmin = isAdminEmail(user.email);
+  const isAdmin = isAdminEmail(user.email) || dbAdmin;
   const isFoundingModerator = isAdmin || founding;
   return {
     validatedTotal: validations.length,
     validatedByAircraft,
     specialistAircraft,
+    earnedSpecialistAircraft,
+    grantedSpecialistAircraft: grantedAircraft,
     pointsBalance,
     couponCreditCents,
     couponIssuedCents,
