@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useEffect, useMemo, useState } from 'react';
-import Link from 'next/link';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -29,9 +28,9 @@ const MONTHLY_PRICE: Record<LicenseId, string> = {
   regs: 'C$4.99',
 };
 
-// Licence clicks land on the licence HOME menu everywhere (modules +
-// logbook; the licence Study Hub is one tap deeper from there) — the same
-// target the Study Hub cards use.
+// Licence homes (kept in the data model; navigation to them lives on
+// the Study Hub cards — the plans cards below carry no nav buttons, one
+// button per destination per screen).
 const LICENSE_HREF: Record<LicenseId, string> = {
   regs: ROUTES.regs,
   m: ROUTES.m,
@@ -173,8 +172,8 @@ function ChoosePlan({
  * "My plans" — the plan-management half of the former Student Area, folded
  * into the Study Hub so the app has a single door. Same commerce behaviour
  * as the old /app/student page (set-plan for basic, Stripe checkout for
- * paid tiers, one-time and monthly); only the location and the licence
- * click targets changed.
+ * paid tiers, one-time and monthly). Plan state only: navigation to the
+ * licences lives on the Study Hub cards (one button per destination).
  */
 export default function PlansSection() {
   const { t } = useLang();
@@ -309,9 +308,6 @@ export default function PlansSection() {
               const owned = !!exp;
               const tier = (exp?.plan || 'basic') as PlanTier;
 
-              // Safety: never let an undefined href crash the page
-              const safeHref = lic.href || ROUTES.appHub;
-
               return (
                 <Card
                   key={lic.id}
@@ -355,16 +351,11 @@ export default function PlansSection() {
                         )}
                       </div>
 
-                      {/* ✅ Important: if not owned, do NOT render <Link> */}
-                      {owned ? (
-                        <Button
-                          asChild
-                          size="sm"
-                          className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-                        >
-                          <Link href={safeHref}>{t('apOpen')}</Link>
-                        </Button>
-                      ) : (
+                      {/* Navigation to the licence lives on the Study
+                          Hub cards above — one button per destination
+                          per screen. This section is plan state only;
+                          unowned cards keep a disabled state indicator. */}
+                      {owned ? null : (
                         <Button
                           size="sm"
                           className="border border-[#d7dee8] bg-white text-[#64748b]"
@@ -376,32 +367,14 @@ export default function PlansSection() {
                     </div>
                   </CardHeader>
 
-                  <CardContent className="space-y-3 px-5 pb-4 pt-0">
-                    {!owned ? (
+                  {!owned ? (
+                    <CardContent className="space-y-3 px-5 pb-4 pt-0">
                       <ChoosePlan
                         licenseId={lic.id}
                         onDone={() => refresh(true)}
                       />
-                    ) : (
-                      <div className="flex flex-col gap-2 sm:flex-row">
-                        <Button
-                          variant="outline"
-                          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
-                          onClick={() => refresh(true)}
-                          disabled={refreshing}
-                        >
-                          {t('plRefreshStatus')}
-                        </Button>
-
-                        <Button
-                          asChild
-                          className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-                        >
-                          <Link href={safeHref}>{t('plGoToLicence')}</Link>
-                        </Button>
-                      </div>
-                    )}
-                  </CardContent>
+                    </CardContent>
+                  ) : null}
                 </Card>
               );
             })}

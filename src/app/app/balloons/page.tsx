@@ -14,7 +14,6 @@ import {
   CardContent,
   CardFooter,
 } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
 
 export default function BalloonsMenuPage() {
   return (
@@ -73,13 +72,11 @@ export default function BalloonsMenuPage() {
               </CardContent>
 
               <CardFooter>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="w-full border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-                >
+                {/* Visual label only — the whole card is the Link
+                    (one control per destination). */}
+                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                   Open Study Hub
-                </Button>
+                </div>
               </CardFooter>
             </div>
           </Card>
@@ -118,13 +115,11 @@ export default function BalloonsMenuPage() {
               </CardContent>
 
               <CardFooter>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="w-full border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-                >
+                {/* Visual label only — the whole card is the Link
+                    (one control per destination). */}
+                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                   Open Balloons Logbook
-                </Button>
+                </div>
               </CardFooter>
             </div>
           </Card>

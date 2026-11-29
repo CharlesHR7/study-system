@@ -6,7 +6,6 @@ import Link from 'next/link';
 import {
   Wrench,
   FileText,
-  ArrowLeft,
   BookOpen,
   ClipboardList,
   ShieldCheck,
@@ -15,7 +14,6 @@ import {
 } from 'lucide-react';
 
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import { ROUTES } from '@/lib/routes';
@@ -40,18 +38,6 @@ export default function MMenuPage() {
             REGS) or open the TC-style logbook.
           </p>
         </div>
-
-        <Button
-          asChild
-          variant="outline"
-          size="sm"
-          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-        >
-          <Link href={ROUTES.appHub} className="flex items-center gap-2">
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
-        </Button>
       </div>
 
       {/* Primary actions */}
@@ -89,15 +75,11 @@ export default function MMenuPage() {
               </CardContent>
 
               <CardFooter>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="w-full border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-                  type="button"
-                  tabIndex={-1}
-                >
+                {/* Visual label only — the whole card is the Link
+                    (one control per destination). */}
+                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                   Open M Hub
-                </Button>
+                </div>
               </CardFooter>
             </div>
           </Card>

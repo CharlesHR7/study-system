@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Radio, BookOpen, ClipboardList, FileText } from 'lucide-react';
+import { Radio, BookOpen, ClipboardList, FileText } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -14,13 +14,10 @@ import {
   CardContent,
   CardFooter,
 } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
 
 export default function EMenuPage() {
   const glassCard =
     'relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md';
-  const outlineBtn =
-    'border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]';
   const glassOverlays = (
     <>
     </>
@@ -45,13 +42,6 @@ export default function EMenuPage() {
             logbook.
           </p>
         </div>
-
-        <Button asChild variant="outline" size="sm" className={outlineBtn}>
-          <Link href={ROUTES.appHome} className="flex items-center gap-2">
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
-        </Button>
       </div>
 
       {/* Top cards */}
@@ -87,13 +77,11 @@ export default function EMenuPage() {
               </CardContent>
 
               <CardFooter>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className={'w-full ' + outlineBtn}
-                >
+                {/* Visual label only — the whole card is the Link
+                    (one control per destination). */}
+                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                   Open E Hub
-                </Button>
+                </div>
               </CardFooter>
             </div>
           </Card>
@@ -130,13 +118,11 @@ export default function EMenuPage() {
               </CardContent>
 
               <CardFooter>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className={'w-full ' + outlineBtn}
-                >
+                {/* Visual label only — the whole card is the Link
+                    (one control per destination). */}
+                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                   Open Logbook
-                </Button>
+                </div>
               </CardFooter>
             </div>
           </Card>

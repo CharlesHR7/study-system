@@ -52,10 +52,10 @@ export default function AppLayout({
     <div className="min-h-screen relative">
       {/* Top App Header */}
       <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0b1e3a]">
-        <div className="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
+        <div className="mx-auto max-w-7xl px-4 py-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
           {/* Left: Brand */}
-          <Link href={ROUTES.appHome} className="flex items-center gap-2">
-            <div className="h-9 w-9 rounded-xl border border-white/15 bg-white/10 flex items-center justify-center overflow-hidden">
+          <Link href={ROUTES.appHome} className="flex items-center gap-2 min-w-0">
+            <div className="h-9 w-9 shrink-0 rounded-xl border border-white/15 bg-white/10 flex items-center justify-center overflow-hidden">
               {/* ✅ Your logo in public/home/logo.svg */}
               <img
                 src="/home/logo.svg"
@@ -64,16 +64,16 @@ export default function AppLayout({
               />
             </div>
 
-            <div className="leading-tight">
+            <div className="leading-tight min-w-0">
               <div className="text-sm font-semibold text-white">AME ONE</div>
-              <div className="text-[11px] text-white/60">
+              <div className="text-[11px] text-white/60 truncate">
                 {t('platformTagline')}
               </div>
             </div>
           </Link>
 
           {/* Right: Actions */}
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 min-w-0">
             <Button
               variant="ghost"
               size="sm"

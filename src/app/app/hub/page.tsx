@@ -9,7 +9,6 @@ import {
   Wind,
   Lock,
   Unlock,
-  CreditCard,
   RefreshCw,
   Search,
   ShieldCheck,
@@ -238,18 +237,15 @@ export default function StudyChooserPage() {
 
   return (
     <div className="space-y-6">
-      {/* Top actions + status */}
+      {/* Top actions + status — "My Plans" lives only in the global
+          header (one button per destination per screen); this bar keeps
+          the page's own Refresh action and any load error. */}
       <div className="flex items-center justify-between">
         <div className="text-xs text-[#334155]">
           {ready ? (
-            <>
-              {t('apPlansNote')}{' '}
-              <a href="#plans" className="text-[#0d213f] underline">
-                {t('myPlans')}
-              </a>
-              .
-              {error ? <span className="ml-3 text-red-700">{error}</span> : null}
-            </>
+            error ? (
+              <span className="text-red-700">{error}</span>
+            ) : null
           ) : (
             t('fbLoading')
           )}
@@ -267,18 +263,6 @@ export default function StudyChooserPage() {
               className={`h-4 w-4 mr-2 ${refreshing ? 'animate-spin' : ''}`}
             />
             {t('apRefresh')}
-          </Button>
-
-          <Button
-            asChild
-            variant="outline"
-            size="sm"
-            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-          >
-            <a href="#plans" className="flex items-center gap-2">
-              <CreditCard className="h-4 w-4" />
-              {t('myPlans')}
-            </a>
           </Button>
         </div>
       </div>

@@ -110,9 +110,6 @@ export default function AppHomePage() {
   const [q, setQ] = useState('');
 
   const footerLinks: Array<{ label: string; href: string }> = [
-    { label: 'About', href: ROUTES.about },
-    { label: 'Instructions', href: ROUTES.instructions },
-    { label: 'Help', href: ROUTES.help },
     { label: 'Terms', href: ROUTES.terms },
     { label: 'Privacy', href: ROUTES.privacy },
   ];
@@ -120,28 +117,14 @@ export default function AppHomePage() {
   return (
     <div className="py-2">
       <div className="max-w-6xl mx-auto space-y-6">
-        {/* Header */}
-        <div className="flex items-start justify-between gap-3">
-          <div className="space-y-1">
-            <div className="text-[#0d213f] text-2xl font-semibold tracking-tight">
-              AME ONE
-            </div>
-            <div className="text-[#64748b] text-sm">
-              Your study cockpit — faster, cleaner, more consistent.
-            </div>
+        {/* Header — the single "Go to Study" control lives in Quick
+            Actions below (one button per destination per screen). */}
+        <div className="space-y-1">
+          <div className="text-[#0d213f] text-2xl font-semibold tracking-tight">
+            AME ONE
           </div>
-
-          <div className="flex items-center gap-2">
-            <Button
-              asChild
-              variant="outline"
-              className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
-            >
-              <Link href={ROUTES.appHub}>
-                <BookOpen className="h-4 w-4 mr-2" />
-                {t('apGoStudy')}
-              </Link>
-            </Button>
+          <div className="text-[#64748b] text-sm">
+            Your study cockpit — faster, cleaner, more consistent.
           </div>
         </div>
 

@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Hammer, FileText, ArrowLeft, BookOpen, ClipboardList } from 'lucide-react';
+import { Hammer, FileText, BookOpen, ClipboardList } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -14,7 +14,6 @@ import {
   CardContent,
   CardFooter,
 } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
 
 export default function SMenuPage() {
   return (
@@ -36,18 +35,6 @@ export default function SMenuPage() {
             control, NDT and repairs—plus a TC-style logbook for the S rating.
           </p>
         </div>
-
-        <Button
-          asChild
-          variant="outline"
-          size="sm"
-          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-        >
-          <Link href={ROUTES.appHub} className="flex items-center gap-2">
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
-        </Button>
       </div>
 
       {/* Primary actions */}
@@ -84,13 +71,11 @@ export default function SMenuPage() {
               </CardContent>
 
               <CardFooter>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="w-full border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-                >
+                {/* Visual label only — the whole card is the Link
+                    (one control per destination). */}
+                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                   Open S Hub
-                </Button>
+                </div>
               </CardFooter>
             </div>
           </Card>
@@ -128,13 +113,11 @@ export default function SMenuPage() {
               </CardContent>
 
               <CardFooter>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="w-full border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-                >
+                {/* Visual label only — the whole card is the Link
+                    (one control per destination). */}
+                <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                   Open Logbook
-                </Button>
+                </div>
               </CardFooter>
             </div>
           </Card>
