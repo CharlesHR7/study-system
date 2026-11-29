@@ -108,7 +108,7 @@ export default async function HubAircraftPage({
           </h1>
           <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
             <Link href={`/app/hub-one/${aircraft}/new`}>
-              <PenLine className="h-4 w-4 mr-2" /> <T k="hbShareFix" />
+              <PenLine className="h-4 w-4 mr-2" /> <T k="hbShareHub" />
             </Link>
           </Button>
         </div>
