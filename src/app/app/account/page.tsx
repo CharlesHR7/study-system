@@ -19,10 +19,11 @@ import { Badge } from '@/components/ui/badge';
 // Painel completo do usuário. Mostra SOMENTE o que o sistema guarda:
 // - Conta: User (nome/e-mail/criado em) — o schema NÃO guarda o provedor
 //   de login (e-mail × Google), então nenhum método é exibido.
-// - Acessos/compras: LicenseEntitlement (plano + grantedAt) e
-//   ReviewerGrant (com expiração real). O schema NÃO guarda valor pago,
-//   tipo de plano (único × mensal) nem expiração do passe — por isso a
-//   lista mostra "ativo desde", sem valores nem vencimentos inventados.
+// - Acessos/compras: LicenseEntitlement e ReviewerGrant (com
+//   expiração real). Desde 29/nov/2026 o webhook grava tipo de plano
+//   (único × mensal), valor pago e expiresAt do passe — a lista mostra
+//   "ativo desde", "válido até" e o valor quando a compra os gravou;
+//   compras anteriores a isso seguem sem valor/vencimento (null).
 // - Faturamento: portal hospedado do Stripe (métodos, faturas, cancelar
 //   mensal). Status/renovação da assinatura vivem só no Stripe.
 // - Hub One: perfil calculado das tabelas (getHubProfile no servidor).
@@ -39,6 +40,11 @@ type AccountData = {
     plan: 'basic' | 'standard' | 'premium';
     logbook: boolean;
     grantedAt: string | null;
+    planType: string | null;
+    expiresAt: string | null;
+    amountCents: number | null;
+    currency: string | null;
+    logbookExpiresAt: string | null;
   }[];
   reviewer: { active: boolean; grantedAt?: string; expiresAt?: string };
   hub: {
@@ -191,6 +197,24 @@ export default function MyAccountPage() {
     return id;
   };
 
+  const fmtMoney = (cents: number | null, currency: string | null): string | null => {
+    if (cents === null || cents === undefined) return null;
+    try {
+      return new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA', {
+        style: 'currency',
+        currency: (currency || 'cad').toUpperCase(),
+      }).format(cents / 100);
+    } catch {
+      return null;
+    }
+  };
+
+  const planTypeLabel = (planType: string | null): string | null => {
+    if (planType === 'monthly') return t('acnPlanMonthly');
+    if (planType === 'one-time') return t('acnPlanOneTime');
+    return null;
+  };
+
   const paidItems = (data?.access ?? []).filter((a) => a.plan === 'premium');
   const standaloneLogbook = (data?.access ?? [])
     .filter((a) => a.logbook && a.plan !== 'premium')
@@ -296,10 +320,17 @@ export default function MyAccountPage() {
                       <span className="text-sm font-medium text-[#0d213f]">{licenceTitle(a.licenseId)}</span>
                       <span className="flex items-center gap-2 text-xs text-[#64748b]">
                         <Badge className="rounded-full border border-amber-300 bg-amber-100 text-amber-800">PREMIUM</Badge>
+                        {planTypeLabel(a.planType) && <span>{planTypeLabel(a.planType)}</span>}
+                        {fmtMoney(a.amountCents, a.currency) && (
+                          <span>{fmtMoney(a.amountCents, a.currency)}</span>
+                        )}
                         {fmtDate(a.grantedAt) ? (
                           <span>{t('acnActiveSince')} {fmtDate(a.grantedAt)}</span>
                         ) : (
                           <span>{t('acnStatusActive')}</span>
+                        )}
+                        {fmtDate(a.expiresAt) && (
+                          <span>· {t('acnValidUntil')} {fmtDate(a.expiresAt)}</span>
                         )}
                       </span>
                     </li>
@@ -312,6 +343,9 @@ export default function MyAccountPage() {
                         {fmtDate(standaloneLogbook.grantedAt)
                           ? `${t('acnActiveSince')} ${fmtDate(standaloneLogbook.grantedAt)}`
                           : t('acnStatusActive')}
+                        {fmtDate(standaloneLogbook.logbookExpiresAt)
+                          ? ` · ${t('acnValidUntil')} ${fmtDate(standaloneLogbook.logbookExpiresAt)}`
+                          : ''}
                       </span>
                     </li>
                   )}

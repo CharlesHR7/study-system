@@ -13,10 +13,11 @@ import { hubLevelLabel } from '@/lib/hub/constants';
 // banco) e a existência de um cliente Stripe pra fatura.
 //
 // Lacunas conhecidas do schema (não inventar na UI):
-// - LicenseEntitlement NÃO guarda valor pago, tipo de plano
-//   (único × mensal) nem data de expiração do passe — só grantedAt.
 // - User NÃO guarda o provedor de login (e-mail × Google).
-// - Assinaturas mensais vivem só no Stripe (status/renovação = portal).
+// - Assinaturas mensais vivem no Stripe (status = portal), mas a
+//   vigência gravada pelo webhook (planType/expiresAt/amountCents) é
+//   exibida aqui. Bundle: amountCents é o total da sessão, repetido em
+//   cada linha de licença do pacote (não somar as linhas).
 
 async function getUserIdOrNull() {
   const cookie = (await cookies()).get('ameone_session')?.value;
@@ -45,7 +46,17 @@ export async function GET() {
   const [accessRows, reviewerGrant, logbookRows, hubProfile] = await Promise.all([
     prisma.licenseEntitlement.findMany({
       where: { userId },
-      select: { licenseId: true, plan: true, logbook: true, grantedAt: true },
+      select: {
+        licenseId: true,
+        plan: true,
+        logbook: true,
+        grantedAt: true,
+        planType: true,
+        expiresAt: true,
+        amountCents: true,
+        currency: true,
+        logbookExpiresAt: true,
+      },
       orderBy: { grantedAt: 'asc' },
     }),
     prisma.reviewerGrant.findFirst({
@@ -97,6 +108,11 @@ export async function GET() {
       plan: r.plan,
       logbook: !!r.logbook,
       grantedAt: r.grantedAt ? r.grantedAt.toISOString() : null,
+      planType: r.planType ?? null,
+      expiresAt: r.expiresAt ? r.expiresAt.toISOString() : null,
+      amountCents: r.amountCents ?? null,
+      currency: r.currency ?? null,
+      logbookExpiresAt: r.logbookExpiresAt ? r.logbookExpiresAt.toISOString() : null,
     })),
     reviewer: reviewerGrant
       ? {

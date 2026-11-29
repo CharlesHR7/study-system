@@ -117,6 +117,14 @@ model LicenseEntitlement {
 
   grantedAt DateTime         @default(now())
 
+  // Compra (gravados pelo webhook do Stripe; linhas basic/legadas e
+  // concessões manuais ficam null = sem relógio registrado):
+  planType         String?   // "one-time" | "monthly" (passe) — logbook avulso usa logbookExpiresAt
+  expiresAt        DateTime? // fim da vigência do passe: único = grantedAt + 12 meses; mensal = fim do período da assinatura
+  amountCents      Int?      // valor pago na sessão de checkout que concedeu o passe
+  currency         String?   // moeda do pagamento (ex.: "cad")
+  logbookExpiresAt DateTime? // relógio próprio do logbook avulso (assinatura anual C$49)
+
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@unique([userId, licenseId])

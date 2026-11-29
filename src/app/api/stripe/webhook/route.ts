@@ -3,6 +3,37 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getStripe, ALL_LICENCES } from '@/lib/stripe';
 
 // Webhook do Stripe: pagamento confirmado -> libera a licença (plano premium + logbook).
+//
+// Desde 29/nov/2026 a concessão grava o relógio da compra na linha
+// LicenseEntitlement: planType ("one-time" | "monthly"), expiresAt
+// (passe único = compra + 12 meses; mensal = fim do período vigente da
+// assinatura), amountCents/currency da sessão. O logbook avulso
+// (assinatura anual) grava o próprio relógio em logbookExpiresAt.
+// Linhas sem esses campos (basic/legadas) = sem expiração registrada.
+
+function plusTwelveMonths(from: Date): Date {
+  const d = new Date(from);
+  d.setUTCMonth(d.getUTCMonth() + 12);
+  return d;
+}
+
+// current_period_end: nas APIs novas do Stripe ele mora no item da
+// assinatura; nas antigas, na própria assinatura. Aceita os dois.
+function subscriptionPeriodEnd(sub: any): Date | null {
+  const sec = sub?.current_period_end ?? sub?.items?.data?.[0]?.current_period_end;
+  return typeof sec === 'number' && Number.isFinite(sec) ? new Date(sec * 1000) : null;
+}
+
+async function retrievePeriodEnd(stripe: any, subscriptionId: unknown): Promise<Date | null> {
+  if (typeof subscriptionId !== 'string' || !subscriptionId) return null;
+  try {
+    const sub = await stripe.subscriptions.retrieve(subscriptionId);
+    return subscriptionPeriodEnd(sub);
+  } catch {
+    return null;
+  }
+}
+
 export async function POST(req: NextRequest) {
   const stripe = getStripe();
   const secret = process.env.STRIPE_WEBHOOK_SECRET;
@@ -30,23 +61,93 @@ export async function POST(req: NextRequest) {
     }
     const userId = s?.metadata?.userId;
     const licence = s?.metadata?.licence;
+    const planType: string =
+      s?.metadata?.planType ?? (s?.mode === 'subscription' ? 'subscription' : 'one-time');
+    const amountCents: number | null =
+      typeof s?.amount_total === 'number' ? s.amount_total : null;
+    const currency: string | null = typeof s?.currency === 'string' ? s.currency : null;
+
     if (userId && licence === 'logbook') {
-      // Plano avulso do logbook: liga o logbook em todas as licenças,
-      // sem mudar o plano de estudos de nenhuma.
+      // Plano avulso do logbook (assinatura anual): liga o logbook em
+      // todas as licenças, sem mudar o plano de estudos de nenhuma, e
+      // grava o fim do período vigente no relógio próprio do logbook.
+      const logbookExpiresAt = await retrievePeriodEnd(stripe, s?.subscription);
       for (const licenseId of ALL_LICENCES) {
         await prisma.licenseEntitlement.upsert({
           where: { userId_licenseId: { userId, licenseId } },
-          update: { logbook: true },
-          create: { userId, licenseId, plan: 'basic', logbook: true },
+          update: { logbook: true, ...(logbookExpiresAt ? { logbookExpiresAt } : {}) },
+          create: { userId, licenseId, plan: 'basic', logbook: true, logbookExpiresAt },
         });
       }
     } else if (userId && licence) {
       const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
+      const now = new Date();
+      // Mensal: a vigência é o fim do período vigente da assinatura
+      // (renovações chegam por customer.subscription.updated). Único
+      // (licenças E FAM One): 12 meses a partir da compra.
+      let expiresAt: Date | null = null;
+      if (planType === 'monthly') {
+        expiresAt = await retrievePeriodEnd(stripe, s?.subscription);
+      } else {
+        expiresAt = plusTwelveMonths(now);
+      }
       for (const licenseId of targets) {
+        const existing = await prisma.licenseEntitlement.findUnique({
+          where: { userId_licenseId: { userId, licenseId } },
+          select: { plan: true, expiresAt: true },
+        });
+        // Nova concessão (sem linha, linha não-premium ou passe já
+        // vencido) reinicia o "ativo desde"; renovação de passe vigente
+        // preserva o grantedAt original.
+        const isNewGrant =
+          !existing ||
+          existing.plan !== 'premium' ||
+          (existing.expiresAt !== null && existing.expiresAt.getTime() <= now.getTime());
         await prisma.licenseEntitlement.upsert({
           where: { userId_licenseId: { userId, licenseId } },
-          update: { plan: 'premium', logbook: true },
-          create: { userId, licenseId, plan: 'premium', logbook: true },
+          update: {
+            plan: 'premium',
+            logbook: true,
+            planType,
+            expiresAt,
+            amountCents,
+            currency,
+            ...(isNewGrant ? { grantedAt: now } : {}),
+          },
+          create: {
+            userId,
+            licenseId,
+            plan: 'premium',
+            logbook: true,
+            planType,
+            expiresAt,
+            amountCents,
+            currency,
+          },
+        });
+      }
+    }
+  }
+
+  if (event.type === 'customer.subscription.updated') {
+    // Renovação/mudança da assinatura: atualiza o fim da vigência com o
+    // novo current_period_end. Não muda plano — quem concede/rebaixa são
+    // checkout.session.completed e customer.subscription.deleted.
+    const sub: any = event.data.object;
+    const userId = sub?.metadata?.userId;
+    const licence = sub?.metadata?.licence;
+    const periodEnd = subscriptionPeriodEnd(sub);
+    if (userId && periodEnd) {
+      if (licence === 'logbook') {
+        await prisma.licenseEntitlement.updateMany({
+          where: { userId, logbook: true },
+          data: { logbookExpiresAt: periodEnd },
+        });
+      } else if (licence && (licence === 'bundle' || ALL_LICENCES.includes(licence))) {
+        const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
+        await prisma.licenseEntitlement.updateMany({
+          where: { userId, licenseId: { in: targets }, planType: 'monthly' },
+          data: { expiresAt: periodEnd },
         });
       }
     }
@@ -66,14 +167,14 @@ export async function POST(req: NextRequest) {
       const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
       await prisma.licenseEntitlement.updateMany({
         where: { userId, licenseId: { in: targets } },
-        data: { plan: 'basic' },
+        data: { plan: 'basic', planType: null, expiresAt: null },
       });
     } else if (userId && (!licence || licence === 'logbook')) {
       // Comportamento original: assinatura do logbook avulso encerrada —
       // desliga o logbook das linhas basic (quem tem passe premium mantém).
       await prisma.licenseEntitlement.updateMany({
         where: { userId, plan: 'basic' },
-        data: { logbook: false },
+        data: { logbook: false, logbookExpiresAt: null },
       });
     }
   }

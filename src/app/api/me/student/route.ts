@@ -5,6 +5,7 @@ import { cookies } from 'next/headers';
 import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
 import { isAdminEmail } from '@/lib/adminAuth';
+import { defaultLicenseExperience, effectiveEntitlement } from '@/lib/planEntitlements';
 import { FAM_COURSES } from '@/lib/fam/courses';
 
 function norm(s: string) {
@@ -53,6 +54,11 @@ export async function GET() {
       test: true,
       logbook: true,
       grantedAt: true,
+      planType: true,
+      expiresAt: true,
+      amountCents: true,
+      currency: true,
+      logbookExpiresAt: true,
     },
   });
 
@@ -65,18 +71,58 @@ export async function GET() {
       test: string;
       logbook: boolean;
       grantedAt: string | null;
+      planType: string | null;
+      expiresAt: string | null;
+      amountCents: number | null;
+      currency: string | null;
     }
   > = {};
 
+  const LICENCE_IDS = ['m', 'e', 's', 'balloons', 'regs'];
   for (const r of licRows) {
-    licenseEntitlements[norm(r.licenseId)] = {
-      plan: r.plan,
-      flashcards: r.flashcards,
-      practice: r.practice,
-      test: r.test,
-      logbook: !!r.logbook,
+    const key = norm(r.licenseId);
+    const meta = {
       grantedAt: r.grantedAt ? r.grantedAt.toISOString() : null,
+      planType: r.planType ?? null,
+      expiresAt: r.expiresAt ? r.expiresAt.toISOString() : null,
+      amountCents: r.amountCents ?? null,
+      currency: r.currency ?? null,
     };
+    if (LICENCE_IDS.includes(key)) {
+      // Vigência do passe: vencido → a experiência emitida é a basic
+      // (o cliente segue o payload). FAM One não entra aqui: a
+      // expiração é gravada, mas a vigência FAM não é aplicada por ora.
+      const eff = effectiveEntitlement(r);
+      if (eff.expired) {
+        const basic = defaultLicenseExperience('basic');
+        licenseEntitlements[key] = {
+          plan: basic.plan,
+          flashcards: basic.flashcards,
+          practice: basic.practice,
+          test: basic.test,
+          logbook: eff.logbook,
+          ...meta,
+        };
+        continue;
+      }
+      licenseEntitlements[key] = {
+        plan: r.plan,
+        flashcards: r.flashcards,
+        practice: r.practice,
+        test: r.test,
+        logbook: eff.logbook,
+        ...meta,
+      };
+    } else {
+      licenseEntitlements[key] = {
+        plan: r.plan,
+        flashcards: r.flashcards,
+        practice: r.practice,
+        test: r.test,
+        logbook: !!r.logbook,
+        ...meta,
+      };
+    }
   }
 
   // IMPORTANT: do NOT auto-grant default access.
@@ -117,6 +163,10 @@ export async function GET() {
         test: 'unlimited',
         logbook: true,
         grantedAt: null,
+        planType: null,
+        expiresAt: null,
+        amountCents: null,
+        currency: null,
       };
     }
 

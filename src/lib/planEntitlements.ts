@@ -15,7 +15,48 @@ export type LicenseExperience = {
   logbook: boolean;
   /** ISO date the current row was granted (API payload only). */
   grantedAt?: string | null;
+  /** Purchase data recorded by the Stripe webhook (API payload only). */
+  planType?: string | null;
+  expiresAt?: string | null;
+  amountCents?: number | null;
+  currency?: string | null;
 };
+
+export type EntitlementClock = {
+  plan: PlanTier;
+  logbook: boolean;
+  expiresAt?: Date | string | null;
+  logbookExpiresAt?: Date | string | null;
+};
+
+/**
+ * Vigência real de uma linha LicenseEntitlement. Margem zero: no instante
+ * de `expiresAt` o passe não vale mais. Linhas sem relógio (expiresAt
+ * null — basic, legadas, concessões manuais) nunca expiram aqui.
+ * O logbook tem relógio próprio (assinatura avulso): vale pelo passe
+ * vigente OU pelo seu próprio período, o que estiver ativo.
+ */
+export function effectiveEntitlement(
+  row: EntitlementClock,
+  now: Date = new Date(),
+): { plan: PlanTier; logbook: boolean; expired: boolean } {
+  const expMs = row.expiresAt ? new Date(row.expiresAt).getTime() : null;
+  const expired = expMs !== null && expMs <= now.getTime();
+  const plan: PlanTier = expired ? 'basic' : row.plan;
+
+  let logbook = !!row.logbook;
+  if (logbook) {
+    const lbMs = row.logbookExpiresAt ? new Date(row.logbookExpiresAt).getTime() : null;
+    if (lbMs !== null) {
+      logbook = lbMs > now.getTime() || plan !== 'basic';
+    } else if (expired) {
+      // O logbook veio junto do passe que venceu e não tem relógio próprio.
+      logbook = false;
+    }
+  }
+
+  return { plan, logbook, expired };
+}
 
 // Central mapping (no complicated counters in DB)
 export function experienceForPlan(plan: PlanTier): Omit<LicenseExperience, 'plan'> {

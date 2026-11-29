@@ -51,6 +51,11 @@ export async function POST(req: Request) {
       practice: exp.practice,
       test: exp.test,
       logbook: exp.logbook,
+      // Voltar ao basic encerra o relógio da compra (o valor pago fica
+      // como histórico da compra).
+      planType: null,
+      expiresAt: null,
+      logbookExpiresAt: null,
     },
     create: {
       userId: session.userId,

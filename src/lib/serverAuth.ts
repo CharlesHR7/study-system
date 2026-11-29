@@ -19,6 +19,7 @@ import { cookies } from 'next/headers';
 import { prisma } from '@/lib/prisma';
 import { verifySignedSession } from '@/lib/auth';
 import { isAdminEmail } from '@/lib/adminAuth';
+import { effectiveEntitlement } from '@/lib/planEntitlements';
 import { FAM_COURSES, isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
 
 export type SessionUser = { id: string; email: string };
@@ -52,15 +53,23 @@ export type UserAccess = {
 export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
   const rows = await prisma.licenseEntitlement.findMany({
     where: { userId: user.id },
-    select: { licenseId: true, plan: true, logbook: true },
+    select: { licenseId: true, plan: true, logbook: true, expiresAt: true, logbookExpiresAt: true },
   });
 
+  const LICENCES = ['m', 'e', 's', 'balloons', 'regs'];
   const licenseEntitlements: Record<string, LicenceAccess> = {};
   for (const r of rows) {
-    licenseEntitlements[String(r.licenseId).trim().toLowerCase()] = {
-      plan: r.plan,
-      logbook: !!r.logbook,
-    };
+    const key = String(r.licenseId).trim().toLowerCase();
+    if (LICENCES.includes(key)) {
+      // Vigência: passe vencido (expiresAt no passado) cai pra basic.
+      // Linhas sem relógio (null) nunca expiram. FAM One: a expiração é
+      // gravada na compra, mas a vigência dela NÃO é aplicada aqui
+      // (acesso FAM segue permanente por ora — decisão registrada).
+      const eff = effectiveEntitlement(r);
+      licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
+    } else {
+      licenseEntitlements[key] = { plan: r.plan, logbook: !!r.logbook };
+    }
   }
 
   const isAdmin = isAdminEmail(user.email);
