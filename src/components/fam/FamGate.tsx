@@ -107,6 +107,11 @@ function LockedCard({ title, moduleNum }: { title: string; moduleNum: number }) 
             </div>
           </div>
 
+          {/* Familiarization ≠ certification — must be unmistakable at the point of sale */}
+          <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-xs text-[#92400e]">
+            {t('fmNotCertFull')}
+          </div>
+
           {note ? (
             <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-xs text-[#92400e]">
               {note}

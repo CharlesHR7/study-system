@@ -14,6 +14,7 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
       backLabel={t('fmBackToStudy')}
       maxWidthClass="max-w-6xl"
     >
+      <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
       {children}
     </AppShell>
   );

@@ -44,6 +44,11 @@ export default function FamCatalogPage() {
         </p>
       </div>
 
+      {/* Familiarization ≠ certification notice */}
+      <div className="callout-amber text-sm" role="note">
+        {t('fmNotCertFull')}
+      </div>
+
       {/* Live course */}
       <Link href={ROUTES.famA220} className="block">
         <Card className="relative h-full cursor-pointer overflow-hidden rounded-[30px] border-[#d7dee8] bg-white shadow-sm transition-all hover:bg-[#f7f8fa] hover:shadow-md">

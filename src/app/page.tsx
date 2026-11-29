@@ -425,6 +425,9 @@ export default function HomePage() {
             }
             sub={t('hmFamSub')}
           />
+          <p className="text-xs font-medium text-[#92400e]">
+            {t('fmNotCertShort')}
+          </p>
           <div className="grid gap-6 md:grid-cols-[1fr_auto] items-start">
             <div className="space-y-4">
               <div className="grid gap-3 sm:grid-cols-2">

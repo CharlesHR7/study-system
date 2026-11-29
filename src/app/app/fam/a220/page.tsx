@@ -71,6 +71,11 @@ export default function FamA220CoursePage() {
         </div>
       </div>
 
+      {/* Familiarization ≠ certification notice */}
+      <div className="callout-amber text-sm" role="note">
+        {t('fmNotCertFull')}
+      </div>
+
       {/* Modules */}
       <div className="space-y-4">
         {FAM_MODULES.map((m) => {
