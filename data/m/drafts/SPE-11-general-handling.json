@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "SPX-110-001",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Eye protection is mandatory when grinding, drilling or using compressed air in the shop because",
+  "options": [
+   {
+    "id": "A",
+    "text": "these tasks throw particles at high speed, and eye injuries from swarf and debris are among the most common and most preventable workshop injuries."
+   },
+   {
+    "id": "B",
+    "text": "management prefers a uniform appearance."
+   },
+   {
+    "id": "C",
+    "text": "ordinary glasses provide complete protection by themselves."
+   },
+   {
+    "id": "D",
+    "text": "particles in a workshop are too slow to harm eyes."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The rule follows the hazard: high-velocity debris plus unprotected eyes. Approved safety glasses/goggles with side protection are the control.",
+   "whyOthersAreWrong": {
+    "B": "Appearance is not a safety reason.",
+    "C": "Street glasses lack impact rating and side shields.",
+    "D": "Grinding and air jets accelerate particles to injurious speeds."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-002",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Loose clothing, jewellery and long hair are prohibited near rotating machinery because",
+  "options": [
+   {
+    "id": "A",
+    "text": "they make the worker look untidy."
+   },
+   {
+    "id": "B",
+    "text": "they can be caught and draw the wearer into the machine faster than they can react."
+   },
+   {
+    "id": "C",
+    "text": "rotating machines damage jewellery value."
+   },
+   {
+    "id": "D",
+    "text": "they interfere with radio reception in the shop."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Entanglement is a classic fatal mechanism with lathes, drills and grinders; the control is removal/restraint before starting work.",
+   "whyOthersAreWrong": {
+    "A": "The rule is about injury mechanics, not tidiness.",
+    "C": "Property damage is trivial next to the injury risk.",
+    "D": "Radios are irrelevant to the hazard."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-003",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before working on a system with stored energy (hydraulic accumulators, springs, pressurized tires), the technician must",
+  "options": [
+   {
+    "id": "A",
+    "text": "work quickly before the energy dissipates."
+   },
+   {
+    "id": "B",
+    "text": "assume shutdown removes all pressure automatically."
+   },
+   {
+    "id": "C",
+    "text": "release or isolate the stored energy per the manual and verify the system is safe — pressure can injure or kill long after the aircraft is shut down."
+   },
+   {
+    "id": "D",
+    "text": "rely on gloves as the only protection."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Stored energy is invisible: accumulators, struts and spring packs stay live on a 'dead' aircraft until deliberately made safe.",
+   "whyOthersAreWrong": {
+    "A": "Speed increases risk; the energy does not conveniently leave on its own.",
+    "B": "Many systems retain pressure by design after shutdown.",
+    "D": "Gloves do not protect against high-pressure injection or released springs."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-004",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compressed air used for cleaning must be handled so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "it is always used at maximum line pressure for best cleaning."
+   },
+   {
+    "id": "B",
+    "text": "blowing dust off overalls while worn is recommended practice."
+   },
+   {
+    "id": "C",
+    "text": "ear protection is never needed with air nozzles."
+   },
+   {
+    "id": "D",
+    "text": "it is never directed at the body or used to clean skin/clothing, and the pressure/method follow shop safety rules — air can drive debris into eyes and even into the bloodstream through broken skin."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air jets are tools with real injury mechanisms (eye damage, air embolism, noise); approved nozzles, PPE and technique are the controls.",
+   "whyOthersAreWrong": {
+    "A": "Maximum pressure increases every one of those hazards.",
+    "B": "Cleaning clothing on the body is a specifically prohibited practice.",
+    "C": "Air nozzles are loud enough to require hearing protection."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-005",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A heavy component such as a wheel or battery should be moved and installed using",
+  "options": [
+   {
+    "id": "A",
+    "text": "mechanical aids (hoists, jacks, dollies) and team lifting with a planned lift, rather than one person straining — most shop back injuries come from routine manual handling."
+   },
+   {
+    "id": "B",
+    "text": "the strongest person available, working alone."
+   },
+   {
+    "id": "C",
+    "text": "a quick lift before the weight is felt."
+   },
+   {
+    "id": "D",
+    "text": "rolling it across the floor in all cases."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Manual-handling injuries are cumulative and common; the aid and the plan are the professional method, not a shortcut.",
+   "whyOthersAreWrong": {
+    "B": "One-person heroics are the injury pattern being avoided.",
+    "C": "Rushing a lift removes control of the load.",
+    "D": "Rolling suits some items but damages others and is not a universal method."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-006",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Spilled oil or hydraulic fluid on the shop floor must be cleaned up immediately because it creates",
+  "options": [
+   {
+    "id": "A",
+    "text": "only an appearance problem for visitors."
+   },
+   {
+    "id": "B",
+    "text": "a slip hazard and a fire/environmental hazard; 'clean as you go' also keeps contamination out of aircraft systems and components."
+   },
+   {
+    "id": "C",
+    "text": "a useful lubricant for moving equipment."
+   },
+   {
+    "id": "D",
+    "text": "no hazard if the spill is small."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Housekeeping is a safety system: slips are a top injury cause, and spilled fluids near open systems invite contamination.",
+   "whyOthersAreWrong": {
+    "A": "The hazards are injury and fire, not appearances.",
+    "C": "Floor lubricant is exactly the slip mechanism to avoid.",
+    "D": "Small spills injure just as effectively as large ones."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-007",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection – Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection – Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The three elements that must be present together for a fire to exist are",
+  "options": [
+   {
+    "id": "A",
+    "text": "fuel, carbon dioxide and light."
+   },
+   {
+    "id": "B",
+    "text": "wood, paper and cloth."
+   },
+   {
+    "id": "C",
+    "text": "fuel, oxygen (air) and heat — removing any one extinguishes the fire, which is the basis of all extinguishing methods."
+   },
+   {
+    "id": "D",
+    "text": "smoke, flame and ash."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Fire Protection and Ground Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The fire triangle explains every agent: cooling removes heat, smothering removes oxygen, and shutting off fuel starves the fire.",
+   "whyOthersAreWrong": {
+    "A": "Carbon dioxide is an extinguishing agent, not a requirement for fire.",
+    "B": "Those are examples of one class of fuel, not the elements.",
+    "D": "Smoke/flame/ash are products and signs of fire, not its requirements."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-008",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection – Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection – Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ramp, a pool of spilled aviation gasoline catches fire beside a parked aircraft. For choosing the correct extinguisher, this burning-liquid event belongs to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Class A, fought with water first."
+   },
+   {
+    "id": "B",
+    "text": "Class D, fought with sand only."
+   },
+   {
+    "id": "C",
+    "text": "Class C, because fuel is stored near electrics."
+   },
+   {
+    "id": "D",
+    "text": "Class B (flammable liquids), fought with foam, dry chemical or CO2 — never with a straight water jet, which spreads the burning liquid."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Fire Protection and Ground Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Classes group fires by fuel type so the agent matches: liquid fires need smothering/blanketing agents.",
+   "whyOthersAreWrong": {
+    "A": "Water is the Class A (ordinary combustibles) agent and is dangerous on liquid fires.",
+    "B": "Class D is combustible metals such as magnesium.",
+    "C": "Class C is energized electrical equipment; the fuel fire itself is Class B."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-009",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection – Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection – Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A carbon dioxide (CO2) extinguisher is a good choice for an electrical equipment fire because CO2",
+  "options": [
+   {
+    "id": "A",
+    "text": "is non-conductive and leaves no residue to damage the equipment, displacing oxygen around the fire — though it has limited cooling and is hazardous in confined spaces."
+   },
+   {
+    "id": "B",
+    "text": "conducts electricity safely to ground."
+   },
+   {
+    "id": "C",
+    "text": "cools metal better than water in all cases."
+   },
+   {
+    "id": "D",
+    "text": "can be breathed safely at extinguishing concentrations."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Fire Protection and Ground Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "CO2's cleanliness suits avionics/electrical fires; its limits (re-ignition risk, asphyxiation) are part of correct selection and use.",
+   "whyOthersAreWrong": {
+    "B": "CO2 is used because it does NOT conduct.",
+    "C": "Its cooling effect is weak compared with water — a known limitation.",
+    "D": "At fire-fighting concentrations CO2 cannot sustain life; ventilation and care are required."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-010",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection – Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection – Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Burning magnesium (for example a wheel or gearbox casing fire) is a Class D fire and must be fought with",
+  "options": [
+   {
+    "id": "A",
+    "text": "water from the nearest hose, applied generously."
+   },
+   {
+    "id": "B",
+    "text": "a Class D dry-powder agent (or dry sand) that smothers the metal fire; water on burning magnesium causes violent reaction and hydrogen release."
+   },
+   {
+    "id": "C",
+    "text": "a standard foam extinguisher."
+   },
+   {
+    "id": "D",
+    "text": "CO2 only, in all quantities."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Fire Protection and Ground Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Metal fires burn at extreme temperatures and react with common agents; only the specific dry powders are rated for them.",
+   "whyOthersAreWrong": {
+    "A": "Water intensifies a magnesium fire dangerously.",
+    "C": "Foam is a liquid-fire agent and is not rated for metal fires.",
+    "D": "CO2 is not the Class D agent and is ineffective/dangerous on burning metal."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-011",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection – Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection – Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Oily rags and waste must be stored in a closed metal container and removed regularly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the rags are valuable and might be stolen."
+   },
+   {
+    "id": "B",
+    "text": "open rags make the hangar smell."
+   },
+   {
+    "id": "C",
+    "text": "oil-soaked materials can self-heat and ignite spontaneously (spontaneous combustion) in an open pile."
+   },
+   {
+    "id": "D",
+    "text": "regulations require metal containers for all waste including paper."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Fire Protection and Ground Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Oxidation of oil in a confined, insulated pile builds heat to ignition — a hangar fire cause that housekeeping completely prevents.",
+   "whyOthersAreWrong": {
+    "A": "Theft is not the fire-protection reason.",
+    "B": "Smell is incidental; ignition is the hazard.",
+    "D": "The metal-container rule targets oil/contamination-soaked materials specifically."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-012",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection – Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection – Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before hot work (welding, grinding) is done near an aircraft, fire prevention requires",
+  "options": [
+   {
+    "id": "A",
+    "text": "only a verbal warning to nearby staff."
+   },
+   {
+    "id": "B",
+    "text": "filling the fuel tanks completely in all cases."
+   },
+   {
+    "id": "C",
+    "text": "working as fast as possible to reduce exposure time."
+   },
+   {
+    "id": "D",
+    "text": "removing or protecting fuel and flammables, checking the area (including the other side of panels), and posting a fire watch with a suitable extinguisher at hand."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Fire Protection and Ground Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hot-work permits exist because sparks travel and smoulder unseen; preparation plus a dedicated fire watch is the proven control set.",
+   "whyOthersAreWrong": {
+    "A": "Warnings alone do not control ignition sources or fuel.",
+    "B": "Fuel state is managed per the task risk assessment, not by a blanket 'fill up' rule.",
+    "C": "Speed does not substitute for preparation and watch."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-013",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line – FOD and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line – FOD and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Foreign object damage (FOD) is best prevented on the ramp by",
+  "options": [
+   {
+    "id": "A",
+    "text": "controlling loose items: FOD walks, tool control, securing personal items, keeping the apron clean and reporting/retrieving anything dropped near an aircraft."
+   },
+   {
+    "id": "B",
+    "text": "painting loose objects bright colours."
+   },
+   {
+    "id": "C",
+    "text": "relying on engine intake suction to clear the ramp."
+   },
+   {
+    "id": "D",
+    "text": "checking for FOD only after an incident."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "FOD prevention is a system — housekeeping, tool accountability and vigilance — because one bolt in an intake or tire path can destroy an engine or worse.",
+   "whyOthersAreWrong": {
+    "B": "Colour does not stop ingestion or tire damage.",
+    "C": "Intake suction is the hazard itself, not a cleaning service.",
+    "D": "Prevention must precede damage; post-incident checks are investigation, not prevention."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-014",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line – FOD and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line – FOD and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The danger area in front of a running jet engine is hazardous because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the intake emits radiation."
+   },
+   {
+    "id": "B",
+    "text": "intake suction can pull in a person, clothing or loose objects from many feet away, and the hazard is invisible and increases rapidly close to the intake."
+   },
+   {
+    "id": "C",
+    "text": "the danger exists only when the engine is at takeoff power."
+   },
+   {
+    "id": "D",
+    "text": "standing directly in front is safe because the intake faces forward."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Personnel are killed by ingestion at idle power; published danger zones by type must be respected whenever an engine runs.",
+   "whyOthersAreWrong": {
+    "A": "The hazard is aerodynamic suction, not radiation.",
+    "C": "Ingestion accidents have occurred at low power settings.",
+    "D": "Directly ahead is precisely the ingestion zone."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-015",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line – FOD and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line – FOD and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Around a turning propeller, the safe rule is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "duck under the arc quickly when crossing."
+   },
+   {
+    "id": "B",
+    "text": "watch the blades carefully and time a crossing between them."
+   },
+   {
+    "id": "C",
+    "text": "treat the propeller as invisible and lethal: stay out of the arc plane, approach only from safe directions when permitted, and assume any engine may start or be turned unexpectedly."
+   },
+   {
+    "id": "D",
+    "text": "stand in the arc to guide the pilot by hand signals."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A running prop disc is nearly invisible; the controls are distance, routing and shutdown discipline, never timing or ducking.",
+   "whyOthersAreWrong": {
+    "A": "Crossing the arc at any height is prohibited practice.",
+    "B": "Blade passage frequency makes 'timing' a fatal illusion.",
+    "D": "Marshalling positions are offset from the arc for this reason."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-016",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line – FOD and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line – FOD and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When approaching a helicopter with rotors turning, personnel should",
+  "options": [
+   {
+    "id": "A",
+    "text": "approach from behind to stay out of the pilot's way."
+   },
+   {
+    "id": "B",
+    "text": "walk upright; blade height is constant."
+   },
+   {
+    "id": "C",
+    "text": "carry long objects vertically over the shoulder."
+   },
+   {
+    "id": "D",
+    "text": "approach from the front/side within the pilot's view, crouched below the disc plane, on the uphill side on a slope — and never approach from the rear because of the tail rotor."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The tail rotor is the classic killer — invisible and at head height; the front-quarter approach keeps the person visible and clear of it.",
+   "whyOthersAreWrong": {
+    "A": "The rear approach crosses the tail rotor arc.",
+    "B": "Blade sail in gusts makes disc height vary; crouching is mandatory.",
+    "C": "Long objects are carried low/horizontal to stay below the disc."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-017",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line – FOD and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line – FOD and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Loose articles such as hats, badges on lanyards and unsecured paperwork are controlled on the flight line because",
+  "options": [
+   {
+    "id": "A",
+    "text": "wind and jet blast/prop wash can strip them off and turn them into FOD or projectiles in intakes and propellers."
+   },
+   {
+    "id": "B",
+    "text": "they are against uniform dress codes only."
+   },
+   {
+    "id": "C",
+    "text": "paper cannot damage an engine."
+   },
+   {
+    "id": "D",
+    "text": "jet blast is too weak to move clothing."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Flight-line dress rules are FOD rules: anything detachable near running engines is a hazard, and paper/debris ingestion is real engine damage.",
+   "whyOthersAreWrong": {
+    "B": "The basis is safety, not appearance.",
+    "C": "Ingested paper and debris damage compressors and block passages.",
+    "D": "Blast and prop wash routinely throw unsecured items."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-018",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line – FOD and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line – FOD and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hearing protection is required around running engines and APUs because",
+  "options": [
+   {
+    "id": "A",
+    "text": "ear defenders make the noise louder."
+   },
+   {
+    "id": "B",
+    "text": "ramp noise levels cause permanent hearing damage with repeated exposure, and protection also requires staying alert to visual signals since verbal warnings may not be heard."
+   },
+   {
+    "id": "C",
+    "text": "noise on the ramp is annoying but never harmful."
+   },
+   {
+    "id": "D",
+    "text": "protection is needed only by the person starting the engine."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Noise-induced hearing loss is cumulative and irreversible; everyone in the noise zone — crew, marshallers, bystanders — is exposed.",
+   "whyOthersAreWrong": {
+    "A": "Properly fitted protection reduces sound at the ear.",
+    "C": "Ramp levels near jets/APUs exceed safe exposure limits.",
+    "D": "Exposure applies to all personnel in the area, not one operator."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-019",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft may be jacked only at",
+  "options": [
+   {
+    "id": "A",
+    "text": "any strong-looking frame under the fuselage."
+   },
+   {
+    "id": "B",
+    "text": "the landing gear axles in all cases."
+   },
+   {
+    "id": "C",
+    "text": "the manufacturer's designated jack points, using jacks of adequate, verified capacity, following the maintenance manual sequence."
+   },
+   {
+    "id": "D",
+    "text": "points chosen by the technician's experience."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 10 – Weight and Balance, Jacking and Leveling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Jack points are structure designed for concentrated lifting loads; lifting elsewhere can punch through or distort structure.",
+   "whyOthersAreWrong": {
+    "A": "'Strong-looking' is not engineering data.",
+    "B": "Axle jacking suits specific gear tasks only, per the manual.",
+    "D": "Experience does not override the published jacking procedure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-020",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When jacking an aircraft on multiple jacks, the aircraft is raised",
+  "options": [
+   {
+    "id": "A",
+    "text": "one jack at a time to its full height."
+   },
+   {
+    "id": "B",
+    "text": "as fast as the jacks allow."
+   },
+   {
+    "id": "C",
+    "text": "with the heaviest end raised completely first."
+   },
+   {
+    "id": "D",
+    "text": "evenly, a little at a time at all points together under one person's direction, keeping the aircraft level and stable throughout."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 10 – Weight and Balance, Jacking and Leveling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Uneven raising twists the structure, overloads individual jacks and can walk the aircraft off a jack — coordinated, incremental lifting is the rule.",
+   "whyOthersAreWrong": {
+    "A": "Full-height single-jack raising is the classic jacking accident.",
+    "B": "Speed removes the chance to catch instability.",
+    "C": "Ends are raised together to keep loads shared as designed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-021",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Once an aircraft is raised to working height on jacks, before personnel work under or on it,",
+  "options": [
+   {
+    "id": "A",
+    "text": "the jacks' safety locks/collars must be set (and supports/stands placed where the manual requires), so the aircraft cannot descend if a jack fails."
+   },
+   {
+    "id": "B",
+    "text": "the jacks should be lowered slightly to test them."
+   },
+   {
+    "id": "C",
+    "text": "personnel may rely on hydraulic pressure alone indefinitely."
+   },
+   {
+    "id": "D",
+    "text": "chocks alone make the raised aircraft safe."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 10 – Weight and Balance, Jacking and Leveling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hydraulics leak and fail; mechanical locking is what makes a jacked aircraft a safe workplace.",
+   "whyOthersAreWrong": {
+    "B": "Testing by lowering onto people is never a procedure.",
+    "C": "Hydraulic-only support is a recognized fatal hazard.",
+    "D": "Chocks restrain rolling on the ground; they do nothing for a raised aircraft."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-022",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Jacking outdoors requires extra precautions because",
+  "options": [
+   {
+    "id": "A",
+    "text": "jacks do not work in fresh air."
+   },
+   {
+    "id": "B",
+    "text": "wind loads can destabilize or overload a jacked aircraft, so jacking is limited to calm conditions or done in the hangar, on a firm, level surface, per the manual."
+   },
+   {
+    "id": "C",
+    "text": "outdoor light makes jack labels unreadable."
+   },
+   {
+    "id": "D",
+    "text": "the aircraft is lighter outdoors."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 10 – Weight and Balance, Jacking and Leveling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A jacked aircraft is a sail on three narrow points; wind limits, surface condition and hangar preference are written into jacking procedures for that reason.",
+   "whyOthersAreWrong": {
+    "A": "Jacks work outdoors; stability is the issue.",
+    "C": "Labels are readable outdoors; weather is the hazard.",
+    "D": "Weight does not change with location."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-023",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hoisting (lifting) an engine or component with a crane/hoist requires that",
+  "options": [
+   {
+    "id": "A",
+    "text": "any convenient lug may be used for the sling."
+   },
+   {
+    "id": "B",
+    "text": "the load may swing freely to speed the job."
+   },
+   {
+    "id": "C",
+    "text": "the load is attached at its designated lifting points with rated slings, the hoist capacity exceeds the load, and the load is guided (tag lines) — never passing under a suspended load."
+   },
+   {
+    "id": "D",
+    "text": "personnel may steady the load by standing under it."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 10 – Weight and Balance, Jacking and Leveling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Lifting points and rated gear keep the load path engineered; the no-one-under rule covers the failure case.",
+   "whyOthersAreWrong": {
+    "A": "Unrated attachment points can tear out under load.",
+    "B": "Swinging loads strike structure and people; tag lines control them.",
+    "D": "Under a suspended load is the one prohibited position."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-024",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is levelled for weighing or rigging checks by",
+  "options": [
+   {
+    "id": "A",
+    "text": "eyeballing the fuselage against the hangar wall."
+   },
+   {
+    "id": "B",
+    "text": "inflating all tires to the same pressure."
+   },
+   {
+    "id": "C",
+    "text": "parking it on any flat floor, which guarantees level."
+   },
+   {
+    "id": "D",
+    "text": "adjusting the jacks (or gear struts, per the manual) until the levelling references — plumb bob/level points or inclinometer readings — show the aircraft in its specified level attitude."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 10 – Weight and Balance, Jacking and Leveling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Levelling uses the aircraft's own datum references (levelling lugs, seat tracks, plumb lines) because floors and appearances are not accurate enough.",
+   "whyOthersAreWrong": {
+    "A": "Visual comparison is far too coarse for balance/rigging data.",
+    "B": "Tire pressure equality does not level an airframe.",
+    "C": "'Flat' floors still slope enough to corrupt measurements."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-025",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A technician wheels an external power cart to a parked aircraft for a maintenance power-up. Which compatibility and connection-sequence checks must be completed at the receptacle before the plug goes in?",
+  "options": [
+   {
+    "id": "A",
+    "text": "the GPU voltage, polarity/frequency and connector match the aircraft's requirements, and connect/disconnect in the manual's sequence to avoid surges and arcing."
+   },
+   {
+    "id": "B",
+    "text": "only that the cable reaches the aircraft."
+   },
+   {
+    "id": "C",
+    "text": "that the GPU is set to maximum output."
+   },
+   {
+    "id": "D",
+    "text": "that the aircraft batteries are removed first in all cases."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Wrong voltage or a reversed/misconnected plug can destroy avionics in seconds; the checks are electrical compatibility and sequence, every time.",
+   "whyOthersAreWrong": {
+    "B": "Reach says nothing about compatibility.",
+    "C": "Maximum output is the opposite of a controlled setting.",
+    "D": "Battery handling follows the specific procedure, not a blanket removal rule."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-026",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Aircraft towing safety requires, among other items,",
+  "options": [
+   {
+    "id": "A",
+    "text": "towing at vehicle cruising speed on an empty ramp."
+   },
+   {
+    "id": "B",
+    "text": "a serviceable tow bar with the correct shear pin, a qualified person on the brakes/flight deck, wing walkers where clearances are tight, and towing at no more than walking pace."
+   },
+   {
+    "id": "C",
+    "text": "any bar that fits the nose gear."
+   },
+   {
+    "id": "D",
+    "text": "no one in the aircraft if the brakes work."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The tow system is only as safe as its weakest element: the shear pin protects the gear, the brake rider stops the aircraft if the bar fails, and pace keeps it controllable.",
+   "whyOthersAreWrong": {
+    "A": "Speed is limited to walking pace regardless of ramp traffic.",
+    "C": "An incorrect bar can damage the gear or detach.",
+    "D": "A brake rider is required precisely because bars and pins can fail."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-027",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A hydraulic test stand (mule) connected to an aircraft system must use",
+  "options": [
+   {
+    "id": "A",
+    "text": "any hydraulic fluid, since they are all compatible."
+   },
+   {
+    "id": "B",
+    "text": "fluid topped up from an open container kept by the stand."
+   },
+   {
+    "id": "C",
+    "text": "the same specification hydraulic fluid as the aircraft system, with clean, capped hoses and filtration — a mule with the wrong or dirty fluid contaminates the whole aircraft system."
+   },
+   {
+    "id": "D",
+    "text": "hoses left uncapped between uses to save time."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Whatever is in the stand ends up in the aircraft; fluid identity and cleanliness are the entire point of mule discipline.",
+   "whyOthersAreWrong": {
+    "A": "Aircraft hydraulic fluids are famously incompatible across types.",
+    "B": "Open containers are a contamination source, not a supply method.",
+    "D": "Uncapped hoses collect the dirt that then enters the system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-028",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Aircraft tires and struts are serviced with dry nitrogen rather than shop air mainly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "nitrogen is lighter, so the aircraft weighs less."
+   },
+   {
+    "id": "B",
+    "text": "shop air cannot reach tire pressures."
+   },
+   {
+    "id": "C",
+    "text": "nitrogen makes the tire last forever."
+   },
+   {
+    "id": "D",
+    "text": "nitrogen is dry and inert: it avoids introducing moisture (corrosion, ice) and does not support combustion in a tire failure/fire the way compressed air's oxygen can."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "High-pressure air in tires has fed fires after brake overheats; nitrogen's dryness and inertness are the safety case.",
+   "whyOthersAreWrong": {
+    "A": "Weight difference is negligible and not the reason.",
+    "B": "Shop air can reach the pressures; its composition is the problem.",
+    "C": "Nitrogen does not stop wear or ageing."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-029",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During refuelling, bonding/grounding cables are connected between the fuelling vehicle, the aircraft and (where required) ground points in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "equalize static electrical potential so no spark can occur at the filler neck while fuel vapour is present."
+   },
+   {
+    "id": "B",
+    "text": "charge the aircraft batteries during fuelling."
+   },
+   {
+    "id": "C",
+    "text": "hold the aircraft still in wind."
+   },
+   {
+    "id": "D",
+    "text": "measure the fuel quantity electrically."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fuel flow generates static; bonding makes everything one potential before the cap opens, removing the ignition source from the vapour zone.",
+   "whyOthersAreWrong": {
+    "B": "Bonding is static control, not electrical charging.",
+    "C": "Restraint is done by chocks and brakes.",
+    "D": "Quantity is measured by gauges and the bowser meter, not bonding leads."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-110-030",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Mobile work stands and docking placed against an aircraft must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "pushed firmly against the skin for stability."
+   },
+   {
+    "id": "B",
+    "text": "positioned with brakes set and a protective gap/fenders so the stand cannot contact and damage the skin, and moved only when clear of the aircraft surfaces."
+   },
+   {
+    "id": "C",
+    "text": "moved with personnel riding them in all cases."
+   },
+   {
+    "id": "D",
+    "text": "used without checking their brakes."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.0",
+    "locator": "FAA-H-8083-30B – Ground Operations and Servicing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Stand-to-aircraft contact dents skins and cracks radomes; controlled positioning, chocks/brakes and spotters protect both the aircraft and the users.",
+   "whyOthersAreWrong": {
+    "A": "Contact with the skin is damage, not stability.",
+    "C": "Riding moving stands is prohibited unless the equipment is designed and approved for it.",
+    "D": "Unbraked stands roll into aircraft — a classic ramp damage cause."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "SPX-140-001",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the correct order of the four strokes in a four-stroke reciprocating aircraft engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Intake, compression, power and exhaust."
+   },
+   {
+    "id": "B",
+    "text": "Intake, power, compression and exhaust."
+   },
+   {
+    "id": "C",
+    "text": "Compression, intake, exhaust and power."
+   },
+   {
+    "id": "D",
+    "text": "Power, intake, compression and exhaust."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The piston draws the charge in, compresses it, is driven down by combustion, then expels the burned gases — in that order, over two crankshaft revolutions.",
+   "whyOthersAreWrong": {
+    "B": "Power cannot occur before the charge is compressed.",
+    "C": "Compression must precede ignition of the charge.",
+    "D": "The power stroke follows compression, not precedes intake."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-002",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the Otto cycle used by spark-ignition piston engines, heat is added to the gas at approximately what condition?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At constant pressure throughout the power stroke."
+   },
+   {
+    "id": "B",
+    "text": "At constant volume, when the piston is near top dead centre and combustion occurs very rapidly."
+   },
+   {
+    "id": "C",
+    "text": "At constant temperature."
+   },
+   {
+    "id": "D",
+    "text": "While the intake valve is open."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In the ideal Otto cycle combustion is treated as instantaneous at top dead centre, so volume is constant while pressure and temperature rise sharply.",
+   "whyOthersAreWrong": {
+    "A": "Constant-pressure heat addition describes the Diesel/Brayton ideal, not the Otto cycle.",
+    "C": "Temperature rises greatly during combustion; it is not constant.",
+    "D": "Combustion occurs with both valves closed, after intake has finished."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-003",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the compression ratio of a piston engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The ratio of manifold pressure to atmospheric pressure."
+   },
+   {
+    "id": "B",
+    "text": "The ratio of fuel to air in the mixture."
+   },
+   {
+    "id": "C",
+    "text": "The ratio of the cylinder volume with the piston at bottom dead centre to the volume with the piston at top dead centre."
+   },
+   {
+    "id": "D",
+    "text": "The ratio of power strokes to revolutions."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Compression ratio compares total cylinder volume to clearance volume; higher ratios extract more work from the charge but demand suitable fuel.",
+   "whyOthersAreWrong": {
+    "A": "Manifold pressure ratio describes supercharging, not compression ratio.",
+    "B": "Fuel-air ratio is the mixture strength.",
+    "D": "That ratio is fixed by the four-stroke cycle and is not the compression ratio."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-004",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is detonation in a reciprocating engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The normal, progressive burning of the charge from the spark plug."
+   },
+   {
+    "id": "B",
+    "text": "A spark occurring before the ignition timing point."
+   },
+   {
+    "id": "C",
+    "text": "The burning of fuel in the exhaust pipe."
+   },
+   {
+    "id": "D",
+    "text": "The explosive, uncontrolled burning of the last part of the charge after normal ignition, producing a sharp pressure spike, overheating and possible severe engine damage."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Detonation is an abnormal combustion event: the end gas auto-ignites almost at once instead of burning in an orderly flame front.",
+   "whyOthersAreWrong": {
+    "A": "Orderly flame-front burning is normal combustion, the opposite of detonation.",
+    "B": "Early ignition by a hot spot is preignition, a different fault.",
+    "C": "Burning in the exhaust is afterfire/backfire behaviour, not detonation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-005",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does preignition differ from detonation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Preignition is ignition of the charge before the timed spark, usually by a hot spot in the combustion chamber; detonation is the explosive burning of the end gas after normal ignition has begun."
+   },
+   {
+    "id": "B",
+    "text": "They are identical conditions with two names."
+   },
+   {
+    "id": "C",
+    "text": "Preignition happens only in diesel engines."
+   },
+   {
+    "id": "D",
+    "text": "Detonation is caused by a hot spark plug tip only."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Preignition is about when burning starts; detonation is about how the remaining charge burns. One can trigger the other, and both are destructive.",
+   "whyOthersAreWrong": {
+    "B": "The two faults are distinct in cause and timing.",
+    "C": "Preignition is a spark-ignition engine fault.",
+    "D": "Detonation is a gas-dynamics/combustion event, not a single-component fault."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-006",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is valve overlap and why is it used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The time when both valves are fully closed during compression."
+   },
+   {
+    "id": "B",
+    "text": "The period near top dead centre when both intake and exhaust valves are open together; it uses exhaust gas momentum to help clear the cylinder and start the fresh charge moving in."
+   },
+   {
+    "id": "C",
+    "text": "A fault caused by worn valve guides."
+   },
+   {
+    "id": "D",
+    "text": "The gap between the valve stem and rocker arm."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Overlap improves cylinder scavenging and filling, especially at higher speeds, raising volumetric efficiency.",
+   "whyOthersAreWrong": {
+    "A": "Both valves closed describes part of compression/power, not overlap.",
+    "C": "Overlap is a designed timing feature, not wear.",
+    "D": "Valve-to-rocker clearance is valve lash, a different term."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-007",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does volumetric efficiency express?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The ratio of fuel burned to fuel supplied."
+   },
+   {
+    "id": "B",
+    "text": "The percentage of power lost in friction."
+   },
+   {
+    "id": "C",
+    "text": "How completely the cylinder is filled with fresh charge compared with filling it fully at ambient density; it falls with altitude and throttling unless supercharging is used."
+   },
+   {
+    "id": "D",
+    "text": "The efficiency of the propeller."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Volumetric efficiency compares the mass of charge actually inducted with the mass that would fill the swept volume at ambient conditions.",
+   "whyOthersAreWrong": {
+    "A": "Fuel consumption ratio is specific fuel consumption territory.",
+    "B": "Friction loss relates to mechanical efficiency.",
+    "D": "Propeller efficiency is a separate propulsive figure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-008",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are many aircraft piston engines supercharged or turbocharged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase the engine's compression ratio mechanically."
+   },
+   {
+    "id": "B",
+    "text": "To cool the engine with extra airflow."
+   },
+   {
+    "id": "C",
+    "text": "To allow the engine to run without a carburetor."
+   },
+   {
+    "id": "D",
+    "text": "To compress the intake air so the engine can maintain sea-level manifold pressure, and therefore power, as altitude increases and air density falls."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A compressor restores intake density lost with altitude, so power is maintained; overboost must still be avoided at low altitude.",
+   "whyOthersAreWrong": {
+    "A": "The compressor acts on intake pressure, not on the geometric compression ratio.",
+    "B": "Engine cooling is done by cooling airflow and oil, not the supercharger.",
+    "C": "Supercharged engines may be carbureted or fuel injected."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-009",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a definite firing order in a multicylinder engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To space the power impulses evenly and in a sequence that balances loads on the crankshaft, giving smooth running and even distribution of the charge."
+   },
+   {
+    "id": "B",
+    "text": "To make the cylinders fire in numerical order 1-2-3-4."
+   },
+   {
+    "id": "C",
+    "text": "To let all cylinders fire at the same time for maximum power."
+   },
+   {
+    "id": "D",
+    "text": "To reduce the number of spark plugs needed."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Firing order is chosen for crankshaft balance, torsional behaviour and manifold distribution — it rarely follows simple cylinder numbering.",
+   "whyOthersAreWrong": {
+    "B": "Numerical order is generally not the firing order.",
+    "C": "Simultaneous firing would be mechanically destructive and is impossible in normal operation.",
+    "D": "Every cylinder still needs its own ignition supply."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-010",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On an air-cooled piston engine, what is the function of the cylinder baffles and fins?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The baffles keep cooling air away from the cylinders."
+   },
+   {
+    "id": "B",
+    "text": "The fins increase the surface area for heat transfer and the baffles force cooling air to flow closely over the cylinders so heat is carried away evenly."
+   },
+   {
+    "id": "C",
+    "text": "The fins are decorative castings."
+   },
+   {
+    "id": "D",
+    "text": "The baffles are part of the induction system."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air cooling only works if air is directed across finned surfaces; missing or damaged baffles create hot spots and overheating.",
+   "whyOthersAreWrong": {
+    "A": "Baffles direct air onto the cylinders, the opposite of keeping it away.",
+    "C": "Fins are functional heat-transfer surfaces.",
+    "D": "Baffles belong to the cooling system, not induction."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-011",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between a wet-sump and a dry-sump lubrication system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A dry sump uses no oil pump."
+   },
+   {
+    "id": "B",
+    "text": "A wet sump is used only on turbine engines."
+   },
+   {
+    "id": "C",
+    "text": "A wet sump stores the oil in a sump forming part of the engine itself; a dry sump stores oil in a separate tank and uses scavenge pumps to return oil from the engine sump."
+   },
+   {
+    "id": "D",
+    "text": "A dry sump stores oil in the propeller hub."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Most larger aircraft piston engines are dry-sump: pressure and scavenge pumps move oil between the engine and its external tank.",
+   "whyOthersAreWrong": {
+    "A": "Dry-sump engines use pressure and scavenge pumps — pumps are essential.",
+    "B": "Wet and dry sumps are both piston-engine arrangements.",
+    "D": "The oil tank is a separate airframe/engine unit, not the prop hub."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-012",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the manifold pressure gauge on a piston engine installation actually indicate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pressure inside the cylinders during combustion."
+   },
+   {
+    "id": "B",
+    "text": "The fuel pressure at the carburetor inlet."
+   },
+   {
+    "id": "C",
+    "text": "The oil pressure in the manifold galleries."
+   },
+   {
+    "id": "D",
+    "text": "The absolute pressure of the air or air-fuel mixture in the intake manifold, which with RPM determines the power the engine is developing."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Manifold absolute pressure reflects how hard the engine is breathing; it is the primary power-setting reference on constant-speed propeller installations.",
+   "whyOthersAreWrong": {
+    "A": "Cylinder combustion pressure is far higher and is not displayed.",
+    "B": "Fuel pressure is shown on its own gauge where fitted.",
+    "C": "There is no oil manifold pressure indication of this kind."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-013",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is brake horsepower?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The useful power actually delivered at the engine's output shaft, after the power used to overcome the engine's own friction and drive its accessories is subtracted."
+   },
+   {
+    "id": "B",
+    "text": "The total power developed inside the cylinders."
+   },
+   {
+    "id": "C",
+    "text": "The power absorbed by the propeller at cruise only."
+   },
+   {
+    "id": "D",
+    "text": "The electrical power of the starter motor."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Indicated power is developed in the cylinders; brake (shaft) power is what remains for the propeller, and it is the figure used for engine performance.",
+   "whyOthersAreWrong": {
+    "B": "Power inside the cylinders is indicated horsepower.",
+    "C": "Propeller absorption varies; brake horsepower is an engine output rating.",
+    "D": "Starter power is unrelated to engine output ratings."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-014",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is fuel injection often preferred over a float carburetor on aerobatic or high-performance aircraft engines?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel injection needs no fuel pump."
+   },
+   {
+    "id": "B",
+    "text": "Fuel injection meters fuel under pressure to the cylinders, giving more even distribution and eliminating carburetor icing and float behaviour problems in unusual attitudes."
+   },
+   {
+    "id": "C",
+    "text": "Fuel injection removes the need for an air filter."
+   },
+   {
+    "id": "D",
+    "text": "Fuel injection makes the mixture control unnecessary."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pressurized, continuous metering avoids float-chamber limitations and venturi icing, and improves cylinder-to-cylinder mixture distribution.",
+   "whyOthersAreWrong": {
+    "A": "Injection systems rely on engine-driven and boost pumps.",
+    "C": "Induction air is still filtered on injected engines.",
+    "D": "Mixture control remains necessary to set fuel flow."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-015",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "Piston Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.1",
+    "title": "Piston Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens to engine power if the mixture is set excessively rich at altitude without leaning?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Power rises because more fuel is available."
+   },
+   {
+    "id": "B",
+    "text": "Nothing changes; altitude does not affect mixture."
+   },
+   {
+    "id": "C",
+    "text": "Power falls and fuel consumption rises because the reduced air density at altitude makes a sea-level mixture setting too rich; spark plug fouling and rough running can follow."
+   },
+   {
+    "id": "D",
+    "text": "The engine will detonate immediately in all cases."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Reciprocating Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Mixture must be leaned as density falls to restore the correct fuel-air ratio; an over-rich charge burns poorly and wastes fuel.",
+   "whyOthersAreWrong": {
+    "A": "Excess fuel beyond the correct ratio reduces power.",
+    "B": "Density change is exactly why leaning is required.",
+    "D": "Over-rich operation fouls plugs and loses power; detonation is linked mainly to lean/high-temperature operation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-016",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The gas turbine engine operates on which thermodynamic cycle?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The Otto cycle of intermittent combustion."
+   },
+   {
+    "id": "B",
+    "text": "The Diesel cycle with fuel injected at top dead centre."
+   },
+   {
+    "id": "C",
+    "text": "A steam Rankine cycle."
+   },
+   {
+    "id": "D",
+    "text": "The Brayton cycle, in which air is compressed, heat is added at roughly constant pressure, and the gas expands through the turbine and exhaust continuously."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Unlike the piston engine's intermittent cycle, the turbine's processes run continuously in separate sections of the engine.",
+   "whyOthersAreWrong": {
+    "A": "Intermittent constant-volume combustion is the piston engine's Otto cycle.",
+    "B": "There is no piston or top dead centre in a gas turbine.",
+    "C": "No steam is involved in a gas turbine."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-017",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a turbojet, what are the main sections in flow order?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Intake, compressor, combustion section, turbine and exhaust (propelling nozzle)."
+   },
+   {
+    "id": "B",
+    "text": "Combustion section, intake, compressor and exhaust."
+   },
+   {
+    "id": "C",
+    "text": "Turbine, compressor, intake and combustion section."
+   },
+   {
+    "id": "D",
+    "text": "Exhaust, turbine, compressor and intake."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air flows steadily through compression, burning, expansion across the turbine and out the nozzle, in that sequence.",
+   "whyOthersAreWrong": {
+    "B": "Combustion cannot precede compression of the air.",
+    "C": "The turbine sits downstream of the combustor, driving the compressor.",
+    "D": "Flow starts at the intake, not the exhaust."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-018",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the fundamental difference between an axial-flow and a centrifugal compressor?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Axial compressors are used only on piston engines."
+   },
+   {
+    "id": "B",
+    "text": "A centrifugal compressor turns the air outward through an impeller, gaining pressure in essentially one stage with a large pressure rise; an axial compressor passes air straight through many stages of rotating and stationary blades, each giving a smaller rise."
+   },
+   {
+    "id": "C",
+    "text": "Centrifugal compressors have many more stages than axial types."
+   },
+   {
+    "id": "D",
+    "text": "Both types compress air identically."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Centrifugal units are rugged and give a high single-stage ratio but large frontal area; axial units give high overall ratio in a slim engine through staging.",
+   "whyOthersAreWrong": {
+    "A": "Axial compressors are a turbine-engine component.",
+    "C": "Axial machines are the multi-stage type.",
+    "D": "Their flow paths and staging are fundamentally different."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-019",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a twin-spool turbofan, what do N1 and N2 refer to?",
+  "options": [
+   {
+    "id": "A",
+    "text": "N1 is oil pressure and N2 is fuel pressure."
+   },
+   {
+    "id": "B",
+    "text": "N1 and N2 are the two fuel pumps."
+   },
+   {
+    "id": "C",
+    "text": "N1 is the speed of the low-pressure spool (fan and low-pressure compressor/turbine) and N2 is the speed of the high-pressure spool (high-pressure compressor and its turbine), expressed as percentages of a reference speed."
+   },
+   {
+    "id": "D",
+    "text": "N1 is the APU speed and N2 the starter speed."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Two independent concentric shafts let each compressor run near its best speed; their percentage speeds are primary engine indications.",
+   "whyOthersAreWrong": {
+    "A": "They are rotational speeds, not fluid pressures.",
+    "B": "Pumps are accessories, not the spools.",
+    "D": "They describe the main engine's own spools."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-020",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a modern high-bypass turbofan, where does most of the thrust come from at takeoff?",
+  "options": [
+   {
+    "id": "A",
+    "text": "From the turbine section directly."
+   },
+   {
+    "id": "B",
+    "text": "From the exhaust nozzle alone, as in a pure turbojet."
+   },
+   {
+    "id": "C",
+    "text": "From the accessory gearbox."
+   },
+   {
+    "id": "D",
+    "text": "From the fan: most of the air bypasses the core and is accelerated by the fan, producing the majority of the thrust, while the core flow contributes the remainder."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "High bypass ratios move a large mass of air at moderate velocity, which is efficient and quieter; the fan typically produces around three quarters or more of total thrust.",
+   "whyOthersAreWrong": {
+    "A": "The turbine extracts energy; it does not produce thrust directly.",
+    "B": "In a high-bypass fan the bypass stream, not the core jet alone, dominates.",
+    "C": "The gearbox drives accessories and produces no thrust."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-021",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is exhaust gas temperature (EGT, or ITT) such a closely limited parameter on a turbine engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because it reflects the temperature the turbine section must survive; exceeding limits damages turbine blades and vanes through overheating, creep and coating breakdown, even in a short excursion."
+   },
+   {
+    "id": "B",
+    "text": "Because EGT controls the cabin temperature."
+   },
+   {
+    "id": "C",
+    "text": "Because a high EGT means the compressor is worn only."
+   },
+   {
+    "id": "D",
+    "text": "Because EGT is used to measure oil temperature."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The hot section works close to material limits, so EGT margin is a direct measure of engine health and a hard operating limit.",
+   "whyOthersAreWrong": {
+    "B": "EGT is an engine gas-path temperature, unrelated to cabin heating control.",
+    "C": "EGT rise can indicate many problems; turbine material damage is the limiting concern.",
+    "D": "Oil temperature is measured separately in the oil system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-022",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a compressor stall, and how may it present?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A normal shutdown of the compressor at idle."
+   },
+   {
+    "id": "B",
+    "text": "A breakdown of smooth airflow over compressor blades when their angle of attack becomes excessive, causing fluctuating pressure, vibration, loud banging in a surge, rising EGT and loss of thrust."
+   },
+   {
+    "id": "C",
+    "text": "A blockage of the fuel filter."
+   },
+   {
+    "id": "D",
+    "text": "The stopping of the accessory gearbox."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Stall is an aerodynamic failure of compression, provoked by damage, mishandling, icing or distorted inflow; a full surge can reverse flow momentarily.",
+   "whyOthersAreWrong": {
+    "A": "Stall is an abnormal in-flight event, not a shutdown state.",
+    "C": "Fuel blockage causes fuel-flow problems, not compressor aerodynamics.",
+    "D": "The gearbox is not involved in compressor stall."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-023",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of compressor bleed valves fitted on some turbine engines?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They supply cabin air conditioning at all times."
+   },
+   {
+    "id": "B",
+    "text": "They are the main source of thrust."
+   },
+   {
+    "id": "C",
+    "text": "They discharge some compressor air at low speeds and during starting to unload the compressor and keep it out of stall until it reaches speeds where the full flow can be handled."
+   },
+   {
+    "id": "D",
+    "text": "They drain fuel from the combustor."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "At low RPM the front stages deliver more air than the rear stages can pass; bleeding air restores the stage matching and stall margin.",
+   "whyOthersAreWrong": {
+    "A": "Cabin bleed is taken from dedicated ports, not the stall-control function of these valves.",
+    "B": "Thrust comes from the exhaust/fan flow, not bleed discharge.",
+    "D": "Fuel drains are separate components."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-024",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a turboprop with a free (power) turbine, what does the free turbine drive?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The compressor and the propeller on one shaft."
+   },
+   {
+    "id": "B",
+    "text": "The starter-generator only."
+   },
+   {
+    "id": "C",
+    "text": "The fuel control unit."
+   },
+   {
+    "id": "D",
+    "text": "Only the propeller, through its reduction gearbox; it is aerodynamically coupled to the gas generator by the gas flow but has no mechanical shaft connection to the compressor spool."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Free-turbine designs let the propeller run at its efficient speed independent of the gas generator, which simplifies starting and control.",
+   "whyOthersAreWrong": {
+    "A": "A single-shaft engine is the other arrangement; the free turbine is mechanically separate.",
+    "B": "It drives the propeller, its main load.",
+    "C": "Accessories are driven from the gas generator/gearbox."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-025",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the main purpose of a thrust reverser on a jet transport?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To redirect fan and/or exhaust flow forward after touchdown to help decelerate the aircraft on the ground, supplementing wheel brakes and spoilers."
+   },
+   {
+    "id": "B",
+    "text": "To allow the aircraft to taxi backwards in normal operations."
+   },
+   {
+    "id": "C",
+    "text": "To increase takeoff thrust."
+   },
+   {
+    "id": "D",
+    "text": "To reverse the rotation of the engine."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Reversers are a landing-roll device; they are most effective at high speed and are normally stowed before the roll ends.",
+   "whyOthersAreWrong": {
+    "B": "Routine power-back taxiing is not their approved normal use.",
+    "C": "Reversers reduce net forward thrust by design.",
+    "D": "Engine rotation never reverses; only the airflow direction is changed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-026",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the fuel control unit (or FADEC) protect the engine against during a rapid acceleration demand?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It has no limiting function; it passes all demanded fuel instantly."
+   },
+   {
+    "id": "B",
+    "text": "It schedules the fuel increase so the compressor does not stall and turbine temperature limits are not exceeded while the engine spools up."
+   },
+   {
+    "id": "C",
+    "text": "It protects only the fuel pumps."
+   },
+   {
+    "id": "D",
+    "text": "It limits only the starter duty cycle."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Acceleration fuel must follow the engine's aerodynamic and thermal limits; the control meters the rise in fuel flow to match rising airflow.",
+   "whyOthersAreWrong": {
+    "A": "Instant full fuel would overheat and stall the engine — limiting is the control's core job.",
+    "C": "Pump protection is a minor by-product, not the scheduling purpose.",
+    "D": "Starter duty is a starting-system limitation, not fuel scheduling."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-027",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is meant by the bypass ratio of a turbofan engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The ratio of fan diameter to core diameter."
+   },
+   {
+    "id": "B",
+    "text": "The ratio of takeoff thrust to cruise thrust."
+   },
+   {
+    "id": "C",
+    "text": "The ratio of the mass of air that bypasses the core to the mass of air that passes through the core."
+   },
+   {
+    "id": "D",
+    "text": "The ratio of turbine stages to compressor stages."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bypass ratio describes how the fan's airflow divides between the bypass duct and the core; high ratios give better propulsive efficiency and lower noise.",
+   "whyOthersAreWrong": {
+    "A": "It is an airflow mass ratio, not a diameter ratio.",
+    "B": "Thrust varies with conditions and is not the definition.",
+    "D": "Stage counts do not define bypass ratio."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-028",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do turbine blades often contain internal passages and small holes in their surfaces?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To make the blades lighter for balancing only."
+   },
+   {
+    "id": "B",
+    "text": "To let fuel flow to the combustor."
+   },
+   {
+    "id": "C",
+    "text": "To whistle as a warning when overspeeding."
+   },
+   {
+    "id": "D",
+    "text": "To pass cooling air through and over the blade, forming a protective film so the blade metal stays cooler than the gas stream it works in."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Film and internal cooling let turbine materials survive gas temperatures above their own melting range margin; blocked cooling holes lead to rapid blade distress.",
+   "whyOthersAreWrong": {
+    "A": "Weight saving is incidental; survival cooling is the purpose.",
+    "B": "Fuel reaches the combustor through nozzles, not turbine blades.",
+    "C": "The holes have no warning function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-029",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is EPR (engine pressure ratio) used for on engines so equipped?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is the ratio of exhaust (turbine discharge) total pressure to intake total pressure, used as a primary thrust-setting parameter."
+   },
+   {
+    "id": "B",
+    "text": "It measures oil pressure ratio across the filter."
+   },
+   {
+    "id": "C",
+    "text": "It is the ratio of N1 to N2."
+   },
+   {
+    "id": "D",
+    "text": "It sets the cabin pressure differential."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "EPR relates directly to the thrust the engine produces and is the reference for setting takeoff power on many turbojet and low-bypass engines.",
+   "whyOthersAreWrong": {
+    "B": "EPR is a gas-path pressure ratio, not an oil system figure.",
+    "C": "N1/N2 are speeds; EPR is a pressure ratio.",
+    "D": "Cabin differential is a pressurization system value."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-140-030",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "14.0",
+  "tcSectionTitle": "Powerplant",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Turbine Engines – Theory and application",
+  "topicPath": [
+   {
+    "code": "14.0",
+    "title": "Powerplant"
+   },
+   {
+    "code": "14.2",
+    "title": "Turbine Engines – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What services does an auxiliary power unit (APU) typically provide on the ground?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Main propulsion for taxiing."
+   },
+   {
+    "id": "B",
+    "text": "Electrical power and pneumatic (bleed) air for air conditioning and engine starting, independent of the main engines and ground equipment."
+   },
+   {
+    "id": "C",
+    "text": "Only emergency battery charging."
+   },
+   {
+    "id": "D",
+    "text": "Hydraulic power for flight controls in flight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "TP 14038E SPE 14.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "14.0",
+    "locator": "FAA-H-8083-30B – Turbine Engine Theory",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The APU is a small gas turbine in the tail that makes the aircraft self-sufficient on the ground and can supply air and power in flight within limits.",
+   "whyOthersAreWrong": {
+    "A": "The APU produces no propulsive thrust for taxi.",
+    "C": "It supplies full electrical and pneumatic services, not just charging.",
+    "D": "Flight hydraulic power comes from engine-driven and electric pumps."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

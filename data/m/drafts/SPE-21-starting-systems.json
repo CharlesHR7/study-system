@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "SPX-210-001",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a typical air turbine starter crank a large turbofan engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Compressed air from a ground cart, the APU or another engine is ducted through a start valve to an air turbine in the starter, which drives the engine's accessory gearbox through reduction gearing and a clutch."
+   },
+   {
+    "id": "B",
+    "text": "Battery current turns a hydraulic pump that cranks the engine."
+   },
+   {
+    "id": "C",
+    "text": "The starter burns fuel to produce its own exhaust thrust on the fan."
+   },
+   {
+    "id": "D",
+    "text": "A hand crank on the gearbox turns the engine."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pneumatic starting gives high torque for low weight on large engines; the air source is external to the starter itself.",
+   "whyOthersAreWrong": {
+    "B": "No hydraulic cranking is involved in an air turbine starter.",
+    "C": "The starter turbine runs on supplied air, not its own combustion.",
+    "D": "Large engines are far beyond hand cranking."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-002",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the starter cutout (disengagement) accomplish as engine speed rises?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It shuts off fuel to the engine."
+   },
+   {
+    "id": "B",
+    "text": "At the cutout speed the starter's overrunning clutch disengages (and the start valve closes), because the engine is now self-accelerating and must not drag or be dragged by the starter."
+   },
+   {
+    "id": "C",
+    "text": "It engages the starter more firmly for takeoff."
+   },
+   {
+    "id": "D",
+    "text": "It stops the engine if it overspeeds on the ground only."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Once light-off and acceleration are established, the starter's job is done; continued engagement would overspeed and damage the starter turbine.",
+   "whyOthersAreWrong": {
+    "A": "Fuel control at start is a fuel-system function.",
+    "C": "Engagement decreases, not increases, as the engine takes over.",
+    "D": "Cutout is a normal start-sequence event, not an overspeed trip."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-003",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do starter duty-cycle limits (maximum cranking time and required cooling/rest periods) exist?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To save fuel during starting."
+   },
+   {
+    "id": "B",
+    "text": "Because starters are only certified for a fixed number of starts in their life."
+   },
+   {
+    "id": "C",
+    "text": "To prevent overheating and damage to the starter (and, for electric starters, the battery and cabling); repeated or prolonged cranking without rest can destroy the unit."
+   },
+   {
+    "id": "D",
+    "text": "To give the pilot time to read the checklist."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Starters are intermittent-duty machines sized for short, high-torque bursts; the published cycle limits are part of their airworthiness.",
+   "whyOthersAreWrong": {
+    "A": "Fuel saving is not the purpose of the limits.",
+    "B": "Life limits exist for some parts, but duty cycles address heat build-up per attempt.",
+    "D": "Checklist pacing is incidental, not the engineering reason."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-004",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a hung (stalled) start on a turbine engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A start in which the starter fails to engage at all."
+   },
+   {
+    "id": "B",
+    "text": "A start that reaches idle unusually quickly."
+   },
+   {
+    "id": "C",
+    "text": "A start done with the starter valve manually held open."
+   },
+   {
+    "id": "D",
+    "text": "The engine lights off but RPM stagnates below idle instead of accelerating, with EGT tending to rise; the start must be aborted before temperature limits are exceeded."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A hung start means the starter/turbine torque can no longer accelerate the engine — causes include a weak air supply or an engine fault — and fuel is still burning, so EGT climbs.",
+   "whyOthersAreWrong": {
+    "A": "No engagement is a no-start/no-crank fault, a different case.",
+    "B": "Rapid acceleration to idle is a normal or hot start concern, not a hung start.",
+    "C": "Manual valve operation is a procedure detail, not the definition."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-005",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does an air turbine starter have a designed shear section in its drive shaft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "So that if the starter seizes or jams, the shaft shears at the designed point and protects the engine accessory gearbox from destructive torque."
+   },
+   {
+    "id": "B",
+    "text": "To let the starter be removed without tools."
+   },
+   {
+    "id": "C",
+    "text": "To adjust the starter's speed ratio."
+   },
+   {
+    "id": "D",
+    "text": "To shear during every normal cutout."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The shear neck is a mechanical fuse: it sacrifices the starter drive to save the gearbox and engine.",
+   "whyOthersAreWrong": {
+    "B": "Removal is by normal fasteners and mounts.",
+    "C": "Speed ratio is set by the gearing, not the shear section.",
+    "D": "Normal cutout is by the overrunning clutch; the shear section only acts in a jam."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-006",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where does a typical air turbine starter get its lubrication?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is lubricated by the starting air supply."
+   },
+   {
+    "id": "B",
+    "text": "Many have their own small oil reservoir/sump (some share engine oil); the level and condition must be checked as a servicing item because the starter turbine runs at very high speed."
+   },
+   {
+    "id": "C",
+    "text": "It needs no lubrication because it runs only briefly."
+   },
+   {
+    "id": "D",
+    "text": "It is greased once at manufacture for life."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "High-speed starter bearings need oil despite short runs; low oil is a common cause of starter failure.",
+   "whyOthersAreWrong": {
+    "A": "Supply air is dry and provides no lubrication.",
+    "C": "Short duty does not remove the need for bearing lubrication.",
+    "D": "Servicing is required; it is not a sealed-for-life assumption."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-007",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the start valve in a pneumatic starting system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It meters fuel during the start."
+   },
+   {
+    "id": "B",
+    "text": "It opens the combustion drains at light-off."
+   },
+   {
+    "id": "C",
+    "text": "It controls the flow of supply air to the starter: opened (electrically, with manual override on many types) to begin cranking and closed at starter cutout."
+   },
+   {
+    "id": "D",
+    "text": "It controls cabin air during engine start."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The start valve is the on/off gate for starter air, commanded by the start sequence and monitored by a valve-position indication.",
+   "whyOthersAreWrong": {
+    "A": "Fuel metering belongs to the fuel control.",
+    "B": "Drain valves are separate combustor components.",
+    "D": "Cabin air is supplied by the pneumatic system for other purposes."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-008",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a turbine engine start, why is starter assistance normally maintained until the engine approaches idle rather than being cut at light-off?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To keep the igniters firing."
+   },
+   {
+    "id": "B",
+    "text": "Because the fuel control needs starter pressure."
+   },
+   {
+    "id": "C",
+    "text": "To prevent the engine from rotating at all before idle."
+   },
+   {
+    "id": "D",
+    "text": "Because after light-off the turbine alone may not yet produce enough torque to accelerate the engine reliably; the starter keeps assisting until the engine is self-sustaining near its cutout speed."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Light-off occurs at low RPM where turbine torque is small; combined starter-plus-turbine torque brings the engine through the weak region to idle.",
+   "whyOthersAreWrong": {
+    "A": "Ignition is controlled separately from starter engagement.",
+    "B": "Fuel control operation does not depend on starter pressure.",
+    "C": "The starter's purpose is precisely to rotate and accelerate the engine."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-009",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What may cause a turbine engine to motor (crank) too slowly when the starter is engaged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low supply air pressure or flow, a malfunctioning start valve, excessive engine drag, or a failing starter — the cause must be found before further start attempts."
+   },
+   {
+    "id": "B",
+    "text": "An overcharged battery, on a pneumatic system."
+   },
+   {
+    "id": "C",
+    "text": "Too much fuel in the combustor."
+   },
+   {
+    "id": "D",
+    "text": "The thrust reverser being stowed."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cranking speed depends on air supply and starter health; slow motoring predicts a hung or hot start if fuel is introduced.",
+   "whyOthersAreWrong": {
+    "B": "Battery state does not drive a pneumatic starter.",
+    "C": "Fuel is not yet introduced during initial motoring.",
+    "D": "Reverser position does not affect cranking speed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-010",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of motoring (dry cranking) an engine without selecting ignition or fuel?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To charge the batteries from the starter."
+   },
+   {
+    "id": "B",
+    "text": "To rotate the engine with the starter for purposes such as clearing fuel after a failed start, leak checks or compressor washing, without the engine firing."
+   },
+   {
+    "id": "C",
+    "text": "To warm the engine to operating temperature."
+   },
+   {
+    "id": "D",
+    "text": "To test the thrust reverser."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dry motoring uses the starter alone to turn the engine safely — for example to blow out accumulated fuel that could cause a hot start or tailpipe fire on the next attempt.",
+   "whyOthersAreWrong": {
+    "A": "A starter consumes power; it does not charge batteries.",
+    "C": "Motoring does not bring the engine to operating temperature.",
+    "D": "Reverser tests are a separate maintenance procedure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-011",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are aircraft electric starter motors usually series-wound DC motors?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Series motors run at perfectly constant speed."
+   },
+   {
+    "id": "B",
+    "text": "Series motors need no brushes."
+   },
+   {
+    "id": "C",
+    "text": "A series-wound motor produces its highest torque at low speed, exactly what is needed to break the engine loose and crank it, with torque falling naturally as speed rises."
+   },
+   {
+    "id": "D",
+    "text": "Series motors produce AC for the ignition system."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Torque characteristic, not speed regulation, is the requirement for cranking; the series motor delivers it simply and robustly.",
+   "whyOthersAreWrong": {
+    "A": "A series motor's speed varies strongly with load — it is not a constant-speed machine.",
+    "B": "It is a brushed DC machine; brushes are a key service item.",
+    "D": "The starter produces mechanical torque, not ignition power."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-012",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the role of the starter relay (solenoid contactor) in an electric starting system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It reduces the starter current to protect the motor."
+   },
+   {
+    "id": "B",
+    "text": "It converts DC to AC for the starter."
+   },
+   {
+    "id": "C",
+    "text": "It engages the starter pinion mechanically in all designs."
+   },
+   {
+    "id": "D",
+    "text": "It switches the very high starter current under control of a light-current cockpit switch, keeping heavy cables short and protecting the switch from cranking current."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cranking currents of hundreds of amps cannot pass through a panel switch; the relay bridges the heavy circuit close to the battery and starter.",
+   "whyOthersAreWrong": {
+    "A": "The relay passes full cranking current; it does not limit it.",
+    "B": "The starter is a DC machine fed directly with DC.",
+    "C": "Some solenoids do shift a pinion, but the relay's defining role here is heavy-current switching."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-013",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an inertia (Bendix) starter drive engage the engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The spinning starter armature's inertia drives the pinion along a helical thread into mesh with the engine flywheel ring gear; when the engine starts and overruns the pinion, it is thrown out of mesh."
+   },
+   {
+    "id": "B",
+    "text": "A magnet pulls the pinion in before the motor turns."
+   },
+   {
+    "id": "C",
+    "text": "The pinion is permanently meshed with the ring gear."
+   },
+   {
+    "id": "D",
+    "text": "The pilot pushes the pinion in with a cable for each start."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Bendix uses acceleration and overrunning speed difference to engage and disengage automatically, with no separate shift mechanism.",
+   "whyOthersAreWrong": {
+    "B": "Pre-engagement by solenoid describes the other common design.",
+    "C": "Permanent mesh would destroy the starter once the engine ran.",
+    "D": "Engagement is automatic, not a manual cable action."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-014",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What protects the starter when the engine starts and begins to drive the starter pinion faster than the starter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A fuse in the starter circuit."
+   },
+   {
+    "id": "B",
+    "text": "An overrunning (one-way) clutch in the drive lets the pinion freewheel relative to the starter shaft so engine speed cannot drive the starter armature to destruction."
+   },
+   {
+    "id": "C",
+    "text": "The starter relay opening."
+   },
+   {
+    "id": "D",
+    "text": "The battery voltage dropping."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The overrunning clutch transmits torque one way only; once the engine outruns the starter, the drive slips harmlessly until the pinion disengages.",
+   "whyOthersAreWrong": {
+    "A": "A fuse protects wiring from overcurrent, not from mechanical overdriving.",
+    "C": "Relay opening stops cranking current but the mechanical protection is the clutch.",
+    "D": "Voltage behaviour is unrelated to the mechanical overrun hazard."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-015",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An engine cranks very slowly on a cold morning. Which combination is a normal contributor rather than a defect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cold oil makes cranking easier."
+   },
+   {
+    "id": "B",
+    "text": "Batteries give more power when cold."
+   },
+   {
+    "id": "C",
+    "text": "Cold, viscous engine oil greatly increases cranking resistance while low temperature reduces battery output, so cranking is naturally slower; defects are suspected only after these effects and connections are accounted for."
+   },
+   {
+    "id": "D",
+    "text": "Slow cranking is always a starter defect."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cold-weather cranking is a known worst case for both the load (oil drag) and the source (battery chemistry), which is why preheat and external power are used.",
+   "whyOthersAreWrong": {
+    "A": "Cold oil is thicker and harder to shear — cranking gets harder, not easier.",
+    "B": "Battery capacity and voltage fall in the cold.",
+    "D": "Several normal and defect causes exist; starter failure is only one possibility."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-016",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a voltage-drop test on the starter circuit reveal?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The exact state of charge of the battery."
+   },
+   {
+    "id": "B",
+    "text": "The compression of each cylinder."
+   },
+   {
+    "id": "C",
+    "text": "The starter's internal winding temperature."
+   },
+   {
+    "id": "D",
+    "text": "Where unwanted resistance exists — in cables, connections, the relay contacts or the ground path — by showing which part of the circuit loses voltage while cranking current flows."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Under load, each good conductor drops almost no voltage; a significant drop localizes the resistance that is starving the starter.",
+   "whyOthersAreWrong": {
+    "A": "State of charge is checked by load/hydrometer or capacity tests.",
+    "B": "Compression testing is a separate engine procedure.",
+    "C": "Winding temperature is not measured by circuit voltage drop."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-017",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must the starter be released promptly once the engine starts?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Continued engagement lets the engine drive the starter through the drive mechanism, overspeeding the armature and damaging the starter, and prolonged current draw overheats the motor and battery."
+   },
+   {
+    "id": "B",
+    "text": "Because the starter would begin generating power for the bus."
+   },
+   {
+    "id": "C",
+    "text": "Because the engine will stop if the starter stays on."
+   },
+   {
+    "id": "D",
+    "text": "Because the starter blocks the fuel flow."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Starters are built for seconds of duty; being driven by a running engine or held on electrically destroys them quickly.",
+   "whyOthersAreWrong": {
+    "B": "A cranking starter does not become a generator (that is the separate starter-generator design).",
+    "C": "The engine keeps running; it is the starter that suffers.",
+    "D": "The starter has no role in fuel flow."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-018",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During starter overhaul inspection, the commutator is found scored and the brushes worn short. What is the operational effect if returned to service as-is?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No effect; brushes and commutator are cosmetic."
+   },
+   {
+    "id": "B",
+    "text": "Poor brush contact on a damaged commutator causes arcing, loss of cranking torque, intermittent operation and rapid further deterioration."
+   },
+   {
+    "id": "C",
+    "text": "Cranking torque will increase."
+   },
+   {
+    "id": "D",
+    "text": "The starter will run cooler."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "All starter current passes through the brush-commutator interface; its condition directly sets the torque the starter can deliver.",
+   "whyOthersAreWrong": {
+    "A": "That interface carries the full cranking current — its condition is functional, not cosmetic.",
+    "C": "Worn brushes and a scored commutator reduce current transfer and torque.",
+    "D": "Arcing adds heat and damage, not cooling."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-019",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the starter warning/duty information placarded or published for light aircraft starters (for example, crank 30 seconds, then cool)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To limit the number of passengers during start."
+   },
+   {
+    "id": "B",
+    "text": "To allow the fuel pump to catch up."
+   },
+   {
+    "id": "C",
+    "text": "To keep the starter within its thermal limits: short cranking bursts separated by cooling periods prevent insulation breakdown and commutator damage from accumulated heat."
+   },
+   {
+    "id": "D",
+    "text": "To prevent the propeller from turning too fast."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Small starters have little thermal mass; published crank/cool cycles are the operator's protection against cooking the motor during repeated attempts.",
+   "whyOthersAreWrong": {
+    "A": "Passenger limits are unrelated to starter duty.",
+    "B": "Fuel pumps are not the reason for cooling periods.",
+    "D": "Cranking speed is inherently low; heat, not speed, is the limit."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-020",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A starter engages with a loud grinding noise and fails to crank the engine. What is a likely cause?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A fully charged battery."
+   },
+   {
+    "id": "B",
+    "text": "Excess engine oil pressure."
+   },
+   {
+    "id": "C",
+    "text": "A new starter relay."
+   },
+   {
+    "id": "D",
+    "text": "Damaged or worn pinion or ring-gear teeth, or a drive that is not fully engaging, so the teeth clash instead of meshing."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Grinding at engagement is a mechanical meshing failure: tooth damage or incomplete travel of the drive must be inspected before further attempts chew the ring gear.",
+   "whyOthersAreWrong": {
+    "A": "Battery condition affects cranking speed, not gear clash.",
+    "B": "Oil pressure does not exist before cranking and cannot cause grinding.",
+    "C": "A relay fault causes no-crank or continuous crank, not tooth grinding."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-021",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a starter-generator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A single DC machine, driven from the engine gearbox, that works as a starter motor for cranking and is then switched to operate as a generator supplying the aircraft DC system."
+   },
+   {
+    "id": "B",
+    "text": "Two separate machines mounted on one pad."
+   },
+   {
+    "id": "C",
+    "text": "A generator that can only be used for starting in an emergency."
+   },
+   {
+    "id": "D",
+    "text": "A battery with a built-in motor."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Combining both functions in one unit saves weight and a gearbox pad on turbine engines, with external control switching its role.",
+   "whyOthersAreWrong": {
+    "B": "It is one machine with two modes, not two machines.",
+    "C": "Generator-to-start switching is its normal design function.",
+    "D": "It is an engine-driven machine, not a battery device."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-022",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are starter-generators widely used on smaller turbine engines but not on large turbofans?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Large engines have no electrical system."
+   },
+   {
+    "id": "B",
+    "text": "Their cranking torque is adequate for small engines and the weight saving is valuable, but large engines need more starting torque than a practical electric machine can deliver, so they use air turbine starters."
+   },
+   {
+    "id": "C",
+    "text": "Starter-generators are prohibited on large engines by colour rules."
+   },
+   {
+    "id": "D",
+    "text": "Large engines do not need starters."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The choice is a torque-versus-weight trade: pneumatic starters scale to large engines far better than electric machines.",
+   "whyOthersAreWrong": {
+    "A": "Large aircraft have extensive electrical systems.",
+    "C": "No such colour rule exists; the reason is engineering capability.",
+    "D": "All turbine engines require a starting system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-023",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the changeover from starting to generating controlled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The machine changes over by itself with no switching."
+   },
+   {
+    "id": "B",
+    "text": "The pilot rewires the unit after each start."
+   },
+   {
+    "id": "C",
+    "text": "After the start sequence, control switching reconfigures the machine's field and connections and the generator control unit takes over voltage regulation and bus connection; in start mode the unit is fed as a motor from the battery or external power."
+   },
+   {
+    "id": "D",
+    "text": "Changeover happens only during overhaul."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Relays/contactors and the GCU reconfigure the same windings from motor duty to regulated generator duty automatically in the start sequence.",
+   "whyOthersAreWrong": {
+    "A": "External control circuitry performs the changeover.",
+    "B": "No manual rewiring is involved in operation.",
+    "D": "Changeover occurs on every start, not at overhaul."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-024",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is brush condition especially critical on a starter-generator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Brushes only matter for generation, not starting."
+   },
+   {
+    "id": "B",
+    "text": "Starter-generators have no brushes."
+   },
+   {
+    "id": "C",
+    "text": "Brush wear only affects the radio."
+   },
+   {
+    "id": "D",
+    "text": "The brushes carry both the very high cranking current and the full generator output current, so worn or sticking brushes degrade starting and generation alike and can cause arcing damage to the commutator."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "One brush set serves both modes; its wear limit and seating are therefore a primary inspection item with short inspection intervals on many types.",
+   "whyOthersAreWrong": {
+    "A": "Cranking current through the brushes is the highest load of all.",
+    "B": "Most starter-generators are brushed DC machines.",
+    "C": "Brush arcing damages the commutator and output quality, not just radio reception."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-025",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is a starter-generator cooled, and why does it matter at high generator loads?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Typically by a built-in fan drawing air through the machine (sometimes supplemented by external blast air); if cooling is lost, sustained high output overheats the windings and brushes."
+   },
+   {
+    "id": "B",
+    "text": "It is cooled by engine oil."
+   },
+   {
+    "id": "C",
+    "text": "It needs no cooling because it only runs briefly."
+   },
+   {
+    "id": "D",
+    "text": "It is cooled by fuel flowing through its case."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Unlike the brief starter duty, generation is continuous, so the machine's fan and air path are essential to its rating.",
+   "whyOthersAreWrong": {
+    "B": "Oil cooling is not the method for these machines.",
+    "C": "Generating is continuous duty, unlike cranking.",
+    "D": "Fuel cooling is used on some fuel pumps/controls, not starter-generators."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-026",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A starter-generator cranks the engine normally but produces no output after start. Which areas are suspect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The starter drive gearing."
+   },
+   {
+    "id": "B",
+    "text": "The generating control path — the generator control unit/voltage regulator, the changeover relaying and the field circuit — rather than the cranking path that has just proven itself."
+   },
+   {
+    "id": "C",
+    "text": "The battery contactor only."
+   },
+   {
+    "id": "D",
+    "text": "The engine fuel control."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Successful cranking proves the armature, brushes and drive can work as a motor; failure only in generation points at the regulation and switching that configure it as a generator.",
+   "whyOthersAreWrong": {
+    "A": "A drive fault would have shown during cranking.",
+    "C": "The battery contactor affects starting supply, not post-start generation control.",
+    "D": "Fuel control has no role in electrical generation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-027",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What drive arrangement connects a starter-generator to the engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A rubber belt from the fan."
+   },
+   {
+    "id": "B",
+    "text": "A Bendix drive engaging a flywheel ring gear."
+   },
+   {
+    "id": "C",
+    "text": "A splined shaft into the accessory gearbox, commonly incorporating a shear section, so the machine is driven whenever the engine rotates and can drive the gearbox in start mode."
+   },
+   {
+    "id": "D",
+    "text": "A chain drive from the propeller shaft."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Turbine accessories mount on gearbox pads with spline drives; torque flows both ways through the same shaft depending on the mode.",
+   "whyOthersAreWrong": {
+    "A": "Belts are not used for turbine gearbox accessories.",
+    "B": "Ring-gear/Bendix drives belong to piston-engine starters.",
+    "D": "The drive is a direct gearbox spline, not a chain."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-028",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the reverse-current protection in a starter-generator's control system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To reverse the generator's rotation after shutdown."
+   },
+   {
+    "id": "B",
+    "text": "To allow the battery to be charged backwards."
+   },
+   {
+    "id": "C",
+    "text": "To protect the starter from engaging in flight."
+   },
+   {
+    "id": "D",
+    "text": "To disconnect the generator from the bus if current tries to flow backwards from the bus/battery into the generator, which would motor it and discharge the battery when its output falls."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When generator voltage falls below bus voltage, the reverse-current relay/cutout opens before damaging back-current flows — a standard DC generation protection.",
+   "whyOthersAreWrong": {
+    "A": "Rotation direction never changes.",
+    "B": "Backwards charging is not a real operating mode.",
+    "C": "Flight engagement protection is a start-logic function, not reverse-current protection."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-029",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a starter-generator's commutator mica undercutting and brush seating be maintained?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Properly undercut mica and fully seated brushes keep brush contact clean and arc-free at the high currents involved; high mica or a partially seated brush causes arcing, rapid wear and output loss."
+   },
+   {
+    "id": "B",
+    "text": "Undercutting is done to lighten the commutator."
+   },
+   {
+    "id": "C",
+    "text": "Brushes seat themselves instantly at full load with no run-in concern."
+   },
+   {
+    "id": "D",
+    "text": "Mica condition has no electrical effect."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The brush-commutator interface carries all machine current in both modes, so its mechanical condition directly controls performance and life.",
+   "whyOthersAreWrong": {
+    "B": "Undercutting is about insulation standing proud of the segments, not weight.",
+    "C": "New brushes need correct seating to carry full current without arcing.",
+    "D": "Proud mica lifts the brush and breaks contact — a direct electrical fault."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-210-030",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "Starting Systems",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "Starting Systems"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During starting with a starter-generator, what limits the cranking current drawn from the battery?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The voltage regulator limits cranking current to 5 amps."
+   },
+   {
+    "id": "B",
+    "text": "Circuit resistance and, on many installations, a start control arrangement that manages current/torque; regardless, cranking draws the highest current of any normal load, which is why battery condition is critical to turbine electric starting."
+   },
+   {
+    "id": "C",
+    "text": "Cranking current is small because the engine is light to turn."
+   },
+   {
+    "id": "D",
+    "text": "The generator control unit is disconnected from all functions in start mode on every type."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "21.0",
+    "locator": "FAA-H-8083-30B – Engine Starting Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electric turbine starting is a heavy-current event; weak batteries show up first as slow, failed starts.",
+   "whyOthersAreWrong": {
+    "A": "Five amps could never crank an engine; currents are in the hundreds of amps.",
+    "C": "Turbine engines present a large rotating mass and compressor load.",
+    "D": "Start control functions vary by type; the blanket statement is not reliable."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

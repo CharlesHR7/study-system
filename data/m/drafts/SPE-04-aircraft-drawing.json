@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "SPX-040-001",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A detail drawing differs from an assembly drawing in that a detail drawing",
+  "options": [
+   {
+    "id": "A",
+    "text": "shows a single part with all dimensions, tolerances, material and finish information needed to make that part."
+   },
+   {
+    "id": "B",
+    "text": "shows how several parts fit together, with no dimensions at all."
+   },
+   {
+    "id": "C",
+    "text": "is always a freehand sketch for shop use."
+   },
+   {
+    "id": "D",
+    "text": "shows only the electrical circuits of the aircraft."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Detail drawings are manufacturing documents for one part; assembly drawings show the relationship of parts to each other.",
+   "whyOthersAreWrong": {
+    "B": "That description fits an assembly drawing, not a detail drawing.",
+    "C": "A detail drawing is a formal, controlled document, not a freehand sketch.",
+    "D": "Circuits are shown on wiring/schematic diagrams."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-002",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The main purpose of an installation drawing is to show",
+  "options": [
+   {
+    "id": "A",
+    "text": "the internal construction of the item itself."
+   },
+   {
+    "id": "B",
+    "text": "the exact location, orientation and attachment of an item in the aircraft, including clearances and interfaces."
+   },
+   {
+    "id": "C",
+    "text": "the theory of operation of the system."
+   },
+   {
+    "id": "D",
+    "text": "the marketing appearance of the finished aircraft."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Installation drawings answer 'where does it go and how is it secured' — position, fasteners, clearances and connections.",
+   "whyOthersAreWrong": {
+    "A": "Internal construction belongs to detail/assembly drawings of the item.",
+    "C": "Theory belongs in system descriptions and schematics.",
+    "D": "Appearance views are pictorial illustrations, not installation data."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-003",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An exploded-view illustration is most useful during maintenance because it",
+  "options": [
+   {
+    "id": "A",
+    "text": "gives exact machining dimensions for each part."
+   },
+   {
+    "id": "B",
+    "text": "shows the wiring routes through the airframe."
+   },
+   {
+    "id": "C",
+    "text": "shows the parts of an assembly separated along their assembly axis in the order they fit together, aiding disassembly, identification and reassembly."
+   },
+   {
+    "id": "D",
+    "text": "replaces the torque values in the maintenance manual."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Exploded views (common in illustrated parts catalogues) reveal assembly sequence and part relationships at a glance.",
+   "whyOthersAreWrong": {
+    "A": "Dimensions come from detail drawings, not exploded illustrations.",
+    "B": "Wiring routes are shown on wiring diagrams and routing charts.",
+    "D": "Torque data live in the maintenance manual tables, not in the illustration."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-004",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A schematic diagram is drawn to show",
+  "options": [
+   {
+    "id": "A",
+    "text": "the physical position of every component to scale."
+   },
+   {
+    "id": "B",
+    "text": "the colour and finish of each component."
+   },
+   {
+    "id": "C",
+    "text": "the weight of the system."
+   },
+   {
+    "id": "D",
+    "text": "how a system functions — the components and their interconnections in functional order — rather than their physical locations in the aircraft."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Schematics sacrifice physical accuracy for functional clarity, which is why they are the first tool for understanding and troubleshooting a system.",
+   "whyOthersAreWrong": {
+    "A": "Physical location/scale belongs to installation and layout drawings.",
+    "B": "Finish information is in specifications and detail drawings.",
+    "C": "Weight data are in weight schedules, not schematics."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-005",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A block diagram represents a system by",
+  "options": [
+   {
+    "id": "A",
+    "text": "labelled blocks for major units with lines showing signal, power or fluid flow between them, omitting internal detail."
+   },
+   {
+    "id": "B",
+    "text": "dimensioned outlines of each part."
+   },
+   {
+    "id": "C",
+    "text": "photographic images of the installation."
+   },
+   {
+    "id": "D",
+    "text": "a list of part numbers only."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Block diagrams give the top-level architecture — what talks to what — before the reader descends into schematics.",
+   "whyOthersAreWrong": {
+    "B": "Outlines with dimensions are detail/assembly drawing content.",
+    "C": "Photographs are pictorial material, not block diagrams.",
+    "D": "A parts list alone shows no interconnections."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-006",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a wiring diagram, the technician can expect to find",
+  "options": [
+   {
+    "id": "A",
+    "text": "the torque for every connector backshell in the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "each wire's identification, its termination points and connector/pin information, so a circuit can be traced end to end."
+   },
+   {
+    "id": "C",
+    "text": "the aerodynamic loads on the wire bundle."
+   },
+   {
+    "id": "D",
+    "text": "the manufacturing tolerances of the wire insulation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Wiring diagrams (and the wiring manual) are the map of the electrical installation: wire numbers, pins, splices and grounds.",
+   "whyOthersAreWrong": {
+    "A": "Backshell torque is a manual table value, not diagram content.",
+    "C": "Bundles are not load-analysed on wiring diagrams.",
+    "D": "Insulation tolerances are wire specification data."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-007",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A sectional view on a drawing is used to",
+  "options": [
+   {
+    "id": "A",
+    "text": "show the outside of the part from directly above."
+   },
+   {
+    "id": "B",
+    "text": "hide internal detail to simplify the drawing."
+   },
+   {
+    "id": "C",
+    "text": "reveal internal features by showing the part as if cut along a cutting plane, with the cut material marked by section (hatch) lines."
+   },
+   {
+    "id": "D",
+    "text": "display the part in three dimensions without dimensions."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Sections expose bores, walls and internal passages that hidden lines alone would make unreadable.",
+   "whyOthersAreWrong": {
+    "A": "A view from above is a plan view, not a section.",
+    "B": "The purpose is the opposite: to reveal the interior.",
+    "D": "Pictorial views show 3D form; sections are orthographic cut views."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-008",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pictorial (isometric) drawing is chosen over orthographic views when the reader needs",
+  "options": [
+   {
+    "id": "A",
+    "text": "precise dimensions in three planes."
+   },
+   {
+    "id": "B",
+    "text": "the internal grain structure of the material."
+   },
+   {
+    "id": "C",
+    "text": "a flat pattern for sheet metal."
+   },
+   {
+    "id": "D",
+    "text": "an overall three-dimensional impression of shape and assembly relationship, accepting that it is not used for exact measurement."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pictorial views communicate shape quickly to non-drawing specialists but distort scale along the axes.",
+   "whyOthersAreWrong": {
+    "A": "Exact measurement needs orthographic projection with dimension lines.",
+    "B": "Material structure is specified in notes/specifications.",
+    "C": "Flat patterns are developments drawn orthographically."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-009",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The revision block (change record) on a controlled drawing records",
+  "options": [
+   {
+    "id": "A",
+    "text": "each approved change to the drawing, with its revision symbol, description, date and approval, so users can confirm they hold the current issue."
+   },
+   {
+    "id": "B",
+    "text": "the names of everyone who has ever viewed the drawing."
+   },
+   {
+    "id": "C",
+    "text": "the price history of the part."
+   },
+   {
+    "id": "D",
+    "text": "future changes that have not yet been approved."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Configuration control depends on the revision block: maintenance must work to the latest approved revision.",
+   "whyOthersAreWrong": {
+    "B": "Viewing history is not recorded on drawings.",
+    "C": "Pricing is commercial data, not drawing data.",
+    "D": "Only approved, incorporated changes are recorded."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-010",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Types of drawings",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.1",
+    "title": "Types of drawings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A production (manufacturing) drawing and a maintenance illustration of the same part may differ because",
+  "options": [
+   {
+    "id": "A",
+    "text": "maintenance illustrations are legally forbidden to show the part."
+   },
+   {
+    "id": "B",
+    "text": "the production drawing carries full manufacturing data, while the maintenance illustration is simplified to support identification, removal and installation tasks."
+   },
+   {
+    "id": "C",
+    "text": "production drawings never carry dimensions."
+   },
+   {
+    "id": "D",
+    "text": "the two documents describe different parts by definition."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Different users need different depth: the shop that makes the part needs everything; the technician needs recognition and task information.",
+   "whyOthersAreWrong": {
+    "A": "Illustrations do show the part — simplified, not forbidden.",
+    "C": "Dimensions are core production-drawing content.",
+    "D": "Both documents describe the same part for different purposes."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-011",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The title block of an aircraft drawing normally provides",
+  "options": [
+   {
+    "id": "A",
+    "text": "the complete parts list for the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "the flight manual limitations for the part."
+   },
+   {
+    "id": "C",
+    "text": "the drawing number, title, scale, revision status, sheet size and the approving authority/company."
+   },
+   {
+    "id": "D",
+    "text": "the home address of the designer."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The title block is the drawing's identity card and the first place to check for number, scale and current revision.",
+   "whyOthersAreWrong": {
+    "A": "Parts lists appear in a separate parts block/catalogue.",
+    "B": "Limitations live in flight/maintenance documentation.",
+    "D": "Personal addresses are never drawing data."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-012",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A drawing marked with a scale of 1:4 means",
+  "options": [
+   {
+    "id": "A",
+    "text": "the part is four times smaller than standard."
+   },
+   {
+    "id": "B",
+    "text": "one unit on the part equals four units on the drawing."
+   },
+   {
+    "id": "C",
+    "text": "the drawing must not be used for any information."
+   },
+   {
+    "id": "D",
+    "text": "one unit on the drawing represents four units on the actual part, so the drawing is quarter size."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Scale is drawing-to-object: 1:4 is a reduction. Technicians should rely on stated dimensions, not measuring the print, in any case.",
+   "whyOthersAreWrong": {
+    "A": "The ratio describes drawing versus object, not a comparison to a standard part.",
+    "B": "That reverses the ratio; 4:1 would be an enlargement.",
+    "C": "Scaled drawings are fully usable — via their written dimensions."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-013",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On an orthographic drawing, a hidden detail behind the visible surface is shown by",
+  "options": [
+   {
+    "id": "A",
+    "text": "a dashed line made of short, evenly spaced dashes."
+   },
+   {
+    "id": "B",
+    "text": "a continuous thick line."
+   },
+   {
+    "id": "C",
+    "text": "a long-and-short chain line."
+   },
+   {
+    "id": "D",
+    "text": "a line with arrowheads at both ends."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Line conventions are standardized: visible edges solid, hidden edges dashed, so the reader can decode any drawing.",
+   "whyOthersAreWrong": {
+    "B": "Solid thick lines are visible outlines.",
+    "C": "Chain (long-short) lines are centre lines.",
+    "D": "Arrow-headed lines are dimension or leader lines."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-014",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A centre line on a drawing is drawn as",
+  "options": [
+   {
+    "id": "A",
+    "text": "a thick solid line around the part edge."
+   },
+   {
+    "id": "B",
+    "text": "a thin line of alternating long and short dashes passing through the centre of a hole, shaft or symmetrical feature."
+   },
+   {
+    "id": "C",
+    "text": "two parallel dashed lines."
+   },
+   {
+    "id": "D",
+    "text": "a zigzag break line."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Centre lines locate axes and symmetry and are the reference for many dimensions.",
+   "whyOthersAreWrong": {
+    "A": "Thick solid lines are visible edges, not axes.",
+    "C": "Parallel dashes are not a standard centre-line style.",
+    "D": "Zigzag lines indicate a break where part of the view is omitted."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-015",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A cutting-plane line on a drawing tells the reader",
+  "options": [
+   {
+    "id": "A",
+    "text": "where the technician must saw the actual part."
+   },
+   {
+    "id": "B",
+    "text": "the line along which the sheet metal is bent."
+   },
+   {
+    "id": "C",
+    "text": "where the part is imagined to be cut for a sectional view, and the arrows show the direction of sight for that section."
+   },
+   {
+    "id": "D",
+    "text": "the maximum permitted cut during repair."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cutting-plane lines are drawing instructions, linking a view to its section (for example SECTION A–A).",
+   "whyOthersAreWrong": {
+    "A": "Drawings never instruct cutting the real part along that line as a repair step.",
+    "B": "Bend lines are shown differently on flat-pattern drawings.",
+    "D": "Repair cut limits come from structural repair manual data."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-016",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Dimension lines and extension lines work together as follows:",
+  "options": [
+   {
+    "id": "A",
+    "text": "both lines are drawn on the part itself during manufacture."
+   },
+   {
+    "id": "B",
+    "text": "the dimension line gives the feature's name and the extension line its value."
+   },
+   {
+    "id": "C",
+    "text": "extension lines are optional decoration."
+   },
+   {
+    "id": "D",
+    "text": "extension lines project from the feature, and the dimension line between them carries arrowheads and the measured value."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "This standard arrangement keeps dimensions clear of the outline while tying each value unambiguously to its feature.",
+   "whyOthersAreWrong": {
+    "A": "They exist on the drawing, not on the physical part.",
+    "B": "Names are in titles/notes; values ride on dimension lines.",
+    "C": "Extension lines are functional, not decorative."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-017",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Tolerance on a dimension is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the total permitted variation from the nominal size — the difference between the maximum and minimum allowable dimensions."
+   },
+   {
+    "id": "B",
+    "text": "the exact size every part must measure with no variation."
+   },
+   {
+    "id": "C",
+    "text": "a suggestion that may be ignored if the part looks right."
+   },
+   {
+    "id": "D",
+    "text": "the clearance designed between two mating parts."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "No part is made perfectly; tolerance states how much imperfection is acceptable while the part still functions.",
+   "whyOthersAreWrong": {
+    "B": "Zero variation is unachievable and is never what tolerance means.",
+    "C": "Tolerances are mandatory acceptance limits.",
+    "D": "Designed clearance between parts is allowance/fit, not tolerance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-018",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Allowance differs from tolerance in that allowance is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the variation allowed on a single dimension."
+   },
+   {
+    "id": "B",
+    "text": "the intentional difference between the sizes of two mating parts that establishes their fit (clearance or interference)."
+   },
+   {
+    "id": "C",
+    "text": "the time allowed to complete a job."
+   },
+   {
+    "id": "D",
+    "text": "the spare material left for machining."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Tolerance controls one part's variation; allowance is planned between two parts to guarantee the intended fit.",
+   "whyOthersAreWrong": {
+    "A": "That is the definition of tolerance, not allowance.",
+    "C": "Time allowances are planning terms, not drawing fits.",
+    "D": "Machining stock is a manufacturing allowance in another sense, not the fit definition used here."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-019",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A flag note (a number inside a triangle or similar symbol) beside a feature on a drawing means",
+  "options": [
+   {
+    "id": "A",
+    "text": "the feature has failed inspection that many times."
+   },
+   {
+    "id": "B",
+    "text": "the drawing has that many sheets."
+   },
+   {
+    "id": "C",
+    "text": "a specific note with that number applies to that feature and must be read before acting on the drawing."
+   },
+   {
+    "id": "D",
+    "text": "the feature is decorative and may be omitted."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Flag notes tie general notes to exact locations; skipping them is a classic cause of wrong material, finish or process.",
+   "whyOthersAreWrong": {
+    "A": "The symbol is an information pointer, not a failure count.",
+    "B": "Sheet count is in the title block.",
+    "D": "Flagged features are mandatory, not optional."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-020",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The bill of materials (parts list block) associated with an assembly drawing lists",
+  "options": [
+   {
+    "id": "A",
+    "text": "only the parts that are out of stock."
+   },
+   {
+    "id": "B",
+    "text": "the retail price of the assembly."
+   },
+   {
+    "id": "C",
+    "text": "the names of the assembly workers."
+   },
+   {
+    "id": "D",
+    "text": "every part in the assembly with its part number, description, quantity required and material or source reference."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The BOM is the shopping and control list for the assembly — what, how many, and to what specification.",
+   "whyOthersAreWrong": {
+    "A": "Stock status is a stores system matter.",
+    "B": "Prices are not drawing data.",
+    "C": "Personnel names are not part of the technical record."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-021",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Large airframe drawings use a zone (grid) reference system so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "a note or a person can direct the reader to a small area of a big sheet by its zone coordinates, like a map reference."
+   },
+   {
+    "id": "B",
+    "text": "the drawing can be folded without creasing the part image."
+   },
+   {
+    "id": "C",
+    "text": "each zone can be drawn by a different company."
+   },
+   {
+    "id": "D",
+    "text": "the part can be cut into zones for shipping."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Zones (letters along one edge, numbers along the other) make communication about huge drawings precise.",
+   "whyOthersAreWrong": {
+    "B": "Folding is a handling matter, not the purpose of zones.",
+    "C": "One authority controls the drawing regardless of zones.",
+    "D": "Zones are sheet references, not cutting instructions."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-022",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Interpretation of drawings, diagrams and charts",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.2",
+    "title": "Interpretation of drawings, diagrams and charts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before using any drawing for a maintenance task, the technician's first check should be that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the drawing is the oldest available issue."
+   },
+   {
+    "id": "B",
+    "text": "the drawing number and revision match the current effectivity for that aircraft, confirmed in the title/revision block against the latest index."
+   },
+   {
+    "id": "C",
+    "text": "the print is in colour."
+   },
+   {
+    "id": "D",
+    "text": "the drawing was issued before the aircraft was built."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Working to a superseded drawing is a configuration error; revision and effectivity checks come before any measurement or cut.",
+   "whyOthersAreWrong": {
+    "A": "Old issues are exactly what must be avoided.",
+    "C": "Colour is irrelevant to validity.",
+    "D": "Drawings are revised throughout the aircraft's life, including after build."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-023",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Station diagrams",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.3",
+    "title": "Station diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a fuselage station diagram, a component reported at 'station 345' is located",
+  "options": [
+   {
+    "id": "A",
+    "text": "345 millimetres from the tail in all cases."
+   },
+   {
+    "id": "B",
+    "text": "at the 345th frame from the nose, whatever its spacing."
+   },
+   {
+    "id": "C",
+    "text": "345 units (normally inches) aft of the datum, measured along the longitudinal reference system."
+   },
+   {
+    "id": "D",
+    "text": "345 inches above the ground."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings and Station Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Stations are distances from the datum plane; the number itself is the measurement, which is why station and arm data share the same reference.",
+   "whyOthersAreWrong": {
+    "A": "The unit and origin are per the manufacturer (inches from datum), not from the tail.",
+    "B": "Frames are numbered separately; a station is a measured distance, not a count.",
+    "D": "Height above ground is a water-line measurement, not a station."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-024",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Station diagrams",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.3",
+    "title": "Station diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Buttock lines (butt lines) on a station diagram measure",
+  "options": [
+   {
+    "id": "A",
+    "text": "distance above or below a horizontal reference plane."
+   },
+   {
+    "id": "B",
+    "text": "distance forward or aft of the datum."
+   },
+   {
+    "id": "C",
+    "text": "the thickness of the fuselage skin."
+   },
+   {
+    "id": "D",
+    "text": "distance left or right of the aircraft vertical centreline plane."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings and Station Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The three reference families divide space: stations (longitudinal), water lines (vertical) and butt lines (lateral).",
+   "whyOthersAreWrong": {
+    "A": "Vertical position is given by water lines.",
+    "B": "Longitudinal position is given by stations.",
+    "C": "Skin thickness is material data, not a reference line."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-025",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Station diagrams",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.3",
+    "title": "Station diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Water lines on a station diagram measure",
+  "options": [
+   {
+    "id": "A",
+    "text": "vertical distance above or below a selected horizontal reference plane (water line zero)."
+   },
+   {
+    "id": "B",
+    "text": "the depth of water the aircraft can float in."
+   },
+   {
+    "id": "C",
+    "text": "distance along the fuselage from the nose."
+   },
+   {
+    "id": "D",
+    "text": "the position of water drain valves only."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings and Station Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Water lines are the height coordinates of the reference system, used to locate items vertically on the airframe.",
+   "whyOthersAreWrong": {
+    "B": "The name is historical (from shipbuilding), not a flotation rating.",
+    "C": "Longitudinal position is the station system.",
+    "D": "Drains are located by all three coordinates, not by water lines alone."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-026",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Station diagrams",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.3",
+    "title": "Station diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wing stations are normally measured",
+  "options": [
+   {
+    "id": "A",
+    "text": "from the trailing edge forward to the leading edge."
+   },
+   {
+    "id": "B",
+    "text": "along the wing from a reference such as the fuselage centreline (or root) outward toward the tip, per the manufacturer's system."
+   },
+   {
+    "id": "C",
+    "text": "from the ground upward."
+   },
+   {
+    "id": "D",
+    "text": "in degrees of sweep from the fuselage."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings and Station Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A wing station pins down the spanwise position of ribs, damage or equipment so any technician can find the same spot.",
+   "whyOthersAreWrong": {
+    "A": "Chordwise position uses other references (percent chord, spar references).",
+    "C": "Height is not a wing-station measurement.",
+    "D": "Sweep is a design angle, not a locating coordinate."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-027",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Station diagrams",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.3",
+    "title": "Station diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The datum used for station numbering is",
+  "options": [
+   {
+    "id": "A",
+    "text": "always the centre of the main landing gear."
+   },
+   {
+    "id": "B",
+    "text": "the pilot's seat position."
+   },
+   {
+    "id": "C",
+    "text": "an imaginary vertical reference plane chosen by the manufacturer, at or near the nose (or even ahead of it), from which all longitudinal locations are measured."
+   },
+   {
+    "id": "D",
+    "text": "a line painted on the hangar floor."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings and Station Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A fixed, unambiguous datum lets stations, arms and balance data all speak the same language for the life of the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Gear position varies with design and is not the datum definition.",
+    "B": "Seat position is an interior arrangement item.",
+    "D": "The datum is a property of the aircraft's design data, not the building."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-028",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Station diagrams",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.3",
+    "title": "Station diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A structural repair manual describes skin damage 'between stations 210 and 228, below water line 40'. The technician uses this to",
+  "options": [
+   {
+    "id": "A",
+    "text": "calculate the aircraft's centre of gravity."
+   },
+   {
+    "id": "B",
+    "text": "order 18 replacement fuselages."
+   },
+   {
+    "id": "C",
+    "text": "determine the fuel quantity remaining."
+   },
+   {
+    "id": "D",
+    "text": "locate the exact repair area on the airframe and select the repair scheme whose limits cover that zone."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings and Station Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Station/water-line language is how repair data, damage reports and inspections all point to the same piece of structure.",
+   "whyOthersAreWrong": {
+    "A": "CG uses weights and arms from the loading system, not a damage location alone.",
+    "B": "The numbers are coordinates, not quantities of aircraft.",
+    "C": "Fuel state is unrelated to a skin-damage location."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-029",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Station diagrams",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.3",
+    "title": "Station diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If a station diagram shows the nose gear at station 95 and the main gear at station 310, the wheelbase is",
+  "options": [
+   {
+    "id": "A",
+    "text": "215 inches: 310 minus 95, since both are measured from the same datum."
+   },
+   {
+    "id": "B",
+    "text": "405 inches, adding the two stations."
+   },
+   {
+    "id": "C",
+    "text": "95 inches, taking the smaller station."
+   },
+   {
+    "id": "D",
+    "text": "impossible to find from station data."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings and Station Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Distances between two points are differences of their stations: 310 − 95 = 215. This is the everyday arithmetic of the station system.",
+   "whyOthersAreWrong": {
+    "B": "Adding stations double-counts the datum offset.",
+    "C": "The smaller station is the nose gear position alone, not a distance between points.",
+    "D": "Station differences are exactly how such distances are obtained."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-040-030",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Aircraft Drawing",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Station diagrams",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Aircraft Drawing"
+   },
+   {
+    "code": "4.3",
+    "title": "Station diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a technician use the manufacturer's station system, rather than measuring from a convenient local point, when reporting damage?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because local measurements are always in the wrong units."
+   },
+   {
+    "id": "B",
+    "text": "Because everyone — engineering, the repair manual and other bases — works from the datum system, so the report is unambiguous anywhere; local measurements cannot be related reliably to repair data."
+   },
+   {
+    "id": "C",
+    "text": "Because tape measures are prohibited on aircraft."
+   },
+   {
+    "id": "D",
+    "text": "Because the station system is classified information."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "TP 14038E SPE 4.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "4.0",
+    "locator": "FAA-H-8083-30B – Aircraft Drawings and Station Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A common reference is the whole point of the system: a station number means the same location to every reader.",
+   "whyOthersAreWrong": {
+    "A": "Units can be converted; ambiguity of origin is the real problem.",
+    "C": "Tape measures are normal tools — the reference point is the issue.",
+    "D": "Station systems are published in the maintenance documentation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "SPX-080-001",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pure monocoque fuselage carries its loads primarily in",
+  "options": [
+   {
+    "id": "A",
+    "text": "the outer skin alone, with the shell shaped to resist bending and torsion without internal framing."
+   },
+   {
+    "id": "B",
+    "text": "a welded steel tube framework under a non-structural cover."
+   },
+   {
+    "id": "C",
+    "text": "the floor beams only."
+   },
+   {
+    "id": "D",
+    "text": "external bracing wires."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Monocoque means 'single shell': the skin is the structure, which is why damage to it is always structural.",
+   "whyOthersAreWrong": {
+    "B": "Tube-and-cover describes truss construction.",
+    "C": "Floor beams are one element, not the whole load path.",
+    "D": "Bracing wires belong to externally braced/truss designs."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-002",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Most modern transport fuselages are semi-monocoque, meaning",
+  "options": [
+   {
+    "id": "A",
+    "text": "the skin carries no load at all and is only a fairing."
+   },
+   {
+    "id": "B",
+    "text": "the skin works together with frames, stringers and longerons, all sharing the loads — the skin is stressed but not alone."
+   },
+   {
+    "id": "C",
+    "text": "half the fuselage is monocoque and half is fabric covered."
+   },
+   {
+    "id": "D",
+    "text": "the structure is made of two separate shells bolted together."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Semi-monocoque construction spreads loads between shell and internal members, giving damage tolerance a pure shell lacks.",
+   "whyOthersAreWrong": {
+    "A": "In semi-monocoque design the skin is a working, stressed member.",
+    "C": "The term describes load sharing, not halves of different types.",
+    "D": "It is one integrated shell-plus-framework structure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-003",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a truss-type fuselage, bending and torsion loads are carried by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fabric covering stretched over the frame."
+   },
+   {
+    "id": "B",
+    "text": "the windows and doors."
+   },
+   {
+    "id": "C",
+    "text": "the welded tube (or beam) framework, while the covering mainly provides aerodynamic shape."
+   },
+   {
+    "id": "D",
+    "text": "the control cables running through it."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Truss structures triangulate loads through their members; the cover is not part of the primary load path.",
+   "whyOthersAreWrong": {
+    "A": "Fabric/doped cover cannot carry primary structural loads.",
+    "B": "Openings are weaknesses to be reinforced, not load carriers.",
+    "D": "Cables transmit control forces only."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-004",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Longerons in a fuselage are",
+  "options": [
+   {
+    "id": "A",
+    "text": "short vertical posts between the floor and the roof."
+   },
+   {
+    "id": "B",
+    "text": "the ribs that give the wing its airfoil shape."
+   },
+   {
+    "id": "C",
+    "text": "fasteners used only at the tail."
+   },
+   {
+    "id": "D",
+    "text": "the main longitudinal members that run much of the fuselage length and carry a large share of the bending loads."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Longerons are the heavy fore-and-aft beams of the fuselage; stringers are their lighter, more numerous companions.",
+   "whyOthersAreWrong": {
+    "A": "Vertical posts are frames/struts, not longerons.",
+    "B": "Wing shape members are ribs.",
+    "C": "Longerons are primary structure, not fasteners."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-005",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuselage frames (formers) primarily serve to",
+  "options": [
+   {
+    "id": "A",
+    "text": "give and hold the fuselage cross-section shape, support the skin and stringers, and distribute concentrated loads into the shell."
+   },
+   {
+    "id": "B",
+    "text": "provide the main longitudinal bending strength by themselves."
+   },
+   {
+    "id": "C",
+    "text": "act as firewalls between cabins."
+   },
+   {
+    "id": "D",
+    "text": "hold the fuel tanks in the wings."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Frames are the hoops of the shell: shape, support and load distribution — bending strength comes mainly from skin, stringers and longerons acting together.",
+   "whyOthersAreWrong": {
+    "B": "Frames alone are not the main bending path.",
+    "C": "Firewalls are specific fireproof bulkheads, a different item.",
+    "D": "Wing tanks are supported by wing structure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-006",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Stringers in a semi-monocoque structure are",
+  "options": [
+   {
+    "id": "A",
+    "text": "transverse hoops around the fuselage."
+   },
+   {
+    "id": "B",
+    "text": "light longitudinal members attached to the skin that stiffen it against buckling and help carry axial (bending) loads."
+   },
+   {
+    "id": "C",
+    "text": "the hinges of the cargo doors."
+   },
+   {
+    "id": "D",
+    "text": "wires that brace the tailplane."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Stringers and skin together form the working shell; their spacing and section set the skin's buckling resistance.",
+   "whyOthersAreWrong": {
+    "A": "Transverse hoops are frames.",
+    "C": "Door hinges are fittings, not stringers.",
+    "D": "Tail bracing wires are external rigging on older types."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-007",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The wing spar is the principal structural member for",
+  "options": [
+   {
+    "id": "A",
+    "text": "carrying only the fuel tank weight."
+   },
+   {
+    "id": "B",
+    "text": "providing the airfoil shape at the leading edge."
+   },
+   {
+    "id": "C",
+    "text": "carrying the wing's bending loads — the caps take the tension/compression and the web takes the shear."
+   },
+   {
+    "id": "D",
+    "text": "attaching the aileron hinges only."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A wing in flight is a beam bent upward; the spar (or spar pair with the skin) is that beam.",
+   "whyOthersAreWrong": {
+    "A": "Tanks sit in the wing but the spar's role is the flight bending load.",
+    "B": "Airfoil shape comes from ribs and skin contour.",
+    "D": "Hinges attach to rear spar/ribs, a minor part of the spar's job."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-008",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wing ribs primarily serve to",
+  "options": [
+   {
+    "id": "A",
+    "text": "carry the full bending load of the wing alone."
+   },
+   {
+    "id": "B",
+    "text": "store fuel in sealed bays on all aircraft."
+   },
+   {
+    "id": "C",
+    "text": "connect the two wings through the fuselage."
+   },
+   {
+    "id": "D",
+    "text": "maintain the airfoil shape and transfer air loads from the skin to the spars."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ribs are the formers of the wing: shape-keepers and load-distributors between skin and spars.",
+   "whyOthersAreWrong": {
+    "A": "Bending is the spars'/skin's job; ribs alone cannot carry it.",
+    "B": "Some wings use integral tanks, but ribs are not 'fuel stores' by definition.",
+    "C": "Centre-section structure, not ribs, joins the wings."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-009",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A cantilever wing is one that",
+  "options": [
+   {
+    "id": "A",
+    "text": "is supported entirely by its internal structure, with no external bracing struts or wires."
+   },
+   {
+    "id": "B",
+    "text": "must be braced by at least one strut on each side."
+   },
+   {
+    "id": "C",
+    "text": "has no spars inside it."
+   },
+   {
+    "id": "D",
+    "text": "can only be used on fabric-covered aircraft."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cantilever construction puts the whole bending load into the root structure — the standard for modern metal aircraft.",
+   "whyOthersAreWrong": {
+    "B": "External bracing defines a braced wing, the opposite case.",
+    "C": "Cantilever wings have strong spars; that is how they carry the load.",
+    "D": "Cantilever wings are typical of all-metal aircraft."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-010",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Stressed-skin construction means",
+  "options": [
+   {
+    "id": "A",
+    "text": "the skin is under stress only during manufacture."
+   },
+   {
+    "id": "B",
+    "text": "the skin is designed to carry a significant share of the structural loads, not merely to streamline the shape."
+   },
+   {
+    "id": "C",
+    "text": "the skin is decorative metal over a complete frame that does all the work."
+   },
+   {
+    "id": "D",
+    "text": "the skin must be replaced after every flight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In stressed-skin (semi-monocoque) design, dents and cracks in the skin are structural defects because the skin is a load path.",
+   "whyOthersAreWrong": {
+    "A": "The stress referred to is service loading, not factory handling.",
+    "C": "A load-free cover describes truss/fabric construction.",
+    "D": "Skin life is long; the point is its structural role, not replacement rate."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-011",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fail-safe structure differs from a safe-life structure in that fail-safe design",
+  "options": [
+   {
+    "id": "A",
+    "text": "never needs inspection."
+   },
+   {
+    "id": "B",
+    "text": "is always lighter than any safe-life design."
+   },
+   {
+    "id": "C",
+    "text": "provides multiple load paths or crack-stopping features so the structure survives a partial failure until it is found at inspection, while safe-life parts are retired at a calculated life limit."
+   },
+   {
+    "id": "D",
+    "text": "allows cracks to grow without limit."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fail-safe philosophy assumes damage can happen and contains it; safe-life philosophy removes the part before its fatigue life is consumed.",
+   "whyOthersAreWrong": {
+    "A": "Fail-safe structure depends on inspections to find the damage it tolerates.",
+    "B": "Fail-safe redundancy usually costs weight, not saves it.",
+    "D": "Crack growth is bounded by design and inspection intervals, not unlimited."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-012",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Primary structure is best defined as structure",
+  "options": [
+   {
+    "id": "A",
+    "text": "painted in the primary colour scheme."
+   },
+   {
+    "id": "B",
+    "text": "fitted first on the production line."
+   },
+   {
+    "id": "C",
+    "text": "that the pilot can see from the cockpit."
+   },
+   {
+    "id": "D",
+    "text": "whose failure would endanger the aircraft — it carries the main flight, ground and pressurization loads."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Primary structure (spars, frames, pressure shell, gear attachments) is where damage classification and repair control are strictest.",
+   "whyOthersAreWrong": {
+    "A": "The term is structural, not about paint.",
+    "B": "Assembly order does not define structural criticality.",
+    "C": "Visibility has nothing to do with the classification."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-013",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Honeycomb sandwich panels are widely used for floors, control surfaces and fairings because they provide",
+  "options": [
+   {
+    "id": "A",
+    "text": "very high stiffness and strength for their weight, from two thin faces bonded to a light core."
+   },
+   {
+    "id": "B",
+    "text": "the lowest cost of any structural material."
+   },
+   {
+    "id": "C",
+    "text": "complete immunity to impact damage."
+   },
+   {
+    "id": "D",
+    "text": "a structure that never needs sealing against moisture."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The separated faces work like an I-beam's flanges; the result is exceptional stiffness-to-weight, with known vulnerabilities to impact and water ingress that inspections target.",
+   "whyOthersAreWrong": {
+    "B": "Honeycomb is chosen for performance, not cheapness.",
+    "C": "Impacts can crush the core invisibly — a known weakness.",
+    "D": "Edges and faces must be sealed; moisture ingress is a real failure mode."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-014",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A bulkhead differs from an ordinary frame in that a bulkhead",
+  "options": [
+   {
+    "id": "A",
+    "text": "runs lengthwise along the fuselage."
+   },
+   {
+    "id": "B",
+    "text": "is a major transverse member that closes or divides a section — for example the pressure bulkhead — and carries concentrated loads across the whole cross-section."
+   },
+   {
+    "id": "C",
+    "text": "is always made of wood."
+   },
+   {
+    "id": "D",
+    "text": "is a non-structural interior partition only."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bulkheads are the heavy transverse walls of the structure (engine, pressure and gear bulkheads), distinct from the lighter shape-holding frames.",
+   "whyOthersAreWrong": {
+    "A": "Lengthwise members are longerons/stringers.",
+    "C": "Bulkheads are metal/composite primary structure.",
+    "D": "Cabin partitions are non-structural; structural bulkheads are primary structure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-015",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures – Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures – Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pressurization loads on a fuselage are carried mainly by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the passenger floor alone."
+   },
+   {
+    "id": "B",
+    "text": "the outer paint and sealant."
+   },
+   {
+    "id": "C",
+    "text": "the pressure shell — skin, frames and the pressure bulkheads acting together — with door and window cutouts specially reinforced."
+   },
+   {
+    "id": "D",
+    "text": "the cabin furnishings."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Airframe Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each pressurization cycle inflates the shell; fatigue at cutouts and joints from this cycling drives much of the fuselage inspection programme.",
+   "whyOthersAreWrong": {
+    "A": "The floor sees differential loads but is not the pressure vessel.",
+    "B": "Coatings protect against corrosion; they carry no pressure load.",
+    "D": "Furnishings are non-structural payload items."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-016",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Helicopter airframe structure must be designed and inspected with special attention to",
+  "options": [
+   {
+    "id": "A",
+    "text": "underwater corrosion from float operations only."
+   },
+   {
+    "id": "B",
+    "text": "the absence of any significant loads in the hover."
+   },
+   {
+    "id": "C",
+    "text": "bird strikes, which are the only structural threat."
+   },
+   {
+    "id": "D",
+    "text": "the continuous high-vibration environment from the rotor system, which makes fatigue cracking at mounts, joints and the tail boom attachment a primary concern."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rotors shake the whole airframe every revolution; helicopter structural inspection is dominated by vibration-driven fatigue.",
+   "whyOthersAreWrong": {
+    "A": "Float corrosion is a niche case, not the general design driver.",
+    "B": "Hover loads (rotor thrust through the mast) are among the highest the frame sees.",
+    "C": "Bird strike is one hazard among many, not the defining one."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-017",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On many helicopters the tail boom is a semi-monocoque cone because that form",
+  "options": [
+   {
+    "id": "A",
+    "text": "gives a light, stiff tapered structure able to carry tail rotor thrust, drive shaft supports and fin loads back to the fuselage."
+   },
+   {
+    "id": "B",
+    "text": "is the only shape that can be painted."
+   },
+   {
+    "id": "C",
+    "text": "eliminates the need for a tail rotor drive shaft."
+   },
+   {
+    "id": "D",
+    "text": "allows the boom to be removed in flight if damaged."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The boom is a working beam/cantilever: its shell and frames react tail loads and support the shaft line to the tail gearbox.",
+   "whyOthersAreWrong": {
+    "B": "Paintability is irrelevant to structural form.",
+    "C": "The shaft runs inside/above the boom — the boom supports it.",
+    "D": "Booms are fixed primary structure in flight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-018",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The transmission deck (gearbox mounting structure) on a helicopter must",
+  "options": [
+   {
+    "id": "A",
+    "text": "support only the weight of the gearbox while parked."
+   },
+   {
+    "id": "B",
+    "text": "react the full rotor lift, torque and manoeuvre loads from the main gearbox into the airframe, making its mounts and surrounding structure primary, fatigue-critical items."
+   },
+   {
+    "id": "C",
+    "text": "be electrically insulated from the airframe."
+   },
+   {
+    "id": "D",
+    "text": "carry the tail rotor thrust directly."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Everything the rotor produces passes through the deck: lift hangs the aircraft from it and torque tries to twist it out.",
+   "whyOthersAreWrong": {
+    "A": "In flight it carries the entire aircraft weight through the rotor, far beyond static gearbox weight.",
+    "C": "Bonding, not insulation, is required at mounts.",
+    "D": "Tail thrust is reacted at the boom/fin, not the deck."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-019",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The rotor mast (main shaft) transmits which loads between rotor and transmission/airframe?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the weight of the blades when stopped."
+   },
+   {
+    "id": "B",
+    "text": "Electrical power to the rotor head."
+   },
+   {
+    "id": "C",
+    "text": "Rotor thrust (lift), torque, and the bending/tilting moments from the rotor head — a combination that makes it one of the most highly stressed parts on the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "Hydraulic pressure to the flight controls."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The mast is the single neck through which all rotor forces pass; its inspection and life limits are correspondingly strict.",
+   "whyOthersAreWrong": {
+    "A": "Stopped weight is trivial compared with flight thrust and torque.",
+    "B": "Masts are mechanical shafts, not power cables.",
+    "D": "Hydraulics run in lines, not through the mast's load path."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-020",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Tail rotor drive shaft support bearings along the boom are needed because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the shaft is driven by the bearings themselves."
+   },
+   {
+    "id": "B",
+    "text": "one bearing at each end is always sufficient for any length."
+   },
+   {
+    "id": "C",
+    "text": "the bearings carry the tail rotor thrust."
+   },
+   {
+    "id": "D",
+    "text": "the long, light shaft would whip and vibrate at speed if unsupported; bearings at intervals keep it aligned and within its critical-speed limits."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Long slender shafts have low critical speeds; intermediate hanger bearings divide the span so operating speed stays safely below whirling limits.",
+   "whyOthersAreWrong": {
+    "A": "Bearings support; the engine/transmission drives.",
+    "B": "Span length is exactly why end bearings alone are not enough.",
+    "C": "Thrust is taken at the gearboxes, not the hanger bearings."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-021",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Skid-type landing gear absorbs landing energy mainly by",
+  "options": [
+   {
+    "id": "A",
+    "text": "elastic flexing of the cross tubes and struts, which spread and deflect to cushion the touchdown."
+   },
+   {
+    "id": "B",
+    "text": "hydraulic oleo compression, like a nose gear."
+   },
+   {
+    "id": "C",
+    "text": "crushing a disposable honeycomb block on every landing."
+   },
+   {
+    "id": "D",
+    "text": "the skids sliding forward on the ground."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Skid gear is a spring: the cross tubes bend (and, in a hard landing, yield permanently), which is why gear spread is a hard-landing inspection item.",
+   "whyOthersAreWrong": {
+    "B": "Most skid gear has no oleo; flexure does the work.",
+    "C": "Sacrificial blocks are not the standard skid mechanism.",
+    "D": "Sliding is friction, not the designed energy absorber."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-022",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A horizontal stabilizer mounted on a helicopter tail boom or fin primarily",
+  "options": [
+   {
+    "id": "A",
+    "text": "produces the main lift that supports the helicopter."
+   },
+   {
+    "id": "B",
+    "text": "improves longitudinal stability and trim in forward flight, and on some types is adjustable or linked to the controls to manage fuselage attitude across the speed range."
+   },
+   {
+    "id": "C",
+    "text": "replaces the need for cyclic control."
+   },
+   {
+    "id": "D",
+    "text": "carries the tail rotor gearbox in all designs."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "At speed the fuselage needs aerodynamic pitch stability like a fixed-wing aircraft; the stabilizer provides it.",
+   "whyOthersAreWrong": {
+    "A": "Support in flight comes from the main rotor, not the stabilizer.",
+    "C": "Cyclic control remains the primary pitch control.",
+    "D": "Some stabilizers sit near gearboxes, but carrying it is not their aerodynamic purpose."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-023",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fenestron (ducted fan in the fin) changes the tail structure in that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fin becomes non-structural."
+   },
+   {
+    "id": "B",
+    "text": "no gearbox is needed anywhere in the tail."
+   },
+   {
+    "id": "C",
+    "text": "the fin must incorporate a duct and support the fan hub/gearbox and its loads, trading the exposed tail rotor for a shrouded unit built into the vertical fin structure."
+   },
+   {
+    "id": "D",
+    "text": "the tail boom no longer carries any loads."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fenestron fins are heavily engineered primary structure: duct, drive and support are integral with the fin.",
+   "whyOthersAreWrong": {
+    "A": "The fin is more structural, not less, with a fenestron.",
+    "B": "A fan drive gearbox still exists in the fin.",
+    "D": "The boom still carries all tail loads to the fin."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-024",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Main rotor blades are typically built around",
+  "options": [
+   {
+    "id": "A",
+    "text": "a solid block of wood on modern types."
+   },
+   {
+    "id": "B",
+    "text": "the pitch link, which carries the blade's centrifugal load."
+   },
+   {
+    "id": "C",
+    "text": "a fabric bag inflated with air."
+   },
+   {
+    "id": "D",
+    "text": "a spar (often metal or composite) that carries the centrifugal and bending loads, with skin/pockets forming the airfoil and a root fitting that transfers all loads to the hub."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Centrifugal loads on a blade are enormous; the spar and root end are the critical load path, which is why blade life and root inspection are strict.",
+   "whyOthersAreWrong": {
+    "A": "Wood blades are historical/limited; the described spar construction is the modern standard.",
+    "B": "Pitch links carry control loads only, a small fraction of centrifugal load.",
+    "C": "Inflated structures cannot react rotor loads."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-025",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Vibration absorbers and tuned mounts fitted to helicopter structures work by",
+  "options": [
+   {
+    "id": "A",
+    "text": "absorbing or cancelling vibration at specific rotor frequencies so airframe fatigue and crew/passenger vibration are reduced."
+   },
+   {
+    "id": "B",
+    "text": "increasing the natural frequency of the rotor blades."
+   },
+   {
+    "id": "C",
+    "text": "stopping the rotor from producing any vibration at the source."
+   },
+   {
+    "id": "D",
+    "text": "adding weight randomly around the airframe."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Devices such as bifilar absorbers and nodal mounts target the dominant per-rev frequencies; when they fail or are mis-rigged, vibration and fatigue rise.",
+   "whyOthersAreWrong": {
+    "B": "They act on the airframe response, not blade frequency.",
+    "C": "Rotor vibration generation cannot be eliminated; it is managed.",
+    "D": "Placement and tuning are precise engineering, not random weight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-026",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A cargo hook installation attaches to the fuselage at",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin floor panels only."
+   },
+   {
+    "id": "B",
+    "text": "primary structure (typically keel/centreline strong points) so external lift loads pass directly into the main frames, with the hook's load path inspected as critical structure."
+   },
+   {
+    "id": "C",
+    "text": "any skin bay between frames."
+   },
+   {
+    "id": "D",
+    "text": "the tail boom tip."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "External loads hang the whole lifted weight from the hook; only primary structure can react it safely.",
+   "whyOthersAreWrong": {
+    "A": "Floor panels are secondary structure for distributed cabin loads.",
+    "C": "Skin bays cannot take concentrated hook loads.",
+    "D": "The boom tip is for tail loads, far from the CG where a hook must be."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-027",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Helicopter engine mounts and deck fittings are inspected especially for cracking because",
+  "options": [
+   {
+    "id": "A",
+    "text": "they are painted a colour that hides cracks completely."
+   },
+   {
+    "id": "B",
+    "text": "engines produce no vibration, so any crack must be from a crash."
+   },
+   {
+    "id": "C",
+    "text": "they combine engine weight, torque reaction and continuous rotor/engine vibration in a compact, highly loaded area."
+   },
+   {
+    "id": "D",
+    "text": "mounts are designed to crack as a warning."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "High load plus high vibration equals fatigue risk; mount areas are classic crack locations on the inspection schedule.",
+   "whyOthersAreWrong": {
+    "A": "Paint can mask cracks — which is an inspection difficulty, not the cause of cracking.",
+    "B": "Turbines and pistons both vibrate; cracks occur in normal service fatigue.",
+    "D": "Cracking is a defect to find, never a designed warning feature."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-028",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The pylon/fairing structure around a helicopter transmission is generally",
+  "options": [
+   {
+    "id": "A",
+    "text": "primary structure carrying the full rotor load."
+   },
+   {
+    "id": "B",
+    "text": "part of the rotor head itself."
+   },
+   {
+    "id": "C",
+    "text": "exempt from all inspection."
+   },
+   {
+    "id": "D",
+    "text": "secondary (non-load-carrying) fairing structure over primary deck structure — but its fasteners and condition still matter because a departing fairing can strike the rotor or tail."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Distinguishing the fairing from the deck beneath it is a basic structural-identification skill: loads go through the deck, not the cowling.",
+   "whyOthersAreWrong": {
+    "A": "Rotor loads pass through the deck and mounts, not the fairing.",
+    "B": "The pylon fairing is airframe, not rotating, structure.",
+    "C": "Loose fairings are a real hazard and are inspected."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-029",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Tail fin structure on a conventional helicopter must be strong in bending and torsion because",
+  "options": [
+   {
+    "id": "A",
+    "text": "it carries the tail rotor (or its gearbox) at its top/edge, so tail thrust applies large offset loads at the end of the boom."
+   },
+   {
+    "id": "B",
+    "text": "the fin is used as a step for maintenance."
+   },
+   {
+    "id": "C",
+    "text": "passengers sit on the fin in some layouts."
+   },
+   {
+    "id": "D",
+    "text": "the fin produces the helicopter's forward thrust."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Tail thrust at a height above the boom centreline twists and bends the fin/boom junction — a classic fatigue and inspection area.",
+   "whyOthersAreWrong": {
+    "B": "Access steps are incidental loads, not the design case.",
+    "C": "No layout seats passengers on the fin.",
+    "D": "Forward thrust comes from the main rotor disc tilt."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-080-030",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures – Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures – Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Composite rotor blades and structures introduce which inspection consideration compared with metal?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Composites cannot be damaged by impacts at all."
+   },
+   {
+    "id": "B",
+    "text": "Damage such as delamination from an impact may be largely hidden below an almost unmarked surface, so tap/NDT inspection per the manual is essential after suspected impacts."
+   },
+   {
+    "id": "C",
+    "text": "Composite damage is always more visible than metal dents."
+   },
+   {
+    "id": "D",
+    "text": "Composites never require inspection once installed."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.0",
+    "locator": "FAA-H-8083-31B – Helicopter Structures and Rotor Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Barely visible impact damage (BVID) is the known composite trap: strength can be greatly reduced with little surface evidence.",
+   "whyOthersAreWrong": {
+    "A": "Composites are damageable; hidden damage is the concern.",
+    "C": "Metal dents announce themselves; composite delamination hides.",
+    "D": "All primary structure, composite included, is on an inspection programme."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

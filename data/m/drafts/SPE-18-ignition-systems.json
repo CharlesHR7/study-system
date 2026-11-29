@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "SPX-180-001",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the operating principle of an aircraft magneto?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is a self-contained ignition generator: a rotating permanent magnet induces alternating current in a primary winding, and interrupting that current induces a high-voltage pulse in a secondary winding that fires the spark plug."
+   },
+   {
+    "id": "B",
+    "text": "It amplifies battery voltage through a transistor switch."
+   },
+   {
+    "id": "C",
+    "text": "It stores hydraulic pressure and releases it as a spark."
+   },
+   {
+    "id": "D",
+    "text": "It draws high voltage from the aircraft's main bus."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The magneto needs no external power: mechanical rotation generates the primary current whose collapse produces the ignition spark.",
+   "whyOthersAreWrong": {
+    "B": "Classic magnetos are not battery/transistor systems.",
+    "C": "No hydraulics are involved in ignition generation.",
+    "D": "Independence from the aircraft electrical system is the magneto's defining feature."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-002",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens electrically at the instant the magneto breaker points open?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The primary current slowly decays and no spark is produced."
+   },
+   {
+    "id": "B",
+    "text": "The primary current is suddenly interrupted, the magnetic field collapses rapidly, and the rapid change induces the high-voltage pulse in the many-turn secondary winding."
+   },
+   {
+    "id": "C",
+    "text": "The secondary winding charges the battery."
+   },
+   {
+    "id": "D",
+    "text": "The magnet stops rotating."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Spark energy depends on the speed of field collapse, which is why the points must open crisply at the designed moment.",
+   "whyOthersAreWrong": {
+    "A": "A slow decay gives a weak spark; collapse must be rapid.",
+    "C": "The secondary delivers energy to the plug, not to a battery.",
+    "D": "The magnet keeps rotating; only the field in the coil core collapses."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-003",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the capacitor (condenser) fitted across the magneto breaker points?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It stores energy to run the engine after shutdown."
+   },
+   {
+    "id": "B",
+    "text": "It increases the primary voltage to bus voltage."
+   },
+   {
+    "id": "C",
+    "text": "It absorbs the primary current surge as the points open, preventing arcing and burning of the points and making the magnetic field collapse faster for a stronger spark."
+   },
+   {
+    "id": "D",
+    "text": "It delays the spark until the next revolution."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The capacitor gives the primary current somewhere to go at break, protecting the contacts and sharpening the collapse that creates the spark.",
+   "whyOthersAreWrong": {
+    "A": "It does not power anything after shutdown.",
+    "B": "Primary voltage is generated by the magneto itself, not raised to bus level.",
+    "D": "Spark timing is set by the points' opening position, not by the capacitor."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-004",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the E-gap (efficiency gap) position in magneto timing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The gap between the spark plug electrodes."
+   },
+   {
+    "id": "B",
+    "text": "The clearance between the magnet and the coil shoe measured with a feeler gauge only."
+   },
+   {
+    "id": "C",
+    "text": "The distance between the two magnetos on the engine."
+   },
+   {
+    "id": "D",
+    "text": "The position, a few degrees past the magnet's neutral position, at which the breaker points are set to open — where the magnetic flux is changing most rapidly and the strongest spark is obtained."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Internal magneto timing sets the points to open at the E-gap angle, where flux reversal rate, and therefore induced voltage, is greatest.",
+   "whyOthersAreWrong": {
+    "A": "Plug gap is a separate spark plug specification.",
+    "B": "E-gap is an angular timing position, not a feeler-gauge clearance.",
+    "C": "It has nothing to do with magneto mounting spacing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-005",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an impulse coupling do during engine cranking?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It winds up a spring and releases it to snap the magneto through its firing position at cranking speed, producing a strong, retarded spark for starting; centrifugal flyweights disengage it once the engine runs."
+   },
+   {
+    "id": "B",
+    "text": "It advances the spark for takeoff power."
+   },
+   {
+    "id": "C",
+    "text": "It couples the two magnetos together permanently."
+   },
+   {
+    "id": "D",
+    "text": "It turns the starter motor."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "At cranking speed a plain magneto turns too slowly for a hot spark and its advanced timing could cause kickback; the impulse coupling solves both problems.",
+   "whyOthersAreWrong": {
+    "B": "Its starting function is retard plus snap, not advance for power.",
+    "C": "The magnetos remain independent units.",
+    "D": "The starter turns the engine; the coupling is inside the magneto drive."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-006",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the impulse coupling stop operating once the engine reaches running speed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pilot switches it off after start."
+   },
+   {
+    "id": "B",
+    "text": "Its flyweights move outward with centrifugal force and disengage the coupling pawls, so the magneto is then driven solidly at its normal advanced timing."
+   },
+   {
+    "id": "C",
+    "text": "The spring breaks after the first start."
+   },
+   {
+    "id": "D",
+    "text": "The coupling melts its locking pin."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Disengagement is automatic with speed, returning the magneto to normal drive and timing once starting is complete.",
+   "whyOthersAreWrong": {
+    "A": "No pilot action controls the impulse coupling.",
+    "C": "The spring is a durable working part, not a sacrificial item.",
+    "D": "No melting pin is involved in the design."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-007",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a magneto installation, selecting the ignition switch to OFF stops spark production by what electrical action, and through which wire is it carried out?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It carries the high-voltage spark to the plugs."
+   },
+   {
+    "id": "B",
+    "text": "It supplies battery power to run the magneto."
+   },
+   {
+    "id": "C",
+    "text": "It is the wire from the magneto primary circuit to the ignition switch; grounding the primary through the P-lead stops the magneto producing sparks, which is how the engine is switched off."
+   },
+   {
+    "id": "D",
+    "text": "It is a pressure line for a pressurized magneto."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A magneto is 'off' only when its primary is grounded via the P-lead and switch; an open P-lead leaves the magneto able to fire.",
+   "whyOthersAreWrong": {
+    "A": "High voltage travels in the shielded harness leads, not the P-lead.",
+    "B": "The magneto generates its own power; the P-lead only grounds it.",
+    "D": "Pressurization uses air lines, unrelated to the P-lead."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-008",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A P-lead is found broken/disconnected during inspection. Why is this treated as an urgent safety defect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the engine will not start at all."
+   },
+   {
+    "id": "B",
+    "text": "Because the magneto will produce double sparks."
+   },
+   {
+    "id": "C",
+    "text": "Because the radio will be noisy."
+   },
+   {
+    "id": "D",
+    "text": "Because the magneto can no longer be grounded by the switch: the engine may not stop when switched off, and the propeller must be treated as live since any movement could start the engine."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An ungrounded magneto is always ready to fire; unexpected engine start during handling has caused serious injuries, hence the 'treat the prop as live' rule.",
+   "whyOthersAreWrong": {
+    "A": "A broken P-lead leaves the magneto hot, so starting is easier, not impossible.",
+    "B": "The defect affects stopping and safety, not spark count.",
+    "C": "Radio noise is a shielding issue, not a P-lead-grounding issue."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-009",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During the pre-takeoff magneto check at the specified RPM, what is being verified and what is a typical acceptance idea?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each magneto is selected alone in turn: a small, smooth RPM drop within the manufacturer's limit on each magneto, and a limited difference between the two, shows both ignition systems are serviceable."
+   },
+   {
+    "id": "B",
+    "text": "The check verifies that RPM rises on one magneto."
+   },
+   {
+    "id": "C",
+    "text": "Any RPM drop, however large, is acceptable."
+   },
+   {
+    "id": "D",
+    "text": "The check is done at full takeoff power."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Running on one magneto fires one plug per cylinder; a modest drop is normal, while a large drop or roughness points to plugs, timing or magneto faults.",
+   "whyOthersAreWrong": {
+    "B": "RPM drops slightly on single ignition; it does not rise.",
+    "C": "Excessive drop or roughness exceeds limits and grounds the flight.",
+    "D": "The check is done at the run-up RPM specified, not takeoff power."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-010",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between a low-tension and a high-tension ignition system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low-tension systems have no spark plugs."
+   },
+   {
+    "id": "B",
+    "text": "In a high-tension system the magneto generates the high voltage centrally and distributes it through high-voltage leads; in a low-tension system only low voltage is distributed, and a transformer coil at each plug steps it up to firing voltage."
+   },
+   {
+    "id": "C",
+    "text": "High-tension systems use no distributor."
+   },
+   {
+    "id": "D",
+    "text": "Low-tension systems run on AC bus power only."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Low-tension distribution reduces the high-voltage losses and flashover problems in long leads at altitude, at the cost of a coil at every plug — a scheme used on large radial engines.",
+   "whyOthersAreWrong": {
+    "A": "Both systems fire spark plugs.",
+    "C": "High-tension magnetos distribute through a distributor block.",
+    "D": "Low-tension refers to the distributed voltage level, not the power source."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-011",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are high-tension ignition leads shielded with a braided metal covering?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Shielding increases the spark voltage."
+   },
+   {
+    "id": "B",
+    "text": "Shielding keeps the lead warm."
+   },
+   {
+    "id": "C",
+    "text": "The shielding contains the electromagnetic interference radiated by the ignition pulses so it does not disrupt radios, and it protects the lead; the shield is grounded at the magneto end."
+   },
+   {
+    "id": "D",
+    "text": "Shielding is only for appearance and chafe colour."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ignition pulses are strong radio-frequency noise sources; the grounded braid confines that interference and is part of EWIS/ignition serviceability.",
+   "whyOthersAreWrong": {
+    "A": "Shielding does not raise the generated voltage.",
+    "B": "Temperature control is not its function.",
+    "D": "It has real electrical and protective functions."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-012",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Inside a running magneto, which component routes each high-voltage pulse to the one spark plug lead that is due to fire next?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It advances and retards the spark automatically with RPM."
+   },
+   {
+    "id": "B",
+    "text": "It generates the high voltage."
+   },
+   {
+    "id": "C",
+    "text": "It mixes fuel and air before the cylinders."
+   },
+   {
+    "id": "D",
+    "text": "The distributor does this: its rotor directs the high-voltage pulse from the secondary winding to the correct spark plug lead, in engine firing order, as the engine rotates."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The distributor rotor, geared to the magneto, aligns with each electrode segment in sequence so each cylinder receives its spark at its turn.",
+   "whyOthersAreWrong": {
+    "A": "Timing advance is a function of magneto-to-engine timing, not the distributor's routing job.",
+    "B": "The coil generates the voltage; the distributor only routes it.",
+    "C": "Fuel-air mixing is the carburetor/injection system's role."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-013",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are distributors and magnetos on high-altitude engines sometimes pressurized or vented with care?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At altitude the thinner air insulates less, so high voltage can flash over inside the unit and moisture/ozone can accumulate; pressurizing or venting keeps the internal environment able to withstand the voltage."
+   },
+   {
+    "id": "B",
+    "text": "To blow dust out of the magneto at each start."
+   },
+   {
+    "id": "C",
+    "text": "To cool the breaker points with airflow."
+   },
+   {
+    "id": "D",
+    "text": "To increase the magnetic strength of the rotor."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Reduced air density lowers dielectric strength; design measures keep high-tension parts from arcing to the case instead of firing the plugs.",
+   "whyOthersAreWrong": {
+    "B": "Cleaning is a maintenance task, not the pressurization purpose.",
+    "C": "Point cooling is not the design driver.",
+    "D": "Air pressure does not change magnet strength."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-014",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does 'magneto-to-engine timing' mean?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Adjusting the spark plug gap to the timing value."
+   },
+   {
+    "id": "B",
+    "text": "Setting the magneto's installation position so its points open (and the spark occurs) at the specified crankshaft angle before top dead centre on the reference cylinder's compression stroke."
+   },
+   {
+    "id": "C",
+    "text": "Setting the distributor cap rotation speed."
+   },
+   {
+    "id": "D",
+    "text": "Synchronizing the magneto with the propeller governor."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engine timing aligns the magneto's internal firing point with piston position; it is checked with a timing light/buzz box against the engine's timing marks.",
+   "whyOthersAreWrong": {
+    "A": "Plug gap is a plug service item, not engine timing.",
+    "C": "Distributor speed is fixed by gearing.",
+    "D": "The governor controls RPM, not ignition timing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-015",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two magnetos on one engine must be synchronized with each other. What does synchronization achieve?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It makes the magnetos share one P-lead."
+   },
+   {
+    "id": "B",
+    "text": "It doubles the spark voltage."
+   },
+   {
+    "id": "C",
+    "text": "Both magnetos fire their plugs at the same crankshaft position, so combustion is even and neither system fires early or late relative to the other."
+   },
+   {
+    "id": "D",
+    "text": "It allows one magneto to be removed."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each cylinder has two plugs fired by different magnetos; if their timing differs, one plug fires uselessly after the other and engine operation on the late magneto alone will be poor.",
+   "whyOthersAreWrong": {
+    "A": "Each magneto keeps its own P-lead and switch position.",
+    "B": "Voltage is unchanged; only the timing coincidence matters.",
+    "D": "Redundancy requires both magnetos fitted and working."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-016",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the effect of worn breaker points or an incorrect point gap on magneto operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No effect; point condition does not influence the spark."
+   },
+   {
+    "id": "B",
+    "text": "The spark becomes stronger because the gap is larger."
+   },
+   {
+    "id": "C",
+    "text": "Only the radio reception is affected."
+   },
+   {
+    "id": "D",
+    "text": "The points open at the wrong position relative to the E-gap, weakening the spark and shifting ignition timing, which shows as power loss, roughness or hard starting."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Point condition and gap set both the timing of the break and the primary current build-up, so wear directly degrades spark quality.",
+   "whyOthersAreWrong": {
+    "A": "Point condition is central to magneto performance.",
+    "B": "An excessive gap opens the points early and reduces primary build-up — the spark weakens.",
+    "C": "The effect is on engine operation, not radio reception."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-017",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does each cylinder of an aircraft piston engine normally have two spark plugs fed by separate magnetos?",
+  "options": [
+   {
+    "id": "A",
+    "text": "For redundancy and better combustion: if one ignition system fails the engine still runs, and two flame fronts burn the charge more completely, giving slightly more power."
+   },
+   {
+    "id": "B",
+    "text": "To double the engine's RPM capability."
+   },
+   {
+    "id": "C",
+    "text": "Because one plug is a spare that never fires."
+   },
+   {
+    "id": "D",
+    "text": "To allow the engine to run on diesel fuel."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dual ignition is both a safety system and a performance feature; the magneto check before takeoff proves both sides work.",
+   "whyOthersAreWrong": {
+    "B": "RPM limits are set by the engine design, not plug count.",
+    "C": "Both plugs fire on every power stroke in normal operation.",
+    "D": "Fuel type is unrelated to dual ignition."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-018",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the resistor fitted inside many aircraft spark plugs?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It heats the plug tip to burn off deposits."
+   },
+   {
+    "id": "B",
+    "text": "It limits the current flow at the moment of firing, reducing electrode erosion and suppressing radio interference generated by the spark."
+   },
+   {
+    "id": "C",
+    "text": "It increases the voltage required to fire the plug tenfold."
+   },
+   {
+    "id": "D",
+    "text": "It converts the plug to a glow plug."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The built-in resistor (typically a few thousand ohms) extends plug life by controlling capacitive discharge erosion at the electrodes.",
+   "whyOthersAreWrong": {
+    "A": "Deposit burning is managed by plug heat range and operation, not a resistor heater.",
+    "C": "The resistor does not multiply the required voltage.",
+    "D": "A resistor plug remains a spark plug, not a glow plug."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-019",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What determines the correct heat range of a spark plug for an engine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The colour of the plug insulator."
+   },
+   {
+    "id": "B",
+    "text": "The length of the ignition lead."
+   },
+   {
+    "id": "C",
+    "text": "The plug must run hot enough to burn off deposits but cool enough not to become an ignition source itself; the engine manufacturer specifies the heat range for the engine's combustion temperatures."
+   },
+   {
+    "id": "D",
+    "text": "The pilot's preference for brand."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A plug that is too cold fouls; too hot, it can cause preignition. Heat range is an engine-specific selection, not a free choice.",
+   "whyOthersAreWrong": {
+    "A": "Colour coding may identify the plug but does not set its suitability.",
+    "B": "Lead length has no bearing on heat range.",
+    "D": "Only the manufacturer's specified plugs may be fitted."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-020",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Carbon fouling of spark plugs is most commonly associated with what operating pattern?",
+  "options": [
+   {
+    "id": "A",
+    "text": "High-power cruise at altitude."
+   },
+   {
+    "id": "B",
+    "text": "Using fuel of too high an octane."
+   },
+   {
+    "id": "C",
+    "text": "Over-leaning at takeoff."
+   },
+   {
+    "id": "D",
+    "text": "Prolonged ground idling and taxiing with an excessively rich mixture, which leaves soot deposits on the plug; it is cleared or prevented by correct leaning and a clearing run where approved."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rich, cool, low-speed operation deposits carbon; lead fouling from avgas at low temperatures is the related companion problem on the same plugs.",
+   "whyOthersAreWrong": {
+    "A": "Cruise operation keeps plugs hot and clean.",
+    "B": "High octane does not cause carbon fouling.",
+    "C": "Over-leaning raises temperatures rather than sooting plugs."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-021",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During spark plug servicing, what checks are made besides cleaning?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The electrode gap is measured and reset to specification, the plug is tested under pressure for a strong, regular spark, and the threads, gasket and ceramic are inspected for damage."
+   },
+   {
+    "id": "B",
+    "text": "Only the outside of the plug is polished."
+   },
+   {
+    "id": "C",
+    "text": "The gap is set by eye without gauges."
+   },
+   {
+    "id": "D",
+    "text": "Plugs are tested by holding the lead and cranking."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A serviced plug must prove it can fire under cylinder-like pressure, since a plug that sparks in open air may fail under compression.",
+   "whyOthersAreWrong": {
+    "B": "Cosmetic polishing does not restore a plug.",
+    "C": "Gap is a specified dimension checked with gauges.",
+    "D": "Testing by holding a lead is dangerous and proves nothing about pressure performance."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-022",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a new copper gasket be fitted and the plug torqued to the specified value on installation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The gasket is only an anti-seize washer."
+   },
+   {
+    "id": "B",
+    "text": "The gasket seals combustion pressure and provides the heat-transfer path from the plug to the cylinder head; correct torque ensures both, while over- or under-torquing causes overheating, leakage or thread damage."
+   },
+   {
+    "id": "C",
+    "text": "Torque values are optional for spark plugs."
+   },
+   {
+    "id": "D",
+    "text": "A reused gasket seals better because it is already crushed."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Plug cooling depends on metal-to-metal heat flow through the seated gasket; a crushed reused gasket or wrong torque breaks that path.",
+   "whyOthersAreWrong": {
+    "A": "Sealing and heat transfer are its real functions.",
+    "C": "Torque is specified precisely because it controls seating and heat flow.",
+    "D": "A crushed gasket cannot seat or conduct heat as designed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-023",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a turbine engine ignition system differ in duty from a piston engine system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It fires continuously on every revolution like a magneto."
+   },
+   {
+    "id": "B",
+    "text": "It uses breaker points and a distributor."
+   },
+   {
+    "id": "C",
+    "text": "It only needs to ignite the fuel-air mixture to start (and for relight or continuous-ignition protection), rather than firing every power stroke, but it delivers very high-energy sparks from a capacitor-discharge exciter."
+   },
+   {
+    "id": "D",
+    "text": "It has no spark plugs or igniters."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Once combustion is established in a turbine it is self-sustaining; ignition is a starting and safety system, but its igniter discharge energy is far higher than a magneto spark.",
+   "whyOthersAreWrong": {
+    "A": "Turbine ignition is intermittent duty, selected for start/relight.",
+    "B": "Points and distributors belong to piston magneto systems.",
+    "D": "Turbine combustors are lit by igniter plugs."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-024",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is continuous ignition selected for takeoff, landing, heavy rain or icing conditions on turbine aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase takeoff thrust."
+   },
+   {
+    "id": "B",
+    "text": "To warm the fuel before injection."
+   },
+   {
+    "id": "C",
+    "text": "To charge the aircraft batteries."
+   },
+   {
+    "id": "D",
+    "text": "So that if the flame is disturbed or extinguished, the igniters immediately relight the mixture, preventing a flameout at a critical phase of flight."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Continuous ignition is a flameout-protection mode; it does not add thrust, it guarantees instant relight capability.",
+   "whyOthersAreWrong": {
+    "A": "Ignition state does not change engine thrust.",
+    "B": "Fuel heating is done by the oil-fuel heat exchanger.",
+    "C": "Ignition exciters consume, not generate, electrical power."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-025",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What safety precaution applies to a turbine ignition exciter unit after the engine has been shut down or the unit disconnected?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Treat it as an electrical hazard: the storage capacitors can retain a dangerous charge, so allow the specified discharge time and follow the manual before handling the unit or its leads."
+   },
+   {
+    "id": "B",
+    "text": "No precaution; exciters are harmless once switched off."
+   },
+   {
+    "id": "C",
+    "text": "Discharge it by shorting the output with a screwdriver immediately."
+   },
+   {
+    "id": "D",
+    "text": "Remove the igniter plug while the system is energized to check the spark."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "High-energy exciters store charge in capacitors that bleeds off through internal resistors over time; the manual's waiting period protects the mechanic from a severe shock.",
+   "whyOthersAreWrong": {
+    "B": "Stored capacitor charge is precisely the hazard.",
+    "C": "Shorting with a tool can damage the unit and still shock the handler.",
+    "D": "Energized igniter handling risks shock and burns; checks follow the test procedure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-026",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is an igniter plug in a turbine engine, and how does it differ from a piston-engine spark plug?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is identical to a car spark plug in every respect."
+   },
+   {
+    "id": "B",
+    "text": "It is a robust plug in the combustor wall whose high-energy spark discharges across a semiconductor or air-gap surface to ignite the fuel spray; it works in short, high-energy bursts rather than continuous low-energy firing."
+   },
+   {
+    "id": "C",
+    "text": "It glows continuously like a diesel glow plug while the engine runs."
+   },
+   {
+    "id": "D",
+    "text": "It is located in the exhaust pipe."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Turbine igniters must light a high-velocity fuel-air stream, so the exciter delivers joules-level energy per spark, and the plug is built to survive the combustor environment.",
+   "whyOthersAreWrong": {
+    "A": "Energy level, construction and duty all differ from automotive plugs.",
+    "C": "The igniter sparks only when ignition is selected; it does not glow in running operation.",
+    "D": "Igniters are mounted in the combustion chamber, where ignition must occur."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-027",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A magneto produces a weak spark on the test bench. Which items are among the first to check?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The colour of the magneto housing."
+   },
+   {
+    "id": "B",
+    "text": "The length of the spark plug leads only."
+   },
+   {
+    "id": "C",
+    "text": "Magnet strength, breaker point condition and gap, capacitor serviceability, and the condition of the coil and its connections."
+   },
+   {
+    "id": "D",
+    "text": "The engine's oil grade."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Weak spark traces to the primary circuit and magnet: worn points, a failing capacitor or a weak magnet all reduce the energy available for collapse.",
+   "whyOthersAreWrong": {
+    "A": "Housing colour is irrelevant to output.",
+    "B": "Lead faults affect delivery to one plug, not bench output of the unit itself.",
+    "D": "Oil grade has no connection to magneto output."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-028",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the ignition switch positions LEFT, RIGHT and BOTH?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They select which fuel tank feeds the engine."
+   },
+   {
+    "id": "B",
+    "text": "They control the landing lights in steps."
+   },
+   {
+    "id": "C",
+    "text": "They select one or both batteries."
+   },
+   {
+    "id": "D",
+    "text": "They let the pilot ground one magneto at a time (LEFT or RIGHT) to test each system independently, or run on both magnetos (BOTH) for normal operation."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Grounding one magneto leaves the engine running on the other, which is exactly what the magneto check exploits; OFF grounds both.",
+   "whyOthersAreWrong": {
+    "A": "Fuel selection is a separate valve control.",
+    "B": "The ignition switch has no lighting function.",
+    "C": "Battery selection is done by the electrical master/bus controls."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-029",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why can high-tension ignition performance deteriorate at high altitude even when the magneto itself is healthy?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The reduced air density lowers the insulating strength of air inside leads and distributor, so the high voltage may flash over or leak to ground before reaching the plug."
+   },
+   {
+    "id": "B",
+    "text": "Because the magnet weakens with altitude."
+   },
+   {
+    "id": "C",
+    "text": "Because spark plugs need sea-level pressure to operate."
+   },
+   {
+    "id": "D",
+    "text": "Because the points open more slowly in thin air."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dielectric strength falls with density; that is why high-altitude ignition systems use pressurization, short leads or low-tension distribution.",
+   "whyOthersAreWrong": {
+    "B": "Magnet strength is unaffected by altitude.",
+    "C": "Plugs fire in the cylinder's compressed charge, not ambient air.",
+    "D": "Point operation is mechanical and altitude-independent."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-180-030",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "Ignition Systems",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension – Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "Ignition Systems"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before working on or handling a propeller of a piston engine, what ignition-related precaution is fundamental?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Remove all spark plugs before touching the propeller."
+   },
+   {
+    "id": "B",
+    "text": "Verify the ignition switch is OFF and treat the propeller as live regardless, because a broken P-lead or faulty switch can leave a magneto ungrounded and able to fire."
+   },
+   {
+    "id": "C",
+    "text": "Turn the propeller quickly to check it is free."
+   },
+   {
+    "id": "D",
+    "text": "No precaution is needed if the fuel is off."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "18.0",
+    "locator": "FAA-H-8083-30B – Engine Ignition Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engines have started from a single blade movement with a hot magneto; switch position alone is never trusted as proof of safety.",
+   "whyOthersAreWrong": {
+    "A": "Removing plugs is not the standard precaution for routine handling.",
+    "C": "Moving the prop is exactly the action that can start a hot engine.",
+    "D": "A magneto needs no fuel system priming to fire a residual charge and start the engine."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

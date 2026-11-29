@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "SPX-220-001",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Ice detection",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Ice detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Within an aircraft's overall ice-protection arrangement, the detector unit's contribution is best described as which of the following?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To sense ice accretion (or icing conditions) and alert the crew — and on some aircraft to trigger ice protection automatically — so protection is used in time and only when needed."
+   },
+   {
+    "id": "B",
+    "text": "To remove ice from the wings automatically by itself."
+   },
+   {
+    "id": "C",
+    "text": "To measure the outside air temperature only."
+   },
+   {
+    "id": "D",
+    "text": "To replace the crew's visual inspection duties entirely."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Detection is the sensing and warning element; removal/prevention is done by the anti-ice and deice systems it cues.",
+   "whyOthersAreWrong": {
+    "B": "A detector senses; it does not shed ice.",
+    "C": "Temperature is one input on some systems, but accretion sensing is the function.",
+    "D": "Crew observation remains part of icing awareness even with detectors fitted."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-002",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Ice detection",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Ice detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a vibrating-probe ice detector sense accretion?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A camera watches the probe and counts ice crystals."
+   },
+   {
+    "id": "B",
+    "text": "Ice building on the probe adds mass and lowers its natural vibration frequency; the electronics detect that frequency change and signal icing, then a heater sheds the probe ice so it can sense again."
+   },
+   {
+    "id": "C",
+    "text": "The probe measures the weight of the whole wing."
+   },
+   {
+    "id": "D",
+    "text": "The probe detects ice by electrical resistance of the air."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Frequency-shift sensing gives a sensitive, cyclic detector: accrete, signal, deice the probe, and repeat while icing persists.",
+   "whyOthersAreWrong": {
+    "A": "No camera is involved in this common detector type.",
+    "C": "The probe senses its own accretion as a sample of conditions.",
+    "D": "Air resistance measurement is not the operating principle."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-003",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Ice detection",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Ice detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is an ice detector probe normally mounted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Inside the wing fuel tank."
+   },
+   {
+    "id": "B",
+    "text": "Behind the exhaust so it stays warm."
+   },
+   {
+    "id": "C",
+    "text": "On the forward fuselage in clean airflow where it experiences representative icing, clear of local flow disturbances and within the crew's or system's ability to use its signal."
+   },
+   {
+    "id": "D",
+    "text": "On the trailing edge of the rudder only."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The probe must sample the same airstream the aircraft flies through; protected or disturbed locations would under-report icing.",
+   "whyOthersAreWrong": {
+    "A": "A tank interior sees no airflow or accretion.",
+    "B": "Exhaust heat would prevent the accretion the probe must sense.",
+    "D": "Detector location is a fuselage airflow position, not a rudder trailing edge fitting."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-004",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Ice detection",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Ice detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Besides a detector, what in-flight cues tell the crew ice is accreting?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The cabin lights dimming."
+   },
+   {
+    "id": "B",
+    "text": "A rise in cabin altitude only."
+   },
+   {
+    "id": "C",
+    "text": "The fuel quantity decreasing faster."
+   },
+   {
+    "id": "D",
+    "text": "Visible ice on windshield wipers, frames or probe masts, unexplained airspeed decay, increased power needed to hold speed, vibration from propeller ice, and changed handling or stall behaviour."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Airframe ice degrades lift and adds drag and weight; its aerodynamic symptoms are themselves detection cues every crew must recognize.",
+   "whyOthersAreWrong": {
+    "A": "Lighting is unrelated to accretion.",
+    "B": "Cabin altitude is a pressurization parameter.",
+    "C": "Fuel burn may rise with drag, but quantity decrease rate is not an icing cue."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-005",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Ice detection",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Ice detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An ice detector signals icing but the crew can see no ice on the wings. What is the correct response?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Follow the flight manual procedure for the detector signal: operate ice protection as directed, because ice may be forming where it cannot be seen, such as on the tailplane, probes or inlets."
+   },
+   {
+    "id": "B",
+    "text": "Ignore the detector; visual checks always override it."
+   },
+   {
+    "id": "C",
+    "text": "Switch the detector off to stop the warning."
+   },
+   {
+    "id": "D",
+    "text": "Assume the detector has failed and continue without protection in visible moisture."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Detectors sample locations and conditions the crew cannot fully see; procedures treat a valid signal as icing until disproven.",
+   "whyOthersAreWrong": {
+    "B": "Several critical surfaces are invisible from the cockpit.",
+    "C": "Silencing a valid warning defeats the system.",
+    "D": "Continuing unprotected in icing on an assumption risks exactly the accident the detector prevents."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-006",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Ice detection",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Ice detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must an ice detector probe not be painted over or handled roughly during maintenance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Paint makes the probe too heavy for its mount."
+   },
+   {
+    "id": "B",
+    "text": "Paint or damage changes the probe's mass and vibration characteristics (or blocks an optical path), destroying the calibration on which its frequency-shift detection depends."
+   },
+   {
+    "id": "C",
+    "text": "The probe is a purely decorative fitting."
+   },
+   {
+    "id": "D",
+    "text": "Probes are immune to surface condition."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The sensing principle is calibrated to the bare probe; contamination or deformation shifts its baseline and its icing threshold.",
+   "whyOthersAreWrong": {
+    "A": "The issue is sensing calibration, not mount strength.",
+    "C": "The probe is a functional sensor.",
+    "D": "Surface condition is the sensing variable, so it cannot be immune."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-007",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.1",
+  "tcTopicTitle": "Ice detection",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.1",
+    "title": "Ice detection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the ice inspection light fitted on many transport aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It melts ice with its heat."
+   },
+   {
+    "id": "B",
+    "text": "It is a landing light backup."
+   },
+   {
+    "id": "C",
+    "text": "It illuminates the wing leading edge and engine intake at night so the crew can visually check for ice accretion that would otherwise be invisible in the dark."
+   },
+   {
+    "id": "D",
+    "text": "It signals other aircraft that icing exists."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Night visual detection needs light on the accretion surfaces; the inspection light is a detection aid, not a protection device.",
+   "whyOthersAreWrong": {
+    "A": "Its heat output is negligible and not a deicing method.",
+    "B": "It is aimed at the wing/intake for inspection, not at the runway.",
+    "D": "It has no signalling function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-008",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "Anti-ice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "Anti-ice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What defines an anti-ice system, as distinct from a deice system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Anti-ice systems are only used on the ground."
+   },
+   {
+    "id": "B",
+    "text": "Deice systems prevent ice from ever forming."
+   },
+   {
+    "id": "C",
+    "text": "The two terms mean the same thing."
+   },
+   {
+    "id": "D",
+    "text": "An anti-ice system prevents ice from forming at all and is switched on before entering icing conditions; a deice system allows some ice to form and then removes it periodically."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Prevention versus periodic removal is the fundamental distinction, and it drives when each system must be selected on.",
+   "whyOthersAreWrong": {
+    "A": "Anti-ice is primarily an in-flight prevention system.",
+    "B": "Prevention is the anti-ice function; deice removes accreted ice.",
+    "C": "The terms describe different operating philosophies."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-009",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "Anti-ice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "Anti-ice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a thermal (bleed air) wing anti-ice system work?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hot compressor bleed air is ducted inside the leading edge, often through a piccolo tube that jets the air against the inner skin, keeping the surface too warm for ice to form before the air is exhausted overboard."
+   },
+   {
+    "id": "B",
+    "text": "Fuel is burned in the leading edge to heat it."
+   },
+   {
+    "id": "C",
+    "text": "Electric mats inside the wing are powered by the APU only."
+   },
+   {
+    "id": "D",
+    "text": "Cold air is blown over the wing to prevent ice sticking."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Engine bleed air is the classic heat source for transport wing and inlet anti-icing, at a measurable cost in engine performance.",
+   "whyOthersAreWrong": {
+    "B": "No combustion takes place in the wing.",
+    "C": "Electrothermal systems exist, but the bleed-air system described uses pneumatic heat.",
+    "D": "It is hot, not cold, air that prevents icing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-010",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "Anti-ice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "Anti-ice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is engine intake (cowl) anti-ice switched on before visible icing is encountered, including on the ground in some conditions?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To warm up the passengers' air supply."
+   },
+   {
+    "id": "B",
+    "text": "Because ice forming on the intake lip can be ingested and damage the compressor, and can distort airflow into the engine; prevention must be established before accretion starts."
+   },
+   {
+    "id": "C",
+    "text": "Because the system only works when no ice exists anywhere on the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "To increase engine idle RPM for taxi."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Inlet ice is an engine-protection issue first: shed inlet ice goes straight into the compressor.",
+   "whyOthersAreWrong": {
+    "A": "Cabin air heating is a separate function.",
+    "C": "Anti-ice can also clear light accretion, but procedure is to select it before icing.",
+    "D": "Idle speed changes, where they occur, are a side effect, not the purpose."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-011",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "Anti-ice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "Anti-ice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a fluid (weeping wing) anti-ice/deice system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A system that sprays fuel onto the wings."
+   },
+   {
+    "id": "B",
+    "text": "A system that washes the wing with hot water before departure."
+   },
+   {
+    "id": "C",
+    "text": "A system that pumps an ice-protection fluid through porous panels in the leading edges so the fluid flows back over the surface, lowering the freezing point and preventing ice adhesion."
+   },
+   {
+    "id": "D",
+    "text": "A system that melts ice with exhaust gas."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "TKS-type systems protect by a fluid film: the glycol-based fluid both prevents formation and helps shed accreted ice.",
+   "whyOthersAreWrong": {
+    "A": "The fluid is a purpose-made protection fluid, not fuel.",
+    "B": "Hot water is a ground deicing method, not this airborne system.",
+    "D": "Exhaust heat is a different, thermal method."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-012",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "Anti-ice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "Anti-ice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must windshield anti-ice be used with care on the ground or at low power?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Windshield heat has no effect on the ground."
+   },
+   {
+    "id": "B",
+    "text": "The windshield will freeze harder if heated on the ground."
+   },
+   {
+    "id": "C",
+    "text": "Ground use drains the battery instantly."
+   },
+   {
+    "id": "D",
+    "text": "Without flight airflow to cool the panel, the electric heating can overheat the windshield, causing delamination, distortion or cracking; systems have temperature control and procedures limit ground use."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Windshield panels are laminated structures with temperature limits; their controllers and placarded procedures exist to protect the panel itself.",
+   "whyOthersAreWrong": {
+    "A": "The heater works on the ground — that is exactly why overheating is possible.",
+    "B": "Heating cannot increase freezing.",
+    "C": "Current draw is significant but managed; panel damage is the stated hazard."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-013",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "Anti-ice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "Anti-ice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pitot and static port heating is classified as what kind of protection, and why must it be reliable?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is anti-icing: the heaters keep the pressure-sensing openings clear so airspeed and altitude information stays valid; a blocked probe in icing gives dangerously false flight data."
+   },
+   {
+    "id": "B",
+    "text": "It is deicing, cycled once per flight."
+   },
+   {
+    "id": "C",
+    "text": "It is optional comfort equipment."
+   },
+   {
+    "id": "D",
+    "text": "It protects the instruments from vibration."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Probe heat runs to prevent blockage, not to remove it later, and the data those probes feed is flight-critical.",
+   "whyOthersAreWrong": {
+    "B": "Probe heat is continuous prevention, not a once-per-flight cycle.",
+    "C": "It is essential safety equipment on aircraft approved for icing.",
+    "D": "Its purpose is keeping the apertures ice-free, not vibration control."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-014",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "Anti-ice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "Anti-ice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What penalty does using bleed-air anti-ice impose on engine operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "There is no penalty; bleed air is free."
+   },
+   {
+    "id": "B",
+    "text": "Extracting bleed air reduces the air available for thrust and raises engine operating temperatures for a given thrust, so performance calculations and limits account for anti-ice being on."
+   },
+   {
+    "id": "C",
+    "text": "Anti-ice bleed increases maximum thrust."
+   },
+   {
+    "id": "D",
+    "text": "Bleed extraction cools the turbine section."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bleed air is energy taken from the cycle: with anti-ice on, the engine works harder for the same thrust and EGT margins shrink.",
+   "whyOthersAreWrong": {
+    "A": "Bleed air has already been compressed at a fuel cost, so it is never free.",
+    "C": "Removing core air reduces, not increases, available thrust.",
+    "D": "Bleed extraction raises, not lowers, the thermal load for given output."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-015",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.2",
+  "tcTopicTitle": "Anti-ice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.2",
+    "title": "Anti-ice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Propeller anti-icing on many turboprops and piston twins is provided by what means?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hot bleed air inside the blades on all types."
+   },
+   {
+    "id": "B",
+    "text": "The propeller is protected by engine exhaust heat alone."
+   },
+   {
+    "id": "C",
+    "text": "Electrically heated elements on the blade leading edges (continuously or cyclically heated), or on older designs an alcohol fluid slung over the blade roots; both stop ice bonding to the blades."
+   },
+   {
+    "id": "D",
+    "text": "Propellers need no ice protection."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Prop ice unbalances the propeller and sheds into the fuselage, so blade leading edges get their own anti-ice/deice treatment.",
+   "whyOthersAreWrong": {
+    "A": "Blade bleed-air heating is not the standard propeller method.",
+    "B": "Exhaust heat does not protect the blade span.",
+    "D": "Propellers are among the first surfaces to accrete ice and do need protection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-016",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Deice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Deice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do pneumatic deice boots remove ice from a leading edge?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The boots heat up and melt the ice off."
+   },
+   {
+    "id": "B",
+    "text": "The boots vibrate at ultrasonic frequency."
+   },
+   {
+    "id": "C",
+    "text": "The boots are removed and replaced after each flight."
+   },
+   {
+    "id": "D",
+    "text": "Air pressure inflates tubes in the rubber boot, changing the surface shape and cracking the ice layer, then the boot is deflated by vacuum so the airflow blows the broken ice away; the cycle repeats on a timer or manual selection."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Boots are a mechanical removal system: inflation breaks the ice's grip and shape, and the slipstream does the shedding.",
+   "whyOthersAreWrong": {
+    "A": "Pneumatic boots contain no heating element.",
+    "B": "Their motion is inflation/deflation, not ultrasonic vibration.",
+    "C": "Boots are permanent installations serviced in place."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-017",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Deice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Deice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does boot operation follow the flight manual's guidance on when to cycle them rather than the pilot's guesswork?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because cycling at the right accretion state sheds ice effectively; procedures are based on testing for that boot design, including modern findings on when early or late cycling is acceptable."
+   },
+   {
+    "id": "B",
+    "text": "Because the boots can only be cycled once per flight."
+   },
+   {
+    "id": "C",
+    "text": "Because cycling too often wears out the wings themselves."
+   },
+   {
+    "id": "D",
+    "text": "Because the timer is decorative and must not be used."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Boot effectiveness depends on ice thickness and type; the approved procedure embodies the certification testing for that installation.",
+   "whyOthersAreWrong": {
+    "B": "Boots cycle repeatedly throughout flight in icing.",
+    "C": "Boot cycles do not wear the wing structure.",
+    "D": "The timer is the normal automatic means of cycling."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-018",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Deice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Deice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is ice bridging, the classic concern with deice boots?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ice forming a bridge between the two wings."
+   },
+   {
+    "id": "B",
+    "text": "Ice forming a shell over the boot's inflated shape so later inflations occur inside the shell without cracking it, leaving the ice in place; modern boot designs and procedures have largely addressed the classic form of this concern."
+   },
+   {
+    "id": "C",
+    "text": "Ice connecting the propeller to the spinner."
+   },
+   {
+    "id": "D",
+    "text": "A bridge of ice used by crew to walk on the wing."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bridging describes the boot expanding into a cavity in the ice rather than breaking it — the reason accretion state and cycle timing were historically managed carefully.",
+   "whyOthersAreWrong": {
+    "A": "It is a local boot/ice interaction, not a structure between wings.",
+    "C": "Propeller ice is a separate accretion problem.",
+    "D": "It has nothing to do with ground access."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-019",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Deice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Deice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What supplies inflation pressure and deflation vacuum to pneumatic boots on a typical piston twin?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The cabin pressurization system."
+   },
+   {
+    "id": "B",
+    "text": "The pitot system pressure."
+   },
+   {
+    "id": "C",
+    "text": "An engine-driven dry air pump (or pressure from the instrument air system) inflates the boots, and vacuum holds them deflated against the leading edge between cycles, distributed by a control valve/timer."
+   },
+   {
+    "id": "D",
+    "text": "Hand pumps operated by the crew."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Boot systems share the dry-air pump world of gyro instruments on many light aircraft; vacuum between cycles keeps the boot profile clean and aerodynamic.",
+   "whyOthersAreWrong": {
+    "A": "Light twins are unpressurized; the pump is the source.",
+    "B": "Pitot pressure is far too small and is a sensing line, not a supply.",
+    "D": "Cycling is automatic by valve and timer, not hand-pumped."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-020",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Deice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Deice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During boot maintenance, why are pinholes, cuts and loose patches in a boot rejectable defects?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because boots must look new for passenger confidence."
+   },
+   {
+    "id": "B",
+    "text": "Pinholes actually improve boot flexibility."
+   },
+   {
+    "id": "C",
+    "text": "Boot damage has no effect on deicing."
+   },
+   {
+    "id": "D",
+    "text": "Because leaks prevent proper inflation, damaged rubber deteriorates quickly in the slipstream and environment, and a failing boot can shed material or stop shedding ice in flight."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A boot is a working pneumatic surface in a harsh environment; its airtightness and attachment are its function.",
+   "whyOthersAreWrong": {
+    "A": "The grounds are functional and safety-based, not cosmetic.",
+    "B": "Leaks reduce inflation pressure and cracking action.",
+    "C": "Damage directly degrades the deice capability."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-021",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Deice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Deice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the conductive coating/finish maintained on many deice boots?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It provides a static-dissipating and lightning-tolerant surface and protects the rubber from erosion and environmental attack, and it must be restored when boots are repaired or dressed."
+   },
+   {
+    "id": "B",
+    "text": "It makes the boot electrically heat the ice."
+   },
+   {
+    "id": "C",
+    "text": "It is purely a colour finish."
+   },
+   {
+    "id": "D",
+    "text": "It glues the boot to the leading edge."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Boot coatings are functional: they bleed static charge that would otherwise build on the rubber surface and shield the neoprene from ozone and erosion.",
+   "whyOthersAreWrong": {
+    "B": "The coating conducts static, not heating current for deicing.",
+    "C": "Its roles are electrical protection and durability, not colour.",
+    "D": "Attachment is by adhesive and fasteners as designed, not the surface coating."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-022",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Deice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Deice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are electrically heated propeller deice systems usually controlled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All elements heat continuously at full power for the whole flight."
+   },
+   {
+    "id": "B",
+    "text": "By a timer that applies power to blade heating elements in a repeating sequence — typically cycling between blades or blade zones — balancing ice shedding against electrical load."
+   },
+   {
+    "id": "C",
+    "text": "The pilot holds a button down to heat the blades."
+   },
+   {
+    "id": "D",
+    "text": "Propeller deice needs no control system."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Sequenced heating sheds ice symmetrically (avoiding imbalance) while keeping generator load within limits.",
+   "whyOthersAreWrong": {
+    "A": "Continuous full power on all elements would exceed load and overheat elements.",
+    "C": "Control is automatic by timer once selected.",
+    "D": "A timer/controller is an integral part of the system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-023",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.3",
+  "tcTopicTitle": "Deice",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.3",
+    "title": "Deice"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After deice boots have shed ice in flight, why might a slight residual ice roughness still matter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Residual ice has no aerodynamic effect at all."
+   },
+   {
+    "id": "B",
+    "text": "Residual ice improves lift by roughening the surface."
+   },
+   {
+    "id": "C",
+    "text": "Residual roughness left between cycles still disturbs the airflow and raises stall speed and drag compared with a clean wing, which is why performance planning in icing assumes degraded figures."
+   },
+   {
+    "id": "D",
+    "text": "Only the weight of residual ice matters."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Even thin roughness at the leading edge trips the boundary layer and costs lift and drag margin — boots reduce ice, they do not make the wing factory-clean.",
+   "whyOthersAreWrong": {
+    "A": "Roughness at the leading edge has a well-known disproportionate effect.",
+    "B": "Roughening a wing degrades, not improves, its aerodynamics.",
+    "D": "The aerodynamic penalty is generally larger than the weight penalty."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-024",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Rain repellent",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Rain repellent"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a windshield rain repellent system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To dissolve ice on the windshield."
+   },
+   {
+    "id": "B",
+    "text": "To replace the windshield wipers entirely in all rain."
+   },
+   {
+    "id": "C",
+    "text": "To tint the windshield against glare."
+   },
+   {
+    "id": "D",
+    "text": "To maintain forward visibility in heavy rain by making water bead and blow off the windshield instead of forming a continuous smearing film, supplementing the wipers."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Repellent changes the surface behaviour of water on the glass so the airstream and wipers can clear it effectively in downpours.",
+   "whyOthersAreWrong": {
+    "A": "Deicing/anti-icing of the windshield is the heated panel's job.",
+    "B": "Wipers remain fitted and used; repellent assists them in heavy rain.",
+    "C": "It has no tinting function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-025",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Rain repellent",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Rain repellent"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an in-flight chemical rain repellent system (of the type fitted to older jets) apply the repellent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "When the crew presses the applicator control in flight, a measured amount of repellent is sprayed onto each windshield panel, where the wipers and airflow spread it into a water-shedding film."
+   },
+   {
+    "id": "B",
+    "text": "The repellent is mixed into the windshield washer tank permanently."
+   },
+   {
+    "id": "C",
+    "text": "It is applied by ground crew with a brush before every flight only."
+   },
+   {
+    "id": "D",
+    "text": "It is released inside the cockpit onto the inner surface."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "These systems store repellent in pressurized containers and meter a shot per application onto the outer surface during rain.",
+   "whyOthersAreWrong": {
+    "B": "It is a separate chemical system, not a washer additive.",
+    "C": "In-flight application is the system's defining feature, distinct from ground-applied coatings.",
+    "D": "It treats the outer surface, where the rain strikes."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-026",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Rain repellent",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Rain repellent"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is chemical rain repellent normally applied only when it is actually raining and the wipers are operating?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the chemical only works at altitude."
+   },
+   {
+    "id": "B",
+    "text": "Applied to a dry windshield it smears and distorts vision instead of forming a clear film; rain and wiper action distribute it into the thin, even coating that sheds water."
+   },
+   {
+    "id": "C",
+    "text": "Because applying it on the ground is prohibited by noise rules."
+   },
+   {
+    "id": "D",
+    "text": "Because the containers refill themselves in rain."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The film forms correctly only in the presence of water and wiping; on dry glass the same chemical becomes the visibility problem it is meant to solve.",
+   "whyOthersAreWrong": {
+    "A": "It works wherever rain and wipers are present, not only at altitude.",
+    "C": "No noise rule governs its application.",
+    "D": "Containers are serviced on the ground; rain does not refill them."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-027",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Rain repellent",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Rain repellent"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must only the approved repellent product be used on a given windshield?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because different brands smell differently."
+   },
+   {
+    "id": "B",
+    "text": "Because any chemical is safe on any windshield."
+   },
+   {
+    "id": "C",
+    "text": "Some repellent chemicals attack acrylic plastics or panel coatings, causing crazing or loss of transparency; the approved product is the one proven compatible with that windshield material."
+   },
+   {
+    "id": "D",
+    "text": "Because the approval is only a purchasing preference."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Windshields may be glass or stretched acrylic with specific coatings; chemical compatibility is an airworthiness matter.",
+   "whyOthersAreWrong": {
+    "A": "Compatibility with the panel material is the technical reason.",
+    "B": "Unapproved solvents are a known cause of acrylic crazing.",
+    "D": "Approval reflects tested compatibility, not purchasing convenience."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-028",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Rain repellent",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Rain repellent"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a permanent/semi-permanent hydrophobic windshield coating, and how does it differ from the in-flight chemical system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is a layer of ice that repels rain."
+   },
+   {
+    "id": "B",
+    "text": "It is applied by the wipers automatically each flight."
+   },
+   {
+    "id": "C",
+    "text": "It never wears off and needs no renewal."
+   },
+   {
+    "id": "D",
+    "text": "It is a coating applied to the windshield on the ground during maintenance that makes the surface water-repellent for a period of service, rather than a chemical dispensed by the crew in flight."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground-applied coatings give continuous rain-shedding without crew action, but they wear and must be renewed and inspected as a maintenance item.",
+   "whyOthersAreWrong": {
+    "A": "The coating is an engineered surface treatment, not ice.",
+    "B": "Application is a maintenance task, not a wiper function.",
+    "C": "All such coatings degrade and require periodic renewal."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-029",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Rain repellent",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Rain repellent"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What handling precautions apply to pressurized rain repellent containers during maintenance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Treat them as pressurized, flammable chemical containers: follow the safety data and manual, avoid heat and puncture, relieve/handle pressure as instructed, and replace them as a controlled item."
+   },
+   {
+    "id": "B",
+    "text": "They may be opened with any shop tool to check the level."
+   },
+   {
+    "id": "C",
+    "text": "They are harmless water containers."
+   },
+   {
+    "id": "D",
+    "text": "They should be stored next to oxygen bottles for convenience."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Repellent charges are aerosol-type pressure vessels with solvent content; their handling follows the same discipline as other pressurized chemical stores.",
+   "whyOthersAreWrong": {
+    "B": "Opening a charged container uncontrolled is dangerous and destroys the unit.",
+    "C": "The contents are active solvents under pressure, not water.",
+    "D": "Flammable stores are segregated from oxygen as a basic safety rule."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-220-030",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "22.0",
+  "tcSectionTitle": "Ice and Rain Systems",
+  "tcTopicCode": "22.4",
+  "tcTopicTitle": "Rain repellent",
+  "topicPath": [
+   {
+    "code": "22.0",
+    "title": "Ice and Rain Systems"
+   },
+   {
+    "code": "22.4",
+    "title": "Rain repellent"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do windshield wipers and rain repellent work together as a system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The repellent switches the wipers off automatically."
+   },
+   {
+    "id": "B",
+    "text": "The wipers mechanically clear the bulk of the water, while the repellent film stops the remaining water from sheeting across the glass, so the combination keeps a clear view in rain heavier than wipers alone can handle."
+   },
+   {
+    "id": "C",
+    "text": "The wipers are only fitted as decoration when repellent is installed."
+   },
+   {
+    "id": "D",
+    "text": "The wipers spread repellent onto the inside of the glass."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "TP 14038E SPE 22.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "22.0",
+    "locator": "FAA-H-8083-31B – Ice and Rain Protection Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each covers the other's weakness: wipers cannot stop film formation, and repellent cannot remove bulk water — together they maintain visibility.",
+   "whyOthersAreWrong": {
+    "A": "Wipers keep running; repellent does not switch them off.",
+    "C": "Wipers are fully functional primary equipment.",
+    "D": "Wipers act on the outer surface, where the repellent is applied."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

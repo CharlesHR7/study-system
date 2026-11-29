@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "SPX-050-001",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In weight and balance terms, the datum is",
+  "options": [
+   {
+    "id": "A",
+    "text": "a fixed reference plane from which all arms are measured horizontally for balance calculations."
+   },
+   {
+    "id": "B",
+    "text": "the average position of the passengers."
+   },
+   {
+    "id": "C",
+    "text": "the point where the aircraft balances on a stand during weighing only."
+   },
+   {
+    "id": "D",
+    "text": "any point the loader chooses for each flight."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Every arm in the loading system is a distance from this one manufacturer-chosen plane, which keeps all calculations consistent.",
+   "whyOthersAreWrong": {
+    "B": "Passenger positions have their own arms measured from the datum.",
+    "C": "A weighing support point is not the datum definition.",
+    "D": "Changing datum per flight would destroy the consistency of the data."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-002",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The arm of an item is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the length of the item itself."
+   },
+   {
+    "id": "B",
+    "text": "the horizontal distance from the datum to the item's centre of gravity."
+   },
+   {
+    "id": "C",
+    "text": "the distance from the item to the nose gear."
+   },
+   {
+    "id": "D",
+    "text": "the height of the item above the cabin floor."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Arm × weight = moment; without a correct arm, no balance calculation is possible.",
+   "whyOthersAreWrong": {
+    "A": "Item length is a dimension, not its position in the aircraft.",
+    "C": "Arms are measured from the datum, not from the gear.",
+    "D": "Height is a water-line position, irrelevant to longitudinal balance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-003",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An item weighing 50 lb is loaded at an arm of 80 inches. Its moment is",
+  "options": [
+   {
+    "id": "A",
+    "text": "130 lb-in, adding weight and arm."
+   },
+   {
+    "id": "B",
+    "text": "1.6 lb-in, dividing arm by weight."
+   },
+   {
+    "id": "C",
+    "text": "4,000 lb-in: moment = weight × arm = 50 × 80."
+   },
+   {
+    "id": "D",
+    "text": "40,000 lb-in."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Moment is the product of weight and arm: 50 × 80 = 4,000 lb-in. Moments are what are actually summed in a balance calculation.",
+   "whyOthersAreWrong": {
+    "A": "Adding gives a meaningless mixed unit, not a moment.",
+    "B": "Division gives arm per pound, not a moment.",
+    "D": "40,000 would need 500 lb at that arm."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-004",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft has a total weight of 3,000 lb and a total moment of 246,000 lb-in. Its centre of gravity is at",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.0122 inches, dividing weight by moment."
+   },
+   {
+    "id": "B",
+    "text": "249,000 inches, adding the two figures."
+   },
+   {
+    "id": "C",
+    "text": "28.6 inches, from the square root of the moment."
+   },
+   {
+    "id": "D",
+    "text": "82.0 inches aft of datum: CG = total moment ÷ total weight = 246,000 ÷ 3,000."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "CG position is always total moment divided by total weight. Here 246,000 / 3,000 = 82.0 in — the single most-used formula in loading.",
+   "whyOthersAreWrong": {
+    "A": "Weight ÷ moment inverts the formula and gives a nonsense arm.",
+    "B": "Addition mixes units and is not the CG formula.",
+    "C": "Square roots play no part in CG arithmetic."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-005",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Loading an aircraft so its CG is ahead of the forward limit will typically result in",
+  "options": [
+   {
+    "id": "A",
+    "text": "a nose-heavy aircraft that is very stable but needs high elevator force and a higher speed to lift the nose, increasing takeoff distance and stall speed."
+   },
+   {
+    "id": "B",
+    "text": "an aircraft that is dangerously unstable in pitch."
+   },
+   {
+    "id": "C",
+    "text": "automatic structural failure of the nose gear on taxi."
+   },
+   {
+    "id": "D",
+    "text": "improved short-field performance."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Forward CG increases stability and control forces and raises the effective stall speed because the tail must produce more downforce.",
+   "whyOthersAreWrong": {
+    "B": "Instability is the signature of aft CG, not forward CG.",
+    "C": "The hazard is handling/performance, not instant structural failure.",
+    "D": "Performance worsens — longer takeoff and landing — not improves."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-006",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A CG behind the aft limit is especially dangerous because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aircraft becomes too stable to manoeuvre."
+   },
+   {
+    "id": "B",
+    "text": "longitudinal stability decreases and stall recovery may become impossible, since the tail can no longer overcome the pitch-up tendency."
+   },
+   {
+    "id": "C",
+    "text": "fuel consumption always doubles."
+   },
+   {
+    "id": "D",
+    "text": "the nose gear is overloaded in flight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Aft CG shrinks the restoring moment arm of the tail; past the limit the aircraft can pitch up and resist recovery — a classic fatal loading error.",
+   "whyOthersAreWrong": {
+    "A": "Aft CG reduces stability, the opposite of that claim.",
+    "C": "Fuel burn is not the safety mechanism at issue.",
+    "D": "Gear loads are a ground concern; the flight hazard is stability and recovery."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-007",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The published CG range (envelope) for an aircraft is drawn as",
+  "options": [
+   {
+    "id": "A",
+    "text": "a single fixed pair of numbers valid at every weight."
+   },
+   {
+    "id": "B",
+    "text": "a recommendation that applies only to empty aircraft."
+   },
+   {
+    "id": "C",
+    "text": "the forward and aft CG limits plotted against aircraft weight, and a loaded condition is acceptable only if its point falls inside the envelope."
+   },
+   {
+    "id": "D",
+    "text": "the range of seat positions passengers may choose."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Limits often vary with weight (for example, the aft limit may move at high weights), so compliance is checked on the weight-versus-CG chart.",
+   "whyOthersAreWrong": {
+    "A": "Many envelopes are sloped/stepped with weight, not one fixed pair.",
+    "B": "The envelope governs loaded flight conditions, not just empty weight.",
+    "D": "Seat choice is one input to loading, not the envelope itself."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-008",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A loader adds 200 lb at arm 120 in and removes 100 lb at arm 40 in from an aircraft weighing 4,000 lb with CG at 90 in. The new CG is found by",
+  "options": [
+   {
+    "id": "A",
+    "text": "adding the two arms and dividing by two: 80 in."
+   },
+   {
+    "id": "B",
+    "text": "keeping the CG at 90 in because the changes cancel."
+   },
+   {
+    "id": "C",
+    "text": "new CG ≈ 85.4 in, subtracting both moments."
+   },
+   {
+    "id": "D",
+    "text": "new moment = (4,000 × 90) + (200 × 120) − (100 × 40) = 380,000 lb-in; new weight = 4,100 lb; CG = 380,000 ÷ 4,100 ≈ 92.7 in."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Work it stepwise: original moment 360,000; +24,000 for the addition; −4,000 for the removal; total 380,000 over 4,100 lb gives about 92.7 in — the CG moved aft, as the heavy aft addition suggests.",
+   "whyOthersAreWrong": {
+    "A": "Averaging arms ignores the weights involved.",
+    "B": "The changes do not cancel: 200 lb far aft outweighs 100 lb removed forward.",
+    "C": "Subtracting the added moment moves the answer the wrong way."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-009",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Percent mean aerodynamic chord (%MAC) expresses CG position as",
+  "options": [
+   {
+    "id": "A",
+    "text": "a percentage of the wing's mean aerodynamic chord, measured from the chord's leading edge (LEMAC)."
+   },
+   {
+    "id": "B",
+    "text": "a percentage of the fuselage length."
+   },
+   {
+    "id": "C",
+    "text": "the percentage of fuel remaining in the wing tanks."
+   },
+   {
+    "id": "D",
+    "text": "a percentage of maximum takeoff weight."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Transport aircraft commonly work in %MAC: CG% = (CG arm − LEMAC) ÷ MAC length × 100, letting limits be stated independent of a datum position.",
+   "whyOthersAreWrong": {
+    "B": "Fuselage length is not the reference for %MAC.",
+    "C": "Fuel state is a separate quantity.",
+    "D": "Weight percentage is a loading fraction, not a CG expression."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-010",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The mean aerodynamic chord (MAC) itself is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the average physical chord measured at the root only."
+   },
+   {
+    "id": "B",
+    "text": "the chord of an imaginary rectangular wing that represents the aerodynamic behaviour of the actual (often tapered/swept) wing."
+   },
+   {
+    "id": "C",
+    "text": "the distance between the two wingtips."
+   },
+   {
+    "id": "D",
+    "text": "the chord line of the tailplane."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "MAC lets a complex planform be treated as one representative chord for balance and stability purposes; its length and position (LEMAC) are published data.",
+   "whyOthersAreWrong": {
+    "A": "Root chord alone does not represent the whole wing.",
+    "C": "Tip-to-tip distance is the span.",
+    "D": "The tailplane has its own chord; MAC refers to the main wing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-011",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As fuel is burned in flight from tanks located ahead of the CG, the aircraft CG will tend to",
+  "options": [
+   {
+    "id": "A",
+    "text": "move forward in all aircraft regardless of tank position."
+   },
+   {
+    "id": "B",
+    "text": "stay exactly fixed, because fuel weight is small."
+   },
+   {
+    "id": "C",
+    "text": "move aft, so the loader must check that the landing (zero-fuel-plus-reserve) condition also stays within limits."
+   },
+   {
+    "id": "D",
+    "text": "move only laterally."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Removing weight ahead of the CG shifts the balance point aft; that is why takeoff, en-route and landing CG are all checked.",
+   "whyOthersAreWrong": {
+    "A": "The direction depends on tank position relative to CG — here the tanks are forward, so the shift is aft.",
+    "B": "Fuel is a large, movable weight and moves CG significantly.",
+    "D": "Longitudinal tank positions produce longitudinal, not lateral, shifts."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-012",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft can be within its weight limit and still be unsafe to fly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the weight limit secretly includes the balance check."
+   },
+   {
+    "id": "B",
+    "text": "balance only matters above maximum weight."
+   },
+   {
+    "id": "C",
+    "text": "CG has no effect below maximum weight."
+   },
+   {
+    "id": "D",
+    "text": "weight and balance are separate checks: the total may be legal while the CG lies outside the envelope."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Every loading check has two questions — how heavy, and where is the balance point? Passing one says nothing about the other.",
+   "whyOthersAreWrong": {
+    "A": "They are distinct limitations, both mandatory.",
+    "B": "Balance matters at any weight.",
+    "C": "CG effects on stability exist across the weight range."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-013",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Permanent ballast is installed in an aircraft in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "bring the empty (or loaded) CG into the required range when the basic configuration balances outside it, and it becomes part of the recorded empty weight."
+   },
+   {
+    "id": "B",
+    "text": "make the aircraft heavier so it flies more smoothly for passengers."
+   },
+   {
+    "id": "C",
+    "text": "replace fuel on short flights."
+   },
+   {
+    "id": "D",
+    "text": "allow the crew to adjust CG in flight by moving it."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fixed ballast (often in the nose or tail) corrects a basic balance condition; it is weighed, recorded and placarded, not moved in service.",
+   "whyOthersAreWrong": {
+    "B": "Comfort is not a ballast purpose.",
+    "C": "Ballast and fuel are unrelated systems.",
+    "D": "Crew-adjustable ballast is not the standard fixed installation described."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-014",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "To find how much ballast is needed to move a CG, the standard method is",
+  "options": [
+   {
+    "id": "A",
+    "text": "ballast weight equals the full aircraft weight in all cases."
+   },
+   {
+    "id": "B",
+    "text": "ballast weight = (aircraft weight × distance the CG must move) ÷ (distance from the present CG to the ballast arm)."
+   },
+   {
+    "id": "C",
+    "text": "divide the CG distance by the aircraft weight."
+   },
+   {
+    "id": "D",
+    "text": "multiply aircraft weight by the ballast arm only."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The shift formula balances moments: the ballast moment must equal weight × required shift, solved for the ballast weight at its arm.",
+   "whyOthersAreWrong": {
+    "A": "Full-weight ballast would be absurd and is not the formula.",
+    "C": "That division gives a tiny, dimensionally wrong result.",
+    "D": "The required shift distance is an essential term in the formula."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-015",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Lateral (side-to-side) imbalance in a light aircraft is most often noticed and limited because",
+  "options": [
+   {
+    "id": "A",
+    "text": "lateral CG is not checked on any aircraft."
+   },
+   {
+    "id": "B",
+    "text": "it changes the indicated airspeed."
+   },
+   {
+    "id": "C",
+    "text": "asymmetric fuel or loading creates a heavy wing, increasing pilot workload and, in extremes, exceeding lateral control capability."
+   },
+   {
+    "id": "D",
+    "text": "it affects only the nose gear steering."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Longitudinal balance gets the attention, but lateral imbalance is real: fuel imbalance procedures and lateral limits exist to keep roll control manageable.",
+   "whyOthersAreWrong": {
+    "A": "Lateral balance is considered, especially for fuel management.",
+    "B": "Airspeed indication is a pitot-static matter.",
+    "D": "The effect is in flight roll control, not steering."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-016",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before weighing, an aircraft is prepared to its empty-weight condition, which normally means",
+  "options": [
+   {
+    "id": "A",
+    "text": "full fuel tanks and passenger baggage on board."
+   },
+   {
+    "id": "B",
+    "text": "all fluids drained completely, including oil."
+   },
+   {
+    "id": "C",
+    "text": "the crew seated in position."
+   },
+   {
+    "id": "D",
+    "text": "unusable fuel and full operating fluids (oil, hydraulic fluid) as specified, with all loose equipment removed or accounted for per the equipment list."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Empty weight has a precise definition in the manufacturer's data: what is included (unusable fuel, full oil) and excluded (usable fuel, payload) is fixed.",
+   "whyOthersAreWrong": {
+    "A": "Usable fuel and baggage are payload, not empty weight.",
+    "B": "Oil is normally included full in empty weight, not drained.",
+    "C": "Crew are payload, not part of empty weight."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-017",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Tare weight in an aircraft weighing refers to",
+  "options": [
+   {
+    "id": "A",
+    "text": "the weight of chocks, jacks, spreader bars or other equipment resting on the scales with the aircraft, which must be subtracted from the scale readings."
+   },
+   {
+    "id": "B",
+    "text": "the weight of the fuel drained before weighing."
+   },
+   {
+    "id": "C",
+    "text": "a fixed 10 lb deduction allowed on every weighing."
+   },
+   {
+    "id": "D",
+    "text": "the weight of the scales themselves, which is always ignored."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Anything on the platform that is not aircraft falsifies the result until it is deducted as tare.",
+   "whyOthersAreWrong": {
+    "B": "Drained fuel is handled by the empty-weight definition, not tare.",
+    "C": "There is no standard arbitrary deduction.",
+    "D": "Scale self-weight is zeroed by calibration; tare is the extra equipment."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-018",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Scales or load cells for aircraft weighing must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "used without calibration if they are new."
+   },
+   {
+    "id": "B",
+    "text": "calibrated and zeroed before use, and checked so each reading is taken only after the indication has settled."
+   },
+   {
+    "id": "C",
+    "text": "zeroed once a year regardless of use."
+   },
+   {
+    "id": "D",
+    "text": "read while the aircraft is still being jacked up."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Weighing is a measurement task: uncalibrated or unsettled readings produce a false empty weight that poisons every later calculation.",
+   "whyOthersAreWrong": {
+    "A": "New scales still require calibration verification.",
+    "C": "Calibration intervals follow the equipment programme, and zeroing is per use.",
+    "D": "Readings during movement are not valid measurements."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-019",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is levelled during weighing because",
+  "options": [
+   {
+    "id": "A",
+    "text": "levelling makes the aircraft lighter."
+   },
+   {
+    "id": "B",
+    "text": "an unlevel aircraft cannot be weighed at all under any circumstances."
+   },
+   {
+    "id": "C",
+    "text": "the published arms of the weighing points assume the aircraft in its level (rigging) attitude; an unlevel aircraft shifts the effective reaction points and the computed CG."
+   },
+   {
+    "id": "D",
+    "text": "levelling is only for passenger comfort during weighing."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Longitudinal and lateral levelling (by the manual's levelling points) aligns the geometry the weight-and-balance data are built on.",
+   "whyOthersAreWrong": {
+    "A": "Attitude does not change actual weight.",
+    "B": "Weighing is physically possible unlevel — the results would just be wrong.",
+    "D": "Comfort is irrelevant to a measurement procedure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-020",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a weighing, the three scale readings are 620 lb (nose), 1,450 lb and 1,470 lb (mains), and total tare is 40 lb. The aircraft's weight as weighed is",
+  "options": [
+   {
+    "id": "A",
+    "text": "3,540 lb, forgetting the tare."
+   },
+   {
+    "id": "B",
+    "text": "3,580 lb, adding the tare."
+   },
+   {
+    "id": "C",
+    "text": "1,450 lb, taking the largest reading."
+   },
+   {
+    "id": "D",
+    "text": "3,500 lb: (620 + 1,450 + 1,470) − 40 = 3,540 − 40."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Sum the reactions (3,540 lb), then subtract everything on the scales that is not aircraft (40 lb tare) to get 3,500 lb.",
+   "whyOthersAreWrong": {
+    "A": "Leaving tare in overstates the weight by exactly the tare amount.",
+    "B": "Tare is deducted, never added.",
+    "C": "A single reaction is only one support point's share."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-021",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Weighing-point arms for a nose-and-mains weighing are used to compute the empty CG by",
+  "options": [
+   {
+    "id": "A",
+    "text": "multiplying each reaction by its arm, summing the moments, and dividing by the total net weight — the same moment method as any loading calculation."
+   },
+   {
+    "id": "B",
+    "text": "averaging the three arms."
+   },
+   {
+    "id": "C",
+    "text": "using only the nose-gear reaction and its arm."
+   },
+   {
+    "id": "D",
+    "text": "dividing total weight by the sum of the arms."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A weighing is simply a balance calculation whose 'items' are the scale reactions at their known stations.",
+   "whyOthersAreWrong": {
+    "B": "Averaging arms ignores how the weight is distributed.",
+    "C": "All reactions contribute to the moment sum.",
+    "D": "Weight ÷ arms is dimensionally meaningless here."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-022",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Usable fuel must be drained (or accounted for) before weighing because",
+  "options": [
+   {
+    "id": "A",
+    "text": "fuel is too heavy for the scales to measure."
+   },
+   {
+    "id": "B",
+    "text": "empty weight includes only unusable (residual) fuel; usable fuel on board would inflate the empty weight and corrupt the loading data."
+   },
+   {
+    "id": "C",
+    "text": "fuel evaporates during weighing and changes the paint colour."
+   },
+   {
+    "id": "D",
+    "text": "regulations forbid fuel in tanks inside a hangar at any time."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The definition is the point: whatever usable fuel remains must be drained to the unusable level or its weight and moment mathematically removed.",
+   "whyOthersAreWrong": {
+    "A": "Scales handle full aircraft weights routinely.",
+    "C": "Evaporation/colour are not the weighing concern.",
+    "D": "Hangar fuel rules are a separate safety topic."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-023",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If oil is drained before a weighing although the empty-weight definition requires full oil, the correct action is",
+  "options": [
+   {
+    "id": "A",
+    "text": "record the lower weight; less empty weight is always better."
+   },
+   {
+    "id": "B",
+    "text": "ignore the difference because oil is light."
+   },
+   {
+    "id": "C",
+    "text": "add back the weight (and moment) of the full oil quantity mathematically, or refill to the specified level — the recorded empty weight must match its definition."
+   },
+   {
+    "id": "D",
+    "text": "add an equal weight of fuel instead."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Consistency with the definition is what makes the empty weight usable; discrepancies are corrected by calculation or by restoring the condition.",
+   "whyOthersAreWrong": {
+    "A": "A wrong (low) empty weight leads to overloading in service — it is not 'better'.",
+    "B": "Engine oil quantity is significant and its arm is known.",
+    "D": "Substituting a different fluid at a different arm corrupts both weight and moment."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-024",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Aircraft weighing is normally done indoors, or in calm conditions with hangar doors managed, because",
+  "options": [
+   {
+    "id": "A",
+    "text": "outdoor air is too dense to weigh in."
+   },
+   {
+    "id": "B",
+    "text": "scales do not work below room temperature."
+   },
+   {
+    "id": "C",
+    "text": "regulations require weighing at night."
+   },
+   {
+    "id": "D",
+    "text": "wind loads on the airframe add false vertical forces to the scale readings."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Even a light breeze over a wing generates lift or downforce measured in pounds — enough to wreck a weighing's accuracy.",
+   "whyOthersAreWrong": {
+    "A": "Air density is not the issue; moving air forces are.",
+    "B": "Scales work across normal temperature ranges when calibrated.",
+    "C": "Time of day is irrelevant; wind is the variable."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-025",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Jack weighing with load cells at the jack points requires special care that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aircraft is raised evenly, the cells are at the designated jack points only, and no side loads are applied to the cells."
+   },
+   {
+    "id": "B",
+    "text": "any convenient hard point may be used to lift."
+   },
+   {
+    "id": "C",
+    "text": "the aircraft is raised one corner at a time to full height."
+   },
+   {
+    "id": "D",
+    "text": "load cells are accurate under strong side loads."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Jack points are the structure designed for concentrated lifting loads, and load cells read correctly only under vertical load.",
+   "whyOthersAreWrong": {
+    "B": "Lifting on non-jack structure can damage the airframe.",
+    "C": "Uneven raising stresses the structure and skews readings.",
+    "D": "Side loads both damage cells and falsify readings."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-026",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After a weighing, the results are recorded by",
+  "options": [
+   {
+    "id": "A",
+    "text": "telling the next shift verbally."
+   },
+   {
+    "id": "B",
+    "text": "amending the aircraft's weight schedule / weight and balance report with the new empty weight, empty CG and date, superseding the previous figures."
+   },
+   {
+    "id": "C",
+    "text": "writing the figures on the hangar wall."
+   },
+   {
+    "id": "D",
+    "text": "keeping them only in the scale's memory."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The weight schedule is a controlled aircraft document; an unrecorded weighing has no legal effect on loading.",
+   "whyOthersAreWrong": {
+    "A": "Verbal handover is not a controlled record.",
+    "C": "Informal notes do not amend aircraft documents.",
+    "D": "Instrument memory is not the aircraft's official record."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-027",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A major modification such as installing a heavier avionics suite requires the weight and balance records to be updated by",
+  "options": [
+   {
+    "id": "A",
+    "text": "assuming the change is negligible in all cases."
+   },
+   {
+    "id": "B",
+    "text": "changing only the maximum takeoff weight."
+   },
+   {
+    "id": "C",
+    "text": "reweighing the aircraft, or by a documented calculation from the removed/installed items' weights and arms, entered on the weight schedule."
+   },
+   {
+    "id": "D",
+    "text": "asking the pilot to allow for it mentally."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Every change to empty weight or CG must flow into the records — by scale or by signed calculation — before the new data are used.",
+   "whyOthersAreWrong": {
+    "A": "Some changes are large; negligibility must be shown, not assumed.",
+    "B": "Maximum weights are certification limits and do not change with a modification.",
+    "D": "Mental allowances are not a weight control system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-028",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Installed equipment during weighing must agree with the aircraft's equipment (inventory) list because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the list is used to price the aircraft for sale."
+   },
+   {
+    "id": "B",
+    "text": "inspectors count items for appearance only."
+   },
+   {
+    "id": "C",
+    "text": "equipment lists are optional paperwork."
+   },
+   {
+    "id": "D",
+    "text": "the empty weight is only valid for that exact configuration; unlisted installed items (or missing listed items) make the recorded weight wrong."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Configuration and weight are inseparable: the list defines what the empty weight includes, and discrepancies must be resolved before the weighing is accepted.",
+   "whyOthersAreWrong": {
+    "A": "Pricing is not the list's maintenance purpose.",
+    "B": "The check is about weight validity, not appearance.",
+    "C": "The equipment list is a required part of weight control."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-029",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Permanent ballast fitted to correct an empty CG condition must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "weighed, included in the empty weight and moment, recorded on the weight schedule, and secured/placarded as required so it is not removed casually."
+   },
+   {
+    "id": "B",
+    "text": "hidden so inspectors do not see it."
+   },
+   {
+    "id": "C",
+    "text": "treated as payload that crews may remove."
+   },
+   {
+    "id": "D",
+    "text": "left out of the records to keep the empty weight low."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ballast is part of the aircraft's certified configuration once installed; undocumented ballast is a weight-control defect.",
+   "whyOthersAreWrong": {
+    "B": "Concealment defeats configuration control.",
+    "C": "Removable-by-crew ballast would make the CG uncontrolled.",
+    "D": "Omitting it falsifies every loading calculation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "SPX-050-030",
+  "ratingCode": "M",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Weight and Balance",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Weight and Balance"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A weighing check finds the computed empty CG outside the empty CG range (where one is published). The correct outcome is",
+  "options": [
+   {
+    "id": "A",
+    "text": "release the aircraft; empty CG limits are advisory."
+   },
+   {
+    "id": "B",
+    "text": "investigate and correct the cause — configuration error, weighing error or ballast requirement — before the aircraft is returned to service on the new figures."
+   },
+   {
+    "id": "C",
+    "text": "average the new CG with the old one and record that."
+   },
+   {
+    "id": "D",
+    "text": "change the published range to fit the result."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.0",
+    "locator": "FAA-H-8083-30B – Weight and Balance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An out-of-range empty CG means the aircraft cannot be loaded legally in normal operations; the discrepancy must be resolved, not paperworked away.",
+   "whyOthersAreWrong": {
+    "A": "Published limits are mandatory, not advisory.",
+    "C": "Averaging two configurations produces a figure true for neither.",
+    "D": "Limits come from certification and cannot be edited to fit a result."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]
