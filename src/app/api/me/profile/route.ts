@@ -18,6 +18,10 @@ export async function GET() {
   const userId = await getUserIdOrThrow();
   if (!userId) return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
 
+  // Somente colunas que existem no schema (id/email/username/createdAt).
+  // A versão anterior selecionava termsAcceptedAt/termsVersion/
+  // lastPasswordChangeAt — colunas inexistentes que faziam a rota
+  // falhar em runtime (o build ignora erros de tipo).
   const user = await prisma.user.findUnique({
     where: { id: userId },
     select: {
@@ -25,9 +29,6 @@ export async function GET() {
       email: true,
       username: true,
       createdAt: true,
-      termsAcceptedAt: true,
-      termsVersion: true,
-      lastPasswordChangeAt: true,
     },
   });
 
@@ -53,9 +54,6 @@ export async function PATCH(req: Request) {
       email: true,
       username: true,
       createdAt: true,
-      termsAcceptedAt: true,
-      termsVersion: true,
-      lastPasswordChangeAt: true,
     },
   });
 

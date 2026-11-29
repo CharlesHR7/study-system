@@ -12,10 +12,11 @@ import {
 } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
-import { canValidatePost, getHubProfile, getHubUser, hubDisplayName } from '@/lib/hub/server';
-import { hubAircraftBySlug } from '@/lib/hub/constants';
+import { canValidatePost, getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
+import { hubAircraftBySlug, type HubPinDescriptor } from '@/lib/hub/constants';
 import { T, type DictKey } from '@/lib/i18n';
 import HubDisclaimer from '@/components/hub/HubDisclaimer';
+import { LevelPins } from '@/components/hub/LevelPin';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -82,6 +83,29 @@ export default async function HubPostPage({
   const validated = !!activeValidation;
   const myMark = post.workedMarks.some((m) => m.userId === user.id);
 
+  // Pins de nível de quem aparece nesta página (autor do post, autores
+  // das respostas, validador) — especialista avaliado NESTA aeronave.
+  const pinsByUser = new Map<string, HubPinDescriptor[]>();
+  {
+    const people = new Map<string, { email: string; username: string | null }>();
+    people.set(post.author.id, { email: post.author.email, username: post.author.username });
+    for (const r of post.replies) {
+      people.set(r.authorId, { email: r.author.email, username: r.author.username });
+    }
+    if (activeValidation) {
+      people.set(activeValidation.validatorId, {
+        email: activeValidation.validator.email,
+        username: activeValidation.validator.username,
+      });
+    }
+    await Promise.all(
+      [...people.entries()].map(async ([id, u]) => {
+        const prof = await getHubProfile({ id, email: u.email, username: u.username });
+        pinsByUser.set(id, hubPinDescriptors(prof, { aircraft: post.aircraft }));
+      }),
+    );
+  }
+
   // Painel de validação: só aparece quando ainda não há validação ativa.
   let validateUi: React.ReactNode = null;
   if (!validated) {
@@ -146,7 +170,8 @@ export default async function HubPostPage({
         </div>
         <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">{post.title}</h1>
         <p className="text-xs text-[#64748b]">
-          <T k="hbBy" /> {hubDisplayName(post.author)} ·{' '}
+          <T k="hbBy" /> {hubDisplayName(post.author)}{' '}
+          <LevelPins pins={pinsByUser.get(post.author.id) ?? []} /> ·{' '}
           {post.createdAt.toLocaleDateString('en-CA')}
         </p>
       </div>
@@ -159,7 +184,8 @@ export default async function HubPostPage({
           <span className="font-semibold">
             <T k="hbFinallyValidated" />
           </span>{' '}
-          <T k="hbBy" /> {hubDisplayName(activeValidation.validator)} <T k="hbOn" />{' '}
+          <T k="hbBy" /> {hubDisplayName(activeValidation.validator)}{' '}
+          <LevelPins pins={pinsByUser.get(activeValidation.validatorId) ?? []} /> <T k="hbOn" />{' '}
           {activeValidation.createdAt.toLocaleDateString('en-CA')}
           {activeValidation.pointsAwarded > 0 ? (
             <>
@@ -230,7 +256,8 @@ export default async function HubPostPage({
         {post.replies.map((r) => (
           <div key={r.id} className="rounded-2xl border border-[#d7dee8] bg-white px-4 py-3">
             <div className="text-xs text-[#64748b]">
-              <span className="font-semibold text-[#0d213f]">{hubDisplayName(r.author)}</span> ·{' '}
+              <span className="font-semibold text-[#0d213f]">{hubDisplayName(r.author)}</span>{' '}
+              <LevelPins pins={pinsByUser.get(r.authorId) ?? []} /> ·{' '}
               {r.createdAt.toLocaleDateString('en-CA')}
             </div>
             <p className="mt-1 whitespace-pre-wrap text-sm text-[#334155]">{r.body}</p>

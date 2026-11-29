@@ -5,7 +5,6 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import {
-  clearStudentCache,
   getLicenseExperience,
   getStudentState,
   type StudentState,
@@ -18,8 +17,16 @@ import { Badge } from '@/components/ui/badge';
 type LicenseId = 'regs' | 'm' | 'e' | 's' | 'balloons';
 type PlanTier = 'basic' | 'standard' | 'premium';
 
-// Preço fundador MENSAL exibido no botão (espelha os preços aprovados no
-// Stripe; o valor cobrado é o do price ID configurado no servidor).
+// Preços FUNDADOR exibidos nos botões (espelham os price IDs configurados
+// no servidor/Vercel — o valor cobrado é sempre o do Stripe).
+const ONE_TIME_PRICE: Record<LicenseId, string> = {
+  m: 'C$99',
+  e: 'C$99',
+  s: 'C$99',
+  balloons: 'C$39',
+  regs: 'C$39',
+};
+
 const MONTHLY_PRICE: Record<LicenseId, string> = {
   m: 'C$11.99',
   e: 'C$11.99',
@@ -53,44 +60,27 @@ function PlanPill({ tier }: { tier: PlanTier }) {
   return <Badge className={`rounded-full border ${cls}`}>{label}</Badge>;
 }
 
-function ChoosePlan({
-  licenseId,
-  onDone,
-}: {
-  licenseId: LicenseId;
-  onDone: () => void;
-}) {
+/**
+ * Painel de compra do passe de uma licença: passe único fundador OU
+ * mensal, os dois abrindo o checkout do Stripe pela MESMA rota que o
+ * FamGate usa (/api/checkout). O premium só é concedido pelo webhook
+ * depois do pagamento — nada é liberado no cliente.
+ *
+ * Correção (29/nov/2026): este painel ficava atrás de `!owned`, onde
+ * "owned" era "existe QUALQUER linha de entitlement" — mas toda conta
+ * nasce com linhas basic das 5 licenças (register/Google), então o
+ * painel NUNCA renderizava e não havia caminho de compra no app.
+ * A condição certa é o tier: quem não é premium vê a compra.
+ */
+function BuyPlan({ licenseId }: { licenseId: LicenseId }) {
   const { t } = useLang();
-  const [tier, setTier] = useState<PlanTier>('basic');
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState<'one-time' | 'monthly' | null>(null);
   const [err, setErr] = useState<string | null>(null);
 
-  async function submit(monthly = false) {
-    setLoading(true);
+  async function buy(monthly: boolean) {
+    setLoading(monthly ? 'monthly' : 'one-time');
     setErr(null);
     try {
-      // BASIC is the free tier: selecting it is a plain plan choice.
-      // Paid tiers go through Stripe checkout — premium is granted by the
-      // webhook after payment, never by a client-side plan switch.
-      if (tier === 'basic') {
-        const res = await fetch('/api/entitlements/set-plan', {
-          method: 'POST',
-          headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ licenseId, plan: 'basic' }),
-        });
-        const data = await res.json().catch(() => null);
-        if (!res.ok || !data?.ok) {
-          throw new Error(data?.message || data?.error || t('plSetPlanError'));
-        }
-
-        clearStudentCache();
-        onDone();
-        return;
-      }
-
-      // Mensal: mesma rota, com plan='monthly' (assinatura). Se o preço
-      // mensal ainda não estiver configurado no servidor, a rota responde
-      // erro e ele aparece abaixo — a página não quebra (padrão FamGate).
       const res = await fetch('/api/checkout', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
@@ -106,8 +96,7 @@ function ChoosePlan({
       window.location.href = data.url as string;
     } catch (e: any) {
       setErr(String(e?.message || e));
-    } finally {
-      setLoading(false);
+      setLoading(null);
     }
   }
 
@@ -115,53 +104,30 @@ function ChoosePlan({
     <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
       <div className="mb-2 text-xs text-[#64748b]">{t('plChoosePlan')}</div>
 
-      <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
-        <div className="flex gap-2">
-          {(['basic', 'standard', 'premium'] as PlanTier[]).map((tierOption) => (
-            <Button
-              key={tierOption}
-              type="button"
-              size="sm"
-              variant={tier === tierOption ? 'secondary' : 'outline'}
-              className={
-                tier === tierOption
-                  ? 'border-[#d7dee8] bg-[#e6ebf1] text-[#0d213f] hover:bg-[#dbe3ec]'
-                  : 'border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]'
-              }
-              onClick={() => setTier(tierOption)}
-              disabled={loading}
-            >
-              {tierOption.toUpperCase()}
-            </Button>
-          ))}
-        </div>
+      <div className="flex flex-wrap items-center gap-2">
+        <Button
+          size="sm"
+          className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+          onClick={() => buy(false)}
+          disabled={loading !== null}
+        >
+          {loading === 'one-time' ? t('plSaving') : `${t('plFoundingPass')} — ${ONE_TIME_PRICE[licenseId]}`}
+        </Button>
 
-        <div className="flex-1" />
-
-        <div className="flex gap-2">
-          {tier !== 'basic' && (
-            <Button
-              size="sm"
-              variant="outline"
-              className="border-[#d97706] bg-white font-semibold text-[#b45309] hover:bg-[#fef3c7]"
-              onClick={() => submit(true)}
-              disabled={loading}
-            >
-              {t('stMonthly')} — {MONTHLY_PRICE[licenseId]}
-              {t('stPerMonth')}
-            </Button>
-          )}
-
-          <Button
-            size="sm"
-            className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-            onClick={() => submit(false)}
-            disabled={loading}
-          >
-            {loading ? t('plSaving') : t('plConfirm')}
-          </Button>
-        </div>
+        <Button
+          size="sm"
+          variant="outline"
+          className="border-[#d97706] bg-white font-semibold text-[#b45309] hover:bg-[#fef3c7]"
+          onClick={() => buy(true)}
+          disabled={loading !== null}
+        >
+          {loading === 'monthly'
+            ? t('plSaving')
+            : `${t('stMonthly')} — ${MONTHLY_PRICE[licenseId]}${t('stPerMonth')}`}
+        </Button>
       </div>
+
+      <div className="mt-2 text-xs text-[#64748b]">{t('plBuyNote')}</div>
 
       {!!err && <div className="mt-2 text-xs text-red-700">{err}</div>}
     </div>
@@ -170,13 +136,14 @@ function ChoosePlan({
 
 /**
  * "My plans" — the plan-management half of the former Student Area, folded
- * into the Study Hub so the app has a single door. Same commerce behaviour
- * as the old /app/student page (set-plan for basic, Stripe checkout for
- * paid tiers, one-time and monthly). Plan state only: navigation to the
- * licences lives on the Study Hub cards (one button per destination).
+ * into the Study Hub so the app has a single door. Plan state + purchase:
+ * quem não tem o passe premium vê os botões de compra (único fundador ou
+ * mensal, via Stripe checkout); quem tem vê o estado e desde quando.
+ * Navigation to the licences lives on the Study Hub cards (one button
+ * per destination).
  */
 export default function PlansSection() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [ready, setReady] = useState(false);
   const [student, setStudent] = useState<StudentState | null>(null);
   const [refreshing, setRefreshing] = useState(false);
@@ -235,6 +202,16 @@ export default function PlansSection() {
       (l) => getLicenseExperience(student, l.id)?.plan === 'premium',
     ).length;
   }, [student, licenses]);
+
+  const fmtDate = (iso: string | null | undefined) => {
+    if (!iso) return null;
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return null;
+    return new Intl.DateTimeFormat(
+      lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+      { year: 'numeric', month: 'short', day: 'numeric' },
+    ).format(d);
+  };
 
   return (
     <section id="plans" className="space-y-4 scroll-mt-28">
@@ -305,8 +282,11 @@ export default function PlansSection() {
           <div className="grid grid-cols-1 gap-4">
             {licenses.map((lic) => {
               const exp = getLicenseExperience(student, lic.id);
-              const owned = !!exp;
               const tier = (exp?.plan || 'basic') as PlanTier;
+              // O passe PAGO é o premium. Basic/standard (ou nenhuma
+              // linha) = ainda não comprou → painel de compra visível.
+              const paid = tier === 'premium';
+              const since = paid ? fmtDate(exp?.grantedAt) : null;
 
               return (
                 <Card
@@ -318,7 +298,7 @@ export default function PlansSection() {
                       <div>
                         <CardTitle className="flex items-center gap-2 text-[#0d213f]">
                           {lic.title}
-                          {owned ? (
+                          {exp ? (
                             <PlanPill tier={tier} />
                           ) : (
                             <Badge className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] text-[#334155]">
@@ -331,7 +311,7 @@ export default function PlansSection() {
                           {lic.subtitle}
                         </div>
 
-                        {owned && (
+                        {exp && (
                           <div className="mt-1 text-xs text-[#0d213f]/55">
                             {t('plFlashcards')}:{' '}
                             <span className="text-[#64748b]">
@@ -349,30 +329,19 @@ export default function PlansSection() {
                             </span>
                           </div>
                         )}
-                      </div>
 
-                      {/* Navigation to the licence lives on the Study
-                          Hub cards above — one button per destination
-                          per screen. This section is plan state only;
-                          unowned cards keep a disabled state indicator. */}
-                      {owned ? null : (
-                        <Button
-                          size="sm"
-                          className="border border-[#d7dee8] bg-white text-[#64748b]"
-                          disabled
-                        >
-                          {t('plLocked')}
-                        </Button>
-                      )}
+                        {paid && since && (
+                          <div className="mt-1 text-xs font-medium text-emerald-700">
+                            {t('acnActiveSince')} {since}
+                          </div>
+                        )}
+                      </div>
                     </div>
                   </CardHeader>
 
-                  {!owned ? (
+                  {!paid ? (
                     <CardContent className="space-y-3 px-5 pb-4 pt-0">
-                      <ChoosePlan
-                        licenseId={lic.id}
-                        onDone={() => refresh(true)}
-                      />
+                      <BuyPlan licenseId={lic.id} />
                     </CardContent>
                   ) : null}
                 </Card>

@@ -41,9 +41,12 @@ export async function POST(req: Request) {
   }
 
   const passwordHash = hashPassword(newPass);
+  // NOTE: só passwordHash — o schema não tem coluna de "última troca"
+  // (o update com lastPasswordChangeAt lançava erro de validação do
+  // Prisma em runtime e a troca de senha falhava com 500).
   await prisma.user.update({
     where: { id: userId },
-    data: { passwordHash, lastPasswordChangeAt: new Date() },
+    data: { passwordHash },
   });
 
   return NextResponse.json({ ok: true });

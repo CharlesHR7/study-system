@@ -52,6 +52,7 @@ export async function GET() {
       practice: true,
       test: true,
       logbook: true,
+      grantedAt: true,
     },
   });
 
@@ -63,6 +64,7 @@ export async function GET() {
       practice: string;
       test: string;
       logbook: boolean;
+      grantedAt: string | null;
     }
   > = {};
 
@@ -73,6 +75,7 @@ export async function GET() {
       practice: r.practice,
       test: r.test,
       logbook: !!r.logbook,
+      grantedAt: r.grantedAt ? r.grantedAt.toISOString() : null,
     };
   }
 
@@ -113,6 +116,7 @@ export async function GET() {
         practice: 'unlimited',
         test: 'unlimited',
         logbook: true,
+        grantedAt: null,
       };
     }
 

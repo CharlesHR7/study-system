@@ -1,32 +1,207 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, CreditCard, ShieldCheck, RefreshCw } from 'lucide-react';
+import { ArrowLeft, RefreshCw } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
-import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { useLang } from '@/lib/i18n';
+import { FAM_COURSES } from '@/lib/fam/courses';
+import { HUB_AIRCRAFT, HUB_SPECIALIST_THRESHOLD, type HubPinDescriptor } from '@/lib/hub/constants';
+import { loadLogbookEntries } from '@/lib/logbookStorage';
+import { LevelPins } from '@/components/hub/LevelPin';
 
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
+// ---------------------------------------------------------------------------
+// Painel completo do usuário. Mostra SOMENTE o que o sistema guarda:
+// - Conta: User (nome/e-mail/criado em) — o schema NÃO guarda o provedor
+//   de login (e-mail × Google), então nenhum método é exibido.
+// - Acessos/compras: LicenseEntitlement (plano + grantedAt) e
+//   ReviewerGrant (com expiração real). O schema NÃO guarda valor pago,
+//   tipo de plano (único × mensal) nem expiração do passe — por isso a
+//   lista mostra "ativo desde", sem valores nem vencimentos inventados.
+// - Faturamento: portal hospedado do Stripe (métodos, faturas, cancelar
+//   mensal). Status/renovação da assinatura vivem só no Stripe.
+// - Hub One: perfil calculado das tabelas (getHubProfile no servidor).
+// - Estudo e lançamentos do logbook: o histórico de provas e os
+//   lançamentos de experiência moram no localStorage DESTE aparelho
+//   (mesmas chaves que o motor de estudo e o logbook usam); os logbooks
+//   oficiais (signatários/assinaturas) vêm do banco.
+// ---------------------------------------------------------------------------
+
+type AccountData = {
+  user: { name: string | null; email: string; memberSince: string };
+  access: {
+    licenseId: string;
+    plan: 'basic' | 'standard' | 'premium';
+    logbook: boolean;
+    grantedAt: string | null;
+  }[];
+  reviewer: { active: boolean; grantedAt?: string; expiresAt?: string };
+  hub: {
+    level: string;
+    validatedTotal: number;
+    validatedByAircraft: Record<string, number>;
+    specialistAircraft: string[];
+    pointsBalance: number;
+    couponCreditCents: number;
+    postsCount: number;
+    isAdmin: boolean;
+    isFoundingModerator: boolean;
+    pins: HubPinDescriptor[];
+  };
+  logbooks: {
+    licenceKey: string | null;
+    signatoriesTotal: number;
+    signatoriesVerified: number;
+    tasksSigned: number;
+    tasksPending: number;
+  }[];
+  billing: { hasStripeCustomer: boolean };
+};
+
+type StudyRow = {
+  key: string;
+  tests: number;
+  best: number | null;
+  latest: number | null;
+  practiced: number;
+};
+
+const STUDY_MODULES: { licence: string; modules: string[] }[] = [
+  { licence: 'm', modules: ['airframe', 'powerplant', 'standard-practices'] },
+  { licence: 'e', modules: ['rating-avionics', 'standard-practices-avionics'] },
+  { licence: 's', modules: ['rating-structures', 'standard-practices-structures'] },
+  { licence: 'balloons', modules: ['balloons'] },
+  { licence: 'regs', modules: ['regs'] },
+];
+
+function readStudyProgress(): StudyRow[] {
+  if (typeof window === 'undefined') return [];
+  const rows: StudyRow[] = [];
+
+  const aggregate = (key: string, moduleIds: string[]) => {
+    let tests = 0;
+    let best: number | null = null;
+    let latest: number | null = null;
+    let latestTs = -1;
+    let practiced = 0;
+
+    for (const mid of moduleIds) {
+      try {
+        const hist = JSON.parse(
+          window.localStorage.getItem(`${mid}_testHistory_v1`) ?? '[]',
+        ) as { ts: number; percentage: number }[];
+        if (Array.isArray(hist)) {
+          tests += hist.length;
+          for (const h of hist) {
+            if (typeof h.percentage === 'number') {
+              best = best === null ? h.percentage : Math.max(best, h.percentage);
+              if (h.ts >= latestTs) {
+                latestTs = h.ts;
+                latest = h.percentage;
+              }
+            }
+          }
+        }
+      } catch { /* chave ausente/corrompida = sem atividade */ }
+      try {
+        const scores = JSON.parse(
+          window.localStorage.getItem(`${mid}_questionScores_v2`) ?? '{}',
+        ) as Record<string, number>;
+        if (scores && typeof scores === 'object') {
+          practiced += Object.keys(scores).length;
+        }
+      } catch { /* idem */ }
+    }
+
+    if (tests > 0 || practiced > 0) rows.push({ key, tests, best, latest, practiced });
+  };
+
+  for (const g of STUDY_MODULES) aggregate(g.licence, g.modules);
+
+  // FAM One: módulos fam-<curso>-m<id> — agrega todos num grupo só.
+  const famModules = new Set<string>();
+  for (let i = 0; i < window.localStorage.length; i++) {
+    const k = window.localStorage.key(i) ?? '';
+    const m = k.match(/^(fam-.+)_(?:testHistory_v1|questionScores_v2)$/);
+    if (m) famModules.add(m[1]);
+  }
+  if (famModules.size > 0) aggregate('fam', [...famModules]);
+
+  return rows;
+}
+
 export default function MyAccountPage() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [ready, setReady] = useState(false);
-  const [student, setStudent] = useState<StudentState | null>(null);
+  const [data, setData] = useState<AccountData | null>(null);
+  const [loadError, setLoadError] = useState(false);
+  const [studyRows, setStudyRows] = useState<StudyRow[]>([]);
+  const [deviceEntries, setDeviceEntries] = useState(0);
+
+  const fmtDate = useMemo(
+    () =>
+      (iso: string | null | undefined): string | null => {
+        if (!iso) return null;
+        const d = new Date(iso);
+        if (Number.isNaN(d.getTime())) return null;
+        return new Intl.DateTimeFormat(
+          lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+          { year: 'numeric', month: 'short', day: 'numeric' },
+        ).format(d);
+      },
+    [lang],
+  );
 
   async function refresh() {
-    const s = await getStudentState({ force: true });
-    setStudent(s);
-    setReady(true);
+    setReady(false);
+    setLoadError(false);
+    try {
+      const res = await fetch('/api/me/account', { cache: 'no-store' });
+      const json = await res.json().catch(() => null);
+      if (!res.ok || !json?.ok) throw new Error('load');
+      setData(json as AccountData);
+    } catch {
+      setLoadError(true);
+    } finally {
+      setReady(true);
+    }
   }
 
   useEffect(() => {
     refresh();
+    setStudyRows(readStudyProgress());
+    setDeviceEntries(loadLogbookEntries().length);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  const licenceTitle = (id: string): string => {
+    if (id === 'regs') return `REGS (${t('prGlobal')})`;
+    if (id === 'm') return t('apMName');
+    if (id === 'e') return t('apEName');
+    if (id === 's') return t('apSName');
+    if (id === 'balloons') return t('hmBalloons');
+    if (id === 'fam') return 'FAM One';
+    const course = FAM_COURSES.find((c) => c.product === id);
+    if (course) return `FAM One — ${course.title}`;
+    return id;
+  };
+
+  const paidItems = (data?.access ?? []).filter((a) => a.plan === 'premium');
+  const standaloneLogbook = (data?.access ?? [])
+    .filter((a) => a.logbook && a.plan !== 'premium')
+    .sort((a, b) => String(a.grantedAt).localeCompare(String(b.grantedAt)))[0];
+
+  const levelLabel =
+    data?.hub.level === 'Contributor'
+      ? t('hbLevelContributor')
+      : data?.hub.level === 'Aircraft Specialist'
+        ? t('hbLevelSpecialist')
+        : t('hbLevelBeginner');
 
   return (
     <div className="space-y-6">
@@ -55,75 +230,395 @@ export default function MyAccountPage() {
         </Button>
       </div>
 
-      <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
-        <div className="relative">
-          <CardHeader>
-            <CardTitle className="flex items-center gap-2 text-[#0d213f]">
-              <CreditCard className="h-5 w-5" />
-              {t('myAccount')}
-            </CardTitle>
-            <CardDescription className="text-[#64748b]">
-              {t('acSubtitle')}
-            </CardDescription>
-          </CardHeader>
-          <CardContent className="space-y-4">
-            <div className="flex flex-wrap items-center gap-3">
-              <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
-                {t('acEntitlements')} <span className="ml-1 font-semibold">{ready ? (student?.entitlements?.length ?? 0) : '…'}</span>
-              </Badge>
-            </div>
+      <div>
+        <h1 className="text-2xl font-semibold text-[#0d213f]">{t('myAccount')}</h1>
+        <p className="text-sm text-[#64748b]">{t('acnAccountSection')} · {t('acnAccessTitle')} · {t('acnBillingTitle')} · {t('acnHubTitle')}</p>
+      </div>
 
-            <div className="grid gap-4 md:grid-cols-3">
-              <Card className="rounded-[26px] border-[#d7dee8] bg-[#f7f8fa]">
-                <CardHeader className="pb-2">
-                  <CardTitle className="text-[#0d213f] text-base">{t('acBasicName')}</CardTitle>
-                  <CardDescription className="text-[#64748b]">{t('acBasicTag')}</CardDescription>
-                </CardHeader>
-                <CardContent className="text-sm text-[#334155] space-y-2">
-                  <p>{t('acBasicDesc')}</p>
-                  <p className="text-[#64748b] text-xs">{t('acBasicSoon')}</p>
-                </CardContent>
-              </Card>
-
-              <Card className="rounded-[26px] border-[#d7dee8] bg-[#f7f8fa]">
-                <CardHeader className="pb-2">
-                  <CardTitle className="text-[#0d213f] text-base">{t('acStandardName')}</CardTitle>
-                  <CardDescription className="text-[#64748b]">{t('acStandardTag')}</CardDescription>
-                </CardHeader>
-                <CardContent className="text-sm text-[#334155] space-y-2">
-                  <p>{t('acStandardDesc')}</p>
-                  <p className="text-[#64748b] text-xs">{t('acStandardSoon')}</p>
-                </CardContent>
-              </Card>
-
-              <Card className="rounded-[26px] border-[#d7dee8] bg-[#f7f8fa]">
-                <CardHeader className="pb-2">
-                  <CardTitle className="text-[#0d213f] text-base">{t('acPremiumName')}</CardTitle>
-                  <CardDescription className="text-[#64748b]">{t('acPremiumTag')}</CardDescription>
-                </CardHeader>
-                <CardContent className="text-sm text-[#334155] space-y-2">
-                  <p>{t('acPremiumDesc')}</p>
-                  <p className="text-[#64748b] text-xs">{t('acPremiumSoon')}</p>
-                </CardContent>
-              </Card>
-            </div>
-
-            <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4">
-              <div className="flex items-center gap-2 text-[#0d213f] font-medium">
-                <ShieldCheck className="h-4 w-4" />
-                {t('acRoadmapTitle')}
-              </div>
-              <ul className="mt-2 text-sm text-[#64748b] list-disc pl-5 space-y-1">
-                <li>{t('acRoadmap1')}</li>
-                <li>{t('acRoadmap2')}</li>
-                <li>{t('acRoadmap3')}</li>
-                <li>{t('acRoadmap4')}</li>
-              </ul>
-            </div>
-
+      {!ready ? (
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <CardContent className="px-5 py-6 text-sm text-[#64748b]">{t('acnLoading')}</CardContent>
+        </Card>
+      ) : loadError || !data ? (
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <CardContent className="space-y-3 px-5 py-6 text-sm text-[#64748b]">
+            <p>{t('acnLoadError')}</p>
+            <Button
+              size="sm"
+              className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+              onClick={refresh}
+            >
+              {t('plTryAgain')}
+            </Button>
           </CardContent>
-        </div>
-      </Card>
+        </Card>
+      ) : (
+        <>
+          {/* ── ACCOUNT ─────────────────────────────────────────── */}
+          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+            <CardHeader className="pb-2">
+              <CardTitle className="text-[#0d213f]">{t('acnAccountSection')}</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <dl className="grid gap-3 sm:grid-cols-3">
+                <div>
+                  <dt className="text-xs text-[#64748b]">{t('acnName')}</dt>
+                  <dd className="text-sm font-medium text-[#0d213f]">{data.user.name || '—'}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-[#64748b]">{t('acnEmail')}</dt>
+                  <dd className="text-sm font-medium text-[#0d213f]">{data.user.email}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-[#64748b]">{t('acnMemberSince')}</dt>
+                  <dd className="text-sm font-medium text-[#0d213f]">{fmtDate(data.user.memberSince) || '—'}</dd>
+                </div>
+              </dl>
+
+              <div className="border-t border-[#e6ebf1] pt-4">
+                <ChangePassword />
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* ── MY ACCESS & PURCHASES ───────────────────────────── */}
+          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+            <CardHeader className="pb-2">
+              <CardTitle className="text-[#0d213f]">{t('acnAccessTitle')}</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              {paidItems.length === 0 && !standaloneLogbook && !data.reviewer.active ? (
+                <p className="text-sm text-[#64748b]">{t('acnNoPaid')}</p>
+              ) : (
+                <ul className="divide-y divide-[#eef1f5]">
+                  {paidItems.map((a) => (
+                    <li key={a.licenseId} className="flex flex-wrap items-center justify-between gap-2 py-2">
+                      <span className="text-sm font-medium text-[#0d213f]">{licenceTitle(a.licenseId)}</span>
+                      <span className="flex items-center gap-2 text-xs text-[#64748b]">
+                        <Badge className="rounded-full border border-amber-300 bg-amber-100 text-amber-800">PREMIUM</Badge>
+                        {fmtDate(a.grantedAt) ? (
+                          <span>{t('acnActiveSince')} {fmtDate(a.grantedAt)}</span>
+                        ) : (
+                          <span>{t('acnStatusActive')}</span>
+                        )}
+                      </span>
+                    </li>
+                  ))}
+
+                  {standaloneLogbook && (
+                    <li className="flex flex-wrap items-center justify-between gap-2 py-2">
+                      <span className="text-sm font-medium text-[#0d213f]">{t('acnLogbookAccess')}</span>
+                      <span className="text-xs text-[#64748b]">
+                        {fmtDate(standaloneLogbook.grantedAt)
+                          ? `${t('acnActiveSince')} ${fmtDate(standaloneLogbook.grantedAt)}`
+                          : t('acnStatusActive')}
+                      </span>
+                    </li>
+                  )}
+
+                  {data.reviewer.active && (
+                    <li className="flex flex-wrap items-center justify-between gap-2 py-2">
+                      <span className="text-sm font-medium text-[#0d213f]">{t('acnReviewerTitle')}</span>
+                      <span className="text-xs text-[#64748b]">
+                        {fmtDate(data.reviewer.expiresAt)
+                          ? `${t('acnValidUntil')} ${fmtDate(data.reviewer.expiresAt)}`
+                          : t('acnStatusActive')}
+                      </span>
+                    </li>
+                  )}
+                </ul>
+              )}
+            </CardContent>
+          </Card>
+
+          {/* ── BILLING ─────────────────────────────────────────── */}
+          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+            <CardHeader className="pb-2">
+              <CardTitle className="text-[#0d213f]">{t('acnBillingTitle')}</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              {data.billing.hasStripeCustomer ? (
+                <>
+                  <p className="text-sm text-[#334155]">{t('acnBillingBody')}</p>
+                  <ManageBilling />
+                </>
+              ) : (
+                <p className="text-sm text-[#64748b]">{t('acnBillingNone')}</p>
+              )}
+            </CardContent>
+          </Card>
+
+          {/* ── HUB ONE ─────────────────────────────────────────── */}
+          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+            <CardHeader className="pb-2">
+              <CardTitle className="flex flex-wrap items-center gap-2 text-[#0d213f]">
+                {t('acnHubTitle')}
+                <LevelPins pins={data.hub.pins} />
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <div className="text-sm text-[#334155]">
+                <span className="text-[#64748b]">{t('acnHubTitle')} — </span>
+                <span className="font-semibold text-[#0d213f]">{levelLabel}</span>
+              </div>
+
+              <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                <div>
+                  <dt className="text-xs text-[#64748b]">{t('acnPoints')}</dt>
+                  <dd className="text-lg font-semibold text-[#0d213f]">{data.hub.pointsBalance}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-[#64748b]">{t('acnValidated')}</dt>
+                  <dd className="text-lg font-semibold text-[#0d213f]">{data.hub.validatedTotal}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-[#64748b]">{t('acnPosts')}</dt>
+                  <dd className="text-lg font-semibold text-[#0d213f]">{data.hub.postsCount}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-[#64748b]">{t('acnCouponCredit')}</dt>
+                  <dd className="text-lg font-semibold text-[#0d213f]">
+                    C${(data.hub.couponCreditCents / 100).toFixed(2)}
+                  </dd>
+                </div>
+              </dl>
+
+              <div className="space-y-1 text-sm text-[#334155]">
+                {data.hub.validatedTotal === 0 && (
+                  <p>0 {t('acnOf')} 1 {t('acnTowardContributor')}</p>
+                )}
+                {HUB_AIRCRAFT.map((ac) => {
+                  const n = data.hub.validatedByAircraft[ac.slug] ?? 0;
+                  if (n <= 0 || n >= HUB_SPECIALIST_THRESHOLD) return null;
+                  return (
+                    <p key={ac.slug}>
+                      {n} {t('acnOf')} {HUB_SPECIALIST_THRESHOLD} {t('acnTowardSpecialist')} — {ac.name}
+                    </p>
+                  );
+                })}
+                {data.hub.specialistAircraft.map((slug) => {
+                  const ac = HUB_AIRCRAFT.find((a) => a.slug === slug);
+                  const n = data.hub.validatedByAircraft[slug] ?? 0;
+                  return (
+                    <p key={slug}>
+                      {ac ? ac.name : slug} — {n} {t('acnValidated').toLowerCase()}
+                    </p>
+                  );
+                })}
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* ── STUDY PROGRESS (this device) ────────────────────── */}
+          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+            <CardHeader className="pb-2">
+              <CardTitle className="text-[#0d213f]">{t('acnStudyTitle')}</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              {studyRows.length === 0 ? (
+                <p className="text-sm text-[#64748b]">{t('acnNoStudy')}</p>
+              ) : (
+                <>
+                  <ul className="divide-y divide-[#eef1f5]">
+                    {studyRows.map((r) => (
+                      <li key={r.key} className="flex flex-wrap items-center justify-between gap-2 py-2">
+                        <span className="text-sm font-medium text-[#0d213f]">{licenceTitle(r.key)}</span>
+                        <span className="text-xs text-[#64748b]">
+                          {t('acnTestsTaken')}: <span className="text-[#0d213f]">{r.tests}</span>
+                          {r.best !== null && (
+                            <> · {t('acnBest')}: <span className="text-[#0d213f]">{Math.round(r.best)}%</span></>
+                          )}
+                          {r.latest !== null && (
+                            <> · {t('acnLatest')}: <span className="text-[#0d213f]">{Math.round(r.latest)}%</span></>
+                          )}
+                          {r.practiced > 0 && (
+                            <> · {t('acnQuestionsPracticed')}: <span className="text-[#0d213f]">{r.practiced}</span></>
+                          )}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="text-xs text-[#64748b]">{t('acnStudyDevice')}</p>
+                </>
+              )}
+            </CardContent>
+          </Card>
+
+          {/* ── LOGBOOK ─────────────────────────────────────────── */}
+          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+            <CardHeader className="pb-2">
+              <CardTitle className="text-[#0d213f]">{t('acnLogbookTitle')}</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              {data.logbooks.length === 0 && deviceEntries === 0 ? (
+                <p className="text-sm text-[#64748b]">{t('acnNoLogbook')}</p>
+              ) : (
+                <ul className="divide-y divide-[#eef1f5]">
+                  {data.logbooks.map((lb, i) => (
+                    <li key={`${lb.licenceKey ?? 'x'}-${i}`} className="flex flex-wrap items-center justify-between gap-2 py-2">
+                      <span className="text-sm font-medium text-[#0d213f]">
+                        {lb.licenceKey ? licenceTitle(lb.licenceKey) : t('acnLogbookTitle')}
+                      </span>
+                      <span className="text-xs text-[#64748b]">
+                        {t('acnSignatories')}: <span className="text-[#0d213f]">{lb.signatoriesVerified}/{lb.signatoriesTotal}</span> {t('acnVerified')}
+                        {' · '}<span className="text-[#0d213f]">{lb.tasksSigned}</span> {t('acnTasksSigned')}
+                        {lb.tasksPending > 0 && (
+                          <>{' · '}<span className="text-[#0d213f]">{lb.tasksPending}</span> {t('acnTasksPending')}</>
+                        )}
+                      </span>
+                    </li>
+                  ))}
+                  {deviceEntries > 0 && (
+                    <li className="flex flex-wrap items-center justify-between gap-2 py-2">
+                      <span className="text-sm font-medium text-[#0d213f]">{t('acnLogbookEntriesDevice')}</span>
+                      <span className="text-xs text-[#64748b]">{deviceEntries}</span>
+                    </li>
+                  )}
+                </ul>
+              )}
+            </CardContent>
+          </Card>
+        </>
+      )}
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------------------
+
+function ChangePassword() {
+  const { t } = useLang();
+  const [current, setCurrent] = useState('');
+  const [next, setNext] = useState('');
+  const [confirm, setConfirm] = useState('');
+  const [saving, setSaving] = useState(false);
+  const [ok, setOk] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+
+  async function submit() {
+    setOk(false);
+    setErr(null);
+    if (next.length < 8) {
+      setErr(t('acnPasswordShort'));
+      return;
+    }
+    if (next !== confirm) {
+      setErr(t('acnPasswordMismatch'));
+      return;
+    }
+    setSaving(true);
+    try {
+      const res = await fetch('/api/me/password', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ currentPassword: current, newPassword: next }),
+      });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.ok) {
+        throw new Error(data?.message || 'error');
+      }
+      setOk(true);
+      setCurrent('');
+      setNext('');
+      setConfirm('');
+    } catch (e: any) {
+      const msg = String(e?.message || '');
+      setErr(msg.includes('Current password') ? t('acnPasswordWrong') : t('acnPasswordError'));
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  const inputCls =
+    'w-full rounded-xl border border-[#d7dee8] bg-white px-3 py-2 text-sm text-[#0d213f] outline-none focus:border-[#0b1e3a]';
+
+  return (
+    <div className="space-y-3">
+      <div className="text-sm font-semibold text-[#0d213f]">{t('acnPasswordTitle')}</div>
+
+      <div className="grid gap-3 sm:grid-cols-3">
+        <label className="block">
+          <span className="mb-1 block text-xs text-[#64748b]">{t('acnCurrentPassword')}</span>
+          <input
+            type="password"
+            autoComplete="current-password"
+            className={inputCls}
+            value={current}
+            onChange={(e) => setCurrent(e.target.value)}
+          />
+        </label>
+        <label className="block">
+          <span className="mb-1 block text-xs text-[#64748b]">{t('acnNewPassword')}</span>
+          <input
+            type="password"
+            autoComplete="new-password"
+            className={inputCls}
+            value={next}
+            onChange={(e) => setNext(e.target.value)}
+          />
+        </label>
+        <label className="block">
+          <span className="mb-1 block text-xs text-[#64748b]">{t('acnConfirmPassword')}</span>
+          <input
+            type="password"
+            autoComplete="new-password"
+            className={inputCls}
+            value={confirm}
+            onChange={(e) => setConfirm(e.target.value)}
+          />
+        </label>
+      </div>
+
+      <div className="flex flex-wrap items-center gap-3">
+        <Button
+          size="sm"
+          className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+          onClick={submit}
+          disabled={saving || !current || !next || !confirm}
+        >
+          {saving ? t('acnPasswordSaving') : t('acnPasswordBtn')}
+        </Button>
+        {ok && <span className="text-xs font-medium text-emerald-700">{t('acnPasswordOk')}</span>}
+        {err && <span className="text-xs font-medium text-red-700">{err}</span>}
+      </div>
+
+      <p className="text-xs text-[#64748b]">{t('acnGoogleHint')}</p>
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------------------
+
+function ManageBilling() {
+  const { t } = useLang();
+  const [opening, setOpening] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+
+  async function open() {
+    setOpening(true);
+    setErr(null);
+    try {
+      const res = await fetch('/api/me/billing-portal', { method: 'POST' });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.url) throw new Error(data?.error || 'portal');
+      window.location.href = data.url as string;
+    } catch {
+      setErr(t('acnBillingError'));
+      setOpening(false);
+    }
+  }
+
+  return (
+    <div className="flex flex-wrap items-center gap-3">
+      <Button
+        size="sm"
+        className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+        onClick={open}
+        disabled={opening}
+      >
+        {opening ? t('acnBillingOpening') : t('acnManageBilling')}
+      </Button>
+      {err && <span className="text-xs font-medium text-red-700">{err}</span>}
     </div>
   );
 }

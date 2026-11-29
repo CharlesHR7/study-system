@@ -42,6 +42,12 @@ export const HUB_SPECIALIST_THRESHOLD = 5;
 
 export type HubLevel = 'Beginner' | 'Contributor' | 'Aircraft Specialist';
 
+/** Descritor serializável de pin de nível (conta + bylines do Hub). */
+export type HubPinDescriptor = {
+  kind: 'admin' | 'founding' | 'beginner' | 'contributor' | 'specialist';
+  aircraft?: string;
+};
+
 export const HUB_DISCLAIMER =
   'Hub One is peer experience shared by mechanics. It is NOT a substitute for the AMM or any official manual — always work from approved data.';
 // A interface exibe o disclaimer traduzido (chave hbDisclaimer, via
@@ -54,4 +60,17 @@ export function hubLevelLabel(args: {
   if (args.specialistAircraft.length > 0) return 'Aircraft Specialist';
   if (args.validatedTotal >= 1) return 'Contributor';
   return 'Beginner';
+}
+
+/** Rótulo curto da aeronave pros pins (ex.: "A220") — nome próprio, não traduz. */
+export function hubAircraftShortLabel(slug: string): string {
+  const known: Record<string, string> = {
+    a220: 'A220',
+    a320: 'A320',
+    b767: 'B767',
+    a330: 'A330',
+    b727: 'B727',
+    other: 'Other',
+  };
+  return known[slug] ?? slug.toUpperCase();
 }

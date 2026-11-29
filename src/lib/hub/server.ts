@@ -7,6 +7,7 @@ import { isAdminEmail } from '@/lib/adminAuth';
 import {
   HUB_CREDIT_CENTS_PER_POINT,
   HUB_SPECIALIST_THRESHOLD,
+  hubAircraftShortLabel,
 } from '@/lib/hub/constants';
 
 export type HubUser = {
@@ -106,6 +107,47 @@ export async function getHubProfile(user: HubUser): Promise<HubProfile> {
     isAdmin,
     isFoundingModerator: isAdmin || founding,
   };
+}
+
+/**
+ * Descritores de pin de nível (serializáveis) a partir do perfil:
+ * papel (admin × moderador fundador) + nível da escada real
+ * (Beginner → Contributor → Aircraft Specialist por aeronave).
+ * Com `aircraft`, o pin de especialista é o DAQUELA aeronave (ou o
+ * nível base, se o autor não for especialista nela).
+ */
+export type HubPinDescriptor = import('@/lib/hub/constants').HubPinDescriptor;
+
+export function hubPinDescriptors(
+  profile: Pick<HubProfile, 'isAdmin' | 'isFoundingModerator' | 'validatedTotal' | 'specialistAircraft'>,
+  opts?: { aircraft?: string },
+): HubPinDescriptor[] {
+  const pins: HubPinDescriptor[] = [];
+
+  if (profile.isAdmin) pins.push({ kind: 'admin' });
+  else if (profile.isFoundingModerator) pins.push({ kind: 'founding' });
+
+  if (opts?.aircraft) {
+    if (profile.specialistAircraft.includes(opts.aircraft)) {
+      pins.push({ kind: 'specialist', aircraft: hubAircraftShortLabel(opts.aircraft) });
+    } else if (profile.validatedTotal >= 1) {
+      pins.push({ kind: 'contributor' });
+    } else {
+      pins.push({ kind: 'beginner' });
+    }
+    return pins;
+  }
+
+  if (profile.specialistAircraft.length > 0) {
+    for (const slug of profile.specialistAircraft) {
+      pins.push({ kind: 'specialist', aircraft: hubAircraftShortLabel(slug) });
+    }
+  } else if (profile.validatedTotal >= 1) {
+    pins.push({ kind: 'contributor' });
+  } else {
+    pins.push({ kind: 'beginner' });
+  }
+  return pins;
 }
 
 /**

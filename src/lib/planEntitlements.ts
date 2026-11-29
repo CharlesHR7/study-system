@@ -13,6 +13,8 @@ export type LicenseExperience = {
   practice: PracticeAccess;
   test: TestAccess;
   logbook: boolean;
+  /** ISO date the current row was granted (API payload only). */
+  grantedAt?: string | null;
 };
 
 // Central mapping (no complicated counters in DB)

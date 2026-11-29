@@ -1,0 +1,134 @@
+import { NextResponse } from 'next/server';
+import { cookies } from 'next/headers';
+
+import { prisma } from '@/lib/prisma';
+import { verifySignedSession } from '@/lib/auth';
+import { getStripe } from '@/lib/stripe';
+import { getHubProfile, hubPinDescriptors } from '@/lib/hub/server';
+import { hubLevelLabel } from '@/lib/hub/constants';
+
+// Painel completo do usuário ("My Account"): agrega SOMENTE o que o
+// schema realmente guarda — conta, acessos/compras (entitlements e
+// grants), Hub One (perfil calculado das tabelas), logbooks (linhas do
+// banco) e a existência de um cliente Stripe pra fatura.
+//
+// Lacunas conhecidas do schema (não inventar na UI):
+// - LicenseEntitlement NÃO guarda valor pago, tipo de plano
+//   (único × mensal) nem data de expiração do passe — só grantedAt.
+// - User NÃO guarda o provedor de login (e-mail × Google).
+// - Assinaturas mensais vivem só no Stripe (status/renovação = portal).
+
+async function getUserIdOrNull() {
+  const cookie = (await cookies()).get('ameone_session')?.value;
+  const sessionId = verifySignedSession(cookie);
+  if (!sessionId) return null;
+
+  const session = await prisma.session.findUnique({ where: { id: sessionId } });
+  if (!session || session.expiresAt.getTime() < Date.now()) return null;
+  return session.userId;
+}
+
+export async function GET() {
+  const userId = await getUserIdOrNull();
+  if (!userId) {
+    return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
+  }
+
+  const user = await prisma.user.findUnique({
+    where: { id: userId },
+    select: { id: true, email: true, username: true, createdAt: true },
+  });
+  if (!user) {
+    return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 });
+  }
+
+  const [accessRows, reviewerGrant, logbookRows, hubProfile] = await Promise.all([
+    prisma.licenseEntitlement.findMany({
+      where: { userId },
+      select: { licenseId: true, plan: true, logbook: true, grantedAt: true },
+      orderBy: { grantedAt: 'asc' },
+    }),
+    prisma.reviewerGrant.findFirst({
+      where: {
+        email: user.email.toLowerCase(),
+        revokedAt: null,
+        expiresAt: { gt: new Date() },
+      },
+      orderBy: { expiresAt: 'desc' },
+      select: { expiresAt: true, createdAt: true },
+    }),
+    prisma.logbook.findMany({
+      where: { userId },
+      select: {
+        licenceKey: true,
+        createdAt: true,
+        signatories: { select: { status: true } },
+        taskSignatureRequests: { select: { usedAt: true } },
+      },
+      orderBy: { createdAt: 'asc' },
+    }),
+    getHubProfile({ id: user.id, email: user.email, username: user.username }),
+  ]);
+
+  // Cliente Stripe? O checkout nunca gravou o customer id no nosso
+  // banco — a existência é resolvida pelo e-mail na API do Stripe,
+  // o mesmo identificador que o portal usa. Sem cliente, a seção de
+  // fatura simplesmente não aparece na página.
+  let hasStripeCustomer = false;
+  const stripe = getStripe();
+  if (stripe) {
+    try {
+      const list = await stripe.customers.list({ email: user.email, limit: 1 });
+      hasStripeCustomer = list.data.length > 0;
+    } catch {
+      hasStripeCustomer = false;
+    }
+  }
+
+  return NextResponse.json({
+    ok: true,
+    user: {
+      name: user.username,
+      email: user.email,
+      memberSince: user.createdAt.toISOString(),
+    },
+    access: accessRows.map((r) => ({
+      licenseId: r.licenseId,
+      plan: r.plan,
+      logbook: !!r.logbook,
+      grantedAt: r.grantedAt ? r.grantedAt.toISOString() : null,
+    })),
+    reviewer: reviewerGrant
+      ? {
+          active: true,
+          grantedAt: reviewerGrant.createdAt.toISOString(),
+          expiresAt: reviewerGrant.expiresAt.toISOString(),
+        }
+      : { active: false },
+    hub: {
+      level: hubLevelLabel({
+        validatedTotal: hubProfile.validatedTotal,
+        specialistAircraft: hubProfile.specialistAircraft,
+      }),
+      validatedTotal: hubProfile.validatedTotal,
+      validatedByAircraft: hubProfile.validatedByAircraft,
+      specialistAircraft: hubProfile.specialistAircraft,
+      pointsBalance: hubProfile.pointsBalance,
+      couponCreditCents: hubProfile.couponCreditCents,
+      couponIssuedCents: hubProfile.couponIssuedCents,
+      postsCount: hubProfile.postsCount,
+      isAdmin: hubProfile.isAdmin,
+      isFoundingModerator: hubProfile.isFoundingModerator,
+      pins: hubPinDescriptors(hubProfile),
+    },
+    logbooks: logbookRows.map((lb) => ({
+      licenceKey: lb.licenceKey,
+      createdAt: lb.createdAt.toISOString(),
+      signatoriesTotal: lb.signatories.length,
+      signatoriesVerified: lb.signatories.filter((s) => s.status === 'VERIFIED').length,
+      tasksSigned: lb.taskSignatureRequests.filter((r) => r.usedAt != null).length,
+      tasksPending: lb.taskSignatureRequests.filter((r) => r.usedAt == null).length,
+    })),
+    billing: { hasStripeCustomer },
+  });
+}

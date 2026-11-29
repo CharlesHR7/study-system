@@ -1,0 +1,108 @@
+'use client';
+
+import React from 'react';
+
+import { useLang } from '@/lib/i18n';
+import type { HubPinDescriptor } from '@/lib/hub/constants';
+
+/**
+ * Pin de nível do Hub One — um componente só, reutilizado no painel da
+ * conta e nas assinaturas (bylines) de posts/respostas/validações.
+ * Variantes = estados REAIS da escada em src/lib/hub/constants.ts:
+ * Beginner → Contributor → Aircraft Specialist (por aeronave), mais os
+ * papéis Moderador Fundador e Admin. SVG inline, paleta do site
+ * (navy/âmbar), sem imagem raster.
+ */
+
+const KIND_STYLE: Record<HubPinDescriptor['kind'], string> = {
+  beginner: 'border-[#d7dee8] bg-[#eef1f5] text-[#64748b]',
+  contributor: 'border-[#0b1e3a] bg-[#0b1e3a] text-white',
+  specialist: 'border-[#d97706] bg-[#f59e0b] text-[#0b1e3a]',
+  founding: 'border-[#d97706] bg-[#0b1e3a] text-white',
+  admin: 'border-[#0b1e3a] bg-[#0b1e3a] text-[#fbbf24]',
+};
+
+function PinGlyph({ kind }: { kind: HubPinDescriptor['kind'] }) {
+  const common = 'h-3 w-3 shrink-0';
+  switch (kind) {
+    case 'specialist':
+      // Hélice (especialista da aeronave)
+      return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className={common} aria-hidden="true">
+          <circle cx="12" cy="12" r="2.4" />
+          <path d="M12 2.5c1.6 2.3 1.6 5.4 0 7.7-1.6-2.3-1.6-5.4 0-7.7Z" />
+          <path d="M12 21.5c-1.6-2.3-1.6-5.4 0-7.7 1.6 2.3 1.6 5.4 0 7.7Z" />
+          <path d="M2.5 12c2.3-1.6 5.4-1.6 7.7 0-2.3 1.6-5.4 1.6-7.7 0Z" />
+          <path d="M21.5 12c-2.3 1.6-5.4 1.6-7.7 0 2.3-1.6 5.4-1.6 7.7 0Z" />
+        </svg>
+      );
+    case 'founding':
+      // Estrela (fundador)
+      return (
+        <svg viewBox="0 0 24 24" fill="#f59e0b" className={common} aria-hidden="true">
+          <path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95L12 2.6z" />
+        </svg>
+      );
+    case 'admin':
+      // Escudo (admin)
+      return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className={common} aria-hidden="true">
+          <path d="M12 2.5 4.5 5.4v6.1c0 4.6 3.1 8.4 7.5 10 4.4-1.6 7.5-5.4 7.5-10V5.4L12 2.5zm-1.2 13.9-3-3 1.4-1.4 1.6 1.6 4-4 1.4 1.4-5.4 5.4z" />
+        </svg>
+      );
+    case 'contributor':
+      // Seta de contribuição (subindo)
+      return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className={common} aria-hidden="true">
+          <path d="M4 19.5 10.5 13l3.5 3.5L19.5 11l.9 3.6 1.6-.4L20.5 8 15 9.4l.4 1.6 2.7-.7L14 14.4l-3.5-3.5L2.6 18.8l1.4.7z" opacity=".95" />
+          <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="1.6" opacity=".45" />
+        </svg>
+      );
+    default:
+      // Ponto (iniciante)
+      return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className={common} aria-hidden="true">
+          <circle cx="12" cy="12" r="5" />
+        </svg>
+      );
+  }
+}
+
+export function LevelPin({ pin }: { pin: HubPinDescriptor }) {
+  const { t } = useLang();
+
+  const label =
+    pin.kind === 'beginner'
+      ? t('hbLevelBeginner')
+      : pin.kind === 'contributor'
+        ? t('hbLevelContributor')
+        : pin.kind === 'specialist'
+          ? t('hbLevelSpecialist')
+          : pin.kind === 'founding'
+            ? t('hbFoundingMod')
+            : t('pinAdmin');
+
+  return (
+    <span
+      className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 align-middle text-[11px] font-semibold leading-4 ${KIND_STYLE[pin.kind]}`}
+      title={pin.kind === 'specialist' && pin.aircraft ? `${label} — ${pin.aircraft}` : label}
+    >
+      <PinGlyph kind={pin.kind} />
+      <span>
+        {label}
+        {pin.kind === 'specialist' && pin.aircraft ? ` · ${pin.aircraft}` : ''}
+      </span>
+    </span>
+  );
+}
+
+export function LevelPins({ pins }: { pins: HubPinDescriptor[] }) {
+  if (!pins || pins.length === 0) return null;
+  return (
+    <span className="inline-flex flex-wrap items-center gap-1">
+      {pins.map((p, i) => (
+        <LevelPin key={`${p.kind}-${p.aircraft ?? ''}-${i}`} pin={p} />
+      ))}
+    </span>
+  );
+}

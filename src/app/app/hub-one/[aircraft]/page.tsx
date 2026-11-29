@@ -3,10 +3,12 @@ import { notFound, redirect } from 'next/navigation';
 import { ArrowLeft, BadgeCheck, CheckCircle2, MessageSquare, PenLine } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
-import { getHubUser, hubDisplayName } from '@/lib/hub/server';
+import { getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
+import type { HubPinDescriptor } from '@/lib/hub/constants';
 import { hubAircraftBySlug } from '@/lib/hub/constants';
 import { Plural, T } from '@/lib/i18n';
 import HubDisclaimer from '@/components/hub/HubDisclaimer';
+import { LevelPins } from '@/components/hub/LevelPin';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -31,11 +33,27 @@ export default async function HubAircraftPage({
     orderBy: { createdAt: 'desc' },
     take: 100,
     include: {
-      author: { select: { email: true, username: true } },
+      author: { select: { id: true, email: true, username: true } },
       validations: { select: { annulledAt: true } },
       _count: { select: { replies: true, workedMarks: true } },
     },
   });
+
+  // Pins de nível por autor (um perfil por usuário distinto da página),
+  // com o especialista avaliado NESTA aeronave.
+  const pinsByAuthor = new Map<string, HubPinDescriptor[]>();
+  {
+    const distinct = new Map<string, { email: string; username: string | null }>();
+    for (const p of posts) {
+      distinct.set(p.authorId, { email: p.author.email, username: p.author.username });
+    }
+    await Promise.all(
+      [...distinct.entries()].map(async ([id, u]) => {
+        const prof = await getHubProfile({ id, email: u.email, username: u.username });
+        pinsByAuthor.set(id, hubPinDescriptors(prof, { aircraft }));
+      }),
+    );
+  }
 
   return (
     <div className="space-y-6">
@@ -97,7 +115,8 @@ export default async function HubAircraftPage({
                 </div>
                 <div className="mt-1 flex flex-wrap items-center gap-3 text-xs text-[#64748b]">
                   <span>
-                    <T k="hbBy" /> {hubDisplayName(p.author)}
+                    <T k="hbBy" /> {hubDisplayName(p.author)}{' '}
+                    <LevelPins pins={pinsByAuthor.get(p.authorId) ?? []} />
                   </span>
                   <span>{p.createdAt.toLocaleDateString('en-CA')}</span>
                   <span className="inline-flex items-center gap-1">
