@@ -55,6 +55,19 @@ type ModuleMetadata = {
   module: string;
   moduleTitle?: string;
   moduleDescription?: string;
+  // Exam config mirrors the regulator exactly (standing rule, Charles
+  // 2026-11-29): format, question count and pass mark of the real exam —
+  // e.g. FAA writtens 100 questions at 70%; ANAC exams per module, pass
+  // mark 7.0. Inert while a product is a hidden skeleton; launch pages
+  // read it when the product goes live.
+  exam?: {
+    format?: string;
+    regulator?: string;
+    questionsPerExam?: number | null;
+    passMark?: number;
+    passPercent?: number;
+    note?: string;
+  };
   submodules?: {
     id: string;
     name: string;
