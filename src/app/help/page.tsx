@@ -160,6 +160,33 @@ export default function HelpPage() {
                   {t('hpFaq3B')}
                 </p>
               </div>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  {t('hpFaq4T')}
+                </div>
+                <p className="mt-1 text-sm text-[#334155]">
+                  {t('hpFaq4P')}
+                </p>
+              </div>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  {t('hpFaq5T')}
+                </div>
+                <p className="mt-1 text-sm text-[#334155]">
+                  {t('hpFaq5P')}
+                </p>
+              </div>
+
+              <div className="inset-panel">
+                <div className="text-sm font-semibold text-[#0d213f]">
+                  {t('hpFaq6T')}
+                </div>
+                <p className="mt-1 text-sm text-[#334155]">
+                  {t('hpFaq6P')}
+                </p>
+              </div>
             </CardContent>
           </Card>
 
