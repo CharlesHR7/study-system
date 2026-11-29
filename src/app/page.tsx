@@ -502,8 +502,16 @@ export default function HomePage() {
               <p className="text-sm text-[#64748b] max-w-xl">
                 {t('hmHubTeaser')}
               </p>
+              <p className="mt-1 font-bold text-[#0d213f] max-w-xl">
+                {t('hmHubInvite')}
+              </p>
             </div>
           </div>
+          <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#132c52] md:ml-auto">
+            <Link href={ROUTES.register} className="flex items-center gap-2">
+              {t('hmHubJoin')} <ArrowRight className="h-4 w-4" />
+            </Link>
+          </Button>
         </section>
 
         {/* Final CTA */}
