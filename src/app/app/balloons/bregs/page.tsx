@@ -1,8 +1,8 @@
-import { redirect } from 'next/navigation';
+import BregsStudy from '../BregsStudy';
 
-// A página de estudo BREGS ainda não foi escrita.
-// (A versão anterior importava a si mesma e travava a construção do site.)
-// Por enquanto, volta ao menu de Balões.
+// BREGS study page (licence 'balloons'). This used to be a redirect stub —
+// the BREGS page had never been written — which left the Balloons
+// "Open Study Hub" button looping back to the menu.
 export default function BalloonsBregsPage() {
-  redirect('/app/balloons');
+  return <BregsStudy />;
 }

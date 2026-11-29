@@ -1,7 +1,9 @@
-import { redirect } from 'next/navigation';
+import BregsStudy from '../BregsStudy';
 
-// O hub de Balões é o próprio menu de Balões (/app/balloons).
-// (A versão anterior importava a si mesma e travava a construção do site.)
+// The Balloons Study Hub IS the BREGS study experience: the Balloons home
+// "Open Study Hub" card links here, so this route renders the study page
+// directly. (It previously redirected to /app/balloons, which made the
+// button loop back to the page the user was already on.)
 export default function BalloonsHubPage() {
-  redirect('/app/balloons');
+  return <BregsStudy />;
 }

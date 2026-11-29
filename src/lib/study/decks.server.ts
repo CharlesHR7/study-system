@@ -340,6 +340,42 @@ async function buildRegs(): Promise<DeckPayload> {
   };
 }
 
+// --- BREGS · Balloons (data/bregs) -----------------------------------------
+async function buildBregs(): Promise<DeckPayload> {
+  const m = await readJson<ModuleMetadata>('bregs/metadata.json');
+  const carsQ = await readJson<RawQuestion[]>('bregs/CARs.json');
+  const stdQ = await readJson<RawQuestion[]>('bregs/Standards.json');
+  const sub = m.submodules?.[0];
+
+  const sections: DeckSection[] =
+    sub?.sets?.map((set) => {
+      const all = set.file === 'CARs.json' ? carsQ : stdQ;
+      // BREGS sets are numbered "01", "02", … in the set name, and the
+      // questions carry the matching TC section code ("1.0", "2.0", …).
+      const prefix = set.name.match(/^(\d{1,2})\b/)?.[1];
+      const sectionCode = prefix ? `${parseInt(prefix, 10)}.0` : '';
+      const filtered = sectionCode
+        ? (all as any[]).filter((q) => (q?.tcSectionCode ?? '') === sectionCode)
+        : [];
+      return {
+        id: set.id,
+        title: set.name,
+        shortTitle: set.shortTitle ?? set.id,
+        subtitle: set.subtitle ?? '',
+        weight: set.weight ?? 1,
+        questions: (filtered.length ? filtered : all) as RawQuestion[],
+      };
+    }) ?? [];
+
+  return {
+    title: m.moduleTitle ?? 'Balloons – Licence B',
+    description:
+      m.moduleDescription ??
+      'Hot air balloon regulations, operations, maintenance practices and BREGS requirements.',
+    sections,
+  };
+}
+
 // --- Registry ---------------------------------------------------------------
 export type DeckKey = { license: string; module: string; guardModuleKey: string };
 
@@ -352,6 +388,7 @@ const BUILDERS: Record<string, { guardModuleKey: string; build: () => Promise<De
   's/standard-practices': { guardModuleKey: 's.standard-practices', build: buildSStandardPractices },
   's/rating-structures': { guardModuleKey: 's.rating-structures', build: buildSRatingStructures },
   'regs/core': { guardModuleKey: 'regs.core', build: buildRegs },
+  'balloons/bregs': { guardModuleKey: 'balloons.bregs', build: buildBregs },
 };
 
 export function getDeckBuilder(license: string, module: string) {
