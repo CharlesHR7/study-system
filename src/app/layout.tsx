@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import './globals.css';
 import { LanguageProvider } from '@/lib/i18n';
@@ -16,6 +16,11 @@ export const metadata: Metadata = {
     template: '%s • AME ONE',
   },
   description: SITE_DESCRIPTION,
+  appleWebApp: {
+    capable: true,
+    title: 'Hangar 101',
+    statusBarStyle: 'default',
+  },
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
@@ -38,6 +43,10 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: ['/mascot.webp'],
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: '#0b1e3a',
 };
 
 export default function RootLayout({
