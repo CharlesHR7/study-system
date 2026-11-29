@@ -50,7 +50,7 @@ function ReviewersAdmin() {
   }
 
   if (forbidden) {
-    return <div className="p-6 text-white/80">This page is for the site admin only.</div>;
+    return <div className="p-6 text-[#334155]">This page is for the site admin only.</div>;
   }
 
   const now = Date.now();
@@ -60,53 +60,53 @@ function ReviewersAdmin() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
-        <h1 className="text-xl font-bold text-white">Reviewer access</h1>
-        <p className="text-sm text-white/70">
+        <h1 className="text-xl font-bold text-[#0d213f]">Reviewer access</h1>
+        <p className="text-sm text-[#64748b]">
           Give a trusted colleague temporary full access (all licences, premium + logbook) so they
           can validate the question bank. Access expires on its own and can be revoked anytime.
           The colleague just creates an account with the same e-mail — the access is already waiting.
         </p>
       </div>
 
-      <form onSubmit={grant} className="rounded-2xl border border-white/15 bg-white/5 p-4 space-y-3">
+      <form onSubmit={grant} className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4 space-y-3">
         <div className="grid gap-3 sm:grid-cols-[1fr_110px]">
           <input value={email} onChange={(e) => setEmail(e.target.value)} required type="email"
             placeholder="colleague@email.com"
-            className="rounded-xl bg-black/40 border border-white/15 px-3 py-2 text-sm text-white placeholder:text-white/40" />
+            className="rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]" />
           <input value={days} onChange={(e) => setDays(Number(e.target.value))} type="number" min={1} max={365}
-            className="rounded-xl bg-black/40 border border-white/15 px-3 py-2 text-sm text-white" />
+            className="rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f]" />
         </div>
         <input value={note} onChange={(e) => setNote(e.target.value)}
           placeholder="Note (e.g. name — who is this?)"
-          className="w-full rounded-xl bg-black/40 border border-white/15 px-3 py-2 text-sm text-white placeholder:text-white/40" />
+          className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]" />
         <button type="submit" disabled={busy}
-          className="rounded-xl bg-white text-black px-4 py-2 text-sm font-semibold disabled:opacity-50">
+          className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold disabled:opacity-50">
           {busy ? 'Granting…' : 'Grant access'}
         </button>
-        {msg && <p className="text-sm text-emerald-300">{msg}</p>}
+        {msg && <p className="text-sm text-emerald-700">{msg}</p>}
       </form>
 
       <div className="space-y-2">
         {grants.map((g) => (
-          <div key={g.id} className="flex flex-wrap items-center gap-3 rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
+          <div key={g.id} className="flex flex-wrap items-center gap-3 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
             <div className="min-w-0">
-              <div className="text-sm font-semibold text-white truncate">{g.email}</div>
-              <div className="text-xs text-white/60">
+              <div className="text-sm font-semibold text-[#0d213f] truncate">{g.email}</div>
+              <div className="text-xs text-[#64748b]">
                 {g.note ? `${g.note} · ` : ''}until {new Date(g.expiresAt).toLocaleDateString()} · by {g.grantedBy}
               </div>
             </div>
-            <span className={`ml-auto text-xs font-bold ${status(g) === 'Active' ? 'text-emerald-300' : 'text-white/40'}`}>
+            <span className={`ml-auto text-xs font-bold ${status(g) === 'Active' ? 'text-emerald-700' : 'text-[#94a3b8]'}`}>
               {status(g)}
             </span>
             {status(g) === 'Active' && (
               <button onClick={() => revoke(g.id)}
-                className="rounded-lg border border-white/20 px-3 py-1 text-xs text-white/80 hover:bg-white/10">
+                className="rounded-lg border border-[#d7dee8] px-3 py-1 text-xs text-[#334155] hover:bg-[#f7f8fa]">
                 Revoke
               </button>
             )}
           </div>
         ))}
-        {grants.length === 0 && <p className="text-sm text-white/50">No reviewer access granted yet.</p>}
+        {grants.length === 0 && <p className="text-sm text-[#64748b]">No reviewer access granted yet.</p>}
       </div>
     </div>
   );
@@ -114,7 +114,7 @@ function ReviewersAdmin() {
 
 export default function ReviewersAdminPage() {
   return (
-    <Suspense fallback={<div className="p-6 text-white/70">Loading…</div>}>
+    <Suspense fallback={<div className="p-6 text-[#64748b]">Loading…</div>}>
       <ReviewersAdmin />
     </Suspense>
   );

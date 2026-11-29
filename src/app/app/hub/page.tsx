@@ -175,11 +175,11 @@ export default function StudyChooserPage() {
     <div className="space-y-6">
       {/* Top actions + status */}
       <div className="flex items-center justify-between">
-        <div className="text-xs text-white/80">
+        <div className="text-xs text-[#334155]">
           {ready ? (
             <>
-              Plans are per licence. Manage access in <span className="text-white">Student Area</span>.
-              {error ? <span className="ml-3 text-red-200">{error}</span> : null}
+              Plans are per licence. Manage access in <span className="text-[#0d213f]">Student Area</span>.
+              {error ? <span className="ml-3 text-red-700">{error}</span> : null}
             </>
           ) : (
             'Loading…'
@@ -191,7 +191,7 @@ export default function StudyChooserPage() {
             onClick={refreshStudent}
             variant="outline"
             size="sm"
-            className="border-white/15 bg-white/10 text-white hover:bg-white/15"
+            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
             disabled={!ready || refreshing}
           >
             <RefreshCw
@@ -204,7 +204,7 @@ export default function StudyChooserPage() {
             asChild
             variant="outline"
             size="sm"
-            className="border-white/15 bg-white/10 text-white hover:bg-white/15"
+            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
           >
             <Link href={ROUTES.student} className="flex items-center gap-2">
               <User className="h-4 w-4" />
@@ -215,7 +215,7 @@ export default function StudyChooserPage() {
       </div>
 
       {/* Ticker */}
-      <div className="rounded-[22px] border border-white/15 bg-black/35 backdrop-blur-md p-2 shadow-sm">
+      <div className="rounded-[22px] border border-[#d7dee8] bg-white backdrop-blur-md p-2 shadow-sm">
         <TickerTips tips={tips} />
       </div>
 
@@ -232,34 +232,33 @@ export default function StudyChooserPage() {
               <Card
                 className="
                   relative h-full cursor-pointer overflow-hidden rounded-[30px]
-                  border-white/15 bg-black/35 backdrop-blur-md
-                  transition-all hover:bg-black/45 hover:shadow-md
+                  border-[#d7dee8] bg-white backdrop-blur-md
+                  transition-all hover:bg-[#e6ebf1] hover:shadow-md
                 "
               >
                 {/* Stronger readability overlay inside each card */}
-                <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/25 to-black/55 pointer-events-none" />
                 <div className="absolute inset-0 bg-[radial-gradient(700px_320px_at_20%_10%,rgba(255,255,255,0.07),transparent_60%)] pointer-events-none" />
 
                 <div className="relative">
                   <CardHeader className="pb-2">
-                    <CardTitle className="flex items-center justify-between gap-2 text-sm text-white">
+                    <CardTitle className="flex items-center justify-between gap-2 text-sm text-[#0d213f]">
                       <span className="flex items-center gap-2">
-                        <span className="h-8 w-8 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center">
-                          <Icon className="h-4 w-4 text-white" />
+                        <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+                          <Icon className="h-4 w-4 text-[#0d213f]" />
                         </span>
                         <span className="leading-tight">{it.name}</span>
                       </span>
 
                       {!ready ? (
                         <Badge
-                          className="border-white/20 bg-black/40 text-white"
+                          className="border-[#d7dee8] bg-white text-[#0d213f]"
                           variant="outline"
                         >
                           …
                         </Badge>
                       ) : allUnlocked ? (
                         <Badge
-                          className="gap-1 bg-white/15 text-white border border-white/15"
+                          className="gap-1 bg-[#e6ebf1] text-[#0d213f] border border-[#d7dee8]"
                           variant="secondary"
                         >
                           <Unlock className="h-3 w-3" />
@@ -267,7 +266,7 @@ export default function StudyChooserPage() {
                         </Badge>
                       ) : (
                         <Badge
-                          className="gap-1 border-white/20 bg-black/40 text-white"
+                          className="gap-1 border-[#d7dee8] bg-white text-[#0d213f]"
                           variant="outline"
                         >
                           <Lock className="h-3 w-3" />
@@ -276,7 +275,7 @@ export default function StudyChooserPage() {
                       )}
                     </CardTitle>
 
-                    <CardDescription className="text-xs text-white/85">
+                    <CardDescription className="text-xs text-[#0d213f]">
                       {it.desc}
                     </CardDescription>
                   </CardHeader>
@@ -284,7 +283,7 @@ export default function StudyChooserPage() {
                   {it.badgeText ? (
                     <div className="px-6 -mt-1">
                       <Badge
-                        className="border-white/20 bg-black/45 text-white"
+                        className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]"
                         variant="outline"
                       >
                         {it.badgeText}
@@ -294,12 +293,12 @@ export default function StudyChooserPage() {
 
                   <CardFooter className="pt-0">
                     {/* Button is visual; Link already wraps the card */}
-                    <div className="w-full rounded-xl border border-white/15 bg-white/10 text-white text-sm py-2 text-center">
+                    <div className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] text-sm py-2 text-center">
                       Open
                     </div>
                   </CardFooter>
 
-                  <CardContent className="pt-0 text-[12px] text-white/80 space-y-2">
+                  <CardContent className="pt-0 text-[12px] text-[#334155] space-y-2">
                     <p>
                       Some questions are inspired by real exam style. For best
                       results, always study the official Transport Canada

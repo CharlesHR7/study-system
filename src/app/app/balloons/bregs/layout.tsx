@@ -22,15 +22,15 @@ export default function BalloonsBregsLayout({
       <div className="space-y-6">
         <div className="flex items-start justify-between gap-4">
           <div className="space-y-2">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
               <Wind className="h-4 w-4" />
               Licence B — Question Bank
             </div>
 
-            <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white">
+            <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
               Balloons — BREGS
             </h1>
-            <p className="text-white/75">
+            <p className="text-[#334155]">
               Focused preparation for BREGS-style questions and balloon ops/maintenance knowledge.
             </p>
           </div>
@@ -39,7 +39,7 @@ export default function BalloonsBregsLayout({
             asChild
             variant="outline"
             size="sm"
-            className="border-white/15 bg-white/10 text-white hover:bg-white/15"
+            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
           >
             <Link href={ROUTES.balloonsHub} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />

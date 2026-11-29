@@ -34,7 +34,7 @@ export default function LogoutButton() {
       variant="ghost"
       size="sm"
       disabled={loading}
-      className="text-muted-foreground hover:text-foreground"
+      className="text-white/75 hover:text-white hover:bg-white/10"
     >
       <LogOut className="h-4 w-4 mr-1" />
       {loading ? 'Signing out...' : 'Logout'}

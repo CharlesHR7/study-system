@@ -40,13 +40,11 @@ export default function SHubPage() {
   ];
 
   const glassCard =
-    'relative overflow-hidden rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md';
+    'relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md';
   const outlineBtn =
-    'border-white/15 bg-white/10 text-white hover:bg-white/15';
+    'border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]';
   const glassOverlays = (
     <>
-      <div className="absolute inset-0 bg-black/25 pointer-events-none" />
-      <div className="absolute inset-0 bg-gradient-to-br from-black/10 via-transparent to-black/25 pointer-events-none" />
     </>
   );
 
@@ -55,16 +53,16 @@ export default function SHubPage() {
       {/* Header */}
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
-            <Wrench className="h-3 w-3 text-white/90" />
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
+            <Wrench className="h-3 w-3 text-[#0d213f]" />
             <span>Licence S – Structures</span>
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white">
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
             S Hub (Module chooser)
           </h1>
 
-          <p className="text-sm text-white/75 max-w-2xl">
+          <p className="text-sm text-[#334155] max-w-2xl">
             Choose what you want to study first.
           </p>
         </div>
@@ -84,24 +82,24 @@ export default function SHubPage() {
             <Card
               className={[
                 glassCard,
-                'h-full transition-all hover:bg-white/15 hover:shadow-md cursor-pointer',
+                'h-full transition-all hover:bg-[#e6ebf1] hover:shadow-md cursor-pointer',
               ].join(' ')}
             >
               {glassOverlays}
               <div className="relative">
                 <CardHeader>
-                  <CardTitle className="text-base md:text-lg flex items-center gap-2 text-white">
-                    <span className="h-8 w-8 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center">
-                      <BookOpen className="h-4 w-4 text-white" />
+                  <CardTitle className="text-base md:text-lg flex items-center gap-2 text-[#0d213f]">
+                    <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+                      <BookOpen className="h-4 w-4 text-[#0d213f]" />
                     </span>
                     {it.name}
                   </CardTitle>
-                  <CardDescription className="text-xs md:text-sm text-white/75">
+                  <CardDescription className="text-xs md:text-sm text-[#334155]">
                     {it.desc}
                   </CardDescription>
                 </CardHeader>
 
-                <CardContent className="text-xs text-white/75">
+                <CardContent className="text-xs text-[#334155]">
                   Practice, flashcards and test mode using the same AdvancedEngine
                   workflow.
                 </CardContent>

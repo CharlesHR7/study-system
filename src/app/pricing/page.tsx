@@ -20,8 +20,8 @@ import { GlassCard, GlassPanel } from '@/components/ui/glass';
 
 function Feature({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex gap-2 text-sm text-white/85">
-      <Check className="h-4 w-4 text-white/85 shrink-0 mt-0.5" />
+    <div className="flex gap-2 text-sm text-[#334155]">
+      <Check className="h-4 w-4 text-[#334155] shrink-0 mt-0.5" />
       <span>{children}</span>
     </div>
   );
@@ -41,14 +41,14 @@ function Plan({
   highlight?: boolean;
 }) {
   return (
-    <GlassCard className={highlight ? 'ring-1 ring-white/25' : ''}>
+    <GlassCard className={highlight ? 'ring-1 ring-[#f59e0b]' : ''}>
       <div className="p-6 space-y-3">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <div className="text-white font-semibold text-lg">{title}</div>
-            <div className="text-white/70 text-sm">{subtitle}</div>
+            <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
+            <div className="text-[#64748b] text-sm">{subtitle}</div>
           </div>
-          <Badge className="border-white/18 bg-white/10 text-white" variant="outline">
+          <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
             {price}
           </Badge>
         </div>
@@ -70,14 +70,14 @@ export default function PricingPage() {
         <GlassPanel className="p-8">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div className="space-y-3">
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
                 <ShieldCheck className="h-4 w-4" />
                 {t('prBadge')}
               </div>
-              <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-white">
+              <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-[#0d213f]">
                 {t('prH1')}
               </h1>
-              <p className="text-white/75 max-w-2xl">
+              <p className="text-[#334155] max-w-2xl">
                 {t('prHero')}
               </p>
             </div>
@@ -88,7 +88,7 @@ export default function PricingPage() {
                   {t('prCreate')} <ArrowRight className="h-4 w-4 ml-2" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" className="rounded-2xl border-white/15 bg-white/10 text-white hover:bg-white/15">
+              <Button asChild variant="outline" className="rounded-2xl border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]">
                 <Link href={ROUTES.login}>{t('prSignIn')}</Link>
               </Button>
             </div>
@@ -98,30 +98,30 @@ export default function PricingPage() {
         {/* Licence tiles */}
         <div className="grid gap-3 md:grid-cols-5">
           <GlassCard className="p-5">
-            <div className="flex items-center gap-2 text-white">
+            <div className="flex items-center gap-2 text-[#0d213f]">
               <ShieldCheck className="h-4 w-4" />
               <span className="font-semibold">REGS</span>
-              <Badge className="ml-auto border-white/18 bg-white/10 text-white" variant="outline">
+              <Badge className="ml-auto border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
                 Global
               </Badge>
             </div>
-            <p className="text-sm text-white/70 mt-2">{t('prRegsTile')}</p>
+            <p className="text-sm text-[#64748b] mt-2">{t('prRegsTile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
-            <div className="flex items-center gap-2 text-white"><Plane className="h-4 w-4" /><span className="font-semibold">M</span></div>
-            <p className="text-sm text-white/70 mt-2">{t('prMTile')}</p>
+            <div className="flex items-center gap-2 text-[#0d213f]"><Plane className="h-4 w-4" /><span className="font-semibold">M</span></div>
+            <p className="text-sm text-[#64748b] mt-2">{t('prMTile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
-            <div className="flex items-center gap-2 text-white"><Radio className="h-4 w-4" /><span className="font-semibold">E</span></div>
-            <p className="text-sm text-white/70 mt-2">{t('prETile')}</p>
+            <div className="flex items-center gap-2 text-[#0d213f]"><Radio className="h-4 w-4" /><span className="font-semibold">E</span></div>
+            <p className="text-sm text-[#64748b] mt-2">{t('prETile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
-            <div className="flex items-center gap-2 text-white"><Wrench className="h-4 w-4" /><span className="font-semibold">S</span></div>
-            <p className="text-sm text-white/70 mt-2">{t('prSTile')}</p>
+            <div className="flex items-center gap-2 text-[#0d213f]"><Wrench className="h-4 w-4" /><span className="font-semibold">S</span></div>
+            <p className="text-sm text-[#64748b] mt-2">{t('prSTile')}</p>
           </GlassCard>
           <GlassCard className="p-5">
-            <div className="flex items-center gap-2 text-white"><Wind className="h-4 w-4" /><span className="font-semibold">Balloons</span></div>
-            <p className="text-sm text-white/70 mt-2">{t('prBTile')}</p>
+            <div className="flex items-center gap-2 text-[#0d213f]"><Wind className="h-4 w-4" /><span className="font-semibold">Balloons</span></div>
+            <p className="text-sm text-[#64748b] mt-2">{t('prBTile')}</p>
           </GlassCard>
         </div>
 
@@ -195,27 +195,27 @@ export default function PricingPage() {
         <GlassPanel className="p-6">
           <div className="grid gap-4 md:grid-cols-2">
             <div className="space-y-2">
-              <div className="text-white font-semibold">{t('prWhyTitle')}</div>
-              <p className="text-sm text-white/75">
+              <div className="text-[#0d213f] font-semibold">{t('prWhyTitle')}</div>
+              <p className="text-sm text-[#334155]">
                 {t('prWhyBody')}
               </p>
             </div>
             <div className="space-y-2">
-              <div className="text-white font-semibold">{t('prRegsTitle')}</div>
-              <p className="text-sm text-white/75">
+              <div className="text-[#0d213f] font-semibold">{t('prRegsTitle')}</div>
+              <p className="text-sm text-[#334155]">
                 {t('prRegsBody')}
               </p>
             </div>
           </div>
         </GlassPanel>
 
-        <div className="flex items-center justify-between text-sm text-white/70">
-          <Link className="hover:text-white" href={ROUTES.landing}>
+        <div className="flex items-center justify-between text-sm text-[#64748b]">
+          <Link className="hover:text-[#0d213f]" href={ROUTES.landing}>
             {t('prBack')}
           </Link>
           <div className="flex items-center gap-4">
-            <Link className="hover:text-white" href={ROUTES.terms}>{t('prTerms')}</Link>
-            <Link className="hover:text-white" href={ROUTES.privacy}>{t('prPrivacy')}</Link>
+            <Link className="hover:text-[#0d213f]" href={ROUTES.terms}>{t('prTerms')}</Link>
+            <Link className="hover:text-[#0d213f]" href={ROUTES.privacy}>{t('prPrivacy')}</Link>
           </div>
         </div>
       </div>

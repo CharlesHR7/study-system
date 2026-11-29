@@ -5,9 +5,9 @@ function cx(...parts: Array<string | undefined | false>) {
 }
 
 /**
- * GlassPanel
- * - Use for large readable blocks on top of blueprint background
- * - Guarantees contrast (inner overlay) so text never depends on the page background
+ * GlassPanel — Vitrine light panel
+ * - Large readable block: white surface, light border, soft shadow
+ * - (Historically "glass" over a photo background; now a clean light card)
  */
 export function GlassPanel({
   children,
@@ -21,24 +21,21 @@ export function GlassPanel({
   return (
     <div
       className={cx(
-        'relative overflow-hidden rounded-[32px] border backdrop-blur-xl shadow-[0_10px_35px_rgba(0,0,0,0.35)]',
+        'relative overflow-hidden rounded-[32px] border shadow-[0_10px_35px_rgba(13,33,63,0.10)]',
         tone === 'dark'
-          ? 'border-white/12 bg-black/40'
-          : 'border-white/18 bg-white/10',
+          ? 'border-[#d7dee8] bg-white'
+          : 'border-[#d7dee8] bg-[#f7f8fa]',
         className,
       )}
     >
-      {/* Readability overlays */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/35 via-black/20 to-black/55" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(900px_420px_at_22%_12%,rgba(255,255,255,0.08),transparent_60%)]" />
       <div className="relative">{children}</div>
     </div>
   );
 }
 
 /**
- * GlassCard
- * - Smaller card variant for tiles
+ * GlassCard — Vitrine light card
+ * - Smaller card variant for tiles: white surface, light border
  */
 export function GlassCard({
   children,
@@ -50,12 +47,10 @@ export function GlassCard({
   return (
     <div
       className={cx(
-        'relative overflow-hidden rounded-[26px] border border-white/12 bg-white/10 backdrop-blur-xl shadow-[0_8px_28px_rgba(0,0,0,0.30)]',
+        'relative overflow-hidden rounded-[26px] border border-[#d7dee8] bg-white shadow-[0_8px_28px_rgba(13,33,63,0.08)]',
         className,
       )}
     >
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/35 via-black/15 to-black/45" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(700px_320px_at_20%_10%,rgba(255,255,255,0.07),transparent_60%)]" />
       <div className="relative">{children}</div>
     </div>
   );

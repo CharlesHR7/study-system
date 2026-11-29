@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 
@@ -33,28 +34,30 @@
 }
 
 /* ===============================
-   LIGHT
+   LIGHT — Tema Vitrine (Hangar 101 Space)
+   bg #eef1f5 · card #ffffff · ink #0d213f
+   navy #0b1e3a · amber #d97706 · line #d7dee8
 ================================ */
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --radius: 1.125rem;
+  --background: #eef1f5;
+  --foreground: #0d213f;
+  --card: #ffffff;
+  --card-foreground: #0d213f;
+  --popover: #ffffff;
+  --popover-foreground: #0d213f;
+  --primary: #0b1e3a;
+  --primary-foreground: #ffffff;
+  --secondary: #e6ebf1;
+  --secondary-foreground: #0d213f;
+  --muted: #e6ebf1;
+  --muted-foreground: #64748b;
+  --accent: #fef3c7;
+  --accent-foreground: #0d213f;
+  --destructive: #b91c1c;
+  --border: #d7dee8;
+  --input: #d7dee8;
+  --ring: #2563eb;
 }
 
 /* ===============================
@@ -97,54 +100,33 @@
   body {
     @apply bg-background text-foreground;
   }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'Archivo', 'Inter', sans-serif;
+  }
 }
 
 /* ===============================
-   AME ONE GLOBAL BACKGROUND
-   Image: /public/home/bg.png
-   ✅ Ajustado: legível sem virar caverna
+   HANGAR 101 GLOBAL BACKGROUND — Vitrine
+   Light blue-gray + subtle blueprint grid
 ================================ */
 .ame-bg {
-  background-image: url('/home/bg.png');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  background-repeat: no-repeat;
+  background-color: #eef1f5;
+  background-image:
+    linear-gradient(rgba(13, 33, 63, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13, 33, 63, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
 }
 
-/* 🔹 LAYER 1 — vinheta + spotlight real */
-.ame-bg::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-
-  background:
-    /* 🎯 spotlight principal (zona de leitura do hero) */
-    radial-gradient(
-      820px 460px at 30% 22%,
-      rgba(0, 0, 0, 0.04),
-      rgba(0, 0, 0, 0.16) 60%,
-      rgba(0, 0, 0, 0.30) 100%
-    ),
-
-    /* 🎬 vinheta cinematográfica nas bordas */
-    radial-gradient(
-      1600px 1000px at 50% 50%,
-      rgba(0, 0, 0, 0.02),
-      rgba(0, 0, 0, 0.22)
-    );
-}
-
-/* 🔹 LAYER 2 — contraste global MUITO leve */
-.ame-bg::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-
-  /* ⚠️ não passe de 0.10 aqui */
-  background: rgba(0, 0, 0, 0.03);
+/* Navy blueprint band (hero / headers) — white grid on navy */
+.blueprint-navy {
+  background-color: #0b1e3a;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
 }
 
 /* ===============================

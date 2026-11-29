@@ -141,11 +141,11 @@ export default function EntitlementGuard({
   if (!ready) {
     return (
       <div className="p-4 md:p-8">
-        <Card className="rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md">
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
           <CardHeader>
-            <CardTitle className="text-white">{title}</CardTitle>
+            <CardTitle className="text-[#0d213f]">{title}</CardTitle>
           </CardHeader>
-          <CardContent className="text-white/75 text-sm">Loading…</CardContent>
+          <CardContent className="text-[#334155] text-sm">Loading…</CardContent>
         </Card>
       </div>
     );
@@ -154,22 +154,22 @@ export default function EntitlementGuard({
   if (flagInfo && flagInfo.status !== 'active') {
     return (
       <div className="p-4 md:p-8">
-        <Card className="rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md">
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
           <CardHeader>
-            <CardTitle className="text-white">{title}</CardTitle>
+            <CardTitle className="text-[#0d213f]">{title}</CardTitle>
           </CardHeader>
 
-          <CardContent className="space-y-3 text-sm text-white/75">
-            <div className="inline-flex w-fit items-center rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-white/80">
+          <CardContent className="space-y-3 text-sm text-[#334155]">
+            <div className="inline-flex w-fit items-center rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs text-[#334155]">
               {statusTitle(flagInfo.status)}
             </div>
 
             <p>{flagInfo.message ?? statusBody(flagInfo.status)}</p>
 
             {!!keys.length && (
-              <div className="rounded-2xl border border-white/15 bg-white/5 p-3">
-                <div className="text-xs text-white/80 font-medium mb-1">Keys checked:</div>
-                <ul className="text-xs text-white/70 list-disc pl-4 space-y-1">
+              <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
+                <div className="text-xs text-[#334155] font-medium mb-1">Keys checked:</div>
+                <ul className="text-xs text-[#64748b] list-disc pl-4 space-y-1">
                   {keys.map((k) => (
                     <li key={k}>{k}</li>
                   ))}
@@ -180,7 +180,7 @@ export default function EntitlementGuard({
             <div className="flex flex-col gap-2 sm:flex-row">
               <Button
                 asChild
-                className="border border-white/15 bg-black/70 text-white hover:bg-black/60"
+                className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
               >
                 <Link href={ROUTES.student}>Open Student Area</Link>
               </Button>
@@ -188,7 +188,7 @@ export default function EntitlementGuard({
               <Button
                 asChild
                 variant="outline"
-                className="border-white/15 bg-white/10 text-white hover:bg-white/15"
+                className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
               >
                 <Link href={backHref ?? ROUTES.appHome}>{backLabel ?? 'Back'}</Link>
               </Button>
@@ -202,18 +202,18 @@ export default function EntitlementGuard({
   if (!unlocked) {
     return (
       <div className="p-4 md:p-8">
-        <Card className="rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md">
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
           <CardHeader>
-            <CardTitle className="text-white">{title}</CardTitle>
+            <CardTitle className="text-[#0d213f]">{title}</CardTitle>
           </CardHeader>
 
-          <CardContent className="space-y-3 text-sm text-white/75">
+          <CardContent className="space-y-3 text-sm text-[#334155]">
             <p>This module is locked for your current plan.</p>
 
             {!!keys.length && (
-              <div className="rounded-2xl border border-white/15 bg-white/5 p-3">
-                <div className="text-xs text-white/80 font-medium mb-1">Keys checked:</div>
-                <ul className="text-xs text-white/70 list-disc pl-4 space-y-1">
+              <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
+                <div className="text-xs text-[#334155] font-medium mb-1">Keys checked:</div>
+                <ul className="text-xs text-[#64748b] list-disc pl-4 space-y-1">
                   {keys.map((k) => (
                     <li key={k}>{k}</li>
                   ))}
@@ -224,7 +224,7 @@ export default function EntitlementGuard({
             <div className="flex flex-col gap-2 sm:flex-row">
               <Button
                 asChild
-                className="border border-white/15 bg-black/70 text-white hover:bg-black/60"
+                className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
               >
                 <Link href={ROUTES.student}>Open Student Area</Link>
               </Button>
@@ -232,7 +232,7 @@ export default function EntitlementGuard({
               <Button
                 asChild
                 variant="outline"
-                className="border-white/15 bg-white/10 text-white hover:bg-white/15"
+                className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
               >
                 <Link href={backHref ?? ROUTES.appHome}>{backLabel ?? 'Back'}</Link>
               </Button>

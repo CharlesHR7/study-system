@@ -156,7 +156,7 @@ export default function AdminModulesClient({
     const licenseLocked = licFlag.status !== "active";
 
     return (
-      <Card key={lic.id} className="border-white/10 bg-white/5 backdrop-blur">
+      <Card key={lic.id} className="border-[#d7dee8] bg-[#f7f8fa] backdrop-blur">
         <CardHeader className="space-y-2">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
             <div>
@@ -177,7 +177,7 @@ export default function AdminModulesClient({
                 onChange={(e) =>
                   updateLicense(lic.id, { status: e.target.value as ModuleStatus })
                 }
-                className="w-full rounded-xl border border-white/10 bg-black/20 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-white/10"
+                className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-[#2563eb]/30"
               >
                 {STATUS_OPTIONS.map((opt) => (
                   <option key={opt.value} value={opt.value}>
@@ -193,7 +193,7 @@ export default function AdminModulesClient({
                 value={licFlag.message ?? ""}
                 onChange={(e) => updateLicense(lic.id, { message: e.target.value })}
                 placeholder="Short message shown when license is locked..."
-                className="rounded-xl border-white/10 bg-black/20"
+                className="rounded-xl border-[#d7dee8] bg-[#f7f8fa]"
               />
             </div>
           </div>
@@ -217,7 +217,7 @@ export default function AdminModulesClient({
             {Object.entries(modules).map(([moduleId, f]) => (
               <div
                 key={moduleId}
-                className={`rounded-2xl border border-white/10 bg-black/10 p-4 ${
+                className={`rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4 ${
                   licenseLocked ? "opacity-90" : ""
                 }`}
               >
@@ -242,7 +242,7 @@ export default function AdminModulesClient({
                             status: e.target.value as ModuleStatus,
                           })
                         }
-                        className="w-full rounded-xl border border-white/10 bg-black/20 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-white/10"
+                        className="w-full rounded-xl border border-[#d7dee8] bg-[#f7f8fa] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-[#2563eb]/30"
                       >
                         {STATUS_OPTIONS.map((opt) => (
                           <option key={opt.value} value={opt.value}>
@@ -258,7 +258,7 @@ export default function AdminModulesClient({
                         value={f.message ?? ""}
                         onChange={(e) => updateModule(lic.id, moduleId, { message: e.target.value })}
                         placeholder="Short, ESL-friendly message..."
-                        className="rounded-xl border-white/10 bg-black/20"
+                        className="rounded-xl border-[#d7dee8] bg-[#f7f8fa]"
                       />
                     </div>
                   </div>
@@ -273,7 +273,7 @@ export default function AdminModulesClient({
 
   return (
     <div className="space-y-4">
-      <Card className="border-white/10 bg-white/5 backdrop-blur">
+      <Card className="border-[#d7dee8] bg-[#f7f8fa] backdrop-blur">
         <CardHeader className="space-y-2">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div>

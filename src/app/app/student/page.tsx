@@ -61,10 +61,10 @@ function PlanPill({ tier }: { tier: PlanTier }) {
   const label = tier.toUpperCase();
   const cls =
     tier === 'basic'
-      ? 'border-white/20 bg-white/10 text-white/90'
+      ? 'border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]'
       : tier === 'standard'
-        ? 'border-emerald-400/30 bg-emerald-400/10 text-emerald-200'
-        : 'border-amber-400/30 bg-amber-400/10 text-amber-200';
+        ? 'border-emerald-300 bg-emerald-100 text-emerald-800'
+        : 'border-amber-300 bg-amber-100 text-amber-800';
 
   return <Badge className={`rounded-full border ${cls}`}>{label}</Badge>;
 }
@@ -104,8 +104,8 @@ function ChoosePlan({
   }
 
   return (
-    <div className="rounded-2xl border border-white/10 bg-white/5 p-3">
-      <div className="mb-2 text-xs text-white/70">
+    <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
+      <div className="mb-2 text-xs text-[#64748b]">
         Choose plan (dev / no billing yet)
       </div>
 
@@ -119,8 +119,8 @@ function ChoosePlan({
               variant={tier === t ? 'secondary' : 'outline'}
               className={
                 tier === t
-                  ? 'border-white/15 bg-white/15 text-white hover:bg-white/20'
-                  : 'border-white/15 bg-white/5 text-white/90 hover:bg-white/10'
+                  ? 'border-[#d7dee8] bg-[#e6ebf1] text-[#0d213f] hover:bg-[#dbe3ec]'
+                  : 'border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]'
               }
               onClick={() => setTier(t)}
               disabled={loading}
@@ -134,7 +134,7 @@ function ChoosePlan({
 
         <Button
           size="sm"
-          className="border border-white/15 bg-black/70 text-white hover:bg-black/60"
+          className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
           onClick={submit}
           disabled={loading}
         >
@@ -142,7 +142,7 @@ function ChoosePlan({
         </Button>
       </div>
 
-      {!!err && <div className="mt-2 text-xs text-red-300">{err}</div>}
+      {!!err && <div className="mt-2 text-xs text-red-700">{err}</div>}
     </div>
   );
 }
@@ -178,11 +178,11 @@ export default function StudentPage() {
       <div className="mx-auto w-full max-w-5xl space-y-4">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <div className="text-sm text-white/70">Student Area</div>
-            <h1 className="text-2xl font-semibold text-white">
+            <div className="text-sm text-[#64748b]">Student Area</div>
+            <h1 className="text-2xl font-semibold text-[#0d213f]">
               Your licences & plans
             </h1>
-            <p className="text-sm text-white/65">
+            <p className="text-sm text-[#64748b]">
               AME ONE sells access per licence (Transport Canada mindset). Pick a
               plan per licence.
             </p>
@@ -191,7 +191,7 @@ export default function StudentPage() {
           <div className="flex gap-2">
             <Button
               variant="outline"
-              className="border-white/15 bg-white/5 text-white hover:bg-white/10"
+              className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
               onClick={() => refresh(true)}
               disabled={refreshing}
             >
@@ -200,19 +200,19 @@ export default function StudentPage() {
 
             <Button
               asChild
-              className="border border-white/15 bg-black/70 text-white hover:bg-black/60"
+              className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
             >
               <Link href={ROUTES.appHub}>Open Hub</Link>
             </Button>
           </div>
         </div>
 
-        <Card className="rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md">
-          <CardContent className="p-4 text-sm text-white/70">
+        <Card className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
+          <CardContent className="p-4 text-sm text-[#64748b]">
             Owned licences:{' '}
-            <span className="text-white">{ownedCount}</span> / {LICENSES.length}
+            <span className="text-[#0d213f]">{ownedCount}</span> / {LICENSES.length}
             {ready ? null : (
-              <span className="ml-2 text-white/50">Loading…</span>
+              <span className="ml-2 text-[#64748b]">Loading…</span>
             )}
           </CardContent>
         </Card>
@@ -229,38 +229,38 @@ export default function StudentPage() {
             return (
               <Card
                 key={lic.id}
-                className="rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md"
+                className="rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md"
               >
                 <CardHeader className="pb-2">
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <CardTitle className="flex items-center gap-2 text-white">
+                      <CardTitle className="flex items-center gap-2 text-[#0d213f]">
                         {lic.title}
                         {owned ? (
                           <PlanPill tier={tier} />
                         ) : (
-                          <Badge className="rounded-full border border-white/20 bg-white/5 text-white/80">
+                          <Badge className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] text-[#334155]">
                             Not owned
                           </Badge>
                         )}
                       </CardTitle>
 
-                      <div className="mt-1 text-sm text-white/65">
+                      <div className="mt-1 text-sm text-[#64748b]">
                         {lic.subtitle}
                       </div>
 
                       {owned && (
-                        <div className="mt-1 text-xs text-white/55">
+                        <div className="mt-1 text-xs text-[#0d213f]/55">
                           Flashcards:{' '}
-                          <span className="text-white/70">
+                          <span className="text-[#64748b]">
                             {exp.flashcards}
                           </span>{' '}
                           • Practice:{' '}
-                          <span className="text-white/70">{exp.practice}</span>{' '}
+                          <span className="text-[#64748b]">{exp.practice}</span>{' '}
                           • Test:{' '}
-                          <span className="text-white/70">{exp.test}</span> •
+                          <span className="text-[#64748b]">{exp.test}</span> •
                           Logbook:{' '}
-                          <span className="text-white/70">
+                          <span className="text-[#64748b]">
                             {exp.logbook ? 'yes' : 'no'}
                           </span>
                         </div>
@@ -272,14 +272,14 @@ export default function StudentPage() {
                       <Button
                         asChild
                         size="sm"
-                        className="border border-white/15 bg-black/70 text-white hover:bg-black/60"
+                        className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
                       >
                         <Link href={safeHref}>Open</Link>
                       </Button>
                     ) : (
                       <Button
                         size="sm"
-                        className="border border-white/15 bg-black/40 text-white/60"
+                        className="border border-[#d7dee8] bg-white text-[#64748b]"
                         disabled
                       >
                         Locked
@@ -295,7 +295,7 @@ export default function StudentPage() {
                     <div className="flex flex-col gap-2 sm:flex-row">
                       <Button
                         variant="outline"
-                        className="border-white/15 bg-white/5 text-white hover:bg-white/10"
+                        className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
                         onClick={() => refresh(true)}
                         disabled={refreshing}
                       >
@@ -304,7 +304,7 @@ export default function StudentPage() {
 
                       <Button
                         asChild
-                        className="border border-white/15 bg-black/70 text-white hover:bg-black/60"
+                        className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
                       >
                         <Link href={safeHref}>Go to licence</Link>
                       </Button>

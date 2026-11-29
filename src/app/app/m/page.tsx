@@ -26,16 +26,16 @@ export default function MMenuPage() {
       {/* Header */}
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
-            <Wrench className="h-3 w-3 text-white/90" />
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
+            <Wrench className="h-3 w-3 text-[#0d213f]" />
             <span>Licence M — Airplane &amp; Helicopter</span>
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white">
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
             M — Home
           </h1>
 
-          <p className="text-sm text-white/75 max-w-2xl">
+          <p className="text-sm text-[#334155] max-w-2xl">
             Jump straight into your study modules (STDP, Airframe, Powerplant,
             REGS) or open the TC-style logbook.
           </p>
@@ -45,7 +45,7 @@ export default function MMenuPage() {
           asChild
           variant="outline"
           size="sm"
-          className="border-white/15 bg-white/10 text-white hover:bg-white/15"
+          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
         >
           <Link href={ROUTES.appHub} className="flex items-center gap-2">
             <ArrowLeft className="h-4 w-4" />
@@ -61,28 +61,26 @@ export default function MMenuPage() {
           <Card
             className="
               relative h-full overflow-hidden rounded-[30px]
-              border-white/15 bg-white/10 backdrop-blur-md
-              transition-all hover:bg-white/15 hover:shadow-md cursor-pointer
+              border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md
+              transition-all hover:bg-[#e6ebf1] hover:shadow-md cursor-pointer
             "
           >
             {/* Readability overlay */}
-            <div className="absolute inset-0 bg-black/25 pointer-events-none" />
-            <div className="absolute inset-0 bg-gradient-to-br from-black/10 via-transparent to-black/25 pointer-events-none" />
 
             <div className="relative">
               <CardHeader>
-                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-white">
-                  <span className="h-8 w-8 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center">
-                    <BookOpen className="h-4 w-4 text-white" />
+                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-[#0d213f]">
+                  <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+                    <BookOpen className="h-4 w-4 text-[#0d213f]" />
                   </span>
                   M Hub
                 </CardTitle>
-                <CardDescription className="text-xs md:text-sm text-white/75">
+                <CardDescription className="text-xs md:text-sm text-[#334155]">
                   Central place to navigate modules, practice, and run quizzes.
                 </CardDescription>
               </CardHeader>
 
-              <CardContent className="text-xs text-white/75">
+              <CardContent className="text-xs text-[#334155]">
                 <ul className="list-disc pl-4 space-y-1">
                   <li>See what modules exist (available/locked)</li>
                   <li>Manage access in Student Area when needed</li>
@@ -94,7 +92,7 @@ export default function MMenuPage() {
                 <Button
                   variant="outline"
                   size="sm"
-                  className="w-full border-white/15 bg-white/10 text-white hover:bg-white/15"
+                  className="w-full border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
                   type="button"
                   tabIndex={-1}
                 >
@@ -111,16 +109,16 @@ export default function MMenuPage() {
           description="Maintenance experience logbook aligned with TC sample tasks."
           href={ROUTES.mLogbook}
           moduleKey="m.logbook"
-          icon={<ClipboardList className="h-4 w-4 text-white" />}
+          icon={<ClipboardList className="h-4 w-4 text-[#0d213f]" />}
         />
       </div>
 
       {/* Direct module shortcuts */}
       <section className="space-y-2">
-        <h2 className="text-sm font-semibold tracking-tight text-white">
+        <h2 className="text-sm font-semibold tracking-tight text-[#0d213f]">
           Direct module shortcuts
         </h2>
-        <p className="text-xs text-white/70">
+        <p className="text-xs text-[#64748b]">
           If you already know what you want, jump straight in.
         </p>
 
@@ -130,7 +128,7 @@ export default function MMenuPage() {
             description="Hardware, tools, processes, measurements and best practices."
             href={ROUTES.mStandardPractices}
             moduleKey="m.standard-practices"
-            icon={<Cog className="h-4 w-4 text-white" />}
+            icon={<Cog className="h-4 w-4 text-[#0d213f]" />}
           />
 
           <ModuleShortcutCard
@@ -138,7 +136,7 @@ export default function MMenuPage() {
             description="Structures, flight controls, systems, and airframe maintenance topics."
             href={ROUTES.mAirframe}
             moduleKey="m.airframe"
-            icon={<Plane className="h-4 w-4 text-white" />}
+            icon={<Plane className="h-4 w-4 text-[#0d213f]" />}
           />
 
           <ModuleShortcutCard
@@ -146,7 +144,7 @@ export default function MMenuPage() {
             description="Engines, fuel & lubrication systems, ignition, starting and performance."
             href={ROUTES.mPowerplant}
             moduleKey="m.powerplant"
-            icon={<Wrench className="h-4 w-4 text-white" />}
+            icon={<Wrench className="h-4 w-4 text-[#0d213f]" />}
           />
 
           <ModuleShortcutCard
@@ -154,29 +152,27 @@ export default function MMenuPage() {
             description="Regulations & standards relevant to AME licensing and maintenance."
             href={ROUTES.regs}
             moduleKey="regs.core"
-            icon={<ShieldCheck className="h-4 w-4 text-white" />}
+            icon={<ShieldCheck className="h-4 w-4 text-[#0d213f]" />}
           />
         </div>
       </section>
 
       {/* Small note */}
       <section>
-        <Card className="relative overflow-hidden rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md">
-          <div className="absolute inset-0 bg-black/25 pointer-events-none" />
-          <div className="absolute inset-0 bg-gradient-to-br from-black/10 via-transparent to-black/25 pointer-events-none" />
+        <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">
           <div className="relative">
             <CardHeader>
-              <CardTitle className="text-sm flex items-center gap-2 text-white">
-                <span className="h-8 w-8 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center">
-                  <FileText className="h-4 w-4 text-white" />
+              <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
+                <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+                  <FileText className="h-4 w-4 text-[#0d213f]" />
                 </span>
                 Study note
               </CardTitle>
-              <CardDescription className="text-xs text-white/75">
+              <CardDescription className="text-xs text-[#334155]">
                 This platform is a supplement—not a replacement—for official references.
               </CardDescription>
             </CardHeader>
-            <CardContent className="text-xs text-white/75 space-y-2">
+            <CardContent className="text-xs text-[#334155] space-y-2">
               <p>
                 Many questions are inspired by real exam style, but you should
                 always study the official Transport Canada materials for deeper

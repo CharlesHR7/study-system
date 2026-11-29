@@ -49,9 +49,9 @@ function PillButton({
     <div className="flex items-center gap-3 px-4 py-3">
       <div className="shrink-0">{icon}</div>
       <div className="flex-1 text-left">
-        <div className="font-semibold text-white leading-tight">{title}</div>
+        <div className="font-semibold text-[#0d213f] leading-tight">{title}</div>
       </div>
-      <ChevronRight className="h-5 w-5 text-white/70" />
+      <ChevronRight className="h-5 w-5 text-[#64748b]" />
     </div>
   );
 
@@ -59,7 +59,7 @@ function PillButton({
     return (
       <Link
         href={href}
-        className="block rounded-[18px] border border-white/10 bg-white/5 hover:bg-white/10 transition"
+        className="block rounded-[18px] border border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa] transition"
       >
         {content}
       </Link>
@@ -70,7 +70,7 @@ function PillButton({
     <button
       type="button"
       onClick={onClick}
-      className="w-full rounded-[18px] border border-white/10 bg-white/5 hover:bg-white/10 transition"
+      className="w-full rounded-[18px] border border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa] transition"
     >
       {content}
     </button>
@@ -95,8 +95,8 @@ function TipsTicker() {
   }, []);
 
   return (
-    <div className="rounded-[18px] px-4 py-3 text-white/80 text-sm">
-      <span className="text-white/60 mr-2">•</span>
+    <div className="rounded-[18px] px-4 py-3 text-[#334155] text-sm">
+      <span className="text-[#64748b] mr-2">•</span>
       {tips[idx]}
     </div>
   );
@@ -125,10 +125,10 @@ export default function AppHomePage() {
         {/* Header */}
         <div className="flex items-start justify-between gap-3">
           <div className="space-y-1">
-            <div className="text-white text-2xl font-semibold tracking-tight">
+            <div className="text-[#0d213f] text-2xl font-semibold tracking-tight">
               AME ONE
             </div>
-            <div className="text-white/70 text-sm">
+            <div className="text-[#64748b] text-sm">
               Your study cockpit — faster, cleaner, more consistent.
             </div>
           </div>
@@ -137,7 +137,7 @@ export default function AppHomePage() {
             <Button
               asChild
               variant="outline"
-              className="border-white/10 bg-white/5 text-white hover:bg-white/10"
+              className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
             >
               <Link href={ROUTES.student}>
                 <User className="h-4 w-4 mr-2" />
@@ -148,7 +148,7 @@ export default function AppHomePage() {
             <Button
               asChild
               variant="outline"
-              className="border-white/10 bg-white/5 text-white hover:bg-white/10"
+              className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
             >
               <Link href={ROUTES.appHub}>
                 <BookOpen className="h-4 w-4 mr-2" />
@@ -160,10 +160,10 @@ export default function AppHomePage() {
 
         {/* Hero */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-          <Card className="lg:col-span-2 overflow-hidden rounded-[26px] border-white/10 bg-white/5 backdrop-blur">
+          <Card className="lg:col-span-2 overflow-hidden rounded-[26px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur">
             <CardHeader className="space-y-2">
-              <CardTitle className="text-white text-xl">Quick Actions</CardTitle>
-              <CardDescription className="text-white/70">
+              <CardTitle className="text-[#0d213f] text-xl">Quick Actions</CardTitle>
+              <CardDescription className="text-[#64748b]">
                 Navigate the app faster (and keep routes consistent).
               </CardDescription>
             </CardHeader>
@@ -173,28 +173,28 @@ export default function AppHomePage() {
                 <PillButton
                   title="Go to Student Area"
                   href={ROUTES.student}
-                  icon={<GraduationCap className="h-5 w-5 text-white" />}
+                  icon={<GraduationCap className="h-5 w-5 text-[#0d213f]" />}
                 />
 
                 <PillButton
                   title="Go to Study"
                   href={ROUTES.appHub}
-                  icon={<BookOpen className="h-5 w-5 text-white" />}
+                  icon={<BookOpen className="h-5 w-5 text-[#0d213f]" />}
                 />
 
                 <PillButton
                   title="M Logbook"
                   href={ROUTES.mLogbook}
-                  icon={<ClipboardList className="h-5 w-5 text-white" />}
+                  icon={<ClipboardList className="h-5 w-5 text-[#0d213f]" />}
                 />
 
                 <PillButton
                   title="Find a Question (by ID)"
                   icon={
                     showSearch ? (
-                      <X className="h-5 w-5 text-white" />
+                      <X className="h-5 w-5 text-[#0d213f]" />
                     ) : (
-                      <Search className="h-5 w-5 text-white" />
+                      <Search className="h-5 w-5 text-[#0d213f]" />
                     )
                   }
                   onClick={() => {
@@ -204,8 +204,8 @@ export default function AppHomePage() {
               </div>
 
               {showSearch && (
-                <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                  <div className="text-white/80 text-sm mb-2">
+                <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                  <div className="text-[#334155] text-sm mb-2">
                     Paste a Question ID (example: E-RA-001)
                   </div>
                   <div className="flex flex-col md:flex-row gap-2">
@@ -213,10 +213,10 @@ export default function AppHomePage() {
                       value={q}
                       onChange={(e) => setQ(e.target.value)}
                       placeholder="Question ID..."
-                      className="bg-white/5 border-white/10 text-white placeholder:text-white/40"
+                      className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
                     />
                     <Button
-                      className="bg-white text-black hover:bg-white/90"
+                      className="bg-[#0b1e3a] text-white hover:bg-[#122e56]"
                       onClick={() => {
                         const id = q.trim();
                         if (!id) return;
@@ -228,7 +228,7 @@ export default function AppHomePage() {
                       Search
                     </Button>
                   </div>
-                  <div className="text-white/50 text-xs mt-2">
+                  <div className="text-[#64748b] text-xs mt-2">
                     (Note: this keeps query-param navigation; route stays under
                     /app.)
                   </div>
@@ -238,7 +238,7 @@ export default function AppHomePage() {
           </Card>
 
           {/* Right panel */}
-          <Card className="overflow-hidden rounded-[26px] border-white/10 bg-white/5 backdrop-blur">
+          <Card className="overflow-hidden rounded-[26px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur">
             <div className="relative h-full">
               <div className="absolute inset-0">
                 <Image
@@ -252,39 +252,39 @@ export default function AppHomePage() {
 
               <div className="relative p-5 space-y-4">
                 <div className="flex items-center gap-2">
-                  <LifeBuoy className="h-5 w-5 text-white" />
-                  <div className="text-white font-semibold">Support</div>
+                  <LifeBuoy className="h-5 w-5 text-[#0d213f]" />
+                  <div className="text-[#0d213f] font-semibold">Support</div>
                 </div>
 
                 <div className="space-y-2">
                   <PillButton
                     title="How to Become an AME (Canada)"
                     href={ROUTES.becomeAme}
-                    icon={<Info className="h-5 w-5 text-white" />}
+                    icon={<Info className="h-5 w-5 text-[#0d213f]" />}
                   />
                   <PillButton
                     title="Send Feedback"
                     href={ROUTES.feedback}
-                    icon={<MessageSquare className="h-5 w-5 text-white" />}
+                    icon={<MessageSquare className="h-5 w-5 text-[#0d213f]" />}
                   />
                   <PillButton
                     title="App Instructions / FAQ"
                     href={ROUTES.instructions}
-                    icon={<Info className="h-5 w-5 text-white" />}
+                    icon={<Info className="h-5 w-5 text-[#0d213f]" />}
                   />
                   <PillButton
                     title="Help / Support"
                     href={ROUTES.help}
-                    icon={<LifeBuoy className="h-5 w-5 text-white" />}
+                    icon={<LifeBuoy className="h-5 w-5 text-[#0d213f]" />}
                   />
                   <PillButton
                     title="About"
                     href={ROUTES.about}
-                    icon={<Info className="h-5 w-5 text-white" />}
+                    icon={<Info className="h-5 w-5 text-[#0d213f]" />}
                   />
                 </div>
 
-                <div className="text-white/60 text-xs">
+                <div className="text-[#64748b] text-xs">
                   Public pages (outside /app) are kept as-is until we add them to
                   ROUTES.
                 </div>
@@ -295,23 +295,23 @@ export default function AppHomePage() {
 
         {/* Footer */}
         <div className="max-w-6xl mx-auto">
-          <div className="rounded-[26px] border border-white/10 bg-white/5 backdrop-blur overflow-hidden">
-            <div className="shrink-0 p-3 md:p-4 border-t border-white/10 bg-white/10 backdrop-blur-md space-y-2">
-              <div className="flex flex-wrap gap-1.5 text-white/80">
+          <div className="rounded-[26px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur overflow-hidden">
+            <div className="shrink-0 p-3 md:p-4 border-t border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md space-y-2">
+              <div className="flex flex-wrap gap-1.5 text-[#334155]">
                 {footerLinks.map(({ label, href }) => (
                   <Button
                     key={label}
                     asChild
                     variant="outline"
                     size="sm"
-                    className="h-8 px-3 border-white/10 bg-white/5 text-white hover:bg-white/10"
+                    className="h-8 px-3 border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#f7f8fa]"
                   >
                     <Link href={href}>{label}</Link>
                   </Button>
                 ))}
               </div>
 
-              <div className="rounded-[22px] border border-white/10 bg-white/10 backdrop-blur p-2">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur p-2">
                 <TipsTicker />
               </div>
             </div>

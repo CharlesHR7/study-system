@@ -68,14 +68,14 @@ export default function HelpPage() {
   }
 
   return (
-    <div className="min-h-[100dvh] bg-[#0b1220] p-4 md:p-8">
+    <div className="min-h-[100dvh] p-4 md:p-8">
       <div className="max-w-5xl mx-auto space-y-4">
         {/* Top bar */}
         <div className="flex items-center justify-between gap-3">
           <Button
             asChild
             variant="outline"
-            className="border-white/10 bg-white/5 hover:bg-white/10"
+            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
           >
             <Link href={ROUTES.landing}>
               <ArrowLeft className="h-4 w-4 mr-2" />
@@ -84,32 +84,32 @@ export default function HelpPage() {
           </Button>
 
           <div className="text-right">
-            <div className="text-sm font-semibold text-white">Support / Help</div>
-            <div className="text-xs text-white/60">
+            <div className="text-sm font-semibold text-[#0d213f]">Support / Help</div>
+            <div className="text-xs text-[#64748b]">
               Contacting support does not use credits.
             </div>
           </div>
         </div>
 
         {/* Header */}
-        <div className="rounded-[28px] border border-white/10 bg-white/5 backdrop-blur p-5 md:p-6">
+        <div className="rounded-[28px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur p-5 md:p-6">
           <div className="flex items-start gap-3">
-            <div className="h-10 w-10 rounded-2xl bg-white/10 border border-white/10 flex items-center justify-center">
-              <LifeBuoy className="h-5 w-5 text-white" />
+            <div className="h-10 w-10 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+              <LifeBuoy className="h-5 w-5 text-[#0d213f]" />
             </div>
             <div className="space-y-1">
-              <h1 className="text-xl md:text-2xl font-semibold text-white">
+              <h1 className="text-xl md:text-2xl font-semibold text-[#0d213f]">
                 Found an issue?
               </h1>
-              <p className="text-sm text-white/70">
+              <p className="text-sm text-[#64748b]">
                 If something broke, feels confusing, or you think credits were spent by mistake,
                 contact us here.
               </p>
 
-              <div className="text-sm text-white/80 pt-2 flex items-center gap-2">
-                <Mail className="h-4 w-4 text-white/70" />
+              <div className="text-sm text-[#334155] pt-2 flex items-center gap-2">
+                <Mail className="h-4 w-4 text-[#64748b]" />
                 <a
-                  className="underline underline-offset-4 hover:text-white"
+                  className="underline underline-offset-4 hover:text-[#0d213f]"
                   href={`mailto:${supportEmail}`}
                 >
                   {supportEmail}
@@ -121,41 +121,41 @@ export default function HelpPage() {
 
         <div className="grid gap-4 md:grid-cols-2">
           {/* Quick FAQ */}
-          <Card className="rounded-[28px] border-white/10 bg-white/5">
+          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
             <CardHeader>
-              <CardTitle className="text-white flex items-center gap-2">
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <HelpCircle className="h-5 w-5" />
                 Quick FAQ
               </CardTitle>
-              <CardDescription className="text-white/65">
+              <CardDescription className="text-[#64748b]">
                 The most common issues.
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                <div className="text-sm font-semibold text-white">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0d213f]">
                   “I spent credits by mistake”
                 </div>
-                <p className="mt-1 text-sm text-white/75">
+                <p className="mt-1 text-sm text-[#334155]">
                   Send as many details as possible (what you clicked, which module, and approximate time).
                   We will investigate.
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                <div className="text-sm font-semibold text-white">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0d213f]">
                   “A page doesn’t open / shows an error”
                 </div>
-                <p className="mt-1 text-sm text-white/75">
+                <p className="mt-1 text-sm text-[#334155]">
                   Tell us your device and what you see. A screenshot helps a lot.
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                <div className="text-sm font-semibold text-white">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0d213f]">
                   “I don’t understand Study/Practice/Test”
                 </div>
-                <p className="mt-1 text-sm text-white/75">
+                <p className="mt-1 text-sm text-[#334155]">
                   Check{' '}
                   <Link
                     className="underline underline-offset-4"
@@ -170,48 +170,48 @@ export default function HelpPage() {
           </Card>
 
           {/* Contact form (UI only) */}
-          <Card className="rounded-[28px] border-white/10 bg-white/5">
+          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
             <CardHeader>
-              <CardTitle className="text-white flex items-center gap-2">
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Bug className="h-5 w-5" />
                 Contact form
               </CardTitle>
-              <CardDescription className="text-white/65">
+              <CardDescription className="text-[#64748b]">
                 (UI only — no backend yet)
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
               <form onSubmit={handleSubmit} className="space-y-3">
                 <div className="space-y-1">
-                  <div className="text-xs text-white/70">Subject</div>
+                  <div className="text-xs text-[#64748b]">Subject</div>
                   <Input
                     value={subject}
                     onChange={(e) => setSubject(e.target.value)}
                     placeholder="e.g., Bug when opening Practice"
-                    className="bg-white/10 border-white/15 text-white placeholder:text-white/45"
+                    className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
                   />
                 </div>
 
                 <div className="space-y-1">
-                  <div className="text-xs text-white/70">Issue description</div>
+                  <div className="text-xs text-[#64748b]">Issue description</div>
                   <textarea
                     value={desc}
                     onChange={(e) => setDesc(e.target.value)}
                     placeholder="What did you try to do? What happened? (include IDs, module, and approximate time)"
-                    className="w-full min-h-[120px] rounded-md bg-white/10 border border-white/15 text-white placeholder:text-white/45 p-3 text-sm outline-none focus:ring-2 focus:ring-white/10"
+                    className="w-full min-h-[120px] rounded-md bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8] p-3 text-sm outline-none focus:ring-2 focus:ring-[#2563eb]/30"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   <div className="space-y-1">
-                    <div className="text-xs text-white/70">Related module</div>
+                    <div className="text-xs text-[#64748b]">Related module</div>
                     <select
                       value={module}
                       onChange={(e) => setModule(e.target.value)}
-                      className="w-full rounded-md bg-white/10 border border-white/15 text-white p-2 text-sm outline-none"
+                      className="w-full rounded-md bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] p-2 text-sm outline-none"
                     >
                       {MODULES.map((m) => (
-                        <option key={m} value={m} className="bg-[#0b1220]">
+                        <option key={m} value={m} className="bg-white">
                           {m}
                         </option>
                       ))}
@@ -219,20 +219,20 @@ export default function HelpPage() {
                   </div>
 
                   <div className="space-y-1">
-                    <div className="text-xs text-white/70">
+                    <div className="text-xs text-[#64748b]">
                       Your email (optional)
                     </div>
                     <Input
                       value={userEmail}
                       onChange={(e) => setUserEmail(e.target.value)}
                       placeholder="you@..."
-                      className="bg-white/10 border-white/15 text-white placeholder:text-white/45"
+                      className="bg-[#f7f8fa] border-[#d7dee8] text-[#0d213f] placeholder:text-[#94a3b8]"
                     />
                   </div>
                 </div>
 
                 <div className="flex items-center justify-between gap-3">
-                  <div className="text-xs text-white/60">
+                  <div className="text-xs text-[#64748b]">
                     Support contact does not use credits.
                   </div>
 
@@ -249,8 +249,8 @@ export default function HelpPage() {
                 </div>
 
                 {sent && (
-                  <div className="rounded-[18px] border border-emerald-200/20 bg-emerald-200/10 p-3 text-sm text-white flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-white/80" />
+                  <div className="rounded-[18px] border border-emerald-200/20 bg-emerald-200/10 p-3 text-sm text-[#0d213f] flex items-center gap-2">
+                    <CheckCircle2 className="h-4 w-4 text-[#334155]" />
                     Message recorded (simulation). Use the email above for real contact.
                   </div>
                 )}
@@ -263,7 +263,7 @@ export default function HelpPage() {
           <Button
             asChild
             variant="outline"
-            className="border-white/10 bg-white/5 hover:bg-white/10"
+            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
           >
             <Link href={ROUTES.becomeAme}>How to Become an AME</Link>
           </Button>

@@ -73,7 +73,7 @@ function FeedbackForm() {
   }
 
   const inputCls =
-    'w-full rounded-lg bg-white/5 border border-white/15 px-3 py-2 text-sm text-white placeholder-white/40';
+    'w-full rounded-lg bg-[#f7f8fa] border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder-white/40';
   const labelCls = 'block text-xs font-semibold uppercase tracking-wide opacity-70 mb-1';
 
   return (
@@ -99,8 +99,8 @@ function FeedbackForm() {
             onClick={() => setTab(t)}
             className={`px-3 py-2 rounded-full text-xs font-semibold border ${
               tab === t
-                ? 'bg-white text-black border-white'
-                : 'bg-white/5 text-white border-white/20'
+                ? 'bg-[#0b1e3a] text-white border-[#0b1e3a]'
+                : 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8]'
             }`}
           >
             {label}
@@ -220,7 +220,7 @@ function FeedbackForm() {
         <button
           type="submit"
           disabled={busy}
-          className="px-5 py-2.5 rounded-full bg-white text-black text-sm font-bold disabled:opacity-50"
+          className="px-5 py-2.5 rounded-full bg-[#0b1e3a] text-white text-sm font-bold disabled:opacity-50"
         >
           {busy ? t('fbSending') : t('fbSend')}
         </button>

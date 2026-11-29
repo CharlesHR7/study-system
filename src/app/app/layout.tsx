@@ -20,7 +20,7 @@ export default function AppLayout({
   return (
     <div className="min-h-screen relative">
       {/* Top App Header */}
-      <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0c1425]/80 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0b1e3a]">
         <div className="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
           {/* Left: Brand */}
           <Link href={ROUTES.appHome} className="flex items-center gap-2">
@@ -47,7 +47,7 @@ export default function AppLayout({
               variant="ghost"
               size="sm"
               asChild
-              className="text-white/80 hover:text-white"
+              className="text-white/80 hover:text-white hover:bg-white/10"
             >
               <Link href={ROUTES.student}>
                 <User className="h-4 w-4 mr-1" />
@@ -59,7 +59,7 @@ export default function AppLayout({
               variant="ghost"
               size="sm"
               asChild
-              className="text-white/80 hover:text-white"
+              className="text-white/80 hover:text-white hover:bg-white/10"
             >
               <Link href={ROUTES.account}>
                 <CreditCard className="h-4 w-4 mr-1" />

@@ -10,10 +10,10 @@ export default function ModuleStatusBadge({ status }: { status: ModuleStatus }) 
     "inline-flex items-center rounded-full border px-2.5 py-1 text-xs font-medium";
   const cls =
     status === "coming_soon"
-      ? "border-amber-500/30 bg-amber-500/10 text-amber-200"
+      ? "border-amber-300 bg-amber-100 text-amber-800"
       : status === "maintenance"
-      ? "border-red-500/30 bg-red-500/10 text-red-200"
-      : "border-emerald-500/30 bg-emerald-500/10 text-emerald-200";
+      ? "border-red-300 bg-red-100 text-red-800"
+      : "border-emerald-300 bg-emerald-100 text-emerald-800";
 
   return <span className={`${base} ${cls}`}>{label}</span>;
 }

@@ -243,36 +243,34 @@ function GlassCard({
   return (
     <Card
       className={[
-        'relative overflow-hidden rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md',
+        'relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-white shadow-sm',
         className,
       ].join(' ')}
     >
-      <div className="absolute inset-0 bg-black/25 pointer-events-none" />
-      <div className="absolute inset-0 bg-gradient-to-br from-black/10 via-transparent to-black/25 pointer-events-none" />
       <div className="relative">{children}</div>
     </Card>
   );
 }
 
 const outlineBtn =
-  'border border-white/15 bg-white/10 text-white hover:bg-white/15';
+  'border border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]';
 const primaryBtn =
-  'border border-white/15 bg-black/70 text-white hover:bg-black/60';
+  'border border-[#0b1e3a] bg-[#0b1e3a] text-[#0d213f] hover:bg-[#122e56]';
 
 function QuestionScoreIndicator({ score }: { score: number }) {
   const max = 5;
   const levels = Array.from({ length: max + 1 }, (_, i) => i);
 
   return (
-    <div className="flex flex-col items-end gap-1 text-xs text-white/70">
-      <span className="font-medium text-white/80">Level {score}/5</span>
+    <div className="flex flex-col items-end gap-1 text-xs text-[#64748b]">
+      <span className="font-medium text-[#334155]">Level {score}/5</span>
       <div className="flex gap-1">
         {levels.map((lvl) => (
           <div
             key={lvl}
             className={[
-              'h-2 w-2 rounded-full border border-white/35',
-              lvl <= score ? 'bg-white/80' : 'bg-transparent',
+              'h-2 w-2 rounded-full border border-[#d7dee8]',
+              lvl <= score ? 'bg-[#d97706]' : 'bg-transparent',
             ].join(' ')}
           />
         ))}
@@ -1117,18 +1115,18 @@ function AdvancedEngine({
   // 1) Minha conta
   if (screenMode === 'account') {
     return (
-      <div className="space-y-6 text-white">
+      <div className="space-y-6 text-[#0d213f]">
         <div className="max-w-3xl mx-auto space-y-6">
           <div className="flex items-center justify-between gap-4">
             <div className="space-y-1">
-              <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-white border border-white/15 backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 rounded-full bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f] border border-[#d7dee8] backdrop-blur-md">
                 <User className="h-3 w-3" />
                 <span>My account – {moduleTitle}</span>
               </div>
-              <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white">
+              <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
                 Exam credits
               </h1>
-              <p className="text-sm text-white/70">
+              <p className="text-sm text-[#64748b]">
                 Credits for Test mode sessions in this module.
               </p>
             </div>
@@ -1146,30 +1144,30 @@ function AdvancedEngine({
 
           <GlassCard>
             <CardHeader>
-              <CardTitle className="text-white">{t('stCredits')}</CardTitle>
-              <CardDescription className="text-white/70">
+              <CardTitle className="text-[#0d213f]">{t('stCredits')}</CardTitle>
+              <CardDescription className="text-[#64748b]">
                 Test mode consumes credits; Practice and Flashcards are free.
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-4">
-              <div className="flex items-center justify-between rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
-                <div className="flex items-center gap-2 text-white/90">
+              <div className="flex items-center justify-between rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
+                <div className="flex items-center gap-2 text-[#0d213f]">
                   <Coins className="h-4 w-4" />
                   <span className="text-sm font-semibold">
                     Credits for this module
                   </span>
                 </div>
-                <span className="font-mono text-lg text-white">{credits}</span>
+                <span className="font-mono text-lg text-[#0d213f]">{credits}</span>
               </div>
 
-              <div className="flex flex-wrap gap-2 text-xs text-white/70">
+              <div className="flex flex-wrap gap-2 text-xs text-[#64748b]">
                 <span>• 1 Test = {examCost} credit</span>
                 <span>• Practice and Flashcards are always free</span>
               </div>
             </CardContent>
 
             <CardFooter className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-              <p className="text-xs text-white/60">
+              <p className="text-xs text-[#64748b]">
                 In the future, credits will be recharged via payment methods.
               </p>
 
@@ -1191,23 +1189,23 @@ function AdvancedEngine({
   // 2) Home
   if (screenMode === 'home') {
     return (
-      <div className="space-y-6 text-white">
+      <div className="space-y-6 text-[#0d213f]">
         <div className="max-w-3xl mx-auto space-y-8">
           <div className="flex items-start justify-between gap-4">
             <div className="space-y-2">
-              <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-white">
+              <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-[#0d213f]">
                 {moduleTitle}
               </h1>
-              <p className="text-sm text-white/70">{moduleDescription}</p>
+              <p className="text-sm text-[#64748b]">{moduleDescription}</p>
             </div>
 
             {enableCredits && (
               <div className="flex flex-col items-end gap-2">
-                <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs backdrop-blur-md">
+                <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs backdrop-blur-md">
                   <Coins className="h-3 w-3" />
-                  <span className="font-medium text-white/90">
+                  <span className="font-medium text-[#0d213f]">
                     Credits:{' '}
-                    <span className="font-mono text-white">{credits}</span>
+                    <span className="font-mono text-[#0d213f]">{credits}</span>
                   </span>
                 </div>
 
@@ -1226,21 +1224,21 @@ function AdvancedEngine({
 
           <GlassCard>
             <CardHeader>
-              <CardTitle className="text-white">{t('stSections')}</CardTitle>
-              <CardDescription className="text-white/70">
+              <CardTitle className="text-[#0d213f]">{t('stSections')}</CardTitle>
+              <CardDescription className="text-[#64748b]">
                 Select one or more sections to build the study deck.
               </CardDescription>
             </CardHeader>
 
             <CardContent className="space-y-4">
               {sections.length === 0 ? (
-                <p className="text-sm text-white/70">
+                <p className="text-sm text-[#64748b]">
                   No sections configured for this module yet.
                 </p>
               ) : (
                 <>
                   <div className="flex justify-between items-center gap-4">
-                    <p className="text-xs text-white/60">
+                    <p className="text-xs text-[#64748b]">
                       Click to toggle each section. You can combine multiple
                       sections in one session.
                     </p>
@@ -1270,8 +1268,8 @@ function AdvancedEngine({
                             className={[
                               'w-full flex items-center justify-between rounded-2xl border px-4 py-3 text-left transition',
                               isActive
-                                ? 'bg-white/15 text-white border-white/20'
-                                : 'bg-white/5 text-white/85 border-white/15 hover:bg-white/10',
+                                ? 'bg-[#e6ebf1] text-[#0d213f] border-[#d7dee8]'
+                                : 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8] hover:bg-[#f7f8fa]',
                             ].join(' ')}
                           >
                             <div>
@@ -1282,8 +1280,8 @@ function AdvancedEngine({
   <div
     className={
       isActive
-        ? 'text-xs text-white/75 whitespace-pre-line'
-        : 'text-xs text-white/60 whitespace-pre-line'
+        ? 'text-xs text-[#334155] whitespace-pre-line'
+        : 'text-xs text-[#64748b] whitespace-pre-line'
     }
   >
     {subtitle}
@@ -1293,8 +1291,8 @@ function AdvancedEngine({
     <ul
       className={
         isActive
-          ? 'mt-2 space-y-1 text-xs text-white/70'
-          : 'mt-2 space-y-1 text-xs text-white/60'
+          ? 'mt-2 space-y-1 text-xs text-[#64748b]'
+          : 'mt-2 space-y-1 text-xs text-[#64748b]'
       }
     >
       {section.topics.slice(0, 4).map((t, idx) => (
@@ -1312,8 +1310,8 @@ function AdvancedEngine({
                               className={[
                                 'text-xs px-2 py-1 rounded-full border',
                                 isActive
-                                  ? 'bg-white/10 text-white border-white/20'
-                                  : 'bg-white/5 text-white/70 border-white/15',
+                                  ? 'bg-[#f7f8fa] text-[#0d213f] border-[#d7dee8]'
+                                  : 'bg-[#f7f8fa] text-[#64748b] border-[#d7dee8]',
                               ].join(' ')}
                             >
                               {count} questions
@@ -1324,13 +1322,13 @@ function AdvancedEngine({
                     })}
                   </ul>
 
-                  <p className="text-xs text-white/70">
+                  <p className="text-xs text-[#64748b]">
                     Selected sections:{' '}
-                    <span className="font-semibold text-white">
+                    <span className="font-semibold text-[#0d213f]">
                       {selectedSections.length}
                     </span>{' '}
                     · Total questions in deck:{' '}
-                    <span className="font-semibold text-white">
+                    <span className="font-semibold text-[#0d213f]">
                       {totalQuestionsSelected}
                     </span>
                   </p>
@@ -1341,17 +1339,17 @@ function AdvancedEngine({
 
           <GlassCard>
             <CardHeader>
-              <CardTitle className="text-white">{t('stModes')}</CardTitle>
-              <CardDescription className="text-white/70">
+              <CardTitle className="text-[#0d213f]">{t('stModes')}</CardTitle>
+              <CardDescription className="text-[#64748b]">
                 {t('stModesSub')}
               </CardDescription>
             </CardHeader>
 
             <CardContent className="space-y-4">
-              <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
+              <div className="flex items-center justify-between gap-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
                 <div>
-                  <p className="font-semibold text-white">{t('stFlash')}</p>
-                  <p className="text-xs text-white/70">
+                  <p className="font-semibold text-[#0d213f]">{t('stFlash')}</p>
+                  <p className="text-xs text-[#64748b]">
                     {t('stFlashSub')}
                   </p>
                 </div>
@@ -1364,10 +1362,10 @@ function AdvancedEngine({
                 </Button>
               </div>
 
-              <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
+              <div className="flex items-center justify-between gap-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
                 <div>
-                  <p className="font-semibold text-white">{t('stPractice')}</p>
-                  <p className="text-xs text-white/70">
+                  <p className="font-semibold text-[#0d213f]">{t('stPractice')}</p>
+                  <p className="text-xs text-[#64748b]">
                     {t('stPracticeSub')}
                   </p>
                 </div>
@@ -1380,16 +1378,16 @@ function AdvancedEngine({
                 </Button>
               </div>
 
-              <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
+              <div className="flex items-center justify-between gap-4 rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
                 <div>
-                  <p className="font-semibold text-white">{t('stTest')}</p>
-                  <p className="text-xs text-white/70">
+                  <p className="font-semibold text-[#0d213f]">{t('stTest')}</p>
+                  <p className="text-xs text-[#64748b]">
                     {t('stTestSub')}
                     {enableCredits && (
                       <>
                         {' '}
                         Costs{' '}
-                        <span className="font-semibold text-white">
+                        <span className="font-semibold text-[#0d213f]">
                           {examCost} credit{examCost !== 1 && 's'}
                         </span>{' '}
                         per test.
@@ -1408,7 +1406,7 @@ function AdvancedEngine({
             </CardContent>
           </GlassCard>
 
-          <div className="flex justify-between items-center gap-3 text-xs text-white/70">
+          <div className="flex justify-between items-center gap-3 text-xs text-[#64748b]">
             <Button asChild variant="outline" size="sm" className={outlineBtn}>
               <Link href={backHref ?? ROUTES.appHub} className="flex items-center">
                 <ArrowLeft className="mr-2 h-4 w-4" />
@@ -1440,11 +1438,11 @@ function AdvancedEngine({
         : null;
 
     return (
-      <div className="space-y-6 text-white">
+      <div className="space-y-6 text-[#0d213f]">
         <div className="max-w-4xl mx-auto space-y-6">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div className="space-y-1">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white text-xs font-medium mb-1 backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f7f8fa] border border-[#d7dee8] text-[#0d213f] text-xs font-medium mb-1 backdrop-blur-md">
                 {isFlashcard ? (
                   <>
                     <BookOpen className="w-3 h-3" />
@@ -1463,18 +1461,18 @@ function AdvancedEngine({
                 )}
               </div>
 
-              <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white">
+              <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
                 {moduleTitle}
               </h1>
-              <p className="text-sm text-white/70">{deckLabel}</p>
+              <p className="text-sm text-[#64748b]">{deckLabel}</p>
               {topicBadge && (
-                <p className="text-xs text-white/60">Topic: {topicBadge}</p>
+                <p className="text-xs text-[#64748b]">Topic: {topicBadge}</p>
               )}
             </div>
 
             <div className="flex flex-col items-end space-y-2">
               {isTest && timeLeft !== null && (
-                <span className="font-mono text-sm px-2 py-1 rounded border border-white/15 bg-white/10 text-white">
+                <span className="font-mono text-sm px-2 py-1 rounded border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]">
                   Time left: {formatTime(timeLeft)}
                 </span>
               )}
@@ -1492,24 +1490,24 @@ function AdvancedEngine({
           </div>
 
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-sm text-white/70">
+            <div className="flex items-center justify-between text-sm text-[#64748b]">
               <span>
                 Question {currentQuestionIndex + 1} of {questions.length}
               </span>
               <span>{Math.round(progress)}% completed</span>
             </div>
-            <div className="w-full bg-white/10 rounded-full h-2 overflow-hidden border border-white/10">
+            <div className="w-full bg-[#f7f8fa] rounded-full h-2 overflow-hidden border border-[#d7dee8]">
               <div
-                className="bg-white/70 h-2 rounded-full transition-all"
+                className="bg-[#d97706] h-2 rounded-full transition-all"
                 style={{ width: `${progress}%` }}
               />
             </div>
           </div>
 
-          <GlassCard className="border-white/15">
+          <GlassCard className="border-[#d7dee8]">
             <CardHeader className="space-y-2">
               <div className="flex items-start justify-between gap-4">
-                <CardTitle className="text-lg md:text-xl text-white">
+                <CardTitle className="text-lg md:text-xl text-[#0d213f]">
                   {currentQuestion.stem}
                 </CardTitle>
                 {!isFlashcard && <QuestionScoreIndicator score={currentScore} />}
@@ -1519,11 +1517,11 @@ function AdvancedEngine({
             <CardContent className="space-y-4">
               {isFlashcard ? (
                 <>
-                  <div className="p-3 rounded-2xl bg-white/10 border border-white/15 text-sm">
-                    <p className="font-semibold mb-1 text-white">
+                  <div className="p-3 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-sm">
+                    <p className="font-semibold mb-1 text-[#0d213f]">
                       Correct answer
                     </p>
-                    <p className="text-white/90">
+                    <p className="text-[#0d213f]">
                       {currentQuestion.correctAnswer}.{' '}
                       {currentQuestion.options[currentQuestion.correctAnswer]}
                     </p>
@@ -1531,20 +1529,20 @@ function AdvancedEngine({
 
                   {(currentQuestion.explanation?.correct ||
                     currentQuestion.explanation?.whyOthersAreWrong) && (
-                    <div className="p-3 rounded-2xl bg-white/5 border border-white/10 text-sm space-y-2">
-                      <p className="font-semibold mb-1 text-white">
+                    <div className="p-3 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-sm space-y-2">
+                      <p className="font-semibold mb-1 text-[#0d213f]">
                         Explanation
                       </p>
 
                       {currentQuestion.explanation?.correct && (
-                        <p className="text-white/80 whitespace-pre-wrap">
+                        <p className="text-[#334155] whitespace-pre-wrap">
   {currentQuestion.explanation.correct}
 </p>
                       )}
 
                       {currentQuestion.explanation?.whyOthersAreWrong && (
-  <div className="text-white/75 text-xs space-y-1">
-    <p className="font-semibold text-white/85">
+  <div className="text-[#334155] text-xs space-y-1">
+    <p className="font-semibold text-[#0d213f]">
       Why the other options are incorrect
     </p>
 
@@ -1555,7 +1553,7 @@ function AdvancedEngine({
 
         return (
           <p key={k} className="whitespace-pre-wrap">
-            <span className="font-semibold text-white/85">{k}:</span>{' '}
+            <span className="font-semibold text-[#0d213f]">{k}:</span>{' '}
             {txt && txt.trim().length > 0 ? txt : '—'}
           </p>
         );
@@ -1570,16 +1568,16 @@ function AdvancedEngine({
                       href={`/app/feedback?type=question&qid=${encodeURIComponent(
                         (currentQuestion as any)?.id ?? '',
                       )}`}
-                      className="text-xs text-white/50 underline hover:text-white/85"
+                      className="text-xs text-[#64748b] underline hover:text-[#0d213f]"
                     >
                       {t('stReportQ')}
                     </a>
                   </div>
 
-                  <div className="grid gap-2 text-xs text-white/70 md:grid-cols-2">
+                  <div className="grid gap-2 text-xs text-[#64748b] md:grid-cols-2">
                     {primaryRef?.locator && (
                       <p>
-                        <span className="font-semibold text-white/90">
+                        <span className="font-semibold text-[#0d213f]">
                           {t('stReference')}{' '}
                         </span>
                         {primaryRef.locator}
@@ -1587,7 +1585,7 @@ function AdvancedEngine({
                     )}
                     {currentQuestion.tcTopicCode && (
                       <p>
-                        <span className="font-semibold text-white/90">
+                        <span className="font-semibold text-[#0d213f]">
                           TC Topic:{' '}
                         </span>
                         {currentQuestion.tcTopicCode}
@@ -1608,8 +1606,8 @@ function AdvancedEngine({
                         className={[
                           'flex items-center space-x-3 p-3 border rounded-2xl cursor-pointer transition-all',
                           selectedAnswer === optionKey
-                            ? 'border-white/30 bg-white/10'
-                            : 'border-white/15 bg-white/5 hover:border-white/25 hover:bg-white/10',
+                            ? 'border-[#d97706] bg-[#fef3c7]'
+                            : 'border-[#d7dee8] bg-[#f7f8fa] hover:border-[#94a3b8] hover:bg-[#f7f8fa]',
                         ].join(' ')}
                       >
                         <RadioGroupItem
@@ -1617,7 +1615,7 @@ function AdvancedEngine({
                           id={`${moduleId}-${currentQuestion.id}-${optionKey}`}
                         />
                         <div className="flex flex-col">
-                          <span className="font-semibold text-sm text-white">
+                          <span className="font-semibold text-sm text-[#0d213f]">
                             {optionKey}. {currentQuestion.options[optionKey]}
                           </span>
                         </div>
@@ -1630,15 +1628,15 @@ function AdvancedEngine({
                       className={[
                         'mt-4 p-3 rounded-2xl text-sm flex items-start space-x-2 border',
                         isCorrect
-                          ? 'bg-emerald-500/15 text-emerald-50 border-emerald-400/20'
-                          : 'bg-red-500/15 text-red-50 border-red-400/20',
+                          ? 'bg-emerald-100 text-emerald-900 border-emerald-300'
+                          : 'bg-red-100 text-red-900 border-red-300',
                       ].join(' ')}
                     >
                       <div className="mt-0.5">
                         {isCorrect ? (
-                          <Check className="w-4 h-4 text-emerald-300" />
+                          <Check className="w-4 h-4 text-emerald-600" />
                         ) : (
-                          <X className="w-4 h-4 text-red-300" />
+                          <X className="w-4 h-4 text-red-600" />
                         )}
                       </div>
 
@@ -1662,13 +1660,13 @@ function AdvancedEngine({
                             </p>
 
                             {currentQuestion.explanation?.correct && (
-                              <p className="mt-2 text-xs text-white/80">
+                              <p className="mt-2 text-xs text-[#334155]">
                                 {currentQuestion.explanation.correct}
                               </p>
                             )}
 
                             {primaryRef?.locator && (
-                              <p className="mt-2 text-xs text-white/80">
+                              <p className="mt-2 text-xs text-[#334155]">
                                 <span className="font-semibold">
                                   {t('stReference')}{' '}
                                 </span>
@@ -1732,18 +1730,18 @@ function AdvancedEngine({
     }[];
 
     return (
-      <div className="space-y-6 text-white">
+      <div className="space-y-6 text-[#0d213f]">
         <div className="max-w-4xl mx-auto space-y-6">
-          <GlassCard className="border-white/15">
+          <GlassCard className="border-[#d7dee8]">
             <CardHeader className="text-center space-y-4">
-              <div className="mx-auto w-16 h-16 bg-white/10 rounded-full flex items-center justify-center border border-white/15">
-                <Brain className="w-9 h-9 text-white" />
+              <div className="mx-auto w-16 h-16 bg-[#f7f8fa] rounded-full flex items-center justify-center border border-[#d7dee8]">
+                <Brain className="w-9 h-9 text-[#0d213f]" />
               </div>
               <div className="space-y-2">
-                <CardTitle className="text-2xl font-bold text-white">
+                <CardTitle className="text-2xl font-bold text-[#0d213f]">
                   {t('rsPracticeSummary')} – {moduleTitle}
                 </CardTitle>
-                <CardDescription className="text-sm text-white/70">
+                <CardDescription className="text-sm text-[#64748b]">
                   {t('rsAttack')}
                 </CardDescription>
               </div>
@@ -1752,47 +1750,47 @@ function AdvancedEngine({
             <CardContent className="space-y-6">
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div className="space-y-2">
-                  <p className="text-3xl font-bold tracking-tight text-white">
+                  <p className="text-3xl font-bold tracking-tight text-[#0d213f]">
                     {percentage}%{' '}
-                    <span className="text-sm font-normal text-white/70">
+                    <span className="text-sm font-normal text-[#64748b]">
                       {t('rsCorrectIn')}
                     </span>
                   </p>
-                  <ul className="space-y-1 text-sm text-white/70">
+                  <ul className="space-y-1 text-sm text-[#64748b]">
                     <li>
                       • {t('rsTotal')}{' '}
-                      <span className="font-medium text-white">{total}</span>
+                      <span className="font-medium text-[#0d213f]">{total}</span>
                     </li>
                     <li>
                       • {t('rsAnswered')}{' '}
-                      <span className="font-medium text-white">{answered}</span>
+                      <span className="font-medium text-[#0d213f]">{answered}</span>
                     </li>
                     <li>
                       • {t('rsUnanswered')}{' '}
-                      <span className="font-medium text-white">{unanswered}</span>
+                      <span className="font-medium text-[#0d213f]">{unanswered}</span>
                     </li>
                     <li>
                       • Correct:{' '}
-                      <span className="font-medium text-white">{correct}</span>
+                      <span className="font-medium text-[#0d213f]">{correct}</span>
                     </li>
                     <li>
                       • {t('rsIncorrect')}{' '}
-                      <span className="font-medium text-white">{incorrect}</span>
+                      <span className="font-medium text-[#0d213f]">{incorrect}</span>
                     </li>
                   </ul>
                 </div>
 
                 <div className="w-full md:w-64">
                   <div className="relative w-32 h-32 mx-auto">
-                    <div className="absolute inset-0 rounded-full bg-white/10 border border-white/10" />
+                    <div className="absolute inset-0 rounded-full bg-[#f7f8fa] border border-[#d7dee8]" />
                     <div
-                      className="absolute inset-2 rounded-full border-[8px] border-white/70"
+                      className="absolute inset-2 rounded-full border-[8px] border-[#e6ebf1]"
                       style={{
-                        background: `conic-gradient(rgba(255,255,255,0.85) ${percentage}%, rgba(255,255,255,0.08) ${percentage}%)`,
+                        background: `conic-gradient(#d97706 ${percentage}%, rgba(13,33,63,0.06) ${percentage}%)`,
                       }}
                     />
-                    <div className="absolute inset-6 rounded-full bg-black/40 border border-white/10 flex items-center justify-center">
-                      <span className="text-2xl font-bold text-white">
+                    <div className="absolute inset-6 rounded-full bg-white border border-[#d7dee8] flex items-center justify-center">
+                      <span className="text-2xl font-bold text-[#0d213f]">
                         {percentage}%
                       </span>
                     </div>
@@ -1800,12 +1798,12 @@ function AdvancedEngine({
                 </div>
               </div>
 
-              <div className="border-t border-white/10 pt-4 space-y-3">
-                <h3 className="text-sm font-semibold text-white">
+              <div className="border-t border-[#d7dee8] pt-4 space-y-3">
+                <h3 className="text-sm font-semibold text-[#0d213f]">
                   Questions you missed
                 </h3>
                 {incorrectDetails.length === 0 ? (
-                  <p className="text-xs text-white/70">
+                  <p className="text-xs text-[#64748b]">
                     You didn&apos;t miss any question in this practice. Great
                     job!
                   </p>
@@ -1820,27 +1818,27 @@ function AdvancedEngine({
                       return (
                         <div
                           key={`${question.id}-${idx}`}
-                          className="border border-white/10 rounded-2xl p-3 bg-white/5 text-xs"
+                          className="border border-[#d7dee8] rounded-2xl p-3 bg-[#f7f8fa] text-xs"
                         >
-                          <p className="font-semibold mb-1 text-white">
+                          <p className="font-semibold mb-1 text-[#0d213f]">
                             Q{idx + 1}. {question.stem}
                           </p>
-                          <p className="mb-1 text-white/80">
+                          <p className="mb-1 text-[#334155]">
                             Your answer:{' '}
-                            <span className="font-semibold text-white">
+                            <span className="font-semibold text-[#0d213f]">
                               {answer.selectedAnswer}.{' '}
                               {question.options[answer.selectedAnswer]}
                             </span>
                           </p>
-                          <p className="mb-1 text-white/80">
+                          <p className="mb-1 text-[#334155]">
                             {t('stCorrectAnswer')}{' '}
-                            <span className="font-semibold text-white">
+                            <span className="font-semibold text-[#0d213f]">
                               {question.correctAnswer}.{' '}
                               {question.options[question.correctAnswer]}
                             </span>
                           </p>
                           {primaryRef?.locator && (
-                            <p className="text-[11px] text-white/60">
+                            <p className="text-[11px] text-[#64748b]">
                               Reference: {primaryRef.locator}
                             </p>
                           )}
@@ -1921,18 +1919,18 @@ function AdvancedEngine({
     };
 
     return (
-      <div className="space-y-6 text-white">
+      <div className="space-y-6 text-[#0d213f]">
         <div className="max-w-4xl mx-auto space-y-6">
-          <GlassCard className="border-white/15">
+          <GlassCard className="border-[#d7dee8]">
             <CardHeader className="text-center space-y-4">
-              <div className="mx-auto w-20 h-20 bg-white/10 rounded-full flex items-center justify-center border border-white/15">
-                <Trophy className="w-10 h-10 text-white" />
+              <div className="mx-auto w-20 h-20 bg-[#f7f8fa] rounded-full flex items-center justify-center border border-[#d7dee8]">
+                <Trophy className="w-10 h-10 text-[#0d213f]" />
               </div>
               <div className="space-y-2">
-                <CardTitle className="text-3xl font-bold text-white">
+                <CardTitle className="text-3xl font-bold text-[#0d213f]">
                   {t('rsTestSummary')} – {moduleTitle}
                 </CardTitle>
-                <CardDescription className="text-base text-white/70">
+                <CardDescription className="text-base text-[#64748b]">
                   Unofficial TC-style feedback (for study only).
                 </CardDescription>
               </div>
@@ -1941,9 +1939,9 @@ function AdvancedEngine({
             <CardContent className="space-y-6">
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div className="space-y-2">
-                  <p className="text-4xl font-bold tracking-tight text-white">
+                  <p className="text-4xl font-bold tracking-tight text-[#0d213f]">
                     {percentage}%{' '}
-                    <span className="text-base font-normal text-white/70">
+                    <span className="text-base font-normal text-[#64748b]">
                       score
                     </span>
                   </p>
@@ -1953,49 +1951,49 @@ function AdvancedEngine({
                       className={[
                         'inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold border',
                         pass
-                          ? 'bg-emerald-500/15 text-emerald-50 border-emerald-400/20'
-                          : 'bg-red-500/15 text-red-50 border-red-400/20',
+                          ? 'bg-emerald-100 text-emerald-900 border-emerald-300'
+                          : 'bg-red-100 text-red-900 border-red-300',
                       ].join(' ')}
                     >
                       {pass ? 'PASS' : 'FAIL'} (pass mark {passMark}%)
                     </span>
-                    <span className="text-xs text-white/60">
+                    <span className="text-xs text-[#64748b]">
                       {t('rsUnansweredCount')}
                     </span>
                   </div>
 
-                  <p className="text-sm text-white/70">
+                  <p className="text-sm text-[#64748b]">
                     {correct} of {total} questions correct
                   </p>
-                  <ul className="space-y-1 text-sm text-white/70">
+                  <ul className="space-y-1 text-sm text-[#64748b]">
                     <li>
                       • {t('rsAnswered')}{' '}
-                      <span className="font-medium text-white">{answered}</span>
+                      <span className="font-medium text-[#0d213f]">{answered}</span>
                     </li>
                     <li>
                       • {t('rsUnanswered')}{' '}
-                      <span className="font-medium text-white">
+                      <span className="font-medium text-[#0d213f]">
                         {unanswered}
                       </span>
                     </li>
                     <li>
                       • {t('rsIncorrect')}{' '}
-                      <span className="font-medium text-white">{incorrect}</span>
+                      <span className="font-medium text-[#0d213f]">{incorrect}</span>
                     </li>
                   </ul>
                 </div>
 
                 <div className="w-full md:w-64">
                   <div className="relative w-40 h-40 mx-auto">
-                    <div className="absolute inset-0 rounded-full bg-white/10 border border-white/10" />
+                    <div className="absolute inset-0 rounded-full bg-[#f7f8fa] border border-[#d7dee8]" />
                     <div
-                      className="absolute inset-3 rounded-full border-[10px] border-white/70"
+                      className="absolute inset-3 rounded-full border-[10px] border-[#e6ebf1]"
                       style={{
-                        background: `conic-gradient(rgba(255,255,255,0.85) ${percentage}%, rgba(255,255,255,0.08) ${percentage}%)`,
+                        background: `conic-gradient(#d97706 ${percentage}%, rgba(13,33,63,0.06) ${percentage}%)`,
                       }}
                     />
-                    <div className="absolute inset-7 rounded-full bg-black/40 border border-white/10 flex items-center justify-center">
-                      <span className="text-3xl font-bold text-white">
+                    <div className="absolute inset-7 rounded-full bg-white border border-[#d7dee8] flex items-center justify-center">
+                      <span className="text-3xl font-bold text-[#0d213f]">
                         {percentage}%
                       </span>
                     </div>
@@ -2005,13 +2003,13 @@ function AdvancedEngine({
 
               {/* ✅ Focus topics (copy) */}
               {hasTopicBreakdown && (
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-3">
+                <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <p className="text-sm font-semibold text-white">
+                      <p className="text-sm font-semibold text-[#0d213f]">
                         Study focus
                       </p>
-                      <p className="text-xs text-white/70 mt-1">{focusText}</p>
+                      <p className="text-xs text-[#64748b] mt-1">{focusText}</p>
                     </div>
                     <Button
                       variant="outline"
@@ -2026,11 +2024,11 @@ function AdvancedEngine({
               )}
 
               {hasTopicBreakdown && (
-                <div className="border-t border-white/10 pt-4 space-y-3">
-                  <h3 className="text-sm font-semibold text-white">
+                <div className="border-t border-[#d7dee8] pt-4 space-y-3">
+                  <h3 className="text-sm font-semibold text-[#0d213f]">
                     Topic breakdown (TC-style feedback)
                   </h3>
-                  <p className="text-xs text-white/70">
+                  <p className="text-xs text-[#64748b]">
                     This helps you see which TC topics need more study.
                   </p>
 
@@ -2038,16 +2036,16 @@ function AdvancedEngine({
                     {topicRows.map((r) => (
                       <div
                         key={r.topicCode}
-                        className="rounded-2xl border border-white/10 bg-white/5 p-3"
+                        className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3"
                       >
                         <div className="flex items-start justify-between gap-3">
                           <div className="space-y-1">
-                            <p className="text-sm font-semibold text-white">
+                            <p className="text-sm font-semibold text-[#0d213f]">
                               {r.topicCode}
                               {r.topicTitle ? ` – ${r.topicTitle}` : ''}
                             </p>
                             {r.sectionCode && (
-                              <p className="text-xs text-white/60">
+                              <p className="text-xs text-[#64748b]">
                                 Section {r.sectionCode}
                                 {r.sectionTitle ? ` – ${r.sectionTitle}` : ''}
                               </p>
@@ -2055,10 +2053,10 @@ function AdvancedEngine({
                           </div>
 
                           <div className="text-right">
-                            <p className="text-sm font-semibold text-white">
+                            <p className="text-sm font-semibold text-[#0d213f]">
                               {r.correct}/{r.total} · {r.percent}%
                             </p>
-                            <p className="text-xs text-white/70">
+                            <p className="text-xs text-[#64748b]">
                               {r.classification}
                             </p>
                           </div>

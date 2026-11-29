@@ -23,13 +23,10 @@ export default function AppShell({
       <div className={`${maxWidthClass} mx-auto`}>
         <div
           className="
-            relative rounded-[48px] border border-white/10 shadow-xl overflow-hidden
+            relative rounded-[48px] border border-[#d7dee8] bg-white shadow-xl overflow-hidden
             h-[calc(100dvh-2rem)] md:h-[calc(100dvh-4rem)]
           "
         >
-          {/* Background — unified global theme (single .ame-bg at the root);
-              the panel itself is just a translucent surface over it */}
-          <div className="absolute inset-0 bg-white/[0.05]" />
 
           <div className="relative z-10 h-full flex flex-col">
             {/* Scroll area */}
@@ -39,7 +36,7 @@ export default function AppShell({
                   <div className="flex items-center justify-between gap-3">
                     <Link
                       href={backHref}
-                      className="inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-white/10 bg-white/5 text-white hover:bg-white/10"
+                      className="inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
                     >
                       <span className="text-sm">←</span>
                       <span className="text-sm">{backLabel}</span>
@@ -47,12 +44,12 @@ export default function AppShell({
 
                     <div className="text-right">
                       {title && (
-                        <div className="text-sm font-semibold text-white">
+                        <div className="text-sm font-semibold text-[#0d213f]">
                           {title}
                         </div>
                       )}
                       {subtitle && (
-                        <div className="text-xs text-white/60">{subtitle}</div>
+                        <div className="text-xs text-[#64748b]">{subtitle}</div>
                       )}
                     </div>
                   </div>

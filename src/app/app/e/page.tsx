@@ -18,13 +18,11 @@ import { Button } from '@/components/ui/button';
 
 export default function EMenuPage() {
   const glassCard =
-    'relative overflow-hidden rounded-[30px] border-white/15 bg-white/10 backdrop-blur-md';
+    'relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md';
   const outlineBtn =
-    'border-white/15 bg-white/10 text-white hover:bg-white/15';
+    'border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]';
   const glassOverlays = (
     <>
-      <div className="absolute inset-0 bg-black/25 pointer-events-none" />
-      <div className="absolute inset-0 bg-gradient-to-br from-black/10 via-transparent to-black/25 pointer-events-none" />
     </>
   );
 
@@ -33,16 +31,16 @@ export default function EMenuPage() {
       {/* Header */}
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
-            <Radio className="h-3 w-3 text-white/90" />
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
+            <Radio className="h-3 w-3 text-[#0d213f]" />
             <span>Licence E – Avionics</span>
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white">
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
             E – Licence Home
           </h1>
 
-          <p className="text-sm text-white/75 max-w-2xl">
+          <p className="text-sm text-[#334155] max-w-2xl">
             Access your E-rating study modules or open the TC-style avionics
             logbook.
           </p>
@@ -63,24 +61,24 @@ export default function EMenuPage() {
           <Card
             className={[
               glassCard,
-              'h-full transition-all hover:bg-white/15 hover:shadow-md cursor-pointer',
+              'h-full transition-all hover:bg-[#e6ebf1] hover:shadow-md cursor-pointer',
             ].join(' ')}
           >
             {glassOverlays}
             <div className="relative">
               <CardHeader>
-                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-white">
-                  <span className="h-8 w-8 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center">
-                    <BookOpen className="h-4 w-4 text-white" />
+                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-[#0d213f]">
+                  <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+                    <BookOpen className="h-4 w-4 text-[#0d213f]" />
                   </span>
                   E Hub (Module chooser)
                 </CardTitle>
-                <CardDescription className="text-xs md:text-sm text-white/75">
+                <CardDescription className="text-xs md:text-sm text-[#334155]">
                   Choose between Standard Practices and Avionics Systems.
                 </CardDescription>
               </CardHeader>
 
-              <CardContent className="text-xs text-white/75">
+              <CardContent className="text-xs text-[#334155]">
                 <ul className="list-disc pl-4 space-y-1">
                   <li>Standard Practices – Avionics</li>
                   <li>E Rating – Avionics Systems &amp; Theory</li>
@@ -106,24 +104,24 @@ export default function EMenuPage() {
           <Card
             className={[
               glassCard,
-              'h-full transition-all hover:bg-white/15 hover:shadow-md cursor-pointer',
+              'h-full transition-all hover:bg-[#e6ebf1] hover:shadow-md cursor-pointer',
             ].join(' ')}
           >
             {glassOverlays}
             <div className="relative">
               <CardHeader>
-                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-white">
-                  <span className="h-8 w-8 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center">
-                    <ClipboardList className="h-4 w-4 text-white" />
+                <CardTitle className="text-base md:text-lg flex items-center gap-2 text-[#0d213f]">
+                  <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+                    <ClipboardList className="h-4 w-4 text-[#0d213f]" />
                   </span>
                   E Logbook
                 </CardTitle>
-                <CardDescription className="text-xs md:text-sm text-white/75">
+                <CardDescription className="text-xs md:text-sm text-[#334155]">
                   TC-style experience logbook for the E rating.
                 </CardDescription>
               </CardHeader>
 
-              <CardContent className="text-xs text-white/75">
+              <CardContent className="text-xs text-[#334155]">
                 <ul className="list-disc pl-4 space-y-1">
                   <li>Official TC sample tasks</li>
                   <li>Signatory management</li>
@@ -150,26 +148,26 @@ export default function EMenuPage() {
         {glassOverlays}
         <div className="relative">
           <CardHeader>
-            <CardTitle className="text-sm flex items-center gap-2 text-white">
-              <span className="h-8 w-8 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center">
-                <FileText className="h-4 w-4 text-white" />
+            <CardTitle className="text-sm flex items-center gap-2 text-[#0d213f]">
+              <span className="h-8 w-8 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+                <FileText className="h-4 w-4 text-[#0d213f]" />
               </span>
               Study note
             </CardTitle>
-            <CardDescription className="text-xs text-white/75">
+            <CardDescription className="text-xs text-[#334155]">
               Always rely on official Transport Canada references.
             </CardDescription>
           </CardHeader>
 
-          <CardContent className="space-y-4 text-sm text-white/75">
+          <CardContent className="space-y-4 text-sm text-[#334155]">
             <p>
               AME ONE is a supplement—not a replacement—for official material.
               Use it to reinforce concepts and exam technique.
             </p>
 
-            <div className="rounded-2xl border border-white/15 bg-white/5 p-4">
-              <p className="font-semibold text-white/90 mb-1">Exam strategy</p>
-              <p className="text-white/75">
+            <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <p className="font-semibold text-[#0d213f] mb-1">Exam strategy</p>
+              <p className="text-[#334155]">
                 Read carefully, eliminate wrong answers, then select the best
                 remaining option.
               </p>

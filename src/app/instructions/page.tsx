@@ -26,22 +26,22 @@ import {
 function Bullet({ children }: { children: React.ReactNode }) {
   return (
     <li className="flex gap-2">
-      <CheckCircle2 className="h-4 w-4 mt-0.5 text-white/70" />
-      <span className="text-sm text-white/80">{children}</span>
+      <CheckCircle2 className="h-4 w-4 mt-0.5 text-[#64748b]" />
+      <span className="text-sm text-[#334155]">{children}</span>
     </li>
   );
 }
 
 export default function InstructionsPage() {
   return (
-    <div className="min-h-[100dvh] bg-[#0b1220] p-4 md:p-8">
+    <div className="min-h-[100dvh] p-4 md:p-8">
       <div className="max-w-5xl mx-auto space-y-4">
         {/* Top bar */}
         <div className="flex items-center justify-between gap-3">
           <Button
             asChild
             variant="outline"
-            className="border-white/10 bg-white/5 hover:bg-white/10"
+            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
           >
             <Link href={ROUTES.landing}>
               <ArrowLeft className="h-4 w-4 mr-2" />
@@ -50,26 +50,26 @@ export default function InstructionsPage() {
           </Button>
 
           <div className="text-right">
-            <div className="text-sm font-semibold text-white">
+            <div className="text-sm font-semibold text-[#0d213f]">
               App Instructions / FAQ
             </div>
-            <div className="text-xs text-white/60">
+            <div className="text-xs text-[#64748b]">
               This page does not use credits.
             </div>
           </div>
         </div>
 
         {/* Header */}
-        <div className="rounded-[28px] border border-white/10 bg-white/5 backdrop-blur p-5 md:p-6">
+        <div className="rounded-[28px] border border-[#d7dee8] bg-[#f7f8fa] backdrop-blur p-5 md:p-6">
           <div className="flex items-start gap-3">
-            <div className="h-10 w-10 rounded-2xl bg-white/10 border border-white/10 flex items-center justify-center">
-              <Info className="h-5 w-5 text-white" />
+            <div className="h-10 w-10 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] flex items-center justify-center">
+              <Info className="h-5 w-5 text-[#0d213f]" />
             </div>
             <div className="space-y-1">
-              <h1 className="text-xl md:text-2xl font-semibold text-white">
+              <h1 className="text-xl md:text-2xl font-semibold text-[#0d213f]">
                 How to use AME ONE
               </h1>
-              <p className="text-sm text-white/70">
+              <p className="text-sm text-[#64748b]">
                 A clear guide to navigate the app, understand Study / Practice /
                 Test, use the Logbook correctly, validate tasks by email
                 signature, and avoid spending credits by mistake.
@@ -80,13 +80,13 @@ export default function InstructionsPage() {
 
         {/* OVERVIEW + CREDITS */}
         <div className="grid gap-4 md:grid-cols-2">
-          <Card className="rounded-[28px] border-white/10 bg-white/5">
+          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
             <CardHeader>
-              <CardTitle className="text-white flex items-center gap-2">
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <BookOpen className="h-5 w-5" />
                 AME ONE overview
               </CardTitle>
-              <CardDescription className="text-white/65">
+              <CardDescription className="text-[#64748b]">
                 What the platform is designed for.
               </CardDescription>
             </CardHeader>
@@ -107,19 +107,19 @@ export default function InstructionsPage() {
             </CardContent>
           </Card>
 
-          <Card className="rounded-[28px] border-white/10 bg-white/5">
+          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
             <CardHeader>
-              <CardTitle className="text-white flex items-center gap-2">
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Coins className="h-5 w-5" />
                 Credits: when they are used
               </CardTitle>
-              <CardDescription className="text-white/65">
+              <CardDescription className="text-[#64748b]">
                 Transparency is a core principle.
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                <div className="text-sm font-semibold text-white">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0d213f]">
                   Does NOT use credits
                 </div>
                 <ul className="mt-2 space-y-2">
@@ -129,11 +129,11 @@ export default function InstructionsPage() {
                 </ul>
               </div>
 
-              <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                <div className="text-sm font-semibold text-white">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0d213f]">
                   MAY use credits
                 </div>
-                <p className="mt-2 text-sm text-white/80">
+                <p className="mt-2 text-sm text-[#334155]">
                   Starting a <b>Test</b>, unlocking premium features, or using
                   advanced tools. Credit usage is always confirmed before
                   proceeding.
@@ -144,34 +144,34 @@ export default function InstructionsPage() {
         </div>
 
         {/* STUDY / PRACTICE / TEST */}
-        <Card className="rounded-[28px] border-white/10 bg-white/5">
+        <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
           <CardHeader>
-            <CardTitle className="text-white flex items-center gap-2">
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
               <ClipboardList className="h-5 w-5" />
               Study vs Practice vs Test
             </CardTitle>
-            <CardDescription className="text-white/65">
+            <CardDescription className="text-[#64748b]">
               Each mode has a specific purpose.
             </CardDescription>
           </CardHeader>
           <CardContent className="grid gap-3 md:grid-cols-3">
-            <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-              <div className="text-sm font-semibold text-white">Study</div>
-              <p className="text-sm text-white/75 mt-1">
+            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-semibold text-[#0d213f]">Study</div>
+              <p className="text-sm text-[#334155] mt-1">
                 Learn concepts, understand logic, and read explanations.
               </p>
             </div>
 
-            <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-              <div className="text-sm font-semibold text-white">Practice</div>
-              <p className="text-sm text-white/75 mt-1">
+            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-semibold text-[#0d213f]">Practice</div>
+              <p className="text-sm text-[#334155] mt-1">
                 Build repetition, improve retention, and identify weak areas.
               </p>
             </div>
 
-            <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-              <div className="text-sm font-semibold text-white">Test</div>
-              <p className="text-sm text-white/75 mt-1">
+            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-semibold text-[#0d213f]">Test</div>
+              <p className="text-sm text-[#334155] mt-1">
                 Simulate the real exam with time pressure.
               </p>
             </div>
@@ -179,19 +179,19 @@ export default function InstructionsPage() {
         </Card>
 
         {/* LOGBOOK + SIGNATURE */}
-        <Card className="rounded-[28px] border-white/10 bg-white/5">
+        <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
           <CardHeader>
-            <CardTitle className="text-white flex items-center gap-2">
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
               <ClipboardList className="h-5 w-5" />
               How to use the Logbook module
             </CardTitle>
-            <CardDescription className="text-white/65">
+            <CardDescription className="text-[#64748b]">
               Advanced usage, responsibilities, and task validation.
             </CardDescription>
           </CardHeader>
 
           <CardContent className="space-y-4">
-            <p className="text-sm text-white/80">
+            <p className="text-sm text-[#334155]">
               The Logbook module helps you organize and document your maintenance
               experience in a structured way. It supports task organization,
               review, printing, and optional task validation by email — but it
@@ -199,8 +199,8 @@ export default function InstructionsPage() {
             </p>
 
             {/* What it is */}
-            <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-              <div className="text-sm font-semibold text-white">
+            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-semibold text-[#0d213f]">
                 What the Logbook IS
               </div>
               <ul className="mt-2 space-y-2">
@@ -217,8 +217,8 @@ export default function InstructionsPage() {
             </div>
 
             {/* What it is not */}
-            <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-              <div className="text-sm font-semibold text-white">
+            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-semibold text-[#0d213f]">
                 What the Logbook is NOT
               </div>
               <ul className="mt-2 space-y-2">
@@ -233,8 +233,8 @@ export default function InstructionsPage() {
             </div>
 
             {/* Navigation */}
-            <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-              <div className="text-sm font-semibold text-white">
+            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="text-sm font-semibold text-[#0d213f]">
                 Navigation and usage
               </div>
               <ul className="mt-2 space-y-2">
@@ -252,13 +252,13 @@ export default function InstructionsPage() {
             </div>
 
             {/* Signature by email */}
-            <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-              <div className="flex items-center gap-2 text-sm font-semibold text-white">
+            <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+              <div className="flex items-center gap-2 text-sm font-semibold text-[#0d213f]">
                 <Mail className="h-4 w-4" />
                 Task validation by email signature
               </div>
 
-              <p className="mt-2 text-sm text-white/80">
+              <p className="mt-2 text-sm text-[#334155]">
                 AME ONE allows you to request task validation via email. This
                 feature is designed to help you collect written confirmation
                 from a supervisor, ACA, or authorized person regarding specific
@@ -281,7 +281,7 @@ export default function InstructionsPage() {
               </ul>
 
               <div className="mt-3 rounded-[18px] border border-amber-200/20 bg-amber-200/10 p-3">
-                <p className="text-sm text-white/85">
+                <p className="text-sm text-[#0d213f]">
                   <b>Important:</b> Email validation is a supporting record only.
                   It does not replace official signatures, stamps, or approvals
                   required by Transport Canada. Acceptance of this evidence is
@@ -292,10 +292,10 @@ export default function InstructionsPage() {
 
             {/* Responsibility */}
             <div className="rounded-[22px] border border-amber-200/20 bg-amber-200/10 p-4">
-              <div className="text-sm font-semibold text-white">
+              <div className="text-sm font-semibold text-[#0d213f]">
                 Responsibility notice
               </div>
-              <p className="mt-2 text-sm text-white/85">
+              <p className="mt-2 text-sm text-[#0d213f]">
                 You are fully responsible for the accuracy, truthfulness, and
                 completeness of all logbook entries and validation requests.
                 Always confirm requirements directly with Transport Canada or
@@ -303,7 +303,7 @@ export default function InstructionsPage() {
               </p>
             </div>
 
-            <div className="text-xs text-white/60">
+            <div className="text-xs text-[#64748b]">
               The Logbook module and email validation feature do not consume
               credits.
             </div>
@@ -312,13 +312,13 @@ export default function InstructionsPage() {
 
         {/* NAVIGATION + START */}
         <div className="grid gap-4 md:grid-cols-2">
-          <Card className="rounded-[28px] border-white/10 bg-white/5">
+          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
             <CardHeader>
-              <CardTitle className="text-white flex items-center gap-2">
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <Navigation className="h-5 w-5" />
                 How to navigate the app
               </CardTitle>
-              <CardDescription className="text-white/65">
+              <CardDescription className="text-[#64748b]">
                 Common user flows.
               </CardDescription>
             </CardHeader>
@@ -337,38 +337,38 @@ export default function InstructionsPage() {
             </CardContent>
           </Card>
 
-          <Card className="rounded-[28px] border-white/10 bg-white/5">
+          <Card className="rounded-[28px] border-[#d7dee8] bg-[#f7f8fa]">
             <CardHeader>
-              <CardTitle className="text-white flex items-center gap-2">
+              <CardTitle className="text-[#0d213f] flex items-center gap-2">
                 <HelpCircle className="h-5 w-5" />
                 Where should I start?
               </CardTitle>
-              <CardDescription className="text-white/65">
+              <CardDescription className="text-[#64748b]">
                 Guidance based on your profile.
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                <div className="text-sm font-semibold text-white">Beginner</div>
-                <p className="text-sm text-white/75 mt-1">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0d213f]">Beginner</div>
+                <p className="text-sm text-[#334155] mt-1">
                   Start with Study mode and build a solid foundation.
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                <div className="text-sm font-semibold text-white">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0d213f]">
                   Experienced AME
                 </div>
-                <p className="text-sm text-white/75 mt-1">
+                <p className="text-sm text-[#334155] mt-1">
                   Use Practice for volume and Test mode for simulation.
                 </p>
               </div>
 
-              <div className="rounded-[22px] border border-white/10 bg-white/5 p-4">
-                <div className="text-sm font-semibold text-white">
+              <div className="rounded-[22px] border border-[#d7dee8] bg-[#f7f8fa] p-4">
+                <div className="text-sm font-semibold text-[#0d213f]">
                   CARs-focused study
                 </div>
-                <p className="text-sm text-white/75 mt-1">
+                <p className="text-sm text-[#334155] mt-1">
                   Focus on CARs/Regs with short, frequent sessions.
                 </p>
               </div>
@@ -381,7 +381,7 @@ export default function InstructionsPage() {
           <Button
             asChild
             variant="outline"
-            className="border-white/10 bg-white/5 hover:bg-white/10"
+            className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
           >
             <Link href={ROUTES.help}>Support / Help</Link>
           </Button>

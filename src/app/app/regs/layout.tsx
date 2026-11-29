@@ -11,16 +11,16 @@ export default function RegsLayout({ children }: { children: React.ReactNode }) 
       {/* Header */}
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
-            <ShieldCheck className="h-3 w-3 text-white/90" />
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">
+            <ShieldCheck className="h-3 w-3 text-[#0d213f]" />
             <span>REGS – CARs &amp; Standards</span>
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-white">
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
             Regulatory Requirements
           </h1>
 
-          <p className="text-sm text-white/75 max-w-2xl">
+          <p className="text-sm text-[#334155] max-w-2xl">
             Browse Transport Canada CARs and Standards topics and build a study deck
             by section (based on the TC guide).
           </p>
@@ -30,7 +30,7 @@ export default function RegsLayout({ children }: { children: React.ReactNode }) 
           asChild
           variant="outline"
           size="sm"
-          className="border-white/15 bg-white/10 text-white hover:bg-white/15"
+          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
         >
           {/* volta pro hub M (ou pro hub geral se você preferir) */}
           <Link href={ROUTES.m} className="flex items-center gap-2">
