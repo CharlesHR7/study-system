@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
-import { canPublishAsSolution, canResolveQuestion, canValidatePost, getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
+import { canResolveQuestion, canValidatePost, getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
 import type { HubPinDescriptor } from '@/lib/hub/constants';
 import { getHubAircraftBySlug, getHubAircraftLabels } from '@/lib/hub/aircraft';
 import { T, type DictKey } from '@/lib/i18n';
@@ -99,7 +99,6 @@ export default async function HubPostPage({
   // moderador ou Especialista desta aeronave; publicar como solução =
   // quem perguntou ou moderador. Sinalizar = Colaborador+ (não o autor).
   const canResolveQ = canResolveQuestion(user, myProfile, post);
-  const canPublishQ = canPublishAsSolution(user, myProfile, post);
   const canFlag =
     post.authorId !== user.id && (myProfile.validatedTotal >= 1 || myProfile.isModerator);
 
@@ -139,16 +138,24 @@ export default async function HubPostPage({
     );
   }
 
-  // Painel de validação: SÓ soluções, e só quando ainda não há validação
-  // ativa. Pergunta nunca se valida (a rota também rejeita).
+  // Painel de validação: soluções sem validação ativa, E perguntas
+  // NOMEADAS (resolvidas por quem perguntou, ainda não convertidas) —
+  // nelas o ato de validar É o crédito do especialista: a rota converte
+  // + valida na mesma transação. A elegibilidade da pergunta é a da
+  // autoria que a solução TERIA (autor = resposta marcada; relator =
+  // quem perguntou), pela mesma canValidatePost.
   let validateUi: React.ReactNode = null;
-  if (!isQuestion && !validated) {
+  const creditableQuestion =
+    isQuestion && isResolved && !post.convertedSolution && !!winningReply;
+  if ((!isQuestion && !validated) || creditableQuestion) {
     const profile = myProfile;
     const replierIds = [...new Set(post.replies.map((r) => r.authorId))];
     const check = await canValidatePost(
       user,
       profile,
-      { authorId: post.authorId, aircraft: post.aircraft, reporterId: post.reporterId },
+      creditableQuestion
+        ? { authorId: winningReply!.authorId, aircraft: post.aircraft, reporterId: post.authorId }
+        : { authorId: post.authorId, aircraft: post.aircraft, reporterId: post.reporterId },
       replierIds,
     );
     if (check.ok) {
@@ -255,20 +262,22 @@ export default async function HubPostPage({
         </div>
       )}
 
-      {/* Pergunta resolvida: aviso + estado (publicar/reabrir) */}
-      {isResolved && (
+      {/* Estado da pergunta: nomeação pendente do crédito (âmbar) ou
+          já creditada/convertida (verde). */}
+      {isResolved && !post.convertedSolution && (
+        <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] px-4 py-3 text-sm text-[#92400e]">
+          <T k="hbAwaitingValidation" />
+        </div>
+      )}
+      {isResolved && post.convertedSolution && (
         <div className="rounded-2xl border border-[#bbf7d0] bg-[#dcfce7] px-4 py-3 text-sm text-[#14532d]">
           <T k="hbResolvedBanner" />
         </div>
       )}
-      {isQuestion && (canResolveQ || canPublishQ) && (
+      {isQuestion && (
         <QuestionStateButtons
-          postId={post.id}
-          status={post.status}
           convertedId={post.convertedSolution?.id ?? null}
           aircraft={aircraft}
-          canResolve={canResolveQ}
-          canPublish={canPublishQ}
         />
       )}
       {isQuestion && canFlag && (
@@ -411,8 +420,12 @@ export default async function HubPostPage({
                     </span>
                   )}
                 </div>
-                {isQuestion && !isResolved && canResolveQ && (
-                  <MarkWorkedButton postId={post.id} replyId={r.id} />
+                {isQuestion && canResolveQ && (
+                  <MarkWorkedButton
+                    postId={post.id}
+                    replyId={r.id}
+                    isWinning={post.winningReplyId === r.id}
+                  />
                 )}
               </div>
               <p className="mt-1 whitespace-pre-wrap text-sm text-[#334155]">{r.body}</p>

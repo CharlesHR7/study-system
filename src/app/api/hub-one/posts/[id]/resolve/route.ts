@@ -2,12 +2,14 @@ import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
 
 import { canResolveQuestion, getHubProfile, getHubUser } from '@/lib/hub/server';
+import { clearQueueNotifications, notifyQueueEntry } from '@/lib/hub/queue';
 
 // POST /api/hub-one/posts/[id]/resolve — marca a resposta que FUNCIONOU
-// numa Pergunta (pergunta vira RESOLVIDA, resposta ganha destaque) ou
-// reabre a pergunta ({ replyId: null }). Quem pode: quem perguntou ou
-// moderador (fundador/admin). É um SINAL de resolução — ponto, se
-// houver, nasce só na validação final da solução convertida.
+// numa Pergunta (a marca é uma NOMEAÇÃO: pergunta "resolvida por quem
+// perguntou", pendente do crédito do especialista — entra na fila dele
+// e ele é avisado) ou desfaz a marca ({ replyId: null }: desfixa,
+// reabre, sai da fila). Quem pode: quem perguntou, moderador ou
+// Especialista da aeronave. Ponto, se houver, nasce só no crédito.
 export async function POST(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> },
@@ -38,6 +40,8 @@ export async function POST(
       where: { id },
       data: { status: 'open', winningReplyId: null },
     });
+    // Nomeação retirada: o item sai da fila e o aviso não lido some.
+    await clearQueueNotifications(id);
     return NextResponse.json({ ok: true, status: 'open' });
   }
 
@@ -45,9 +49,14 @@ export async function POST(
   if (!reply || reply.postId !== id) {
     return NextResponse.json({ ok: false, error: 'Reply not found on this question.' }, { status: 400 });
   }
+  const wasResolved = post.status === 'resolved';
   await prisma.hubPost.update({
     where: { id },
     data: { status: 'resolved', winningReplyId: replyId },
   });
+  // NOMEAÇÃO: a pergunta entra na fila dos especialistas da aeronave e
+  // eles são avisados. Nada oficial acontece aqui — conversão e pontos
+  // só nascem no crédito do especialista (validate).
+  if (!wasResolved) await notifyQueueEntry(post, user.id);
   return NextResponse.json({ ok: true, status: 'resolved' });
 }

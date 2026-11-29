@@ -4,6 +4,7 @@ import { ArrowLeft, BadgeCheck, CheckCircle2, HelpCircle, MessageSquare, PenLine
 
 import { prisma } from '@/lib/prisma';
 import { getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
+import { getValidationQueue } from '@/lib/hub/queue';
 import type { HubPinDescriptor } from '@/lib/hub/constants';
 import { hubSeedNoteKey } from '@/lib/hub/constants';
 import {
@@ -57,6 +58,11 @@ export default async function HubAircraftPage({
   const posts = allPosts.filter((p) =>
     filter === 'all' ? true : filter === 'questions' ? p.kind === 'question' : p.kind === 'solution',
   );
+  // Pendências da fila NESTA aeronave pra este usuário (se ele cobre).
+  const pendingHere =
+    myProfile.isModerator || myProfile.specialistAircraft.includes(aircraft)
+      ? (await getValidationQueue(user, myProfile)).filter((i) => i.aircraft === aircraft).length
+      : 0;
 
   // Pins de nível por autor (um perfil por usuário distinto da página),
   // com o especialista avaliado NESTA aeronave.
@@ -118,6 +124,24 @@ export default async function HubAircraftPage({
       </div>
 
       <HubDisclaimer />
+
+      {/* Trabalho esperando ESTE especialista/moderador NESTA aeronave */}
+      {pendingHere > 0 && (
+        <Link
+          href={`${ROUTES.hubQueue}?aircraft=${aircraft}`}
+          className="block transition hover:-translate-y-0.5"
+        >
+          <div className="flex items-center justify-between gap-3 rounded-[26px] border border-[#f59e0b] bg-[#fef3c7] p-4 shadow-sm">
+            <span className="flex items-center gap-2 text-sm font-semibold text-[#92400e]">
+              <ShieldCheck className="h-5 w-5 text-[#d97706]" />
+              {pendingHere} <T k={pendingHere === 1 ? 'hbQueueWaiting1' : 'hbQueueWaitingN'} />
+            </span>
+            <span className="rounded-full bg-[#f59e0b] px-2.5 py-0.5 text-xs font-bold text-white">
+              {pendingHere}
+            </span>
+          </div>
+        </Link>
+      )}
 
       {myProfile.isModerator && (
         <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">

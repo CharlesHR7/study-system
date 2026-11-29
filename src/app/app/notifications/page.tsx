@@ -1,0 +1,52 @@
+import { redirect } from 'next/navigation';
+import { Bell } from 'lucide-react';
+
+import { ROUTES } from '@/lib/routes';
+import { T } from '@/lib/i18n';
+import { Card, CardContent } from '@/components/ui/card';
+import { NotificationList, type NotificationRow } from '@/components/notifications/NotificationList';
+import { getHubUser } from '@/lib/hub/server';
+import { listNotifications } from '@/lib/notifications';
+import { getHubAircraftLabels } from '@/lib/hub/aircraft';
+
+export const dynamic = 'force-dynamic';
+
+// Caixa de notificações (Charles, 2026-11-29): os avisos do sistema —
+// nasce com os eventos da fila de validação do Hub. Não é mensageria
+// entre usuários. Mais novos primeiro; abrir marca como lido e leva
+// direto ao tópico.
+export default async function NotificationsPage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
+
+  const [items, labels] = await Promise.all([
+    listNotifications(user.id),
+    getHubAircraftLabels(),
+  ]);
+
+  const rows: NotificationRow[] = items.map((n) => ({
+    id: n.id,
+    title: n.title,
+    aircraftLabel: n.aircraft ? (labels[n.aircraft] ?? n.aircraft) : 'Hub One',
+    dateLabel: n.createdAt.toLocaleDateString('en-CA'),
+    read: !!n.readAt,
+  }));
+
+  return (
+    <div className="mx-auto max-w-3xl space-y-6">
+      <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
+        <Bell className="h-6 w-6 text-[#f59e0b]" />
+        <T k="ntTitle" />
+      </h1>
+      {rows.length === 0 ? (
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white shadow-sm">
+          <CardContent className="pt-6 text-sm text-[#64748b]">
+            <T k="ntEmpty" />
+          </CardContent>
+        </Card>
+      ) : (
+        <NotificationList items={rows} />
+      )}
+    </div>
+  );
+}

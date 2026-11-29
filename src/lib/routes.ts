@@ -157,6 +157,8 @@ export const ROUTES = {
 
   // Hub One (comunidade por aeronave)
   hubOne: '/app/hub-one',
+  hubQueue: '/app/hub-one/queue',
+  notifications: '/app/notifications',
   hubOneAdmin: '/app/admin/hub',
 
   // Vida editorial do Hangar 101 (nível do guarda-chuva, conteúdo em inglês)

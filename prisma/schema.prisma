@@ -37,6 +37,8 @@ model User {
   hubCouponIssuances HubCouponIssuance[]
   hubSpecialistGrants HubSpecialistGrant[]
   adminGrants AdminGrant[]
+  hubQueueDismissals HubQueueDismissal[]
+  notifications AppNotification[]
 }
 
 model Session {
@@ -348,6 +350,7 @@ model HubPost {
   workedMarks HubWorkedMark[]
   validations HubValidation[]
   flags       HubModerationFlag[]
+  queueDismissals HubQueueDismissal[]
 
   @@index([aircraft, createdAt])
   @@index([authorId])
@@ -573,4 +576,42 @@ model HistoryEntry {
   updatedAt   DateTime @updatedAt
 
   @@index([published, year])
+}
+
+// Dispensa da FILA DE VALIDAÇÃO do Hub (Charles, 2026-11-29): o
+// especialista/moderador tira o item da SUA fila sem validar — o estado
+// público não muda (sem ponto, sem validação), outro especialista da
+// aeronave continua vendo o item, e validar pelo post segue possível.
+// A própria linha é o registro da ação (quem, qual post, quando).
+model HubQueueDismissal {
+  id        String   @id @default(cuid())
+  userId    String
+  postId    String
+  createdAt DateTime @default(now())
+
+  user User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  post HubPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, postId])
+  @@index([userId])
+}
+
+// Caixa de notificações do app (Charles, 2026-11-29). Nasce alimentada
+// pelos eventos da fila de validação do Hub (kind "hub_queue": um item
+// entrou na fila DESTE especialista/moderador). NÃO é mensageria entre
+// usuários — é aviso do sistema pro trabalho que espera a pessoa.
+model AppNotification {
+  id        String    @id @default(cuid())
+  userId    String
+  kind      String    @default("hub_queue")
+  postId    String?
+  aircraft  String?
+  title     String // snapshot do título do tópico
+  createdAt DateTime  @default(now())
+  readAt    DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, readAt])
+  @@index([userId, createdAt])
 }

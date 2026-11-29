@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { User, CreditCard, Users } from 'lucide-react';
+import { User, CreditCard, Users, Bell } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -11,6 +11,52 @@ import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 import LogoutButton from '@/components/auth/LogoutButton';
 import { LanguageSwitcher, useLang } from '@/lib/i18n';
+
+// Sino da caixa de notificações: só aparece pra quem TEM avisos (a
+// chrome fica limpa pra quem não tem nenhum); o selo é o nº de NÃO
+// lidos. Atualiza a cada navegação.
+function NotificationBell() {
+  const pathname = usePathname();
+  const [state, setState] = React.useState<{ total: number; unread: number }>({
+    total: 0,
+    unread: 0,
+  });
+  React.useEffect(() => {
+    let alive = true;
+    (async () => {
+      try {
+        const res = await fetch('/api/notifications', { cache: 'no-store' });
+        if (!alive || !res.ok) return;
+        const j = await res.json().catch(() => ({}));
+        if (!alive || !j.ok) return;
+        setState({ total: (j.notifications ?? []).length, unread: j.unread ?? 0 });
+      } catch {
+        // sem rede — sino simplesmente não aparece
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [pathname]);
+  if (state.total === 0) return null;
+  return (
+    <Button
+      variant="ghost"
+      size="sm"
+      asChild
+      className="relative text-white/80 hover:text-white hover:bg-white/10"
+    >
+      <Link href="/app/notifications" aria-label="Notifications">
+        <Bell className="h-4 w-4" />
+        {state.unread > 0 && (
+          <span className="absolute -top-0.5 -right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#f59e0b] px-1 text-[10px] font-bold text-white">
+            {state.unread}
+          </span>
+        )}
+      </Link>
+    </Button>
+  );
+}
 
 export default function AppLayout({
   children,
@@ -38,6 +84,7 @@ export default function AppLayout({
       : pathname === '/app' ||
           pathname?.startsWith('/app/admin') ||
           pathname?.startsWith('/app/account') ||
+          pathname?.startsWith('/app/notifications') ||
           pathname?.startsWith('/app/news') ||
           pathname?.startsWith('/app/history')
         ? 'hangar'
@@ -106,6 +153,8 @@ export default function AppLayout({
 
           {/* Right: Actions */}
           <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 min-w-0">
+            <NotificationBell />
+
             <Button
               variant="ghost"
               size="sm"

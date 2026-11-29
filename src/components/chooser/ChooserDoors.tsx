@@ -83,10 +83,12 @@ export default function ChooserDoors({
   hubPins,
   hubPoints,
   hubValidated,
+  hubPendingCount = 0,
 }: {
   hubPins: HubPinDescriptor[];
   hubPoints: number;
   hubValidated: number;
+  hubPendingCount?: number;
 }) {
   const { t } = useLang();
   const [state, setState] = useState<StudentState | null>(null);
@@ -152,8 +154,14 @@ export default function ChooserDoors({
         </DoorShell>
       </Link>
 
-      {/* Hub One — porta própria, direto pra comunidade */}
-      <Link href={ROUTES.hubOne} className="block transition hover:-translate-y-0.5">
+      {/* Hub One — porta própria, direto pra comunidade. Pro
+          especialista/moderador com trabalho esperando, a porta mostra
+          a contagem e entra DIRETO na fila de validação (a fila tem o
+          caminho de volta pra home do Hub). */}
+      <Link
+        href={hubPendingCount > 0 ? ROUTES.hubQueue : ROUTES.hubOne}
+        className="block transition hover:-translate-y-0.5"
+      >
         <DoorShell>
           <DoorHead emblem={<HubEmblem />} name="Hub One" />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chHubDesc')}</p>
@@ -161,6 +169,11 @@ export default function ChooserDoors({
             <LevelPins pins={hubPins} />
             <span className="text-sm font-semibold text-[#0d213f]">{hubStats}</span>
           </div>
+          {hubPendingCount > 0 && (
+            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-2.5 py-1 text-xs font-bold text-[#92400e]">
+              {hubPendingCount} {t(hubPendingCount === 1 ? 'chHubWaiting1' : 'chHubWaitingN')}
+            </p>
+          )}
         </DoorShell>
       </Link>
 

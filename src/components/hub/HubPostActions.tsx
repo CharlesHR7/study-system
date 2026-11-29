@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { CheckCircle2 } from 'lucide-react';
+import { CheckCircle2, X } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import { Button } from '@/components/ui/button';
@@ -164,22 +164,28 @@ export function ValidatePanel({ postId }: { postId: string }) {
 export function MarkWorkedButton({
   postId,
   replyId,
+  isWinning = false,
 }: {
   postId: string;
   replyId: string;
+  isWinning?: boolean;
 }) {
   const { t } = useLang();
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
 
-  async function mark() {
+  // TOGGLE (estilo YouTube, Charles 2026-11-29): o MESMO controle marca
+  // e desmarca. Marcada, a resposta fica fixada e a pergunta entra na
+  // fila do especialista como NOMEAÇÃO; tocar de novo desfaz (desfixa,
+  // reabre, sai da fila). Sem "dislike": o sinal é só positivo.
+  async function toggle() {
     setBusy(true);
     setMsg('');
     const r = await fetch(`/api/hub-one/posts/${postId}/resolve`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ replyId }),
+      body: JSON.stringify({ replyId: isWinning ? null : replyId }),
     });
     const j = await r.json().catch(() => ({}));
     setBusy(false);
@@ -191,13 +197,18 @@ export function MarkWorkedButton({
     <span className="inline-flex items-center gap-2">
       <Button
         type="button"
-        onClick={mark}
+        onClick={toggle}
         disabled={busy}
         variant="outline"
-        className="rounded-full border-[#15803d] bg-white text-[#15803d] px-3 py-1 text-xs font-semibold hover:bg-[#dcfce7]"
+        aria-pressed={isWinning}
+        className={
+          isWinning
+            ? 'rounded-full border-[#15803d] bg-[#15803d] text-white px-3 py-1 text-xs font-semibold hover:bg-[#166534]'
+            : 'rounded-full border-[#15803d] bg-white text-[#15803d] px-3 py-1 text-xs font-semibold hover:bg-[#dcfce7]'
+        }
       >
         <CheckCircle2 className="h-3 w-3 mr-1.5" />
-        {t('hbMarkWorked')}
+        {isWinning ? t('hbWinningAnswer') : t('hbMarkWorked')}
       </Button>
       {msg && <span className="text-xs text-red-700">{msg}</span>}
     </span>
@@ -205,58 +216,13 @@ export function MarkWorkedButton({
 }
 
 export function QuestionStateButtons({
-  postId,
-  status,
   convertedId,
   aircraft,
-  canResolve = true,
-  canPublish = true,
 }: {
-  postId: string;
-  status: string;
   convertedId: string | null;
   aircraft: string;
-  // Escada: publicar = quem perguntou ou moderador; reabrir segue a
-  // permissão de resolver (perguntador, moderador ou Especialista).
-  canResolve?: boolean;
-  canPublish?: boolean;
 }) {
   const { t } = useLang();
-  const router = useRouter();
-  const [busy, setBusy] = useState('');
-  const [msg, setMsg] = useState('');
-
-  async function reopen() {
-    setBusy('reopen');
-    setMsg('');
-    const r = await fetch(`/api/hub-one/posts/${postId}/resolve`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ replyId: null }),
-    });
-    const j = await r.json().catch(() => ({}));
-    setBusy('');
-    if (j.ok) router.refresh();
-    else setMsg(j.error ?? t('hbSomethingWrong'));
-  }
-
-  async function publish() {
-    setBusy('publish');
-    setMsg('');
-    const r = await fetch(`/api/hub-one/posts/${postId}/publish-as-solution`, {
-      method: 'POST',
-    });
-    const j = await r.json().catch(() => ({}));
-    setBusy('');
-    if (j.ok) {
-      router.push(`/app/hub-one/${j.aircraft}/${j.id}`);
-      router.refresh();
-    } else if (j.id) {
-      router.push(`/app/hub-one/${j.aircraft}/${j.id}`);
-    } else {
-      setMsg(j.error ?? t('hbSomethingWrong'));
-    }
-  }
 
   if (convertedId) {
     return (
@@ -272,35 +238,40 @@ export function QuestionStateButtons({
     );
   }
 
+  // Resolvida por quem perguntou = NOMEAÇÃO pendente: o estado aparece
+  // no banner da página (âmbar). Não há botão aqui: desfazer é o toggle
+  // na própria resposta marcada; publicar é o crédito do especialista.
+  // Um controle por destino (regra do Charles).
+  return null;
+}
+
+export function DismissQueueButton({ postId }: { postId: string }) {
+  const { t } = useLang();
+  const router = useRouter();
+  const [busy, setBusy] = useState(false);
+
+  async function dismiss() {
+    setBusy(true);
+    const r = await fetch('/api/hub-one/queue/dismiss', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ postId }),
+    });
+    setBusy(false);
+    if (r.ok) router.refresh();
+  }
+
   return (
-    <div className="flex flex-wrap items-center gap-3">
-      {status === 'resolved' && (
-        <>
-          {canPublish && (
-            <Button
-              type="button"
-              onClick={publish}
-              disabled={busy !== ''}
-              className="rounded-full bg-[#0b1e3a] text-white px-4 py-2 text-sm font-semibold hover:bg-[#122e56] disabled:opacity-50"
-            >
-              {t('hbPublishAsSolution')}
-            </Button>
-          )}
-          {canResolve && (
-            <Button
-              type="button"
-              onClick={reopen}
-              disabled={busy !== ''}
-              variant="outline"
-              className="rounded-full border-[#d7dee8] bg-white text-[#0d213f] px-4 py-2 text-sm font-semibold hover:bg-[#f7f8fa]"
-            >
-              {t('hbReopenQuestion')}
-            </Button>
-          )}
-        </>
-      )}
-      {msg && <span className="text-sm text-red-700">{msg}</span>}
-    </div>
+    <Button
+      type="button"
+      onClick={dismiss}
+      disabled={busy}
+      variant="outline"
+      className="rounded-full border-[#d7dee8] bg-white text-[#64748b] px-3 py-1 text-xs font-semibold hover:bg-[#f7f8fa]"
+    >
+      <X className="h-3 w-3 mr-1.5" />
+      {t('hbQueueDismiss')}
+    </Button>
   );
 }
 

@@ -6,6 +6,7 @@ import { Landmark, Newspaper } from 'lucide-react';
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
 import { getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
+import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
 import { formatEditorialDate, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
 import ChooserDoors from '@/components/chooser/ChooserDoors';
 
@@ -36,6 +37,11 @@ export default async function AppHomePage() {
     getHistoryTimeline(),
   ]);
   const hubPins = hubPinDescriptors(profile);
+  // Trabalho esperando o especialista/moderador: a porta do Hub mostra
+  // a contagem e entra direto na fila (ver ChooserDoors).
+  const hubPendingCount = hasQueueRights(profile)
+    ? (await getValidationQueue(user, profile)).length
+    : 0;
 
   const historyLine =
     timeline.length === 0
@@ -80,6 +86,7 @@ export default async function AppHomePage() {
           hubPins={hubPins}
           hubPoints={profile.pointsBalance}
           hubValidated={profile.validatedTotal}
+          hubPendingCount={hubPendingCount}
         />
 
         {/* Vida editorial — inglês fixo, nível Hangar 101. */}

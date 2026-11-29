@@ -4,6 +4,7 @@ import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine } from 'lucide-re
 
 import { prisma } from '@/lib/prisma';
 import { getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
+import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
 import { Plural, T } from '@/lib/i18n';
 import { hubSeedNoteKey, type HubPinDescriptor } from '@/lib/hub/constants';
 import {
@@ -36,6 +37,11 @@ export default async function HubOneIndexPage() {
   if (!user) redirect(ROUTES.login);
 
   const profile = await getHubProfile(user);
+  // Fila de validação do especialista/moderador: o trabalho esperando
+  // ELE — impossível de perder (Charles: "fiquei meio perdido").
+  const validationPending = hasQueueRights(profile)
+    ? (await getValidationQueue(user, profile)).length
+    : 0;
   const [aircraftList, aircraftLabels] = await Promise.all([
     getHubAircraftList(),
     getHubAircraftLabels(),
@@ -250,6 +256,45 @@ export default async function HubOneIndexPage() {
           )}
         </CardContent>
       </Card>
+
+      {/* Fila de validação — o trabalho esperando o especialista/moderador */}
+      {hasQueueRights(profile) && (
+        <Link href={ROUTES.hubQueue} className="block transition hover:-translate-y-0.5">
+          <div
+            className={`flex items-center justify-between gap-3 rounded-[26px] border p-5 shadow-sm ${
+              validationPending > 0
+                ? 'border-[#f59e0b] bg-[#fef3c7]'
+                : 'border-[#d7dee8] bg-white'
+            }`}
+          >
+            <div className="flex items-center gap-3">
+              <ShieldCheck
+                className={`h-6 w-6 ${validationPending > 0 ? 'text-[#d97706]' : 'text-[#15803d]'}`}
+              />
+              <div>
+                <div className="font-display text-base font-extrabold tracking-tight text-[#0d213f]">
+                  <T k="hbQueueTitle" />
+                </div>
+                <div className="text-sm text-[#64748b]">
+                  {validationPending > 0 ? (
+                    <>
+                      {validationPending}{' '}
+                      <T k={validationPending === 1 ? 'hbQueueWaiting1' : 'hbQueueWaitingN'} />
+                    </>
+                  ) : (
+                    <T k="hbQueueEmpty" />
+                  )}
+                </div>
+              </div>
+            </div>
+            {validationPending > 0 && (
+              <span className="rounded-full bg-[#f59e0b] px-3 py-1 text-sm font-bold text-white">
+                {validationPending}
+              </span>
+            )}
+          </div>
+        </Link>
+      )}
 
       {/* Fila de moderação — só moderadores */}
       {queue && (
