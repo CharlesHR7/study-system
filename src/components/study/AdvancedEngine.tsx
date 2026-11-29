@@ -140,6 +140,9 @@ interface AdvancedEngineProps {
   enableCredits?: boolean;
   examCost?: number;
 
+  // Final-exam (test mode) size, set per page — spec (Charles, 2026-11-29):
+  // licence finals (M/E/S modules) = 90; REGS (CARs) = 50, deliberately;
+  // BREGS passes 50 but its bank is 40, so it serves the whole bank.
   defaultTestQuestionCount?: number;
 }
 

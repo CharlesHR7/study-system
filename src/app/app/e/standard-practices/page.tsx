@@ -51,7 +51,7 @@ export default function EStandardPracticesPage() {
           sections={deck.sections}
           enableCredits={false}
           examCost={0}
-          defaultTestQuestionCount={50}
+          defaultTestQuestionCount={90}
         />
       ) : loadError ? (
         <div className="p-4 md:p-8 space-y-3">
