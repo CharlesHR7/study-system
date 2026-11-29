@@ -24,4 +24,6 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
 // Produtos vendidos como assinatura (o resto é pagamento único).
 export const SUBSCRIPTION_LICENCES = ['logbook'];
 
-export const ALL_LICENCES = ['m', 'e', 's', 'balloons'];
+// As 5 licenças: o bundle libera todas (decisão do Charles, 28/nov/2026:
+// bundle inclui REGS) e o logbook avulso marca o logbook em todas.
+export const ALL_LICENCES = ['m', 'e', 's', 'balloons', 'regs'];
