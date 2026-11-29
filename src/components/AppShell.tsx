@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import Image from "next/image";
 
 type AppShellProps = {
   title?: string;
@@ -20,7 +19,7 @@ export default function AppShell({
   children,
 }: AppShellProps) {
   return (
-    <div className="min-h-[100dvh] bg-[#0b1220] p-4 md:p-8">
+    <div className="min-h-[100dvh] p-4 md:p-8">
       <div className={`${maxWidthClass} mx-auto`}>
         <div
           className="
@@ -28,18 +27,9 @@ export default function AppShell({
             h-[calc(100dvh-2rem)] md:h-[calc(100dvh-4rem)]
           "
         >
-          {/* Background (Home style) */}
-          <div className="absolute inset-0">
-            <Image
-              src="/home/bg.png"
-              alt="Aviation background"
-              fill
-              priority
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#061427]/85 via-[#061427]/50 to-[#1b1307]/65" />
-            <div className="absolute inset-0 bg-black/20" />
-          </div>
+          {/* Background — unified global theme (single .ame-bg at the root);
+              the panel itself is just a translucent surface over it */}
+          <div className="absolute inset-0 bg-white/[0.05]" />
 
           <div className="relative z-10 h-full flex flex-col">
             {/* Scroll area */}

@@ -18,12 +18,9 @@ export default function AppLayout({
 }) {
   const { t } = useLang();
   return (
-    <div className="min-h-screen ame-bg relative">
-      {/* Extra overlay (helps readability on busy backgrounds) */}
-      <div className="fixed inset-0 -z-10 bg-black/35" />
-
+    <div className="min-h-screen relative">
       {/* Top App Header */}
-      <header className="sticky top-0 z-30 border-b border-white/10 bg-black/45 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0c1425]/80 backdrop-blur">
         <div className="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
           {/* Left: Brand */}
           <Link href={ROUTES.appHome} className="flex items-center gap-2">
