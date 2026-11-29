@@ -10,7 +10,7 @@ import {
   GRANT_LOGBOOK_KEY,
   getReviewerGrantScope,
 } from '@/lib/grants';
-import { defaultLicenseExperience, effectiveEntitlement } from '@/lib/planEntitlements';
+import { effectiveEntitlement, experienceForPlan } from '@/lib/planEntitlements';
 import { FAM_COURSES } from '@/lib/fam/courses';
 
 function norm(s: string) {
@@ -97,24 +97,18 @@ export async function GET() {
       // Vigência do passe: vencido → a experiência emitida é a basic
       // (o cliente segue o payload). FAM One não entra aqui: a
       // expiração é gravada, mas a vigência FAM não é aplicada por ora.
+      // Os limites vêm SEMPRE do mapeamento central experienceForPlan
+      // sobre o plano efetivo — nunca das colunas cruas da linha: o
+      // webhook do Stripe concede plan='premium' sem atualizar
+      // flashcards/practice/test, e a linha crua exibiria os limites
+      // basic (daily_limit/cooldown/weekly_limit) no cartão premium.
       const eff = effectiveEntitlement(r);
-      if (eff.expired) {
-        const basic = defaultLicenseExperience('basic');
-        licenseEntitlements[key] = {
-          plan: basic.plan,
-          flashcards: basic.flashcards,
-          practice: basic.practice,
-          test: basic.test,
-          logbook: eff.logbook,
-          ...meta,
-        };
-        continue;
-      }
+      const exp = experienceForPlan(eff.plan);
       licenseEntitlements[key] = {
-        plan: r.plan,
-        flashcards: r.flashcards,
-        practice: r.practice,
-        test: r.test,
+        plan: eff.plan,
+        flashcards: exp.flashcards,
+        practice: exp.practice,
+        test: exp.test,
         logbook: eff.logbook,
         ...meta,
       };
