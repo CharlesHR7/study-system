@@ -60,6 +60,16 @@ export default async function AdminPanelPage() {
       body: 'Licence and module flags (active / coming soon / maintenance) for the whole family of products.',
     },
     {
+      href: '/app/admin/news',
+      title: 'Aviation News',
+      body: 'Post the dated news of the Aviation News section (newest first). Editorial content is always in English. Drafts stay invisible until published.',
+    },
+    {
+      href: '/app/admin/history',
+      title: 'History of Aviation',
+      body: 'Feed the chronological timeline — manufacturers and aircraft, ordered by year. Editorial content is always in English. Drafts stay invisible until published.',
+    },
+    {
       href: '/app/admin/admins',
       title: 'Admin access',
       body: 'Owner only: grant or revoke the admin role itself. Every grant and revoke is logged. One day, this is how a new admin is promoted.',
