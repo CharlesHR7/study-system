@@ -10,8 +10,9 @@ import type { HubPinDescriptor } from '@/lib/hub/constants';
  * conta e nas assinaturas (bylines) de posts/respostas/validações.
  * Variantes = estados REAIS da escada em src/lib/hub/constants.ts:
  * Beginner → Contributor → Aircraft Specialist (por aeronave), mais os
- * papéis Moderador Fundador e Admin. SVG inline, paleta do site
- * (navy/âmbar), sem imagem raster.
+ * papéis Moderador Fundador e Admin — e as ASAS de conclusão de curso
+ * FAM (kind 'fam', chip "FAM A220"; regra em src/lib/fam/completion.ts).
+ * SVG inline, paleta do site (navy/âmbar), sem imagem raster.
  */
 
 const KIND_STYLE: Record<HubPinDescriptor['kind'], string> = {
@@ -20,11 +21,30 @@ const KIND_STYLE: Record<HubPinDescriptor['kind'], string> = {
   specialist: 'border-[#d97706] bg-[#f59e0b] text-[#0b1e3a]',
   founding: 'border-[#d97706] bg-[#0b1e3a] text-white',
   admin: 'border-[#0b1e3a] bg-[#0b1e3a] text-[#fbbf24]',
+  fam: 'border-[#d97706] bg-[#fffbeb] text-[#0b1e3a]',
 };
 
 function PinGlyph({ kind }: { kind: HubPinDescriptor['kind'] }) {
   const common = 'h-3 w-3 shrink-0';
   switch (kind) {
+    case 'fam':
+      // Asas de conclusão de curso FAM: par de asas em leque (3 penas por
+      // lado, espelhadas) com escudo central — tradição da aviação.
+      return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className="h-3.5 w-3.5 shrink-0" aria-hidden="true">
+          <g>
+            <path d="M10.9 7.4 3.1 5.7v2.3l7.8 1.3Z" />
+            <path d="M10.9 10.1 4.1 9.3v2.1l6.8.6Z" />
+            <path d="M10.9 12.9 5.5 12.5v2l5.4.5Z" />
+          </g>
+          <g transform="translate(24 0) scale(-1 1)">
+            <path d="M10.9 7.4 3.1 5.7v2.3l7.8 1.3Z" />
+            <path d="M10.9 10.1 4.1 9.3v2.1l6.8.6Z" />
+            <path d="M10.9 12.9 5.5 12.5v2l5.4.5Z" />
+          </g>
+          <path d="M12 6.1l2.7 1.5v3.1c0 2.3-1.1 4-2.7 5.1-1.6-1.1-2.7-2.8-2.7-5.1V7.6L12 6.1z" />
+        </svg>
+      );
     case 'specialist':
       // Hélice (especialista da aeronave)
       return (
@@ -72,26 +92,36 @@ export function LevelPin({ pin }: { pin: HubPinDescriptor }) {
   const { t } = useLang();
 
   const label =
-    pin.kind === 'beginner'
-      ? t('hbLevelBeginner')
-      : pin.kind === 'contributor'
-        ? t('hbLevelContributor')
-        : pin.kind === 'specialist'
-          ? t('hbLevelSpecialist')
-          : pin.kind === 'founding'
-            ? t('hbFoundingMod')
-            : t('pinAdmin');
+    pin.kind === 'fam'
+      ? `FAM ${pin.aircraft ?? ''}`.trim()
+      : pin.kind === 'beginner'
+        ? t('hbLevelBeginner')
+        : pin.kind === 'contributor'
+          ? t('hbLevelContributor')
+          : pin.kind === 'specialist'
+            ? t('hbLevelSpecialist')
+            : pin.kind === 'founding'
+              ? t('hbFoundingMod')
+              : t('pinAdmin');
+
+  const title =
+    pin.kind === 'fam'
+      ? `${t('fmCourseCompleted')} · ${label}`
+      : pin.kind === 'specialist' && pin.aircraft
+        ? `${label} — ${pin.aircraft}`
+        : label;
 
   return (
     <span
       className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 align-middle text-[11px] font-semibold leading-4 ${KIND_STYLE[pin.kind]}`}
-      title={pin.kind === 'specialist' && pin.aircraft ? `${label} — ${pin.aircraft}` : label}
+      title={title}
     >
       <PinGlyph kind={pin.kind} />
       {/* Especialista: o chip é CURTO — só o rótulo da aeronave (ex.:
           "A220"); a forma do pin já sinaliza o nível e o nome completo
           fica no title e, como texto, na seção Hub da conta. O rótulo
-          vem de hubAircraftShortLabel (fonte única). */}
+          vem de hubAircraftShortLabel (fonte única). FAM: o chip é
+          "FAM A220" — asas + linha + aeronave. */}
       <span>{pin.kind === 'specialist' && pin.aircraft ? pin.aircraft : label}</span>
     </span>
   );

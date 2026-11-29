@@ -7,7 +7,8 @@ import { ArrowLeft, RefreshCw } from 'lucide-react';
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import { FAM_COURSES } from '@/lib/fam/courses';
-import { HUB_AIRCRAFT, HUB_SPECIALIST_THRESHOLD, type HubPinDescriptor } from '@/lib/hub/constants';
+import { completedFamCourses } from '@/lib/fam/completion';
+import { HUB_AIRCRAFT, HUB_SPECIALIST_THRESHOLD, hubAircraftShortLabel, type HubPinDescriptor } from '@/lib/hub/constants';
 import { loadLogbookEntries } from '@/lib/logbookStorage';
 import { LevelPins } from '@/components/hub/LevelPin';
 
@@ -148,6 +149,7 @@ export default function MyAccountPage() {
   const [loadError, setLoadError] = useState(false);
   const [studyRows, setStudyRows] = useState<StudyRow[]>([]);
   const [deviceEntries, setDeviceEntries] = useState(0);
+  const [famWings, setFamWings] = useState<HubPinDescriptor[]>([]);
 
   const fmtDate = useMemo(
     () =>
@@ -184,6 +186,26 @@ export default function MyAccountPage() {
     setDeviceEntries(loadLogbookEntries().length);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Asas FAM: cursos concluídos NESTE aparelho (regra em lib/fam/
+  // completion) cruzados com o acesso premium real da conta.
+  useEffect(() => {
+    if (!data) {
+      setFamWings([]);
+      return;
+    }
+    const owned = new Set(
+      data.access.filter((a) => a.plan === 'premium').map((a) => a.licenseId),
+    );
+    setFamWings(
+      completedFamCourses()
+        .filter((c) => owned.has(c.product))
+        .map((c) => ({
+          kind: 'fam' as const,
+          aircraft: hubAircraftShortLabel(c.slug),
+        })),
+    );
+  }, [data]);
 
   const licenceTitle = (id: string): string => {
     if (id === 'regs') return `REGS (${t('prGlobal')})`;
@@ -396,6 +418,19 @@ export default function MyAccountPage() {
                 <span className="font-semibold text-[#0d213f]">{levelLabel}</span>
               </div>
 
+              {/* Validade do moderador fundador ao lado do status (o pin
+                  está no título do cartão): é o rótulo do pin, não um
+                  segundo controle. */}
+              {data.hub.isFoundingModerator &&
+                data.reviewer.active &&
+                fmtDate(data.reviewer.expiresAt) && (
+                  <p className="text-sm text-[#334155]">
+                    <span className="font-medium text-[#0d213f]">{t('hbFoundingMod')}</span>
+                    {' — '}
+                    {t('acnValidUntil')} {fmtDate(data.reviewer.expiresAt)}
+                  </p>
+                )}
+
               <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                 <div>
                   <dt className="text-xs text-[#64748b]">{t('acnPoints')}</dt>
@@ -416,6 +451,14 @@ export default function MyAccountPage() {
                   </dd>
                 </div>
               </dl>
+
+              {/* Asas de conclusão FAM, junto das outras conquistas. */}
+              {famWings.length > 0 && (
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-xs text-[#64748b]">{t('fmWingsEarned')}</span>
+                  <LevelPins pins={famWings} />
+                </div>
+              )}
 
               <div className="space-y-1 text-sm text-[#334155]">
                 {data.hub.validatedTotal === 0 && (

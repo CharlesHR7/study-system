@@ -12,6 +12,7 @@ import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverA
 import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import FamGate from '@/components/fam/FamGate';
+import FamLessonTracker from '@/components/fam/FamLessonTracker';
 
 import { Button } from '@/components/ui/button';
 
@@ -144,6 +145,16 @@ export default async function FamLessonsPage({
               ))}
           </div>
         </div>
+
+        {/* Module progress: mark lessons done + module test state.
+            Feeds the FAM course-completion rule (wings pin). */}
+        <FamLessonTracker
+          courseSlug={course.slug}
+          moduleId={mod.id}
+          sections={displaySections
+            .filter((s) => s.title)
+            .map((s) => ({ id: s.id, title: s.title! }))}
+        />
 
         {/* Lesson sections */}
         <div className="space-y-6">

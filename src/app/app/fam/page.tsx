@@ -1,11 +1,16 @@
 'use client';
 
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Plane, ArrowRight, BookOpen, ClipboardCheck, Sparkles } from 'lucide-react';
 
 import { FAM_COURSES, type FamCourse } from '@/lib/fam/courses';
+import { isFamCourseComplete } from '@/lib/fam/completion';
+import { getStudentState, hasProductPremium, type StudentState } from '@/lib/entitlementsClient';
+import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
+import { LevelPin } from '@/components/hub/LevelPin';
 
 import { Badge } from '@/components/ui/badge';
 import {
@@ -17,7 +22,7 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 
-function CourseCard({ course }: { course: FamCourse }) {
+function CourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
   const { t } = useLang();
   return (
     <Link href={ROUTES.famCourse(course.slug)} className="block">
@@ -43,6 +48,14 @@ function CourseCard({ course }: { course: FamCourse }) {
 
         <CardContent className="px-5 pt-0 pb-2 text-[13px] text-[#334155] space-y-2">
           <div className="flex flex-wrap gap-2">
+            {wings && (
+              <span className="inline-flex items-center gap-1.5">
+                <LevelPin pin={{ kind: 'fam', aircraft: hubAircraftShortLabel(course.slug) }} />
+                <span className="text-xs font-medium text-emerald-700">
+                  {t('fmCourseCompleted')}
+                </span>
+              </span>
+            )}
             <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs">
               <BookOpen className="h-3 w-3" /> {course.moduleCount} {t('fmModules')} ·{' '}
               {course.lessonCount} {t('fmLessons')}
@@ -77,6 +90,26 @@ function CourseCard({ course }: { course: FamCourse }) {
 
 export default function FamCatalogPage() {
   const { t } = useLang();
+  // Asas de conclusão: curso próprio (premium) + concluído neste aparelho.
+  const [wingsBySlug, setWingsBySlug] = useState<Record<string, boolean>>({});
+
+  useEffect(() => {
+    let alive = true;
+    (async () => {
+      const student: StudentState | null = await getStudentState().catch(() => null);
+      if (!alive) return;
+      const map: Record<string, boolean> = {};
+      for (const c of FAM_COURSES) {
+        map[c.slug] =
+          hasProductPremium(student, c.product) && isFamCourseComplete(c);
+      }
+      setWingsBySlug(map);
+    })();
+    return () => {
+      alive = false;
+    };
+  }, []);
+
   return (
     <div className="space-y-6">
       {/* Header */}
@@ -103,7 +136,7 @@ export default function FamCatalogPage() {
       {/* Live courses */}
       <div className="space-y-4">
         {FAM_COURSES.map((course) => (
-          <CourseCard key={course.slug} course={course} />
+          <CourseCard key={course.slug} course={course} wings={!!wingsBySlug[course.slug]} />
         ))}
       </div>
     </div>

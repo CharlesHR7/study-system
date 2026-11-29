@@ -12,8 +12,11 @@ import {
 } from 'lucide-react';
 
 import { getFamCourse } from '@/lib/fam/courses';
+import { useFamCourseComplete } from '@/lib/fam/completion';
+import { hubAircraftShortLabel } from '@/lib/hub/constants';
 import { useLang } from '@/lib/i18n';
 import { useFamAccess } from '@/components/fam/FamGate';
+import { LevelPin } from '@/components/hub/LevelPin';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -30,6 +33,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
   const { t } = useLang();
   const course = getFamCourse(slug)!;
   const { ready, premium, canAccessModule } = useFamAccess(course);
+  const courseComplete = useFamCourseComplete(course);
 
   return (
     <div className="space-y-6">
@@ -70,6 +74,17 @@ export default function CoursePageClient({ slug }: { slug: string }) {
               )
             ) : null}
           </div>
+
+          {/* Selo de conclusão: asas FAM — só pra quem tem o curso E
+              concluiu (todas as aulas + provas ≥70%, neste aparelho). */}
+          {ready && premium && courseComplete && (
+            <div className="flex flex-wrap items-center gap-2 pt-1">
+              <LevelPin pin={{ kind: 'fam', aircraft: hubAircraftShortLabel(course.slug) }} />
+              <span className="text-sm font-medium text-emerald-700">
+                {t('fmCourseCompleted')}
+              </span>
+            </div>
+          )}
         </div>
       </div>
 

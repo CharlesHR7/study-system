@@ -44,7 +44,7 @@ export type HubLevel = 'Beginner' | 'Contributor' | 'Aircraft Specialist';
 
 /** Descritor serializável de pin de nível (conta + bylines do Hub). */
 export type HubPinDescriptor = {
-  kind: 'admin' | 'founding' | 'beginner' | 'contributor' | 'specialist';
+  kind: 'admin' | 'founding' | 'beginner' | 'contributor' | 'specialist' | 'fam';
   aircraft?: string;
 };
 
