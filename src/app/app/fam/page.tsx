@@ -126,6 +126,10 @@ export default function FamCatalogPage() {
         <p className="text-sm text-[#334155] max-w-2xl">
           {t('fmCatalogIntro')}
         </p>
+
+        <p className="text-sm font-medium text-[#b45309]">
+          {t('foundingEndsNote')}
+        </p>
       </div>
 
       {/* Familiarization ≠ certification notice */}

@@ -233,6 +233,10 @@ export default function PricingPage() {
           />
         </div>
 
+        <p className="text-center text-sm font-medium text-[#b45309]">
+          {t('foundingEndsNote')}
+        </p>
+
         <GlassPanel className="p-6">
           <div className="grid gap-4 md:grid-cols-2">
             <div className="space-y-2">

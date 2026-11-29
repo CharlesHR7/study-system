@@ -331,6 +331,9 @@ export default function HomePage() {
               features={[t('prF13'), t('prF14'), t('prF15')]}
             />
           </div>
+          <p className="text-sm font-medium text-[#b45309]">
+            {t('foundingEndsNote')}
+          </p>
           <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-[#d7dee8] bg-white px-5 py-4">
             <div className="flex items-center gap-3">
               <div className="h-10 w-10 rounded-2xl bg-[#fef3c7] flex items-center justify-center">
@@ -470,6 +473,9 @@ export default function HomePage() {
                   t('hmFamF4'),
                 ]}
               />
+              <p className="mt-3 text-sm font-medium text-[#b45309]">
+                {t('foundingEndsNote')}
+              </p>
             </div>
           </div>
         </section>

@@ -75,6 +75,12 @@ export default function CoursePageClient({ slug }: { slug: string }) {
             ) : null}
           </div>
 
+          {ready && !premium ? (
+            <p className="text-xs font-medium text-[#b45309]">
+              {t('foundingEndsNote')}
+            </p>
+          ) : null}
+
           {/* Selo de conclusão: asas FAM — só pra quem tem o curso E
               concluiu (todas as aulas + provas ≥70%, neste aparelho). */}
           {ready && premium && courseComplete && (

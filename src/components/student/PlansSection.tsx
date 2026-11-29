@@ -241,6 +241,9 @@ export default function PlansSection() {
             {t('plHeading')}
           </h2>
           <p className="text-sm text-[#64748b]">{t('plSubtitle')}</p>
+          <p className="mt-1 text-sm font-medium text-[#b45309]">
+            {t('foundingEndsNote')}
+          </p>
         </div>
 
         <Button
