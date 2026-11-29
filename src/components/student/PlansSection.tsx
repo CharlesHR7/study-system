@@ -15,24 +15,30 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
 type LicenseId = 'regs' | 'm' | 'e' | 's' | 'balloons';
+// Alvos de compra do painel: as 5 licenças ou o pacote (bundle), que o
+// servidor já aceita no checkout (STRIPE_PRICE_BUNDLE / _MONTHLY) e o
+// webhook concede como as 5 licenças + logbook.
+type BuyTarget = LicenseId | 'bundle';
 type PlanTier = 'basic' | 'standard' | 'premium';
 
 // Preços FUNDADOR exibidos nos botões (espelham os price IDs configurados
 // no servidor/Vercel — o valor cobrado é sempre o do Stripe).
-const ONE_TIME_PRICE: Record<LicenseId, string> = {
+const ONE_TIME_PRICE: Record<BuyTarget, string> = {
   m: 'C$99',
   e: 'C$99',
   s: 'C$99',
   balloons: 'C$39',
   regs: 'C$39',
+  bundle: 'C$199',
 };
 
-const MONTHLY_PRICE: Record<LicenseId, string> = {
+const MONTHLY_PRICE: Record<BuyTarget, string> = {
   m: 'C$11.99',
   e: 'C$11.99',
   s: 'C$11.99',
   balloons: 'C$4.99',
   regs: 'C$4.99',
+  bundle: 'C$21.99',
 };
 
 // Licence homes (kept in the data model; navigation to them lives on
@@ -72,7 +78,7 @@ function PlanPill({ tier }: { tier: PlanTier }) {
  * painel NUNCA renderizava e não havia caminho de compra no app.
  * A condição certa é o tier: quem não é premium vê a compra.
  */
-function BuyPlan({ licenseId }: { licenseId: LicenseId }) {
+function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
   const { t } = useLang();
   const [loading, setLoading] = useState<'one-time' | 'monthly' | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -203,6 +209,19 @@ export default function PlansSection() {
     ).length;
   }, [student, licenses]);
 
+  // O pacote só faz sentido enquanto a conta NÃO tem as 5 licenças em
+  // premium; com as 5 ativas, o cartão do bundle vira estado "adquirido"
+  // (sem botões de compra — um controle por destino).
+  const allPremium = !!student && ownedCount === licenses.length;
+  const bundleSince = useMemo(() => {
+    if (!student || !allPremium) return null;
+    const dates = licenses
+      .map((l) => getLicenseExperience(student, l.id)?.grantedAt)
+      .filter((d): d is string => !!d)
+      .sort();
+    return dates.length ? dates[dates.length - 1] : null;
+  }, [student, licenses, allPremium]);
+
   const fmtDate = (iso: string | null | undefined) => {
     if (!iso) return null;
     const d = new Date(iso);
@@ -280,6 +299,44 @@ export default function PlansSection() {
           </Card>
 
           <div className="grid grid-cols-1 gap-4">
+            {/* Pacote: as 5 licenças + logbook num passe só. Botões de
+                compra enquanto a conta não tem as 5 em premium; depois
+                disso, só o estado adquirido. */}
+            <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+              <CardHeader className="px-5 pt-4 pb-2">
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+                      {t('hmPlanBundle')}
+                      {allPremium && <PlanPill tier="premium" />}
+                    </CardTitle>
+
+                    <div className="mt-1 text-sm text-[#64748b]">
+                      {t('prF5')} • {t('prF7')}
+                    </div>
+
+                    {allPremium && (
+                      <div className="mt-1 text-xs font-medium text-emerald-700">
+                        {t('plBundleOwned')}
+                        {bundleSince && (
+                          <>
+                            {' '}
+                            • {t('acnActiveSince')} {fmtDate(bundleSince)}
+                          </>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </CardHeader>
+
+              {!allPremium && (
+                <CardContent className="space-y-3 px-5 pb-4 pt-0">
+                  <BuyPlan licenseId="bundle" />
+                </CardContent>
+              )}
+            </Card>
+
             {licenses.map((lic) => {
               const exp = getLicenseExperience(student, lic.id);
               const tier = (exp?.plan || 'basic') as PlanTier;
