@@ -3,13 +3,15 @@ import { redirect } from 'next/navigation';
 import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
-import { getHubProfile, getHubUser, hubDisplayName } from '@/lib/hub/server';
-import { Plural, T, type DictKey } from '@/lib/i18n';
+import { getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
+import { Plural, T } from '@/lib/i18n';
 import {
   HUB_AIRCRAFT,
   hubAircraftBySlug,
+  type HubPinDescriptor,
 } from '@/lib/hub/constants';
 import HubDisclaimer from '@/components/hub/HubDisclaimer';
+import { LevelPins } from '@/components/hub/LevelPin';
 import { ROUTES } from '@/lib/routes';
 
 import { Badge } from '@/components/ui/badge';
@@ -28,12 +30,6 @@ export default async function HubOneIndexPage() {
   if (!user) redirect(ROUTES.login);
 
   const profile = await getHubProfile(user);
-  const levelKey: DictKey =
-    profile.specialistAircraft.length > 0
-      ? 'hbLevelSpecialist'
-      : profile.validatedTotal >= 1
-        ? 'hbLevelContributor'
-        : 'hbLevelBeginner';
 
   const [postCounts, validatedCounts, recentValidated] = await Promise.all([
     prisma.hubPost.groupBy({ by: ['aircraft'], _count: { _all: true } }),
@@ -52,12 +48,32 @@ export default async function HubOneIndexPage() {
             id: true,
             title: true,
             aircraft: true,
+            authorId: true,
             author: { select: { email: true, username: true } },
           },
         },
       },
     }),
   ]);
+
+  // Pins de nível dos autores das validações recentes (por aeronave do post).
+  const recentPinsByAuthor = new Map<string, HubPinDescriptor[]>();
+  {
+    const distinct = new Map<string, { email: string; username: string | null; aircraft: string }>();
+    for (const v of recentValidated) {
+      distinct.set(v.post.authorId, {
+        email: v.post.author.email,
+        username: v.post.author.username,
+        aircraft: v.post.aircraft,
+      });
+    }
+    await Promise.all(
+      [...distinct.entries()].map(async ([id, u]) => {
+        const prof = await getHubProfile({ id, email: u.email, username: u.username });
+        recentPinsByAuthor.set(id, hubPinDescriptors(prof, { aircraft: u.aircraft }));
+      }),
+    );
+  }
 
   // Validações por aeronave: resolve os posts validados.
   const validatedPostIds = validatedCounts.map((v) => v.postId);
@@ -105,14 +121,7 @@ export default async function HubOneIndexPage() {
           <CardTitle className="flex flex-wrap items-center gap-2 text-base text-[#0d213f]">
             <ShieldCheck className="h-5 w-5" />
             <T k="hbMyProfile" /> — {hubDisplayName(user)}
-            <Badge className="bg-[#0b1e3a] text-white" variant="secondary">
-              <T k={levelKey} />
-            </Badge>
-            {profile.isFoundingModerator && (
-              <Badge className="bg-[#dcfce7] text-[#15803d] border border-[#bbf7d0]" variant="secondary">
-                <T k="hbFoundingMod" />
-              </Badge>
-            )}
+            <LevelPins pins={hubPinDescriptors(profile)} />
           </CardTitle>
           <CardDescription className="text-xs text-[#334155]">
             <T k="hbLevelsNote" />
@@ -219,7 +228,8 @@ export default async function HubOneIndexPage() {
                 </div>
                 <div className="mt-1 text-xs text-[#64748b]">
                   {hubAircraftBySlug(v.post.aircraft)?.name ?? v.post.aircraft} · <T k="hbBy" />{' '}
-                  {hubDisplayName(v.post.author)}
+                  {hubDisplayName(v.post.author)}{' '}
+                  <LevelPins pins={recentPinsByAuthor.get(v.post.authorId) ?? []} />
                 </div>
               </Link>
             ))}

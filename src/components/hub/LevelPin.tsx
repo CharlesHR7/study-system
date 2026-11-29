@@ -88,10 +88,11 @@ export function LevelPin({ pin }: { pin: HubPinDescriptor }) {
       title={pin.kind === 'specialist' && pin.aircraft ? `${label} — ${pin.aircraft}` : label}
     >
       <PinGlyph kind={pin.kind} />
-      <span>
-        {label}
-        {pin.kind === 'specialist' && pin.aircraft ? ` · ${pin.aircraft}` : ''}
-      </span>
+      {/* Especialista: o chip é CURTO — só o rótulo da aeronave (ex.:
+          "A220"); a forma do pin já sinaliza o nível e o nome completo
+          fica no title e, como texto, na seção Hub da conta. O rótulo
+          vem de hubAircraftShortLabel (fonte única). */}
+      <span>{pin.kind === 'specialist' && pin.aircraft ? pin.aircraft : label}</span>
     </span>
   );
 }
