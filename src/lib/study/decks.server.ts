@@ -360,7 +360,10 @@ async function buildBregs(): Promise<DeckPayload> {
       return {
         id: set.id,
         title: set.name,
-        shortTitle: set.shortTitle ?? set.id,
+        // BREGS metadata defines no shortTitle (unlike REGS/M/S). Leave it
+        // empty — NOT the raw set id — so the section picker falls back to
+        // the set name ("01 – Balloon Regulations & Procedures").
+        shortTitle: set.shortTitle ?? '',
         subtitle: set.subtitle ?? '',
         weight: set.weight ?? 1,
         questions: (filtered.length ? filtered : all) as RawQuestion[],
