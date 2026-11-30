@@ -32,6 +32,12 @@ function pendingSql() {
   );
 }
 
+/** Campo de imagem opcional: string vazia vira null (sem imagem). */
+function imageField(v: unknown, max: number): string | null {
+  const s = String(v ?? '').trim().slice(0, max);
+  return s ? s : null;
+}
+
 export async function GET() {
   const admin = await adminUser();
   if (!admin) return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
@@ -53,6 +59,8 @@ export async function POST(req: NextRequest) {
   const year = Number(body?.year);
   const title = String(body?.title ?? '').trim().slice(0, 200);
   const text = String(body?.body ?? '').trim().slice(0, 20000);
+  const imageUrl = imageField(body?.imageUrl, 500);
+  const imageCaption = imageField(body?.imageCaption, 1000);
   const category = CATEGORIES.includes(body?.category) ? body.category : 'event';
   const published = !!body?.published;
   if (!Number.isInteger(year) || year < 0 || year > 3000) {
@@ -63,7 +71,7 @@ export async function POST(req: NextRequest) {
   }
   try {
     const entry = await prisma.historyEntry.create({
-      data: { year, category, title, body: text, published, authorEmail: admin.email.toLowerCase() },
+      data: { year, category, title, body: text, imageUrl, imageCaption, published, authorEmail: admin.email.toLowerCase() },
     });
     return NextResponse.json({ ok: true, entry });
   } catch {
@@ -89,6 +97,8 @@ export async function PATCH(req: NextRequest) {
   }
   if (body?.title !== undefined) data.title = String(body.title).trim().slice(0, 200);
   if (body?.body !== undefined) data.body = String(body.body).trim().slice(0, 20000);
+  if (body?.imageUrl !== undefined) data.imageUrl = imageField(body.imageUrl, 500);
+  if (body?.imageCaption !== undefined) data.imageCaption = imageField(body.imageCaption, 1000);
   if (body?.category !== undefined && CATEGORIES.includes(body.category)) data.category = body.category;
   if (body?.published !== undefined) data.published = !!body.published;
   if (Object.keys(data).length === 0) {

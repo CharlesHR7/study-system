@@ -65,6 +65,18 @@ export default async function HistoryOfAviationPage() {
                   </span>
                 </div>
                 <h2 className="mt-1 font-display text-lg font-bold text-[#0d213f]">{e.title}</h2>
+                {e.imageUrl && (
+                  <figure className="mt-3">
+                    <img
+                      src={e.imageUrl}
+                      alt={e.imageCaption ?? e.title}
+                      className="w-full rounded-2xl border border-[#d7dee8] object-cover"
+                    />
+                    {e.imageCaption && (
+                      <figcaption className="mt-2 text-xs leading-relaxed text-[#64748b]">{e.imageCaption}</figcaption>
+                    )}
+                  </figure>
+                )}
                 <div className="mt-2 space-y-3 text-[15px] leading-relaxed text-[#334155]">
                   {e.body.split(/\n\s*\n/).map((para, i) => (
                     <p key={i}>{para}</p>

@@ -29,6 +29,12 @@ function pendingSql() {
   );
 }
 
+/** Campo de imagem opcional: string vazia vira null (sem imagem). */
+function imageField(v: unknown, max: number): string | null {
+  const s = String(v ?? '').trim().slice(0, max);
+  return s ? s : null;
+}
+
 export async function GET() {
   const admin = await adminUser();
   if (!admin) return NextResponse.json({ ok: false, error: 'Forbidden' }, { status: 403 });
@@ -49,6 +55,8 @@ export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => ({} as any));
   const title = String(body?.title ?? '').trim().slice(0, 200);
   const text = String(body?.body ?? '').trim().slice(0, 20000);
+  const imageUrl = imageField(body?.imageUrl, 500);
+  const imageCaption = imageField(body?.imageCaption, 1000);
   const published = !!body?.published;
   if (!title || !text) {
     return NextResponse.json({ ok: false, error: 'Title and body are required.' }, { status: 400 });
@@ -58,6 +66,8 @@ export async function POST(req: NextRequest) {
       data: {
         title,
         body: text,
+        imageUrl,
+        imageCaption,
         published,
         publishedAt: published ? new Date() : null,
         authorEmail: admin.email.toLowerCase(),
@@ -80,6 +90,8 @@ export async function PATCH(req: NextRequest) {
   const data: Record<string, unknown> = {};
   if (body?.title !== undefined) data.title = String(body.title).trim().slice(0, 200);
   if (body?.body !== undefined) data.body = String(body.body).trim().slice(0, 20000);
+  if (body?.imageUrl !== undefined) data.imageUrl = imageField(body.imageUrl, 500);
+  if (body?.imageCaption !== undefined) data.imageCaption = imageField(body.imageCaption, 1000);
   if (body?.published !== undefined) {
     data.published = !!body.published;
     // Carimba a data na primeira publicação; republicar mantém a original.

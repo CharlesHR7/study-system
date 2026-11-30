@@ -54,6 +54,18 @@ export default async function AviationNewsPage() {
                 {formatEditorialDate(p.publishedAt ?? p.createdAt)}
               </div>
               <h2 className="mt-1 font-display text-xl font-bold text-[#0d213f]">{p.title}</h2>
+              {p.imageUrl && (
+                <figure className="mt-3">
+                  <img
+                    src={p.imageUrl}
+                    alt={p.imageCaption ?? p.title}
+                    className="w-full rounded-2xl border border-[#d7dee8] object-cover"
+                  />
+                  {p.imageCaption && (
+                    <figcaption className="mt-2 text-xs leading-relaxed text-[#64748b]">{p.imageCaption}</figcaption>
+                  )}
+                </figure>
+              )}
               <div className="mt-2 space-y-3 text-[15px] leading-relaxed text-[#334155]">
                 {p.body.split(/\n\s*\n/).map((para, i) => (
                   <p key={i}>{para}</p>

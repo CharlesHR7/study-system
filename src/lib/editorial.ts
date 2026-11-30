@@ -20,6 +20,8 @@ export type NewsPostView = {
   id: string;
   title: string;
   body: string;
+  imageUrl: string | null;
+  imageCaption: string | null;
   publishedAt: Date | null;
   createdAt: Date;
 };
@@ -30,6 +32,8 @@ export type HistoryEntryView = {
   category: string;
   title: string;
   body: string;
+  imageUrl: string | null;
+  imageCaption: string | null;
 };
 
 /** Últimas notícias publicadas, mais novas primeiro (publishedAt desc). */
@@ -39,7 +43,7 @@ export async function getLatestNews(limit = 3): Promise<NewsPostView[]> {
       where: { published: true },
       orderBy: [{ publishedAt: "desc" }, { createdAt: "desc" }],
       take: limit,
-      select: { id: true, title: true, body: true, publishedAt: true, createdAt: true },
+      select: { id: true, title: true, body: true, imageUrl: true, imageCaption: true, publishedAt: true, createdAt: true },
     });
   } catch {
     return []; // tabela ainda não existe (SQL pendente)
@@ -57,7 +61,7 @@ export async function getHistoryTimeline(): Promise<HistoryEntryView[]> {
     return await prisma.historyEntry.findMany({
       where: { published: true },
       orderBy: [{ year: "asc" }, { createdAt: "asc" }],
-      select: { id: true, year: true, category: true, title: true, body: true },
+      select: { id: true, year: true, category: true, title: true, body: true, imageUrl: true, imageCaption: true },
     });
   } catch {
     return []; // tabela ainda não existe (SQL pendente)

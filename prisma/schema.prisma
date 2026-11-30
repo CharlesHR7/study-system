@@ -611,12 +611,14 @@ model AdminGrant {
 // inglês (regra dele), independente do idioma da interface. Sem relação
 // com User: o autor é snapshot de e-mail, como grantedBy nos grants.
 model NewsPost {
-  id          String    @id @default(cuid())
-  title       String
-  body        String
-  published   Boolean   @default(false)
-  publishedAt DateTime?
-  authorEmail String    // snapshot (minúsculas) de quem postou
+  id           String    @id @default(cuid())
+  title        String
+  body         String
+  imageUrl     String?   // foto histórica/ilustração servida de /editorial/... (opcional)
+  imageCaption String?   // legenda da imagem, com crédito (opcional)
+  published    Boolean   @default(false)
+  publishedAt  DateTime?
+  authorEmail  String    // snapshot (minúsculas) de quem postou
   createdAt   DateTime  @default(now())
   updatedAt   DateTime  @updatedAt
 
@@ -624,13 +626,15 @@ model NewsPost {
 }
 
 model HistoryEntry {
-  id          String   @id @default(cuid())
-  year        Int      // ano do marco (ordenação cronológica da linha do tempo)
-  category    String   @default("event") // manufacturer | aircraft | event
-  title       String
-  body        String
-  published   Boolean  @default(false)
-  authorEmail String   // snapshot (minúsculas) de quem postou
+  id           String   @id @default(cuid())
+  year         Int      // ano do marco (ordenação cronológica da linha do tempo)
+  category     String   @default("event") // manufacturer | aircraft | event
+  title        String
+  body         String
+  imageUrl     String?  // foto histórica servida de /editorial/... (opcional)
+  imageCaption String?  // legenda da imagem, com crédito (opcional)
+  published    Boolean  @default(false)
+  authorEmail  String   // snapshot (minúsculas) de quem postou
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 
