@@ -6,13 +6,16 @@ import {
   ArrowRight,
   ShieldCheck,
   Layers,
-  Plane,
-  Radio,
   ClipboardList,
   Check,
   BookOpen,
   PenLine,
   FileCheck2,
+  Users,
+  Newspaper,
+  Landmark,
+  Wrench,
+  GraduationCap,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -20,7 +23,6 @@ import { useLang, LanguageSwitcher } from '@/lib/i18n';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Separator } from '@/components/ui/separator';
 import { CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { GlassCard } from '@/components/ui/glass';
 
@@ -50,7 +52,7 @@ function PlanCard({
 }) {
   return (
     <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
-      <CardHeader className="space-y-2">
+      <CardHeader className="space-y-2 px-7 pt-7">
         <div className="flex items-start justify-between gap-3">
           <CardTitle className="text-[#0d213f]">{title}</CardTitle>
           <Badge className="border-[#d7dee8] bg-[#fef3c7] text-[#92400e]" variant="outline">
@@ -62,7 +64,7 @@ function PlanCard({
           <div className="text-sm font-semibold text-[#b45309]">{monthly}</div>
         ) : null}
       </CardHeader>
-      <CardContent className="space-y-2">
+      <CardContent className="space-y-2.5 px-7 pb-7">
         {features.map((f) => (
           <Feature key={f}>{f}</Feature>
         ))}
@@ -153,7 +155,7 @@ export default function HomePage() {
             <div className="space-y-5">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-white">
                 <ShieldCheck className="h-4 w-4" />
-                {t('hmBadge')}
+                {t('hmBadgeHouse')}
               </div>
 
               <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white">
@@ -175,45 +177,11 @@ export default function HomePage() {
                 <Button
                   asChild
                   size="lg"
-                  variant="ghost"
-                  className="rounded-full text-white/80 hover:text-white hover:bg-white/10"
+                  variant="outline"
+                  className="rounded-full border-2 border-white/60 bg-white/5 font-semibold text-white shadow-none hover:border-white hover:bg-white/15 hover:text-white"
                 >
                   <Link href={ROUTES.pricing}>{t('hmSeePricing')}</Link>
                 </Button>
-              </div>
-
-              <Separator className="bg-white/10" />
-
-              <div className="grid gap-3 sm:grid-cols-3">
-                <div className="flex items-start gap-3">
-                  <div className="h-10 w-10 rounded-2xl border border-white/12 bg-white/10 flex items-center justify-center shrink-0">
-                    <Plane className="h-5 w-5 text-white" />
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold text-white">{t('hmLicProd')}</div>
-                    <div className="text-sm text-white/70">{t('hmLicProdSub')}</div>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="h-10 w-10 rounded-2xl border border-white/12 bg-white/10 flex items-center justify-center shrink-0">
-                    <Radio className="h-5 w-5 text-white" />
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold text-white">{t('hmRegsGlobal')}</div>
-                    <div className="text-sm text-white/70">{t('hmRegsGlobalSub')}</div>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="h-10 w-10 rounded-2xl border border-white/12 bg-white/10 flex items-center justify-center shrink-0">
-                    <ClipboardList className="h-5 w-5 text-white" />
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold text-white">{t('hmLogPro')}</div>
-                    <div className="text-sm text-white/70">{t('hmLogProSub')}</div>
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -230,8 +198,49 @@ export default function HomePage() {
                 />
               </div>
               <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#f59e0b] px-4 py-1.5 text-xs font-bold text-[#111827] shadow-lg">
-                HANGAR 101 · AME ONE
+                HANGAR 101
               </div>
+            </div>
+          </div>
+
+          {/* The house — every door, live and coming */}
+          <div className="mt-12 space-y-4">
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#fbbf24]">
+              {t('hmDoorsLabel')}
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                { icon: GraduationCap, name: 'AME One', sub: t('hmDoorAmeSub') },
+                { icon: Wrench, name: 'FAM One', sub: t('hmDoorFamSub') },
+                { icon: Users, name: 'Hub One', sub: t('hmDoorHubSub') },
+                { icon: Newspaper, name: 'Aviation News', sub: t('hmDoorNewsSub') },
+                { icon: Landmark, name: 'History of Aviation', sub: t('hmDoorHistSub') },
+                { icon: BookOpen, name: 'Reference Library', sub: t('hmDoorLibSub') },
+              ].map((d) => (
+                <div
+                  key={d.name}
+                  className="flex items-start gap-3 rounded-2xl border border-white/12 bg-white/5 p-4"
+                >
+                  <div className="h-10 w-10 rounded-2xl border border-white/12 bg-white/10 flex items-center justify-center shrink-0">
+                    <d.icon className="h-5 w-5 text-[#fbbf24]" />
+                  </div>
+                  <div>
+                    <div className="text-sm font-semibold text-white">{d.name}</div>
+                    <div className="text-sm text-white/70">{d.sub}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-sm font-semibold text-white/85">{t('hmComingSoon')}:</span>
+              {['FAA One', 'ANAC One', 'EASA One'].map((name) => (
+                <span
+                  key={name}
+                  className="rounded-full border border-dashed border-white/30 px-3 py-1 text-xs font-medium text-white/60"
+                >
+                  {name}
+                </span>
+              ))}
             </div>
           </div>
 
@@ -303,7 +312,7 @@ export default function HomePage() {
               </>
             }
           />
-          <div className="grid gap-4 md:grid-cols-3 items-start">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
             <PlanCard
               title={t('hmPlanLicence')}
               price="C$128.20"

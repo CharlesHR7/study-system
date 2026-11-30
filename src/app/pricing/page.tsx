@@ -46,7 +46,7 @@ function Plan({
 }) {
   return (
     <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
-      <div className="p-6 space-y-3">
+      <div className="p-7 space-y-3">
         <div className="flex items-start justify-between gap-3">
           <div>
             <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
@@ -59,7 +59,7 @@ function Plan({
             {price}
           </Badge>
         </div>
-        <div className="space-y-2">
+        <div className="space-y-2.5">
           {features.map((f) => (
             <Feature key={f}>{f}</Feature>
           ))}
@@ -133,8 +133,8 @@ export default function PricingPage() {
         </GlassPanel>
 
         {/* Licence tiles */}
-        <div className="grid gap-3 md:grid-cols-5 items-start">
-          <GlassCard className="p-5">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 items-start">
+          <GlassCard className="p-6">
             <div className="flex items-center gap-2 text-[#0d213f]">
               <ShieldCheck className="h-4 w-4" />
               <span className="font-semibold">REGS</span>
@@ -144,26 +144,26 @@ export default function PricingPage() {
             </div>
             <p className="text-sm text-[#64748b] mt-2">{t('prRegsTile')}</p>
           </GlassCard>
-          <GlassCard className="p-5">
+          <GlassCard className="p-6">
             <div className="flex items-center gap-2 text-[#0d213f]"><Plane className="h-4 w-4" /><span className="font-semibold">M</span></div>
             <p className="text-sm text-[#64748b] mt-2">{t('prMTile')}</p>
           </GlassCard>
-          <GlassCard className="p-5">
+          <GlassCard className="p-6">
             <div className="flex items-center gap-2 text-[#0d213f]"><Radio className="h-4 w-4" /><span className="font-semibold">E</span></div>
             <p className="text-sm text-[#64748b] mt-2">{t('prETile')}</p>
           </GlassCard>
-          <GlassCard className="p-5">
+          <GlassCard className="p-6">
             <div className="flex items-center gap-2 text-[#0d213f]"><Wrench className="h-4 w-4" /><span className="font-semibold">S</span></div>
             <p className="text-sm text-[#64748b] mt-2">{t('prSTile')}</p>
           </GlassCard>
-          <GlassCard className="p-5">
+          <GlassCard className="p-6">
             <div className="flex items-center gap-2 text-[#0d213f]"><Wind className="h-4 w-4" /><span className="font-semibold">{t('hmBalloons')}</span></div>
             <p className="text-sm text-[#64748b] mt-2">{t('prBTile')}</p>
           </GlassCard>
         </div>
 
         {/* Plans */}
-        <div className="grid gap-4 lg:grid-cols-3 items-start">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
           <Plan
             title={t('hmPlanLicence')}
             price="C$128.20"
