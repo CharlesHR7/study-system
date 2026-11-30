@@ -43,6 +43,8 @@ model User {
   meritVisibility MeritVisibility?
   purchases Purchase[]
   billingProfile BillingProfile?
+  studyScores StudyScore[]
+  studySessions StudySession[]
 }
 
 model Session {
@@ -249,6 +251,55 @@ model MeritVisibility {
   updatedAt DateTime @updatedAt
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// Progresso do aluno no servidor (Charles, 30/nov/2026): espelho do
+// mapa de score por questão que antes morava só no localStorage do
+// aparelho. A chave do tracking é (AGÊNCIA, LICENÇA): agency
+// ('ame' hoje; 'faa'/'anac'/'easa' quando os irmãos lançarem) +
+// world (a licença: 'm' | 'e' | 's' | 'balloons' | 'regs', ou 'fam'
+// pros testes de módulo do FAM One) + moduleId (a matéria/módulo do
+// motor de estudo). A mescla cliente×servidor vale o MAIOR score por
+// questão. O acesso em código é RAW SQL fail-soft
+// (lib/progressServer.ts, padrão MeritEvent/LoginThrottle) — as
+// tabelas são criadas por ~/workspace/hangar101/progress-prod.sql.
+model StudyScore {
+  id         String   @id @default(cuid())
+  userId     String
+  agency     String // 'ame' | (futuro) 'faa' | 'anac' | 'easa'
+  world      String // licença: 'm' | 'e' | 's' | 'balloons' | 'regs' | 'fam'
+  moduleId   String // matéria/módulo do motor (ex.: 'airframe', 'fam-a220-m1')
+  questionId String
+  score      Int // 0..5 (régua do mapa local; >= 3 = dominada)
+  updatedAt  DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, agency, world, moduleId, questionId])
+  @@index([userId, agency, world])
+}
+
+// Cada prática/teste FECHADO vira uma linha datada (histórico da
+// página "Meu progresso": data, matéria, modo, nota). sessionKey é
+// gerada no cliente e deduplica os reenvios da fila offline — a
+// sessão nunca se perde nem entra duas vezes.
+model StudySession {
+  id         String   @id @default(cuid())
+  userId     String
+  agency     String
+  world      String
+  moduleId   String
+  mode       String // 'practice' | 'test'
+  total      Int
+  correct    Int
+  pct        Int // 0..100
+  sessionKey String
+  createdAt  DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, sessionKey])
+  @@index([userId, agency, world, createdAt])
 }
 
 model Logbook {

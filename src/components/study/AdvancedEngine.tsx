@@ -8,6 +8,14 @@ import { useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
 import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
+import { progressContextFor } from '@/lib/progress';
+import {
+  fetchServerScoreMap,
+  flushProgressOutbox,
+  mergeScoreMaps,
+  queueProgressSession,
+  reportScoreDelta,
+} from '@/lib/progressClient';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -624,6 +632,17 @@ function AdvancedEngine({
   const meritReportedRef = useRef(false);
   const [meritNotice, setMeritNotice] = useState<MeritNoticeData | null>(null);
 
+  // Progresso no servidor (30/nov/2026): contexto (agência, licença)
+  // deste módulo, o mapa que o servidor já confirmou (pra calcular o
+  // delta que sobe) e a guarda de 1 reporte por sessão de prática.
+  const progressCtx = useMemo(
+    () => progressContextFor(licenseId, moduleId),
+    [licenseId, moduleId],
+  );
+  const progressSyncedRef = useRef<QuestionScoreMap>({});
+  const progressSyncTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const practiceReportedRef = useRef(false);
+
   // ----------------------------------------------------
   // Helpers sections
   // ----------------------------------------------------
@@ -830,10 +849,52 @@ function AdvancedEngine({
   useEffect(() => {
     setQuestionScores(loadQuestionScores(moduleId));
     setCredits(loadCredits(moduleId));
+    progressSyncedRef.current = {};
+    practiceReportedRef.current = false;
+
+    // Progresso no servidor (30/nov/2026): na abertura, busca o mapa
+    // do servidor e MESCLA com o local valendo o MAIOR score por
+    // questão — trocar de aparelho não perde progresso. O que o
+    // local tiver à frente do servidor vira delta e sobe pelo efeito
+    // de salvamento abaixo. Sem login/sem tabela/sem rede: segue
+    // 100% local, como era antes. A fila de sessões pendentes também
+    // tenta subir aqui.
+    if (!progressCtx) return;
+    let alive = true;
+    void flushProgressOutbox();
+    (async () => {
+      const serverMap = await fetchServerScoreMap(progressCtx, moduleId);
+      if (!alive || !serverMap) return;
+      progressSyncedRef.current = { ...serverMap };
+      setQuestionScores((local) => mergeScoreMaps(local, serverMap));
+    })();
+    return () => {
+      alive = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [moduleId]);
 
   useEffect(() => {
     saveQuestionScores(moduleId, questionScores);
+
+    // Sync do delta pro servidor (debounce): só sobe o que mudou em
+    // relação ao último mapa confirmado; se o envio falhar, o delta
+    // continua pendente e tenta de novo na próxima mudança/abertura.
+    if (!progressCtx) return;
+    const delta = Object.entries(questionScores)
+      .filter(([q, s]) => progressSyncedRef.current[q] !== s)
+      .map(([questionId, score]) => ({ questionId, score }));
+    if (delta.length === 0) return;
+    if (progressSyncTimerRef.current) clearTimeout(progressSyncTimerRef.current);
+    progressSyncTimerRef.current = setTimeout(() => {
+      void (async () => {
+        const ok = await reportScoreDelta(progressCtx, moduleId, delta);
+        if (ok) {
+          for (const d of delta) progressSyncedRef.current[d.questionId] = d.score;
+        }
+      })();
+    }, 800);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [moduleId, questionScores]);
 
   useEffect(() => {
@@ -905,6 +966,7 @@ function AdvancedEngine({
     savedResultRef.current = false;
     autoFinishRef.current = false;
     meritReportedRef.current = false;
+    practiceReportedRef.current = false;
     setMeritNotice(null);
 
     // ----------------------------------------------------
@@ -999,6 +1061,7 @@ function AdvancedEngine({
     savedResultRef.current = false;
     autoFinishRef.current = false;
     meritReportedRef.current = false;
+    practiceReportedRef.current = false;
     setMeritNotice(null);
   };
 
@@ -1092,6 +1155,7 @@ function AdvancedEngine({
     savedResultRef.current = false;
     autoFinishRef.current = false;
     meritReportedRef.current = false;
+    practiceReportedRef.current = false;
     setMeritNotice(null);
 
     if (studyMode === 'test') {
@@ -1155,6 +1219,7 @@ function AdvancedEngine({
     setShowFeedback(false);
     setUserAnswers([]);
     setLockedQuestions({});
+    practiceReportedRef.current = false;
     setScreenMode('quiz');
   };
 
@@ -1289,6 +1354,19 @@ function AdvancedEngine({
     const next = [entry, ...prev].slice(0, 30);
     saveTestHistory(moduleId, next);
 
+    // Progresso no servidor (30/nov/2026): o teste fechado vira uma
+    // sessão DATADA no servidor (fila local com sessionKey — sobe
+    // agora ou numa próxima abertura; ver lib/progressClient.ts).
+    if (progressCtx) {
+      queueProgressSession({
+        ctx: progressCtx,
+        moduleId,
+        mode: 'test',
+        total,
+        correct,
+      });
+    }
+
     // Ranking de mérito (30/nov/2026): teste de LICENÇA acima de 90%
     // vira evento de mérito no servidor, deduplicado por exame (cada
     // exame conta uma vez). O aviso na tela só monta se o evento for
@@ -1323,6 +1401,24 @@ function AdvancedEngine({
     }
 
     savedResultRef.current = true;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [moduleId, studyMode, screenMode]);
+
+  // ----------------------------------------------------
+  // Progresso no servidor: sessão de PRÁTICA fechada (a tela
+  // practiceResults é o fechamento da prática) vira sessão datada,
+  // 1x por sessão (guarda resetada ao iniciar/repetir a prática).
+  // ----------------------------------------------------
+  useEffect(() => {
+    if (studyMode !== 'practice') return;
+    if (screenMode !== 'practiceResults') return;
+    if (practiceReportedRef.current) return;
+    practiceReportedRef.current = true;
+    if (!progressCtx) return;
+
+    const { total, correct } = calculateScore();
+    if (total <= 0) return;
+    queueProgressSession({ ctx: progressCtx, moduleId, mode: 'practice', total, correct });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [moduleId, studyMode, screenMode]);
 

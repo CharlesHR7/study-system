@@ -13,6 +13,7 @@ import { loadLogbookEntries } from '@/lib/logbookStorage';
 import { LevelPins } from '@/components/hub/LevelPin';
 import PlansSection from '@/components/student/PlansSection';
 import MeritCard from '@/components/merit/MeritCard';
+import ProgressCard from '@/components/progress/ProgressCard';
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -576,40 +577,15 @@ export default function MyAccountPage() {
               dados são de servidor (/api/merit/me). */}
           <MeritCard />
 
-          {/* ── STUDY PROGRESS (this device) ────────────────────── */}
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white">
-            <CardHeader className="pb-2">
-              <CardTitle className="text-[#0d213f]">{t('acnStudyTitle')}</CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-3">
-              {studyRows.length === 0 ? (
-                <p className="text-sm text-[#64748b]">{t('acnNoStudy')}</p>
-              ) : (
-                <>
-                  <ul className="divide-y divide-[#eef1f5]">
-                    {studyRows.map((r) => (
-                      <li key={r.key} className="flex flex-wrap items-center justify-between gap-2 py-2">
-                        <span className="text-sm font-medium text-[#0d213f]">{licenceTitle(r.key)}</span>
-                        <span className="text-xs text-[#64748b]">
-                          {t('acnTestsTaken')}: <span className="text-[#0d213f]">{r.tests}</span>
-                          {r.best !== null && (
-                            <> · {t('acnBest')}: <span className="text-[#0d213f]">{Math.round(r.best)}%</span></>
-                          )}
-                          {r.latest !== null && (
-                            <> · {t('acnLatest')}: <span className="text-[#0d213f]">{Math.round(r.latest)}%</span></>
-                          )}
-                          {r.practiced > 0 && (
-                            <> · {t('acnQuestionsPracticed')}: <span className="text-[#0d213f]">{r.practiced}</span></>
-                          )}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="text-xs text-[#64748b]">{t('acnStudyDevice')}</p>
-                </>
-              )}
-            </CardContent>
-          </Card>
+          {/* ── MEU PROGRESSO (servidor; local = cache/fallback) ──
+              Evolução da antiga seção Study Progress (30/nov/2026):
+              o progresso vem do servidor, agrupado por agência →
+              licença → matéria, com histórico datado de sessões.
+              Enquanto as tabelas não forem aplicadas em produção, o
+              cartão mostra o progresso local deste aparelho, como
+              antes. As linhas locais (readStudyProgress) seguem como
+              fallback e como fonte da subseção "neste aparelho". */}
+          <ProgressCard localRows={studyRows} licenceTitle={licenceTitle} />
 
           {/* ── LOGBOOK ─────────────────────────────────────────── */}
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">

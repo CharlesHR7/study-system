@@ -1,0 +1,200 @@
+// src/lib/progress.ts
+//
+// Progresso do aluno no servidor — registro de AGÊNCIAS → LICENÇAS →
+// MATÉRIAS e tipos compartilhados (client-safe: nenhum acesso a banco
+// aqui; a camada de servidor é lib/progressServer.ts e o sync do
+// cliente é lib/progressClient.ts).
+//
+// Desenho (Charles, 30/nov/2026 — upgrade-backlog.md, seção "Progresso
+// do aluno no servidor + página Meu progresso", com os esclarecimentos
+// das 09:36/09:37): a chave do tracking é (AGÊNCIA, LICENÇA) — cada
+// agência (AME/TC, FAA, ANAC, EASA) e cada licença dentro dela (M, E,
+// S, Balloons, REGS no AME) tem progresso PRÓPRIO e isolado: scores,
+// sessões, % dominado e histórico NUNCA se misturam entre agências nem
+// entre licenças. A página "Meu progresso" agrupa por agência →
+// licença → matéria.
+//
+// Hoje só o AME está no ar, mas o modelo já nasce com a dimensão
+// agência: FAA/ANAC/EASA entram depois como novas linhas deste
+// registro — sem retrabalho no sync, nas tabelas ou na página.
+//
+// "Matéria" aqui é o MÓDULO de estudo do motor (moduleId = a chave de
+// localStorage que o AdvancedEngine já usa: `${moduleId}_questionScores_v2`).
+// O deckKey aponta pro deck do servidor (lib/study/decks.server.ts),
+// que é de onde sai o TOTAL de questões da matéria.
+
+import type { DictKey } from '@/lib/i18n';
+
+export type ProgressAgency = {
+  key: string;
+  /** Chave i18n do rótulo da agência (ex.: "AME One · Transport Canada"). */
+  nameKey: DictKey;
+  emblem: string;
+};
+
+export type ProgressModule = {
+  /** moduleId do motor de estudo / chave de localStorage. */
+  moduleId: string;
+  /** Chave do deck no servidor pra contagem do total de questões. */
+  deckLicense: string;
+  deckModule: string;
+  /** Chave i18n do nome da matéria. */
+  nameKey: DictKey;
+};
+
+export type ProgressWorld = {
+  /** Chave da licença = licenseId do motor de estudo / entitlements. */
+  key: string;
+  agency: string;
+  /** Chave i18n do nome da licença. */
+  nameKey: DictKey;
+  modules: ProgressModule[];
+};
+
+export const PROGRESS_AGENCIES: ProgressAgency[] = [
+  { key: 'ame', nameKey: 'pgAgencyAme', emblem: '/emblems/ame.png' },
+  // Futuro (quando os irmãos lançarem — as licenças entram em
+  // PROGRESS_WORLDS com agency 'faa' | 'anac' | 'easa'):
+  // { key: 'faa', nameKey: 'pgAgencyFaa', emblem: '/emblems/faa.png' },
+  // { key: 'anac', nameKey: 'pgAgencyAnac', emblem: '/emblems/anac.png' },
+  // { key: 'easa', nameKey: 'pgAgencyEasa', emblem: '/emblems/easa.png' },
+];
+
+export const PROGRESS_WORLDS: ProgressWorld[] = [
+  {
+    key: 'm',
+    agency: 'ame',
+    nameKey: 'rkWorldM',
+    modules: [
+      { moduleId: 'standard-practices', deckLicense: 'm', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices' },
+      { moduleId: 'airframe', deckLicense: 'm', deckModule: 'airframe', nameKey: 'cpSubjAirframe' },
+      { moduleId: 'powerplant', deckLicense: 'm', deckModule: 'powerplant', nameKey: 'cpSubjPowerplant' },
+    ],
+  },
+  {
+    key: 'e',
+    agency: 'ame',
+    nameKey: 'rkWorldE',
+    modules: [
+      { moduleId: 'standard-practices-avionics', deckLicense: 'e', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices' },
+      { moduleId: 'rating-avionics', deckLicense: 'e', deckModule: 'rating-avionics', nameKey: 'cpSubjAvionics' },
+    ],
+  },
+  {
+    key: 's',
+    agency: 'ame',
+    nameKey: 'rkWorldS',
+    modules: [
+      { moduleId: 'standard-practices-structures', deckLicense: 's', deckModule: 'standard-practices', nameKey: 'cpSubjStandardPractices' },
+      { moduleId: 'rating-structures', deckLicense: 's', deckModule: 'rating-structures', nameKey: 'cpSubjStructures' },
+    ],
+  },
+  {
+    key: 'balloons',
+    agency: 'ame',
+    nameKey: 'rkWorldBalloons',
+    modules: [
+      { moduleId: 'balloons', deckLicense: 'balloons', deckModule: 'bregs', nameKey: 'cpSubjBregs' },
+    ],
+  },
+  {
+    key: 'regs',
+    agency: 'ame',
+    nameKey: 'rkWorldRegs',
+    modules: [
+      { moduleId: 'regs', deckLicense: 'regs', deckModule: 'core', nameKey: 'pgModRegs' },
+    ],
+  },
+];
+
+/**
+ * Mundo FAM One: linha irmã das licenças (não é licença de agência).
+ * Os módulos são dinâmicos (`fam-<curso>-m<id>`, gerados pelo motor
+ * nos testes de módulo do FAM) e o total do banco não é contado no
+ * servidor — a página mostra vistas/dominadas e sessões, sem barra
+ * contra o total. O progresso do FAM fica isolado no mundo 'fam',
+ * como já acontecia no Study Progress local.
+ */
+export const FAM_WORLD_KEY = 'fam';
+export const FAM_AGENCY_KEY = 'ame';
+
+export function progressAgency(key: string | null | undefined): ProgressAgency | null {
+  if (!key) return null;
+  return PROGRESS_AGENCIES.find((a) => a.key === key) ?? null;
+}
+
+export function progressWorld(key: string | null | undefined): ProgressWorld | null {
+  if (!key) return null;
+  return PROGRESS_WORLDS.find((w) => w.key === key) ?? null;
+}
+
+export function progressModule(worldKey: string, moduleId: string): ProgressModule | null {
+  const w = progressWorld(worldKey);
+  return w?.modules.find((m) => m.moduleId === moduleId) ?? null;
+}
+
+/** (agência, licença) válido pra gravação? 'fam' vale como mundo à parte. */
+export function isProgressTarget(agency: string, world: string): boolean {
+  if (world === FAM_WORLD_KEY) return agency === FAM_AGENCY_KEY;
+  const w = progressWorld(world);
+  return !!w && w.agency === agency;
+}
+
+/** Contexto de progresso a partir do licenseId do motor de estudo. */
+export function progressContextFor(
+  licenseId: string | null | undefined,
+  moduleId: string,
+): { agency: string; world: string } | null {
+  if (licenseId) {
+    const w = progressWorld(licenseId);
+    return w ? { agency: w.agency, world: w.key } : null;
+  }
+  if (moduleId.startsWith('fam-')) return { agency: FAM_AGENCY_KEY, world: FAM_WORLD_KEY };
+  return null;
+}
+
+// ---------------------------------------------------------------------
+// Tipos do payload de resumo (GET /api/progress)
+// ---------------------------------------------------------------------
+
+export type ProgressSessionRow = {
+  id: string;
+  moduleId: string;
+  mode: 'practice' | 'test';
+  total: number;
+  correct: number;
+  pct: number;
+  createdAt: string; // ISO
+};
+
+export type ProgressModuleSummary = {
+  moduleId: string;
+  /** Total de questões do banco nesta matéria (null = FAM/dinâmico). */
+  total: number | null;
+  /** Questões com score registrado (vistas). */
+  seen: number;
+  /** Questões dominadas (score >= 3, a régua do mapa local). */
+  mastered: number;
+  /** % dominado sobre o total do banco (null quando total é null). */
+  pctMastered: number | null;
+  tests: number;
+  practices: number;
+  /** Tendência simples: primeira × última nota de TESTE da matéria. */
+  firstTestPct: number | null;
+  latestTestPct: number | null;
+};
+
+export type ProgressWorldSummary = {
+  world: string;
+  modules: ProgressModuleSummary[];
+  sessions: ProgressSessionRow[];
+};
+
+export type ProgressAgencySummary = {
+  agency: string;
+  worlds: ProgressWorldSummary[];
+};
+
+export type ProgressSummary = {
+  agencies: ProgressAgencySummary[];
+};
