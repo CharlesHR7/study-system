@@ -104,11 +104,11 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
           <Link href={ROUTES.landing} className="flex items-center gap-3">
             <div className="h-10 w-10 rounded-2xl border border-white/14 bg-white/10 flex items-center justify-center overflow-hidden">
-              <Image src="/home/logo.svg" alt="AME ONE" width={26} height={26} priority />
+              <Image src="/home/logo.svg" alt="HANGAR 101" width={26} height={26} priority />
             </div>
 
             <div className="leading-tight">
-              <div className="text-sm font-semibold text-white">AME ONE</div>
+              <div className="text-sm font-semibold text-white">HANGAR 101</div>
               <div className="text-[11px] text-white/70">
                 {t('hmTagline')}
               </div>
@@ -532,7 +532,7 @@ export default function HomePage() {
       <footer className="bg-[#0b1e3a]">
         <div className="mx-auto max-w-6xl px-4 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-sm text-[#cbd5e1]">
           <div>
-            © {new Date().getFullYear()} AME ONE — {t('hmFooter')}
+            © {new Date().getFullYear()} HANGAR 101 — {t('hmFooter')}
           </div>
           <div className="flex items-center gap-4">
             <Link className="hover:text-white" href={ROUTES.terms}>
