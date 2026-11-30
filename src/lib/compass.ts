@@ -38,7 +38,7 @@ export type CompassSubjectContent = {
   /** Parágrafo de "Leia o original" — nomeia a fonte oficial exata. */
   readOriginal: string;
   /** Ilustração original/domínio público desenhada por componente. */
-  illustration?: 'safety-wire' | 'flight-controls' | 'four-stroke';
+  illustration?: 'safety-wire' | 'flight-controls' | 'four-stroke' | 'cars-hierarchy';
   /** Legenda da ilustração (com o crédito/proveniência). */
   illustrationCaption?: string;
 };
@@ -324,6 +324,165 @@ const POWERPLANT_M: Record<Lang, CompassSubjectContent> = {
 };
 
 // ---------------------------------------------------------------------
+// Onda REGS (30/nov/2026) — CARs e Standards, os dois assuntos do
+// mundo REGS (gate compartilhado 'regs.core', o passe REGS).
+// Texto 100% original nosso, no mesmo padrão do piloto e da onda 1.
+// Fontes nomeadas em "Leia o original": os próprios CARs (Partes I,
+// II, IV, V, VI e VII) e os Standards / Airworthiness Manual — lei e
+// documentos públicos da Transport Canada. Sem paralelo da FAA: o
+// regulamento de outro país não substitui a lei canadense, e o texto
+// diz isso abertamente.
+// Ilustração: CARs ganha o diagrama original da hierarquia de três
+// níveis (Act → CARs → Standards) — é O conceito do assunto.
+// Standards NÃO ganha ilustração, por decisão registrada: 29 tópicos
+// virariam uma parede de caixas (enfeite, não esclarecimento) — vale
+// a régua do levantamento ("ilustrar só quando esclarece").
+// O tópico 34.0 do guia é placeholder reservado "(N/A)": o assunto
+// Standards trata dele com honestidade, sem inventar conteúdo.
+// ---------------------------------------------------------------------
+
+const CARS_REGS: Record<Lang, CompassSubjectContent> = {
+  en: {
+    whatIs:
+      'The Canadian Aviation Regulations — the CARs — are the law of Canadian aviation. They are regulations made under the Aeronautics Act, and they govern everything from how an aircraft is registered to who may certify its maintenance. For the AME exam, the REGS study guide takes the parts of the CARs that govern maintenance work and organizes them into six topic groups: general provisions and interpretation, aircraft identification and registration, personnel licensing and training, airworthiness, general operating and flight rules, and commercial air services.',
+    whatFor:
+      'Every signature an AME makes exists inside this law. Your licence, your privilege to certify a maintenance release, the operator\'s duty to keep its aircraft airworthy — none of it is custom or company habit; all of it is written here. This subject exists so you know where each duty lives, who it binds, and how the parts fit together. A technician who knows the structure of the CARs can find the rule for a new situation; a technician who memorized answers cannot.',
+    howWorks: [
+      'The system has three levels. At the top, the Aeronautics Act is the statute passed by Parliament; it gives the Minister of Transport the power to make regulations. Under it sit the CARs themselves, organized in Parts — the Parts that govern maintenance work run from general provisions to commercial air services. Under the Parts sit the Standards: documents incorporated by reference into the regulations that spell out how compliance is achieved. The division of labour is the key idea of this subject: the regulation says WHAT must be done and WHO is responsible; the standard says HOW it is done. A standard named in a regulation is not advice — it is mandatory, with the same force as the regulation itself.',
+      'The exam\'s six groups follow the CARs in their own order. It starts with interpretation: the definitions in the general provisions govern every other Part, so a word like “airworthy” or “maintenance” means exactly what the regulation says it means, everywhere. Next come aircraft identification and registration — marks, the certificate of registration, and the rules for leased aircraft. Then personnel licensing: this is where your own licence lives — the AME categories and ratings, what each rating lets you certify, and the training behind them. The fourth group, airworthiness, covers the design and the continuing state of the aircraft: an aircraft flies only with a valid flight authority, and only while it is maintained and kept airworthy.',
+      'The last two groups connect the law to daily operations. The general operating and flight rules set duties that maintenance feels directly — equipment that must be installed and serviceable, defects that must be dealt with before flight. Commercial air services raise the level again: an air operator must run an approved maintenance system, with a maintenance control system, technical records, and work performed and certified inside an approved organization. Running through all of it is enforcement: the CARs are law, a signature under them is a legal act, and a contravention can be answered with fines or with the loss of the licence itself.',
+    ],
+    keyPoints: [
+      'Three levels, one law: Aeronautics Act → CARs → Standards. Standards incorporated by reference are mandatory, not guidance.',
+      'The regulation says what and who; the standard says how. When the two seem to conflict, the regulation governs.',
+      'Definitions rule everything: read the general provisions first — a defined word keeps its meaning in every Part.',
+      'Your licence lives in the CARs: categories, ratings and the privilege to certify are legal grants, not employer permissions.',
+      'No valid flight authority and no airworthy state, no flight — airworthiness is a legal condition, not just a technical one.',
+      'A signature under the CARs is a legal act. Certify only what the regulations let you certify, and only what you know was done.',
+    ],
+    readOriginal:
+      'This Compass is a guide, not the source. The required reading for this subject is the law itself: the Canadian Aviation Regulations, Parts I, II, IV, V, VI and VII, published free by Transport Canada and on the Justice Laws website, studied in the order of the REGS topic list (1.0 to 6.0) of Transport Canada\'s Study and Reference Guide for the Aircraft Maintenance Engineer licence (TP 14038E). Unlike the technical subjects, this one has no FAA parallel: another country\'s regulations cannot substitute for Canadian law.',
+    illustration: 'cars-hierarchy',
+    illustrationCaption:
+      'The three levels of the Canadian system: the Act creates the power, the regulations state the duties, the standards state the method. Original illustration by Hangar 101.',
+  },
+  pt: {
+    whatIs:
+      'Os Canadian Aviation Regulations — os CARs — são a lei da aviação canadense. São regulamentos feitos sob a Aeronautics Act (a lei aeronáutica do Canadá) e regem tudo, do registro de uma aeronave a quem pode certificar a manutenção dela. Para a prova de AME, o guia de estudos do REGS pega as partes dos CARs que regem o trabalho de manutenção e as organiza em seis grupos de tópicos: disposições gerais e interpretação, identificação e registro de aeronaves, licenciamento e treinamento de pessoal, aeronavegabilidade, regras gerais de operação e de voo, e serviços aéreos comerciais.',
+    whatFor:
+      'Toda assinatura de um AME existe dentro desta lei. Sua licença, seu privilégio de certificar uma liberação de manutenção (maintenance release), o dever do operador de manter as aeronaves aeronavegáveis — nada disso é costume ou hábito de empresa; está tudo escrito aqui. Esta matéria existe para você saber onde cada dever mora, quem ele obriga e como as partes se encaixam. O técnico que conhece a estrutura dos CARs encontra a regra para uma situação nova; o que decorou respostas, não.',
+    howWorks: [
+      'O sistema tem três níveis. No topo, a Aeronautics Act é a lei aprovada pelo Parlamento; ela dá ao Ministro dos Transportes o poder de fazer regulamentos. Abaixo dela ficam os próprios CARs, organizados em Partes — as Partes que regem o trabalho de manutenção vão das disposições gerais aos serviços aéreos comerciais. Abaixo das Partes ficam os Standards (padrões): documentos incorporados por referência aos regulamentos, que detalham como a conformidade é alcançada. A divisão de trabalho é a ideia-chave desta matéria: o regulamento diz O QUE deve ser feito e QUEM é o responsável; o padrão diz COMO se faz. Um padrão nomeado num regulamento não é conselho — é obrigatório, com a mesma força do próprio regulamento.',
+      'Os seis grupos da prova seguem os CARs na ordem deles. Começa pela interpretação: as definições das disposições gerais regem todas as outras Partes, então uma palavra como “aeronavegável” (airworthy) ou “manutenção” significa exatamente o que o regulamento diz que ela significa, em qualquer lugar. Depois vêm identificação e registro de aeronaves — marcas, o certificado de registro e as regras para aeronaves arrendadas. Em seguida, o licenciamento de pessoal: é aqui que mora a sua própria licença — as categorias e habilitações de AME, o que cada habilitação permite certificar e o treinamento por trás delas. O quarto grupo, aeronavegabilidade, cobre o projeto e o estado continuado da aeronave: uma aeronave só voa com uma autoridade de voo válida, e só enquanto for mantida e conservada aeronavegável.',
+      'Os dois últimos grupos ligam a lei à operação diária. As regras gerais de operação e de voo criam deveres que a manutenção sente diretamente — equipamento que precisa estar instalado e operante, defeitos que precisam ser tratados antes do voo. Os serviços aéreos comerciais sobem o nível de novo: um operador aéreo precisa rodar um sistema de manutenção aprovado, com sistema de controle de manutenção, registros técnicos e trabalho executado e certificado dentro de uma organização aprovada. Atravessando tudo isso está a fiscalização: os CARs são lei, uma assinatura sob eles é um ato jurídico, e uma infração pode ser respondida com multas ou com a perda da própria licença.',
+    ],
+    keyPoints: [
+      'Três níveis, uma lei só: Aeronautics Act → CARs → Standards. Padrão incorporado por referência é obrigatório, não orientação.',
+      'O regulamento diz o quê e quem; o padrão diz como. Quando os dois parecem conflitar, quem manda é o regulamento.',
+      'Definição manda em tudo: leia as disposições gerais primeiro — palavra definida mantém o significado em todas as Partes.',
+      'Sua licença mora nos CARs: categorias, habilitações e o privilégio de certificar são concessões legais, não permissões do empregador.',
+      'Sem autoridade de voo válida e sem estado aeronavegável, não há voo — aeronavegabilidade é condição jurídica, não só técnica.',
+      'Assinatura sob os CARs é ato jurídico. Certifique só o que o regulamento permite certificar, e só o que você sabe que foi feito.',
+    ],
+    readOriginal:
+      'Esta Bússola é um guia, não a fonte. A leitura obrigatória desta matéria é a própria lei: os Canadian Aviation Regulations, Partes I, II, IV, V, VI e VII, publicados gratuitamente pela Transport Canada e no site Justice Laws, estudados na ordem da lista de tópicos do REGS (1.0 a 6.0) do Study and Reference Guide da Transport Canada para a licença de Aircraft Maintenance Engineer (TP 14038E). Diferente das matérias técnicas, esta não tem paralelo da FAA: o regulamento de outro país não substitui a lei canadense.',
+    illustration: 'cars-hierarchy',
+    illustrationCaption:
+      'Os três níveis do sistema canadense: a lei cria o poder, os regulamentos declaram os deveres, os padrões declaram o método. Ilustração original do Hangar 101.',
+  },
+  es: {
+    whatIs:
+      'Los Canadian Aviation Regulations — los CARs — son la ley de la aviación canadiense. Son reglamentos dictados bajo la Aeronautics Act (la ley aeronáutica de Canadá) y rigen todo, desde cómo se registra una aeronave hasta quién puede certificar su mantenimiento. Para el examen de AME, la guía de estudio de REGS toma las partes de los CARs que rigen el trabajo de mantenimiento y las organiza en seis grupos de temas: disposiciones generales e interpretación, identificación y registro de aeronaves, licencias y formación del personal, aeronavegabilidad, reglas generales de operación y de vuelo, y servicios aéreos comerciales.',
+    whatFor:
+      'Toda firma de un AME existe dentro de esta ley. Tu licencia, tu privilegio de certificar una liberación de mantenimiento (maintenance release), el deber del operador de mantener sus aeronaves aeronavegables — nada de eso es costumbre ni hábito de empresa; todo está escrito aquí. Esta materia existe para que sepas dónde vive cada deber, a quién obliga y cómo encajan las partes. El técnico que conoce la estructura de los CARs encuentra la regla para una situación nueva; el que memorizó respuestas, no.',
+    howWorks: [
+      'El sistema tiene tres niveles. Arriba, la Aeronautics Act es la ley aprobada por el Parlamento; le da al Ministro de Transporte el poder de dictar reglamentos. Debajo están los propios CARs, organizados en Partes — las Partes que rigen el trabajo de mantenimiento van desde las disposiciones generales hasta los servicios aéreos comerciales. Debajo de las Partes están los Standards (estándares): documentos incorporados por referencia a los reglamentos, que detallan cómo se logra el cumplimiento. La división del trabajo es la idea clave de esta materia: el reglamento dice QUÉ debe hacerse y QUIÉN es el responsable; el estándar dice CÓMO se hace. Un estándar nombrado en un reglamento no es un consejo — es obligatorio, con la misma fuerza que el propio reglamento.',
+      'Los seis grupos del examen siguen a los CARs en su propio orden. Empieza por la interpretación: las definiciones de las disposiciones generales rigen todas las demás Partes, así que una palabra como “aeronavegable” (airworthy) o “mantenimiento” significa exactamente lo que el reglamento dice que significa, en todas partes. Después vienen identificación y registro de aeronaves — marcas, el certificado de registro y las reglas para aeronaves arrendadas. Luego, las licencias del personal: aquí vive tu propia licencia — las categorías y habilitaciones de AME, lo que cada habilitación permite certificar y la formación detrás de ellas. El cuarto grupo, aeronavegabilidad, cubre el diseño y el estado continuado de la aeronave: una aeronave solo vuela con una autoridad de vuelo válida, y solo mientras se mantenga aeronavegable.',
+      'Los dos últimos grupos conectan la ley con la operación diaria. Las reglas generales de operación y de vuelo crean deberes que el mantenimiento siente directamente — equipo que debe estar instalado y operativo, defectos que deben tratarse antes del vuelo. Los servicios aéreos comerciales suben el nivel otra vez: un operador aéreo debe llevar un sistema de mantenimiento aprobado, con sistema de control de mantenimiento, registros técnicos y trabajo ejecutado y certificado dentro de una organización aprobada. Atravesando todo está la fiscalización: los CARs son ley, una firma bajo ellos es un acto jurídico, y una infracción puede responderse con multas o con la pérdida de la propia licencia.',
+    ],
+    keyPoints: [
+      'Tres niveles, una sola ley: Aeronautics Act → CARs → Standards. Un estándar incorporado por referencia es obligatorio, no una orientación.',
+      'El reglamento dice qué y quién; el estándar dice cómo. Cuando ambos parecen chocar, manda el reglamento.',
+      'Las definiciones lo rigen todo: lee primero las disposiciones generales — una palabra definida mantiene su significado en todas las Partes.',
+      'Tu licencia vive en los CARs: categorías, habilitaciones y el privilegio de certificar son concesiones legales, no permisos del empleador.',
+      'Sin autoridad de vuelo válida y sin estado aeronavegable, no hay vuelo — la aeronavegabilidad es una condición jurídica, no solo técnica.',
+      'Una firma bajo los CARs es un acto jurídico. Certifica solo lo que el reglamento te permite certificar, y solo lo que sabes que se hizo.',
+    ],
+    readOriginal:
+      'Esta Brújula es una guía, no la fuente. La lectura obligatoria de esta materia es la propia ley: los Canadian Aviation Regulations, Partes I, II, IV, V, VI y VII, publicados gratis por Transport Canada y en el sitio Justice Laws, estudiados en el orden de la lista de temas de REGS (1.0 a 6.0) del Study and Reference Guide de Transport Canada para la licencia de Aircraft Maintenance Engineer (TP 14038E). A diferencia de las materias técnicas, esta no tiene paralelo de la FAA: el reglamento de otro país no sustituye a la ley canadiense.',
+    illustration: 'cars-hierarchy',
+    illustrationCaption:
+      'Los tres niveles del sistema canadiense: la ley crea el poder, los reglamentos declaran los deberes, los estándares declaran el método. Ilustración original de Hangar 101.',
+  },
+};
+
+const STANDARDS_REGS: Record<Lang, CompassSubjectContent> = {
+  en: {
+    whatIs:
+      'The Standards are the second layer of the Canadian system: the documents that turn the duties of the CARs into working method. Where a regulation states what must be achieved, its standard states how — the procedures, the criteria and the records that prove it. For the AME exam, the REGS study guide organizes the standards into topic groups 7.0 to 35.0: a complete tour of the maintenance system, from aircraft registration and airworthiness directives to licensing, approved maintenance organizations, and the daily rules of inspection, parts, records and release.',
+    whatFor:
+      'This is the layer you will actually work to, every day. The CARs give you a licence and a duty; the standards tell you how maintenance is performed, how it is recorded, who may certify it, and what makes a part, a repair or an organization acceptable. Most of what an examiner can ask about real hangar life — and most of what an auditor will check in real hangar life — lives in this layer. Knowing the standards is the difference between doing work and doing certifiable work.',
+    howWorks: [
+      'A standard becomes law by incorporation: the regulation names it, and from that moment its text binds like the regulation itself. The airworthiness standards live mainly in Transport Canada\'s Airworthiness Manual — the chapters behind these exam topics cover licensing, organizations and maintenance. The topic list is long because the system is complete: it starts with the supporting machinery — registration (7.0), airworthiness directives (8.0), the AME licensing standard (9.0) and the approved maintenance organization, the AMO (10.0) — and then moves to the work itself.',
+      'The middle topics are the grammar of maintenance. Performance of work, inspection and maintenance schedules define how tasks are done and when; out-of-phase items are the tasks with their own intervals, tracked apart so they are never swallowed by the regular cycle. Around the work sit its boundaries: elementary work is the short list of simple tasks that may be done outside the licensing system, while specialized maintenance — work like welding and certain testing — may only be performed and certified inside approved capability. Parts have their own discipline: identification, borrowed parts, used parts and life-limited parts each carry rules, because a part without identity and history is not a part you may install.',
+      'The last topics are about proof. Modifications and repairs must follow approved design data — the type certificate and supplemental type certificates are the design\'s legal identity. Technical records are the aircraft\'s memory: what was done, when, by whom, and what life remains on its limited parts. Weight and balance must be re-established when maintenance changes them. And the maintenance release closes every job: the signed certification that the work was performed in accordance with the applicable standards. One honest note on the list itself: topic 34.0 is a reserved placeholder in the guide — it carries no content, and there is nothing to study under it. Topic 35.0, general knowledge, exists to test the whole map at once.',
+    ],
+    keyPoints: [
+      'Standards are law, not guidance: incorporated by reference, they bind exactly like the regulation that names them.',
+      'The maintenance release is the legal finish of every job — no release, no flight, whatever the wrenching looked like.',
+      'Records are part of the work. In this system, what is not recorded was not done.',
+      'A part needs identity and traceability: no paperwork, no installation — borrowed and used parts included.',
+      'Life limits are hard stops: a life-limited part comes off at its limit, and the records are what prove the count.',
+      'Know the boundaries of the work: elementary, regular and specialized maintenance decide who may do it — and who may certify it.',
+    ],
+    readOriginal:
+      'This Compass is a guide, not the source. The required reading for this subject is the standards themselves: the Airworthiness Manual chapters and the standards behind topic groups 7.0 to 35.0 of the REGS list in Transport Canada\'s Study and Reference Guide for the Aircraft Maintenance Engineer licence (TP 14038E), read together with the CARs they support — both published free by Transport Canada. Topic 34.0 is reserved in that list and has no content to read.',
+  },
+  pt: {
+    whatIs:
+      'Os Standards (padrões) são a segunda camada do sistema canadense: os documentos que transformam os deveres dos CARs em método de trabalho. Onde um regulamento declara o que deve ser alcançado, o padrão dele declara como — os procedimentos, os critérios e os registros que provam. Para a prova de AME, o guia de estudos do REGS organiza os padrões em grupos de tópicos de 7.0 a 35.0: um tour completo pelo sistema de manutenção, do registro de aeronaves e das diretivas de aeronavegabilidade ao licenciamento, às organizações de manutenção aprovadas e às regras diárias de inspeção, peças, registros e liberação.',
+    whatFor:
+      'É nesta camada que você vai realmente trabalhar, todo dia. Os CARs te dão uma licença e um dever; os padrões dizem como a manutenção é executada, como é registrada, quem pode certificá-la e o que torna uma peça, um reparo ou uma organização aceitáveis. A maior parte do que um examinador pode perguntar sobre a vida real de hangar — e do que um auditor vai conferir na vida real de hangar — mora nesta camada. Conhecer os padrões é a diferença entre fazer serviço e fazer serviço certificável.',
+    howWorks: [
+      'Um padrão vira lei por incorporação: o regulamento o nomeia, e daquele momento em diante o texto dele obriga igual ao próprio regulamento. Os padrões de aeronavegabilidade moram principalmente no Airworthiness Manual da Transport Canada — os capítulos por trás destes tópicos da prova cobrem licenciamento, organizações e manutenção. A lista de tópicos é longa porque o sistema é completo: ela começa pela máquina de apoio — registro (7.0), diretivas de aeronavegabilidade (8.0), o padrão de licenciamento de AME (9.0) e a organização de manutenção aprovada, a AMO (10.0) — e depois passa ao trabalho em si.',
+      'Os tópicos do meio são a gramática da manutenção. Execução do trabalho, inspeção e programas de manutenção (maintenance schedules) definem como as tarefas são feitas e quando; itens fora de fase (out-of-phase) são as tarefas com intervalos próprios, controladas à parte para nunca serem engolidas pelo ciclo regular. Em volta do trabalho ficam as fronteiras dele: trabalho elementar (elementary work) é a lista curta de tarefas simples que podem ser feitas fora do sistema de licenciamento, enquanto a manutenção especializada (specialized maintenance) — serviços como soldagem e certos ensaios — só pode ser executada e certificada dentro de capacidade aprovada. As peças têm disciplina própria: identificação, peças emprestadas (borrowed parts), peças usadas e peças de vida limitada (life-limited) carregam regras cada uma, porque uma peça sem identidade e sem histórico não é uma peça que você pode instalar.',
+      'Os últimos tópicos são sobre prova. Modificações e reparos precisam seguir dados de projeto aprovados — o certificado de tipo e os certificados suplementares de tipo (STC) são a identidade jurídica do projeto. Os registros técnicos são a memória da aeronave: o que foi feito, quando, por quem, e quanta vida resta nas peças limitadas dela. Peso e balanceamento precisam ser restabelecidos quando a manutenção os altera. E a liberação de manutenção (maintenance release) fecha cada serviço: a certificação assinada de que o trabalho foi executado de acordo com os padrões aplicáveis. Uma nota honesta sobre a própria lista: o tópico 34.0 é um espaço reservado no guia — não carrega conteúdo, e não há nada para estudar nele. O tópico 35.0, conhecimento geral, existe para testar o mapa inteiro de uma vez.',
+    ],
+    keyPoints: [
+      'Padrão é lei, não orientação: incorporado por referência, ele obriga exatamente como o regulamento que o nomeia.',
+      'A liberação de manutenção é o fechamento jurídico de cada serviço — sem liberação, sem voo, não importa como foi o trabalho de chave.',
+      'Registro é parte do serviço. Neste sistema, o que não foi registrado não foi feito.',
+      'Peça precisa de identidade e rastreabilidade: sem papelada, sem instalação — incluindo peças emprestadas e usadas.',
+      'Limite de vida é parada dura: peça de vida limitada sai no limite dela, e são os registros que provam a contagem.',
+      'Conheça as fronteiras do trabalho: manutenção elementar, comum e especializada decidem quem pode fazer — e quem pode certificar.',
+    ],
+    readOriginal:
+      'Esta Bússola é um guia, não a fonte. A leitura obrigatória desta matéria são os próprios padrões: os capítulos do Airworthiness Manual e os padrões por trás dos grupos de tópicos 7.0 a 35.0 da lista do REGS no Study and Reference Guide da Transport Canada para a licença de Aircraft Maintenance Engineer (TP 14038E), lidos junto com os CARs que eles apoiam — ambos publicados gratuitamente pela Transport Canada. O tópico 34.0 é reservado nessa lista e não tem conteúdo para ler.',
+  },
+  es: {
+    whatIs:
+      'Los Standards (estándares) son la segunda capa del sistema canadiense: los documentos que convierten los deberes de los CARs en método de trabajo. Donde un reglamento declara qué debe lograrse, su estándar declara cómo — los procedimientos, los criterios y los registros que lo prueban. Para el examen de AME, la guía de estudio de REGS organiza los estándares en grupos de temas de 7.0 a 35.0: un recorrido completo por el sistema de mantenimiento, desde el registro de aeronaves y las directivas de aeronavegabilidad hasta las licencias, las organizaciones de mantenimiento aprobadas y las reglas diarias de inspección, piezas, registros y liberación.',
+    whatFor:
+      'En esta capa es donde realmente trabajarás, cada día. Los CARs te dan una licencia y un deber; los estándares dicen cómo se ejecuta el mantenimiento, cómo se registra, quién puede certificarlo y qué hace aceptable una pieza, una reparación o una organización. La mayor parte de lo que un examinador puede preguntar sobre la vida real de hangar — y de lo que un auditor revisará en la vida real de hangar — vive en esta capa. Conocer los estándares es la diferencia entre hacer un trabajo y hacer un trabajo certificable.',
+    howWorks: [
+      'Un estándar se vuelve ley por incorporación: el reglamento lo nombra, y desde ese momento su texto obliga igual que el propio reglamento. Los estándares de aeronavegabilidad viven principalmente en el Airworthiness Manual de Transport Canada — los capítulos detrás de estos temas del examen cubren licencias, organizaciones y mantenimiento. La lista de temas es larga porque el sistema es completo: empieza por la maquinaria de apoyo — registro (7.0), directivas de aeronavegabilidad (8.0), el estándar de licencias de AME (9.0) y la organización de mantenimiento aprobada, la AMO (10.0) — y después pasa al trabajo en sí.',
+      'Los temas del medio son la gramática del mantenimiento. La ejecución del trabajo, la inspección y los programas de mantenimiento (maintenance schedules) definen cómo se hacen las tareas y cuándo; los ítems fuera de fase (out-of-phase) son las tareas con intervalos propios, controladas aparte para que nunca las trague el ciclo regular. Alrededor del trabajo están sus fronteras: el trabajo elemental (elementary work) es la lista corta de tareas simples que pueden hacerse fuera del sistema de licencias, mientras que el mantenimiento especializado (specialized maintenance) — trabajos como la soldadura y ciertos ensayos — solo puede ejecutarse y certificarse dentro de una capacidad aprobada. Las piezas tienen su propia disciplina: identificación, piezas prestadas (borrowed parts), piezas usadas y piezas de vida limitada (life-limited) cargan reglas cada una, porque una pieza sin identidad y sin historial no es una pieza que puedas instalar.',
+      'Los últimos temas tratan de la prueba. Las modificaciones y reparaciones deben seguir datos de diseño aprobados — el certificado de tipo y los certificados suplementarios de tipo (STC) son la identidad jurídica del diseño. Los registros técnicos son la memoria de la aeronave: qué se hizo, cuándo, quién lo hizo y cuánta vida queda en sus piezas limitadas. El peso y balanceo deben restablecerse cuando el mantenimiento los cambia. Y la liberación de mantenimiento (maintenance release) cierra cada trabajo: la certificación firmada de que el trabajo se ejecutó de acuerdo con los estándares aplicables. Una nota honesta sobre la propia lista: el tema 34.0 es un espacio reservado en la guía — no carga contenido, y no hay nada que estudiar en él. El tema 35.0, conocimiento general, existe para probar el mapa entero de una vez.',
+    ],
+    keyPoints: [
+      'Un estándar es ley, no orientación: incorporado por referencia, obliga exactamente como el reglamento que lo nombra.',
+      'La liberación de mantenimiento es el cierre jurídico de cada trabajo — sin liberación, no hay vuelo, no importa cómo haya sido el trabajo de llaves.',
+      'El registro es parte del trabajo. En este sistema, lo que no se registró no se hizo.',
+      'Una pieza necesita identidad y trazabilidad: sin papeles, no se instala — piezas prestadas y usadas incluidas.',
+      'Los límites de vida son paradas duras: una pieza de vida limitada sale en su límite, y los registros son lo que prueba la cuenta.',
+      'Conoce las fronteras del trabajo: mantenimiento elemental, común y especializado deciden quién puede hacerlo — y quién puede certificarlo.',
+    ],
+    readOriginal:
+      'Esta Brújula es una guía, no la fuente. La lectura obligatoria de esta materia son los propios estándares: los capítulos del Airworthiness Manual y los estándares detrás de los grupos de temas 7.0 a 35.0 de la lista de REGS en el Study and Reference Guide de Transport Canada para la licencia de Aircraft Maintenance Engineer (TP 14038E), leídos junto con los CARs que apoyan — ambos publicados gratis por Transport Canada. El tema 34.0 está reservado en esa lista y no tiene contenido para leer.',
+  },
+};
+
+// ---------------------------------------------------------------------
 // Registro de mundos e assuntos (agência → licença → assunto)
 // ---------------------------------------------------------------------
 
@@ -395,8 +554,8 @@ export const COMPASS_WORLDS: CompassWorld[] = [
     one: 'ame',
     emblem: '/emblems/ame.png',
     subjects: [
-      { key: 'cars', nameKey: 'cpSubjCars', gateKey: 'regs.core' },
-      { key: 'standards', nameKey: 'cpSubjStandards', gateKey: 'regs.core' },
+      { key: 'cars', nameKey: 'cpSubjCars', gateKey: 'regs.core', content: CARS_REGS },
+      { key: 'standards', nameKey: 'cpSubjStandards', gateKey: 'regs.core', content: STANDARDS_REGS },
     ],
   },
   // Futuro (quando os irmãos lançarem, entram como novas linhas):

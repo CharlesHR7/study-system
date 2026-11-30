@@ -16,6 +16,7 @@ import {
 import SafetyWireDiagram from '@/components/compass/SafetyWireDiagram';
 import FlightControlsDiagram from '@/components/compass/FlightControlsDiagram';
 import FourStrokeDiagram from '@/components/compass/FourStrokeDiagram';
+import CarsHierarchyDiagram from '@/components/compass/CarsHierarchyDiagram';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -209,6 +210,9 @@ export default function CompassSubjectClient({
               )}
               {content.illustration === 'four-stroke' && (
                 <FourStrokeDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
+              )}
+              {content.illustration === 'cars-hierarchy' && (
+                <CarsHierarchyDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
               )}
               {content.illustrationCaption && (
                 <figcaption className="mt-2 text-xs text-[#64748b]">
