@@ -46,7 +46,8 @@ export type CompassSubjectContent = {
     | 'five-stresses'
     | 'riveted-joint'
     | 'electrical-distribution'
-    | 'data-bus';
+    | 'data-bus'
+    | 'balloon-anatomy';
   /** Legenda da ilustração (com o crédito/proveniência). */
   illustrationCaption?: string;
 };
@@ -841,6 +842,96 @@ const AVIONICS_E: Record<Lang, CompassSubjectContent> = {
 };
 
 // ---------------------------------------------------------------------
+// Balloons — BREGS (onda final da Bússola AME, 30/nov/2026)
+// O banco tem UM conjunto só ("Balloon Regulations & Procedures",
+// 40 questões em 4 grupos de 10: definições/registro/autoridade de voo;
+// componentes e sistemas; manutenção, inspeção e aeronavegabilidade;
+// operações e manuseio em solo) — a Bússola cobre o que o banco tem,
+// sem prometer além dele (régua do levantamento). Ilustração: SIM —
+// a anatomia do balão (BalloonAnatomyDiagram), porque o grupo de
+// componentes testa a máquina parte por parte e quem nunca trabalhou
+// com balão precisa primeiro ver onde cada parte mora.
+// "Leia o original": TP 14038E (lista de balões) + os CARs + os
+// manuais do próprio balão. Sem paralelo da FAA na Biblioteca — o
+// texto diz isso abertamente, como no assunto CARs.
+// ---------------------------------------------------------------------
+
+const BREGS_BALLOONS: Record<Lang, CompassSubjectContent> = {
+  en: {
+    whatIs:
+      'BREGS is the balloon subject of the AME family — the guide to the B rating, the licence that covers manned free balloons. The study bank holds a single topic set, Balloon Regulations & Procedures, with 40 questions in four groups of ten: definitions, registration and flight authority; balloon components and systems; maintenance, inspection and airworthiness; and balloon operations and ground handling. It is the smallest subject in the house — and the only one where the aircraft has no engine, no wings and no steering, yet sits fully inside the same Canadian Aviation Regulations as every airliner.',
+    whatFor:
+      'A balloon looks like the simplest aircraft there is, and that is exactly the trap this subject disarms. In Canadian law a manned free balloon is an aircraft: it is registered, it flies under a flight authority, it is flown by a licensed pilot, and its maintenance is certified by an appropriately rated AME — for balloons, the holder of the balloon rating. The fabric, the tapes and the burner form a real structure with real limits — heat, load and weather — and the paperwork around them is the same legal machinery as for any other aircraft. This subject exists so the balloon rating holder can certify balloon work knowing both the machine and its rules.',
+    howWorks: [
+      'It starts with the legal frame. Under the CARs, a manned free balloon is an aircraft, so the whole system applies: registration in Canada with its nationality and registration marks displayed, a flight authority in effect before flight, and a used balloon bought abroad put on the Canadian register before it flies here. The pilot-in-command holds a balloon pilot licence. The limits that govern that specific balloon — maximum envelope temperature, maximum gross lift, wind limits — are not general knowledge: they are written in its flight manual, which is the law for that aircraft. Damage found beyond the flight manual\'s limits grounds the balloon until it is dealt with.',
+      'Then comes the machine itself, which the bank tests part by part. The envelope gives lift because the burner heats the air inside it: hot air is less dense than the air outside, and the difference carries the load. The load tapes are the envelope\'s skeleton — the vertical tapes that take the basket\'s load and spread it around the fabric. At the crown, the parachute top (the parachute valve) opens to vent hot air in a controlled way, and the rip panel empties the envelope quickly when deflating after landing. The burner burns propane from cylinders in the basket; a flame that goes out is relit by the pilot flame or the igniter. The scoop at the mouth helps direct air into the envelope, turning vents let the pilot rotate the balloon, and the basket is woven wicker because wicker is light, strong and flexible enough to absorb a hard landing.',
+      'Maintenance and operations close the set. Balloon maintenance is certified like any other: a maintenance release signed by the balloon-rated AME, inspections that keep it airworthy, and every task recorded in the journey log and technical records. The strength of the envelope fabric is verified with the grab test; repairs follow the balloon manufacturer\'s instructions; exceeding the maximum envelope temperature is serious because heat permanently weakens the fabric. A chafed or life-expired propane hose is replaced, a cylinder past its requalification date comes out of service, a hard landing calls for inspection before flying again, and a part-cut load tape makes the balloon unserviceable. In the air, the rules reflect what a balloon is: power-driven aircraft give way to balloons, because a balloon cannot steer away — alongside weather minima, oxygen requirements for high flights and the standard crew-fitness rules. On the ground the crew is part of the operation: cold inflation by fan before the burner is lit, the crown line held during inflation, and the retrieve crew following to recover balloon and passengers after landing.',
+    ],
+    keyPoints: [
+      'A balloon is an aircraft in law: registered, holding a flight authority, flown by a licensed pilot — the full CARs frame applies.',
+      'The flight manual is the law for that balloon: envelope temperature, gross lift and wind limits live there, not in general knowledge.',
+      'The envelope is the structure: load tapes carry the load, the grab test proves the fabric, and heat damage is permanent — respect the temperature limit.',
+      'Maintenance is certified maintenance: release signed by the balloon-rated AME, repairs to the manufacturer\'s instructions, everything recorded.',
+      'Propane is fuel and risk at once: hoses, cylinders and requalification dates are airworthiness items, not details.',
+      'A balloon cannot steer: power-driven aircraft give way to it, and weather and wind limits are its real flight controls.',
+    ],
+    readOriginal:
+      'This Compass is a guide, not the source. The required reading for this subject is Transport Canada\'s Study and Reference Guide for the Aircraft Maintenance Engineer licence (TP 14038E), balloon (BREGS) topic list — the single set "Balloon Regulations & Procedures" — together with the documents behind it: the Canadian Aviation Regulations (the definition of aircraft, registration and marks, flight authorities, personnel licensing and the operating rules) and the balloon\'s own flight manual and maintenance manual, where its limitations, inspection programme and repair methods live. One honest note: no FAA parallel is offered in the Hangar 101 Library for this subject — balloon material there is thin, and the Canadian documents govern this licence.',
+    illustration: 'balloon-anatomy',
+    illustrationCaption:
+      'Anatomy of a hot air balloon: envelope, load tapes, parachute top and rip panel above; burner and propane at the centre; the wicker basket below. Original illustration by Hangar 101.',
+  },
+  pt: {
+    whatIs:
+      'BREGS é a matéria de balões da família AME — o guia da habilitação B, a licença que cobre os balões livres tripulados. O banco de estudos tem um conjunto de tópicos só, Balloon Regulations & Procedures (Regulamentos e Procedimentos de Balões), com 40 questões em quatro grupos de dez: definições, registro e autoridade de voo; componentes e sistemas do balão; manutenção, inspeção e aeronavegabilidade; e operações de balão e manuseio em solo. É a menor matéria da casa — e a única em que a aeronave não tem motor, não tem asas e não tem direção, mas vive inteiramente dentro dos mesmos Canadian Aviation Regulations de qualquer avião de linha aérea.',
+    whatFor:
+      'O balão parece a aeronave mais simples que existe, e é exatamente essa a armadilha que esta matéria desarma. Na lei canadense, um balão livre tripulado é uma aeronave: ele é registrado, voa sob uma autoridade de voo, é pilotado por um piloto licenciado, e a manutenção dele é certificada por um AME com a habilitação apropriada — para balões, o titular da licença com a habilitação de balões. O tecido, as fitas e o queimador formam uma estrutura de verdade, com limites de verdade — calor, carga e tempo — e a papelada em volta deles é a mesma máquina jurídica de qualquer outra aeronave. Esta matéria existe para o titular da habilitação de balões certificar o trabalho em balões conhecendo a máquina e as regras que a regem.',
+    howWorks: [
+      'Começa pelo quadro jurídico. Nos CARs, um balão livre tripulado é uma aeronave, então o sistema inteiro se aplica: o balão é registrado no Canadá e exibe suas marcas de nacionalidade e registro, só voa com uma autoridade de voo em vigor, e um balão usado comprado fora e trazido ao Canadá precisa entrar no registro canadense antes de voar aqui. O piloto em comando tem licença de piloto de balão. E os limites que regem aquele balão específico — temperatura máxima do envelope, sustentação bruta máxima (gross lift), limites de vento — não são conhecimento geral: estão escritos no manual de voo dele, que é a lei daquela aeronave. Dano encontrado além dos limites do manual de voo tira o balão de voo até ser resolvido.',
+      'Depois vem a máquina em si, que o banco testa parte por parte. O envelope sustenta porque o queimador aquece o ar dentro dele: o ar quente é menos denso que o ar de fora, e a diferença carrega a carga. As fitas de carga (load tapes) são o esqueleto do envelope — as fitas verticais que recebem a carga do cesto e a espalham pelo tecido. Na coroa, o topo de paraquedas (parachute top, a válvula de paraquedas) se abre para ventilar o ar quente de forma controlada, e o painel de rasgo (rip panel) pode esvaziar o envelope depressa na desinflação depois do pouso. O queimador queima propano carregado em cilindros no cesto, e a chama que apaga é normalmente reacendida pela chama-piloto ou pelo ignitor. A concha (scoop) na boca ajuda a dirigir o ar para dentro do envelope, as janelas de rotação (turning vents) permitem ao piloto girar o balão, e o cesto é de vime trançado porque o vime é leve, forte e flexível o bastante para absorver o choque de um pouso duro.',
+      'Manutenção e operações fecham o conjunto. A manutenção de balão é certificada como qualquer outra: liberação de manutenção (maintenance release) assinada pelo AME com a habilitação de balões, inspeções que mantêm o balão aeronavegável, e cada tarefa registrada no diário de bordo (journey log) e nos registros técnicos. A resistência do tecido do envelope é verificada pelo teste de garra (grab test); os reparos seguem as instruções do fabricante do balão; ultrapassar a temperatura máxima do envelope é grave porque o calor enfraquece o tecido de forma permanente. Mangueira de propano desgastada ou vencida é substituída, cilindro fora da data de requalificação sai de serviço, pouso duro pede inspeção antes do próximo voo, e fita de carga cortada parcialmente torna o balão indisponível. No ar, as regras refletem o que um balão é: aeronaves motorizadas dão passagem aos balões, porque um balão não consegue desviar — e há mínimos meteorológicos, exigências de oxigênio para voos altos e as regras padrão de aptidão da tripulação. Em solo, a equipe faz parte da operação: inflação a frio com ventilador antes de acender o queimador, a corda da coroa (crown line) segurada durante a inflação, e a equipe de resgate (retrieve crew) acompanhando o voo para recolher balão e passageiros depois do pouso.',
+    ],
+    keyPoints: [
+      'Balão é aeronave na lei: registrado, com autoridade de voo, pilotado por piloto licenciado — o quadro inteiro dos CARs se aplica.',
+      'O manual de voo é a lei daquele balão: temperatura do envelope, sustentação bruta e limites de vento moram lá, não no conhecimento geral.',
+      'O envelope é a estrutura: as fitas de carga carregam a carga, o grab test prova o tecido, e dano por calor é permanente — respeite o limite de temperatura.',
+      'Manutenção é manutenção certificada: liberação assinada pelo AME habilitado em balões, reparos pelas instruções do fabricante, tudo registrado.',
+      'Propano é combustível e risco ao mesmo tempo: mangueiras, cilindros e datas de requalificação são itens de aeronavegabilidade, não detalhes.',
+      'Balão não tem direção: aeronave motorizada dá passagem a ele, e tempo e limites de vento são os verdadeiros comandos de voo dele.',
+    ],
+    readOriginal:
+      'Esta Bússola é um guia, não a fonte. A leitura obrigatória desta matéria é o Study and Reference Guide da Transport Canada para a licença de Aircraft Maintenance Engineer (TP 14038E), lista de tópicos de balões (BREGS) — o conjunto único "Balloon Regulations & Procedures" — junto com os documentos por trás dele: os Canadian Aviation Regulations (a definição de aeronave, registro e marcas, autoridades de voo, licenciamento de pessoal e as regras de operação) e os manuais do próprio balão — o manual de voo e o manual de manutenção, onde moram as limitações, o programa de inspeção e os métodos de reparo dele. Uma nota honesta: esta matéria não oferece paralelo da FAA na Biblioteca do Hangar 101 — o material de balões lá é escasso, e os documentos canadenses regem esta licença de qualquer forma.',
+    illustration: 'balloon-anatomy',
+    illustrationCaption:
+      'Anatomia de um balão de ar quente: envelope, fitas de carga, topo de paraquedas e painel de rasgo em cima; queimador e propano no centro; o cesto de vime embaixo. Ilustração original do Hangar 101.',
+  },
+  es: {
+    whatIs:
+      'BREGS es la materia de globos de la familia AME — la guía de la habilitación B, la licencia que cubre los globos libres tripulados. El banco de estudio tiene un solo conjunto de temas, Balloon Regulations & Procedures (Reglamentos y Procedimientos de Globos), con 40 preguntas en cuatro grupos de diez: definiciones, registro y autoridad de vuelo; componentes y sistemas del globo; mantenimiento, inspección y aeronavegabilidad; y operaciones de globo y manejo en tierra. Es la materia más pequeña de la casa — y la única en que la aeronave no tiene motor, no tiene alas y no tiene dirección, pero vive por completo dentro de los mismos Canadian Aviation Regulations que cualquier avión de línea.',
+    whatFor:
+      'El globo parece la aeronave más simple que existe, y esa es exactamente la trampa que esta materia desarma. En la ley canadiense, un globo libre tripulado es una aeronave: está registrado, vuela bajo una autoridad de vuelo, lo pilota un piloto con licencia, y su mantenimiento lo certifica un AME con la habilitación apropiada — para globos, el titular de la licencia con la habilitación de globos. La tela, las cintas y el quemador forman una estructura real, con límites reales — calor, carga y tiempo — y el papeleo que los rodea es la misma maquinaria legal que para cualquier otra aeronave. Esta materia existe para que el titular de la habilitación de globos certifique el trabajo en globos conociendo la máquina y las reglas que la rigen.',
+    howWorks: [
+      'Empieza por el marco legal. En los CARs, un globo libre tripulado es una aeronave, así que se aplica todo el sistema: el globo se registra en Canadá y exhibe sus marcas de nacionalidad y registro, solo vuela con una autoridad de vuelo vigente, y un globo usado comprado en el extranjero y traído a Canadá debe entrar en el registro canadiense antes de volar aquí. El piloto al mando tiene licencia de piloto de globo. Y los límites que rigen ese globo específico — temperatura máxima de la envolvente, sustentación bruta máxima (gross lift), límites de viento — no son conocimiento general: están escritos en su manual de vuelo, que es la ley de esa aeronave. Un daño encontrado más allá de los límites del manual de vuelo deja el globo en tierra hasta resolverlo.',
+      'Después viene la máquina en sí, que el banco examina parte por parte. La envolvente sustenta porque el quemador calienta el aire dentro de ella: el aire caliente es menos denso que el aire de fuera, y la diferencia carga el peso. Las cintas de carga (load tapes) son el esqueleto de la envolvente — las cintas verticales que reciben la carga de la barquilla y la reparten por la tela. En la corona, el paracaídas superior (parachute top, la válvula de paracaídas) se abre para ventilar el aire caliente de forma controlada, y el panel de desgarro (rip panel) puede vaciar la envolvente rápidamente al desinflar después del aterrizaje. El quemador quema propano llevado en cilindros en la barquilla, y la llama que se apaga se reenciende normalmente con la llama piloto o el encendedor. La pala (scoop) en la boca ayuda a dirigir el aire hacia dentro de la envolvente, las ventanas de rotación (turning vents) permiten al piloto girar el globo, y la barquilla es de mimbre tejido porque el mimbre es ligero, fuerte y flexible para absorber el golpe de un aterrizaje duro.',
+      'Mantenimiento y operaciones cierran el conjunto. El mantenimiento de globos se certifica como cualquier otro: liberación de mantenimiento (maintenance release) firmada por el AME con la habilitación de globos, inspecciones que mantienen el globo aeronavegable, y cada tarea registrada en el diario de a bordo (journey log) y en los registros técnicos. La resistencia de la tela de la envolvente se verifica con la prueba de agarre (grab test); las reparaciones siguen las instrucciones del fabricante del globo; superar la temperatura máxima de la envolvente es grave porque el calor debilita la tela de forma permanente. Una manguera de propano rozada o vencida se reemplaza, un cilindro fuera de su fecha de recalificación sale de servicio, un aterrizaje duro exige inspección antes del próximo vuelo, y una cinta de carga cortada parcialmente deja el globo fuera de servicio. En el aire, las reglas reflejan lo que un globo es: las aeronaves motorizadas ceden el paso a los globos, porque un globo no puede apartarse — y hay mínimos meteorológicos, requisitos de oxígeno para vuelos altos y las reglas estándar de aptitud de la tripulación. En tierra, la tripulación es parte de la operación: inflado en frío con ventilador antes de encender el quemador, la cuerda de la corona (crown line) sujeta durante el inflado, y el equipo de recuperación (retrieve crew) siguiendo el vuelo para recoger globo y pasajeros tras el aterrizaje.',
+    ],
+    keyPoints: [
+      'El globo es una aeronave en la ley: registrado, con autoridad de vuelo, pilotado por un piloto con licencia — se aplica todo el marco de los CARs.',
+      'El manual de vuelo es la ley de ese globo: temperatura de la envolvente, sustentación bruta y límites de viento viven ahí, no en el conocimiento general.',
+      'La envolvente es la estructura: las cintas de carga cargan el peso, el grab test prueba la tela, y el daño por calor es permanente — respeta el límite de temperatura.',
+      'El mantenimiento es mantenimiento certificado: liberación firmada por el AME habilitado en globos, reparaciones según las instrucciones del fabricante, todo registrado.',
+      'El propano es combustible y riesgo a la vez: mangueras, cilindros y fechas de recalificación son ítems de aeronavegabilidad, no detalles.',
+      'El globo no tiene dirección: la aeronave motorizada le cede el paso, y el tiempo y los límites de viento son sus verdaderos mandos de vuelo.',
+    ],
+    readOriginal:
+      'Esta Brújula es una guía, no la fuente. La lectura obligatoria de esta materia es el Study and Reference Guide de Transport Canada para la licencia de Aircraft Maintenance Engineer (TP 14038E), lista de temas de globos (BREGS) — el conjunto único "Balloon Regulations & Procedures" — junto con los documentos detrás de él: los Canadian Aviation Regulations (la definición de aeronave, registro y marcas, autoridades de vuelo, licencias del personal y las reglas de operación) y los manuales del propio globo — el manual de vuelo y el manual de mantenimiento, donde viven sus limitaciones, su programa de inspección y sus métodos de reparación. Una nota honesta: esta materia no ofrece un paralelo de la FAA en la Biblioteca de Hangar 101 — el material de globos allí es escaso, y los documentos canadienses rigen esta licencia de todos modos.',
+    illustration: 'balloon-anatomy',
+    illustrationCaption:
+      'Anatomía de un globo aerostático: envolvente, cintas de carga, paracaídas superior y panel de desgarro arriba; quemador y propano en el centro; la barquilla de mimbre abajo. Ilustración original de Hangar 101.',
+  },
+};
+
+// ---------------------------------------------------------------------
 // Registro de mundos e assuntos (agência → licença → assunto)
 // ---------------------------------------------------------------------
 
@@ -913,7 +1004,9 @@ export const COMPASS_WORLDS: CompassWorld[] = [
     key: 'balloons',
     one: 'ame',
     emblem: '/emblems/ame.png',
-    subjects: [{ key: 'bregs', nameKey: 'cpSubjBregs', gateKey: 'balloons.bregs' }],
+    subjects: [
+      { key: 'bregs', nameKey: 'cpSubjBregs', gateKey: 'balloons.bregs', content: BREGS_BALLOONS },
+    ],
   },
   {
     key: 'regs',
