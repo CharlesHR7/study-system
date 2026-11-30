@@ -306,14 +306,14 @@ export default function HomePage() {
           <div className="grid gap-4 md:grid-cols-3 items-start">
             <PlanCard
               title={t('hmPlanLicence')}
-              price="C$129"
+              price="C$128.20"
               subtitle={t('prSub99')}
               monthly={t('prOrMonthly1199')}
               features={[t('prF1'), t('prF2'), t('prF3'), t('prF4')]}
             />
             <PlanCard
               title={t('hmPlanBundle')}
-              price="C$249"
+              price="C$248.20"
               subtitle={t('prSub199')}
               monthly={t('prOrMonthly2199')}
               highlight
@@ -321,21 +321,21 @@ export default function HomePage() {
             />
             <PlanCard
               title={t('hmPlanRegs')}
-              price="C$49"
+              price="C$48.40"
               subtitle={t('prSub39')}
               monthly={t('prOrMonthly499')}
               features={[t('prF9'), t('prF10'), t('prF11')]}
             />
             <PlanCard
               title={t('hmPlanBalloons')}
-              price="C$49"
+              price="C$48.40"
               subtitle={t('prSub39')}
               monthly={t('prOrMonthly499')}
               features={[t('prF12'), t('prF2'), t('prF11')]}
             />
             <PlanCard
               title={t('hmPlanLogbook')}
-              price={`C$49 ${t('prPerYear')}`}
+              price={`C$48.20 ${t('prPerYear')}`}
               subtitle={t('prSubLogbook')}
               features={[t('prF13'), t('prF14'), t('prF15')]}
             />
@@ -400,7 +400,7 @@ export default function HomePage() {
           </div>
           <div className="text-center md:text-right space-y-2">
             <div className="font-mono text-3xl font-bold text-[#0d213f]">
-              C$49<span className="text-base text-[#64748b]">{t('prPerYear')}</span>
+              C$48.20<span className="text-base text-[#64748b]">{t('prPerYear')}</span>
             </div>
             <div className="text-xs text-[#64748b]">{t('hmLogIncluded')}</div>
             <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
@@ -456,7 +456,7 @@ export default function HomePage() {
             <div className="w-full md:w-[380px]">
               <PlanCard
                 title={t('hmFamCardTitle')}
-                price="C$39"
+                price="C$38.40"
                 subtitle={t('hmFamCardSub')}
                 highlight
                 features={[

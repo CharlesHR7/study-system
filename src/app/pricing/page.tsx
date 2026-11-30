@@ -166,7 +166,7 @@ export default function PricingPage() {
         <div className="grid gap-4 lg:grid-cols-3 items-start">
           <Plan
             title={t('hmPlanLicence')}
-            price="C$129"
+            price="C$128.20"
             subtitle={t('prSub99')}
             monthly={t('prOrMonthly1199')}
             features={[
@@ -178,7 +178,7 @@ export default function PricingPage() {
           />
           <Plan
             title={t('hmPlanBundle')}
-            price="C$249"
+            price="C$248.20"
             subtitle={t('prSub199')}
             monthly={t('prOrMonthly2199')}
             highlight
@@ -191,7 +191,7 @@ export default function PricingPage() {
           />
           <Plan
             title={t('hmPlanRegs')}
-            price="C$49"
+            price="C$48.40"
             subtitle={t('prSub39')}
             monthly={t('prOrMonthly499')}
             features={[
@@ -202,7 +202,7 @@ export default function PricingPage() {
           />
           <Plan
             title={t('hmPlanBalloons')}
-            price="C$49"
+            price="C$48.40"
             subtitle={t('prSub39')}
             monthly={t('prOrMonthly499')}
             features={[
@@ -213,7 +213,7 @@ export default function PricingPage() {
           />
           <Plan
             title={t('hmPlanLogbook')}
-            price={`C$49 ${t('prPerYear')}`}
+            price={`C$48.20 ${t('prPerYear')}`}
             subtitle={t('prSubLogbook')}
             features={[
               t('prF13'),

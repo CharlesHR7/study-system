@@ -31,8 +31,8 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
 export const SUBSCRIPTION_LICENCES = ['logbook'];
 
 // Opção MENSAL dos passes de licença (decisão do Charles, 28/nov/2026:
-// mensal PRÉ-beta, ao lado do passe único — preços fundador M/E/S C$11,99,
-// Balloons/REGS C$4,99, Bundle C$21,99). Sem a env definida, o checkout
+// mensal PRÉ-beta, ao lado do passe único — preços fundador M/E/S C$11,20,
+// Balloons/REGS C$4,40, Bundle C$21,20). Sem a env definida, o checkout
 // responde "monthly not available" e a UI degrada sem quebrar (padrão FamGate).
 // FAM One e logbook NÃO têm mensal: FAM é compra única e o logbook já é
 // assinatura anual.

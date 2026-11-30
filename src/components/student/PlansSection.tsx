@@ -24,21 +24,21 @@ type PlanTier = 'basic' | 'standard' | 'premium';
 // Preços FUNDADOR exibidos nos botões (espelham os price IDs configurados
 // no servidor/Vercel — o valor cobrado é sempre o do Stripe).
 const ONE_TIME_PRICE: Record<BuyTarget, string> = {
-  m: 'C$99',
-  e: 'C$99',
-  s: 'C$99',
-  balloons: 'C$39',
-  regs: 'C$39',
-  bundle: 'C$199',
+  m: 'C$98.40',
+  e: 'C$98.40',
+  s: 'C$98.40',
+  balloons: 'C$38.20',
+  regs: 'C$38.20',
+  bundle: 'C$198.40',
 };
 
 const MONTHLY_PRICE: Record<BuyTarget, string> = {
-  m: 'C$11.99',
-  e: 'C$11.99',
-  s: 'C$11.99',
-  balloons: 'C$4.99',
-  regs: 'C$4.99',
-  bundle: 'C$21.99',
+  m: 'C$11.20',
+  e: 'C$11.20',
+  s: 'C$11.20',
+  balloons: 'C$4.40',
+  regs: 'C$4.40',
+  bundle: 'C$21.20',
 };
 
 // Licence homes (kept in the data model; navigation to them lives on
