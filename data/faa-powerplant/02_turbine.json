@@ -1,0 +1,4218 @@
+[
+  {
+    "id": "FAA-PWR-02-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the defining structural difference between gas turbine and reciprocating engine operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The gas turbine devotes separate sections to intake, compression, combustion, and exhaust, and all functions occur simultaneously and continuously; in a reciprocating engine all four share one combustion chamber in turn."
+      },
+      {
+        "id": "B",
+        "text": "The gas turbine has no combustion section."
+      },
+      {
+        "id": "C",
+        "text": "The reciprocating engine performs all functions simultaneously."
+      },
+      {
+        "id": "D",
+        "text": "The gas turbine compresses air in the exhaust section."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Gas turbine: separate sections for each function, all performed simultaneously without interruption."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Because each turbine function has its own section, the gas turbine runs as a continuous-flow machine, unlike the intermittent cycle in a single reciprocating cylinder.",
+      "whyOthersAreWrong": {
+        "B": "Combustion has its own dedicated section in a gas turbine.",
+        "C": "In a reciprocating engine each function must have exclusive occupancy of the chamber during its part of the cycle.",
+        "D": "Compression occurs in the compressor section, ahead of combustion."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "List the major sections of a typical gas turbine engine in airflow order, including the accessory section.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compressor, air inlet, turbine, combustion, exhaust."
+      },
+      {
+        "id": "B",
+        "text": "Air inlet, compressor section, combustion section, turbine section, exhaust section, and accessory section, plus the systems for starting, lubrication, fuel supply, and auxiliary purposes."
+      },
+      {
+        "id": "C",
+        "text": "Air inlet, combustion, compressor, exhaust, turbine."
+      },
+      {
+        "id": "D",
+        "text": "Turbine, compressor, combustion, inlet, exhaust."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Typical gas turbine: air inlet, compressor, combustion, turbine, exhaust, accessory sections, plus starting/lubrication/fuel/auxiliary systems."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Air flows inlet to compressor to combustion to turbine to exhaust; accessories and support systems (starting, lubrication, fuel, anti-icing, cooling, pressurization) complete the engine.",
+      "whyOthersAreWrong": {
+        "A": "The inlet precedes the compressor, and combustion precedes the turbine.",
+        "C": "Air must be compressed before combustion and expanded through the turbine after it.",
+        "D": "The turbine is driven by combustion gases; it cannot be first in the flow path."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What single design factor most influences a gas turbine engine's construction features?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The type of exhaust nozzle fitted."
+      },
+      {
+        "id": "B",
+        "text": "The number of accessories on the gearbox."
+      },
+      {
+        "id": "C",
+        "text": "The type of compressor (or compressors) for which the engine is designed."
+      },
+      {
+        "id": "D",
+        "text": "The fuel grade the engine burns."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "The greatest single factor influencing gas turbine construction features is the type of compressor(s) designed for the engine."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states this directly: compressor type drives the engine's construction features, and component nomenclature varies slightly by manufacturer.",
+      "whyOthersAreWrong": {
+        "A": "Nozzle design matters to performance, but compressor type is the greatest single construction influence.",
+        "B": "Accessories are mounted to suit the engine; they do not define its basic construction.",
+        "D": "Fuel type does not determine the engine's construction features."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Name the four types of gas turbine engines used to propel and power aircraft.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Turbofan, ramjet, pulse jet, and turboprop."
+      },
+      {
+        "id": "B",
+        "text": "Turbojet, turbofan, reciprocating, and turboshaft."
+      },
+      {
+        "id": "C",
+        "text": "Turboprop, turboshaft, diesel, and turbofan."
+      },
+      {
+        "id": "D",
+        "text": "Turbofan, turboprop, turboshaft, and turbojet."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Four gas turbine types: turbofan, turboprop, turboshaft, and turbojet."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "These four make up the gas turbine family in current aircraft use; the pure turbojet's use is now very limited because of noise and fuel consumption near Mach 0.8.",
+      "whyOthersAreWrong": {
+        "A": "Ramjets and pulse jets are not among the four gas turbine types listed.",
+        "B": "Reciprocating engines are piston engines, not gas turbines.",
+        "C": "Diesel is a reciprocating cycle type, not a gas turbine type."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a two-spool turbofan, what does each spool contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The low-pressure spool contains the fan(s) and the turbine stages that drive them; the high-pressure spool contains the high-pressure compressor, its shaft, and its turbines, forming the core where the combustion section is located."
+      },
+      {
+        "id": "B",
+        "text": "Both spools contain identical compressors for redundancy."
+      },
+      {
+        "id": "C",
+        "text": "The high-pressure spool contains the fan and the low-pressure spool the core compressor."
+      },
+      {
+        "id": "D",
+        "text": "A spool is only a turbine with no compressor."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Two-spool turbofan: low-pressure spool = fan(s) plus driving turbines; high-pressure spool = HPC, shaft, turbines (the core, with combustion section)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "A spool is a compressor, shaft, and the turbines driving that compressor; splitting the engine into two independent spools lets each run at its own best speed.",
+      "whyOthersAreWrong": {
+        "B": "The spools have different roles: fan/low-pressure versus high-pressure core.",
+        "C": "The fan belongs to the low-pressure spool; the high-pressure spool is the core.",
+        "D": "A spool by definition includes compressor, shaft, and driving turbines."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compute the bypass ratio for a turbofan with 400 lb/sec of fan flow and 50 lb/sec of core flow.",
+    "options": [
+      {
+        "id": "A",
+        "text": "5:1."
+      },
+      {
+        "id": "B",
+        "text": "8:1. Bypass ratio = fan bypass flow / core flow = 400 / 50 = 8, expressed as 8:1."
+      },
+      {
+        "id": "C",
+        "text": "0.125:1."
+      },
+      {
+        "id": "D",
+        "text": "450:1."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Bypass ratio = fan bypass airflow (lb/sec) / core airflow (lb/sec); handbook example 100/20 = 5:1."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Bypass ratio compares the air that bypasses the core with the air passing through it, both in lb/sec.",
+      "whyOthersAreWrong": {
+        "A": "5:1 is the handbook example (100 lb/sec fan over 20 lb/sec core); here 400/50 = 8.",
+        "C": "That inverts the ratio (50/400); bypass ratio is fan flow over core flow.",
+        "D": "450 is the sum of the flows, not their ratio."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does a low-bypass turbofan gain extra thrust for short periods in military service?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By bypassing more air around the core."
+      },
+      {
+        "id": "B",
+        "text": "By shutting down the core and running on fan air alone."
+      },
+      {
+        "id": "C",
+        "text": "An augmenter (afterburner) sprays and burns extra fuel in the exhaust system using additional fuel nozzles and a flame holder, giving large thrust increases for short amounts of time."
+      },
+      {
+        "id": "D",
+        "text": "By reversing the fan pitch."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Low-bypass turbofans use augmenters/afterburners: extra fuel nozzles and a flame holder in the exhaust give large short-term thrust increases."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Low-bypass engines used above Mach 0.8 in military aircraft use afterburning; a variable-area exhaust nozzle must open when the afterburner is selected because of the increased mass flow.",
+      "whyOthersAreWrong": {
+        "A": "Increasing bypass is the high-bypass turbofan approach, not afterburning.",
+        "B": "The core (gas generator) must keep running to drive the fan.",
+        "D": "Fan reversal is a thrust-reverser function for landing, not an afterburner thrust increase."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the Brayton cycle, and what are its four events?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A four-stroke piston cycle of intake, compression, power, and exhaust in one cylinder."
+      },
+      {
+        "id": "B",
+        "text": "A constant-volume cycle where pressure rises sharply during combustion."
+      },
+      {
+        "id": "C",
+        "text": "A two-stroke cycle completed in one revolution."
+      },
+      {
+        "id": "D",
+        "text": "The thermodynamic cycle of the gas turbine: a variable-volume, constant-pressure (continuous combustion) cycle whose four continuous events are intake, compression, expansion (including power), and exhaust."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Brayton cycle: variable-volume constant-pressure (continuous combustion) cycle; events are intake, compression, expansion, and exhaust."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "In the Brayton cycle, combustion in the burner section raises temperature at relatively constant pressure with a marked increase in volume, unlike the reciprocating engine's intermittent constant-volume burning.",
+      "whyOthersAreWrong": {
+        "A": "That is the Otto four-stroke cycle; the Brayton cycle is continuous and constant-pressure.",
+        "B": "Brayton combustion is at relatively constant pressure; constant-volume describes the reciprocating ideal.",
+        "C": "The Brayton cycle is a continuous-flow cycle, not a piston stroke cycle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-009",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "State the jet thrust formula and compute thrust for 80 lb/sec of airflow accelerated from 500 ft/sec to 900 ft/sec.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fn = Ms(V2 - V1)/G = 80 x (900 - 500) / 32.2 = 32,000 / 32.2, about 994 lb of thrust."
+      },
+      {
+        "id": "B",
+        "text": "About 621 lb."
+      },
+      {
+        "id": "C",
+        "text": "About 32,000 lb."
+      },
+      {
+        "id": "D",
+        "text": "About 249 lb."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Jet thrust Fn = Ms(V2 - V1)/G, with G = 32.2 ft/sec^2 (handbook example: 100 lb/sec, 600 to 800 ft/sec = 621 lb)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Thrust equals the force needed to accelerate the air mass: mass flow times velocity change divided by the gravitational constant 32.2 ft/sec^2.",
+      "whyOthersAreWrong": {
+        "B": "621 lb is the handbook example (100 lb/sec, 600 to 800 ft/sec); here the velocity change is 400 ft/sec on 80 lb/sec.",
+        "C": "32,000 is the numerator before dividing by G = 32.2.",
+        "D": "249 results from using a velocity change of 100 ft/sec instead of 400."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-010",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Using F = MA/G, what force accelerates a 100-lb mass at 64.4 ft/sec^2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 lb."
+      },
+      {
+        "id": "B",
+        "text": "200 lb. F = 100 x 64.4 / 32.2 = 6,440 / 32.2 = 200 lb."
+      },
+      {
+        "id": "C",
+        "text": "6,440 lb."
+      },
+      {
+        "id": "D",
+        "text": "50 lb."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Newton's second law as used for thrust: F = MA/G, G = 32.2 ft/sec^2 (handbook example: 50 lb at 100 ft/sec^2 = 155 lb)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Force is proportional to mass times acceleration; the ratio uses G = 32.2 ft/sec^2 as the comparison, so an acceleration of twice G on 100 lb needs 200 lb of force.",
+      "whyOthersAreWrong": {
+        "A": "100 lb would accelerate the mass at 32.2 ft/sec^2 (1 G), not 64.4.",
+        "C": "6,440 is the un-divided product of mass and acceleration.",
+        "D": "50 lb would give only 16.1 ft/sec^2 on a 100-lb mass."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-011",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the two methods of increasing gas turbine thrust, and why does thrust tend to stay nearly constant as aircraft speed first rises?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase fuel temperature and decrease airflow."
+      },
+      {
+        "id": "B",
+        "text": "Thrust falls to zero as soon as the aircraft moves."
+      },
+      {
+        "id": "C",
+        "text": "Increase mass airflow through the engine or increase gas velocity. Rising aircraft speed raises V1 (reducing the velocity difference), but more air enters the engine and jet velocity increases, so net thrust stays almost constant."
+      },
+      {
+        "id": "D",
+        "text": "Only increasing rpm can raise thrust, with no aerodynamic effects."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Thrust can be increased by increasing mass airflow or gas velocity; net thrust stays almost constant with airspeed as airflow and jet velocity rise."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The thrust formula shows both levers directly: Ms and (V2 - V1). Ram effect adds a further recovery of thrust at higher speeds.",
+      "whyOthersAreWrong": {
+        "A": "Decreasing airflow reduces mass flow and thrust; the methods are more mass flow or more velocity.",
+        "B": "Net thrust is almost constant with increased airspeed because airflow and jet velocity rise.",
+        "D": "Mass flow and gas velocity are the two methods; inlet ram and aircraft speed both affect the result."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-012",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Apply Bernoulli's principle to turbine engine ducts: what does a convergent duct do, and where is each duct type used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A convergent duct decreases velocity and increases pressure."
+      },
+      {
+        "id": "B",
+        "text": "Both duct types increase velocity and pressure together."
+      },
+      {
+        "id": "C",
+        "text": "The diffuser is a convergent section that speeds air into the burners."
+      },
+      {
+        "id": "D",
+        "text": "A convergent duct increases velocity and decreases pressure; a divergent duct decreases velocity and increases pressure. Convergent is used for the exhaust nozzle, divergent in the compressor/diffuser path where air slows and pressurizes."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Bernoulli in engines: convergent duct increases velocity, decreases pressure (exhaust nozzle); divergent duct decreases velocity, increases pressure (diffuser)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Bernoulli: where stream velocity increases, pressure decreases. The engine's diffuser is the divergent section after the compressor that slows discharge air and raises its pressure before combustion.",
+      "whyOthersAreWrong": {
+        "A": "That describes a divergent duct; convergent does the opposite.",
+        "B": "Velocity and pressure trade against each other per Bernoulli's principle.",
+        "C": "The diffuser is divergent; air must slow before the flame area or the flame could be extinguished."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-013",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What three factors determine the amount of air passing through a gas turbine engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compressor speed (rpm), the forward speed of the aircraft, and the density of the ambient air."
+      },
+      {
+        "id": "B",
+        "text": "Fuel flow, exhaust temperature, and oil pressure."
+      },
+      {
+        "id": "C",
+        "text": "Fan diameter alone."
+      },
+      {
+        "id": "D",
+        "text": "Altitude only, through pressure lapse rate."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Airflow through the engine depends on compressor rpm, aircraft forward speed, and ambient air density."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Mass airflow depends on how fast the compressor turns, how fast the aircraft moves air into the inlet, and how dense that air is; the inlet must deliver air to the compressor free of turbulence with minimum ram pressure loss.",
+      "whyOthersAreWrong": {
+        "B": "Those are engine operating parameters, not the three airflow factors listed.",
+        "C": "Fan size matters to a turbofan, but the listed factors are rpm, forward speed, and ambient density.",
+        "D": "Altitude acts through density, one of three factors, not the only one."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-014",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must supersonic inlet air be slowed below Mach 1 before entering the engine, and how is that done?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase thrust by raising inlet Mach number above 1."
+      },
+      {
+        "id": "B",
+        "text": "Supersonic airflow inside the engine would destroy it, so supersonic inlets use convergent and divergent duct shaping to control the flow and drop it to subsonic speed before entry."
+      },
+      {
+        "id": "C",
+        "text": "Because compressors cannot rotate at supersonic tip speeds under any design."
+      },
+      {
+        "id": "D",
+        "text": "Slowing is done by closing the inlet completely at Mach 1."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Supersonic inlets use convergent/divergent ducts to slow incoming air to below Mach 1; supersonic flow in the engine would destroy it."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Military aircraft may fly above Mach 1, but engine internal flow must stay below Mach 1; divided entrances with short ducts also minimize pressure drop from skin friction.",
+      "whyOthersAreWrong": {
+        "A": "Internal supersonic flow would destroy the engine; it must be slowed, not raised.",
+        "C": "The handbook's stated reason is that supersonic airflow in the engine would destroy the engine.",
+        "D": "Shaped convergent/divergent ducts slow the air; the inlet stays open to feed the engine."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-015",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is a turbofan inlet protected against ice, and what else does the inlet do for noise?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electric heating elements only, with no bleed air."
+      },
+      {
+        "id": "B",
+        "text": "Ice is allowed to form and is removed by fan impact."
+      },
+      {
+        "id": "C",
+        "text": "Warm air bled from the engine compressor is ducted through the inlet (and through inlet guide vanes if fitted) to prevent ice forming and breaking loose into the fan; the inlet also contains sound-reducing material that absorbs fan noise."
+      },
+      {
+        "id": "D",
+        "text": "The inlet has no noise treatment; noise is handled only at the exhaust."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbofan inlet anti-icing uses warm compressor bleed air ducted through the inlet (and guide vanes); the inlet also contains sound-absorbing material."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Ice chunks shed from an unprotected inlet lip could damage the huge front fan, so compressor bleed air anti-ices the inlet; acoustic material in the inlet quiets fan noise.",
+      "whyOthersAreWrong": {
+        "A": "The handbook describes warm compressor bleed air ducted through the inlet.",
+        "B": "The purpose of the bleed air is to prevent ice forming and breaking loose into the fan.",
+        "D": "The inlet contains sound-reducing materials that absorb fan noise."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-016",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.A",
+    "faaTopicTitle": "Turbine Engine Types & Operating Theory",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.A",
+        "title": "Turbine Engine Types & Operating Theory"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the accessory section's primary and secondary functions on a gas turbine engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its primary function is to store fuel for starting."
+      },
+      {
+        "id": "B",
+        "text": "It exists only to enclose the exhaust cone."
+      },
+      {
+        "id": "C",
+        "text": "Accessories are driven by the low-pressure fan shaft on all engines."
+      },
+      {
+        "id": "D",
+        "text": "Primarily it provides mounting space for accessories needed for engine operation and control (plus aircraft accessories such as generators and hydraulic pumps); secondarily it can act as an oil reservoir or sump and houses the accessory drive and reduction gears."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Accessory section: mounts engine/aircraft accessories; also may serve as oil reservoir/sump and houses accessory drive gears. Gear train driven by the HP compressor via tower shaft."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.A",
+        "locator": "FAA-S-ACS-1 AMP.II.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "On turbofans the accessories sit on an accessory gearbox usually at the bottom of the engine, driven from the high-pressure compressor through a tower shaft; on most turboprops and turboshafts the accessory cases mount at the back of the engine.",
+      "whyOthersAreWrong": {
+        "A": "Fuel storage is an airframe function; the accessory section mounts accessories and may hold oil, not fuel.",
+        "B": "The exhaust cone belongs to the exhaust section, not the accessory section.",
+        "C": "The gear train is driven by the high-pressure compressor through an accessory drive (tower) shaft."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-017",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the two principal compressor types in gas turbine engines, and how does each move the air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Centrifugal flow, which picks up air and accelerates it outward by centrifugal action, and axial flow, which compresses air while it continues in its original (axial) direction of flow."
+      },
+      {
+        "id": "B",
+        "text": "Radial flow and cross flow."
+      },
+      {
+        "id": "C",
+        "text": "Centrifugal flow compresses air along the axis; axial flow throws it outward."
+      },
+      {
+        "id": "D",
+        "text": "Positive displacement and rotary vane."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Two principal compressor types: centrifugal flow (accelerates air outward) and axial flow (compresses air flowing axially)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The axial design avoids the energy losses caused by turns in the flow path; the centrifugal design throws air radially outward into a diffuser.",
+      "whyOthersAreWrong": {
+        "B": "The two principal types named are centrifugal flow and axial flow.",
+        "C": "The descriptions are reversed: centrifugal acts outward, axial keeps the flow axial.",
+        "D": "Those are not the gas turbine compressor types described."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-018",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the three main parts of a centrifugal-flow compressor, and what pressure rise can one stage achieve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A rotor, a stator, and a turbine wheel; about 1.25:1 per stage."
+      },
+      {
+        "id": "B",
+        "text": "An impeller (rotor), a diffuser (stator), and a compressor manifold; a centrifugal stage can achieve a pressure rise of about 8:1, and such compressors are generally limited to two stages for efficiency."
+      },
+      {
+        "id": "C",
+        "text": "An impeller, a combustor, and a manifold; about 16:1 per stage."
+      },
+      {
+        "id": "D",
+        "text": "A fan, a diffuser, and an exhaust cone; unlimited stages."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Centrifugal compressor: impeller, diffuser, and manifold; high pressure rise per stage around 8:1, generally limited to two stages."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The impeller accelerates the air outward and the diffuser's divergent vane passages convert that energy for delivery through the manifold, which has one outlet port per combustion chamber.",
+      "whyOthersAreWrong": {
+        "A": "1.25:1 per stage is the axial-flow figure, and a turbine wheel is not part of the compressor.",
+        "C": "The combustor is a separate section; the centrifugal stage rise is about 8:1.",
+        "D": "Centrifugal compressors are limited to about two stages due to efficiency concerns."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-019",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compare single-entry and double-entry centrifugal impellers.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The double-entry impeller is larger and slower than the single-entry."
+      },
+      {
+        "id": "B",
+        "text": "The single-entry impeller requires a plenum chamber."
+      },
+      {
+        "id": "C",
+        "text": "The single-entry impeller allows convenient direct ducting to the impeller eye but must be larger in diameter for the same airflow; the double-entry impeller is smaller in diameter, usually runs at higher rotational speed, and needs a plenum chamber because air must surround the compressor at positive pressure and enter near right angles to the axis."
+      },
+      {
+        "id": "D",
+        "text": "Both types admit air only from the front face."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Single-entry impeller: convenient ducting, larger diameter. Double-entry: smaller diameter, higher speed, requires plenum chamber."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Double-entry designs also use blow-in (auxiliary intake) doors that open automatically when engine compartment pressure drops below atmospheric during ground operation and are held closed by springs and ram pressure in flight.",
+      "whyOthersAreWrong": {
+        "A": "The double-entry is smaller in diameter and usually operated at higher speed.",
+        "B": "The plenum chamber is required by the double-entry ducting arrangement.",
+        "D": "The double-entry type takes air on both faces, which is why its ducting is more complicated."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-020",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the diffuser section between compressor and combustion section do, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It accelerates the air so the flame burns faster."
+      },
+      {
+        "id": "B",
+        "text": "It mixes fuel with the air before the burners."
+      },
+      {
+        "id": "C",
+        "text": "It cools the air back to ambient temperature."
+      },
+      {
+        "id": "D",
+        "text": "As a divergent section it reduces the high velocity of compressor discharge air while increasing its pressure, preparing the air to enter the flame area at low velocity so the combustion flame can burn continuously."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "The diffuser (divergent) reduces compressor discharge velocity and increases pressure so the flame can burn continuously."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If air passed through the flame area at high velocity it could extinguish the flame; diffusion trades velocity for pressure ahead of the burners.",
+      "whyOthersAreWrong": {
+        "A": "The diffuser slows the air; high velocity through the flame area could blow the flame out.",
+        "B": "Fuel is injected by nozzles inside the combustion liners, not in the diffuser.",
+        "C": "Diffusion changes velocity and pressure; cooling the charge is not its function."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-021",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an axial-flow compressor, what is a stage, what pressure ratio does each stage give, and how do rotor and stator divide the work?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A stage is one rotor row plus one stator row and gives about 1.25:1 pressure ratio; the rotor impels air rearward adding velocity energy, and the stator vanes act as diffusers converting velocity to pressure and directing air to the next stage at the correct angle."
+      },
+      {
+        "id": "B",
+        "text": "A stage is a single rotor blade; ratio is 8:1 per stage."
+      },
+      {
+        "id": "C",
+        "text": "The stator adds velocity and the rotor converts it to pressure."
+      },
+      {
+        "id": "D",
+        "text": "Each stage lowers pressure slightly to cool the air."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Axial compressor stage = rotor row + stator row, about 1.25:1 per stage; rotor adds velocity, stator converts velocity to pressure."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Total pressure ratio grows with the number of stages (engines use up to 16 stages and more); stator vanes also control flow direction for maximum blade efficiency, and outlet straightening vanes remove turbulence at discharge.",
+      "whyOthersAreWrong": {
+        "B": "A stage is a rotor-stator pair, and 8:1 is the centrifugal per-stage figure.",
+        "C": "The roles are reversed: the rotor adds velocity energy, the stator diffuses it to pressure.",
+        "D": "Each stage raises pressure by about 1.25:1."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-022",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of inlet guide vanes, and how do variable guide/stator vanes differ in position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Guide vanes are behind the last rotor stage and remove swirl."
+      },
+      {
+        "id": "B",
+        "text": "Inlet guide vanes direct air into the first-stage rotor at the proper angle and impart preswirl in the direction of rotation, reducing drag on the first-stage blades. Variable inlet guide vanes sit in front of the rotor blades; variable stator vanes sit behind the rotor blades."
+      },
+      {
+        "id": "C",
+        "text": "Variable stator vanes are in front of the rotor; guide vanes are behind it."
+      },
+      {
+        "id": "D",
+        "text": "Inlet guide vanes impart swirl opposite to rotation to slow the air."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Inlet guide vanes give proper entry angle and preswirl in the direction of rotation. VIGV are ahead of rotor blades; VSV are behind them."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "IGVs may be fixed or variable; on solid-spool engines the first few stator rows may also be variable, with vane angles controlled in relation to the power demanded at the power lever.",
+      "whyOthersAreWrong": {
+        "A": "Removing swirl at discharge is the job of straightening/outlet vanes; IGVs are at the front.",
+        "C": "The positions are reversed: VIGV in front of the rotor, VSV behind it.",
+        "D": "Preswirl is in the direction of engine rotation and improves compressor aerodynamics."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-023",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why do axial compressor blades get shorter from inlet to discharge, and how are the blades attached to the discs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blades get longer toward the rear to increase velocity."
+      },
+      {
+        "id": "B",
+        "text": "Blades are welded permanently to the casing."
+      },
+      {
+        "id": "C",
+        "text": "The annular working space between drum and casing shrinks toward the rear (decreasing casing diameter), keeping air velocity fairly constant; blades are commonly attached by bulb-type or fir-tree roots, with blade tips profiled (thinned) so a rub does less damage."
+      },
+      {
+        "id": "D",
+        "text": "Blade length is constant; only the casing changes shape."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Axial compressor blades shorten toward discharge as annular area decreases (constant velocity); attachment is bulb-type or fir-tree."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Rotor construction is drum type (rings bolted together, for low-speed compressors with low centrifugal stress) or disc type (discs on a shaft with blades dovetailed into the rims).",
+      "whyOthersAreWrong": {
+        "A": "Blades vary shorter toward discharge as the annulus area decreases.",
+        "B": "Rotor blades attach to the rotating discs by bulb or fir-tree roots; stator vanes attach to the casing.",
+        "D": "The blades themselves vary in length from entry to discharge."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-024",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "List the advantages and disadvantages of the centrifugal compressor compared with the axial compressor.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Centrifugal's main disadvantage is its small frontal area."
+      },
+      {
+        "id": "B",
+        "text": "Axial compressors need low starting power and are cheap to make."
+      },
+      {
+        "id": "C",
+        "text": "Centrifugal compressors have poor efficiency at all speeds."
+      },
+      {
+        "id": "D",
+        "text": "Centrifugal advantages: high pressure rise per stage, efficiency over a wide speed range, simple low-cost manufacture, low weight, and low starting power. Its disadvantages: large frontal area for a given airflow and losses in the turns between stages. Axial advantages include high peak efficiency and small frontal area; its disadvantages include good efficiency only over a narrow speed range, difficult costly manufacture, higher weight, and high starting power."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Centrifugal: high rise/stage, wide-range efficiency, simple, light, low starting power; but large frontal area and turn losses. Axial: high peak efficiency, small frontal area; but narrow-range efficiency, costly, heavy, high starting power."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The comparison explains why each type persists: centrifugal simplicity and stage pressure rise suit smaller engines, while axial flow suits large engines needing many stages and high ram efficiency.",
+      "whyOthersAreWrong": {
+        "A": "Its frontal area is large for a given airflow; small frontal area is an axial advantage.",
+        "B": "Axial compressors have high starting power requirements (partly overcome by split compressors) and high manufacturing cost.",
+        "C": "Centrifugal efficiency holds over a wide rotational speed range; the axial is the narrow-range design."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-025",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What must a combustion chamber accomplish, and what basic elements do all chambers share?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It must mix fuel and air properly, burn the mixture efficiently, cool the products to a temperature the turbine inlet vanes and blades can withstand, and deliver the hot gases to the turbine. All chambers share a casing, a perforated inner liner, a fuel injection system, a means of initial ignition, and a fuel drainage system."
+      },
+      {
+        "id": "B",
+        "text": "It must raise gas temperature without any cooling before the turbine."
+      },
+      {
+        "id": "C",
+        "text": "Chambers need no drainage provision."
+      },
+      {
+        "id": "D",
+        "text": "Only can-type chambers have liners."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Combustion chamber duties: mix, burn efficiently, cool products to turbine limits, deliver gases to turbine. Elements: casing, perforated liner, fuel injection, ignition, fuel drainage."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The combustion section sits between compressor and turbine, coaxial with them; about two-thirds of the released energy drives the gas generator compressor, with the rest available for fan, shaft, or jet thrust depending on engine type.",
+      "whyOthersAreWrong": {
+        "B": "Cooling the products to a turbine-safe temperature is an explicit chamber duty.",
+        "C": "A fuel drainage system to drain unburned fuel after shutdown is a basic element of all chambers.",
+        "D": "A perforated inner liner is common to all combustion chamber types."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-026",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Name the four basic combustion chamber types and identify the one most used on modern engines.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can, annular, rotary, and axial types; the can-annular is the modern standard."
+      },
+      {
+        "id": "B",
+        "text": "Can type, can-annular type, annular type, and reverse-flow type; modern turbine engines usually use the annular chamber, while the can-annular is not used in modern engines."
+      },
+      {
+        "id": "C",
+        "text": "Simplex, duplex, annular, and can types."
+      },
+      {
+        "id": "D",
+        "text": "Reverse-flow is prohibited on modern engines."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Combustion chamber types: can, can-annular, annular, reverse-flow. Modern engines usually use annular; can-annular is not used in modern engines."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The can type is typical of turboshafts and APUs; the annular liner is an undivided circular shroud around the turbine shaft housing, sometimes ceramic coated; reverse-flow combustors are used where engine length is critical.",
+      "whyOthersAreWrong": {
+        "A": "Can-annular is expressly not used in modern engines; annular is the modern standard.",
+        "C": "Simplex and duplex are fuel nozzle types, not chamber types.",
+        "D": "Reverse-flow combustors are used where engine length is critical."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-027",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a can-type combustor, how do primary and secondary air differ, and what temperatures are involved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary air cools the liner; secondary air burns the fuel."
+      },
+      {
+        "id": "B",
+        "text": "Secondary air raises gas temperature to 3,500 degrees F."
+      },
+      {
+        "id": "C",
+        "text": "Primary (combustion) air enters inside the liner front end and mixes with fuel to burn; secondary (cooling) air flows between casing and liner and joins through larger holes toward the rear, cooling the gases from about 3,500 degrees F to near 1,500 degrees F."
+      },
+      {
+        "id": "D",
+        "text": "All air enters through the fuel nozzle."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Primary air burns with fuel inside the liner front; secondary air cools, reducing gas temperature from about 3,500 F to near 1,500 F."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Louvers along the liner direct a cooling layer along the inside wall and keep the flame centered so the liner walls do not burn; holes around the fuel nozzle aid fuel atomization.",
+      "whyOthersAreWrong": {
+        "A": "The roles are reversed: primary air burns, secondary air cools.",
+        "B": "3,500 degrees F is the combustion temperature before secondary cooling brings it near 1,500 degrees F.",
+        "D": "Air is divided by liner holes, louvers, and slots into primary and secondary streams."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-028",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why do can-type combustors need interconnector (flame propagation) tubes and fuel drain valves?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interconnectors carry fuel between cans during normal running."
+      },
+      {
+        "id": "B",
+        "text": "Drainage is optional because residual fuel burns off harmlessly."
+      },
+      {
+        "id": "C",
+        "text": "Every can has its own igniter, so tubes are only structural."
+      },
+      {
+        "id": "D",
+        "text": "Each can is a separate burner, so interconnectors let the flame from the two igniter-equipped chambers spread to all chambers during starting; drains remove unburned fuel after shutdown, preventing gum deposits and afterfire that could overheat the engine on the next start."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Can combustors: interconnector tubes spread flame from the two igniter cans at start; drain valves prevent gum deposits and afterfire."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Igniters are normally fitted in only two of the (lower) can chambers; without propagation tubes the remaining cans would not light.",
+      "whyOthersAreWrong": {
+        "A": "They propagate flame during starting; fuel is delivered by the manifold and nozzles.",
+        "B": "Undrained fuel risks gum deposits and afterfire with excessive exhaust temperature on the next start.",
+        "C": "Only two chambers carry igniters; the tubes are how the rest ignite."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-029",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the turbine section do with the energy in the exhaust gases, and how much does the gas generator turbine absorb?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It converts part of the gases' kinetic energy into mechanical energy to drive the compressor and accessories; the gas generator turbine absorbs approximately 60 to 70 percent of the total pressure energy available."
+      },
+      {
+        "id": "B",
+        "text": "It absorbs all of the energy, leaving none for thrust."
+      },
+      {
+        "id": "C",
+        "text": "It absorbs only 10 to 15 percent of the energy."
+      },
+      {
+        "id": "D",
+        "text": "It converts pressure energy directly into electrical power."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbine section converts kinetic energy of exhaust gases to mechanical energy; gas generator turbine absorbs about 60-70 percent of total pressure energy."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The exact absorption depends on the load driven: compressor size and type, number of accessories, and the load of other turbine stages driving the fan, propeller, or shaft. Elsewhere the chapter notes about two-thirds of combustion energy drives the gas generator compressor.",
+      "whyOthersAreWrong": {
+        "B": "In a pure turbojet the remaining energy produces thrust; other types use further stages for fan or shaft power.",
+        "C": "The gas generator turbine absorbs about 60-70 percent of the total pressure energy.",
+        "D": "The turbine produces mechanical shaft energy for compressor and accessories."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-030",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the two jobs of the turbine inlet nozzle vanes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They compress the gas and ignite the fuel."
+      },
+      {
+        "id": "B",
+        "text": "They convert part of the heat and pressure energy into velocity energy by discharging gas at extremely high speed through nozzle-shaped passages, and they deflect the gas at a specific angle in the direction of turbine wheel rotation."
+      },
+      {
+        "id": "C",
+        "text": "They slow the gas to protect the turbine blades."
+      },
+      {
+        "id": "D",
+        "text": "They support the turbine shaft bearings."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbine inlet nozzle vanes: convert heat/pressure energy to velocity energy and deflect gas in the direction of wheel rotation."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The nozzle assembly sits directly aft of the combustion chambers and forward of the turbine wheel, at the highest metal temperature in the engine, so turbine inlet temperature must be controlled; vanes are assembled loose or in segmented shrouds to allow thermal expansion and prevent warping.",
+      "whyOthersAreWrong": {
+        "A": "Compression is the compressor's job and ignition occurs in the combustion section.",
+        "C": "The nozzles accelerate the gas to high speed; blade protection comes from temperature limits and cooling.",
+        "D": "Bearings support the shaft; the nozzle vanes are stationary flow-directing elements."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-031",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Distinguish impulse, reaction, and reaction-impulse turbine blades.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reaction blades work only when the gas stops and reverses."
+      },
+      {
+        "id": "B",
+        "text": "Impulse blades have an airfoil shape along their whole length."
+      },
+      {
+        "id": "C",
+        "text": "Impulse blades (buckets) rotate the disc when the gas stream strikes the blade center and changes direction; reaction blades rotate it by aerodynamic action of gas flowing past an airfoil shape at an angle; reaction-impulse blades combine both, with a bucket shape near the root and an airfoil shape toward the tip."
+      },
+      {
+        "id": "D",
+        "text": "Reaction-impulse blades are pure buckets from root to tip."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Impulse = bucket struck by gas stream; reaction = aerodynamic airfoil action; reaction-impulse = bucket at root blending to airfoil at tip."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Most modern practice blends the two principles along the blade span, as the reaction-impulse design does.",
+      "whyOthersAreWrong": {
+        "A": "Reaction blades use aerodynamic flow past the blade, not a stopped or reversed stream.",
+        "B": "The full airfoil description fits the reaction blade; the impulse blade is the bucket shape.",
+        "D": "They are bucket-like at the root and airfoil-like toward the outer end."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-032",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How are turbine blades attached and retained, and why is there clearance at the root when cold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blades are glued into the disc with high-temperature adhesive."
+      },
+      {
+        "id": "B",
+        "text": "Roots fit tightest when cold and loosen when hot."
+      },
+      {
+        "id": "C",
+        "text": "Clearance at the root is a defect requiring disc rejection."
+      },
+      {
+        "id": "D",
+        "text": "The most satisfactory attachment is the fir-tree root fitted into broached grooves in the disc rim; retention is by peening, welding, lock tabs, or riveting. Clearance between root and groove allows thermal expansion: the disc expands in operation and the root fits tightly."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbine blades use fir-tree roots in disc grooves, retained by peening, welding, lock tabs, or riveting; root clearance when cold closes as the disc expands."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The grooves also relieve thermal stress: the disc rim runs hotter than its inner portion because it absorbs heat from the gases and by conduction from the blades, and bleed cooling air on the disc face is another stress-relief method.",
+      "whyOthersAreWrong": {
+        "A": "Attachment is mechanical (fir-tree grooves), with peening, welding, lock tabs, or rivets for retention.",
+        "B": "The fit is the reverse: loose when cold, tight when the disc expands in operation.",
+        "C": "The clearance is a deliberate thermal-expansion provision."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-033",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What defines a turbine stage, and when are multiple stages needed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A stage is a row of stationary nozzle vanes followed by a row of rotating blades, with a nozzle preceding every wheel. Multiple stages are added when one wheel cannot absorb enough power for the components it must drive; turboprops have used as many as five stages."
+      },
+      {
+        "id": "B",
+        "text": "A stage is one turbine blade and its disc."
+      },
+      {
+        "id": "C",
+        "text": "Extra stages are added only to increase exhaust noise."
+      },
+      {
+        "id": "D",
+        "text": "Only one nozzle row is needed regardless of wheel count."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "A turbine stage = stationary nozzle row + rotating blade row; multistage turbines are used when one wheel cannot absorb enough power."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "In multiple-spool engines each spool has its own turbine stages turning its own compressor; a single-stage turbine suits engines where low weight and compactness predominate, such as the simplest pure turbojet.",
+      "whyOthersAreWrong": {
+        "B": "A stage is a full row of nozzles plus a full row of blades.",
+        "C": "Extra stages absorb more power for heavy rotational loads.",
+        "D": "There is always a turbine nozzle preceding each wheel."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-034",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.B",
+    "faaTopicTitle": "Compressors, Turbines & Engine Sections",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.B",
+        "title": "Compressors, Turbines & Engine Sections"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the exhaust section do, and what are its components?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It slows gases to zero velocity before release."
+      },
+      {
+        "id": "B",
+        "text": "It directs hot gases rearward without turbulence and imparts a high final exit velocity; its components are the exhaust cone, the tailpipe (if required), and the exhaust nozzle."
+      },
+      {
+        "id": "C",
+        "text": "Its components are the diffuser, combustor, and cone."
+      },
+      {
+        "id": "D",
+        "text": "The exhaust nozzle is part of the compressor section."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Exhaust section: exhaust cone, tailpipe (if required), and exhaust nozzle; it directs gases rearward without turbulence at high exit velocity."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.B",
+        "locator": "FAA-S-ACS-1 AMP.II.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The exhaust cone's diverging annular passage slows the gases slightly and raises pressure while collecting them into a solid flow; its radial struts also straighten the swirling exhaust, which would otherwise leave at about 45 degrees.",
+      "whyOthersAreWrong": {
+        "A": "The exhaust section imparts a high final velocity; only a slight velocity decrease occurs in the cone.",
+        "C": "The diffuser and combustor are upstream sections, not exhaust components.",
+        "D": "The nozzle terminates the exhaust section (and is often considered an airframe component)."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-035",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the minimum bearing combination to support one turbine engine shaft, and which bearing takes thrust?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two straight roller bearings, sharing the thrust load."
+      },
+      {
+        "id": "B",
+        "text": "One plain bearing and one roller bearing."
+      },
+      {
+        "id": "C",
+        "text": "One deep-groove ball bearing, which takes both thrust and radial loads, and one straight roller bearing, which takes radial load only."
+      },
+      {
+        "id": "D",
+        "text": "A single ball bearing at each end, both thrust-rated, with no rollers."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Minimum support per shaft: one deep-groove ball bearing (thrust + radial) and one straight roller bearing (radial only)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Longer or heavier rotors, and two-spool compressors, need more bearing support; gas turbine rotors use antifriction ball and roller bearings.",
+      "whyOthersAreWrong": {
+        "A": "Straight rollers are radial-only; thrust is taken by the deep-groove ball bearing.",
+        "B": "Turbine rotors are supported by antifriction bearings, not plain bearings.",
+        "D": "The minimum combination pairs one ball bearing with one straight roller bearing."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-036",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are antifriction bearings preferred for gas turbine rotors, and what are their main disadvantages?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They never fail and need no lubrication."
+      },
+      {
+        "id": "B",
+        "text": "Their main disadvantage is high rotational resistance."
+      },
+      {
+        "id": "C",
+        "text": "They cannot accept axial loads at all."
+      },
+      {
+        "id": "D",
+        "text": "They offer little rotational resistance, precise alignment, low cost, easy replacement, momentary overload tolerance, simple cooling/lubrication/maintenance, combined radial and axial load capability, and resistance to elevated temperatures. Their disadvantages are vulnerability to foreign matter and a tendency to fail without appreciable warning."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Antifriction bearings: low resistance, precise alignment, easy replacement, radial+axial capability; disadvantages are foreign-matter vulnerability and failure without warning."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Newer engines may use hydraulic bearings, where the outer race is surrounded by a thin film of oil to reduce vibration transmitted to the engine.",
+      "whyOthersAreWrong": {
+        "A": "They can fail without warning and require lubrication, usually delivered through spray nozzles in the housing.",
+        "B": "Low rotational resistance is one of their advantages.",
+        "C": "Ball bearings in particular accept both radial and axial (thrust) loads."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-037",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How do labyrinth, helical (thread), and carbon oil seals differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Labyrinth seals are usually pressurized to minimize oil leakage along the shaft; helical seals depend solely on reverse threading to stop leakage; carbon seals are spring-loaded seals that rest against a surface to seal the bearing cavity, keeping oil out of the compressor airflow and turbine section."
+      },
+      {
+        "id": "B",
+        "text": "Carbon seals are pressurized with air and labyrinth seals are spring loaded."
+      },
+      {
+        "id": "C",
+        "text": "Helical seals use a carbon rubbing face."
+      },
+      {
+        "id": "D",
+        "text": "All three seals work by melting at operating temperature."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Labyrinth seal: usually pressurized. Helical/thread seal: reverse threading only. Carbon seal: spring-loaded carbon face sealing the bearing cavity."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The labyrinth and helical types are very similar, differing mainly in thread size and in the labyrinth's pressurization; bearing housings contain the seals and deliver oil to the bearing through spray nozzles.",
+      "whyOthersAreWrong": {
+        "B": "The assignments are reversed: labyrinth seals are pressurized, carbon seals are spring loaded.",
+        "C": "The carbon rubbing face belongs to the carbon seal; helical seals use reverse threading.",
+        "D": "None of the seals works by melting; they use pressurization, threading, or a spring-loaded carbon face."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-038",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What three factors most affect a gas turbine's thermal efficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fan diameter, bypass ratio, and exhaust nozzle area."
+      },
+      {
+        "id": "B",
+        "text": "Turbine inlet temperature, compression (compressor pressure) ratio, and the component efficiencies of the compressor and turbine."
+      },
+      {
+        "id": "C",
+        "text": "Oil temperature, bearing type, and accessory load."
+      },
+      {
+        "id": "D",
+        "text": "Aircraft speed, altitude, and outside air temperature only."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Thermal efficiency (net work / fuel chemical energy) is most affected by turbine inlet temperature, compression ratio, and compressor/turbine component efficiencies."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Thermal efficiency is the ratio of net work produced to the chemical energy supplied as fuel; compressor inlet temperature and combustion efficiency also affect it, rpm is a direct measure of compression ratio, and exhaust temperature varies directly with turbine inlet temperature at constant compression ratio.",
+      "whyOthersAreWrong": {
+        "A": "Those shape thrust and propulsive behavior, not the three primary thermal efficiency factors named.",
+        "C": "Accessory and lubrication details are not among the primary thermal efficiency factors.",
+        "D": "Those variables act through inlet density; the primary factors are turbine inlet temperature, compression ratio, and component efficiencies."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-039",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why can't the operator simply run the highest possible turbine inlet temperature for best efficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Higher inlet temperature lowers thermal efficiency."
+      },
+      {
+        "id": "B",
+        "text": "The compressor cannot supply air above a fixed temperature."
+      },
+      {
+        "id": "C",
+        "text": "Engine and turbine blade life drop sharply at high turbine inlet temperatures, so the exhaust temperatures specified for continuous operation must not be exceeded."
+      },
+      {
+        "id": "D",
+        "text": "Regulations, not engine life, set the only limit."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Highest turbine inlet temperature gives best thermal efficiency but greatly reduces turbine blade/engine life; continuous exhaust temperature limits must be observed."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "At constant rpm (compression ratio), maximum thermal efficiency comes with the highest exhaust temperature, but blade life is the limiting cost, illustrated by the handbook's turbine bucket life curve.",
+      "whyOthersAreWrong": {
+        "A": "Efficiency rises with turbine inlet temperature; life, not efficiency, is the limit.",
+        "B": "The limit described is turbine material life at high inlet temperature.",
+        "D": "The handbook ties the limit to greatly reduced engine life at high turbine inlet temperatures."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-040",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How do altitude, outside air temperature, and airspeed each affect turbine thrust?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Altitude increases thrust because colder air dominates."
+      },
+      {
+        "id": "B",
+        "text": "Warmer air increases thrust by expanding more in the combustor."
+      },
+      {
+        "id": "C",
+        "text": "Airspeed has no effect on thrust at a fixed throttle setting."
+      },
+      {
+        "id": "D",
+        "text": "Higher altitude reduces thrust because falling density outweighs the benefit of colder temperature. Lower OAT increases thrust (denser air and less compressor work per pound). With airspeed, thrust first dips as specific thrust falls, then rises again as ram recovery increases airflow."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Thrust is proportional to inlet stagnation density: altitude reduces thrust, lower OAT raises it, and airspeed first reduces then (via ram recovery) restores thrust."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Power produced is proportional to stagnation density at the inlet; specific thrust is net thrust per pound of airflow per second, the remainder of specific gross thrust minus specific ram drag.",
+      "whyOthersAreWrong": {
+        "A": "The density decrease at altitude more than offsets the temperature benefit; net thrust falls.",
+        "B": "Thrust improves rapidly as OAT decreases, not as it rises.",
+        "C": "Thrust temporarily decreases with initial speed increase, then recovers through ram effect."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-041",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is ram pressure (ram recovery), and what two opposing trends occur as aircraft speed increases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ram pressure is the rise in inlet pressure above atmospheric caused by the aircraft's forward velocity; it raises compressor entrance pressure, mass airflow, and gas velocity, tending to increase thrust, while at a fixed throttle setting the thrust being produced decreases as speed (V1) rises."
+      },
+      {
+        "id": "B",
+        "text": "Ram pressure is the pressure drop across the exhaust nozzle."
+      },
+      {
+        "id": "C",
+        "text": "Both trends increase thrust together."
+      },
+      {
+        "id": "D",
+        "text": "Ram effect only occurs on the ground at zero speed."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Ram pressure: inlet pressure rise above atmospheric from forward velocity; it increases mass airflow and thrust, opposing the thrust decrease from rising inlet velocity."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The net result is what the aircraft experiences: an initial temporary thrust decrease from static, which ceases and reverses as ram recovery pressure builds.",
+      "whyOthersAreWrong": {
+        "B": "Ram pressure occurs at the inlet from forward velocity, not at the nozzle.",
+        "C": "The trends oppose each other: ram raises thrust while rising V1 reduces the velocity difference.",
+        "D": "Ram pressure results from forward velocity, so it grows with flight speed, not at standstill."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-042",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is compressor pressure ratio, and how is bleed air selected for different jobs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pressure ratio is inlet pressure divided by outlet pressure."
+      },
+      {
+        "id": "B",
+        "text": "Compressor pressure ratio is compressor discharge (outlet) pressure divided by inlet pressure. Bleed air is tapped from the stage whose pressure and temperature suit the job, through small ports in the compressor case adjacent to that stage; the final stage gives maximum pressure and temperature."
+      },
+      {
+        "id": "C",
+        "text": "Bleed air can only be taken from the first stage."
+      },
+      {
+        "id": "D",
+        "text": "Bleed air is taken from the turbine section for cabin use."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Compressor pressure ratio = outlet pressure / inlet pressure. Bleed air is tapped at the stage matching the pressure/temperature required."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed air serves cabin pressurization/heating/cooling, deicing and anti-icing, pneumatic engine starting, auxiliary drive units, and vortex dissipaters that blow away intake vortices on low pod-mounted engines.",
+      "whyOthersAreWrong": {
+        "A": "The ratio is outlet over inlet; a working compressor gives a value greater than one.",
+        "C": "Bleed ports exist at various stages so the needed pressure can be selected.",
+        "D": "Bleed air comes from compressor stages, not from the turbine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-043",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If compressor discharge pressure is 150 psia and inlet pressure is 15 psia, what is the compressor pressure ratio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.1:1."
+      },
+      {
+        "id": "B",
+        "text": "165:1."
+      },
+      {
+        "id": "C",
+        "text": "10:1. Pressure ratio = outlet / inlet = 150 / 15 = 10."
+      },
+      {
+        "id": "D",
+        "text": "135:1."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Compressor pressure ratio = compressor outlet pressure / inlet pressure."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The ratio of compressor discharge pressure to duct inlet pressure is also a measure of inlet design quality, since a good inlet minimizes ram pressure loss.",
+      "whyOthersAreWrong": {
+        "A": "That inverts the division (15/150); the compressor raises pressure, so the ratio exceeds one.",
+        "B": "165 adds the pressures; the ratio is a quotient, not a sum.",
+        "D": "135 subtracts the pressures; pressure ratio is outlet divided by inlet."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-044",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What happens to turbine disc temperatures and stresses in operation, and how are they relieved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The disc center runs hottest because it is nearest the shaft."
+      },
+      {
+        "id": "B",
+        "text": "Thermal stress is relieved by tightening blade roots when cold."
+      },
+      {
+        "id": "C",
+        "text": "Compressor blades suffer more damage than turbine blades."
+      },
+      {
+        "id": "D",
+        "text": "The disc rim runs much hotter than the inner disc because it absorbs heat from the passing gases and by conduction from the blades, adding thermal stress to rotational stress; relief comes from bleed cooling air blown onto the disc face and from the expansion clearance in the blade-root grooves."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbine disc rim temperatures exceed inner disc temperatures, adding thermal to rotational stress; relieved by disc-face cooling air and blade-root expansion clearance."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbine blades are generally more damage-susceptible than compressor blades because of the high temperatures they endure; single-crystal cast blades, thermal barrier (ceramic) coatings, and air cooling holes all help blades survive and allow higher exhaust temperatures for efficiency.",
+      "whyOthersAreWrong": {
+        "A": "The rim is hottest, from gas exposure and conduction from the blades.",
+        "B": "Cold clearance is intentional; tightening cold would remove the expansion provision.",
+        "C": "Turbine blades are the more susceptible, due to high-temperature exposure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-045",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the shrouded turbine, and what are its trade-offs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its blades form a band around the outer perimeter of the wheel, improving efficiency and vibration characteristics and permitting lighter stage weights, but limiting turbine speed and requiring more blades."
+      },
+      {
+        "id": "B",
+        "text": "A turbine enclosed in a sealed casing that never contacts the gas stream."
+      },
+      {
+        "id": "C",
+        "text": "It increases maximum turbine speed beyond open designs."
+      },
+      {
+        "id": "D",
+        "text": "It needs fewer blades than an open turbine."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Shrouded turbine blades form a perimeter band: better efficiency/vibration and lighter stages, but limited speed and more blades required."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Most turbines are open at the blade outer perimeter; the shroud is the alternative construction with the stated advantages and limits.",
+      "whyOthersAreWrong": {
+        "B": "The shroud is a band formed by the blades themselves at the wheel perimeter, still in the gas path.",
+        "C": "The shrouded design limits turbine speed; that is one of its trade-offs.",
+        "D": "It requires more blades, not fewer."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-046",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the turbine casing do, and how is it joined to neighboring sections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It rotates with the turbine wheel to reduce clearance losses."
+      },
+      {
+        "id": "B",
+        "text": "It encloses the turbine wheel and nozzle vane assembly, supports the stator elements directly or indirectly, and has front and rear flanges for bolting to the combustion chamber housing and the exhaust cone assembly."
+      },
+      {
+        "id": "C",
+        "text": "It is welded permanently to the combustor to prevent leakage."
+      },
+      {
+        "id": "D",
+        "text": "It houses the accessory gearbox."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbine casing encloses the wheel and nozzle assembly, supports stator elements, and bolts via front/rear flanges to the combustion housing and exhaust cone."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Casing support of the stators plus flanged joints makes the turbine section a structural link between combustion and exhaust sections.",
+      "whyOthersAreWrong": {
+        "A": "The casing is stationary; the wheel rotates inside it.",
+        "C": "The casing is flanged and bolted front and rear for assembly and removal.",
+        "D": "The accessory gearbox belongs to the accessory section, not the turbine casing."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-047",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is the fixed-area exhaust nozzle's size so critical, and when is a variable-area nozzle required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A larger nozzle always gives more thrust."
+      },
+      {
+        "id": "B",
+        "text": "Variable nozzles are used only on turboprops."
+      },
+      {
+        "id": "C",
+        "text": "If the fixed nozzle area is too large, thrust is wasted; if too small, the engine could choke or stall. A variable-area nozzle is required with an augmenter/afterburner, opening wider when the afterburner is selected for the increased mass flow and closing down when it is off."
+      },
+      {
+        "id": "D",
+        "text": "A small nozzle area protects the engine from stalling."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Fixed nozzle area: too large wastes thrust, too small can choke/stall the engine. Variable-area nozzles are used with afterburners."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Nozzle designs are converging for subsonic gas velocities and converging-diverging for supersonic velocities.",
+      "whyOthersAreWrong": {
+        "A": "Oversize nozzle area wastes thrust; the outlet area is critical to performance.",
+        "B": "Variable area is tied to afterburner use, not to turboprops.",
+        "D": "Too small an area can choke or stall the engine."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-048",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.C",
+    "faaTopicTitle": "Bearings, Seals & Performance",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.C",
+        "title": "Bearings, Seals & Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What two exhaust nozzle designs exist and for which gas velocities is each used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converging for supersonic; converging-diverging for subsonic."
+      },
+      {
+        "id": "B",
+        "text": "Parallel duct for subsonic and divergent-only for supersonic."
+      },
+      {
+        "id": "C",
+        "text": "Variable geometry is a third basic design for all speeds."
+      },
+      {
+        "id": "D",
+        "text": "The converging design for subsonic gas velocities and the converging-diverging design for supersonic gas velocities."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Exhaust nozzle designs: converging for subsonic gas velocities, converging-diverging for supersonic gas velocities."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.C",
+        "locator": "FAA-S-ACS-1 AMP.II.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This matches the Bernoulli duct principles used throughout the engine: nozzle shape is matched to the Mach regime of the exhaust flow.",
+      "whyOthersAreWrong": {
+        "A": "The assignments are reversed in this option.",
+        "B": "The two designs named are converging and converging-diverging.",
+        "C": "Variable area is an area-control feature (for afterburners), not a third basic velocity design."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-049",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What distinguishes a turboprop from other gas turbine engines, and how is its total output expressed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It drives a propeller through a speed reduction gearbox, using about 80-85 percent of the developed energy for the propeller and the rest as exhaust thrust; total output is equivalent shaft horsepower, the shaft horsepower plus the horsepower in the exiting thrust."
+      },
+      {
+        "id": "B",
+        "text": "It produces thrust only from its exhaust jet."
+      },
+      {
+        "id": "C",
+        "text": "Its output is expressed in pounds of thrust only."
+      },
+      {
+        "id": "D",
+        "text": "It needs no gearbox because the turbine turns at propeller speed."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turboprop: gas turbine driving a propeller through a reduction gearbox; about 80-85% of energy drives the propeller; output is equivalent shaft horsepower (ESHP)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The turboprop is most efficient in the 300-400 mph range and can use shorter runways; its turbine usually has extra stages to extract energy for the propeller.",
+      "whyOthersAreWrong": {
+        "B": "Most turboprop energy drives the propeller; only the remainder exits as thrust.",
+        "C": "Output is equivalent shaft horsepower, combining shaft and thrust horsepower.",
+        "D": "A reduction gearbox between turbine and propeller is a defining turboprop feature."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-050",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compute a turboprop's equivalent shaft horsepower if it develops 2,000 shaft hp and 300 hp in exhaust thrust.",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,700 ESHP."
+      },
+      {
+        "id": "B",
+        "text": "2,300 ESHP. ESHP = shaft horsepower + thrust horsepower = 2,000 + 300 = 2,300."
+      },
+      {
+        "id": "C",
+        "text": "2,000 ESHP, because exhaust thrust does not count."
+      },
+      {
+        "id": "D",
+        "text": "6,000 ESHP."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Equivalent shaft horsepower = shaft horsepower developed + horsepower in the exiting thrust."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Equivalent shaft horsepower is also the basis of the turboprop's equivalent specific fuel consumption: fuel flow divided by ESHP.",
+      "whyOthersAreWrong": {
+        "A": "1,700 subtracts the thrust portion; ESHP adds shaft and thrust horsepower.",
+        "C": "The exiting thrust's horsepower is explicitly included in ESHP.",
+        "D": "6,000 multiplies the two figures; ESHP is a sum, not a product."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-051",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compare fixed-turbine and free-turbine turboprops.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The free turbine is bolted rigidly to the compressor shaft."
+      },
+      {
+        "id": "B",
+        "text": "The fixed turbine has no connection to the gearbox."
+      },
+      {
+        "id": "C",
+        "text": "In a fixed-turbine engine the gas generator is mechanically connected to the reduction gearbox and propeller; in a free-turbine engine there is only an air (gas) link between the gas generator and the power turbine, with no mechanical link from propeller to gas generator."
+      },
+      {
+        "id": "D",
+        "text": "Both types differ only in the propeller they use."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Fixed turbine: mechanical connection from gas generator to gearbox/propeller. Free turbine: only an air link; no mechanical link to the gas generator."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Some turboprops use a multirotor turbine with coaxial shafts to drive compressor and propeller independently; as many as five turbine stages have driven the two rotor elements, propeller, and accessories.",
+      "whyOthersAreWrong": {
+        "A": "A free turbine has no mechanical link to the gas generator; it is driven by the gas stream alone.",
+        "B": "The fixed turbine's defining feature is its mechanical connection to the gearbox and propeller.",
+        "D": "They differ in the mechanical versus air link between gas generator and power turbine."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-052",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What assemblies make up a typical turboprop engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Power section, propeller shaft housing, and fuel control only."
+      },
+      {
+        "id": "B",
+        "text": "Gas generator, free turbine, and inlet screen only."
+      },
+      {
+        "id": "C",
+        "text": "Reduction gear assembly replaces the power section."
+      },
+      {
+        "id": "D",
+        "text": "The power section assembly (compressor, combustion, turbine, and exhaust sections), the reduction gear/gearbox assembly, the torquemeter assembly that transmits torque to the gearbox, and the accessory drive housing assembly."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Typical turboprop assemblies: power section, reduction gear/gearbox, torquemeter assembly, and accessory drive housing assembly."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The accessory drive housing mounts on the bottom of the compressor air inlet housing and drives the power-section accessories at their proper rpm relative to engine rpm.",
+      "whyOthersAreWrong": {
+        "A": "That list omits the torquemeter and accessory drive housing assemblies.",
+        "B": "Those are features of some designs, not the four typical assemblies listed.",
+        "C": "The gearbox is an addition to, not a replacement for, the power section."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-053",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is a turboshaft engine, how is its output measured, and what is an APU?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A turboshaft delivers power through a shaft to drive something other than a propeller, such as a helicopter transmission; its output is measured in horsepower. An APU is a turboshaft application providing electrical power and bleed air on the ground and a backup generator in flight."
+      },
+      {
+        "id": "B",
+        "text": "A turboshaft's output is measured in pounds of thrust."
+      },
+      {
+        "id": "C",
+        "text": "An APU is a battery pack charged by the main engines."
+      },
+      {
+        "id": "D",
+        "text": "A turboshaft cannot use a free turbine."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turboshaft: gas turbine delivering shaft power (measured in horsepower) to non-propeller loads such as helicopter transmissions; an APU is a turboshaft application."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The output shaft may be coupled directly to the engine turbine or driven by its own free turbine in the exhaust stream, the free-turbine principle being used extensively in current turboshaft production.",
+      "whyOthersAreWrong": {
+        "B": "Because its output is a turning shaft, turboshaft output is measured in horsepower.",
+        "C": "An APU is itself a small turboshaft gas turbine engine.",
+        "D": "Free turbines are used extensively in current turboshaft engines."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-054",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is a turbofan like a turboprop, and how do its two exhaust arrangements differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The turbofan's fan is unenclosed like a propeller."
+      },
+      {
+        "id": "B",
+        "text": "The turbofan replaces the turboprop's propeller with a duct-enclosed axial-flow fan; fan air either exits through a separate fan nozzle or flows along the core to a mixed (common) nozzle where it discharges with the core exhaust."
+      },
+      {
+        "id": "C",
+        "text": "Mixed and separate nozzles differ only in paint scheme."
+      },
+      {
+        "id": "D",
+        "text": "The core produces most turbofan thrust in all designs."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbofan = turboprop principle with a duct-enclosed fan instead of a propeller; exhausts are separate fan nozzle or mixed/common nozzle; fan produces about 80% of thrust."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Because extra turbine stages drive the fan, less energy remains in the core exhaust, but the fan produces about 80 percent of total thrust depending on design and bypass ratio; the turbofan is a compromise between turboprop efficiency/high thrust and turbojet high-speed, high-altitude capability.",
+      "whyOthersAreWrong": {
+        "A": "The fan is duct-enclosed; that enclosure is the key difference from the turboprop propeller.",
+        "C": "They differ in whether fan air mixes with core exhaust before discharge or exits separately.",
+        "D": "Depending on fan design and bypass ratio, the fan produces about 80 percent of total thrust."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-055",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why does the turbofan produce additional thrust without increasing fuel flow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It burns fuel twice, once in the core and once in the fan duct."
+      },
+      {
+        "id": "B",
+        "text": "It reduces the pressure in the core to zero."
+      },
+      {
+        "id": "C",
+        "text": "It converts more of the fuel energy into pressure, achieving a greater pressure-times-area product; the added turbine stages extract energy to drive the fan, whose thrust more than replaces the core thrust given up."
+      },
+      {
+        "id": "D",
+        "text": "It eliminates the turbine section entirely."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbofan converts more fuel energy into pressure (greater pressure x area), giving added thrust without increased fuel flow and better fuel economy/range."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The result is fuel economy and increased range, one of the turbofan's major advantages for air transport aircraft, which use turbofans more widely than any other gas turbine type.",
+      "whyOthersAreWrong": {
+        "A": "No second burning occurs in a standard turbofan; the gain is aerodynamic, from pressure and fan mass flow.",
+        "B": "It converts more fuel energy into pressure, raising, not eliminating, useful pressure.",
+        "D": "Additional turbine stages are added to drive the fan, the opposite of elimination."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-056",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Contrast how a turbofan and a pure turbojet generate thrust, and what problem that caused the turbojet.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The turbojet moves more air more slowly than the turbofan."
+      },
+      {
+        "id": "B",
+        "text": "The turbofan's advantage is higher exhaust velocity."
+      },
+      {
+        "id": "C",
+        "text": "Both engines accelerate identical air quantities."
+      },
+      {
+        "id": "D",
+        "text": "The turbofan accelerates a large quantity of air by a relatively small amount; the pure turbojet imparts greater acceleration to a smaller quantity of air, which caused its fuel consumption and noise problems."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Turbofan: large air quantity, small acceleration. Pure turbojet: smaller quantity, greater acceleration, causing noise and fuel consumption problems."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This is the same large-mass/low-velocity versus small-mass/high-velocity trade introduced with propellers, applied within the gas turbine family.",
+      "whyOthersAreWrong": {
+        "A": "The turbojet moves a smaller quantity with greater acceleration.",
+        "B": "The turbofan's advantage comes from larger mass flow at lower velocity, improving economy and noise.",
+        "C": "The quantity and acceleration differ fundamentally between the two types."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-057",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the continuous-flow cycle, trace the air's changes from inlet to exhaust.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Air enters the inlet where ram effect changes its temperature, pressure, and velocity; the compressor raises pressure and temperature mechanically; in the burner, combustion raises temperature at constant pressure; energy is extracted expanding through the turbine (driving the compressor) and through the exhaust nozzle, which discharges the gas at high velocity for thrust."
+      },
+      {
+        "id": "B",
+        "text": "The burner raises pressure at constant temperature, and the turbine raises temperature."
+      },
+      {
+        "id": "C",
+        "text": "The compressor lowers pressure so the burner can work."
+      },
+      {
+        "id": "D",
+        "text": "The exhaust nozzle lowers velocity to produce thrust."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Continuous-flow cycle: inlet ram changes, compressor raises pressure/temperature, burner raises temperature at constant pressure, turbine and nozzle expand the gas to high-velocity thrust."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Each station's change matches its section's function, and the whole cycle runs continuously rather than in strokes.",
+      "whyOthersAreWrong": {
+        "B": "The burner raises temperature at constant pressure; the turbine extracts energy, lowering the gas energy state.",
+        "C": "The compressor increases pressure and temperature mechanically.",
+        "D": "The nozzle discharges gas at high velocity; that velocity change produces thrust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-058",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What happens to the exhaust cone's gas flow, and what do its radial struts do besides support the inner cone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The cone accelerates gases to maximum velocity."
+      },
+      {
+        "id": "B",
+        "text": "The cone collects turbine discharge into a solid flow, slightly decreasing velocity and increasing pressure through its diverging annular passage; the struts also straighten the swirling exhaust gases that would otherwise leave at about 45 degrees."
+      },
+      {
+        "id": "C",
+        "text": "The struts exist only as structural supports."
+      },
+      {
+        "id": "D",
+        "text": "The cone increases turbulence to mix the flow."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Exhaust cone: diverging passage slightly decreases velocity and increases pressure; struts support the inner cone and straighten swirling exhaust (~45 degrees)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The inner cone sits close to the turbine disc rear face to prevent turbulence, and a hole in its tip can circulate cooling air against the turbine wheel face.",
+      "whyOthersAreWrong": {
+        "A": "Velocity decreases slightly in the cone; final acceleration happens at the nozzle.",
+        "C": "Straightening the swirling exhaust is their second, aerodynamic function.",
+        "D": "The cone's purpose is the opposite: a solid, turbulence-free flow."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-059",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are insulation blankets or shrouds fitted around the exhaust cone and tailpipe?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are purely decorative covers."
+      },
+      {
+        "id": "B",
+        "text": "They cool the exhaust gases to ambient temperature."
+      },
+      {
+        "id": "C",
+        "text": "Heat radiation from these units could damage surrounding airframe components; blankets of aluminum foil layers separated by fiberglass also reduce heat loss from the exhaust system, which improves engine performance."
+      },
+      {
+        "id": "D",
+        "text": "They support the weight of the tailpipe."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Exhaust insulation blankets/shrouds protect airframe structure from heat radiation and reduce exhaust heat loss, improving performance."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The tailpipe itself may be semiflexible or have a bellows to allow movement in installation, maintenance, and thermal expansion, eliminating stress and warping.",
+      "whyOthersAreWrong": {
+        "A": "They protect the airframe from heat radiation and reduce performance-robbing heat loss.",
+        "B": "Blankets insulate to keep heat in the exhaust system, not to cool the gases to ambient.",
+        "D": "Support is not their function; thermal protection is."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-060",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does a split-spool (dual-spool) axial compressor arrangement work, and what is the N2 spool?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both spools share one solid shaft and must turn at the same speed."
+      },
+      {
+        "id": "B",
+        "text": "N2 is the fan spool on all engines."
+      },
+      {
+        "id": "C",
+        "text": "Split-spool engines have only one turbine."
+      },
+      {
+        "id": "D",
+        "text": "The compressor and high-pressure turbine are split into two segments, each driven by its corresponding turbine through separate coaxial shafts, one inside the other; the first-stage (high-pressure) turbine drives the N2 compressor, while the low-pressure spool carries the fan on most large turbofans."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Split-spool: two compressor segments driven by their own turbines on coaxial shafts; first-stage turbine drives the N2 compressor; HP spool is the gas generator core."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The two physically independent rotor systems may even turn in opposite directions with no mechanical connection; the high-pressure spool is the gas generator core supplying air to the combustion section.",
+      "whyOthersAreWrong": {
+        "A": "Split-spool shafts are separate and coaxial, allowing independent speeds.",
+        "B": "The first-stage turbine drives the N2 (high-pressure) compressor; the fan is on the low-pressure spool.",
+        "C": "Each spool has its own turbine stages driving its compressor segment."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-061",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the role of the compressor's bleed air in vortex dissipaters and cabin services?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bleed air powers cabin pressurization, heating and cooling (through an air conditioning unit when heat would be detrimental), deicing/anti-icing, pneumatic starting, and auxiliary drive units; vortex dissipaters blow high-velocity bleed air into areas where intake vortices form, destroying vortices that would suck ground debris into low pod-mounted engines."
+      },
+      {
+        "id": "B",
+        "text": "Vortex dissipaters use exhaust gas to blow debris away."
+      },
+      {
+        "id": "C",
+        "text": "Cabin bleed air always comes straight from the final stage uncooled."
+      },
+      {
+        "id": "D",
+        "text": "Bleed air is extracted only when the engine is shut down."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Compressor bleed air: cabin pressurization/heating/cooling, de/anti-icing, pneumatic starting, auxiliary drive units, and vortex dissipaters."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed extraction is a secondary compressor function alongside its primary job of supplying combustion air in the quantity and pressure the burners require.",
+      "whyOthersAreWrong": {
+        "B": "Dissipaters use compressor bleed air, not exhaust gas.",
+        "C": "Final-stage air is hottest; when excess heat would be uncomfortable or detrimental it passes through an air conditioning unit first.",
+        "D": "Bleed air is extracted from running compressor stages for services in flight and on the ground."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-02-062",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.II",
+    "faaSectionTitle": "Turbine Engines",
+    "faaTopicCode": "AMP.II.D",
+    "faaTopicTitle": "Turboprop, Turboshaft & Turbofan Engines",
+    "topicPath": [
+      {
+        "code": "AMP.II",
+        "title": "Turbine Engines"
+      },
+      {
+        "code": "AMP.II.D",
+        "title": "Turboprop, Turboshaft & Turbofan Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why did the pure turbojet fall out of airline use, and which engine replaced it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The turbojet could not reach Mach 0.8 at all."
+      },
+      {
+        "id": "B",
+        "text": "Its noise and fuel consumption in the airliner speed range around Mach 0.8 made it impractical; the turbofan replaced it, producing about 80 percent of its thrust from the fan, quieter and with better fuel consumption in that range."
+      },
+      {
+        "id": "C",
+        "text": "The turboprop replaced it on airliners."
+      },
+      {
+        "id": "D",
+        "text": "It was replaced because its thrust was too high."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-H-8083-32B, Chapter 1",
+        "note": "Pure turbojets have very limited use due to noise and fuel consumption near Mach 0.8; airliners use turbofans, whose fans produce about 80% of thrust."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area II - Turbine Engines",
+        "topic": "AMP.II.D",
+        "locator": "FAA-S-ACS-1 AMP.II.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The term turbojet once described any gas turbine engine; as the other types evolved, 'turbojet' narrowed to the pure jet, whose use is now very limited.",
+      "whyOthersAreWrong": {
+        "A": "The problem was noise and fuel consumption at airliner speeds, not inability to reach them.",
+        "C": "Almost all airliner-type aircraft use turbofan engines.",
+        "D": "Thrust was not the problem; noise and fuel consumption were."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

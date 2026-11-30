@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "FAA-AIR-10-001",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What makes a gravity-feed fuel system able to deliver fuel to the engine without a pump?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The engine-driven pump is mounted inside the fuel tank."
+   },
+   {
+    "id": "B",
+    "text": "Fuel is pushed from the tank by vent air pressure."
+   },
+   {
+    "id": "C",
+    "text": "The fuel tanks are located above the engine, so fuel flows downhill to the carburetor by gravity."
+   },
+   {
+    "id": "D",
+    "text": "A siphon in the filler cap starts the flow before each flight."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "A gravity-feed system places the tanks above the engine so fuel flows by gravity; it is the simplest fuel system and has no fuel pump."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "High-wing aircraft can put the tanks above the engine, and that head of fuel is enough to feed a carburetor, so no pump is needed.",
+   "whyOthersAreWrong": {
+    "A": "A gravity system has no fuel pump at all; a pump-fed system is a different arrangement.",
+    "B": "Tank vents equalize pressure; they do not pressurize fuel to the engine.",
+    "D": "No siphon is involved; flow is simply downhill from tank to engine."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-002",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which aircraft must use a pump-feed fuel system instead of gravity feed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aircraft whose fuel tanks are too low relative to the engine for gravity to deliver fuel, such as low-wing designs."
+   },
+   {
+    "id": "B",
+    "text": "Aircraft with carbureted engines only."
+   },
+   {
+    "id": "C",
+    "text": "Aircraft that fly only at low altitude."
+   },
+   {
+    "id": "D",
+    "text": "Aircraft with a single fuel tank."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Low-wing aircraft cannot use gravity feed because the tanks are not above the engine, so pumps deliver the fuel under pressure."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "When the tank cannot sit above the engine, gravity head is unavailable or unreliable, so engine-driven and boost pumps move the fuel.",
+   "whyOthersAreWrong": {
+    "B": "Carbureted engines are commonly gravity-fed on high-wing aircraft; the engine type is not the deciding factor.",
+    "C": "Altitude alone does not decide the system type; tank position relative to the engine does.",
+    "D": "Tank count does not decide it either; single-tank aircraft can be pump-fed or gravity-fed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-003",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the three types of aircraft fuel tanks?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Header tanks, sump tanks, and surge tanks."
+   },
+   {
+    "id": "B",
+    "text": "Metal tanks, plastic tanks, and fabric tanks."
+   },
+   {
+    "id": "C",
+    "text": "Main tanks, auxiliary tanks, and tip tanks."
+   },
+   {
+    "id": "D",
+    "text": "Rigid removable tanks, bladder tanks, and integral tanks."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Aircraft fuel tanks are of three construction types: rigid removable, bladder, and integral."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The classification is by construction: a separate rigid tank strapped into the structure, a flexible bladder cell in a bay, or the sealed structure itself.",
+   "whyOthersAreWrong": {
+    "A": "Header, sump and surge describe locations or functions, not the three construction types.",
+    "B": "Materials vary within each type; the classification is not by material.",
+    "C": "Main, auxiliary and tip describe tank roles/positions, not construction types."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-004",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the sump at the low point of a fuel tank?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It stores a reserve of fuel that the gauge does not measure."
+   },
+   {
+    "id": "B",
+    "text": "It is a low area where water and contaminants settle, fitted with a drain valve so they can be removed."
+   },
+   {
+    "id": "C",
+    "text": "It pressurizes the fuel before it enters the outlet line."
+   },
+   {
+    "id": "D",
+    "text": "It vents fuel vapor overboard during climbs."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Each tank has a low-area sump where contaminants and water settle, with a drain valve used to remove them during preflight inspection."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Water and debris are heavier than fuel and migrate to the lowest point; the sump collects them where the drain can actually remove them.",
+   "whyOthersAreWrong": {
+    "A": "The sump is a contamination trap, not an unmeasured reserve.",
+    "C": "The sump has no pressurizing function; it is simply the tank's low point.",
+    "D": "Venting is done by the tank vent system, not by the sump."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-005",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the finger strainer (outlet strainer) installed, and what does it do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At the fuel tank outlet, where it screens out large particles before fuel enters the lines toward the engine."
+   },
+   {
+    "id": "B",
+    "text": "In the filler neck, to strain fuel as it is poured in."
+   },
+   {
+    "id": "C",
+    "text": "At the carburetor inlet, as the last filter before the jets."
+   },
+   {
+    "id": "D",
+    "text": "In the vent line, to keep insects out of the tank."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Tank outlet (finger) strainers screen debris at the tank exit; regularly scheduled inspection and cleaning of strainers is required."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The finger strainer is the first, coarse screen in the system, catching tank debris at the source before it can reach pumps and finer filters downstream.",
+   "whyOthersAreWrong": {
+    "B": "Filler-neck screens are not the tank outlet strainer described here.",
+    "C": "The carburetor has its own inlet screen; the finger strainer is at the tank outlet.",
+    "D": "Vent protection is a different feature; the finger strainer works in the fuel outlet."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-006",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is an integral fuel tank?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A flexible rubber cell installed inside a structural bay."
+   },
+   {
+    "id": "B",
+    "text": "A rigid metal tank permanently welded into the fuselage."
+   },
+   {
+    "id": "C",
+    "text": "A tank built into the engine nacelle behind the firewall."
+   },
+   {
+    "id": "D",
+    "text": "A tank formed by sealing part of the airframe structure itself, such as the inside of a wing, with fuel-resistant sealant - a 'wet wing'."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Integral tanks seal the structure with a two-part fuel-resistant sealant, giving the highest volume at the lowest weight; wing integral tanks are called wet wings."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Because the skin and structure form the tank walls, no separate container is carried, which saves weight and uses otherwise empty wing volume.",
+   "whyOthersAreWrong": {
+    "A": "A flexible cell in a bay is a bladder tank, not an integral tank.",
+    "B": "A welded-in separate container is still a rigid tank; an integral tank has no separate container.",
+    "C": "Location does not define the type; an integral tank is defined by the sealed structure forming the tank."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-007",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a bladder fuel cell lie smooth and unwrinkled, especially on its bottom surface?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Wrinkles increase the tank's usable capacity beyond its placarded value."
+   },
+   {
+    "id": "B",
+    "text": "Wrinkles would block contaminants and water from settling into the tank sump where they can be drained."
+   },
+   {
+    "id": "C",
+    "text": "Wrinkles chafe the wing skin from the inside."
+   },
+   {
+    "id": "D",
+    "text": "A wrinkled cell cannot be filled by pressure refueling."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Bladder tanks must lie smooth and unwrinkled in the bay; wrinkles on the bottom would keep contaminants from reaching the sump."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The cell is clipped into a prepared bay after being rolled through a small opening; if the bottom is wrinkled, debris ponds in the folds instead of reaching the drain sump.",
+   "whyOthersAreWrong": {
+    "A": "Wrinkles reduce, not increase, orderly capacity and are an installation defect, not a feature.",
+    "C": "The concern stated for wrinkles is contamination settling, not skin chafing.",
+    "D": "Many bladder-equipped aircraft are gravity fueled; the wrinkle rule is about drainage to the sump."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-008",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What jobs does an electric boost pump in or at a fuel tank typically perform?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It measures fuel quantity and drives the cockpit gauge."
+   },
+   {
+    "id": "B",
+    "text": "It transfers all fuel between tanks in normal cruise."
+   },
+   {
+    "id": "C",
+    "text": "It supplies pressurized fuel for starting and priming, backs up the engine-driven pump, and helps prevent vapor lock."
+   },
+   {
+    "id": "D",
+    "text": "It filters the fuel before the engine-driven pump."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Boost pumps pressurize fuel for starting, provide backup if the engine-driven pump fails, and their positive pressure suppresses vapor lock; an engine can run on the boost pump alone."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Positive pressure from the tank keeps fuel liquid and moving, which is why boost pumps are used for start, for takeoff, and as the emergency source of pressure.",
+   "whyOthersAreWrong": {
+    "A": "Quantity indication is done by tank units/probes, not by the boost pump.",
+    "B": "Some systems transfer with boost pumps, but that is not their defining general role, and cruise transfer is not universal.",
+    "D": "Pumps move fuel; strainers and filters clean it."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-009",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a light aircraft with a single fuel valve, what does that selector valve combine?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel selection and mixture control in one valve."
+   },
+   {
+    "id": "B",
+    "text": "Tank selection and carburetor heat in one valve."
+   },
+   {
+    "id": "C",
+    "text": "Shutoff and fuel quantity selection in one valve."
+   },
+   {
+    "id": "D",
+    "text": "Tank selection (such as LEFT or RIGHT) and the fuel shutoff function in one valve, with detents that positively identify its position."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Light aircraft often have only one fuel valve, the selector valve, combining shutoff and tank selection; all fuel valves must positively identify their position, by detents on hand-operated valves."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Positions like LEFT, RIGHT and OFF on one cockpit control cover both choosing the feed tank and shutting fuel off, and the detents let the pilot confirm the selection by feel.",
+   "whyOthersAreWrong": {
+    "A": "Mixture is controlled at the carburetor/fuel control, not by the tank selector valve.",
+    "B": "Carburetor heat is an air-system control unrelated to the fuel selector.",
+    "C": "The valve selects tanks and shuts off flow; it does not select quantities."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-010",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must every fuel tank be vented?",
+  "options": [
+   {
+    "id": "A",
+    "text": "So fuel vapor can be burned off during flight."
+   },
+   {
+    "id": "B",
+    "text": "So air can replace the fuel as it is used and pressure cannot build up or a vacuum form in the tank."
+   },
+   {
+    "id": "C",
+    "text": "So the tank can be filled without removing the filler cap."
+   },
+   {
+    "id": "D",
+    "text": "So water vapor is drawn into the tank to condense in the sump."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Tanks are vented through a vent cap or vent line; vent systems keep the tank vented regardless of attitude and prevent significant fuel loss."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fuel leaving an unvented tank would pull a vacuum and stop flowing, while heating fuel in a sealed tank would overpressurize it; the vent keeps tank pressure near ambient in both cases.",
+   "whyOthersAreWrong": {
+    "A": "Vents do not burn off vapor; they simply equalize pressure.",
+    "C": "Filling still requires opening the filler or the pressure-fueling port; the vent is not the fill path.",
+    "D": "Drawing moist air in is an unwanted side effect to be minimized, not the vent's purpose."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-011",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the role of the baffle check (flapper) valves inside an integral wing tank?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They shut off fuel to an engine when its fire handle is pulled."
+   },
+   {
+    "id": "B",
+    "text": "They vent the tank only when the aircraft is on the ground."
+   },
+   {
+    "id": "C",
+    "text": "They let fuel flow toward the low, inboard part of the tank but prevent it from flowing back outboard, keeping fuel at the boost pumps."
+   },
+   {
+    "id": "D",
+    "text": "They measure the fuel level in each bay of the tank."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Baffle check valves allow fuel to move to the low inboard sections but not outboard, ensuring the boost pumps at the tank low points always have fuel regardless of attitude."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "During maneuvers, fuel would otherwise slosh outboard away from the pump inlets; the one-way flappers trap it inboard where the pumps sit.",
+   "whyOthersAreWrong": {
+    "A": "Engine fire shutoff is done by firewall shutoff valves, not tank baffle valves.",
+    "B": "Tank venting is handled by the vent system with its own valves, in flight as well as on the ground.",
+    "D": "Level sensing is done by quantity probes, not by baffle valves."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-012",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the practical difference between a fuel strainer and a fuel filter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A strainer is a relatively coarse screen that stops debris but does not stop water; a filter uses a finer element that removes smaller particles."
+   },
+   {
+    "id": "B",
+    "text": "A strainer removes water and a filter removes only metal particles."
+   },
+   {
+    "id": "C",
+    "text": "A strainer is used only on turbine aircraft and a filter only on reciprocating aircraft."
+   },
+   {
+    "id": "D",
+    "text": "There is no difference; the words name the same part in different manuals."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Strainers are coarse screens that block debris and do not inhibit the flow of water; filters, such as micronic filters on turbine aircraft, capture much finer contamination."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "That is why sumping - not the strainer - is the defense against water, while filters protect pumps and fuel controls from fine particles the strainer passes.",
+   "whyOthersAreWrong": {
+    "B": "The water behavior is backwards; strainers pass water rather than removing it.",
+    "C": "Both types appear across aircraft types; turbine systems commonly add fine micronic filtration.",
+    "D": "The terms are sometimes used loosely, but the construction and fineness genuinely differ."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-013",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.A",
+  "faaTopicTitle": "Fuel System Types and Components",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.A",
+    "title": "Fuel System Types and Components"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which fuel line installation practice is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Clamp wiring to the fuel line wherever the two run together to save clamps."
+   },
+   {
+    "id": "B",
+    "text": "Never clamp electrical wiring to a fuel line; where separation is impossible, route the fuel line below the wiring so a leak cannot drip onto the wires."
+   },
+   {
+    "id": "C",
+    "text": "Route fuel lines above wiring so leaks are easy to see."
+   },
+   {
+    "id": "D",
+    "text": "Draw misaligned fittings together by tightening the nut until they seat."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Separation must be maintained between fuel hoses and electrical wiring; if unavoidable, the fuel line goes below the wiring, lines are supported without strain, and fittings must thread easily rather than be drawn together."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.A",
+    "locator": "FAA-S-ACS-1 AMA.X.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fuel and electricity are kept apart because a leak onto wiring is a fire path; supporting lines without strain and refusing to force fittings prevents the leaks the rule guards against.",
+   "whyOthersAreWrong": {
+    "A": "Clamping wires to a fuel line is expressly the practice to avoid.",
+    "C": "Routing fuel above wiring would let a leak drip directly onto the wires.",
+    "D": "Forcing fittings together damages them and causes leaks; misalignment must be corrected, not torqued away."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-014",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a simple sight gauge indicate fuel quantity?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A float in the tank drives a needle through a magnetic coupling."
+   },
+   {
+    "id": "B",
+    "text": "Probes in the tank change capacitance as the level changes."
+   },
+   {
+    "id": "C",
+    "text": "A clear tube connected to the tank fills to the same level as the fuel in the tank, and the pilot reads the level against a calibrated scale."
+   },
+   {
+    "id": "D",
+    "text": "A pressure sensor at the tank bottom converts fuel head pressure to gallons."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "A sight glass is a clear glass or plastic tube open to the tank that fills to the tank's fuel level and can be calibrated in gallons or fractions."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Sight gauges are direct-reading and need no electrical power, which is why they are found on light aircraft with tanks near the flight deck.",
+   "whyOthersAreWrong": {
+    "A": "A float with magnetic coupling describes a mechanical dial gauge, not a sight tube.",
+    "B": "Capacitance probes describe the electronic capacitance system, not a sight gauge.",
+    "D": "Head-pressure sensing is not the sight gauge principle described in the handbook."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-015",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an electric float-type fuel quantity system, what does the float in the tank actually move?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The wiper of a variable resistor in the tank unit, changing the current through the cockpit indicator."
+   },
+   {
+    "id": "B",
+    "text": "A pointer on a dial inside the tank."
+   },
+   {
+    "id": "C",
+    "text": "A magnet that opens and closes reed switches in a probe."
+   },
+   {
+    "id": "D",
+    "text": "The plates of a capacitor in the tank unit."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "In DC electric quantity systems, float movement drives a variable resistor in the tank unit wired with a ratiometer-type indicator in the panel."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "As fuel level changes, the float arm sweeps the resistor, the current balance in the ratiometer coils shifts, and the panel pointer moves to the corresponding quantity.",
+   "whyOthersAreWrong": {
+    "B": "The float moves an electrical sender, not a dial inside the tank.",
+    "C": "Reed-switch probes are a different sender style; the classic electric system uses the float-driven resistor.",
+    "D": "Moving capacitor plates describes capacitance sensing, which has no float or moving parts in the tank."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-016",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a key advantage of a capacitance-type fuel quantity system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It needs no electrical power, so it works with the master switch off."
+   },
+   {
+    "id": "B",
+    "text": "It reads correctly even when the tank contains the wrong type of fuel."
+   },
+   {
+    "id": "C",
+    "text": "It measures fuel temperature as well as quantity with the same probes."
+   },
+   {
+    "id": "D",
+    "text": "Its tank units have no moving parts, and several probes in a tank are combined so the indication stays steady as the aircraft maneuvers."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Capacitance systems have no moving parts in the tank units; multiple probes wired in parallel are totaled so attitude changes do not disturb the indication."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "With probes spread through the tank, fuel shifting in a maneuver raises the level at some probes and lowers it at others, leaving the total capacitance - and the reading - essentially unchanged.",
+   "whyOthersAreWrong": {
+    "A": "Capacitance systems are electronic and require power.",
+    "B": "Because the system relies on the fuel's dielectric properties, the wrong fuel type would disturb its calibration.",
+    "C": "The probes sense level through dielectric change; temperature is monitored by separate sensors."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-017",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the required fuel type placarded on an aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only inside the pilot's operating handbook."
+   },
+   {
+    "id": "B",
+    "text": "On the fuel truck's delivery hose."
+   },
+   {
+    "id": "C",
+    "text": "Near the filler port on over-the-wing systems, and at the fueling station on pressure-refueled aircraft."
+   },
+   {
+    "id": "D",
+    "text": "On the inside of the filler cap only."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "The type of fuel to be used is placarded near the fill port on over-the-wing systems and at the fueling station on pressure-refueled aircraft."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The placard is placed where the person fueling must look, so the correct fuel decision is made at the point of fueling, not from memory.",
+   "whyOthersAreWrong": {
+    "A": "The handbook states the fuel too, but the airframe placard at the fill point is the required on-aircraft marking.",
+    "B": "Truck markings identify the truck's load; they do not replace the aircraft's filler placard.",
+    "D": "A cap marking alone is not the placard location described for these systems."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-018",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is a bonding cable connected between the fuel truck (or nozzle) and the aircraft before fueling?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To power the aircraft's boost pumps from the truck battery."
+   },
+   {
+    "id": "B",
+    "text": "To measure the resistance of the aircraft skin."
+   },
+   {
+    "id": "C",
+    "text": "To signal the truck pump to start automatically."
+   },
+   {
+    "id": "D",
+    "text": "To equalize electrical potential and give static charges a path to flow away instead of building up and sparking."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Fuel flowing generates static electricity; bonding and grounding give it a path away rather than letting it build up to a spark during fueling."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fueling generates static continuously. A bonded connection keeps truck, nozzle and aircraft at the same potential, so no spark jumps at the filler neck where vapor is present.",
+   "whyOthersAreWrong": {
+    "A": "Boost pumps are powered by the aircraft electrical system, not the truck.",
+    "B": "The cable is a safety conductor, not a test instrument connection.",
+    "C": "Pump control is manual; the bonding cable carries no control signal."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-019",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What physical change makes a capacitance fuel quantity probe work?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The dielectric between the probe's concentric plates changes as fuel replaces air (or air replaces fuel), changing the probe's capacitance with fuel level."
+   },
+   {
+    "id": "B",
+    "text": "The weight of fuel bends the probe, changing its resistance."
+   },
+   {
+    "id": "C",
+    "text": "Fuel pressure expands the probe, changing its inductance."
+   },
+   {
+    "id": "D",
+    "text": "The float at the probe top rises and turns a potentiometer."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "A tank unit's capacitance depends on the dielectric constant between fixed plates; the material between them is fuel, air, or a ratio of both depending on level, so capacitance tracks quantity."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fuel and air have different dielectric constants, so the fuel/air proportion inside the open probe - which matches the tank level - sets the capacitance the bridge circuit measures.",
+   "whyOthersAreWrong": {
+    "B": "Nothing bends or changes resistance in a capacitance probe; that describes other sender types.",
+    "C": "The probe is a capacitor, not an inductor, and pressure is not the sensed variable.",
+    "D": "Capacitance probes have no float or potentiometer - no moving parts at all."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-020",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is pressure refueling accomplished on a large aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By opening each tank's overwing cap and filling the tanks one at a time."
+   },
+   {
+    "id": "B",
+    "text": "Through a single fueling station where a locked-on nozzle feeds a manifold, with fueling valves directing fuel to the selected tanks and automatic shutoff when they are full."
+   },
+   {
+    "id": "C",
+    "text": "By pumping fuel in through the tank sump drains."
+   },
+   {
+    "id": "D",
+    "text": "By gravity from an elevated fuel farm tank."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Single-point pressure fueling lets all tanks be fueled from one station; fueling valves are opened for the tanks to be filled and automatic shutoff closes them before overfilling."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The panel at the station controls the valves and gauges for the whole airplane, which speeds turnaround and keeps the crew off the wings.",
+   "whyOthersAreWrong": {
+    "A": "Overwing filling is the other, separate method used on smaller aircraft.",
+    "C": "Sump drains are for draining samples and defueling small aircraft, not pressure fueling.",
+    "D": "Pressure fueling uses a pump through a sealed locked connection, not gravity head."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-021",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which set of fueling fire precautions is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel inside a closed hangar so wind cannot spread vapors."
+   },
+   {
+    "id": "B",
+    "text": "Keep the aircraft radios on so the crew can call for help instantly."
+   },
+   {
+    "id": "C",
+    "text": "Sweep spilled fuel across the ramp to spread it thin so it evaporates."
+   },
+   {
+    "id": "D",
+    "text": "Fuel outdoors, keep ignition sources and electrical/radio/radar operation away, wear clothing that does not promote static, and have charged Class B extinguishers accessible."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Fueling and defueling are done outside, never where vapors accumulate; ignition sources including radio and radar use are prohibited, synthetic clothing that promotes static is avoided, and Class B extinguishers must be at hand."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fuel vapor travels well beyond the filler opening, so the whole operation - location, clothing, equipment use and extinguisher readiness - is arranged to deny it an ignition source.",
+   "whyOthersAreWrong": {
+    "A": "A hangar traps vapors to combustible levels; fueling belongs outdoors.",
+    "B": "Radio and radar operation is prohibited during fueling as a possible ignition source.",
+    "C": "Spilled fuel must never be swept; small spills are wiped up and larger ones flooded with water."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-022",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a fuel dump (jettison) system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To let the flight crew reduce the aircraft's gross weight in flight so it can land safely below maximum landing weight."
+   },
+   {
+    "id": "B",
+    "text": "To drain water from the tanks automatically during flight."
+   },
+   {
+    "id": "C",
+    "text": "To transfer fuel from the center tank to the wing tanks."
+   },
+   {
+    "id": "D",
+    "text": "To empty the tanks on the ground before maintenance."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Fuel dump systems let the crew jettison fuel in flight to lower gross weight for landing, and must discharge the fuel clear of the airframe."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "An aircraft that must land soon after a heavy takeoff may be above landing weight; dumping brings the weight down without burning hours of fuel.",
+   "whyOthersAreWrong": {
+    "B": "Water removal is done by sumping on the ground, not by the dump system.",
+    "C": "Tank-to-tank movement is transfer/crossfeed, not jettisoning.",
+    "D": "Ground emptying is defueling through the fueling station or drains, not the dump system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-023",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What special handling does fuel removed because of contamination require?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It may be returned to the fuel farm's main storage tank."
+   },
+   {
+    "id": "B",
+    "text": "It may be mixed with fresh fuel to dilute the contamination."
+   },
+   {
+    "id": "C",
+    "text": "It must be kept in a separate container, never mixed with good fuel or any other fuel type, and treated or disposed of properly."
+   },
+   {
+    "id": "D",
+    "text": "It may be used in another aircraft of the same type after settling overnight."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Fuel drained for contamination must not be mixed with other fuel; it is stored separately, treated if possible, or disposed of properly."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Mixing spreads the contamination to clean stock and other aircraft, so suspect fuel stays isolated from the moment it leaves the tank.",
+   "whyOthersAreWrong": {
+    "A": "Returning it to main storage would contaminate the farm's whole supply.",
+    "B": "Dilution does not make contaminated fuel acceptable for aircraft use.",
+    "D": "Settling does not certify suspect fuel; it must never simply be reused in another aircraft."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-024",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a turbine-engine mass fuel flow system, how is fuel flow sensed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A float in a chamber rises with the volume of fuel passing."
+   },
+   {
+    "id": "B",
+    "text": "Fuel is swirled by a motor-driven impeller at a fixed rate and deflects a downstream turbine restrained by calibrated springs; the deflection represents fuel mass flow."
+   },
+   {
+    "id": "C",
+    "text": "A pressure gauge reads injector pressure and is relabeled in pounds per hour."
+   },
+   {
+    "id": "D",
+    "text": "A vane is pushed against a spring by the volume of fuel passing."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "The mass flow transmitter uses a fixed-speed impeller to swirl the fuel; deflection of a spring-restrained turbine varies with the fuel's volume and viscosity, representing mass, displayed in pounds per hour."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Turbine fuel density varies widely with temperature and composition, so the system senses mass - via the viscosity component of the swirling fuel - rather than simple volume.",
+   "whyOthersAreWrong": {
+    "A": "A float chamber is not the turbine mass-flow sensing method.",
+    "C": "A relabeled pressure gauge is the light-aircraft injection flow indicator, with known limitations.",
+    "D": "The spring-restrained vane describes the volumetric vane-type meter used on large reciprocating engines."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-025",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.B",
+  "faaTopicTitle": "Fuel Quantity Indication and Fueling Safety",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.B",
+    "title": "Fuel Quantity Indication and Fueling Safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a fuel-injected light aircraft whose flow indicator is a pressure gauge calibrated in gallons per hour, what happens if an injector nozzle clogs?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel flow actually decreases, but the gauge indicates higher flow because the restriction raises the pressure it senses."
+   },
+   {
+    "id": "B",
+    "text": "The gauge correctly shows the reduced flow."
+   },
+   {
+    "id": "C",
+    "text": "The gauge drops to zero because pressure is lost."
+   },
+   {
+    "id": "D",
+    "text": "The gauge is unaffected because it senses volume directly."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "A clogged injector reduces actual flow while raising sensed pressure, so a pressure-based flow gauge reads high - the indication must be cross-checked, for example against EGT."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.B",
+    "locator": "FAA-S-ACS-1 AMA.X.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The instrument infers flow from pressure assuming normal nozzles; a restriction breaks that assumption in the dangerous direction, showing more flow than the engine is getting.",
+   "whyOthersAreWrong": {
+    "B": "The gauge cannot show the true reduction because it never measures volume or mass.",
+    "C": "Pressure rises at the restriction rather than falling to zero.",
+    "D": "This simple system senses pressure only; direct volume sensing is what vane and mass meters do."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-026",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What color is 100LL aviation gasoline dyed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Green."
+   },
+   {
+    "id": "B",
+    "text": "Blue."
+   },
+   {
+    "id": "C",
+    "text": "Red."
+   },
+   {
+    "id": "D",
+    "text": "Purple."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "100LL AVGAS is dyed blue."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The dye is a first-line identification check at the filler: blue fuel is 100LL.",
+   "whyOthersAreWrong": {
+    "A": "Green dye identifies 100-octane (100/130) AVGAS, not 100LL.",
+    "C": "Red dye identified the old 80/87 AVGAS, which is no longer available.",
+    "D": "Purple dye identifies 82UL unleaded AVGAS, not 100LL."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-027",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which color pairing for the older AVGAS grades is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Grade 80/87 was dyed green, and grade 100/130 is dyed red."
+   },
+   {
+    "id": "B",
+    "text": "Both grades were dyed blue like 100LL."
+   },
+   {
+    "id": "C",
+    "text": "Neither grade was dyed; only jet fuel is colored."
+   },
+   {
+    "id": "D",
+    "text": "Grade 80/87 was dyed red, and grade 100/130 is dyed green."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "80/87 AVGAS was dyed red; 100-octane fuel is dyed green; all grades of jet fuel are colorless or straw colored."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The color code lets a technician spot a wrong or mixed fuel in a sump sample before it reaches the engine.",
+   "whyOthersAreWrong": {
+    "A": "The two colors are swapped in this option.",
+    "B": "Blue is reserved for 100LL; the older grades used red and green.",
+    "C": "AVGAS grades are dyed; it is jet fuel that is left colorless or straw."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-028",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which turbine fuel is the most commonly available in the continental United States?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Jet B."
+   },
+   {
+    "id": "B",
+    "text": "AVGAS 100LL."
+   },
+   {
+    "id": "C",
+    "text": "Jet A."
+   },
+   {
+    "id": "D",
+    "text": "Jet A-1 is the only turbine fuel sold in the United States."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Jet A is the most common turbine engine fuel in the continental United States; Jet A-1 is the most popular globally."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Jet A is the standard U.S. turbine fuel, with a freezing point of -40 degrees F; Jet A-1, more common worldwide, freezes lower, at about -52.6 degrees F.",
+   "whyOthersAreWrong": {
+    "A": "Jet B is a wide-cut blend used mainly in very cold climates and some military use, not the common U.S. fuel.",
+    "B": "100LL is a reciprocating-engine gasoline and must never fuel a turbine.",
+    "D": "Jet A-1 predominates outside the United States; Jet A is the common U.S. fuel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-029",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a fuel's volatility describe?",
+  "options": [
+   {
+    "id": "A",
+    "text": "How much energy the fuel releases when burned."
+   },
+   {
+    "id": "B",
+    "text": "How readily the fuel vaporizes - its tendency to change from liquid to vapor."
+   },
+   {
+    "id": "C",
+    "text": "How resistant the fuel is to detonation."
+   },
+   {
+    "id": "D",
+    "text": "How much lead the fuel contains."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Volatility is the fuel's vaporizing tendency; AVGAS vapor pressure is limited (about 7 psi) to balance starting against vapor lock and evaporation."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A fuel must vaporize to burn, but excessive volatility causes vapor lock and evaporative loss, so volatility is controlled in refining.",
+   "whyOthersAreWrong": {
+    "A": "Energy content is a separate property from vaporizing tendency.",
+    "C": "Detonation resistance is expressed by the octane/performance rating, not volatility.",
+    "D": "Lead content is an additive quantity, unrelated to the definition of volatility."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-030",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is vapor lock?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ice forming in the carburetor venturi and blocking airflow."
+   },
+   {
+    "id": "B",
+    "text": "A locked fuel selector valve that cannot be moved."
+   },
+   {
+    "id": "C",
+    "text": "Water freezing in a fuel filter element."
+   },
+   {
+    "id": "D",
+    "text": "A condition in which fuel vaporizes in the fuel lines or components, and the vapor blocks or disrupts liquid fuel flow to the engine."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Vapor lock occurs when AVGAS vaporizes in the lines, pump or carburetor; it can be caused by hot fuel, low pressure, and suction feed, especially at altitude."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Liquid pumps cannot move pure vapor effectively, so a vapor pocket starves the engine even though the tanks still contain fuel.",
+   "whyOthersAreWrong": {
+    "A": "Venturi icing is carburetor icing, an induction-air problem, not vapor lock.",
+    "B": "Vapor lock is a fuel-state problem, not a seized valve.",
+    "C": "Frozen water in a filter is fuel icing, a different condition with a different remedy."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-031",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is water in a fuel tank most likely to be found at the sump drain?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Water is heavier than fuel, so free water settles to the lowest point of the tank, the sump."
+   },
+   {
+    "id": "B",
+    "text": "Water floats on top of the fuel and runs down the drain tube."
+   },
+   {
+    "id": "C",
+    "text": "The sump drain pump pulls water out of suspension in the fuel."
+   },
+   {
+    "id": "D",
+    "text": "Water vapor is injected into the sump by the vent system."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Water settles into tank sumps given time, and sumps and filter bowls are drained before flight to remove it; aircraft filters do not remove water."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Because free water sinks, a sample drawn from the sump after the fuel has settled shows the water that has collected - which is why sumping is a preflight task.",
+   "whyOthersAreWrong": {
+    "B": "Water sinks in fuel rather than floating; that is the whole basis of sump draining.",
+    "C": "There is no sump pump; draining is by gravity through the drain valve.",
+    "D": "Water arrives as vapor in tank air and condenses, then settles - it is not injected into the sump."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-032",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do in-tank boost pumps help prevent vapor lock?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They cool the fuel by circulating it through the tank."
+   },
+   {
+    "id": "B",
+    "text": "They add an anti-vapor chemical to the fuel."
+   },
+   {
+    "id": "C",
+    "text": "They deliver fuel to the engine under positive pressure instead of letting the engine-driven pump suck it, keeping the fuel liquid."
+   },
+   {
+    "id": "D",
+    "text": "They vent vapor from the lines back into the cockpit."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Boost pumps in the tank force pressurized fuel to the engine, preventing the low-pressure suction conditions in which vapor forms; suction by an engine-driven pump promotes vapor lock."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Vapor forms where pressure drops. Pressurizing the line from the tank keeps fuel above its vaporization point all the way to the engine-driven pump.",
+   "whyOthersAreWrong": {
+    "A": "Boost pumps pressurize; cooling is not their anti-vapor-lock mechanism.",
+    "B": "No chemical is added by the pump; pressure alone suppresses vapor formation.",
+    "D": "Vapor is not vented to the cockpit; the system prevents it forming in the first place."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-033",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where do fuel system microbes live and grow in jet fuel, and what promotes them?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Inside the fuel filters only, where they are harmless."
+   },
+   {
+    "id": "B",
+    "text": "In the vapor space above the fuel, feeding on vent air."
+   },
+   {
+    "id": "C",
+    "text": "At the interface between the fuel and water resting in the tank; the water always present in turbine fuel lets microbes assemble and grow on the fuel."
+   },
+   {
+    "id": "D",
+    "text": "Only in AVGAS, because jet fuel is sterile."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Turbine fuel always contains some water; microbes thrive where water rests at the bottom of tanks, at the fuel-water interface, and can be detected by sampling and test kits."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Jet fuel retains both dissolved and entrained water, giving microorganisms the water layer they need plus the fuel as food - one reason sump draining and monitoring matter more on turbine aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Filters may catch microbial debris, but the growth site is the tank's fuel-water interface.",
+    "B": "The organisms live in the liquid interface, not the vapor space.",
+    "D": "Microbial contamination is more prominent in jet fuel than in AVGAS, not the reverse."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-034",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a fuel system icing inhibitor such as Prist do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It raises the fuel's octane rating for high-altitude flight."
+   },
+   {
+    "id": "B",
+    "text": "It dissolves in free water as the water comes out of the fuel and lowers the water's freezing point so ice crystals do not form; it also inhibits microbial growth."
+   },
+   {
+    "id": "C",
+    "text": "It dissolves ice that has already blocked the fuel filter."
+   },
+   {
+    "id": "D",
+    "text": "It dyes the fuel so water can be seen in a sump sample."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Anti-icing additives act as antifreeze for free water in fuel, lowering its freezing point to prevent ice crystals; such additives also inhibit bacterial growth."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Dissolved and entrained water cannot be drained away; as fuel cools at altitude it comes out of solution, and the inhibitor keeps that water from freezing into filter-blocking crystals.",
+   "whyOthersAreWrong": {
+    "A": "The additive has no effect on octane rating.",
+    "C": "It prevents crystal formation beforehand; it is not a de-icing solvent for a blocked filter.",
+    "D": "It is not a dye; water detection is by sampling and testing, not color change."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-035",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do turbine aircraft fuel systems include fuel heaters?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To warm the fuel so ice crystals forming from its water content do not collect on and block the fuel filter."
+   },
+   {
+    "id": "B",
+    "text": "To vaporize the fuel before it enters the combustor."
+   },
+   {
+    "id": "C",
+    "text": "To expand the fuel so the quantity probes read correctly."
+   },
+   {
+    "id": "D",
+    "text": "To keep the fuel from gelling in the wing tanks on the ground."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "As fuel cools, entrained and dissolved water becomes free water and then ice crystals that block the filter; fuel heaters (often fuel-cooled oil coolers) warm the fuel to prevent this, with a bypass if icing blocks the element."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The heater sits ahead of the filter so the fuel arriving there is warm enough that its water stays liquid instead of plating the element with ice.",
+   "whyOthersAreWrong": {
+    "B": "Fuel is metered and atomized by the fuel control and nozzles; the heater's job is ice prevention.",
+    "C": "Quantity probes are not corrected by heating the fuel.",
+    "D": "The heater addresses ice crystals in flight-cooled fuel, not ground gelling in the tanks."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-036",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does opening a crossfeed valve allow?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel to be dumped overboard from both wings at once."
+   },
+   {
+    "id": "B",
+    "text": "Both engines to draw from a tank that is placarded unusable."
+   },
+   {
+    "id": "C",
+    "text": "Fuel to flow backward into a tank through its boost pump."
+   },
+   {
+    "id": "D",
+    "text": "An engine to be fed from a fuel tank on the opposite side of the aircraft, through the crossfeed line connecting the two feed systems."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Crossfeed lines with valves let either engine draw fuel from tanks on the other side, for engine failure or fuel balancing."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "With crossfeed open, one side's pumps can supply both engines, which keeps an engine running after a failure on its own side and helps manage lateral balance.",
+   "whyOthersAreWrong": {
+    "A": "Overboard discharge is the dump system, not crossfeed.",
+    "B": "Crossfeed does not make unusable fuel usable; it only changes which tank feeds which engine.",
+    "C": "Crossfeed routes fuel to engines through the feed manifold, not backward into tanks."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-037",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After an aircraft has been fueled, what should be done before flight and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fly immediately so vibration mixes any water evenly through the fuel."
+   },
+   {
+    "id": "B",
+    "text": "Drain the sumps before fueling only; fueling cannot introduce contamination."
+   },
+   {
+    "id": "C",
+    "text": "Check only the quantity gauges; sump samples are a maintenance-only task."
+   },
+   {
+    "id": "D",
+    "text": "Allow the fuel time to settle, then drain a sample from each sump and examine it for water, particles and correct color."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Samples from all drains should be taken and inspected regularly; debris settles to the tank sumps after fueling and water settles given time, so post-fueling sumping catches contamination introduced with the fuel."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fueling can stir up or introduce water and debris; once it settles to the sump, a drained sample in a clear container shows it before the engine does.",
+   "whyOthersAreWrong": {
+    "A": "Flying first distributes contamination through the system instead of removing it at the drain.",
+    "B": "Fueling is itself a contamination opportunity, which is exactly why samples follow it.",
+    "C": "Sump draining is a standard preflight walk-around task, not maintenance-only."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-038",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are external fuel leaks classified by size?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the number of drops per minute only."
+   },
+   {
+    "id": "B",
+    "text": "By the color of the fuel staining the skin."
+   },
+   {
+    "id": "C",
+    "text": "By the diameter of the wetted area: a stain is under 3/4 inch, a seep is 3/4 to 1-1/2 inches, a heavy seep is 1-1/2 to 4 inches, and a running leak drips or runs."
+   },
+   {
+    "id": "D",
+    "text": "All external leaks are classified simply as minor or major."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Leak classes are stain, seep, heavy seep and running leak, defined by wetted-area diameter (under 3/4 in; 3/4-1-1/2 in; 1-1/2-4 in; and running)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Standardized size classes let technicians apply the manufacturer's limits consistently - some classes may be monitored and deferred, while a leak where vapors can collect must be repaired before flight.",
+   "whyOthersAreWrong": {
+    "A": "Drop rate is not the classification basis; the measured wetted area is.",
+    "B": "Stain color identifies the fluid type, not the leak class.",
+    "D": "Four named classes are used, not a simple two-way split."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-039",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why can't all water contamination be removed by draining the sumps and filter bowls?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The sump drains are too small to pass water."
+   },
+   {
+    "id": "B",
+    "text": "Water dissolved or entrained in the fuel does not settle out; it comes out of solution only as the fuel cools, where it can form ice instead of drainable liquid."
+   },
+   {
+    "id": "C",
+    "text": "Water and fuel have the same density, so water never separates."
+   },
+   {
+    "id": "D",
+    "text": "Draining removes dissolved water completely if done slowly."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Entrained or dissolved water cannot be removed by draining sumps and filter bowls; when the fuel supply cools it is forced out of solution and may form ice crystals."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Only free water sinks and drains. Molecularly dispersed water stays in the fuel until temperature drops force it out - the reason turbine systems need heaters and icing inhibitors rather than draining alone.",
+   "whyOthersAreWrong": {
+    "A": "Drain size is not the issue; free water passes the drains readily.",
+    "C": "Free water does separate because it is heavier; it is the dissolved fraction that cannot settle.",
+    "D": "No draining technique removes dissolved water from the fuel."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-10-040",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.X",
+  "faaSectionTitle": "Aircraft Fuel Systems",
+  "faaTopicCode": "AMA.X.C",
+  "faaTopicTitle": "Fuel Types, Contamination and Troubleshooting",
+  "topicPath": [
+   {
+    "code": "AMA.X",
+    "title": "Aircraft Fuel Systems"
+   },
+   {
+    "code": "AMA.X.C",
+    "title": "Fuel Types, Contamination and Troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An engine starves for fuel in flight although the selected tank still contains fuel. Which cause fits a blocked tank vent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "As fuel is drawn out, the unvented tank develops a vacuum that eventually stops fuel from flowing to the engine."
+   },
+   {
+    "id": "B",
+    "text": "The vent blockage pressurizes the tank and floods the engine."
+   },
+   {
+    "id": "C",
+    "text": "A blocked vent causes the fuel to vaporize in the tank."
+   },
+   {
+    "id": "D",
+    "text": "A blocked vent only affects the quantity indication, never fuel flow."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-H-8083-31B, Chapter 14",
+    "note": "Tanks must stay vented as fuel is used; loss of venting lets tank pressure fall until fuel can no longer flow, starving the engine with fuel still aboard."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area X - Aircraft Fuel Systems",
+    "topic": "AMA.X.C",
+    "locator": "FAA-S-ACS-1 AMA.X.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "This is a classic troubleshooting pattern: quantity remains, the engine quits, and the system - vent, strainer, selector, pump - is worked through logically using the manufacturer's charts.",
+   "whyOthersAreWrong": {
+    "B": "A blocked vent lowers tank pressure; it cannot pressurize the tank and flood the engine.",
+    "C": "Vaporization in the lines from heat and low pressure is vapor lock, a different failure than vent blockage.",
+    "D": "The vent's primary job is pressure equalization for fuel flow, so its blockage directly stops delivery."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

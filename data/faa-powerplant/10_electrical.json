@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "FAA-PWR-10-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "DC generators are classified into three types by how their field windings connect to the armature and external circuit:",
+    "options": [
+      {
+        "id": "A",
+        "text": "series wound, parallel (shunt) wound, and series-parallel (compound) wound."
+      },
+      {
+        "id": "B",
+        "text": "delta wound, wye wound, and zigzag wound."
+      },
+      {
+        "id": "C",
+        "text": "interpoles, compensating, and shunt types."
+      },
+      {
+        "id": "D",
+        "text": "brushed, brushless, and permanent-magnet types."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "DC generators are series, shunt (parallel), or compound wound, by field connection to the external circuit."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The external circuit — the load the generator powers, charging the battery and supplying the aircraft's electrical equipment — is the reference for the classification.",
+      "whyOthersAreWrong": {
+        "B": "Delta and wye are AC three-phase connections, not the DC generator field classifications.",
+        "C": "Interpoles and compensating windings are features inside machines such as starter-generators, not the three DC generator types.",
+        "D": "Those describe construction families generally; the handbook classifies DC generators by field connection: series, shunt, compound."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A series-wound DC generator is never used as an aircraft generator because",
+    "options": [
+      {
+        "id": "A",
+        "text": "it cannot produce more than 6 volts."
+      },
+      {
+        "id": "B",
+        "text": "its voltage regulation is very poor: as load current increases, field current increases with it, so output voltage rises with load and falls when load decreases."
+      },
+      {
+        "id": "C",
+        "text": "its field winding would burn out at aircraft loads."
+      },
+      {
+        "id": "D",
+        "text": "it produces AC instead of DC."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Series generators have very poor voltage regulation under changing load and are never used in aircraft."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Aircraft systems need a stable bus voltage, so a generator whose voltage climbs as load is added is unacceptable.",
+      "whyOthersAreWrong": {
+        "A": "Output level is not the disqualifier; its load-dependent voltage behavior is.",
+        "C": "The problem stated is regulation — voltage swinging with load — not winding durability.",
+        "D": "A series-wound machine with a commutator is still a DC generator; its fault is poor voltage and current regulation."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a shunt (parallel) wound generator, the field winding is connected in parallel with the load and armature, so",
+    "options": [
+      {
+        "id": "A",
+        "text": "all load current also passes through the field winding."
+      },
+      {
+        "id": "B",
+        "text": "output voltage stays perfectly constant at all loads."
+      },
+      {
+        "id": "C",
+        "text": "all external-circuit current passes only through the armature winding, and an increase in load causes output voltage to decrease while a decrease in load makes it increase."
+      },
+      {
+        "id": "D",
+        "text": "the field current rises in direct proportion to load current."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "In a shunt generator the field is in parallel with the load; voltage falls as load increases and rises as load decreases."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Shunt and parallel mean the same thing electrically, which is why this machine is called either a shunt or a parallel generator.",
+      "whyOthersAreWrong": {
+        "A": "Load current flows through the armature only; the field draws its own parallel branch current.",
+        "B": "A shunt generator's voltage droops as load rises — which is why a regulator is fitted.",
+        "D": "That series-like behavior belongs to the series winding; the shunt field current is governed by the field circuit resistance/regulator."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Aircraft DC generators are rated at approximately 14 or 28 volts because",
+    "options": [
+      {
+        "id": "A",
+        "text": "aircraft batteries are rated 14 and 28 volts."
+      },
+      {
+        "id": "B",
+        "text": "14 and 28 volts are the voltages of the starter motors."
+      },
+      {
+        "id": "C",
+        "text": "regulations fix all aircraft buses at exactly 14.0 or 28.0 volts at all times."
+      },
+      {
+        "id": "D",
+        "text": "the generator output must be slightly higher than the battery it charges — 14 volts for a 12-volt battery system and 28 volts for a 24-volt battery system — and its power rating is the maximum amperes it can safely supply, as stamped on its nameplate."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "DC generators are rated about 14 or 28 V — slightly above the 12 or 24 V battery — with a maximum safe ampere rating."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Generator rating and performance data are stamped on the nameplate attached to the generator, and a replacement must be chosen with the proper ratings.",
+      "whyOthersAreWrong": {
+        "A": "Batteries are 12 or 24 volts when fully charged; the generator rating is set slightly above battery voltage so charging can occur.",
+        "B": "Starter motors are 12/24-volt devices; generator ratings follow the battery-plus-charging-margin logic.",
+        "C": "The ratings are design values tied to the battery selected; the point is the generator must exceed battery voltage to charge it."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The external circuit powered by an aircraft generator exists to",
+    "options": [
+      {
+        "id": "A",
+        "text": "charge the aircraft battery and supply power to all electrical equipment in use on the aircraft."
+      },
+      {
+        "id": "B",
+        "text": "excite the generator's own field winding only."
+      },
+      {
+        "id": "C",
+        "text": "drive the starter during engine starting."
+      },
+      {
+        "id": "D",
+        "text": "cool the generator through its drive pad."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The generator's external circuit charges the battery and powers the aircraft's electrical equipment."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "How the field connects with respect to this external circuit is exactly what defines series, shunt, and compound machines.",
+      "whyOthersAreWrong": {
+        "B": "Field excitation is an internal function; the external circuit is the aircraft load and battery.",
+        "C": "Starting is a battery/starter-generator function before the generator is producing; the generator's external circuit is the running electrical load.",
+        "D": "Cooling is unrelated to the electrical external circuit's purpose."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A compound-wound generator uses two field windings — one in series and one in parallel with the load — so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "its voltage doubles compared with a shunt generator."
+      },
+      {
+        "id": "B",
+        "text": "its output stays relatively constant even as the load changes, combining the characteristics of the series and shunt arrangements."
+      },
+      {
+        "id": "C",
+        "text": "it can operate without a voltage regulator in all installations."
+      },
+      {
+        "id": "D",
+        "text": "its output rises steeply with load like a series generator."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Compound generators hold relatively constant output with load changes by combining series and shunt fields."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The series element compensates the shunt element's droop, giving the compound machine the steadiest inherent output of the three types.",
+      "whyOthersAreWrong": {
+        "A": "Compounding stabilizes voltage; it does not double it.",
+        "C": "Compound winding improves inherent regulation, but aircraft generators still work with regulator control of the field.",
+        "D": "Rising steeply with load is the series characteristic the compound design corrects."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A generator's 'coming in' speed and drive ratio are typically",
+    "options": [
+      {
+        "id": "A",
+        "text": "coming-in speed about 500 rpm, driven at crankshaft speed."
+      },
+      {
+        "id": "B",
+        "text": "coming-in speed about 3,000 rpm, driven at twice crankshaft speed."
+      },
+      {
+        "id": "C",
+        "text": "coming-in speed about 1,500 rpm — the speed at which it begins to produce normal voltage — with the drive geared to turn the generator about 1-1/8 to 1-1/2 times engine crankshaft speed."
+      },
+      {
+        "id": "D",
+        "text": "coming-in speed equal to engine idle, with no gearing needed."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Generators come in at about 1,500 rpm and are driven at about 1-1/8 to 1-1/2 times crankshaft speed."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "During most of a flight the engine runs near a constant cruise speed, and the gearing keeps the generator in its productive range.",
+      "whyOthersAreWrong": {
+        "A": "The generator is geared up from the crankshaft and comes in at roughly 1,500 rpm.",
+        "B": "Both figures overshoot the typical values of about 1,500 rpm and 1-1/8 to 1-1/2 times crankshaft speed.",
+        "D": "Engine speed varies from idle to takeoff; the geared drive and defined coming-in speed are what make output available across that range."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Generator rotation — clockwise or counterclockwise as viewed from the driven end — must be correct on installation because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the wrong rotation prevents the armature from turning."
+      },
+      {
+        "id": "B",
+        "text": "rotation only affects the cooling fan direction, not the output."
+      },
+      {
+        "id": "C",
+        "text": "rotation is interchangeable on all DC generators."
+      },
+      {
+        "id": "D",
+        "text": "using a generator with the wrong rotation reverses the polarity of its output voltage; the rotation is stamped on the data plate."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Wrong generator rotation reverses output polarity; rotation is stamped on the data plate."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Rotation, voltage, and power rating are all data-plate selection items when replacing a generator.",
+      "whyOthersAreWrong": {
+        "A": "The armature turns either way when driven; the consequence of wrong rotation is reversed output polarity.",
+        "B": "Polarity reversal is the stated electrical consequence, and it matters to the whole DC system.",
+        "C": "Rotation is a selection item: the replacement generator must match the specified direction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-009",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The output of a shunt generator can be controlled with a rheostat in series with the field windings:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increasing field-circuit resistance reduces field current and therefore reduces generated voltage; decreasing the resistance raises field current and output. In the aircraft, an automatic voltage regulator replaces the hand rheostat."
+      },
+      {
+        "id": "B",
+        "text": "increasing field resistance raises output voltage."
+      },
+      {
+        "id": "C",
+        "text": "the rheostat controls output by wasting armature current."
+      },
+      {
+        "id": "D",
+        "text": "field resistance has no effect once the generator is at speed."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "A field rheostat (or the regulator replacing it) controls shunt generator voltage by varying field current."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This field-control principle is the basis of all DC generator voltage regulation: regulate field current strength to hold voltage.",
+      "whyOthersAreWrong": {
+        "B": "More field resistance means less field current and a weaker field, so generated voltage falls — the relationship is inverse.",
+        "C": "The rheostat acts on the small field current, not by dissipating the main armature output.",
+        "D": "Field strength is the control variable for generated voltage at any given speed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-010",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When replacing a generator, the data plate governs selection because it carries",
+    "options": [
+      {
+        "id": "A",
+        "text": "only the manufacturer's serial number and date."
+      },
+      {
+        "id": "B",
+        "text": "the generator's voltage and power (ampere) ratings and performance data, and may also stamp the direction of rotation."
+      },
+      {
+        "id": "C",
+        "text": "the airframe's total electrical load."
+      },
+      {
+        "id": "D",
+        "text": "the regulator setting for the aircraft."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Generator nameplates stamp voltage, ampere rating, performance data, and possibly rotation."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Choosing a unit of improper rating or rotation risks a system that cannot carry the load or that outputs reversed polarity.",
+      "whyOthersAreWrong": {
+        "A": "The nameplate carries rating and performance data used to pick the correct unit, not just identification.",
+        "C": "The plate describes the generator itself; aircraft load limits are checked separately against the rating.",
+        "D": "Regulator settings are not nameplate generator data; the plate gives the machine's own ratings."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-011",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where placards or monitoring are impractical on a small aircraft, the rule for keeping the battery charged in flight is to hold the total continuous connected load to approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 percent of rated output, using the full capacity continuously."
+      },
+      {
+        "id": "B",
+        "text": "50 percent of rated output in all cases."
+      },
+      {
+        "id": "C",
+        "text": "80 percent of the total rated generator output capacity — so a single 100-ampere generator should carry no more than about 80 amperes of continuous load (100 x 0.80 = 80), and with paralleled generators the combined rating is used."
+      },
+      {
+        "id": "D",
+        "text": "120 percent for continuous loads, since peaks are allowed."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Hold total continuous connected load to about 80 percent of total rated generator output."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Arithmetic: allowable continuous load = 0.80 x rated output. For two 60 A generators in parallel, combined rating 120 A, the continuous target is about 96 A (120 x 0.80 = 96).",
+      "whyOthersAreWrong": {
+        "A": "Continuous loading to full rating leaves no margin to guarantee battery charging; the guideline is about 80 percent.",
+        "B": "The stated figure is approximately 80 percent, not half.",
+        "D": "Short intermittent loads may draw on the battery briefly, but continuous load is held near 80 percent, never above rating."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-012",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.A",
+    "faaTopicTitle": "Generators & Alternators",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.A",
+        "title": "Generators & Alternators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With the ammeter in the battery lead and a regulator system that limits maximum generator current, overload is monitored by",
+    "options": [
+      {
+        "id": "A",
+        "text": "redlining the ammeter at 100 percent of rating."
+      },
+      {
+        "id": "B",
+        "text": "checking that the voltmeter rises steadily with load."
+      },
+      {
+        "id": "C",
+        "text": "disconnecting the battery in flight to test the generator."
+      },
+      {
+        "id": "D",
+        "text": "watching that the ammeter does not read discharge (except for short intermittent loads such as gear and flap operation) while a bus voltmeter stays at system voltage — together these show the generator or alternator is not overloaded."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "With a battery-lead ammeter and current-limiting regulator, a non-discharging ammeter plus system voltage on the voltmeter shows no overload."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.A",
+        "locator": "FAA-S-ACS-1 AMP.X.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Placards of safe load combinations are the other accepted means of keeping crews within the power source's limits.",
+      "whyOthersAreWrong": {
+        "A": "The 100-percent redline method applies when the ammeter is in the generator/alternator lead and the regulator does not limit maximum current — a different installation.",
+        "B": "A healthy monitored system holds the voltmeter at system voltage; a steady rise would signal a regulation problem.",
+        "C": "No such test is prescribed; monitoring is by the ammeter/voltmeter indications in normal operation."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-013",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.B",
+    "faaTopicTitle": "Voltage Regulation & Control",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.B",
+        "title": "Voltage Regulation & Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "DC generator voltage is controlled by",
+    "options": [
+      {
+        "id": "A",
+        "text": "regulating the strength of the field current — the method used to hold generator voltage at its regulated value."
+      },
+      {
+        "id": "B",
+        "text": "throttling engine rpm to the generator."
+      },
+      {
+        "id": "C",
+        "text": "switching battery cells in and out of the bus."
+      },
+      {
+        "id": "D",
+        "text": "varying the load resistance on the bus."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Regulation of field current strength is used to control DC generator voltage."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-S-ACS-1 AMP.X.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Whether by hand rheostat or automatic regulator, field current strength is the lever that sets generated voltage.",
+      "whyOthersAreWrong": {
+        "B": "Engine speed varies with flight demands; voltage is held by field control, not by governing the engine for the generator.",
+        "C": "Battery configuration is fixed; it plays no part in regulating generator voltage.",
+        "D": "Load changes are the disturbance the regulator must correct, not the control means."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-014",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.B",
+    "faaTopicTitle": "Voltage Regulation & Control",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.B",
+        "title": "Voltage Regulation & Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the aircraft, the automatic device that takes over the field rheostat's job is",
+    "options": [
+      {
+        "id": "A",
+        "text": "the reverse-current relay acting alone."
+      },
+      {
+        "id": "B",
+        "text": "the voltage regulator, whose operation is one of the items checked during generator system inspection."
+      },
+      {
+        "id": "C",
+        "text": "the starter solenoid."
+      },
+      {
+        "id": "D",
+        "text": "the bus tie breaker."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "An automatic voltage regulator replaces the field rheostat and is checked as part of generator inspection."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-S-ACS-1 AMP.X.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Generator inspection explicitly includes both generator operation and voltage regulator operation.",
+      "whyOthersAreWrong": {
+        "A": "Cutout/reverse-current functions protect against battery discharge through the generator; voltage holding itself is the regulator's field-control job.",
+        "C": "The solenoid is a starting-circuit switch with no role in generator regulation.",
+        "D": "Bus ties connect power sources; they do not regulate field current."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-015",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.B",
+    "faaTopicTitle": "Voltage Regulation & Control",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.B",
+        "title": "Voltage Regulation & Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The voltage drop in the main power cables from the generation source or battery to the bus must not exceed",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 percent of the regulated voltage."
+      },
+      {
+        "id": "B",
+        "text": "2 volts regardless of system voltage."
+      },
+      {
+        "id": "C",
+        "text": "2 percent of the regulated voltage while the generator carries rated current (or the battery discharges at the 5-minute rate)."
+      },
+      {
+        "id": "D",
+        "text": "0.5 percent under all conditions including load circuits."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Main power cable voltage drop to the bus is limited to 2 percent of regulated voltage at rated current."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-S-ACS-1 AMP.X.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The 5-minute rate means the battery alone could run all battery-operated equipment for at least 5 minutes in an emergency.",
+      "whyOthersAreWrong": {
+        "A": "The limit is 2 percent for the main power cables to the bus — a much tighter figure.",
+        "B": "The limit is a percentage of regulated voltage, so it scales: 0.56 V on a 28 V system, 0.28 V on a 14 V system.",
+        "D": "The 2 percent figure is for source-to-bus main cables; load circuits between bus and equipment have their own recommended maximums."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-016",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.B",
+    "faaTopicTitle": "Voltage Regulation & Control",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.B",
+        "title": "Voltage Regulation & Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For a 28-volt system, the maximum permitted main-cable voltage drop is found by",
+    "options": [
+      {
+        "id": "A",
+        "text": "28 x 0.10 = 2.8 volts."
+      },
+      {
+        "id": "B",
+        "text": "28 - 24 = 4 volts, the difference from battery voltage."
+      },
+      {
+        "id": "C",
+        "text": "a fixed 0.56 volt for every system voltage."
+      },
+      {
+        "id": "D",
+        "text": "28 x 0.02 = 0.56 volt; for a 14-volt system the same rule gives 14 x 0.02 = 0.28 volt."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Voltage drop limit calculation: 2 percent of 28 V is 0.56 V; of 14 V is 0.28 V."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-S-ACS-1 AMP.X.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Arithmetic shown: drop limit = regulated voltage x 0.02. 28 x 0.02 = 0.56 V; 14 x 0.02 = 0.28 V.",
+      "whyOthersAreWrong": {
+        "A": "That uses a 10 percent allowance; the limit is 2 percent, giving 0.56 volt.",
+        "B": "The battery/generator voltage difference is not the cable-drop allowance; the allowance is 2 percent of regulated voltage.",
+        "C": "0.56 volt is correct only for 28 volts; a 14-volt system allows 0.28 volt by the same 2 percent rule."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-017",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.B",
+    "faaTopicTitle": "Voltage Regulation & Control",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.B",
+        "title": "Voltage Regulation & Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A satisfactory resistance for the current return path is verified when",
+    "options": [
+      {
+        "id": "A",
+        "text": "a measurement shows 0.005 ohm or less from the ground point of the generator or battery to the ground terminal of any electrical device — or, alternatively, when a voltage-drop check across the circuit stays within the manufacturer's limit with input voltage held constant."
+      },
+      {
+        "id": "B",
+        "text": "the structure return path measures exactly zero ohms."
+      },
+      {
+        "id": "C",
+        "text": "any reading under 1 ohm is acceptable."
+      },
+      {
+        "id": "D",
+        "text": "the check is made with the circuit unloaded and input voltage varying."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "A ground return resistance of 0.005 ohm is satisfactory; circuit resistance may also be proven by the voltage-drop method."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-S-ACS-1 AMP.X.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Adequate bonding of the structure or a special return path is what makes the negligible-resistance assumption legitimate.",
+      "whyOthersAreWrong": {
+        "B": "Structure resistance is assumed negligible only with adequate bonding; the satisfactory measured value is 0.005 ohm.",
+        "C": "1 ohm is two hundred times the satisfactory figure of 0.005 ohm.",
+        "D": "The voltage-drop method requires the input voltage maintained at a constant value to be valid."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-018",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.B",
+    "faaTopicTitle": "Voltage Regulation & Control",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.B",
+        "title": "Voltage Regulation & Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When two or more generators operate in parallel and one generator or engine fails, protection against sudden overload requires",
+    "options": [
+      {
+        "id": "A",
+        "text": "nothing, because the battery absorbs the difference indefinitely."
+      },
+      {
+        "id": "B",
+        "text": "a quick load-reduction system, or a specified procedure that reduces total load to within the rated capacity of the remaining operable generator(s), whenever the connected load can exceed one generator's rating."
+      },
+      {
+        "id": "C",
+        "text": "the failed generator's regulator to take over both machines."
+      },
+      {
+        "id": "D",
+        "text": "increasing field current on the remaining generator beyond its rating."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Parallel-generator installations need quick load reduction so a single failure cannot overload the remaining generator."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-S-ACS-1 AMP.X.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The same comparison discipline applies before any load increase: probable total load must not exceed the output limits of the installed generation.",
+      "whyOthersAreWrong": {
+        "A": "The battery is a short-time source; sustained load above the remaining capacity must be shed by system or procedure.",
+        "C": "A failed generator cannot regulate for the survivor; the load itself must be reduced.",
+        "D": "Over-exciting the survivor past its rating is not an accepted means; load reduction is."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-019",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.B",
+    "faaTopicTitle": "Voltage Regulation & Control",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.B",
+        "title": "Voltage Regulation & Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The battery in a generator-equipped aircraft must remain continuously charged in flight, except that",
+    "options": [
+      {
+        "id": "A",
+        "text": "any load may discharge the battery as long as it recharges on the ground."
+      },
+      {
+        "id": "B",
+        "text": "the battery may be discharged whenever the generator is at full load."
+      },
+      {
+        "id": "C",
+        "text": "short intermittent loads — such as a radio transmitter, landing gear motor, or similar devices — may place brief demands on the battery."
+      },
+      {
+        "id": "D",
+        "text": "charging is optional on aircraft with two generators."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The battery must be continuously charged in flight except during short intermittent loads."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-S-ACS-1 AMP.X.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This exception is why brief discharge indications during gear or flap operation are acceptable in load monitoring.",
+      "whyOthersAreWrong": {
+        "A": "In-flight charging is the rule; only short intermittent demands are excepted.",
+        "B": "Full generator load is precisely when load management, not battery drain, is the answer.",
+        "D": "The charging requirement applies regardless of generator count."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-020",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.B",
+    "faaTopicTitle": "Voltage Regulation & Control",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.B",
+        "title": "Voltage Regulation & Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before any aircraft electrical load is increased, the mechanic must verify that",
+    "options": [
+      {
+        "id": "A",
+        "text": "only the generator rating matters; wiring adapts automatically."
+      },
+      {
+        "id": "B",
+        "text": "the battery alone can carry the added load for one flight."
+      },
+      {
+        "id": "C",
+        "text": "a placard is installed, which by itself authorizes the increase."
+      },
+      {
+        "id": "D",
+        "text": "the new total — previous maximum load plus the added load — does not exceed the rated limits of the existing wires, cables, and circuit protection devices, as well as the generator or alternator output ratings prescribed by the manufacturer."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Before increasing electrical load, check wires, cables, protection devices, and generation ratings against the new total."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.B",
+        "locator": "FAA-S-ACS-1 AMP.X.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If the comparison shows the probable total connected load can exceed generation limits, the load must be reduced so an overload cannot occur.",
+      "whyOthersAreWrong": {
+        "A": "Wires, cables, fuses, and breakers all have rated limits that the increased load must respect.",
+        "B": "The check is against the power system's rated limits, not a one-flight battery endurance judgment.",
+        "C": "Placards inform crews of safe load combinations; they do not raise any component's rating."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-021",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.C",
+    "faaTopicTitle": "Engine Electrical Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.C",
+        "title": "Engine Electrical Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A general inspection of an installed DC generator includes checking",
+    "options": [
+      {
+        "id": "A",
+        "text": "security of mounting, condition of electrical connections, dirt and oil inside the generator (checking engine oil seals if oil is present, and blowing dirt out with compressed air), brush condition, generator operation, and voltage regulator operation."
+      },
+      {
+        "id": "B",
+        "text": "only the output voltage at the bus."
+      },
+      {
+        "id": "C",
+        "text": "the armature winding resistance against a fleet average."
+      },
+      {
+        "id": "D",
+        "text": "spark plug gaps, since the generator drives the magnetos."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Generator inspection covers mounting, connections, contamination, brushes, and generator/regulator operation."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-S-ACS-1 AMP.X.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "These are general familiarization procedures; the applicable manufacturer's instructions always govern a specific system.",
+      "whyOthersAreWrong": {
+        "B": "Output is one item; mounting, connections, contamination, brushes, and regulator operation are all part of the inspection.",
+        "C": "No such comparative resistance check is in the general inspection list.",
+        "D": "Magnetos are engine-driven ignition units independent of the generator; plug condition is not a generator inspection item."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-022",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.C",
+    "faaTopicTitle": "Engine Electrical Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.C",
+        "title": "Engine Electrical Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Brushes that do not make good contact with the commutator are seated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "rubbing emery cloth back and forth under the brush in both directions."
+      },
+      {
+        "id": "B",
+        "text": "sliding extra-fine 000 (or finer) sandpaper under the lifted brush, rough side toward the brush, and pulling it in the direction of armature rotation, lifting the brush for the return stroke so sanding occurs only in the direction of rotation."
+      },
+      {
+        "id": "C",
+        "text": "pulling the sandpaper against rotation to cut faster."
+      },
+      {
+        "id": "D",
+        "text": "pressing the brush harder with extra spring tension while running."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Seat generator brushes with 000 sandpaper pulled in the direction of rotation only; never use emery cloth."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-S-ACS-1 AMP.X.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Afterward, all carbon dust from sanding is thoroughly cleaned from the generator, and the brushes are re-inspected after a short run for embedded sand particles.",
+      "whyOthersAreWrong": {
+        "A": "Emery cloth is prohibited — its conductive material causes arcing between brushes and commutator bars — and the return stroke is made with the brush lifted.",
+        "C": "Sanding is done only in the direction of rotation, keeping the paper close to the surface to avoid rounding the brush edges.",
+        "D": "Seating is a sanding procedure done as described; spring pressure is a separate adjustment checked with a spring scale."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-023",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.C",
+    "faaTopicTitle": "Engine Electrical Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.C",
+        "title": "Engine Electrical Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Emery cloth must never be used for seating brushes or smoothing commutators because",
+    "options": [
+      {
+        "id": "A",
+        "text": "it is too coarse and would scratch the carbon."
+      },
+      {
+        "id": "B",
+        "text": "it leaves an insulating film that blocks current."
+      },
+      {
+        "id": "C",
+        "text": "it contains conductive materials that cause arcing between the brushes and commutator bars."
+      },
+      {
+        "id": "D",
+        "text": "it is only prohibited on AC machines."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Emery cloth is prohibited for brush seating because its conductive material causes arcing at the commutator."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-S-ACS-1 AMP.X.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Sparking at the brushes quickly reduces the effective brush area in contact with the commutator, so anything that promotes arcing accelerates wear.",
+      "whyOthersAreWrong": {
+        "A": "Fineness is not the stated objection; conductivity of the abrasive residue is.",
+        "B": "The hazard is the opposite: conductive residue promotes arcing and shorting.",
+        "D": "The prohibition is stated for generator brush/commutator work generally."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-024",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.C",
+    "faaTopicTitle": "Engine Electrical Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.C",
+        "title": "Engine Electrical Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Brush spring pressure on a generator is checked with a spring scale graduated in ounces, and both extremes are harmful:",
+    "options": [
+      {
+        "id": "A",
+        "text": "excessive pressure causes bouncing; low pressure causes wear."
+      },
+      {
+        "id": "B",
+        "text": "spring pressure has no effect as long as the brushes touch."
+      },
+      {
+        "id": "C",
+        "text": "pressure is adjusted by stretching the pigtails."
+      },
+      {
+        "id": "D",
+        "text": "excessive pressure causes rapid brush wear, while too little pressure lets the brushes bounce, producing burned and pitted commutator surfaces."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Check brush spring pressure with an ounce spring scale: too much wears brushes, too little causes bounce and pitting."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-S-ACS-1 AMP.X.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The pigtail's purpose is to conduct current from the armature, through the brushes, to the external circuit.",
+      "whyOthersAreWrong": {
+        "A": "The effects are reversed: wear comes from too much pressure, bouncing and pitting from too little.",
+        "B": "Contact alone is not enough; the manufacturer's specified pressure must be verified with the scale.",
+        "C": "Pigtails are flexible current conductors whose connections must be secure and must never restrict free brush movement; they are not the pressure adjustment."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-025",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.C",
+    "faaTopicTitle": "Engine Electrical Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.C",
+        "title": "Engine Electrical Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Circuit protection devices for aircraft conductors must be selected and placed so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuses or circuit breakers sit as close as possible to the electrical power source bus, and the device opens the circuit before the conductor emits smoke, with its time/current characteristic falling below that of the associated conductor."
+      },
+      {
+        "id": "B",
+        "text": "the breaker rating equals the conductor's smoke point exactly."
+      },
+      {
+        "id": "C",
+        "text": "protection may be placed anywhere along the run for convenience."
+      },
+      {
+        "id": "D",
+        "text": "automatic-reset breakers are preferred for unattended circuits."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Circuit protectors are placed near the bus and must open before the conductor smokes; automatic-reset breakers are not used."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-S-ACS-1 AMP.X.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "For example, the protector table pairs a 20 AWG copper conductor with a 7.5 A circuit breaker or 5 A fuse, and a 12 AWG conductor with a 30 A breaker or 20 A fuse.",
+      "whyOthersAreWrong": {
+        "B": "The protector's characteristic must fall below the conductor's, opening first — matching exactly gives no margin.",
+        "C": "Placement is specified: as close as possible to the source bus.",
+        "D": "Automatic reset circuit breakers should not be used as circuit protection devices in aircraft; resettable breakers must be trip-free."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-026",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.C",
+    "faaTopicTitle": "Engine Electrical Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.C",
+        "title": "Engine Electrical Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "From the wire-and-protector table, the correct protection for a 12 AWG copper conductor, and for a 20 AWG copper conductor, is",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 AWG: 20 A breaker or 15 A fuse; 20 AWG: 10 A breaker or 10 A fuse."
+      },
+      {
+        "id": "B",
+        "text": "12 AWG: 30 A circuit breaker or 20 A fuse; 20 AWG: 7.5 A circuit breaker or 5 A fuse."
+      },
+      {
+        "id": "C",
+        "text": "12 AWG: 40 A breaker or 30 A fuse; 20 AWG: 5 A breaker or 5 A fuse."
+      },
+      {
+        "id": "D",
+        "text": "both sizes use a 30 A breaker because they are copper."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Wire/protector table: 12 AWG copper takes a 30 A breaker or 20 A fuse; 20 AWG takes 7.5 A or 5 A."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-S-ACS-1 AMP.X.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Reading the table row by row: 22 AWG 5/5, 20 AWG 7.5/5, 18 AWG 10/10, 16 AWG 15/10, 14 AWG 20/15, 12 AWG 30/20, 10 AWG 40/30. The table is a typical example for specific ambient and bundle conditions, so the applicable guide must be consulted.",
+      "whyOthersAreWrong": {
+        "A": "Those pairings belong to 14 AWG (20/15) and 18 AWG (10/10) respectively, not the sizes asked.",
+        "C": "40/30 is the 10 AWG pairing, and the 20 AWG breaker value is 7.5 A, not 5 A.",
+        "D": "Protection is sized per conductor gauge from the table; identical protection for different gauges defeats the selection process."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-027",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.C",
+    "faaTopicTitle": "Engine Electrical Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.C",
+        "title": "Engine Electrical Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Aircraft switches must be derated from their nominal (continuous, contacts-closed) rating for motor, lamp, and inductive circuits. Using the derating table, a 24 VDC motor circuit with a 10-ampere continuous load requires a switch with a nominal rating of at least",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 amperes: 10 x 2, using the 24 VDC resistive factor."
+      },
+      {
+        "id": "B",
+        "text": "40 amperes: 10 x 4, using the inductive factor."
+      },
+      {
+        "id": "C",
+        "text": "30 amperes: nominal rating = continuous load x derating factor = 10 x 3 (24 VDC motor factor) = 30."
+      },
+      {
+        "id": "D",
+        "text": "80 amperes: 10 x 8, using the lamp factor."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Switch derating: 24 VDC motor factor is 3, so a 10 A motor load needs at least a 30 A nominal switch."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-S-ACS-1 AMP.X.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Arithmetic: 10 A x 3 = 30 A nominal. Derating exists because motors draw several times rated current when starting and release stored magnetic energy as an arc when the switch opens; lamp inrush can be 15 times continuous current.",
+      "whyOthersAreWrong": {
+        "A": "Resistive (heater) factor 2 is the wrong row; DC motors draw several times rated current at starting, so the motor factor 3 applies.",
+        "B": "Factor 4 is for 24 VDC inductive (relay-solenoid) loads; the motor row gives factor 3.",
+        "D": "Factor 8 is for 24 VDC lamp circuits, whose inrush can reach 15 times continuous current; a motor load uses factor 3."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-10-028",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.X",
+    "faaSectionTitle": "Powerplant Electrical Systems",
+    "faaTopicCode": "AMP.X.C",
+    "faaTopicTitle": "Engine Electrical Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.X",
+        "title": "Powerplant Electrical Systems"
+      },
+      {
+        "code": "AMP.X.C",
+        "title": "Engine Electrical Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Relays used as switching devices share the switch-rating concerns and add one behavior of their own:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a relay holds its contacts closed mechanically regardless of voltage."
+      },
+      {
+        "id": "B",
+        "text": "relay contacts never need derating for motor or lamp loads."
+      },
+      {
+        "id": "C",
+        "text": "relays are used only where weight does not matter."
+      },
+      {
+        "id": "D",
+        "text": "a relay is an electrically operated switch and is subject to dropout under low system voltage conditions, and the switch contact-rating/derating discussion generally applies to relay contacts as well."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Relays can drop out at low system voltage, and switch derating principles apply to their contacts."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area X - Powerplant Electrical Systems",
+        "topic": "AMP.X.C",
+        "locator": "FAA-S-ACS-1 AMP.X.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Snap-action switch design is likewise preferred to open and close contacts rapidly regardless of toggle speed, minimizing contact arcing.",
+      "whyOthersAreWrong": {
+        "A": "Relays depend on coil voltage; low system voltage can drop them out.",
+        "B": "The switch rating discussion is generally applicable to relay contact ratings, including derating.",
+        "C": "Relays are chosen where they achieve weight reduction or simplify electrical controls — the opposite premise."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -14,7 +14,8 @@ export const dynamic = 'force-dynamic';
  * ANTE-SALA do Hangar 101 (Charles, 2026-11-29): o destino pós-login.
  * Antes, quem logava caía direto dentro do AME One; agora cai no
  * saguão do guarda-chuva e ESCOLHE a porta — AME, FAM e Hub no ar;
- * FAA, ANAC e EASA visíveis como "em breve", sem clique. Uma conta,
+ * FAA One entrou no ar em 30/nov/2026; ANAC e EASA visíveis como
+ * "em breve", sem clique. Uma conta,
  * um login; cada One é a sua própria área (portaria da família).
  *
  * A ante-sala também é a porta da vida editorial do site: Aviation

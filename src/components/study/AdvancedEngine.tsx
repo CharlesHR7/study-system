@@ -142,7 +142,17 @@ interface AdvancedEngineProps {
   sections: DeckSection[];
 
   // Plan-based experience gating (MVP). If omitted, study modes are unlimited.
-  licenseId?: 'm' | 'e' | 's' | 'balloons' | 'regs';
+  licenseId?:
+    | 'm'
+    | 'e'
+    | 's'
+    | 'balloons'
+    | 'regs'
+    // FAA One (30/nov/2026): cada prova é uma licença de um módulo só —
+    // progresso e mérito chaveiam pelo licenseId, como nas licenças AME.
+    | 'faa-general'
+    | 'faa-airframe'
+    | 'faa-powerplant';
   backHref?: string;
 
   // Legacy (kept for compatibility; should remain false in AME ONE pages)

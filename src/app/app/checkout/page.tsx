@@ -59,6 +59,14 @@ function productName(t: TFn, p: CheckoutProduct): string {
       return t('hmPlanBundle');
     case 'logbook':
       return t('hmPlanLogbook');
+    case 'faa-general':
+      return t('apFaaGeneralName');
+    case 'faa-airframe':
+      return t('apFaaAirframeName');
+    case 'faa-powerplant':
+      return t('apFaaPowerplantName');
+    case 'faa-bundle':
+      return t('apFaaBundleName');
   }
 }
 
@@ -71,11 +79,17 @@ function productRowSubtitle(t: TFn, p: CheckoutProduct): string {
 }
 
 const ALL_LICENCE_KEYS: CheckoutProduct[] = ['m', 'e', 's', 'balloons', 'regs'];
+const ALL_FAA_KEYS: CheckoutProduct[] = ['faa-general', 'faa-airframe', 'faa-powerplant'];
 
 function isOwned(student: StudentState | null, p: CheckoutProduct): boolean {
   if (!student) return false;
   if (p === 'bundle') {
     return ALL_LICENCE_KEYS.every(
+      (k) => getLicenseExperience(student, k)?.plan === 'premium',
+    );
+  }
+  if (p === 'faa-bundle') {
+    return ALL_FAA_KEYS.every(
       (k) => getLicenseExperience(student, k)?.plan === 'premium',
     );
   }

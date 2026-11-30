@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "FAA-GEN-06-001",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Metal tubing is sized by its outside diameter in sixteenths of an inch. What is the outside diameter of number 6 tubing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "6/10 inch."
+   },
+   {
+    "id": "B",
+    "text": "3/8 inch."
+   },
+   {
+    "id": "C",
+    "text": "3/16 inch."
+   },
+   {
+    "id": "D",
+    "text": "5/8 inch."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tubing Sizes",
+    "note": "Tubing size numbers give OD in sixteenths of an inch."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Number 6 tubing is 6/16 inch OD, which reduces to 3/8 inch; number 8 is 8/16, or 1/2 inch, and so on.",
+   "whyOthersAreWrong": {
+    "A": "The size number counts sixteenths, not tenths.",
+    "C": "3/16 inch would be number 3 tubing.",
+    "D": "5/8 inch would be number 10 tubing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-002",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A number 10 tube has a wall thickness of 0.063 inch. What is its inside diameter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.499 inch (0.625 minus twice the wall thickness)."
+   },
+   {
+    "id": "B",
+    "text": "0.562 inch (0.625 minus the wall thickness once)."
+   },
+   {
+    "id": "C",
+    "text": "0.625 inch, the same as the outside diameter."
+   },
+   {
+    "id": "D",
+    "text": "0.436 inch (0.625 minus three times the wall thickness)."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tubing Sizes",
+    "note": "Inside diameter equals OD minus twice the wall thickness."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "ID equals OD minus two wall thicknesses, one for each side of the tube: 0.625 - 2(0.063) = 0.499 inch.",
+   "whyOthersAreWrong": {
+    "B": "Subtracting the wall only once ignores the wall on the far side of the tube.",
+    "C": "That is the outside diameter before any wall is subtracted.",
+    "D": "The wall appears on two sides of the bore, not three."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-003",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which tubing materials are used for general-purpose lines of low or negligible pressure, such as instrument lines and ventilating conduits?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Corrosion-resistant steel 321 tubing."
+   },
+   {
+    "id": "B",
+    "text": "Titanium 3Al-2.5V tubing."
+   },
+   {
+    "id": "C",
+    "text": "2024-T3 tubing in every case."
+   },
+   {
+    "id": "D",
+    "text": "1100 H14 or 3003 H14 (half-hard) aluminum tubing."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tubing Materials",
+    "note": "1100 and 3003 half-hard tubing serve low-pressure lines."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Soft 1100 and 3003 half-hard tubing serve low-pressure instrument and vent applications; stronger alloys and steels are reserved for higher pressures.",
+   "whyOthersAreWrong": {
+    "A": "CRES tubing is used for high-pressure hydraulic systems, not negligible-pressure vents.",
+    "B": "Titanium is a high-performance hydraulic material for pressures above 1,500 psi.",
+    "C": "2024-T3 serves low- and medium-pressure systems, but the negligible-pressure applications named use 1100 or 3003."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-004",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is corrosion-resistant steel tubing the preferred choice on an aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only in ventilating conduits and drain lines."
+   },
+   {
+    "id": "B",
+    "text": "Only inside fuel tanks."
+   },
+   {
+    "id": "C",
+    "text": "In high-pressure (3,000 psi or more) hydraulic systems such as landing gear, flaps, and brakes, in fire zones, and where foreign object damage is a risk."
+   },
+   {
+    "id": "D",
+    "text": "In oxygen lines made of titanium."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tubing Materials",
+    "note": "CRES tubing serves high-pressure hydraulics and fire zones."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The strength of CRES tubing permits thinner walls at 3,000 psi-class pressures, and steel lines are used in wheel wells and landing gear areas exposed to FOD and in fire zones.",
+   "whyOthersAreWrong": {
+    "A": "Vent and drain lines use soft low-pressure aluminum tubing.",
+    "B": "Fuel tank lines are not restricted to steel, and the defining uses are high pressure and damage exposure.",
+    "D": "Titanium must never be used in oxygen systems, and this question concerns steel tubing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-005",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must titanium tubing and fittings never be used in an oxygen system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Titanium is too heavy for oxygen lines."
+   },
+   {
+    "id": "B",
+    "text": "Titanium tubing cannot be flared."
+   },
+   {
+    "id": "C",
+    "text": "Titanium is oxygen-reactive; a freshly formed titanium surface exposed to gaseous oxygen can ignite spontaneously, even at low pressure."
+   },
+   {
+    "id": "D",
+    "text": "Oxygen dissolves titanium at room temperature."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tubing Materials",
+    "note": "Titanium is prohibited in oxygen systems due to reactivity."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook prohibits titanium in oxygen assemblies because exposed fresh titanium can burn spontaneously in gaseous oxygen.",
+   "whyOthersAreWrong": {
+    "A": "Titanium is about 50 percent lighter than steel, so weight is not the issue.",
+    "B": "Titanium tubing is joined with swaged or Cryofit fittings; flare capability is not the reason for the ban.",
+    "D": "The hazard is combustion, not dissolution."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-006",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When fabricating a replacement tube, how much longer than the original should the new tube be cut, and how must the cut end be finished?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Exactly the same length, with burrs left to help the flare grip."
+   },
+   {
+    "id": "B",
+    "text": "About 10 percent longer, cut square, with all burrs removed from inside and outside the tube."
+   },
+   {
+    "id": "C",
+    "text": "About 25 percent longer, cut at a slight angle for easier bending."
+   },
+   {
+    "id": "D",
+    "text": "Shorter than the original, because bending stretches the tube to length."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tube Cutting",
+    "note": "Cut tubing 10 percent long, square, and deburred."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Cutting about 10 percent long allows for bending variations; the end must be square and carefully deburred, since burr damage or a thinned wall leads to fractured, leaking flares.",
+   "whyOthersAreWrong": {
+    "A": "An exact-length cut leaves no allowance for bends, and burrs cause defective flares.",
+    "C": "An angled cut produces a crooked flare that will not seal.",
+    "D": "A short tube cannot be stretched into a strain-free installation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-007",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During tube bending, a small amount of flattening in the bend is acceptable. What is the limit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The small diameter of the flattened portion must not be less than 75 percent of the original outside diameter."
+   },
+   {
+    "id": "B",
+    "text": "Flattening up to 50 percent of the diameter is acceptable."
+   },
+   {
+    "id": "C",
+    "text": "No flattening limit applies if the tube does not leak on the first test."
+   },
+   {
+    "id": "D",
+    "text": "Flattening is acceptable only on steel tubing."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tube Bending",
+    "note": "Flattened bends must retain at least 75 percent of OD."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Bends must be smooth; limited flattening is tolerated down to 75 percent of the original OD, but wrinkled, kinked, or excessively flattened bends must not be installed because they invite fatigue failure.",
+   "whyOthersAreWrong": {
+    "B": "At 50 percent the tube is severely restricted and fatigue-prone and must be rejected.",
+    "C": "A passing leak check does not make an over-flattened bend airworthy.",
+    "D": "The 75 percent rule is a general bending limit, not a steel-only rule."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-008",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What flare angle must an aircraft flaring tool produce, and which common tool must never be used on aircraft tubing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The tool must produce a 45 degree flare; a 37 degree tool must never be used."
+   },
+   {
+    "id": "B",
+    "text": "Any angle between 30 and 50 degrees is acceptable if the nut is tight."
+   },
+   {
+    "id": "C",
+    "text": "The flare angle is 100 degrees, matching a countersunk rivet."
+   },
+   {
+    "id": "D",
+    "text": "The tool must produce a 35 to 37 degree flare; an automotive 45 degree flaring tool must never be used."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tube Flaring",
+    "note": "Aircraft flares are 35 to 37 degrees; 45 degree tools are prohibited."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft flaring dies are ground for a 35 to 37 degree flare that matches the AN fitting cone; the automotive 45 degree flare will not seat or seal correctly.",
+   "whyOthersAreWrong": {
+    "A": "45 degrees is the automotive standard the handbook expressly prohibits for aircraft tubing.",
+    "B": "The fitting cone fixes the required angle; it is not a range the mechanic may choose.",
+    "C": "100 degrees is a rivet countersink angle, unrelated to tube flares."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-009",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When is a double flare used instead of a single flare?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On all corrosion-resistant steel tubing regardless of size."
+   },
+   {
+    "id": "B",
+    "text": "Only on tubing larger than 1 inch OD."
+   },
+   {
+    "id": "C",
+    "text": "Whenever the single flare tool is unavailable, on any material."
+   },
+   {
+    "id": "D",
+    "text": "On soft aluminum alloy tubing of small diameter (3/8 inch OD and under), where the extra fold gives the flare strength and sealing reliability."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tube Flaring",
+    "note": "Double flares are used on small soft aluminum tubing."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The double flare folds the tube wall back on itself and is used on soft aluminum tubing in the small sizes, producing an accurate flare without cracking or splitting when the tool is not overtightened.",
+   "whyOthersAreWrong": {
+    "A": "Hard CRES and titanium are not double-flared with the rolling-type tools; those tools are for soft copper, aluminum, and brass.",
+    "B": "Large tubing uses single flares and production equipment, not hand double-flaring.",
+    "C": "Flare type is chosen by material and size, not by which tool happens to be at hand."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-010",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A finished flare is found to be too small. What is the correct disposition?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tighten the fitting beyond its torque limit until the leak stops."
+   },
+   {
+    "id": "B",
+    "text": "Install an extra sleeve behind the flare to take up the space."
+   },
+   {
+    "id": "C",
+    "text": "Cut off the flare and remake it correctly; a too-small flare makes a weak joint that may leak or pull apart, and extra fitting torque cannot correct flare defects."
+   },
+   {
+    "id": "D",
+    "text": "Accept it if the system operates below 100 psi."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Tube Flaring",
+    "note": "Defective flares must be remade, not forced with torque."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Flare size is critical: too small is weak, too large interferes with thread engagement, and a crooked flare comes from a non-square cut. Defective flares are remade, never forced to seal with torque.",
+   "whyOthersAreWrong": {
+    "A": "Overtightening damages the fitting and flare and is expressly not a cure for a bad flare.",
+    "B": "An extra sleeve does not restore the missing flare material or sealing surface.",
+    "D": "Weak joints are unacceptable at any system pressure because vibration and surge loads still act on them."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-011",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.A",
+  "faaTopicTitle": "Rigid Tubing: Materials, Sizing and Fabrication",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.A",
+    "title": "Rigid Tubing: Materials, Sizing and Fabrication"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before repairing a line, the mechanic must positively identify the original tubing material. How is this done for small aluminum tubing when the alloy is not stamped on the surface?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By scratching the tube and judging the color of the metal."
+   },
+   {
+    "id": "B",
+    "text": "By the painted color band code (for example, a red band identifies 2024), applied at both ends and about midway, and by comparing the replacement tubing code markings with the original."
+   },
+   {
+    "id": "C",
+    "text": "By weighing the tube and calculating the alloy."
+   },
+   {
+    "id": "D",
+    "text": "By bending a sample and counting how far it flexes."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-H-8083-30B, Chapter 9, Material Identification",
+    "note": "Small aluminum tubing is identified by color band codes."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.A",
+    "locator": "FAA-S-ACS-1 AMG.VI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Large aluminum tubing is stamped with its alloy; small tubing carries a color band code not more than 4 inches wide at the ends and midpoint, with red for 2024, white for 1100, green for 3003, and blue-and-yellow for 6061, among others.",
+   "whyOthersAreWrong": {
+    "A": "Scratch color cannot distinguish 1100, 3003, 5052, 6061, or 2024 alloys.",
+    "C": "Weight cannot separate alloys of nearly identical density.",
+    "D": "Flex feel is not an identification method; markings and, if needed, hardness testing are."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-012",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is flexible hose used instead of rigid tubing in a fluid system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To connect moving parts with stationary parts, and in locations subject to considerable vibration or needing great flexibility."
+   },
+   {
+    "id": "B",
+    "text": "Only where the fluid temperature exceeds the limits of metal tubing."
+   },
+   {
+    "id": "C",
+    "text": "Only in low-pressure drain lines."
+   },
+   {
+    "id": "D",
+    "text": "Wherever a straight run longer than 10 feet is required."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Flexible Hose",
+    "note": "Hose connects moving parts and absorbs vibration."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Hose absorbs movement and vibration between components, such as an engine and the airframe, where a rigid line would fatigue and crack.",
+   "whyOthersAreWrong": {
+    "B": "Metal tubing handles the high-temperature applications; hose is chosen for motion and flexibility.",
+    "C": "Hose serves fuel, oil, coolant, and hydraulic systems at all pressure classes, not just drains.",
+    "D": "Long straight stationary runs are the natural application of rigid tubing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-013",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the basic structural layers of a typical flexible hose, from inside out?",
+  "options": [
+   {
+    "id": "A",
+    "text": "An inner tube (liner), one or more reinforcement layers of fabric or wire braid, and an outer cover."
+   },
+   {
+    "id": "B",
+    "text": "A wire braid core, a rubber filler, and a metal sheath."
+   },
+   {
+    "id": "C",
+    "text": "A single homogeneous rubber wall with no layers."
+   },
+   {
+    "id": "D",
+    "text": "A Teflon cover, a cotton liner, and a steel spring."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Hose Construction",
+    "note": "Hose consists of inner tube, reinforcement, and cover."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Hose is built as a seamless synthetic inner tube that contains the fluid, reinforcement braid that carries the pressure load, and an outer cover that protects the reinforcement.",
+   "whyOthersAreWrong": {
+    "B": "The fluid contacts the inner tube, not a braid core, and there is no metal sheath.",
+    "C": "Pure rubber alone is never used; synthetics and reinforcement are required for strength and durability.",
+    "D": "The layer order is reversed; the liner is innermost and the cover outermost."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-014",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What two purposes does the lay line (the printed stripe and markings) running along a hose serve?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It marks the exact points where support clamps must be placed."
+   },
+   {
+    "id": "B",
+    "text": "It shows the direction of fluid flow through the hose."
+   },
+   {
+    "id": "C",
+    "text": "It is only a decorative manufacturer's stripe with no maintenance use."
+   },
+   {
+    "id": "D",
+    "text": "It identifies the hose (type, size, manufacturer, quarter and year of manufacture) and acts as a straight reference so the mechanic can see if the hose is twisted during installation."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Hose Identification",
+    "note": "The lay line identifies the hose and reveals twist."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Lay lines and identification markings are printed along the hose; if the line spirals after installation, the hose is twisted, and the markings also give type and date of manufacture.",
+   "whyOthersAreWrong": {
+    "A": "Clamp spacing follows installation rules (support at least every 24 inches), not the printed line.",
+    "B": "Hose is not flow-directional because of its lay line.",
+    "C": "The line is a functional inspection and installation aid, not decoration."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-015",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the size of a flexible hose designated?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By its outside diameter, expressed in eighths of an inch."
+   },
+   {
+    "id": "B",
+    "text": "By its length in inches, stamped on the fitting."
+   },
+   {
+    "id": "C",
+    "text": "By its inside diameter, expressed in sixteenths of an inch by the dash number."
+   },
+   {
+    "id": "D",
+    "text": "By the working pressure divided by 100."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Hose Identification",
+    "note": "Hose dash size equals inside diameter in sixteenths."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Hose and its fittings are sized by inside diameter; the dash number equals that ID in sixteenths, the same number that for tubing denotes outside diameter.",
+   "whyOthersAreWrong": {
+    "A": "Sixteenths are used, and for hose the dimension is the inside diameter.",
+    "B": "Length is measured for each installation and is not the size designation.",
+    "D": "Pressure class is a separate rating from size."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-016",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are flexible hoses classified by pressure capability?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low pressure is below 1,000 psi; medium is 1,000 to 5,000 psi; high is above 5,000 psi."
+   },
+   {
+    "id": "B",
+    "text": "Low pressure is below 250 psi with fabric braid reinforcement; medium pressure uses one wire braid (up to 3,000 psi in smaller sizes); high pressure hose carries up to 3,000 psi operating pressure in all sizes."
+   },
+   {
+    "id": "C",
+    "text": "All hose is rated at 3,000 psi regardless of construction."
+   },
+   {
+    "id": "D",
+    "text": "Pressure class depends only on hose diameter."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Hose Materials and Construction",
+    "note": "Hose is classed low, medium, and high by pressure and braid."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook classifies hose by the pressure its construction withstands: fabric-braid low pressure under 250 psi, single-wire-braid medium pressure, and high-pressure constructions rated to 3,000 psi across the size range.",
+   "whyOthersAreWrong": {
+    "A": "Those pressure bands do not match the handbook classification.",
+    "C": "Ratings differ by reinforcement construction, which is the point of the classification.",
+    "D": "Diameter affects the rating of medium-pressure hose, but construction type defines the class."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-017",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A hose assembly with swaged (factory-crimped) end fittings fails in service. What is the correct action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cut off the failed fitting and crimp on a field fitting with hand tools."
+   },
+   {
+    "id": "B",
+    "text": "Replace the entire hose assembly with a new one of the correct size and length with factory-installed fittings."
+   },
+   {
+    "id": "C",
+    "text": "Reuse the swaged fittings on new hose after a visual inspection."
+   },
+   {
+    "id": "D",
+    "text": "Repair the hose with a clamp and a short splice section."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Fabrication and Replacement",
+    "note": "Failed swaged hose assemblies are replaced complete."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Swaged fittings are permanent; a failed swaged assembly is replaced as a complete unit. Only detachable MS-type fittings may be reused, and only if determined serviceable.",
+   "whyOthersAreWrong": {
+    "A": "Swaged fittings cannot be removed and re-crimped in the field.",
+    "C": "Unlike detachable fittings, swaged fittings are not reusable.",
+    "D": "Splicing a pressure hose with clamps is not an approved repair."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-018",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How much slack must be provided when installing a flexible hose assembly, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No slack; the hose must be stretched taut so it cannot move."
+   },
+   {
+    "id": "B",
+    "text": "Twenty percent, so the hose can hang in a deep loop."
+   },
+   {
+    "id": "C",
+    "text": "Slack is needed only on hoses longer than 6 feet."
+   },
+   {
+    "id": "D",
+    "text": "Five to eight percent of its total length, because hose contracts in length and expands in diameter when pressurized."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Slack",
+    "note": "Install hose with 5 to 8 percent slack."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A pressurized hose shortens, so 5 to 8 percent slack prevents the pressurized line from pulling against its fittings and allows for installation tolerances.",
+   "whyOthersAreWrong": {
+    "A": "A taut hose would be strained when it contracts under pressure and can pull loose or fail.",
+    "B": "Excessive slack invites chafing and kinking; the allowance is a defined small percentage.",
+    "C": "The percentage rule applies to hose assemblies generally, not only long ones."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-019",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a hose never be installed in a twisted condition, and how is twist detected?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Twisting can rupture the hose or loosen the attaching nuts under pressure; twist is detected by checking that the lay line runs straight along the hose."
+   },
+   {
+    "id": "B",
+    "text": "Twist slightly increases the pressure rating, so it is only a cosmetic issue."
+   },
+   {
+    "id": "C",
+    "text": "Twist is detected by measuring the hose length before installation."
+   },
+   {
+    "id": "D",
+    "text": "Twisted hose is acceptable if swivel fittings are used at both ends."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Twisting",
+    "note": "Twisted hose can fail or loosen nuts; check the lay line."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A twisted hose is pre-stressed; high pressure can then fail the hose or back off the end fitting nuts. The straight lay line is the built-in twist indicator.",
+   "whyOthersAreWrong": {
+    "B": "Twist reduces hose life and strength; it never raises the rating.",
+    "C": "Length measurement does not reveal rotation; the lay line does.",
+    "D": "Swivel fittings relieve assembly twist stresses but do not license installing a twisted hose."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-020",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.B",
+  "faaTopicTitle": "Flexible Hose",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.B",
+    "title": "Flexible Hose"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which findings during a hose inspection are reasons to replace the hose?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A lay line that runs straight from end to end."
+   },
+   {
+    "id": "B",
+    "text": "Slight dust on the outer cover that wipes off cleanly."
+   },
+   {
+    "id": "C",
+    "text": "Leakage, separation of the cover or braid from the inner tube, cracks, hardening, loss of flexibility, or excessive cold flow."
+   },
+   {
+    "id": "D",
+    "text": "Identification markings that are still fully legible."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-H-8083-30B, Chapter 9, Flexible Hose Inspection",
+    "note": "Cold flow, cracking, and separation require hose replacement."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.B",
+    "locator": "FAA-S-ACS-1 AMG.VI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Deterioration shows as leaks, cover or braid separation, cracking, hardening, stiffness, and deep permanent clamp impressions called cold flow; any of these condemns the hose.",
+   "whyOthersAreWrong": {
+    "A": "A straight lay line indicates a correct, untwisted installation.",
+    "B": "Surface dust that cleans off is not deterioration.",
+    "D": "Legible markings are desirable for identification and traceability."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-021",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An AN flared tube fitting consists of which parts, and how does it seal?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A body, a cutting sleeve, and a nut that bites into the tube."
+   },
+   {
+    "id": "B",
+    "text": "A ferrule swaged permanently onto the tube."
+   },
+   {
+    "id": "C",
+    "text": "A sleeve and a nut; tightening the nut draws the sleeve and the tube flare against the cone of the male fitting to form a metal-to-metal seal."
+   },
+   {
+    "id": "D",
+    "text": "Two hose clamps over a beaded tube end."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, AN Flared Fittings",
+    "note": "Flared fittings seal the tube flare against a cone."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The flared fitting's nut and sleeve clamp the pre-formed flare onto the matching cone angle of the fitting, and the sleeve supports the tube against vibration at the flare.",
+   "whyOthersAreWrong": {
+    "A": "Body, cutting sleeve, and nut describe the MS flareless fitting.",
+    "B": "A swaged ferrule describes permanent Permaswage-type fittings.",
+    "D": "Bead-and-clamp is the low-pressure connection using a section of hose."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-022",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are standard AN fittings color-coded by material?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Steel fittings are black and aluminum alloy fittings are blue; aluminum bronze fittings are cadmium plated and natural in appearance."
+   },
+   {
+    "id": "B",
+    "text": "Steel fittings are blue and aluminum fittings are black."
+   },
+   {
+    "id": "C",
+    "text": "All AN fittings are red regardless of material."
+   },
+   {
+    "id": "D",
+    "text": "Color has no meaning; material is stamped only on the package."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, AN Flared Fittings",
+    "note": "AN fittings: steel black, aluminum blue."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "AN fitting color identifies the material at a glance: black for steel, blue for aluminum alloy, and natural cadmium plate for aluminum bronze.",
+   "whyOthersAreWrong": {
+    "B": "The colors are reversed in that statement.",
+    "C": "Red is not the AN fitting color code.",
+    "D": "The color code is a real, standardized identification feature of the fittings themselves."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-023",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For what service were MS flareless fittings primarily designed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low-pressure vacuum and coolant systems only."
+   },
+   {
+    "id": "B",
+    "text": "Oxygen systems in transport aircraft."
+   },
+   {
+    "id": "C",
+    "text": "Drain and vent lines of negligible pressure."
+   },
+   {
+    "id": "D",
+    "text": "High-pressure (3,000 psi) hydraulic systems subject to severe vibration or fluctuating pressure, where they eliminate the need to flare the tube."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, MS Flareless Fittings",
+    "note": "Flareless fittings serve 3,000 psi hydraulic systems."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The flareless fitting's sleeve cuts into the tube wall when the nut is tightened, giving a strong, dependable joint for severe high-pressure hydraulic service without any flare.",
+   "whyOthersAreWrong": {
+    "A": "Low-pressure systems use bead-and-clamp or flared connections; flareless fittings are high-pressure hardware.",
+    "B": "Their design service is hydraulic, and oxygen systems have their own strict fitting requirements.",
+    "C": "Negligible-pressure lines use simple soft tubing connections, not flareless fittings."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-024",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Are AN flared fittings and MS flareless fittings interchangeable, and how can they be told apart?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Yes, they thread together and seal identically."
+   },
+   {
+    "id": "B",
+    "text": "No. The AN flared fitting has a cone at the end of the fitting, while the MS flareless fitting has a straight end."
+   },
+   {
+    "id": "C",
+    "text": "No, but they can only be distinguished by their color."
+   },
+   {
+    "id": "D",
+    "text": "Yes, if the tube is flared before installing either type."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, Fittings",
+    "note": "AN flared and MS flareless fittings are not interchangeable."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The two systems are not interchangeable: the flared fitting presents a cone that mates with a tube flare, while the flareless fitting is straight-ended and seals by its sleeve biting the tube.",
+   "whyOthersAreWrong": {
+    "A": "Their sealing methods are entirely different, so they cannot be mixed.",
+    "C": "Color identifies fitting material, not the flared versus flareless design.",
+    "D": "Flaring the tube does not convert a flareless fitting into a flared one."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-025",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Describe the correct final tightening procedure for a flareless tube fitting after the nut is run down by hand to a definite resistance.",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tighten with a wrench one-sixth turn (one hex flat); if it leaks on pressure test, one additional one-sixth turn is allowed, but never more than one-third turn total."
+   },
+   {
+    "id": "B",
+    "text": "Tighten one full turn beyond hand-tight in all cases."
+   },
+   {
+    "id": "C",
+    "text": "Tighten until the sleeve cuts completely through the tube wall."
+   },
+   {
+    "id": "D",
+    "text": "Tighten by feel with no turn limit, as flareless fittings cannot be overtightened."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, Flareless Tube Installation",
+    "note": "Flareless nuts: one-sixth turn, one-third turn maximum."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Flareless installation uses controlled turns from the point of resistance: one flat initially, a second flat maximum after a leaking pressure test. Overtightening drives the sleeve edge deep into the tube and can let vibration shear the tube off.",
+   "whyOthersAreWrong": {
+    "B": "A full turn far exceeds the one-third-turn absolute maximum.",
+    "C": "Cutting through the wall would destroy the tube; the sleeve bites into, not through, the surface.",
+    "D": "Overtightening is a documented failure cause for flareless fittings."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-026",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the sealing difference between pipe threads and machine threads on fluid line fittings?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Machine threads seal by taper; pipe threads never seal."
+   },
+   {
+    "id": "B",
+    "text": "Both thread types seal equally well without any other feature."
+   },
+   {
+    "id": "C",
+    "text": "Pipe threads are tapered and the thread taper itself forms the seal; machine threads have no taper and no sealing capability, so a flare, crush washer, or synthetic seal must make the joint fluid-tight."
+   },
+   {
+    "id": "D",
+    "text": "Pipe threads are used only on electrical connectors."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, Fittings",
+    "note": "Pipe threads seal by taper; machine threads do not seal."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Tapered pipe threads wedge together to seal (with approved lubricant, never on oxygen lines), while straight machine threads only draw the connection together or attach it through a bulkhead.",
+   "whyOthersAreWrong": {
+    "A": "The sealing roles are the reverse of that statement.",
+    "B": "Machine threads alone cannot seal a fluid joint; another sealing feature is always required.",
+    "D": "Pipe threads are fluid fittings threads, not an electrical-only feature."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-027",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the AN fitting number AN815-8D, what do the dash number and the letter D tell the mechanic?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The dash number is the length in inches, and D means the fitting is steel."
+   },
+   {
+    "id": "B",
+    "text": "The dash number 8 is the tube size in sixteenths (1/2 inch OD tubing), and D indicates aluminum alloy material."
+   },
+   {
+    "id": "C",
+    "text": "The dash number 8 means 8 threads per inch, and D means double-flared."
+   },
+   {
+    "id": "D",
+    "text": "The dash number is the pressure rating, and D means the fitting is brass."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, AN Flared Fittings",
+    "note": "AN dash size is in sixteenths; D means aluminum alloy."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "AN fitting dash numbers give the tubing OD in sixteenths of an inch; material code D is aluminum alloy, absence of a letter is steel, B is brass, and Z is aluminum bronze for the AN819 sleeve.",
+   "whyOthersAreWrong": {
+    "A": "Length and steel are both wrong; steel is shown by the absence of a material letter.",
+    "C": "Thread pitch is not part of the AN fitting code.",
+    "D": "Pressure rating is not coded in the dash number, and brass is code B."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-028",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which installation practice is correct for a rigid tube assembly?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The coupling nuts should be used to draw a slightly misaligned tube into place."
+   },
+   {
+    "id": "B",
+    "text": "A perfectly straight tube with no bends is the ideal installation."
+   },
+   {
+    "id": "C",
+    "text": "Support clamps are unnecessary on runs shorter than 6 feet."
+   },
+   {
+    "id": "D",
+    "text": "The assembly must be formed so it aligns naturally with its fittings; it must never be pulled or deflected into alignment by tightening the coupling nuts, and bends must be provided so the line can expand, contract, and absorb vibration."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, Rigid Tubing Installation",
+    "note": "Tube assemblies must align naturally, never forced by nuts."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A tube cannot be made accurately enough to install strain-free without bends; the finished assembly must fit without force so no mechanical strain is locked into the line.",
+   "whyOthersAreWrong": {
+    "A": "Forcing alignment with the nut preloads the tube and leads to cracking and leaks.",
+    "B": "Straight, bend-free runs cannot accommodate thermal movement or vibration.",
+    "C": "Rigid lines require support and protection along their runs regardless of a simple length rule."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-029",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a fluid line inspection, which conditions require corrective action before flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only a complete loss of system pressure."
+   },
+   {
+    "id": "B",
+    "text": "Leaks at fittings, chafing where a line contacts structure or another line, dents or scratches beyond negligible limits, and clamps that are loose, missing, or cutting into a hose (cold flow)."
+   },
+   {
+    "id": "C",
+    "text": "Discoloration of an AN fitting's blue finish."
+   },
+   {
+    "id": "D",
+    "text": "A lay line that is perfectly straight on an installed hose."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, Inspection",
+    "note": "Inspect lines for leaks, chafing, damage, and support."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Lines are inspected for leakage, chafing, damage, security of support, and clearance from moving parts and structure under all operating conditions; defects are corrected, not deferred to a pressure failure.",
+   "whyOthersAreWrong": {
+    "A": "Waiting for total pressure loss ignores the inspection purpose of catching leaks and chafe damage early.",
+    "C": "Finish color change alone is not a defect criterion.",
+    "D": "A straight lay line is the sign of a correctly installed, untwisted hose."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-06-030",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.VI",
+  "faaSectionTitle": "Fluid Lines and Fittings",
+  "faaTopicCode": "AMG.VI.C",
+  "faaTopicTitle": "Fittings, Routing and Installation",
+  "topicPath": [
+   {
+    "code": "AMG.VI",
+    "title": "Fluid Lines and Fittings"
+   },
+   {
+    "code": "AMG.VI.C",
+    "title": "Fittings, Routing and Installation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What characterizes swaged permanent fittings such as Permaswage, and how is such a joint disconnected?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fitting is permanently swaged onto the tube with portable hydraulic tooling, creating a virtually maintenance-free joint; disconnection requires cutting the tubing with a tube cutter."
+   },
+   {
+    "id": "B",
+    "text": "The fitting unscrews by hand for routine disconnection."
+   },
+   {
+    "id": "C",
+    "text": "The fitting is held by a hose clamp and a safety wire."
+   },
+   {
+    "id": "D",
+    "text": "The fitting must be frozen in liquid nitrogen before every removal."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-H-8083-30B, Chapter 9, Swaged Fittings",
+    "note": "Swaged fittings are permanent; disconnect by cutting."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area VI - Fluid Lines and Fittings",
+    "topic": "AMG.VI.C",
+    "locator": "FAA-S-ACS-1 AMG.VI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Swaged fittings are used where routine disconnection is not required, often with titanium and CRES tubing; the joint is permanent and is separated only by cutting the tube.",
+   "whyOthersAreWrong": {
+    "B": "Permanence is the defining feature; there is nothing to unscrew.",
+    "C": "Clamps belong to low-pressure beaded connections, not swaged joints.",
+    "D": "Freezing in liquid nitrogen describes Cryofit shape-memory sleeves, not Permaswage swaging."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

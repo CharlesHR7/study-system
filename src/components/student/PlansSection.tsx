@@ -22,10 +22,15 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
 type LicenseId = 'regs' | 'm' | 'e' | 's' | 'balloons';
+// FAA One (30/nov/2026): as três provas escritas são licenças próprias.
+type FaaLicenseId = 'faa-general' | 'faa-airframe' | 'faa-powerplant';
 // Alvos de compra do painel: as 5 licenças ou o pacote (bundle), que o
 // servidor já aceita no checkout (STRIPE_PRICE_BUNDLE / _MONTHLY) e o
-// webhook concede como as 5 licenças + logbook.
-type BuyTarget = LicenseId | 'bundle';
+// webhook concede como as 5 licenças + logbook — e, desde o FAA One, as
+// 3 provas ou o pacote A&P ('faa-bundle' → as 3 provas).
+type BuyTarget = LicenseId | 'bundle' | FaaLicenseId | 'faa-bundle';
+
+const FAA_LICENSE_IDS: FaaLicenseId[] = ['faa-general', 'faa-airframe', 'faa-powerplant'];
 type PlanTier = 'basic' | 'standard' | 'premium';
 
 // Preços FUNDADOR exibidos e a chamada ao /api/checkout moram em
@@ -233,6 +238,27 @@ export default function PlansSection() {
     [t],
   );
 
+  // FAA One: as três provas, cartões no mesmo molde das licenças AME.
+  const faaLicenses = useMemo(
+    () =>
+      FAA_LICENSE_IDS.map((id) => ({
+        id,
+        title:
+          id === 'faa-general'
+            ? t('apFaaGeneralName')
+            : id === 'faa-airframe'
+              ? t('apFaaAirframeName')
+              : t('apFaaPowerplantName'),
+        subtitle:
+          id === 'faa-general'
+            ? t('apFaaGeneralDesc')
+            : id === 'faa-airframe'
+              ? t('apFaaAirframeDesc')
+              : t('apFaaPowerplantDesc'),
+      })),
+    [t],
+  );
+
   async function refresh(force = false) {
     setRefreshing(true);
     try {
@@ -263,6 +289,13 @@ export default function PlansSection() {
   // premium; com as 5 ativas, o cartão do bundle vira estado "adquirido"
   // (sem botões de compra — um controle por destino).
   const allPremium = !!student && ownedCount === licenses.length;
+
+  // Pacote A&P: "adquirido" quando as 3 provas estão em premium.
+  const allFaaPremium =
+    !!student &&
+    faaLicenses.every(
+      (l) => getLicenseExperience(student, l.id)?.plan === 'premium',
+    );
   const bundleSince = useMemo(() => {
     if (!student || !allPremium) return null;
     const dates = licenses
@@ -456,6 +489,109 @@ export default function PlansSection() {
               {!allPremium && (
                 <CardContent className="space-y-3 px-5 pb-4 pt-0">
                   <BuyPlan licenseId="bundle" />
+                </CardContent>
+              )}
+            </Card>
+
+            {/* FAA One (30/nov/2026): subseção própria depois do pacote
+                AME — as três provas escritas + o pacote A&P, mesmo
+                molde de cartão e de compra das licenças. */}
+            <h3 className="pt-2 text-lg font-semibold text-[#0d213f]">
+              {t('plFaaHeading')}
+            </h3>
+
+            {faaLicenses.map((lic) => {
+              const exp = getLicenseExperience(student, lic.id);
+              const tier = (exp?.plan || 'basic') as PlanTier;
+              const paid = tier === 'premium';
+              const since = paid ? fmtDate(exp?.grantedAt) : null;
+
+              return (
+                <Card
+                  key={lic.id}
+                  className="rounded-[30px] border-[#d7dee8] bg-white"
+                >
+                  <CardHeader className="px-5 pt-4 pb-2">
+                    <div className="flex items-start justify-between gap-3">
+                      <div>
+                        <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+                          {lic.title}
+                          {exp ? (
+                            <PlanPill tier={tier} />
+                          ) : (
+                            <Badge className="rounded-full border border-[#d7dee8] bg-[#f7f8fa] text-[#334155]">
+                              {t('plNotOwned')}
+                            </Badge>
+                          )}
+                        </CardTitle>
+
+                        <div className="mt-1 text-sm text-[#64748b]">
+                          {lic.subtitle}
+                        </div>
+
+                        {exp && (
+                          <div className="mt-1 text-xs text-[#0d213f]/55">
+                            {t('plFlashcards')}:{' '}
+                            <span className="text-[#64748b]">
+                              {exp.flashcards}
+                            </span>{' '}
+                            • {t('plPractice')}:{' '}
+                            <span className="text-[#64748b]">
+                              {exp.practice}
+                            </span>{' '}
+                            • {t('plTest')}:{' '}
+                            <span className="text-[#64748b]">{exp.test}</span> •{' '}
+                            {t('plLogbook')}:{' '}
+                            <span className="text-[#64748b]">
+                              {exp.logbook ? t('plYes') : t('plNo')}
+                            </span>
+                          </div>
+                        )}
+
+                        {paid && since && (
+                          <div className="mt-1 text-xs font-medium text-emerald-700">
+                            {t('acnActiveSince')} {since}
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                  </CardHeader>
+
+                  {!paid ? (
+                    <CardContent className="space-y-3 px-5 pb-4 pt-0">
+                      <BuyPlan licenseId={lic.id} />
+                    </CardContent>
+                  ) : null}
+                </Card>
+              );
+            })}
+
+            {/* Pacote A&P: as 3 provas num passe só. */}
+            <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+              <CardHeader className="px-5 pt-4 pb-2">
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <CardTitle className="flex items-center gap-2 text-[#0d213f]">
+                      {t('apFaaBundleName')}
+                      {allFaaPremium && <PlanPill tier="premium" />}
+                    </CardTitle>
+
+                    <div className="mt-1 text-sm text-[#64748b]">
+                      {t('apFaaBundleDesc')}
+                    </div>
+
+                    {allFaaPremium && (
+                      <div className="mt-1 text-xs font-medium text-emerald-700">
+                        {t('plBundleOwned')}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </CardHeader>
+
+              {!allFaaPremium && (
+                <CardContent className="space-y-3 px-5 pb-4 pt-0">
+                  <BuyPlan licenseId="faa-bundle" />
                 </CardContent>
               )}
             </Card>

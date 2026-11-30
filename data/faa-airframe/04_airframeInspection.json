@@ -1,0 +1,3742 @@
+[
+  {
+    "id": "FAA-AIR-04-001",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Under 14 CFR, an aircraft is 'airworthy' only when which two conditions are both met?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It conforms to its type design (or properly altered condition) and it is in a condition for safe operation"
+      },
+      {
+        "id": "B",
+        "text": "It has a current registration and its owner holds insurance"
+      },
+      {
+        "id": "C",
+        "text": "It passed its last flight check and has no open squawks from the pilot"
+      },
+      {
+        "id": "D",
+        "text": "It was built by the type certificate holder and is less than 20 years old"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Airworthy means the aircraft conforms to its type design or properly altered condition AND is in a condition for safe operation (e.g., wear and deterioration within limits)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Airworthy means the aircraft conforms to its type design or properly altered condition AND is in a condition for safe operation (e.g., wear and deterioration within limits).",
+      "whyOthersAreWrong": {
+        "B": "Registration and insurance are administrative matters; they do not establish conformity or safe condition.",
+        "C": "A flight check and absence of pilot squawks do not verify type-design conformity.",
+        "D": "Age and manufacturer do not define airworthiness; conformity and safe condition do."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-002",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Who may perform an annual inspection, and who may approve the aircraft for return to service after it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inspection must be performed and the aircraft approved for return to service by a certificated mechanic holding an Inspection Authorization (IA) (an A&P alone is not sufficient for the annual)"
+      },
+      {
+        "id": "B",
+        "text": "Any certificated A&P mechanic may perform and approve an annual"
+      },
+      {
+        "id": "C",
+        "text": "The aircraft owner may perform the annual if an A&P signs it off"
+      },
+      {
+        "id": "D",
+        "text": "Any pilot holding a commercial certificate may perform and approve it"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "An annual inspection requires a mechanic with an Inspection Authorization; a certificated A&P without an IA may perform a 100-hour inspection but not approve an annual."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "An annual inspection requires a mechanic with an Inspection Authorization; a certificated A&P without an IA may perform a 100-hour inspection but not approve an annual.",
+      "whyOthersAreWrong": {
+        "B": "An A&P without an IA lacks the authorization to perform/approve an annual inspection.",
+        "C": "Owner-performed work is preventive maintenance only; it does not include annual inspections.",
+        "D": "Pilot certificates confer no inspection privileges under part 43."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-003",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When is a 100-hour inspection required, and how does its scope compare with an annual?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only for turbine aircraft; its scope is half that of an annual"
+      },
+      {
+        "id": "B",
+        "text": "Every 100 calendar days for all aircraft; its scope exceeds an annual"
+      },
+      {
+        "id": "C",
+        "text": "Only after a major repair; its scope is limited to the repaired area"
+      },
+      {
+        "id": "D",
+        "text": "When the aircraft is used for hire under part 91 (such as flight training), every 100 hours of service; its scope and detail are the same as an annual (part 43, Appendix D), but an A&P may perform it"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The 100-hour inspection applies to aircraft operated for hire under part 91, recurs every 100 hours of service in addition to the annual, uses the Appendix D scope and detail, and may be performed by a certificated A&P mechanic."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The 100-hour inspection applies to aircraft operated for hire under part 91, recurs every 100 hours of service in addition to the annual, uses the Appendix D scope and detail, and may be performed by a certificated A&P mechanic.",
+      "whyOthersAreWrong": {
+        "A": "It is driven by use for hire, not engine type, and its scope equals the annual's.",
+        "B": "The interval is 100 hours of service, not calendar days, and the scope is the same as an annual, not greater.",
+        "C": "It is a recurring scheduled inspection, not an after-repair check of one area."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-004",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What minimum standard must the checklist used for an annual or 100-hour inspection meet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any shop-made list is acceptable, even if it omits Appendix D items"
+      },
+      {
+        "id": "B",
+        "text": "Only the aircraft owner's personal checklist may be used"
+      },
+      {
+        "id": "C",
+        "text": "No checklist is required if the mechanic holds an IA"
+      },
+      {
+        "id": "D",
+        "text": "A checklist must be used that includes at least the scope and detail of items in 14 CFR part 43, Appendix D (as applicable to the particular aircraft)"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Section 43.15 requires a checklist for annual/100-hour inspections, and it must include the scope and detail of part 43, Appendix D items applicable to the aircraft; the manufacturer's checklist is preferred."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Section 43.15 requires a checklist for annual/100-hour inspections, and it must include the scope and detail of part 43, Appendix D items applicable to the aircraft; the manufacturer's checklist is preferred.",
+      "whyOthersAreWrong": {
+        "A": "A checklist that omits applicable Appendix D items does not meet the regulatory minimum.",
+        "B": "The checklist may be the manufacturer's, the inspector's own, or from another source — but it must meet the Appendix D minimum.",
+        "C": "Holding an IA does not waive the checklist requirement."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-005",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For IFR operation in controlled airspace, how often must the altimeter, static pressure system, and automatic pressure altitude reporting system be tested and inspected, and to what standard?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Within the preceding 24 calendar months, tested and inspected to comply with 14 CFR part 43, Appendix E (14 CFR 91.411)"
+      },
+      {
+        "id": "B",
+        "text": "Within the preceding 12 calendar months, to part 43, Appendix D"
+      },
+      {
+        "id": "C",
+        "text": "Within the preceding 24 calendar months, to part 43, Appendix F"
+      },
+      {
+        "id": "D",
+        "text": "Only when the altimeter is replaced or reads incorrectly"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Section 91.411 requires each static system, altimeter, and altitude reporting system to be tested and inspected within the preceding 24 calendar months per part 43, Appendix E, by appropriately rated persons."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Section 91.411 requires each static system, altimeter, and altitude reporting system to be tested and inspected within the preceding 24 calendar months per part 43, Appendix E, by appropriately rated persons.",
+      "whyOthersAreWrong": {
+        "B": "The interval is 24 calendar months and the standard is Appendix E, not the Appendix D inspection scope.",
+        "C": "Appendix F covers ATC transponder tests; altimeter/static tests are Appendix E.",
+        "D": "The check is calendar-driven (24 months), not condition-driven."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-006",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How often must an ATC transponder be tested and inspected, and under which appendix?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Within the preceding 12 calendar months, per Appendix E"
+      },
+      {
+        "id": "B",
+        "text": "Within the preceding 24 calendar months, tested and inspected to comply with 14 CFR part 43, Appendix F (14 CFR 91.413)"
+      },
+      {
+        "id": "C",
+        "text": "Within the preceding 100 hours of service, per Appendix D"
+      },
+      {
+        "id": "D",
+        "text": "Only at each annual inspection, with no separate standard"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Section 91.413 requires the transponder to be tested and inspected within the preceding 24 calendar months in accordance with part 43, Appendix F."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Section 91.413 requires the transponder to be tested and inspected within the preceding 24 calendar months in accordance with part 43, Appendix F.",
+      "whyOthersAreWrong": {
+        "A": "Appendix E covers altimeter/static systems; the transponder standard is Appendix F, on a 24-month cycle.",
+        "C": "The transponder check is calendar-based (24 months), not a 100-hour item.",
+        "D": "The transponder has its own 24-month Appendix F requirement independent of the annual."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-007",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a progressive inspection program change, and what approvals and supervision does it require?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It eliminates the need for any complete inspection; an IA alone approves it verbally"
+      },
+      {
+        "id": "B",
+        "text": "It spreads the complete inspection over segments instead of one annual event; it requires a written request by the owner/operator to the local FSDO, supervision by an IA holder (or repair station/manufacturer), and complete inspection of the aircraft within each 12 calendar months"
+      },
+      {
+        "id": "C",
+        "text": "It doubles the annual interval to 24 months; any A&P may supervise it"
+      },
+      {
+        "id": "D",
+        "text": "It replaces the 100-hour inspection for hire operations; no FSDO involvement is needed"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "A progressive inspection under 91.409(d) is an FSDO-approved alternative to the annual: written request, named IA/repair station/manufacturer supervision, an inspection procedures manual and schedule, and complete inspection within each 12 calendar months; an A&P may perform work under IA supervision."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "A progressive inspection under 91.409(d) is an FSDO-approved alternative to the annual: written request, named IA/repair station/manufacturer supervision, an inspection procedures manual and schedule, and complete inspection within each 12 calendar months; an A&P may perform work under IA supervision.",
+      "whyOthersAreWrong": {
+        "A": "The aircraft must still be completely inspected within 12 calendar months; nothing is eliminated.",
+        "C": "The 12-calendar-month complete-inspection cycle remains; supervision is by an IA holder, not any A&P.",
+        "D": "It is an alternative to the annual inspection, and FSDO approval is central to the program."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-008",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When may ELT testing be conducted outside a metal enclosure without radiating a signal improperly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only within the first 5 minutes after any hour"
+      },
+      {
+        "id": "B",
+        "text": "At any time, provided the test lasts less than 30 seconds"
+      },
+      {
+        "id": "C",
+        "text": "Only during an annual inspection"
+      },
+      {
+        "id": "D",
+        "text": "Only at night when search and rescue is not monitoring"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "ELT tests should be done in a metal enclosure to avoid outside radiation; if that is not possible, testing is conducted only within the first 5 minutes after any hour."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "ELT tests should be done in a metal enclosure to avoid outside radiation; if that is not possible, testing is conducted only within the first 5 minutes after any hour.",
+      "whyOthersAreWrong": {
+        "B": "Duration alone does not make an unenclosed test acceptable; the time window controls it.",
+        "C": "The inspection type does not change the ELT test-window rule.",
+        "D": "The rule is a clock window (first 5 minutes after the hour), not a time-of-day rule."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-009",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An ELT battery must be replaced in which two situations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every 12 months regardless of the marked date, or after any hard landing"
+      },
+      {
+        "id": "B",
+        "text": "On the expiration date marked on the transmitter (based on 50 percent of useful life), or after the transmitter has been in use for more than 1 cumulative hour"
+      },
+      {
+        "id": "C",
+        "text": "When the battery voltage drops below half on a voltmeter check, or every 5 years"
+      },
+      {
+        "id": "D",
+        "text": "Only when the ELT fails its operational check"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Manufacturers mark the battery expiration date (50 percent of useful life) on the transmitter; batteries are replaced on that date or after more than 1 cumulative hour of transmitter use. Water-activated batteries are replaced after activation."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Manufacturers mark the battery expiration date (50 percent of useful life) on the transmitter; batteries are replaced on that date or after more than 1 cumulative hour of transmitter use. Water-activated batteries are replaced after activation.",
+      "whyOthersAreWrong": {
+        "A": "The marked expiration date and the 1-cumulative-hour rule govern replacement, not a flat 12-month or event rule.",
+        "C": "Replacement is date/use-based per the marking rule, not a voltage threshold or 5-year cycle.",
+        "D": "A battery can reach its marked expiration or use limit before any operational failure appears."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-010",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about 406 MHz ELTs is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "406 MHz ELTs are prohibited until the 121.5 MHz system is shut down"
+      },
+      {
+        "id": "B",
+        "text": "A 406 MHz ELT needs no registration because it transmits no identification"
+      },
+      {
+        "id": "C",
+        "text": "An ELT meeting TSO-C91 is acceptable for new installations"
+      },
+      {
+        "id": "D",
+        "text": "All new ELT installations must be a 406 MHz digital ELT meeting TSO C126, and the ELT should be registered so search and rescue can identify the aircraft and contact the owner/operator"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "New installations must be 406 MHz digital ELTs meeting TSO C126; the unit can be coded with aircraft/owner information and should be registered to speed SAR response and resolve false alarms. TSO-C91 ELTs may not be used for new installations."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "New installations must be 406 MHz digital ELTs meeting TSO C126; the unit can be coded with aircraft/owner information and should be registered to speed SAR response and resolve false alarms. TSO-C91 ELTs may not be used for new installations.",
+      "whyOthersAreWrong": {
+        "A": "406 MHz is the required standard for new installations, not a prohibited one.",
+        "B": "Registration and coded identification are key benefits of the 406 MHz system.",
+        "C": "TSO-C91 units are expressly not acceptable for new installations."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-011",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For large airplanes (over 12,500 lb), turbojet/turboprop multiengine airplanes, and turbine rotorcraft under 91.409(e), which inspection program options may the owner/operator select?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual and 100-hour inspections only, the same as small airplanes"
+      },
+      {
+        "id": "B",
+        "text": "A CAMP-based continuous airworthiness inspection program (part 121/135), an approved aircraft inspection program under part 135, the manufacturer's current recommended program, or another program established by the owner/operator and approved by the FAA"
+      },
+      {
+        "id": "C",
+        "text": "Any program the owner writes, with no FAA approval needed"
+      },
+      {
+        "id": "D",
+        "text": "Only the manufacturer's program; no alternatives exist"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Section 91.409(f) lists four selectable programs for these aircraft: a CAMP continuous program, a part 135 approved program (AAIP), the manufacturer's current program, or an owner/operator-established program approved by the FAA via the FSDO."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Section 91.409(f) lists four selectable programs for these aircraft: a CAMP continuous program, a part 135 approved program (AAIP), the manufacturer's current program, or an owner/operator-established program approved by the FAA via the FSDO.",
+      "whyOthersAreWrong": {
+        "A": "Appendix D annual/100-hour alone does not satisfy the (e)/(f) program requirement for these aircraft.",
+        "C": "An owner/operator-developed program must be FAA-approved; self-approval is not an option.",
+        "D": "The manufacturer's program is one of four options, not the only one."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-012",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is a Continuous Airworthiness Maintenance Program (CAMP), and for which operations is its inspection program required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The FAA-required maintenance program (including inspections) for part 121 air carriers and part 135 operations with aircraft type certificated for 10 or more passenger seats"
+      },
+      {
+        "id": "B",
+        "text": "A voluntary program any part 91 owner may adopt instead of an annual without approval"
+      },
+      {
+        "id": "C",
+        "text": "The manufacturer's recommended program renamed for large aircraft"
+      },
+      {
+        "id": "D",
+        "text": "A program that covers only engines, not airframe inspections"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "CAMP is the complex maintenance program, inspection included, required for part 121 and for part 135 aircraft with 10 or more passenger seats; AC 120-16 explains the requirements. Not every part 135 carrier needs CAMP — it depends on the aircraft operated."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "CAMP is the complex maintenance program, inspection included, required for part 121 and for part 135 aircraft with 10 or more passenger seats; AC 120-16 explains the requirements. Not every part 135 carrier needs CAMP — it depends on the aircraft operated.",
+      "whyOthersAreWrong": {
+        "B": "CAMP is a regulated air-carrier program, not an unapproved substitute for a part 91 annual.",
+        "C": "It is a distinct regulatory program, not a renamed manufacturer program.",
+        "D": "Maintenance under part 1 includes inspection of the whole aircraft, not engines only."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-013",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft is reported to have made a hard landing. Beyond the normal inspection, what does sound inspection practice require?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only a visual check of the tires and gear struts for obvious damage"
+      },
+      {
+        "id": "B",
+        "text": "A test flight to confirm the aircraft still flies straight"
+      },
+      {
+        "id": "C",
+        "text": "No special action unless the pilot reports visible damage"
+      },
+      {
+        "id": "D",
+        "text": "A special inspection of the structure for hidden damage — including checking structural alignment items such as wing dihedral and incidence, landing gear attach areas, and looking for evidence such as 'smoking rivets' indicating structural movement or hidden failure"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "After abnormal events such as a hard landing, alignment and structural checks are required: dihedral/incidence should be checked after hard landings or abnormal flight loads, and inspectors look for smoking rivets and other signs of hidden structural failure, per the manufacturer's special-inspection data."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "After abnormal events such as a hard landing, alignment and structural checks are required: dihedral/incidence should be checked after hard landings or abnormal flight loads, and inspectors look for smoking rivets and other signs of hidden structural failure, per the manufacturer's special-inspection data.",
+      "whyOthersAreWrong": {
+        "A": "Hard-landing damage is frequently hidden in attach structure; tires and struts alone are not the inspection.",
+        "B": "A test flight does not inspect structure and could worsen hidden damage.",
+        "C": "Hidden damage is precisely the risk; absence of a pilot report does not clear the aircraft."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-014",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of the altimeter/static and transponder integrated-system test after transponder installation or maintenance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "After any installation or maintenance on an ATC transponder where data correspondence error could be introduced, the integrated system must be tested and inspected per part 43, Appendix E and 91.411 by an appropriately rated person"
+      },
+      {
+        "id": "B",
+        "text": "No test is needed if the transponder itself passed its bench check"
+      },
+      {
+        "id": "C",
+        "text": "The test is only a ramp check of the transponder reply light"
+      },
+      {
+        "id": "D",
+        "text": "The integrated test replaces the 24-month transponder inspection permanently"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The handbook states that following transponder installation or maintenance that could introduce data correspondence error, the integrated system must be tested and inspected to Appendix E / 91.411 standards by an appropriately rated person — separate from the routine Appendix F transponder test."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states that following transponder installation or maintenance that could introduce data correspondence error, the integrated system must be tested and inspected to Appendix E / 91.411 standards by an appropriately rated person — separate from the routine Appendix F transponder test.",
+      "whyOthersAreWrong": {
+        "B": "A bench check does not verify installed-system data correspondence (altitude reporting agreement).",
+        "C": "The requirement is a formal test/inspection to Appendix E, not a reply-light ramp check.",
+        "D": "The integrated test is event-driven and does not cancel the recurring 24-month inspections."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-015",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If a progressive inspection program is discontinued, what must the owner/operator do and when is the next annual due?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing; the aircraft simply reverts to 100-hour inspections"
+      },
+      {
+        "id": "B",
+        "text": "Immediately notify the local FAA FSDO in writing; the first annual inspection is due within 12 calendar months after the last complete inspection under the progressive program"
+      },
+      {
+        "id": "C",
+        "text": "Notify the FSDO by phone within 30 days; the annual is due 24 months later"
+      },
+      {
+        "id": "D",
+        "text": "Surrender the airworthiness certificate until a new program is approved"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "On discontinuance of a progressive inspection, the owner/operator must immediately notify the local FSDO in writing, and the first annual falls due within 12 calendar months of the last complete inspection under the program."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "On discontinuance of a progressive inspection, the owner/operator must immediately notify the local FSDO in writing, and the first annual falls due within 12 calendar months of the last complete inspection under the program.",
+      "whyOthersAreWrong": {
+        "A": "Written, immediate notification is required, and the annual cycle resumes — the aircraft does not drop to 100-hour-only status.",
+        "C": "Both the method (writing, immediately) and the due date (12 months after last complete inspection) are specified.",
+        "D": "The airworthiness certificate is not surrendered for a program discontinuance handled this way."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-016",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.A",
+    "faaTopicTitle": "Required Inspections and Programs",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.A",
+        "title": "Required Inspections and Programs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pilot asks whether the preflight inspection can substitute for any part of the annual inspection. What is the correct answer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, if the preflight is documented in the maintenance records"
+      },
+      {
+        "id": "B",
+        "text": "Yes, for aircraft flown less than 100 hours per year"
+      },
+      {
+        "id": "C",
+        "text": "Only the cabin portion of the annual may be credited from preflights"
+      },
+      {
+        "id": "D",
+        "text": "No. The preflight is an operating check described in the aircraft's POH, performed before flight; it does not replace the annual, 100-hour, or other required inspections performed under part 43"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Preflight is described in the POH for that aircraft and is an operational check; required inspections (annual, 100-hour, progressive) are separate part 43 events with checklists, authorized persons, and record entries."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.A",
+        "locator": "FAA-S-ACS-1 AMA.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Preflight is described in the POH for that aircraft and is an operational check; required inspections (annual, 100-hour, progressive) are separate part 43 events with checklists, authorized persons, and record entries.",
+      "whyOthersAreWrong": {
+        "A": "Documenting a preflight does not convert it into a part 43 inspection.",
+        "B": "Low utilization does not waive the annual inspection requirement.",
+        "C": "No portion of the annual is credited from preflight checks."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-017",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "To establish conformity of an aircraft during an airframe conformity and airworthiness inspection, what document is the starting point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Type Certificate Data Sheet (TCDS), used to verify that the installed engines, propellers, and components are those eligible for the product"
+      },
+      {
+        "id": "B",
+        "text": "The aircraft registration certificate"
+      },
+      {
+        "id": "C",
+        "text": "The owner's insurance policy"
+      },
+      {
+        "id": "D",
+        "text": "The most recent work order from the last shop visit"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Conformity inspection starts with the TCDS — the FAA's formal description of the product — and uses it as the verification document for correct engines, propellers, and components, together with any STCs and field-approved alterations."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Conformity inspection starts with the TCDS — the FAA's formal description of the product — and uses it as the verification document for correct engines, propellers, and components, together with any STCs and field-approved alterations.",
+      "whyOthersAreWrong": {
+        "B": "Registration proves identity/ownership, not configuration conformity.",
+        "C": "Insurance documents have no role in establishing type-design conformity.",
+        "D": "A work order shows past work, not the certificated configuration standard."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-018",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the start of a conformity/airworthiness inspection, which identification items are verified on the aircraft itself?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The data plate (make, model, serial number, type/production certificate), and that the registration and airworthiness certificates are correct and reflect the 'N' number on the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "Only the paint scheme and interior placards"
+      },
+      {
+        "id": "C",
+        "text": "The ELT serial number and battery date only"
+      },
+      {
+        "id": "D",
+        "text": "The tire serial numbers against the equipment list"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The records-and-aircraft check begins with the data plate and verifies the registration and airworthiness certificates match the aircraft and its N-number."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The records-and-aircraft check begins with the data plate and verifies the registration and airworthiness certificates match the aircraft and its N-number.",
+      "whyOthersAreWrong": {
+        "B": "Cosmetics are not the identification baseline for conformity.",
+        "C": "ELT checks are one system item, not the aircraft identification verification.",
+        "D": "Tire serials are not part of establishing aircraft identity and conformity."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-019",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which items are checked when reviewing inspection status in the aircraft records during a conformity inspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the date of the last oil change"
+      },
+      {
+        "id": "B",
+        "text": "Date of the last inspection and total time in service, the type of inspection (and whether manufacturer's bulletins were included), and the signature, certificate number, and certificate type of the person who returned the aircraft to service"
+      },
+      {
+        "id": "C",
+        "text": "The pilot's flight time in the aircraft during the last year"
+      },
+      {
+        "id": "D",
+        "text": "The fuel purchase history for the last 12 months"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Records review verifies last inspection date and total time, inspection type and bulletin inclusion, and the returning person's signature, certificate number, and kind of certificate."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Records review verifies last inspection date and total time, inspection type and bulletin inclusion, and the returning person's signature, certificate number, and kind of certificate.",
+      "whyOthersAreWrong": {
+        "A": "Oil change dates are maintenance history, not inspection-status verification.",
+        "C": "Pilot flight time is not an aircraft conformity records item.",
+        "D": "Fuel purchases are operating records unrelated to inspection status."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-020",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When are a manufacturer's service bulletins regulatory (mandatory)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Service bulletins are always mandatory for every operator"
+      },
+      {
+        "id": "B",
+        "text": "Service bulletins are never mandatory under any circumstances"
+      },
+      {
+        "id": "C",
+        "text": "Only when the aircraft owner agrees in writing to comply"
+      },
+      {
+        "id": "D",
+        "text": "When incorporated into an AD, when part of the FAA-approved airworthiness limitations section or type certificate, when incorporated into an FAA-approved inspection program (such as AAIP or CAMP), or when listed as an additional maintenance requirement in the operator's OpSpecs"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Service bulletins are not regulatory by themselves; they become mandatory in the four cases listed — AD incorporation, airworthiness limitations/TC, approved inspection programs, or OpSpecs."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Service bulletins are not regulatory by themselves; they become mandatory in the four cases listed — AD incorporation, airworthiness limitations/TC, approved inspection programs, or OpSpecs.",
+      "whyOthersAreWrong": {
+        "A": "A bulletin alone, without one of the four hooks, is a recommendation, not a regulation.",
+        "B": "The four incorporation routes do make bulletins mandatory, so 'never' is wrong.",
+        "C": "Owner agreement is not one of the mechanisms that makes a bulletin regulatory."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-021",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of an airworthiness directive (AD), and to what products do ADs apply?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ADs are manufacturer recommendations that operators may ignore"
+      },
+      {
+        "id": "B",
+        "text": "ADs apply only to airframes, never to engines or appliances"
+      },
+      {
+        "id": "C",
+        "text": "ADs are FAA rules (part 39) issued when an unsafe condition exists in a product and is likely to exist or develop in others of the same type design; they apply to aircraft, engines, propellers, and appliances"
+      },
+      {
+        "id": "D",
+        "text": "ADs are issued by the manufacturer to announce optional improvements"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The FAA issues ADs as amendments to part 39 when an unsafe condition exists and is likely to exist or develop in other products of the same type design; they cover aircraft, aircraft engines, propellers, and appliances, and compliance is mandatory."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The FAA issues ADs as amendments to part 39 when an unsafe condition exists and is likely to exist or develop in other products of the same type design; they cover aircraft, aircraft engines, propellers, and appliances, and compliance is mandatory.",
+      "whyOthersAreWrong": {
+        "A": "ADs are legally binding FAA directives, not optional recommendations.",
+        "B": "Engines, propellers, and appliances are expressly included.",
+        "D": "Manufacturers issue service bulletins; the FAA issues ADs."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-022",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before performing an annual or 100-hour inspection, what preparation step with the owner/operator does the handbook emphasize, and what document defines the work?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start disassembly immediately; paperwork is done after the inspection"
+      },
+      {
+        "id": "B",
+        "text": "Have the owner sign a blank authorization for unlimited repairs"
+      },
+      {
+        "id": "C",
+        "text": "Skip the records review if the aircraft 'looks clean'"
+      },
+      {
+        "id": "D",
+        "text": "Sit down with the customer to review the records and discuss maintenance issues, needed repairs, and additional requested work; the work order describes the work to be performed and the fee, covering parts, materials, and labor"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Preparation begins with a records review and discussion with the owner/operator; the work order is the contract describing the inspection work and fee, including parts, materials, labor, and any additional work found or requested."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Preparation begins with a records review and discussion with the owner/operator; the work order is the contract describing the inspection work and fee, including parts, materials, labor, and any additional work found or requested.",
+      "whyOthersAreWrong": {
+        "A": "Rushing into disassembly without the records review and work order loses the history and authorization that frame the inspection.",
+        "B": "A blank unlimited authorization is not the described practice; the work order defines scope and fee.",
+        "C": "The records review is called one of the most important parts of any inspection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-023",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After the initial engine run-up in an annual/100-hour inspection, what is the required sequence before detailed inspection begins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wash only the exterior painted surfaces for appearance"
+      },
+      {
+        "id": "B",
+        "text": "Begin signing off checklist items from the run-up results alone"
+      },
+      {
+        "id": "C",
+        "text": "Remove only the cowling; panels are opened only if a discrepancy is suspected"
+      },
+      {
+        "id": "D",
+        "text": "Open the entire aircraft by removing all necessary inspection plates, access doors, fairings, and cowling, then clean the entire aircraft to uncover hidden cracks or defects concealed by dirt"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The checklist flow requires opening the entire aircraft (plates, access doors, fairings, cowling) and cleaning it, because dirt can hide cracks and defects; then each item is inspected in order and discrepancies recorded."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The checklist flow requires opening the entire aircraft (plates, access doors, fairings, cowling) and cleaning it, because dirt can hide cracks and defects; then each item is inspected in order and discrepancies recorded.",
+      "whyOthersAreWrong": {
+        "A": "Cleaning is a defect-revealing inspection step for the whole aircraft, not cosmetic washing.",
+        "B": "Checklist items are verified by inspection/testing of each component, not inferred from the run-up.",
+        "C": "Full opening is required up front; selective opening defeats the purpose of the inspection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-024",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the initial engine run-up at the start of an annual/100-hour inspection intended to assess, and what does it include?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only whether the engine will start; no parameters are recorded"
+      },
+      {
+        "id": "B",
+        "text": "It certifies the engine for return to service before the inspection begins"
+      },
+      {
+        "id": "C",
+        "text": "The condition of the engine before inspection; it includes full power and idle rpm, magneto operation including positive switch grounding, fuel mixture check, oil and fuel pressure, and cylinder head and oil temperatures, followed by a leak check"
+      },
+      {
+        "id": "D",
+        "text": "It is performed only if the owner requests it"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The initial run-up assesses engine condition before inspection, checking power/idle rpm, magnetos and switch grounding, mixture, pressures, and temperatures; afterwards the engine is checked for fuel, oil, and hydraulic leaks."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The initial run-up assesses engine condition before inspection, checking power/idle rpm, magnetos and switch grounding, mixture, pressures, and temperatures; afterwards the engine is checked for fuel, oil, and hydraulic leaks.",
+      "whyOthersAreWrong": {
+        "A": "Specific parameters are checked and observed; it is not merely a start check.",
+        "B": "Return-to-service approval comes only after the complete inspection and final run, not the initial run-up.",
+        "D": "The run-up is a standard part of the inspection procedure described in the handbook."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-025",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why does the manufacturer-provided inspection checklist organize the aircraft into areas such as engine, cabin, wing, empennage, and landing gear?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To allow different mechanics to skip areas another mechanic may have seen"
+      },
+      {
+        "id": "B",
+        "text": "To reduce the inspection to only the areas with known problems"
+      },
+      {
+        "id": "C",
+        "text": "So the inspection proceeds in an orderly sequence area by area without omissions, with applicable service bulletins and letters listed for specific areas and installed appliances"
+      },
+      {
+        "id": "D",
+        "text": "So the owner can choose which areas to pay for"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Area organization supports a complete, ordered inspection following the checklist, tying bulletins/letters and appliance checks to the areas where they apply; the discrepancy list is built as each item is inspected."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Area organization supports a complete, ordered inspection following the checklist, tying bulletins/letters and appliance checks to the areas where they apply; the discrepancy list is built as each item is inspected.",
+      "whyOthersAreWrong": {
+        "A": "Area division ensures coverage, not a basis for skipping areas.",
+        "B": "The inspection covers the entire aircraft, not only problem areas.",
+        "D": "Scope is set by the checklist and Appendix D minimums, not by owner selection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-026",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the fuselage inspection on a small airplane annual, the inspector looks for 'smoking rivets,' especially near the landing gear. What do smoking rivets indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal rivet sealant discoloration that requires no action"
+      },
+      {
+        "id": "B",
+        "text": "Possible structural movement or hidden failure at the joint, requiring further evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Exhaust system soot that only needs cleaning"
+      },
+      {
+        "id": "D",
+        "text": "A cosmetic paint defect under the rivet heads"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Smoking rivets — dark streaks/working marks around rivet heads — are called out in the checklist as indicating the possibility of structural movement or hidden failure, especially in the landing gear area."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Smoking rivets — dark streaks/working marks around rivet heads — are called out in the checklist as indicating the possibility of structural movement or hidden failure, especially in the landing gear area.",
+      "whyOthersAreWrong": {
+        "A": "In this inspection context the marks signal working structure, not harmless sealant color.",
+        "C": "The streaks come from joint movement fretting, not exhaust soot.",
+        "D": "They are a structural warning sign, not a paint issue."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-027",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When inspecting a flight control surface structure (Chapter 1), which construction features are typical of an aluminum primary control surface on a light aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A solid carved foam core with no internal structure"
+      },
+      {
+        "id": "B",
+        "text": "A welded steel tube frame covered with fabric on all light aircraft"
+      },
+      {
+        "id": "C",
+        "text": "A honeycomb panel with no spar on all light aircraft"
+      },
+      {
+        "id": "D",
+        "text": "An aluminum alloy structure built around a single spar or torque tube with ribs (often stamped sheet with lightening holes) and a riveted aluminum skin — essentially a small wing structure"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 1",
+        "note": "Chapter 1 describes primary surfaces as smaller aerodynamic devices typically built like a small all-metal wing: single spar or torque tube, stamped ribs with lightening holes, and riveted aluminum skin (composite construction is also common on many aircraft)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Chapter 1 describes primary surfaces as smaller aerodynamic devices typically built like a small all-metal wing: single spar or torque tube, stamped ribs with lightening holes, and riveted aluminum skin (composite construction is also common on many aircraft).",
+      "whyOthersAreWrong": {
+        "A": "Foam alone is not the described typical metal surface structure.",
+        "B": "Fabric over steel tube is one older construction style, not the typical aluminum surface described here.",
+        "C": "Honeycomb is used on some surfaces, but the typical light-aircraft aluminum surface is spar/rib/skin construction."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-028",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must the entire aircraft be cleaned before detailed inspection rather than inspected as-received?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dirt and grime can conceal hidden cracks and defects that would otherwise be missed"
+      },
+      {
+        "id": "B",
+        "text": "Cleaning is only for customer satisfaction at delivery"
+      },
+      {
+        "id": "C",
+        "text": "So that discrepancies cannot be photographed before repair"
+      },
+      {
+        "id": "D",
+        "text": "To make the aircraft lighter for jacking"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The handbook states the entire aircraft must be cleaned to uncover hidden cracks or defects that may have been missed because of dirt — cleaning is an inspection-enabling step."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states the entire aircraft must be cleaned to uncover hidden cracks or defects that may have been missed because of dirt — cleaning is an inspection-enabling step.",
+      "whyOthersAreWrong": {
+        "B": "Appearance at delivery is incidental; the stated purpose is defect detection.",
+        "C": "Cleaning precedes inspection precisely so defects can be found and documented.",
+        "D": "Weight change from cleaning is irrelevant to the requirement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-029",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.B",
+    "faaTopicTitle": "Inspection Methods and Techniques",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.B",
+        "title": "Inspection Methods and Techniques"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "While inspecting the cabin/flight deck area during an annual, which items does the typical checklist include?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the upholstery condition and carpet cleanliness"
+      },
+      {
+        "id": "B",
+        "text": "The pilot's personal items and headset batteries"
+      },
+      {
+        "id": "C",
+        "text": "Loose equipment that could foul the controls, seats and seat belts for defects and TSO tags, windows/windshields for deterioration, instruments for condition/markings/operation, and flight and engine controls for proper operation"
+      },
+      {
+        "id": "D",
+        "text": "Radio station licenses posted on the panel only"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The cabin checklist covers control-fouling loose equipment, seats/belts and their TSO tags, transparencies, instruments, and proper operation of flight and engine controls."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.B",
+        "locator": "FAA-S-ACS-1 AMA.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The cabin checklist covers control-fouling loose equipment, seats/belts and their TSO tags, transparencies, instruments, and proper operation of flight and engine controls.",
+      "whyOthersAreWrong": {
+        "A": "Upholstery cosmetics are not the airworthiness items listed for the cabin area.",
+        "B": "Personal items are relevant only as loose equipment that could foul controls; batteries are not a checklist item.",
+        "D": "License paperwork is not the cabin inspection content described."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-030",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why does the conformity/airworthiness process include checking the current status of life-limited parts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Life-limited parts are advisory only and may run indefinitely"
+      },
+      {
+        "id": "B",
+        "text": "To decide which parts to sell with the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Life-limited components have mandatory replacement times in the manufacturer's manual Limitations section / type design data that must be complied with during inspections and maintenance"
+      },
+      {
+        "id": "D",
+        "text": "Life limits apply only to engines, never to airframe components"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The Limitations section lists life limits that must be complied with; records checks include the current status of life-limited parts of the airframe, engines, propellers, and rotors, and part 125/121-style programs likewise enforce replacement times from the TCDS or FAA-approved documents."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The Limitations section lists life limits that must be complied with; records checks include the current status of life-limited parts of the airframe, engines, propellers, and rotors, and part 125/121-style programs likewise enforce replacement times from the TCDS or FAA-approved documents.",
+      "whyOthersAreWrong": {
+        "A": "Life limits are mandatory replacement times, not advisories.",
+        "B": "Status tracking exists for compliance, not for sales decisions.",
+        "D": "Airframe components can be life-limited as well; records track life-limited parts for airframe, engine, propeller, and rotor."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-031",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which areas of an aircraft deserve special corrosion attention during cable and airframe inspection, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Battery compartments, lavatories, and wheel wells — they are prime corrosion areas because of chemical/moisture exposure"
+      },
+      {
+        "id": "B",
+        "text": "The upper wing skin and vertical fin tip, because of sunlight"
+      },
+      {
+        "id": "C",
+        "text": "The cabin headliner and baggage compartment, because of passenger use"
+      },
+      {
+        "id": "D",
+        "text": "Only areas called out after a pilot corrosion report"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The handbook singles out battery compartments, lavatories, and wheel wells as prime corrosion areas requiring special attention during inspection."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook singles out battery compartments, lavatories, and wheel wells as prime corrosion areas requiring special attention during inspection.",
+      "whyOthersAreWrong": {
+        "B": "Sun exposure is not the corrosion mechanism highlighted for these areas.",
+        "C": "Passenger areas are not the named prime corrosion zones.",
+        "D": "Corrosion-prone areas are inspected proactively at every inspection, not only after reports."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-032",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Chapter 1 notes a critical need for primary control surfaces to be balanced. What balance criterion is used, and what can failure cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The surface's center of gravity should be at or forward of the hinge point (per manufacturer's instructions); an improperly balanced surface can vibrate or flutter, which could lead to catastrophic failure"
+      },
+      {
+        "id": "B",
+        "text": "The CG should be well aft of the hinge point to lighten controls; failure only causes heavy feel"
+      },
+      {
+        "id": "C",
+        "text": "Balance is checked only by weighing the surface; failure causes paint cracking"
+      },
+      {
+        "id": "D",
+        "text": "No criterion exists; balance is set by pilot preference"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 1",
+        "note": "Chapter 1 states control surfaces are balanced so the CG is at or forward of the hinge point, following the manufacturer's instructions; failure to properly balance could lead to vibration/flutter and catastrophic failure. Hinge points are placed aft of the surface CG as a flutter-prevention design feature."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Chapter 1 states control surfaces are balanced so the CG is at or forward of the hinge point, following the manufacturer's instructions; failure to properly balance could lead to vibration/flutter and catastrophic failure. Hinge points are placed aft of the surface CG as a flutter-prevention design feature.",
+      "whyOthersAreWrong": {
+        "B": "Aft CG is the flutter-prone condition, the opposite of the criterion.",
+        "C": "Balance is about CG position relative to the hinge, judged on balance checks — not total weight or paint.",
+        "D": "A defined criterion and manufacturer instructions govern balancing."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-033",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After an incident that may have caused hidden damage, what evaluation workflow does the inspection process follow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repair the obvious damage first, then inspect only if the owner complains"
+      },
+      {
+        "id": "B",
+        "text": "Return the aircraft to service and monitor the damage for one inspection cycle"
+      },
+      {
+        "id": "C",
+        "text": "Inspect the aircraft and build a list of discrepancies, transfer the list to the work order, complete the repairs, service the fluid systems, and verify repaired areas against the checklist and discrepancy list before return to service"
+      },
+      {
+        "id": "D",
+        "text": "Have the pilot evaluate the damage in flight and report back"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The inspection workflow is systematic: inspect per checklist, record discrepancies, present/transfer them to the work order, repair, service, and re-verify the repaired areas with the checklist and discrepancy list before approving return to service."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The inspection workflow is systematic: inspect per checklist, record discrepancies, present/transfer them to the work order, repair, service, and re-verify the repaired areas with the checklist and discrepancy list before approving return to service.",
+      "whyOthersAreWrong": {
+        "A": "The inspection and discrepancy list come first; repairs follow documented findings.",
+        "B": "Unairworthy/hidden damage is not monitored in service; it is evaluated and repaired before return to service.",
+        "D": "Damage evaluation is a ground inspection task by authorized persons, not an in-flight pilot assessment."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-034",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a symmetry check verify, and how are its measurements typically taken on a small aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It verifies that both wings produce equal lift in flight; measured with a yaw string"
+      },
+      {
+        "id": "B",
+        "text": "It checks that the paint stripes match on both sides; measured visually"
+      },
+      {
+        "id": "C",
+        "text": "It verifies engine thrust symmetry; measured with a dynamometer"
+      },
+      {
+        "id": "D",
+        "text": "It verifies the relative alignment of the airframe (that corresponding points are equidistant as specified); on small aircraft, measurements between defined points are taken with a steel tape, using a spring scale to apply equal tension (about a 5-pound pull) on long measurements"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Symmetry checks compare specified measurements between checkpoints (manual figures/tolerances govern); small-aircraft measurements use a steel tape with a spring scale for equal tension, while large aircraft often use plumb-bob floor markings."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Symmetry checks compare specified measurements between checkpoints (manual figures/tolerances govern); small-aircraft measurements use a steel tape with a spring scale for equal tension, while large aircraft often use plumb-bob floor markings.",
+      "whyOthersAreWrong": {
+        "A": "Symmetry is a structural alignment check on the ground, not an in-flight lift measurement.",
+        "B": "It concerns structural geometry points, not paint.",
+        "C": "Engine alignment is a separate listed alignment check; symmetry covers the airframe geometry."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-035",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which alignment checks are included in a typical structural alignment/rigging check sequence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only wing dihedral and fin verticality"
+      },
+      {
+        "id": "B",
+        "text": "Propeller track and spinner alignment only"
+      },
+      {
+        "id": "C",
+        "text": "Wing dihedral angle, wing incidence angle, verticality of the fin, engine alignment, a symmetry check, horizontal stabilizer incidence, and horizontal stabilizer dihedral"
+      },
+      {
+        "id": "D",
+        "text": "Cable tension and control travel only"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The specified alignment checks include wing dihedral, wing incidence, fin verticality, engine alignment, symmetry, and horizontal stabilizer incidence and dihedral."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The specified alignment checks include wing dihedral, wing incidence, fin verticality, engine alignment, symmetry, and horizontal stabilizer incidence and dihedral.",
+      "whyOthersAreWrong": {
+        "A": "The list is broader: seven checks including incidence, engine alignment, symmetry, and stabilizer angles.",
+        "B": "Propeller items are not the structural alignment list.",
+        "D": "Cable tension and travel are rigging checks that follow after alignment is confirmed within specifications."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-036",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is wing incidence checked in at least two specified positions on the wing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because one wing is checked at the root and the other at the tip"
+      },
+      {
+        "id": "B",
+        "text": "To ensure the wing is free from twist; the incidence board/inclinometer must read zero (or within tolerance) at each specified location"
+      },
+      {
+        "id": "C",
+        "text": "To average out errors in the inclinometer"
+      },
+      {
+        "id": "D",
+        "text": "Incidence only needs one position; the second is for the stabilizer"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Incidence is checked at two or more specified positions to detect wing twist; a correct angle reads zero/within tolerance on the board's inclinometer at each position."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Incidence is checked at two or more specified positions to detect wing twist; a correct angle reads zero/within tolerance on the board's inclinometer at each position.",
+      "whyOthersAreWrong": {
+        "A": "Both positions are on the same wing surface to reveal twist along it.",
+        "C": "The purpose is twist detection, not instrument error averaging.",
+        "D": "Two positions on the wing are specified precisely because one cannot reveal twist."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-037",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A control surface shows corrosion and skin deterioration during the wing/center-section inspection. How is this dispositioned within the inspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is noted verbally to the owner with no written record"
+      },
+      {
+        "id": "B",
+        "text": "It is recorded as a discrepancy, evaluated against the manufacturer's data (including the Structural Repair Manual for allowable damage/repairs), repaired as required, and the aircraft is not approved for return to service until it is in airworthy condition"
+      },
+      {
+        "id": "C",
+        "text": "It is polished out regardless of depth and not recorded"
+      },
+      {
+        "id": "D",
+        "text": "It automatically requires replacement of the entire wing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 1",
+        "note": "Findings become written discrepancies evaluated against approved data — the SRM provides acceptable repairs for specific structure — and return to service requires airworthy condition; unairworthy items are listed for the owner if not repaired."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Findings become written discrepancies evaluated against approved data — the SRM provides acceptable repairs for specific structure — and return to service requires airworthy condition; unairworthy items are listed for the owner if not repaired.",
+      "whyOthersAreWrong": {
+        "A": "Discrepancies must be recorded and provided to the owner in the discrepancy list, not handled verbally.",
+        "C": "Corrosion must be evaluated against allowable limits/data before any blend/polish repair, and recorded.",
+        "D": "Disposition follows the manufacturer's data; wholesale replacement is not automatic."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-038",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is fin verticality checked during alignment inspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measurements are taken from a given point on either side of the top of the fin to given points on the left and right horizontal stabilizers; the measurements should be similar within prescribed limits (noting some fins are intentionally offset for engine torque)"
+      },
+      {
+        "id": "B",
+        "text": "By sighting along the fin from behind the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "By checking the rudder travel left and right for equality"
+      },
+      {
+        "id": "D",
+        "text": "With a level placed on top of the vertical stabilizer only"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Fin verticality is measured from the top of the fin to points on both horizontal stabilizers and compared within limits; hinge alignment can be checked with a plumb line through the rudder hinge holes, and some fins are deliberately offset to counter engine torque."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Fin verticality is measured from the top of the fin to points on both horizontal stabilizers and compared within limits; hinge alignment can be checked with a plumb line through the rudder hinge holes, and some fins are deliberately offset to counter engine torque.",
+      "whyOthersAreWrong": {
+        "B": "Visual sighting does not produce the measured comparison the check requires.",
+        "C": "Rudder travel equality is a rigging check, not a fin verticality measurement.",
+        "D": "A level on the fin alone cannot reference the lateral datum the measurement method uses."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-039",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During an airframe inspection, the flight control system itself must be inspected. Which control-system items from Chapter 2 are part of that inspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cables (broken wires, wear, corrosion, especially at pulleys/fairleads and within 1 foot of swaged fittings), pulleys and guards, fairleads, turnbuckles and their safetying, push rods and rod-end bearings, and correct control operation through full travel"
+      },
+      {
+        "id": "B",
+        "text": "Only the cockpit control locks and placards"
+      },
+      {
+        "id": "C",
+        "text": "Only cable tension, read once with a tensiometer"
+      },
+      {
+        "id": "D",
+        "text": "Control systems are inspected only when a pilot reports stiffness"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Airframe inspection includes the control system components detailed in Chapter 2 — cables at critical fatigue areas, pulleys, fairleads, safetied turnbuckles, push rods/rod ends — plus checking controls for proper operation as the cabin checklist requires."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Airframe inspection includes the control system components detailed in Chapter 2 — cables at critical fatigue areas, pulleys, fairleads, safetied turnbuckles, push rods/rod ends — plus checking controls for proper operation as the cabin checklist requires.",
+      "whyOthersAreWrong": {
+        "B": "The inspection covers the whole control run and its components, not just cockpit items.",
+        "C": "Tension is one value; condition of cables, pulleys, safetying, and operation are equally inspected.",
+        "D": "Control inspection is a scheduled checklist item, not complaint-driven."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-040",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What must be done about a life-limited part found at or beyond its mandatory replacement time during an inspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It may remain in service until the next annual if it looks serviceable"
+      },
+      {
+        "id": "B",
+        "text": "It may be overhauled to reset its life to zero in all cases"
+      },
+      {
+        "id": "C",
+        "text": "Only a note in the records is required; replacement is at the owner's discretion"
+      },
+      {
+        "id": "D",
+        "text": "It must be replaced (compliance with the replacement time is mandatory); the aircraft may not be operated/returned to service with an expired life-limited part, and current life-limited status must be reflected in the records transferred with the aircraft"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Replacement times for life-limited parts specified in the TCDS or FAA-approved documents must be complied with; records must show the current status of life-limited parts and those records transfer with the aircraft when sold."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Replacement times for life-limited parts specified in the TCDS or FAA-approved documents must be complied with; records must show the current status of life-limited parts and those records transfer with the aircraft when sold.",
+      "whyOthersAreWrong": {
+        "A": "Visual condition does not extend a mandatory life limit.",
+        "B": "Life limits are replacement times; a generic overhaul does not reset them unless the approved data provides for it.",
+        "C": "Replacement is mandatory, not discretionary, once the limit is reached."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-041",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are aileron hinge points commonly located well aft of the surface's leading edge, close to but aft of its center of gravity (Chapter 1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To make the aileron easier to remove for painting"
+      },
+      {
+        "id": "B",
+        "text": "As a flutter-prevention design feature: keeping the hinge near the CG (with surface CG at or forward of the hinge) reduces the tendency of the surface to flutter"
+      },
+      {
+        "id": "C",
+        "text": "To increase the aileron's mechanical advantage over the cables"
+      },
+      {
+        "id": "D",
+        "text": "To allow the aileron to double as a speed brake"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 1",
+        "note": "Chapter 1 shows aileron hinge locations close to but aft of the center of gravity as a common design feature used to prevent flutter, consistent with balancing surfaces so the CG is at or forward of the hinge point."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Chapter 1 shows aileron hinge locations close to but aft of the center of gravity as a common design feature used to prevent flutter, consistent with balancing surfaces so the CG is at or forward of the hinge point.",
+      "whyOthersAreWrong": {
+        "A": "Hinge placement is an aerodynamic/flutter design choice, not a maintenance convenience.",
+        "C": "The geometry addresses mass balance and flutter, not cable mechanical advantage.",
+        "D": "Ailerons do not serve as speed brakes; spoilers/speed brake panels do."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-042",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.C",
+    "faaTopicTitle": "Structural Inspection and Damage Evaluation",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.C",
+        "title": "Structural Inspection and Damage Evaluation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft returns after flying through severe turbulence (abnormal flight loads) with no visible damage. What inspection response is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "None; without visible damage the aircraft is airworthy by definition"
+      },
+      {
+        "id": "B",
+        "text": "Only an engine run-up is required before the next flight"
+      },
+      {
+        "id": "C",
+        "text": "Perform the manufacturer's special/abnormal-load inspection, including structural alignment checks (dihedral and incidence should be checked after abnormal flight loads) to confirm components are not distorted and angles remain within limits"
+      },
+      {
+        "id": "D",
+        "text": "A ferry flight to the home base for a routine annual next month"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The handbook states dihedral and incidence angles should be checked after hard landings or abnormal flight loads to ensure components are not distorted and angles are within specified limits — hidden distortion is the concern, per the manufacturer's data."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.C",
+        "locator": "FAA-S-ACS-1 AMA.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states dihedral and incidence angles should be checked after hard landings or abnormal flight loads to ensure components are not distorted and angles are within specified limits — hidden distortion is the concern, per the manufacturer's data.",
+      "whyOthersAreWrong": {
+        "A": "Absence of visible damage does not rule out distortion; that is why the alignment checks exist.",
+        "B": "A run-up assesses the engine only and cannot detect structural distortion.",
+        "D": "Deferring evaluation of possible structural damage to a later routine inspection is not the prescribed response."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-043",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What must an inspection record entry under 14 CFR 43.11 include?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the date and the mechanic's signature"
+      },
+      {
+        "id": "B",
+        "text": "The owner's written acceptance of all discrepancies"
+      },
+      {
+        "id": "C",
+        "text": "The total cost of the inspection and parts used"
+      },
+      {
+        "id": "D",
+        "text": "The type of inspection and a brief description of its extent; the date of the inspection and aircraft total time in service; and the signature, certificate number, and kind of certificate held by the person approving or disapproving the aircraft for return to service"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Section 43.11 entries include the inspection type and extent, date and total time in service, and the approving/disapproving person's signature, certificate number, and kind of certificate, plus the prescribed airworthy or discrepancy-list statement."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Section 43.11 entries include the inspection type and extent, date and total time in service, and the approving/disapproving person's signature, certificate number, and kind of certificate, plus the prescribed airworthy or discrepancy-list statement.",
+      "whyOthersAreWrong": {
+        "A": "Date and signature alone omit required content such as extent, total time, and certificate details.",
+        "B": "Owner acceptance is not a 43.11 entry element.",
+        "C": "Cost is a business record (work order), not part of the 43.11 maintenance record entry."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-044",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What exact certification statement is entered when an aircraft is found airworthy at an annual or 100-hour inspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "'This aircraft is probably safe to fly until the next inspection.'"
+      },
+      {
+        "id": "B",
+        "text": "'All discrepancies have been noted and the owner accepts them.'"
+      },
+      {
+        "id": "C",
+        "text": "'I certify that this aircraft has been inspected in accordance with a (insert type) inspection and was determined to be in airworthy condition.'"
+      },
+      {
+        "id": "D",
+        "text": "'Inspected and released by the shop on this date.'"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The prescribed return-to-service statement for annual/100-hour inspections is: 'I certify that this aircraft has been inspected in accordance with a [type] inspection and was determined to be in airworthy condition.'"
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The prescribed return-to-service statement for annual/100-hour inspections is: 'I certify that this aircraft has been inspected in accordance with a [type] inspection and was determined to be in airworthy condition.'",
+      "whyOthersAreWrong": {
+        "A": "The entry uses the prescribed certification wording, not a qualified opinion.",
+        "B": "Owner acceptance language is not the airworthy certification statement.",
+        "D": "A generic shop release does not satisfy the required statement."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-045",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If an aircraft is NOT approved for return to service after an annual or 100-hour inspection, what statement is entered and what must the owner/operator receive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enter the airworthy statement and keep the discrepancy list in the shop file"
+      },
+      {
+        "id": "B",
+        "text": "Enter nothing until all repairs are finished"
+      },
+      {
+        "id": "C",
+        "text": "Enter: 'I certify that this aircraft has been inspected in accordance with a (insert type) inspection and a list of discrepancies and unairworthy items has been provided to the aircraft owner or operator' — and actually provide that list"
+      },
+      {
+        "id": "D",
+        "text": "Enter 'grounded' in the logbook and notify the FSDO in all cases"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "When the aircraft is disapproved, the 43.11 entry uses the discrepancy-list statement, and a list of discrepancies and unairworthy items must be provided to the owner or operator."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "When the aircraft is disapproved, the 43.11 entry uses the discrepancy-list statement, and a list of discrepancies and unairworthy items must be provided to the owner or operator.",
+      "whyOthersAreWrong": {
+        "A": "An aircraft with unairworthy items cannot be certified as airworthy; the disapproval statement applies.",
+        "B": "The inspection entry is made at completion of the inspection, with the disapproval statement — not deferred until repairs.",
+        "D": "The prescribed action is the entry plus the list to the owner; 'grounded' wording and blanket FSDO notification are not the procedure."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-046",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How long must the owner/operator retain inspection records, and which records must be retained and transferred with the aircraft when it is sold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All records may be discarded after 90 days"
+      },
+      {
+        "id": "B",
+        "text": "Inspection records are retained until the work is repeated or for 1 year after the work was performed; records of total time in service, current status of life-limited parts, overhaul times, and AD status must be retained and transferred with the aircraft on sale"
+      },
+      {
+        "id": "C",
+        "text": "Inspection records are kept for 10 years; status records may be discarded at sale"
+      },
+      {
+        "id": "D",
+        "text": "Only AD records transfer with the aircraft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Per 91.417 practice described in the handbook: inspection records are kept until the work is repeated or 1 year; total times, life-limited part status, times since overhaul, and AD status records are retained and transferred with the aircraft when sold."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Per 91.417 practice described in the handbook: inspection records are kept until the work is repeated or 1 year; total times, life-limited part status, times since overhaul, and AD status records are retained and transferred with the aircraft when sold.",
+      "whyOthersAreWrong": {
+        "A": "The retention periods are 'until repeated or 1 year' for inspection records, with status records transferring — not a 90-day discard.",
+        "C": "Status records (life-limited, AD, overhaul, total time) are exactly the ones that must transfer, not be discarded.",
+        "D": "Total time and life-limited/overhaul status records transfer as well, not AD records alone."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-047",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which items must maintenance records track under 91.417 as described in the handbook?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the work description and date"
+      },
+      {
+        "id": "B",
+        "text": "Only AD status and inspection status"
+      },
+      {
+        "id": "C",
+        "text": "A description (or reference to acceptable data) of work performed, completion date, and the signature/certificate number of the person approving return to service; total time in service and current status of life-limited parts; time since last overhaul of items on a specified overhaul basis; current inspection status; current AD status (method of compliance, AD number, and next-action time/date for recurring ADs); and copies of Form 337 for major alterations"
+      },
+      {
+        "id": "D",
+        "text": "Pilot logbook entries for every flight"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The handbook lists the 91.417 record set: work description/data reference, date, approver signature and certificate number, total times, life-limited status, overhaul times, inspection status, AD status with compliance method and recurring next-action data, and Form 337 copies for major alterations."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook lists the 91.417 record set: work description/data reference, date, approver signature and certificate number, total times, life-limited status, overhaul times, inspection status, AD status with compliance method and recurring next-action data, and Form 337 copies for major alterations.",
+      "whyOthersAreWrong": {
+        "A": "The required set is much broader, including status records for life-limited parts, overhauls, inspections, and ADs.",
+        "B": "Work descriptions, dates, and approval signatures are also required elements.",
+        "D": "Pilot flight logbooks are not aircraft maintenance records under 91.417."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-048",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What must the current AD status record show for each applicable airworthiness directive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only that the AD was 'checked'"
+      },
+      {
+        "id": "B",
+        "text": "The method of compliance, the AD number, and — for recurring ADs — the time and date when the next action is required"
+      },
+      {
+        "id": "C",
+        "text": "The name of the mechanic who likes the AD least is not recorded; only the AD title"
+      },
+      {
+        "id": "D",
+        "text": "Only the AD number and year of issue"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Current AD status records include, for each AD, the method of compliance and AD number, plus the next required action time/date when the AD is recurring."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Current AD status records include, for each AD, the method of compliance and AD number, plus the next required action time/date when the AD is recurring.",
+      "whyOthersAreWrong": {
+        "A": "A bare 'checked' note does not document how compliance was accomplished or what recurs.",
+        "C": "The record content is compliance method, number, and recurring-action data.",
+        "D": "Issue year alone omits the compliance method and recurring next-action information."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-049",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before approving an aircraft for return to service after an annual or 100-hour inspection, what engine check is required and what must it include?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No run is required if the initial run-up was satisfactory"
+      },
+      {
+        "id": "B",
+        "text": "A full-power run for 30 minutes at maximum rpm"
+      },
+      {
+        "id": "C",
+        "text": "The engine must be run to determine satisfactory performance per the manufacturer's recommendations, including power output (static and idle rpm), magnetos (drop and switch ground), fuel and oil pressure, and cylinder and oil temperatures; afterwards the engine is checked for fluid leaks and oil level before cowling close-up"
+      },
+      {
+        "id": "D",
+        "text": "Only an idle check for oil pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Part 43 requires an engine run before return to service after annual/100-hour inspections covering power output, magneto drop and grounding, fuel/oil pressure, and temperatures, followed by a leak check and final oil level check."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Part 43 requires an engine run before return to service after annual/100-hour inspections covering power output, magneto drop and grounding, fuel/oil pressure, and temperatures, followed by a leak check and final oil level check.",
+      "whyOthersAreWrong": {
+        "A": "The final run is a separate required verification after the inspection/repairs, distinct from the initial assessment run-up.",
+        "B": "The run follows the manufacturer's recommendations for satisfactory performance; it is not a fixed 30-minute maximum-power run.",
+        "D": "The required run covers power, magnetos, pressures, and temperatures — not oil pressure alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-050",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At close-up after an annual/100-hour inspection, what practices does the handbook require?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Close up as fast as possible; leftover items will be found at the next annual"
+      },
+      {
+        "id": "B",
+        "text": "Leave one panel off so the owner can see the work was done"
+      },
+      {
+        "id": "C",
+        "text": "Reinstall all inspection plates, access doors, fairings, and cowling that were removed; before close-up, visually check inside inspection areas for tools, shop rags, and other foreign objects, and use the checklist and discrepancy list to review repaired areas"
+      },
+      {
+        "id": "D",
+        "text": "Foreign object checks are only required on turbine aircraft"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Close-up requires reinstalling everything removed, a visual foreign-object check inside inspection areas before closing, and a checklist/discrepancy-list review of repaired areas to ensure proper return to service."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Close-up requires reinstalling everything removed, a visual foreign-object check inside inspection areas before closing, and a checklist/discrepancy-list review of repaired areas to ensure proper return to service.",
+      "whyOthersAreWrong": {
+        "A": "Tools and rags left inside are a safety hazard; the check is done before close-up, not deferred.",
+        "B": "All removed panels and cowling must be reinstalled for return to service.",
+        "D": "The FOD check practice applies to these inspections generally, not only to turbines."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-051",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An owner declines to have unairworthy items repaired at the shop that performed the annual and wants to fly the aircraft to another facility. What option exists?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The owner may obtain a Special Flight Permit (Ferry Permit), applied for at the local FAA FSDO, to fly the aircraft to the other location"
+      },
+      {
+        "id": "B",
+        "text": "The owner may fly it anyway under the annual's return-to-service approval"
+      },
+      {
+        "id": "C",
+        "text": "The IA may sign the airworthy statement if the owner signs a waiver"
+      },
+      {
+        "id": "D",
+        "text": "The aircraft must be trucked; no flight option exists"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "If discrepancies are not repaired where the inspection was done, the owner/operator may apply to the local FSDO for a Special Flight Permit (Ferry Permit) to fly the aircraft to a place where repairs can be made."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If discrepancies are not repaired where the inspection was done, the owner/operator may apply to the local FSDO for a Special Flight Permit (Ferry Permit) to fly the aircraft to a place where repairs can be made.",
+      "whyOthersAreWrong": {
+        "B": "The aircraft was disapproved, so there is no return-to-service approval to fly on.",
+        "C": "A waiver does not convert an unairworthy aircraft into an approved one.",
+        "D": "The ferry permit exists precisely to allow that repositioning flight under FAA authorization."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-052",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During records review for an inspection, major repairs and alterations must be documented on which form, and what related documents must be checked?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FAA Form 8130-3 only; supplements need not be reviewed"
+      },
+      {
+        "id": "B",
+        "text": "The shop work order alone; no FAA form is used"
+      },
+      {
+        "id": "C",
+        "text": "FAA Form 337, Major Repair and Alteration; also review any flight manual supplements in the POH for airworthiness limitations or required placards from those installations, plus the current weight and balance report and equipment list"
+      },
+      {
+        "id": "D",
+        "text": "Form 337 is optional if the work is described in the logbook"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "Major repairs/alterations are recorded on FAA Form 337; the inspector reviews FMS/POH supplements for limitations and placards, and checks the current weight and balance report and equipment list."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Major repairs/alterations are recorded on FAA Form 337; the inspector reviews FMS/POH supplements for limitations and placards, and checks the current weight and balance report and equipment list.",
+      "whyOthersAreWrong": {
+        "A": "Form 8130-3 is an airworthiness approval tag, not the major repair/alteration record; supplements affect limitations and placards and must be reviewed.",
+        "B": "Major repairs and alterations require Form 337, not just a work order.",
+        "D": "Form 337 is the prescribed record; copies are part of the records retained under 91.417."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-053",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An IA completes an annual, finds the aircraft unairworthy, gives the owner the discrepancy list, and the owner has all items repaired by another shop a month later. What is wrong with entering the airworthy certification statement in the original annual entry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing is wrong; the IA can pre-sign the airworthy statement in advance"
+      },
+      {
+        "id": "B",
+        "text": "The statement may be backdated to the inspection date once repairs are done"
+      },
+      {
+        "id": "C",
+        "text": "The owner can add the statement because the repairs are complete"
+      },
+      {
+        "id": "D",
+        "text": "The original inspection ended in disapproval: its entry must carry the discrepancy-list statement; the airworthy statement belongs to an approval for return to service made when the aircraft is actually determined airworthy, by the person authorized to make that determination"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The 43.11 entry must reflect the actual outcome of the inspection: disapproval with the discrepancy-list statement. Return-to-service approval is a separate determination made when the aircraft is airworthy, signed by an authorized person — it cannot be pre-entered or backdated."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The 43.11 entry must reflect the actual outcome of the inspection: disapproval with the discrepancy-list statement. Return-to-service approval is a separate determination made when the aircraft is airworthy, signed by an authorized person — it cannot be pre-entered or backdated.",
+      "whyOthersAreWrong": {
+        "A": "Pre-signing an approval for an aircraft known to be unairworthy falsifies the record.",
+        "B": "Backdating misrepresents when the determination was made.",
+        "C": "Only the authorized person approving return to service makes and signs that entry."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-054",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A recurring AD was complied with during the annual. The mechanic records only 'AD complied with' and the AD number. Why is this record incomplete?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is complete; nothing more is ever required for ADs"
+      },
+      {
+        "id": "B",
+        "text": "For a recurring AD, the status record must also show the time and date when the next action is required (in addition to the method of compliance and AD number), so future compliance can be tracked"
+      },
+      {
+        "id": "C",
+        "text": "It lacks the owner's signature approving the AD"
+      },
+      {
+        "id": "D",
+        "text": "It lacks the price of the parts used for compliance"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "AD status records require the method of compliance, the AD number, and, for recurring ADs, the time/date the next action is due — the element this entry omits."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "AD status records require the method of compliance, the AD number, and, for recurring ADs, the time/date the next action is due — the element this entry omits.",
+      "whyOthersAreWrong": {
+        "A": "The recurring next-action time/date is a required element, so the entry is incomplete.",
+        "C": "Owner signatures are not an element of AD status records.",
+        "D": "Cost data belongs to business records, not the AD compliance record."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-04-055",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.IV",
+    "faaSectionTitle": "Airframe Inspection",
+    "faaTopicCode": "AMA.IV.D",
+    "faaTopicTitle": "Records, ADs and Return to Service",
+    "topicPath": [
+      {
+        "code": "AMA.IV",
+        "title": "Airframe Inspection"
+      },
+      {
+        "code": "AMA.IV.D",
+        "title": "Records, ADs and Return to Service"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are separate record sign-offs required for each airframe, engine, propeller, and appliance at the completion of an annual/100-hour inspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase the paperwork billed to the owner"
+      },
+      {
+        "id": "B",
+        "text": "Because the inspection approval applies to each product individually: upon completion, the records for each airframe, engine, propeller, and appliance must be signed off with the 43.11 information for that product"
+      },
+      {
+        "id": "C",
+        "text": "Because one combined entry is prohibited from mentioning more than one product for formatting reasons only"
+      },
+      {
+        "id": "D",
+        "text": "Separate sign-offs are optional if the airframe entry is complete"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-H-8083-31B, Chapter 2",
+        "note": "The handbook states that on completion, the records for each airframe, engine, propeller, and appliance must be signed off — each product carries its own inspection status, total time, and approval."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area IV - Airframe Inspection",
+        "topic": "AMA.IV.D",
+        "locator": "FAA-S-ACS-1 AMA.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states that on completion, the records for each airframe, engine, propeller, and appliance must be signed off — each product carries its own inspection status, total time, and approval.",
+      "whyOthersAreWrong": {
+        "A": "The requirement is regulatory (per-product status and approval), not a billing practice.",
+        "C": "Separate entries reflect each product's own status/times; it is a substantive requirement, not formatting.",
+        "D": "Each product's records must be signed off; a single airframe entry does not cover the others."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

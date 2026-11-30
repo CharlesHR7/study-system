@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "FAA-AIR-05-001",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the main operational difference between fixed and retractable landing gear?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Retractable gear is used only on helicopters, while fixed gear is used only on aeroplanes."
+   },
+   {
+    "id": "B",
+    "text": "Fixed gear stays attached to the airframe and exposed to the slipstream in flight, while retractable gear is stowed in the fuselage or wing in flight."
+   },
+   {
+    "id": "C",
+    "text": "Fixed gear is always heavier than retractable gear of the same size."
+   },
+   {
+    "id": "D",
+    "text": "Fixed gear has no shock-absorbing capability."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Fixed gear remains exposed in flight; retractable gear stows in wheel wells."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fixed gear remains exposed and causes parasite drag in flight; retractable gear is stowed in wheel wells, out of the slipstream.",
+   "whyOthersAreWrong": {
+    "A": "Retractable gear is common on aeroplanes; helicopters typically use fixed skids.",
+    "C": "Retraction mechanisms add weight; that weight penalty is why slow aircraft keep fixed gear.",
+    "D": "Fixed gear commonly uses spring-steel, bungee or rubber shock absorption."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-002",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do faster aircraft use retractable gear despite the weight of the retraction mechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Retraction makes the gear stronger for hard landings."
+   },
+   {
+    "id": "B",
+    "text": "Retractable gear needs no shock strut."
+   },
+   {
+    "id": "C",
+    "text": "Fixed gear cannot be fitted with wheel fairings."
+   },
+   {
+    "id": "D",
+    "text": "At higher speeds the parasite drag of exposed gear grows enough that eliminating it outweighs the added weight of retracting it."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Retraction trades mechanism weight for elimination of parasite drag at speed."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13 explains that as speed increases, gear parasite drag increases until retraction is required despite the mechanism's weight.",
+   "whyOthersAreWrong": {
+    "A": "Retraction is about drag, not landing strength.",
+    "B": "Retractable gear still uses shock struts to absorb landing loads.",
+    "C": "Fairings and wheel pants are a common way to reduce fixed-gear drag."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-003",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a typical oleo (air/oil) shock strut, what fills the lower chamber and what fills the upper chamber?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The lower chamber is filled with hydraulic fluid and the upper chamber with compressed air or nitrogen."
+   },
+   {
+    "id": "B",
+    "text": "The lower chamber holds air and the upper chamber holds fluid."
+   },
+   {
+    "id": "C",
+    "text": "Both chambers are filled only with hydraulic fluid."
+   },
+   {
+    "id": "D",
+    "text": "Both chambers are filled only with compressed nitrogen."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Oleo strut: lower chamber hydraulic fluid, upper chamber compressed air or nitrogen."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The strut's lower chamber is always filled with hydraulic fluid; the upper chamber holds compressed air or nitrogen.",
+   "whyOthersAreWrong": {
+    "B": "That reverses the strut: fluid is in the lower chamber, gas in the upper.",
+    "C": "A gas charge is required to support the aircraft and return the strut; fluid alone fills only the lower chamber.",
+    "D": "Fluid forced through the orifice is what converts impact energy to heat; gas alone cannot do that."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-004",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a shock strut do with the energy of a landing impact?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It stores all the energy in a spring and returns it unchanged to the airframe."
+   },
+   {
+    "id": "B",
+    "text": "It transfers the full impact pulse directly to the airframe."
+   },
+   {
+    "id": "C",
+    "text": "It converts the shock energy into heat energy as fluid is forced through a metered orifice."
+   },
+   {
+    "id": "D",
+    "text": "It vents the energy overboard as compressed air."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Shock struts convert landing impact energy into heat energy."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "True shock absorption in a shock strut converts impact energy into heat, dissipated through the strut structure.",
+   "whyOthersAreWrong": {
+    "A": "Returning the full pulse unchanged would damage the airframe; spring gear spreads the rate, while a shock strut converts energy to heat.",
+    "B": "Direct transfer is characteristic of rigid gear, not a shock strut.",
+    "D": "The gas charge is retained; energy is dissipated as heat in the fluid."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-005",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the torque links (torque arms) on a shock strut?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They keep the piston and wheel aligned with the strut and prevent the piston from rotating in the cylinder."
+   },
+   {
+    "id": "B",
+    "text": "They meter the flow of fluid between the strut chambers."
+   },
+   {
+    "id": "C",
+    "text": "They lock the gear in the down position."
+   },
+   {
+    "id": "D",
+    "text": "They inflate the strut with air or nitrogen."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Torque links align the landing gear and retain the piston in the cylinder."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Torque links connect the upper and lower cylinders, aligning the gear and retaining the piston while still allowing it to slide in and out.",
+   "whyOthersAreWrong": {
+    "B": "Metering is done by the metering pin or tube at the orifice, not the external torque links.",
+    "C": "Down-locking is provided by locks/braces, not by torque links.",
+    "D": "Inflation is through the servicing/air valve fitting, not the torque links."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-006",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a tapered metering pin control shock absorption during the compression stroke?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pin blocks all fluid flow until the strut is fully compressed."
+   },
+   {
+    "id": "B",
+    "text": "As the strut compresses, the changing diameter of the pin in the orifice varies the fluid flow rate, so flow is not constant during the stroke."
+   },
+   {
+    "id": "C",
+    "text": "The pin keeps the fluid flow rate exactly constant throughout compression."
+   },
+   {
+    "id": "D",
+    "text": "The pin only operates during the extension (rebound) stroke."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Metering pin taper varies orifice flow during the compression stroke."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The taper means a narrow portion in the orifice passes more fluid and a larger-diameter portion passes less, automatically varying the rate.",
+   "whyOthersAreWrong": {
+    "A": "Fluid must flow during compression; the pin meters it rather than blocking it.",
+    "C": "Chapter 13 states the rate is not constant during the compression stroke.",
+    "D": "The metering pin controls flow on compression; recoil/snubbing devices control extension."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-007",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is a shock strut fitted with a recoil or snubbing device on the extension stroke?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase the speed of extension so the gear is ready for the next landing."
+   },
+   {
+    "id": "B",
+    "text": "To hold the strut fully compressed on the ground."
+   },
+   {
+    "id": "C",
+    "text": "To restrict fluid flow during extension so the strut does not extend too rapidly and strike the end of its stroke with damaging force."
+   },
+   {
+    "id": "D",
+    "text": "To allow the metering pin to be removed for servicing."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Recoil/snubbing devices restrict extension flow to prevent damaging end-of-stroke impact."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "After compression the strut tends to extend rapidly; a recoil valve or tube restricts extension flow and prevents a sharp end-of-stroke impact.",
+   "whyOthersAreWrong": {
+    "A": "Rapid extension is the problem being prevented, not the goal.",
+    "B": "The strut must extend to support the aircraft; the device only slows extension.",
+    "D": "The recoil device is an operating feature, unrelated to removing the metering pin."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-008",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of a drag brace on a retractable landing gear?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It steers the nose wheel during taxi."
+   },
+   {
+    "id": "B",
+    "text": "It absorbs the vertical shock of landing."
+   },
+   {
+    "id": "C",
+    "text": "It provides the hydraulic power to retract the gear."
+   },
+   {
+    "id": "D",
+    "text": "It restrains the gear against fore-and-aft (drag-direction) movement and, when straightened over-center, helps hold the gear rigid for ground operation."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Drag brace restrains fore-and-aft movement and locks over-center when down."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A drag brace resists pivoting in the drag direction; its two-piece over-center action makes it rigid when the gear is down.",
+   "whyOthersAreWrong": {
+    "A": "Steering is done by the nose gear steering system, not a main-gear drag brace.",
+    "B": "Vertical shock is absorbed by the shock strut, not the drag brace.",
+    "C": "Retraction power comes from the retraction actuator/system; the brace is a structural support."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-009",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During oleo strut servicing, in what order is the strut normally filled and charged?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The strut is inflated to full pressure first, then topped up with fluid through the air valve."
+   },
+   {
+    "id": "B",
+    "text": "Only air pressure is checked; the fluid level never needs servicing."
+   },
+   {
+    "id": "C",
+    "text": "The air/nitrogen charge is released, the strut is filled with hydraulic fluid (usually with the strut compressed), and it is then inflated with air or nitrogen to the specified extension or pressure."
+   },
+   {
+    "id": "D",
+    "text": "Fluid is added until the strut is completely rigid, with no extension measurement needed."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Strut servicing: release air, fill with fluid, then inflate to specified extension."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Servicing consists of deflating the strut, servicing it with hydraulic fluid, then inflating it to give the specified strut extension.",
+   "whyOthersAreWrong": {
+    "A": "Inflating first would prevent correct fluid filling; the charge is released before fluid servicing.",
+    "B": "Both fluid and gas charge are part of strut servicing.",
+    "D": "Correct servicing is confirmed by the specified extension measurement or pressure, not by rigidity."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-010",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A shock strut piston is found dirty with mud and grit on its exposed chrome surface. Why is this a servicing concern?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dirt carried past the wiper ring can damage the packing gland seal, causing the strut to leak."
+   },
+   {
+    "id": "B",
+    "text": "Dirt on the piston increases the strut's air pressure."
+   },
+   {
+    "id": "C",
+    "text": "Dirt improves the seal by filling small scratches."
+   },
+   {
+    "id": "D",
+    "text": "It only matters cosmetically and needs no action."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Cleaning the exposed strut piston protects the wiper and packing gland from damage and leaks."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The wiper ring is meant to keep dirt, mud, ice and snow off the sliding surface; regular cleaning of the exposed piston helps it protect the gland and seals.",
+   "whyOthersAreWrong": {
+    "B": "Surface dirt does not change the gas charge; it threatens the seals.",
+    "C": "Grit damages seals and the sliding surface rather than improving sealing.",
+    "D": "Chapter 13 calls for regular cleaning of the exposed piston for this reason."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-011",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A strut is correctly filled with fluid but sits lower than the specified extension after inflation to the specified pressure. What is the most likely interpretation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low extension always means the metering pin is bent."
+   },
+   {
+    "id": "B",
+    "text": "Low extension proves the torque links are misadjusted."
+   },
+   {
+    "id": "C",
+    "text": "The strut should simply be over-inflated until it looks right."
+   },
+   {
+    "id": "D",
+    "text": "The fluid quantity and gas charge must both be verified against the manufacturer's instructions — correct extension depends on the combination of fluid fill and air/nitrogen charge, so a low strut indicates one of them is not to specification."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Strut extension reflects both fluid fill and gas charge; verify both to specification."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Extension is the visible result of both the fluid fill and the gas charge; servicing is judged by the specified extension measurement, so both must be checked per the manufacturer's instructions.",
+   "whyOthersAreWrong": {
+    "A": "A bent pin affects damping rate, not static extension height.",
+    "B": "Torque links align the wheel; they do not set strut extension.",
+    "C": "Over-inflating beyond specification masks a fluid shortage and over-stresses the strut; the specified extension/pressure must be met by correct servicing."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-012",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What distinguishes a leaf-type spring gear from a true shock strut in how landing loads are handled?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Spring gear converts all impact energy to heat in hydraulic fluid."
+   },
+   {
+    "id": "B",
+    "text": "Spring gear flexes and returns the impact energy to the airframe at a slower, non-damaging rate, while a shock strut converts the energy into heat."
+   },
+   {
+    "id": "C",
+    "text": "A shock strut returns the impact to the airframe faster than spring gear."
+   },
+   {
+    "id": "D",
+    "text": "Spring gear requires air and fluid servicing like an oleo strut."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Spring gear returns energy at a reduced rate; shock struts convert energy to heat."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Non-shock-absorbing spring gear spreads the transfer rate; a shock strut performs true shock absorption by converting energy to heat.",
+   "whyOthersAreWrong": {
+    "A": "Spring gear has no hydraulic fluid; heat conversion describes the oleo strut.",
+    "C": "The shock strut dissipates energy as heat rather than returning the pulse.",
+    "D": "Spring steel/aluminium/composite gear has no fluid or gas charge to service."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-013",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.A",
+  "faaTopicTitle": "Gear Types and Shock Struts",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.A",
+    "title": "Gear Types and Shock Struts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fluid is weeping from the lower end of a shock strut around the piston. Which component is the most likely source?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The metering pin, which is located between the two chambers inside the strut."
+   },
+   {
+    "id": "B",
+    "text": "The air servicing valve at the top of the strut."
+   },
+   {
+    "id": "C",
+    "text": "The torque links, which contain a small quantity of fluid."
+   },
+   {
+    "id": "D",
+    "text": "The packing gland seal at the open end of the outer cylinder, which seals the sliding joint between the two cylinders."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "The packing gland seals the sliding joint between the telescoping cylinders."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.A",
+    "locator": "FAA-S-ACS-1 AMA.V.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A packing gland seals the sliding joint between the upper and lower telescoping cylinders; leakage at that joint points to that seal (with the wiper protecting it from contamination).",
+   "whyOthersAreWrong": {
+    "A": "The metering pin meters internal flow; it is not the external sliding-joint seal.",
+    "B": "A top valve leak would show at the top of the strut, not around the lower piston.",
+    "C": "Torque links are mechanical linkage and contain no fluid."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-014",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a landing gear ground lock (safety pin)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It indicates gear position to the flight crew in flight."
+   },
+   {
+    "id": "B",
+    "text": "It replaces the downlock during normal flight operations."
+   },
+   {
+    "id": "C",
+    "text": "It is an external device placed in the retraction mechanism to prevent the gear from collapsing or retracting while the aircraft is on the ground."
+   },
+   {
+    "id": "D",
+    "text": "It is used to jack the aircraft for a retraction test."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Ground locks prevent gear movement/collapse while on the ground and are removed before flight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Ground locks block movement of the retraction mechanism as extra insurance that the gear stays down and locked on the ground.",
+   "whyOthersAreWrong": {
+    "A": "Position indication is provided by the gear position indicator system, not a ground lock.",
+    "B": "Ground locks are removed before flight; airborne locking is by the system's own locks.",
+    "D": "Jacks support the aircraft; ground locks only block gear movement."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-015",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do ground locks have red streamers attached?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The streamer shows the gear has passed its retraction test."
+   },
+   {
+    "id": "B",
+    "text": "So they are clearly visible and are not forgotten — all ground locks must be removed before flight."
+   },
+   {
+    "id": "C",
+    "text": "The streamer is an aerodynamic fairing for the pin."
+   },
+   {
+    "id": "D",
+    "text": "Red streamers identify locks that may stay installed in flight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Red streamers make ground locks visible so they are removed before flight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13 states all ground locks should have red streamers so they are visible and removed before flight.",
+   "whyOthersAreWrong": {
+    "A": "The streamer is a removal reminder, not a test record.",
+    "C": "It has no aerodynamic function; it is a visibility/removal aid.",
+    "D": "No ground lock is intended to remain installed for flight."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-016",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a squat switch (safety switch) sense?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Whether the landing gear strut is compressed by the aircraft's weight or extended in flight."
+   },
+   {
+    "id": "B",
+    "text": "The hydraulic pressure in the retraction system."
+   },
+   {
+    "id": "C",
+    "text": "The position of the gear selector handle only."
+   },
+   {
+    "id": "D",
+    "text": "The speed of the aircraft during takeoff roll."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Squat switch senses strut compression/extension (weight on wheels)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The squat switch opens and closes depending on the extension or compression of the landing gear strut.",
+   "whyOthersAreWrong": {
+    "B": "It senses strut position/compression, not hydraulic pressure.",
+    "C": "The handle is in the flight deck; the squat switch is on the gear strut.",
+    "D": "It responds to strut compression, not airspeed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-017",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is one primary safety function of the squat switch circuit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It prevents the landing gear from being retracted while the aircraft is on the ground."
+   },
+   {
+    "id": "B",
+    "text": "It sounds the gear warning horn on final approach."
+   },
+   {
+    "id": "C",
+    "text": "It inflates the shock struts automatically after landing."
+   },
+   {
+    "id": "D",
+    "text": "It applies the brakes when weight is on the wheels."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Squat switch prevents gear retraction while weight is on the wheels."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "One squat-switch circuit prevents gear retraction on the ground — for example by a solenoid lock-pin that blocks the selector handle until the strut extends at takeoff.",
+   "whyOthersAreWrong": {
+    "B": "The warning horn logic involves throttle/gear position; the squat switch's primary safety role here is the ground retraction lockout.",
+    "C": "Strut inflation is a servicing task, not a squat-switch function.",
+    "D": "Braking is controlled by the brake system; the squat switch does not apply brakes."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-018",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is a typical emergency extension system designed to get the gear down if normal power fails?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It uses a second engine to drive a duplicate hydraulic pump."
+   },
+   {
+    "id": "B",
+    "text": "The crew pulls the gear down by hand from outside the aircraft."
+   },
+   {
+    "id": "C",
+    "text": "It reverses the normal retraction motor polarity automatically."
+   },
+   {
+    "id": "D",
+    "text": "It releases the uplocks so the gear can free-fall (extend by gravity, aided by air loads) to the down-and-locked position."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Emergency extension commonly releases uplocks for free-fall extension by gravity and air loads."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Many emergency systems release the uplocks and allow the gear to free-fall under gravity, aided by the airstream.",
+   "whyOthersAreWrong": {
+    "A": "Emergency extension commonly relies on free-fall, manual, or stored-energy methods rather than a duplicate engine-driven system.",
+    "B": "Extension is accomplished from inside using the emergency system, not by external pulling.",
+    "C": "Reversing a failed normal system would not help if that system has failed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-019",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What must be done before performing a landing gear retraction test?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The ground locks must be left installed during the test."
+   },
+   {
+    "id": "B",
+    "text": "The aircraft must be properly supported on jacks so the gear can cycle without supporting the aircraft's weight."
+   },
+   {
+    "id": "C",
+    "text": "The test is done with the aircraft resting on its gear to load the struts."
+   },
+   {
+    "id": "D",
+    "text": "Only the nose gear needs to be off the ground."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Retraction tests are performed with the aircraft supported on jacks."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A retraction test ('swinging the gear') is performed with the aircraft properly supported on jacks, and includes checking the emergency extension system.",
+   "whyOthersAreWrong": {
+    "A": "Ground locks block gear movement and must be removed for the gear to cycle.",
+    "C": "The gear cannot retract while it supports the aircraft; jacks are required.",
+    "D": "All gear being tested must be free to cycle, so the aircraft is jacked clear."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-020",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On most aircraft, by what means is normal landing gear retraction and extension usually powered?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By cables and pulleys pulled by the pilot."
+   },
+   {
+    "id": "B",
+    "text": "By compressed air on all transport aircraft."
+   },
+   {
+    "id": "C",
+    "text": "Hydraulically, with electric systems used on some aircraft."
+   },
+   {
+    "id": "D",
+    "text": "By the slipstream pushing the gear into place."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Normal gear retraction/extension is usually hydraulic (electric on some aircraft)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13 notes extension and retraction of most landing gear is usually accomplished with hydraulics; some aircraft use electric actuation.",
+   "whyOthersAreWrong": {
+    "A": "Manual cable operation is an emergency method on some types, not the normal power source for most retractable gear.",
+    "B": "Pneumatics serve some emergency/backup roles; normal operation is usually hydraulic.",
+    "D": "Air loads can assist free-fall emergency extension but do not power normal retraction."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-021",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between an uplock and a downlock?",
+  "options": [
+   {
+    "id": "A",
+    "text": "An uplock is hydraulic and a downlock is always mechanical."
+   },
+   {
+    "id": "B",
+    "text": "An uplock holds the gear in the retracted (up) position; a downlock holds it in the extended (down) position for ground and landing loads."
+   },
+   {
+    "id": "C",
+    "text": "A downlock holds the gear doors closed in flight."
+   },
+   {
+    "id": "D",
+    "text": "An uplock is only a ground safety pin."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Uplock secures gear up; downlock secures gear down."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Uplocks secure the gear up in the wheel well; downlocks secure it down so it can safely carry ground loads.",
+   "whyOthersAreWrong": {
+    "A": "Either lock can be actuated in different ways; the distinction is the position each secures.",
+    "C": "Downlocks secure the gear itself down, not the doors.",
+    "D": "A ground pin is an external ground lock; an uplock is part of the aircraft's retraction system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-022",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A gear warning horn is provided primarily to warn the crew of what condition?",
+  "options": [
+   {
+    "id": "A",
+    "text": "That the landing gear is not down and locked when the aircraft is configured for landing (for example, throttles retarded)."
+   },
+   {
+    "id": "B",
+    "text": "That a tire pressure is low."
+   },
+   {
+    "id": "C",
+    "text": "That the ground locks have been left installed."
+   },
+   {
+    "id": "D",
+    "text": "That hydraulic pressure to the gear system is high."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Gear warning horn warns the gear is not down and locked for landing."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Gear warning devices, including a horn, warn that the gear is not in the safe down-and-locked position for landing.",
+   "whyOthersAreWrong": {
+    "B": "The gear horn concerns gear position, not tire pressure.",
+    "C": "Ground locks are identified visually/by streamer and checklist, not by the gear horn logic.",
+    "D": "The horn is a gear-position warning, not a pressure warning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-023",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do proximity sensors improve gear position sensing compared with mechanical contact switches?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They measure hydraulic pressure in the actuator."
+   },
+   {
+    "id": "B",
+    "text": "They eliminate the need for any gear position indication."
+   },
+   {
+    "id": "C",
+    "text": "They mechanically lock the gear in position."
+   },
+   {
+    "id": "D",
+    "text": "They sense a conductive target without physical contact, so there are no moving switch parts to be contaminated by dirt and moisture from runways."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Proximity sensors sense gear targets without contact, avoiding contamination of moving switch parts."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Proximity sensors return a different voltage depending on target distance, with no physical contact — useful in the dirty, wet landing gear environment; target distance is set with go/no-go gauges.",
+   "whyOthersAreWrong": {
+    "A": "Proximity sensors detect target position, not pressure.",
+    "B": "Their signals feed the same indication/logic system; indication is still required.",
+    "C": "They are sensors only; locking is done by the lock mechanisms."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-024",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a retraction test, the gear cycles normally but the emergency extension check is skipped. Why is that test incomplete?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Emergency extension can only be tested in flight."
+   },
+   {
+    "id": "B",
+    "text": "Emergency extension is tested only after an actual failure."
+   },
+   {
+    "id": "C",
+    "text": "A complete retraction test also verifies proper operation of the emergency back-up extension system."
+   },
+   {
+    "id": "D",
+    "text": "The emergency system shares all components, so normal cycling proves it."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Retraction test includes verification of the emergency extension system."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13 states retraction tests check the system for proper operation and that the emergency back-up extension system is also checked.",
+   "whyOthersAreWrong": {
+    "A": "It is checked on jacks as part of the retraction test.",
+    "B": "It is a scheduled functional check, not something left until a failure occurs.",
+    "D": "Emergency extension uses its own release/backup path, which must be verified separately."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-025",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.B",
+  "faaTopicTitle": "Retraction Systems and Safety Devices",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.B",
+    "title": "Retraction Systems and Safety Devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft's gear selector is moved to UP while the aircraft sits on its gear, and nothing happens. Which device most likely prevented retraction, and how?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The uplock prevented it, because uplocks hold the gear down on the ground."
+   },
+   {
+    "id": "B",
+    "text": "The warning horn interlock stopped the selector."
+   },
+   {
+    "id": "C",
+    "text": "A ground lock pin must have been installed in the selector."
+   },
+   {
+    "id": "D",
+    "text": "The squat (safety) switch: with the strut compressed it keeps the lockout active — for example a solenoid lock-pin remains through the selector handle so it cannot be moved to UP (or the circuit remains open)."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Squat-switch lockout prevents retraction while the strut is compressed on the ground."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.B",
+    "locator": "FAA-S-ACS-1 AMA.V.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "With weight on the strut the safety switch prevents retraction; in the example system the de-energised solenoid's lock-pin physically blocks the handle until strut extension at takeoff closes the switch and retracts the pin.",
+   "whyOthersAreWrong": {
+    "A": "Uplocks hold the gear up, not down; the ground lockout is the squat-switch circuit.",
+    "B": "The horn only warns; it does not lock out the selector.",
+    "C": "Ground locks are installed at the gear, and the described protection is the built-in squat-switch lockout."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-026",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a thermal (fusible) plug in an aircraft wheel?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It seals the tire bead against slow air leaks."
+   },
+   {
+    "id": "B",
+    "text": "Its low-melting-point core melts at a set temperature and releases tire air pressure before heat can cause a dangerous tire/wheel failure."
+   },
+   {
+    "id": "C",
+    "text": "It balances the wheel assembly."
+   },
+   {
+    "id": "D",
+    "text": "It inflates the tire automatically when pressure drops."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Thermal/fusible plugs melt to release tire pressure when the wheel overheats."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The thermal plug core is filled with a low-melting-point material that melts and releases the air from the tire to relieve pressure from brake heat.",
+   "whyOthersAreWrong": {
+    "A": "Bead sealing is by the tire bead and wheel bead seat, not the thermal plug.",
+    "C": "Balancing is separate; the plug is a heat safety device.",
+    "D": "It releases air when overheated — the opposite of inflating."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-027",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where on the wheel does the tire bead seal and seat?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the bead seat area of the wheel."
+   },
+   {
+    "id": "B",
+    "text": "On the tie bolts between the wheel halves."
+   },
+   {
+    "id": "C",
+    "text": "On the thermal plug."
+   },
+   {
+    "id": "D",
+    "text": "On the brake disc."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "The tire bead seats on the wheel's bead seat area."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The bead seat area of the wheel is where the tire bead sits and seals; it is also an area particularly prone to cracks and checked by eddy current inspection.",
+   "whyOthersAreWrong": {
+    "B": "Tie bolts join the wheel halves; the bead seats on the rim's bead seat area.",
+    "C": "The thermal plug is a pressure-relief device, not the bead sealing surface.",
+    "D": "The brake is inboard of the wheel and does not seat the tire bead."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-028",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a tire's ply rating indicate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The exact number of fabric plies that must be counted during inspection."
+   },
+   {
+    "id": "B",
+    "text": "The maximum inflation pressure in psi."
+   },
+   {
+    "id": "C",
+    "text": "The relative strength of the tire — a higher ply rating indicates a stronger tire able to handle greater loads."
+   },
+   {
+    "id": "D",
+    "text": "The tread depth remaining on the tire."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Ply rating indicates relative tire strength/load capability."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Ply rating is used when determining tire strength; a high ply rating means a high-strength tire, even though it may not equal the actual number of plies.",
+   "whyOthersAreWrong": {
+    "A": "Ply rating expresses strength and does not necessarily equal the actual ply count.",
+    "B": "Inflation pressure is specified separately; ply rating denotes strength/load capability.",
+    "D": "Remaining tread is judged by wear inspection, not ply rating."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-029",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the key difference between a tube-type and a tubeless tire installation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tubeless tires are only used on nose wheels."
+   },
+   {
+    "id": "B",
+    "text": "Tube-type tires cannot be used with brakes."
+   },
+   {
+    "id": "C",
+    "text": "A tubeless tire seals air directly against the wheel rim without an inner tube; a tube-type tire contains a separate inner tube that holds the air."
+   },
+   {
+    "id": "D",
+    "text": "A tubeless wheel needs no valve stem."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Tubeless tires seal against the wheel without an inner tube."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Tubeless tires use the wheel itself (including the valve stem fitted to the wheel) as the air container; tube-type tires rely on an inner tube.",
+   "whyOthersAreWrong": {
+    "A": "Tubeless tires are widely used on main and nose wheels.",
+    "B": "Tube-type installations are used with braked wheels on many older/light aircraft.",
+    "D": "Tubeless wheels have a valve stem in the wheel for inflation and deflation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-030",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must all wheel tie bolts be in place and secure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are only needed to attach the hubcap."
+   },
+   {
+    "id": "B",
+    "text": "One missing bolt is acceptable if the tire pressure is low."
+   },
+   {
+    "id": "C",
+    "text": "Tie bolts only matter on tubeless wheels."
+   },
+   {
+    "id": "D",
+    "text": "They join and clamp the wheel halves together against tire pressure; a missing or loose tie bolt compromises the wheel assembly."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Tie bolts clamp the wheel halves together and must all be in place and secure."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13 inspection guidance states all wheel tie bolts and nuts must be in place and secure — they hold the wheel halves together under pressure.",
+   "whyOthersAreWrong": {
+    "A": "Tie bolts are structural fasteners for the wheel halves, not trim fasteners.",
+    "B": "No missing tie bolt is acceptable; the requirement is all in place and secure.",
+    "C": "Split wheels with tie bolts require them regardless of tube or tubeless use."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-031",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A thermal plug is found with its fusible core partially melted. What is the correct action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Do not return the wheel to service as-is — a melted thermal plug indicates overheating; the plug(s) and the wheel/tire must be dealt with per the manufacturer's instructions, and adjacent components checked."
+   },
+   {
+    "id": "B",
+    "text": "Replace only the tire and reuse the plug."
+   },
+   {
+    "id": "C",
+    "text": "Re-inflate the tire and return the aircraft to service."
+   },
+   {
+    "id": "D",
+    "text": "Drill out the plug and install a solid bolt."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "A melted thermal plug means overheating occurred; the wheel is not returned to service until dealt with per instructions."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A wheel cannot be returned to service if a thermal plug has melted; inspection looks for any sign of the fusible alloy having melted, and overheating evidence requires follow-up inspection.",
+   "whyOthersAreWrong": {
+    "B": "A melted core cannot be reused as a safety device, and the overheating cause/condition must be addressed.",
+    "C": "Re-inflating ignores an overheat event that the plug was designed to signal and relieve.",
+    "D": "Defeating the thermal relief removes a required safety function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-032",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does overinflation versus underinflation change the tread wear pattern of a tire?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Overinflation wears the shoulders; underinflation wears the centre."
+   },
+   {
+    "id": "B",
+    "text": "Overinflated tires wear excessively in the centre of the tread; underinflated tires wear more at the shoulders/edges of the tread."
+   },
+   {
+    "id": "C",
+    "text": "Both over- and underinflation wear the centre evenly."
+   },
+   {
+    "id": "D",
+    "text": "Inflation pressure has no effect on tread wear pattern."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Overinflation wears the tread centre; underinflation wears the shoulders."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13's wear figures show overinflated tires lack adherence and develop excess centre tread wear, while underinflation overloads the shoulder areas.",
+   "whyOthersAreWrong": {
+    "A": "That is reversed: centre wear indicates overinflation.",
+    "C": "The two conditions produce opposite wear patterns.",
+    "D": "Maintaining correct pressure is specifically required to prolong tire life and ensure even wear."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-033",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is brake bleeding performed after brake system maintenance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To add extra fluid pressure to compensate for worn linings."
+   },
+   {
+    "id": "B",
+    "text": "To remove unwanted air from the brake system, because air in the lines makes braking spongy and ineffective."
+   },
+   {
+    "id": "C",
+    "text": "To cool the brakes after a heavy stop."
+   },
+   {
+    "id": "D",
+    "text": "To test the anti-skid system operation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Brake bleeding removes unwanted air from the brake system."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Brake bleeding removes air trapped in the system; hydraulic brakes depend on incompressible fluid to transmit pressure.",
+   "whyOthersAreWrong": {
+    "A": "Bleeding removes air; it is not a substitute for worn-component limits.",
+    "C": "Bleeding is a servicing procedure for air removal, not cooling.",
+    "D": "Anti-skid is functionally tested separately; bleeding is about purging air."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-034",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On large aircraft, which brake type is used to handle and dissipate the high heat of heavy braking?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Expander tube brakes."
+   },
+   {
+    "id": "B",
+    "text": "Single-disc brakes with a floating disc."
+   },
+   {
+    "id": "C",
+    "text": "Segmented rotor (multiple-disc) brakes."
+   },
+   {
+    "id": "D",
+    "text": "Bungee-actuated drum brakes."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Segmented rotor multiple-disc brakes dissipate heavy braking heat on large aircraft."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Segmented rotor-disc brakes were developed for large aircraft to better dissipate the heat of braking, using multiple rotors and stators.",
+   "whyOthersAreWrong": {
+    "A": "Expander tube brakes are found on older aircraft and are not the high-heat large-aircraft solution.",
+    "B": "Single-disc brakes serve lighter aircraft; heavy aircraft need multiple-disc/segmented rotor capacity.",
+    "D": "There is no such standard aircraft brake type for this role."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-035",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the three main component groups of most anti-skid systems?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Brake pedals, master cylinders, and reservoirs."
+   },
+   {
+    "id": "B",
+    "text": "Thermal plugs, tie bolts, and wheel sensors."
+   },
+   {
+    "id": "C",
+    "text": "Accumulators, deboosters, and shuttle valves."
+   },
+   {
+    "id": "D",
+    "text": "Wheel speed sensors, anti-skid control valves, and a control unit."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Anti-skid: wheel speed sensors, control valves, and a control unit."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Most anti-skid systems contain wheel speed sensors, anti-skid control valves, and a control unit that work together automatically.",
+   "whyOthersAreWrong": {
+    "A": "Those are basic brake system parts, not the anti-skid system's three component groups.",
+    "B": "Thermal plugs and tie bolts are wheel parts unrelated to anti-skid control.",
+    "C": "Those are power brake system components, not the anti-skid detection/control trio."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-036",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the anti-skid system do when it detects a wheel beginning to skid?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The control unit signals that wheel's anti-skid valve to reduce/release brake pressure to the skidding wheel so it can spin back up."
+   },
+   {
+    "id": "B",
+    "text": "It applies maximum brake pressure to stop the wheel sooner."
+   },
+   {
+    "id": "C",
+    "text": "It shuts down braking on all wheels for the rest of the stop."
+   },
+   {
+    "id": "D",
+    "text": "It inflates the tire to increase grip."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Anti-skid releases/modulates brake pressure at a skidding wheel to restore rotation."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Anti-skid detects wheel skid/slowdown and modulates brake pressure through the anti-skid control valve for that brake to prevent a locked wheel.",
+   "whyOthersAreWrong": {
+    "B": "Maximum pressure would lock the wheel and worsen the skid.",
+    "C": "It modulates pressure at the affected wheel, not all braking.",
+    "D": "Anti-skid works through brake pressure, not tire inflation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-037",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must tire pressure be checked with the tire at ambient temperature, allowing time after flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hot tires give a lower reading than cold tires."
+   },
+   {
+    "id": "B",
+    "text": "The gauge does not work on a warm valve stem."
+   },
+   {
+    "id": "C",
+    "text": "Cooling is only needed to protect the technician's hands."
+   },
+   {
+    "id": "D",
+    "text": "A tire heated by flight/braking reads artificially high; pressure must be measured after it cools (about 3 hours) so the reading reflects the true serviced pressure."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Tire pressure is checked cool at ambient temperature (allow ~3 hours after flight)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13 directs allowing about 3 hours after flight for the tire to cool to ambient temperature before checking pressure against the chart for that temperature.",
+   "whyOthersAreWrong": {
+    "A": "Heating raises pressure, so a hot reading is higher, not lower.",
+    "B": "Gauges work warm; the issue is the pressure value itself changes with temperature.",
+    "C": "The requirement is about measurement accuracy and correct servicing pressure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-038",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a dual-wheel installation, why is a severely underinflated tire a hazard beyond its own condition?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its mate must carry the load of both wheels, overloading the good tire, and the underinflated tire itself may be damaged — both must be dealt with per instructions rather than simply re-inflating and flying."
+   },
+   {
+    "id": "B",
+    "text": "The good tire automatically deflates to match its mate."
+   },
+   {
+    "id": "C",
+    "text": "Only the underinflated tire is affected; the mate is designed for double load."
+   },
+   {
+    "id": "D",
+    "text": "Underinflation in duals only causes centre tread wear."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "A severely underinflated dual overloads its mate and may itself be damaged."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13 warns that in dual-wheel setups a severely underinflated tire overloads its mate and may itself be damaged by flexing beyond design limits.",
+   "whyOthersAreWrong": {
+    "B": "There is no such equalising mechanism between dual tires.",
+    "C": "The mate is not rated to carry both loads indefinitely; it becomes overloaded.",
+    "D": "The hazard is structural overload/damage, and underinflation wears shoulders, not the centre."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-039",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.C",
+  "faaTopicTitle": "Wheels, Tires and Brakes",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.C",
+    "title": "Wheels, Tires and Brakes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is brake wear typically checked on a multiple-disc brake?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the colour of the brake disc after a stop."
+   },
+   {
+    "id": "B",
+    "text": "By counting the number of landings since overhaul only."
+   },
+   {
+    "id": "C",
+    "text": "By measuring the wear indicator / adjusting pin protrusion (or equivalent measurement) against the manufacturer's limit while the brake is applied, as specified for that brake."
+   },
+   {
+    "id": "D",
+    "text": "Wear cannot be checked until the brake is removed and disassembled."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Brake wear is checked by wear-pin/measurement against manufacturer limits."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.C",
+    "locator": "FAA-S-ACS-1 AMA.V.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Brake wear on disc brakes is judged by a wear measurement — for example the adjusting/wear indicator pin — compared with the manufacturer's stated limit.",
+   "whyOthersAreWrong": {
+    "A": "Colour is not the specified wear measurement; pin/measurement limits are used.",
+    "B": "Landings alone do not establish wear; a physical wear check against limits is required.",
+    "D": "Wear indicator pins/measurements allow wear to be checked on the installed brake per instructions."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-040",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.D",
+  "faaTopicTitle": "Steering and Shimmy Control",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.D",
+    "title": "Steering and Shimmy Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a shimmy damper on a nose gear?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It steers the nose wheel in response to the tiller."
+   },
+   {
+    "id": "B",
+    "text": "It controls/damps rapid side-to-side oscillation (shimmy) of the nose wheel."
+   },
+   {
+    "id": "C",
+    "text": "It locks the nose wheel straight for takeoff."
+   },
+   {
+    "id": "D",
+    "text": "It absorbs vertical landing shock in place of the strut."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Shimmy damper controls nose wheel shimmy (oscillation)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-S-ACS-1 AMA.V.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A shimmy damper controls nose wheel shimmy — the rapid oscillation of the nose wheel during ground operation.",
+   "whyOthersAreWrong": {
+    "A": "Steering is done by the steering system; the damper only resists oscillation.",
+    "C": "Centering is by centering cams; the damper damps oscillation rather than locking the wheel.",
+    "D": "Vertical shock is absorbed by the nose gear shock strut."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-041",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.D",
+  "faaTopicTitle": "Steering and Shimmy Control",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.D",
+    "title": "Steering and Shimmy Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is nose wheel steering typically accomplished on a light aircraft versus a heavy aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Light aircraft commonly steer through mechanical linkage to the rudder pedals; heavy aircraft typically use hydraulic power controlled by a flight-deck tiller."
+   },
+   {
+    "id": "B",
+    "text": "Both use only differential braking for steering."
+   },
+   {
+    "id": "C",
+    "text": "Light aircraft use hydraulic tillers and heavy aircraft use cables."
+   },
+   {
+    "id": "D",
+    "text": "Heavy aircraft nose wheels are never steerable."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Light aircraft: pedal mechanical linkage. Heavy aircraft: hydraulic steering with tiller."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-S-ACS-1 AMA.V.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13: light aircraft nose gear is directed through mechanical linkage to the rudder pedals; heavy aircraft typically use hydraulic steering with an independent tiller.",
+   "whyOthersAreWrong": {
+    "B": "Some aircraft caster and steer by differential braking, but steerable systems use pedal linkage or hydraulic tiller control as described.",
+    "C": "That reverses the typical arrangement described in the chapter.",
+    "D": "Nearly all aircraft have steerable nose gear, with heavy aircraft using hydraulic power."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-042",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.D",
+  "faaTopicTitle": "Steering and Shimmy Control",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.D",
+    "title": "Steering and Shimmy Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What do the internal centering cams in a nose gear strut do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They meter hydraulic fluid during strut compression."
+   },
+   {
+    "id": "B",
+    "text": "They prevent the strut from extending at all in flight."
+   },
+   {
+    "id": "C",
+    "text": "They centre the nose wheel (align the lower strut/wheel straight ahead) when the strut extends, for example after takeoff or for retraction."
+   },
+   {
+    "id": "D",
+    "text": "They replace the shimmy damper on all aircraft."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Centering cams centre the nose wheel when the strut extends."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-S-ACS-1 AMA.V.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Centering cams built into the shock strut engage as the strut extends to centre the wheel; when the strut compresses on the ground the cams separate so the wheel can steer.",
+   "whyOthersAreWrong": {
+    "A": "Metering is by the metering pin/tube, not the centering cams.",
+    "B": "The strut must extend; the cams centre the wheel as it does so.",
+    "D": "Centering and shimmy damping are different functions; many aircraft have both."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-043",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.D",
+  "faaTopicTitle": "Steering and Shimmy Control",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.D",
+    "title": "Steering and Shimmy Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A piston-type hydraulic shimmy damper is found low on fluid. What is the servicing implication?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low fluid improves damping by making the damper stiffer."
+   },
+   {
+    "id": "B",
+    "text": "It must be serviced (filled) per the manufacturer's instructions — a hydraulic shimmy damper needs its fluid to provide damping, and a low unit will not control shimmy properly."
+   },
+   {
+    "id": "C",
+    "text": "The damper should be drained completely and operated dry."
+   },
+   {
+    "id": "D",
+    "text": "Fluid level in the damper is never checked."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Hydraulic shimmy dampers must be kept serviced with fluid to damp properly."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-S-ACS-1 AMA.V.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Piston-type shimmy dampers may have a fill port for servicing; proper operation depends on the damper containing its hydraulic fluid.",
+   "whyOthersAreWrong": {
+    "A": "Loss of fluid removes the hydraulic damping medium; it degrades, not improves, damping.",
+    "C": "A hydraulic damper operated dry provides no intended damping (non-hydraulic dampers are a different, purpose-built type).",
+    "D": "Damper condition/servicing is part of landing gear inspection and maintenance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-044",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.D",
+  "faaTopicTitle": "Steering and Shimmy Control",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.D",
+    "title": "Steering and Shimmy Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a large-aircraft hydraulic nose wheel steering system, what secondary role can the steering actuators perform?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They act as the main landing gear retract actuators."
+   },
+   {
+    "id": "B",
+    "text": "They replace the nose gear shock strut."
+   },
+   {
+    "id": "C",
+    "text": "They provide emergency brake pressure."
+   },
+   {
+    "id": "D",
+    "text": "The steering cylinders can also act as shimmy dampers."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Large-aircraft steering actuators can double as shimmy dampers."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-S-ACS-1 AMA.V.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chapter 13 notes that in large-aircraft steering systems the actuating cylinders can also act as shimmy dampers (a follow-up system keeps the wheel aligned with commands).",
+   "whyOthersAreWrong": {
+    "A": "Nose steering actuators serve the nose gear steering only.",
+    "B": "The strut still absorbs landing shock; steering actuators do not.",
+    "C": "Steering actuators are not a brake power source."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-05-045",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.V",
+  "faaSectionTitle": "Landing Gear Systems",
+  "faaTopicCode": "AMA.V.D",
+  "faaTopicTitle": "Steering and Shimmy Control",
+  "topicPath": [
+   {
+    "code": "AMA.V",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "AMA.V.D",
+    "title": "Steering and Shimmy Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft without hydraulic nose wheel steering has no separate external shimmy damper fitted where one is normally installed. What risk increases, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The nose wheel will be unable to caster at all."
+   },
+   {
+    "id": "B",
+    "text": "The main gear brakes will overheat."
+   },
+   {
+    "id": "C",
+    "text": "Nose wheel shimmy can develop unchecked during taxi/takeoff/landing roll, because there is no damper to control the wheel's rapid oscillation."
+   },
+   {
+    "id": "D",
+    "text": "The strut will lose its air charge immediately."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-H-8083-31B, Chapter 13",
+    "note": "Without a shimmy damper, nose wheel shimmy is uncontrolled."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area V - Landing Gear Systems",
+    "topic": "AMA.V.D",
+    "locator": "FAA-S-ACS-1 AMA.V.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft not equipped with hydraulic nose wheel steering utilise an additional external shimmy damper; without damping, nose wheel oscillation (shimmy) is uncontrolled and can damage the gear.",
+   "whyOthersAreWrong": {
+    "A": "An undamped wheel can still caster/steer — the problem is uncontrolled oscillation, not loss of movement.",
+    "B": "Shimmy damping is unrelated to brake heat.",
+    "D": "Shimmy damper absence does not directly discharge the strut; the risk is oscillation and resulting damage."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

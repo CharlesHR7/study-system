@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "FAA-AIR-08-001",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What pressure(s) does a sensitive altimeter sense to indicate altitude?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pitot pressure only."
+   },
+   {
+    "id": "B",
+    "text": "Both pitot and static pressure, differentially."
+   },
+   {
+    "id": "C",
+    "text": "Static pressure only, acting on sealed aneroid wafers inside the instrument case."
+   },
+   {
+    "id": "D",
+    "text": "Vacuum from the engine-driven pump."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The altimeter senses static pressure with aneroid wafers."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The altimeter is an absolute-pressure gauge: static pressure expands/contracts evacuated aneroid wafers geared to the pointers.",
+   "whyOthersAreWrong": {
+    "A": "Pitot (ram) pressure drives the airspeed indicator, not the altimeter.",
+    "B": "Differential sensing describes the airspeed indicator; the altimeter uses static pressure against sealed aneroids.",
+    "D": "Vacuum drives some gyro instruments; the altimeter is a pressure instrument."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-002",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the Kollsman window on an altimeter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It displays the barometric pressure setting (altimeter setting) dialed in by the pilot to reference the instrument to local pressure."
+   },
+   {
+    "id": "B",
+    "text": "It shows the aircraft's true altitude in hundreds of feet."
+   },
+   {
+    "id": "C",
+    "text": "It displays cabin differential pressure."
+   },
+   {
+    "id": "D",
+    "text": "It indicates the static pressure in inches of mercury inside the case."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The Kollsman window shows the altimeter's barometric pressure setting."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Turning the setting knob changes the reference shown in the Kollsman window so indicated altitude reflects local barometric pressure.",
+   "whyOthersAreWrong": {
+    "B": "Altitude is read from the pointers/drum; the window shows the pressure reference setting.",
+    "C": "Differential pressure has its own gauge in pressurized aircraft, unrelated to the Kollsman window.",
+    "D": "The window shows the selected reference setting, not a direct live case-pressure readout."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-003",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a three-pointer altimeter, what does each pointer indicate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All three pointers show altitude in different units (feet, meters, flight level)."
+   },
+   {
+    "id": "B",
+    "text": "The long thin pointer shows hundreds of feet, the short thick pointer thousands, and the thin pointer with a triangle/ball shows tens of thousands."
+   },
+   {
+    "id": "C",
+    "text": "One pointer is for altitude, one for vertical speed, one for airspeed."
+   },
+   {
+    "id": "D",
+    "text": "The third pointer shows the destination field elevation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Three-pointer altimeter hands indicate tens of thousands, thousands, and hundreds of feet."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Reading the three pointers together (10,000s, 1,000s, 100s) gives indicated altitude on a classic three-pointer altimeter.",
+   "whyOthersAreWrong": {
+    "A": "The pointers are geared together in feet: hundreds, thousands, and ten-thousands.",
+    "C": "Vertical speed and airspeed have separate instruments; all altimeter pointers read altitude.",
+    "D": "No pointer stores field elevation; it reads ten-thousands of feet of altitude."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-004",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a vertical speed indicator (VSI) produce its indication?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It compares pitot pressure with static pressure."
+   },
+   {
+    "id": "B",
+    "text": "A gyroscope senses pitch changes and drives the needle."
+   },
+   {
+    "id": "C",
+    "text": "It measures the temperature lapse rate outside the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "Case pressure changes immediately with static pressure while a calibrated leak delays pressure change inside the diaphragm, creating a differential proportional to rate of climb or descent."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The VSI uses a calibrated leak in the static system to measure rate of pressure change."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The calibrated leak is the heart of the VSI: the lag between case and diaphragm pressures exists only while altitude is changing.",
+   "whyOthersAreWrong": {
+    "A": "Pitot-static differential is the airspeed measurement; the VSI works within the static system alone.",
+    "B": "The VSI is a pressure instrument with no gyroscope.",
+    "C": "Temperature is not sensed; the calibrated leak in the static line creates the lag that produces the reading."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-005",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What two pressures does the airspeed indicator compare?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pitot (impact) pressure and static pressure; their difference is dynamic pressure, shown as airspeed."
+   },
+   {
+    "id": "B",
+    "text": "Cabin pressure and static pressure."
+   },
+   {
+    "id": "C",
+    "text": "Static pressure and vacuum pump pressure."
+   },
+   {
+    "id": "D",
+    "text": "Manifold pressure and pitot pressure."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The airspeed indicator measures the difference between pitot and static pressure."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The airspeed indicator is a differential pressure gauge: pitot pressure inside the diaphragm against static pressure in the case.",
+   "whyOthersAreWrong": {
+    "B": "Cabin pressure plays no part in airspeed measurement.",
+    "C": "Vacuum is unrelated to the airspeed indicator's sensing.",
+    "D": "Manifold pressure is an engine instrument input, not part of airspeed sensing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-006",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a typical light-aircraft airspeed indicator, what does the white arc represent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The normal operating range, from stall to maximum structural cruising speed."
+   },
+   {
+    "id": "B",
+    "text": "The caution range where the aircraft may be flown in smooth air only."
+   },
+   {
+    "id": "C",
+    "text": "The flap operating range, from stall speed with flaps extended (lower limit) to maximum flap extension speed (upper limit)."
+   },
+   {
+    "id": "D",
+    "text": "The never-exceed range."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The white arc on an airspeed indicator is the flap operating range."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Standard markings: white = flap range, green = normal range, yellow = caution, red line = never-exceed speed.",
+   "whyOthersAreWrong": {
+    "A": "That is the green arc; the white arc is specifically the flap range.",
+    "B": "The yellow arc is the caution range; white denotes flap operation.",
+    "D": "Beyond the red line is never-exceed; the white arc is a low-speed operating range."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-007",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the red line (radial) marking on an airspeed indicator denote?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The maximum speed for extending the landing gear."
+   },
+   {
+    "id": "B",
+    "text": "The never-exceed speed (VNE), which must not be exceeded in any operation."
+   },
+   {
+    "id": "C",
+    "text": "The stall speed in the landing configuration."
+   },
+   {
+    "id": "D",
+    "text": "The design maneuvering speed."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The red line on an airspeed indicator marks the never-exceed speed."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The red line is the absolute structural speed limit of the airframe as marked on the airspeed indicator.",
+   "whyOthersAreWrong": {
+    "A": "Gear speeds have their own placards/limitations; the red line is VNE.",
+    "C": "Stall speeds are the lower ends of the green and white arcs, not the red line.",
+    "D": "Maneuvering speed (VA) is not marked with a red line on the indicator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-008",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the pitot tube becomes completely blocked in flight while the static ports remain open, how will the airspeed indicator behave?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It will act like an altimeter, rising in a climb."
+   },
+   {
+    "id": "B",
+    "text": "It will continue to read correctly using static pressure alone."
+   },
+   {
+    "id": "C",
+    "text": "It will peg at the maximum of the scale."
+   },
+   {
+    "id": "D",
+    "text": "It will read zero (or near zero), because no impact pressure reaches the diaphragm while static pressure equalizes through the drain/leak path."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "A blocked pitot tube causes loss of airspeed indication."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A blocked pitot with a clear drain hole bleeds off the trapped pressure, so the differential collapses and the ASI reads zero.",
+   "whyOthersAreWrong": {
+    "A": "That behavior occurs when pitot and drain are blocked trapping pressure; with an open drain path the trapped pressure escapes and indication falls to zero.",
+    "B": "Airspeed requires the pitot-static differential; static alone gives no airspeed.",
+    "C": "Blockage removes the differential rather than maximizing it."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-009",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the static ports become blocked in flight, which instruments are affected and how?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Altimeter, VSI, and airspeed indicator: the altimeter freezes at the blockage altitude, the VSI reads zero, and the ASI reads in error (low at higher altitudes, high at lower)."
+   },
+   {
+    "id": "B",
+    "text": "Only the altimeter; the others use pitot pressure."
+   },
+   {
+    "id": "C",
+    "text": "Only the gyroscopic instruments, which lose their vacuum source."
+   },
+   {
+    "id": "D",
+    "text": "The altimeter and VSI freeze, but the airspeed indicator stays accurate."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Blocked static ports affect the altimeter, VSI, and airspeed indicator."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Static blockage traps a fixed reference pressure, corrupting every instrument that uses the static system.",
+   "whyOthersAreWrong": {
+    "B": "All three pitot-static instruments depend on static pressure, so all three are affected.",
+    "C": "Gyro drive is unrelated to the static system blockage.",
+    "D": "The ASI uses static pressure as its reference, so trapped static pressure corrupts its readings too."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-010",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must pitot and static openings be covered during washing or painting, and uncovered before flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Covers improve the accuracy of the instruments during ground checks."
+   },
+   {
+    "id": "B",
+    "text": "Paint inside the static ports is harmless if the layer is thin."
+   },
+   {
+    "id": "C",
+    "text": "To keep water, paint, and debris out of the system during maintenance, while ensuring the ports are open for accurate indications in flight."
+   },
+   {
+    "id": "D",
+    "text": "The covers are only for insect protection in storage."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Pitot and static ports must be kept clean and unobstructed for accurate indications."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Pitot-static accuracy depends on clean, unobstructed ports; maintenance covers protect them, and a missed cover is a classic preflight trap.",
+   "whyOthersAreWrong": {
+    "A": "Covers are protective only; instruments cannot function with ports covered.",
+    "B": "Any obstruction changes or blocks pressure sensing; ports must stay clean and open.",
+    "D": "Insect protection is one benefit, but washing/painting contamination is a primary maintenance reason."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-011",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An altimeter is set to 29.92 in Hg above 18,000 feet MSL. What altitude is it then indicating?",
+  "options": [
+   {
+    "id": "A",
+    "text": "True altitude corrected for temperature."
+   },
+   {
+    "id": "B",
+    "text": "Pressure altitude (flight level reference), because the instrument is referenced to the standard datum plane."
+   },
+   {
+    "id": "C",
+    "text": "Density altitude."
+   },
+   {
+    "id": "D",
+    "text": "Absolute altitude above the terrain."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "With 29.92 set in the Kollsman window, the altimeter indicates pressure altitude."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "With 29.92 set, the altimeter reads pressure altitude, the basis for flight levels above the transition altitude.",
+   "whyOthersAreWrong": {
+    "A": "29.92 references the standard datum; temperature correction is a separate computation.",
+    "C": "Density altitude is pressure altitude corrected for nonstandard temperature, not what the altimeter displays.",
+    "D": "Height above terrain requires a radar altimeter or subtraction of terrain elevation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-012",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.A",
+  "faaTopicTitle": "Pitot-Static Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.A",
+    "title": "Pitot-Static Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a pitot-static system leak check after maintenance, why is the test performed with the instruments connected and using only small, controlled pressure/vacuum changes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Excessive pressure or vacuum can rupture altimeter aneroids and airspeed diaphragms, damaging the instruments."
+   },
+   {
+    "id": "B",
+    "text": "The test equipment cannot produce larger changes."
+   },
+   {
+    "id": "C",
+    "text": "Large changes would permanently recalibrate the VSI leak."
+   },
+   {
+    "id": "D",
+    "text": "Regulations require the test to last at least one hour."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Pitot-static tests use limited pressures to avoid damaging instrument diaphragms and aneroids."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.A",
+    "locator": "FAA-S-ACS-1 AMA.VIII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Pitot-static instruments are delicate differential/absolute pressure devices; test procedures cap applied pressures to avoid destroying them.",
+   "whyOthersAreWrong": {
+    "B": "Test sets can produce damaging values; limits are observed to protect the instruments, not because of equipment limits.",
+    "C": "The leak orifice is fixed; the risk is mechanical damage to delicate diaphragms and wafers.",
+    "D": "Duration is not the issue; protecting instruments from overpressure is."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-013",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is meant by a gyroscope's rigidity in space?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The rotor becomes physically stiffer as speed increases."
+   },
+   {
+    "id": "B",
+    "text": "The gyro case is rigidly mounted to the airframe."
+   },
+   {
+    "id": "C",
+    "text": "A spinning rotor tends to maintain its plane of rotation, resisting changes to the orientation of its spin axis."
+   },
+   {
+    "id": "D",
+    "text": "The rotor stops precessing at high RPM."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Gyroscopic rigidity in space keeps the rotor's spin axis fixed in orientation."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Rigidity in space lets gyro instruments hold a stable reference (horizon, heading) while the aircraft moves around them.",
+   "whyOthersAreWrong": {
+    "A": "Rigidity in space is about orientation stability of the spin axis, not material stiffness.",
+    "B": "Mounting rigidity is unrelated; the property belongs to the spinning rotor itself.",
+    "D": "Precession still occurs at any speed; rigidity is the resistance to tilting forces."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-014",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is gyroscopic precession?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The gyro slowly drifts because of bearing friction."
+   },
+   {
+    "id": "B",
+    "text": "The rotor speeds up when the aircraft turns."
+   },
+   {
+    "id": "C",
+    "text": "The gyro tumbles whenever the aircraft banks."
+   },
+   {
+    "id": "D",
+    "text": "When a force is applied to a spinning gyro, the resulting movement occurs 90 degrees around the rotor in the direction of rotation from the point of application."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Precession is the 90-degree displaced response of a gyro to an applied force."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Precession explains both how gyro instruments are erected/controlled and how they respond to aircraft maneuvering forces.",
+   "whyOthersAreWrong": {
+    "A": "Friction drift is an error source; precession is the defined 90-degree response to an applied force.",
+    "B": "Rotor speed is set by its drive; precession describes tilt response, not speed change.",
+    "C": "Tumbling occurs only past gimbal limits; normal precession is a controlled, predictable response."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-015",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On what gyro principle does the attitude indicator operate, and what does it display?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Precession of a vertically-spinning gyro, displaying rate of turn."
+   },
+   {
+    "id": "B",
+    "text": "Rigidity in space of a horizontally-spinning gyro, displaying pitch and bank relative to a stable artificial horizon."
+   },
+   {
+    "id": "C",
+    "text": "Differential pressure, displaying climb and descent."
+   },
+   {
+    "id": "D",
+    "text": "Magnetic sensing, displaying heading."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The attitude indicator uses rigidity in space to display pitch and bank."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The attitude indicator's gyro stays aligned with the horizon so the miniature aircraft shows pitch and roll against it.",
+   "whyOthersAreWrong": {
+    "A": "Rate of turn belongs to the turn coordinator; the attitude indicator uses a horizon gyro's rigidity.",
+    "C": "That is the VSI's principle; the attitude indicator is gyroscopic.",
+    "D": "Heading display is the DG/compass function, not the attitude indicator's."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-016",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a heading indicator (directional gyro) be reset periodically in flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because friction and earth rotation cause it to precess (drift) away from the magnetic heading over time."
+   },
+   {
+    "id": "B",
+    "text": "Because it is driven directly by the magnetic compass and follows its errors."
+   },
+   {
+    "id": "C",
+    "text": "Because its vacuum supply fluctuates with engine RPM."
+   },
+   {
+    "id": "D",
+    "text": "It does not need resetting if it is electrically driven."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Heading indicators drift due to precession and must be reset to the compass periodically."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The pilot compares the DG with the magnetic compass in steady flight and resets it, typically every 15 minutes or so.",
+   "whyOthersAreWrong": {
+    "B": "The DG is free of compass turning errors precisely because it is not slaved (in basic form); it drifts and needs resetting to the compass.",
+    "C": "Drive fluctuations can cause errors, but routine resetting is required because of inherent precession/drift.",
+    "D": "Electric DGs drift too; drive type does not eliminate precession errors."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-017",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a turn coordinator differ from the older turn-and-slip indicator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is purely electrical and needs no gyro."
+   },
+   {
+    "id": "B",
+    "text": "It displays turn rate using static pressure."
+   },
+   {
+    "id": "C",
+    "text": "Its gyro is canted so it senses both rate of roll and rate of turn, and it displays a miniature aircraft instead of a needle."
+   },
+   {
+    "id": "D",
+    "text": "It replaces the inclinometer ball with a liquid level sensor."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The turn coordinator's canted gyro senses both roll rate and turn rate."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The canted gyro makes the turn coordinator respond to roll-in as well as turn, aiding early roll control, especially on instruments.",
+   "whyOthersAreWrong": {
+    "A": "The turn coordinator is gyro-driven (usually electric); the gyro is essential.",
+    "B": "No pressure sensing is involved; it is a rate gyro instrument.",
+    "D": "It retains the inclinometer (ball) for turn coordination quality; the gyro/display is what changed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-018",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the inclinometer (ball) in a turn instrument indicate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The rate of turn in degrees per second."
+   },
+   {
+    "id": "B",
+    "text": "The angle of bank in degrees."
+   },
+   {
+    "id": "C",
+    "text": "The pitch attitude during the turn."
+   },
+   {
+    "id": "D",
+    "text": "The quality of the turn — whether the aircraft is slipping or skidding — based on the balance of gravity and centrifugal force."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The inclinometer ball indicates slip or skid (turn coordination)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "'Step on the ball' corrects a slip or skid; the ball is a simple gravity/centrifugal balance indicator.",
+   "whyOthersAreWrong": {
+    "A": "Turn rate is shown by the needle/miniature aircraft; the ball shows coordination.",
+    "B": "Bank angle is read on the attitude indicator, not from the ball position.",
+    "C": "Pitch is an attitude indicator function; the ball responds only to lateral force balance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-019",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the three common ways gyro instruments are driven?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Vacuum (suction), pressure air, and electricity."
+   },
+   {
+    "id": "B",
+    "text": "Hydraulic, pneumatic ram air, and battery only."
+   },
+   {
+    "id": "C",
+    "text": "Engine accessory drive cables, like a tachometer."
+   },
+   {
+    "id": "D",
+    "text": "Static pressure, pitot pressure, and vacuum."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Gyro instruments are driven by vacuum, pressure air, or electricity."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft gyros are spun by air jets (vacuum or pressure systems) or by electric motors, depending on the installation.",
+   "whyOthersAreWrong": {
+    "B": "Hydraulics and ram air are not standard gyro drives; the trio is vacuum, pressure, and electric.",
+    "C": "Flexible-shaft drive is used for some tachometers, not for panel gyro instruments.",
+    "D": "Pitot/static pressures are far too small and variable to spin gyro rotors."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-020",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A vacuum-driven attitude indicator slowly shows a false bank during a long flight, and the suction gauge reads low. What is the likely cause?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Excess vacuum spinning the rotor too fast."
+   },
+   {
+    "id": "B",
+    "text": "The magnetic compass deviating nearby."
+   },
+   {
+    "id": "C",
+    "text": "Insufficient vacuum (e.g., failing pump or clogged filter) letting the rotor slow down, which reduces rigidity and lets the gyro precess in error."
+   },
+   {
+    "id": "D",
+    "text": "Static port blockage."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Low vacuum slows gyro rotors, reducing rigidity and causing erroneous indications."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Gyro accuracy depends on rotor speed; low vacuum slows the rotor, rigidity falls, and precession errors grow.",
+   "whyOthersAreWrong": {
+    "A": "Too much vacuum is regulated; the low reading points to a slowing rotor and loss of rigidity.",
+    "B": "Compass deviation does not affect the attitude gyro's mechanical behavior.",
+    "D": "Static blockage affects pressure instruments, not a vacuum gyro's rotor speed."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-021",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why should gyro instruments be handled carefully and never dropped or subjected to shock, even when removed from the panel?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The rotor will demagnetize and stop working."
+   },
+   {
+    "id": "B",
+    "text": "Their precision bearings and gimbals are easily damaged, causing friction, drift, and premature failure."
+   },
+   {
+    "id": "C",
+    "text": "Shock will change the calibrated leak setting."
+   },
+   {
+    "id": "D",
+    "text": "Dropping resets the heading reference permanently."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Gyro instruments contain delicate bearings and gimbals easily damaged by shock."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Gyro bearings run at high speed with tiny clearances; shock brinells bearings and shows up later as drift and noise.",
+   "whyOthersAreWrong": {
+    "A": "Gyro rotors are not magnets; the vulnerability is mechanical bearing/gimbal damage.",
+    "C": "The calibrated leak belongs to the VSI, not to gyro instruments.",
+    "D": "Heading can be reset in operation; physical bearing damage is the real concern."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-022",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.B",
+  "faaTopicTitle": "Gyroscopic Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.B",
+    "title": "Gyroscopic Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An attitude indicator tumbles after a steep maneuver beyond its limits. What design feature on many units corrects this, and what must the pilot/mechanic understand about it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The gyro instantly snaps back with no period of error."
+   },
+   {
+    "id": "B",
+    "text": "Tumbling permanently destroys the instrument in all cases."
+   },
+   {
+    "id": "C",
+    "text": "The vacuum system reverses to spin the rotor backward."
+   },
+   {
+    "id": "D",
+    "text": "A caging/erecting mechanism realigns the gyro, but the instrument must be allowed to re-erect (and may be unusable) until the rotor is again stable and upright."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Gyros that exceed their limits tumble and must re-erect before indications are reliable."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.B",
+    "locator": "FAA-S-ACS-1 AMA.VIII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Exceeding pitch/roll limits tumbles the gyro; caging knobs and self-erecting mechanisms restore it, with a period of unreliable indication.",
+   "whyOthersAreWrong": {
+    "A": "Re-erection takes time and indications are unreliable until it completes.",
+    "B": "Many gyros survive tumbling and re-erect; destruction is not automatic, though limits should be respected.",
+    "C": "Vacuum flow does not reverse; erection is done by mechanical/pneumatic erecting forces on the gyro."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-023",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a magnetic compass primarily align itself with?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The horizontal component of the Earth's magnetic field, pointing toward magnetic north."
+   },
+   {
+    "id": "B",
+    "text": "The aircraft's longitudinal axis."
+   },
+   {
+    "id": "C",
+    "text": "True geographic north at all times."
+   },
+   {
+    "id": "D",
+    "text": "The nearest large metal structure on the ground."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The magnetic compass aligns with Earth's magnetic field (magnetic north)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The compass magnet assembly rotates to align with Earth's magnetic field, and heading is read where the lubber line crosses the card.",
+   "whyOthersAreWrong": {
+    "B": "The compass card aligns with the magnetic field; the lubber line represents the aircraft axis for reading.",
+    "C": "The compass seeks magnetic north; the difference from true north is variation.",
+    "D": "Ground structures do not steer a properly installed compass in flight; Earth's field does."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-024",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is magnetic variation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The error caused by metal and electrical equipment in the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "The angular difference between true north and magnetic north at a given location."
+   },
+   {
+    "id": "C",
+    "text": "The tilting of the compass card in a turn."
+   },
+   {
+    "id": "D",
+    "text": "The daily fluctuation of the compass reading."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Variation is the difference between true north and magnetic north."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Variation is corrected using chart isogonic lines; it exists whether or not the aircraft has any magnetic interference.",
+   "whyOthersAreWrong": {
+    "A": "Aircraft-caused error is deviation; variation is geographic and charted.",
+    "C": "Card tilting effects produce turning errors, not variation.",
+    "D": "Variation changes slowly over years and by location; it is not a daily fluctuation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-025",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is magnetic deviation, and how is it minimized in practice?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Error caused by latitude; minimized by adding balance weights only."
+   },
+   {
+    "id": "B",
+    "text": "The same as variation; corrected from the chart."
+   },
+   {
+    "id": "C",
+    "text": "Error caused by magnetic fields within the aircraft itself; it is minimized by swinging the compass and adjusting its compensating magnets, with residual error recorded on a correction card."
+   },
+   {
+    "id": "D",
+    "text": "Error from a weak battery; corrected by charging the battery."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Deviation is aircraft-caused compass error, compensated by swinging the compass."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Compass swinging on a compass rose calibrates out most deviation; the correction card lists what remains by heading.",
+   "whyOthersAreWrong": {
+    "A": "Latitude/dip effects are handled by compass design/balance; deviation specifically comes from the aircraft's own fields.",
+    "B": "Variation comes from geography, deviation from the individual aircraft installation.",
+    "D": "Electrical loads can contribute to deviation, but the fix is compensation (swinging), not battery charging."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-026",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does a magnetic compass give erroneous readings during turns and acceleration (at handbook level)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because magnetic dip tilts the compass assembly, so in turns and speed changes the card is pulled by the vertical field component, causing northerly turning and acceleration errors."
+   },
+   {
+    "id": "B",
+    "text": "Because the gyro inside the compass precesses."
+   },
+   {
+    "id": "C",
+    "text": "Because pitot pressure changes rotate the card."
+   },
+   {
+    "id": "D",
+    "text": "Because the pilot reads the wrong side of the card."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Magnetic dip causes compass turning and acceleration errors."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Dip makes the compass reliable mainly in straight, level, unaccelerated flight — the basis for timing turns by compass.",
+   "whyOthersAreWrong": {
+    "B": "A basic magnetic compass has no gyroscope; errors come from dip effects on the magnet assembly.",
+    "C": "The compass is not connected to the pitot-static system.",
+    "D": "Reading technique matters, but the classic errors are physical dip effects, present even when read correctly."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-027",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an engine tachometer indicate, and for a piston engine why is it critical?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Manifold pressure in inches of mercury."
+   },
+   {
+    "id": "B",
+    "text": "Exhaust gas temperature."
+   },
+   {
+    "id": "C",
+    "text": "Fuel flow in gallons per hour."
+   },
+   {
+    "id": "D",
+    "text": "Engine (and propeller, through gearing) rotational speed in RPM, which the pilot uses to set power and observe RPM limits such as redline."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The tachometer indicates engine RPM."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Tachometers may be mechanical (flexible shaft), electrical, or electronic, but all report engine speed against marked limits.",
+   "whyOthersAreWrong": {
+    "A": "That is the manifold pressure gauge; the tachometer reads rotational speed.",
+    "B": "EGT is a separate temperature instrument used for leaning.",
+    "C": "Fuel flow has its own gauge; the tachometer is a speed instrument."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-028",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a normally aspirated piston engine at a fixed throttle setting, what does the manifold pressure gauge measure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pressure of the exhaust gases leaving the cylinders."
+   },
+   {
+    "id": "B",
+    "text": "The absolute pressure of the fuel-air mixture in the intake manifold, in inches of mercury."
+   },
+   {
+    "id": "C",
+    "text": "Oil pressure supplied to the propeller governor."
+   },
+   {
+    "id": "D",
+    "text": "The difference between cabin and ambient pressure."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The manifold pressure gauge measures absolute intake manifold pressure in inHg."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "MAP, together with RPM, defines piston engine power; at rest with the engine off it reads ambient pressure.",
+   "whyOthersAreWrong": {
+    "A": "Exhaust pressure is not what the MAP gauge senses; it samples the intake manifold.",
+    "C": "Governor oil pressure is internal to the prop control system and is not displayed as MAP.",
+    "D": "That is pressurization differential, unrelated to engine manifold pressure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-029",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An oil pressure gauge reads zero shortly after engine start on a very cold morning, while oil temperature is still low. What consideration applies?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thick cold oil may cause abnormal indications and relief-valve behavior; the manufacturer's limits and warm-up procedure govern — but a sustained zero reading still requires shutdown and investigation."
+   },
+   {
+    "id": "B",
+    "text": "Zero oil pressure is normal until the oil warms up and may be ignored indefinitely."
+   },
+   {
+    "id": "C",
+    "text": "The gauge must be broken because cold oil always reads low."
+   },
+   {
+    "id": "D",
+    "text": "Adding extra oil above the full mark will restore the reading."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Oil pressure instruments verify lubrication; abnormal readings require investigation per the manual."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Oil pressure is the engine's lifeblood indication: cold-oil effects are understood, but no-pressure means stop and find out why.",
+   "whyOthersAreWrong": {
+    "B": "Zero pressure is never ignorable; cold oil explains sluggish/high readings, not a license to run without pressure.",
+    "C": "Cold oil typically causes high, not low, pressure readings due to viscosity and relief action.",
+    "D": "Overfilling does not fix a pressure indication problem and creates its own hazards."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-030",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between what EGT and CHT instruments tell the mechanic/pilot?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They measure the same thing at different locations and are interchangeable."
+   },
+   {
+    "id": "B",
+    "text": "EGT measures oil temperature and CHT measures fuel temperature."
+   },
+   {
+    "id": "C",
+    "text": "EGT measures exhaust gas temperature (used mainly for mixture leaning), while CHT measures cylinder head temperature (the direct check on cylinder cooling and thermal limits)."
+   },
+   {
+    "id": "D",
+    "text": "CHT is used for leaning and EGT only for starting."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "EGT indicates exhaust gas temperature for leaning; CHT indicates cylinder head temperature."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Used together, EGT and CHT distinguish mixture problems from cooling problems in piston engine troubleshooting.",
+   "whyOthersAreWrong": {
+    "A": "EGT responds fast to mixture; CHT reflects actual metal temperature and cooling — different information.",
+    "B": "Neither reads oil or fuel temperature; both are cylinder/exhaust thermal instruments.",
+    "D": "The roles are reversed in that statement: EGT is the leaning reference, CHT the cooling/limit check."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-031",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.C",
+  "faaTopicTitle": "Magnetic Compass and Engine Instruments",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.C",
+    "title": "Magnetic Compass and Engine Instruments"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fuel pressure gauge fluctuates and trends low at high power while fuel quantity is adequate. Which system fault is most consistent with this?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A stuck EGT probe."
+   },
+   {
+    "id": "B",
+    "text": "High oil temperature thinning the fuel."
+   },
+   {
+    "id": "C",
+    "text": "A compass deviation error."
+   },
+   {
+    "id": "D",
+    "text": "A failing engine-driven fuel pump or a restriction/air leak in the supply line reducing delivered pressure under high demand."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Fuel pressure instruments indicate the fuel delivery system's ability to supply the engine."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.C",
+    "locator": "FAA-S-ACS-1 AMA.VIII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fuel pressure/flow instruments reveal supply problems that appear first at high power, when demand is greatest.",
+   "whyOthersAreWrong": {
+    "A": "EGT probe faults affect temperature indication only, not fuel pressure.",
+    "B": "Oil temperature does not thin fuel or lower fuel pump delivery pressure.",
+    "C": "Compass errors have no connection to fuel system performance."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-032",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an EFIS installation, what is the function of the symbol generator / display processor?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It replaces the pitot tube as the source of airspeed."
+   },
+   {
+    "id": "B",
+    "text": "It takes data from aircraft sensors and systems and formats it into the displays (PFD, navigation display, engine displays) the crew sees."
+   },
+   {
+    "id": "C",
+    "text": "It generates electrical power for the instrument bus."
+   },
+   {
+    "id": "D",
+    "text": "It mechanically drives the standby gyro."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "EFIS symbol generators format sensor data into electronic flight displays."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "EFIS separates sensing from display: computers gather data and symbol generators draw the integrated flight-deck pictures.",
+   "whyOthersAreWrong": {
+    "A": "Sensors still sense; the processor only formats and displays their data.",
+    "C": "'Generator' here means symbol generation, not electrical power generation.",
+    "D": "Standby instruments are independent; the display processor does not drive them."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-033",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an air data computer (ADC) provide to the flight instruments?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Computed air data — such as pressure altitude, airspeed, Mach, and temperature — derived from pitot, static, and temperature inputs."
+   },
+   {
+    "id": "B",
+    "text": "Gyroscopic attitude references."
+   },
+   {
+    "id": "C",
+    "text": "Magnetic heading from the flux valve only."
+   },
+   {
+    "id": "D",
+    "text": "Engine torque and RPM signals."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "An ADC computes altitude, airspeed, and related air data from pitot-static inputs."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Centralizing air data computation lets one ADC feed displays, autopilot, and other systems with consistent corrected values.",
+   "whyOthersAreWrong": {
+    "B": "Attitude comes from gyros/AHRS, not from the ADC's air data computations.",
+    "C": "Heading is an AHRS/compass function; the ADC handles air data.",
+    "D": "Engine parameters come from engine sensors/EICAS inputs, not the ADC."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-034",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an AHRS provide that replaces separate gyro and compass components?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Airspeed and altitude from static pressure."
+   },
+   {
+    "id": "B",
+    "text": "Refrigerant control for the air conditioning."
+   },
+   {
+    "id": "C",
+    "text": "Attitude and heading reference information, computed from its sensors (rate gyros/accelerometers and magnetic sensing) for displays and other systems."
+   },
+   {
+    "id": "D",
+    "text": "Fuel quantity computation."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "AHRS provides attitude and heading reference to electronic displays."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "AHRS units combine solid-state motion sensing with magnetic heading input to supply the PFD's attitude and heading data.",
+   "whyOthersAreWrong": {
+    "A": "That is ADC territory; AHRS is attitude and heading.",
+    "B": "AHRS has no role in environmental systems.",
+    "D": "Fuel gauging is a separate system feeding displays, not an AHRS output."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-035",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of EICAS (or ECAM) in a modern flight deck?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To replace all circuit breakers with touch-screen switches."
+   },
+   {
+    "id": "B",
+    "text": "To record flight data for accident investigation."
+   },
+   {
+    "id": "C",
+    "text": "To provide passenger entertainment content."
+   },
+   {
+    "id": "D",
+    "text": "To display engine parameters and system status centrally, and to present alert messages prioritized by urgency when parameters exceed limits or systems fail."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "EICAS/ECAM displays engine/system data and prioritized crew alerts."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Engine indicating and crew alerting systems consolidate dozens of gauges and add prioritized warnings, cautions, and advisories.",
+   "whyOthersAreWrong": {
+    "A": "EICAS/ECAM is a display and alerting system, not a power-switching replacement.",
+    "B": "Recording is the FDR's job; EICAS presents live information and alerts to the crew.",
+    "C": "Cabin entertainment is a separate system with no alerting function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-036",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are alert levels typically prioritized on an EICAS/ECAM display?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Warnings (most urgent, usually red) require immediate action, cautions (amber/yellow) require awareness and later action, and advisories are lower-level status messages."
+   },
+   {
+    "id": "B",
+    "text": "All alerts are the same color; only the text differs."
+   },
+   {
+    "id": "C",
+    "text": "Blue messages are the most urgent."
+   },
+   {
+    "id": "D",
+    "text": "Warnings are shown only after landing."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Crew alerts are prioritized: red warnings, amber cautions, and lower-level advisories."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Consistent color and ordering let crews instantly judge how fast they must respond to a new message.",
+   "whyOthersAreWrong": {
+    "B": "Color coding by urgency is a core design feature of crew alerting systems.",
+    "C": "Blue/green/white are used for status/memo items; red and amber carry warning/caution urgency.",
+    "D": "Warnings appear immediately when triggered; delaying them would defeat their purpose."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-037",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What triggers a typical stall warning system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Airspeed falling below a fixed value set on the ASI."
+   },
+   {
+    "id": "B",
+    "text": "The landing gear being retracted at low altitude."
+   },
+   {
+    "id": "C",
+    "text": "An angle-of-attack or lift sensor (vane, tab, or pressure ports) detecting airflow conditions approaching the stall, activating a horn, stick shaker, or both before the stall occurs."
+   },
+   {
+    "id": "D",
+    "text": "Manifold pressure dropping below a set value."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Stall warning is triggered by angle-of-attack sensing before the stall occurs."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Because stalls occur at a critical angle of attack at any speed, warning systems sense AOA-related airflow to warn in advance.",
+   "whyOthersAreWrong": {
+    "A": "Stall depends on angle of attack, not a fixed airspeed; warning sensors sense AOA/airflow, not just speed.",
+    "B": "Gear position feeds the gear warning system, not the stall warning sensor.",
+    "D": "Engine power does not trigger stall warning; aerodynamic sensing does."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-038",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When does a landing gear warning horn typically sound?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Whenever the gear handle is moved in flight."
+   },
+   {
+    "id": "B",
+    "text": "When the throttle is reduced (or flaps are extended beyond a set position) while any gear is not down and locked."
+   },
+   {
+    "id": "C",
+    "text": "Only on the ground during taxi."
+   },
+   {
+    "id": "D",
+    "text": "When the gear is down and locked and power is at idle on approach."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "The gear warning horn sounds when power/flaps suggest landing but gear is not down and locked."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Gear warning logic combines throttle/flap position with gear position switches to catch an impending gear-up landing.",
+   "whyOthersAreWrong": {
+    "A": "Normal gear transit does not sound the warning; it sounds for an unsafe configuration at low power/flap settings.",
+    "C": "The system is an in-flight configuration warning; ground logic usually inhibits it.",
+    "D": "Down-and-locked is the safe state and must not trigger the warning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-039",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of position indicating and warning switches on items like gear, flaps, and doors?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To move the component to the selected position."
+   },
+   {
+    "id": "B",
+    "text": "To record maintenance actions in the logbook."
+   },
+   {
+    "id": "C",
+    "text": "To increase hydraulic pressure when a component stalls."
+   },
+   {
+    "id": "D",
+    "text": "To sense the actual position of the component and drive cockpit indications (and warnings) that reflect its real state, not just the control handle position."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Position switches sense component position to drive indications and warnings."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Indication follows sensed position — that is why a gear can show unsafe even with the handle down, revealing a real disagreement.",
+   "whyOthersAreWrong": {
+    "A": "Actuation is done by motors/hydraulics; switches only sense and report position.",
+    "B": "Switches feed indications and warnings; logbook entries are made by people.",
+    "C": "Pressure control belongs to the hydraulic power system, not position switches."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-08-040",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VIII",
+  "faaSectionTitle": "Aircraft Instrument Systems",
+  "faaTopicCode": "AMA.VIII.D",
+  "faaTopicTitle": "Electronic Instruments and Warning Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VIII",
+    "title": "Aircraft Instrument Systems"
+   },
+   {
+    "code": "AMA.VIII.D",
+    "title": "Electronic Instruments and Warning Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A range arc on an engine instrument (e.g., green arc on an oil pressure gauge) tells the operator what?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The normal operating range for that parameter; operation is expected to stay within the green, with red lines/marks showing limits that must not be exceeded."
+   },
+   {
+    "id": "B",
+    "text": "The range in which the instrument itself is calibrated to be accurate."
+   },
+   {
+    "id": "C",
+    "text": "The range used only during engine run-up checks."
+   },
+   {
+    "id": "D",
+    "text": "A decorative standard required on all round gauges."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-H-8083-31B, Chapter 10",
+    "note": "Green arcs mark normal operating ranges; red marks indicate operating limits on instruments."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VIII - Aircraft Instrument Systems",
+    "topic": "AMA.VIII.D",
+    "locator": "FAA-S-ACS-1 AMA.VIII.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Instrument markings translate the type certificate limitations into at-a-glance guidance on every flight.",
+   "whyOthersAreWrong": {
+    "B": "Arcs describe engine operating limits, not the gauge's calibration accuracy band.",
+    "C": "Markings apply in all operation, not just run-up.",
+    "D": "Markings are functional operating information defined by the aircraft's limitations."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

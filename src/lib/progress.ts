@@ -53,9 +53,11 @@ export type ProgressWorld = {
 
 export const PROGRESS_AGENCIES: ProgressAgency[] = [
   { key: 'ame', nameKey: 'pgAgencyAme', emblem: '/emblems/ame.png' },
+  // FAA One lançou em 30/nov/2026 — a agência entra no registro com as
+  // três provas em PROGRESS_WORLDS (agency 'faa').
+  { key: 'faa', nameKey: 'pgAgencyFaa', emblem: '/emblems/faa.png' },
   // Futuro (quando os irmãos lançarem — as licenças entram em
-  // PROGRESS_WORLDS com agency 'faa' | 'anac' | 'easa'):
-  // { key: 'faa', nameKey: 'pgAgencyFaa', emblem: '/emblems/faa.png' },
+  // PROGRESS_WORLDS com agency 'anac' | 'easa'):
   // { key: 'anac', nameKey: 'pgAgencyAnac', emblem: '/emblems/anac.png' },
   // { key: 'easa', nameKey: 'pgAgencyEasa', emblem: '/emblems/easa.png' },
 ];
@@ -103,6 +105,33 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     nameKey: 'rkWorldRegs',
     modules: [
       { moduleId: 'regs', deckLicense: 'regs', deckModule: 'core', nameKey: 'pgModRegs' },
+    ],
+  },
+  // FAA One (30/nov/2026): cada prova é um mundo de UM módulo (o deck da
+  // própria prova) — progresso isolado por (faa, prova), como o desenho
+  // desta página sempre previu.
+  {
+    key: 'faa-general',
+    agency: 'faa',
+    nameKey: 'rkWorldFaaGeneral',
+    modules: [
+      { moduleId: 'general', deckLicense: 'faa-general', deckModule: 'general', nameKey: 'pgModFaaGeneral' },
+    ],
+  },
+  {
+    key: 'faa-airframe',
+    agency: 'faa',
+    nameKey: 'rkWorldFaaAirframe',
+    modules: [
+      { moduleId: 'airframe', deckLicense: 'faa-airframe', deckModule: 'airframe', nameKey: 'pgModFaaAirframe' },
+    ],
+  },
+  {
+    key: 'faa-powerplant',
+    agency: 'faa',
+    nameKey: 'rkWorldFaaPowerplant',
+    modules: [
+      { moduleId: 'powerplant', deckLicense: 'faa-powerplant', deckModule: 'powerplant', nameKey: 'pgModFaaPowerplant' },
     ],
   },
 ];

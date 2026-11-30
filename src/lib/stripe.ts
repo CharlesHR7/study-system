@@ -25,6 +25,15 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   'fam-a330': 'STRIPE_PRICE_FAM_A330',
   'fam-b727': 'STRIPE_PRICE_FAM_B727',
   'fam-a350': 'STRIPE_PRICE_FAM_A350',
+  // FAA One (LIVE 30/nov/2026): um passe por prova escrita + o pacote
+  // A&P (as três). Espelha os preços do AME One (fundador C$98,40 /
+  // regular C$128,20 por prova; pacote C$198,40 / C$248,20 — decisão de
+  // espelhar registrada no upgrade-backlog). Sem a env definida, o
+  // checkout responde "price not configured" (degrada bem, padrão FAM).
+  'faa-general': 'STRIPE_PRICE_FAA_GENERAL',
+  'faa-airframe': 'STRIPE_PRICE_FAA_AIRFRAME',
+  'faa-powerplant': 'STRIPE_PRICE_FAA_POWERPLANT',
+  'faa-bundle': 'STRIPE_PRICE_FAA_BUNDLE',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).
@@ -43,20 +52,25 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   balloons: 'STRIPE_PRICE_BALLOONS_MONTHLY',
   regs: 'STRIPE_PRICE_REGS_MONTHLY',
   bundle: 'STRIPE_PRICE_BUNDLE_MONTHLY',
+  // FAA One mensal fundador (espelho do AME: C$11,20 por prova,
+  // C$21,20 o pacote A&P).
+  'faa-general': 'STRIPE_PRICE_FAA_GENERAL_MONTHLY',
+  'faa-airframe': 'STRIPE_PRICE_FAA_AIRFRAME_MONTHLY',
+  'faa-powerplant': 'STRIPE_PRICE_FAA_POWERPLANT_MONTHLY',
+  'faa-bundle': 'STRIPE_PRICE_FAA_BUNDLE_MONTHLY',
 };
 
 // As 5 licenças: o bundle libera todas (decisão do Charles, 28/nov/2026:
 // bundle inclui REGS) e o logbook avulso marca o logbook em todas.
 export const ALL_LICENCES = ['m', 'e', 's', 'balloons', 'regs'];
 
-// FAA One (hidden skeleton): the future "A&P Bundle" = the three FAA
-// written exams. Lib-level constant ONLY — deliberately ABSENT from
-// LICENCE_PRICE_ENV and LICENCE_MONTHLY_PRICE_ENV above, so checkout
-// rejects these ids ("Invalid licence or price not configured" /
-// "Monthly plan is not available for this product"), so no checkout
-// session carrying an FAA licence in its metadata can ever be created
-// for the webhook to grant; the bundle/logbook webhook paths iterate
-// ALL_LICENCES only. No Stripe products exist yet.
+// FAA One: o "A&P Bundle" (licence 'faa-bundle' no checkout) concede as
+// três provas escritas — o webhook usa esta lista como alvo do pacote.
+// Os ids individuais estão nos mapas de preço acima desde o lançamento
+// (30/nov/2026); os produtos/preços LIVE no Stripe são criados pelo dono
+// (a chave live mora só na Vercel) — sem as envs STRIPE_PRICE_FAA_*, o
+// checkout degrada pra "price not configured", como o FAM antes dos
+// preços existirem.
 export const ALL_FAA_LICENCES = ['faa-general', 'faa-airframe', 'faa-powerplant'];
 
 // ANAC One (hidden skeleton): the four ANAC tracks — the Básico common

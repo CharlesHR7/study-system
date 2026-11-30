@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "FAA-AIR-11-001",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a DC generator, the component that converts the AC produced in the armature loops into a DC output is the",
+  "options": [
+   {
+    "id": "A",
+    "text": "slip ring assembly, which passes AC unchanged to the brushes."
+   },
+   {
+    "id": "B",
+    "text": "field frame, which stores the output as a magnetic field."
+   },
+   {
+    "id": "C",
+    "text": "commutator, whose insulated segments reverse the brush connections each half revolution."
+   },
+   {
+    "id": "D",
+    "text": "voltage regulator, which clips the negative half of each cycle."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "A DC generator uses a commutator to change armature AC into DC output."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The rotating loops generate AC. The commutator — split, insulated segments contacted by stationary brushes — switches the connections so current in the external circuit always flows in one direction.",
+   "whyOthersAreWrong": {
+    "A": "Slip rings deliver AC as produced; they do not rectify it.",
+    "B": "The field frame provides the magnetic field and support; it does not convert AC to DC.",
+    "D": "The regulator controls field current and output level; rectification is done mechanically by the commutator."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-002",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Aircraft DC generators and alternators are normally rated at about 14 or 28 volts because they must",
+  "options": [
+   {
+    "id": "A",
+    "text": "produce slightly more than the 12- or 24-volt battery voltage so the battery can be charged."
+   },
+   {
+    "id": "B",
+    "text": "exactly match battery voltage so no charging current can flow."
+   },
+   {
+    "id": "C",
+    "text": "produce double battery voltage to overcome wiring resistance."
+   },
+   {
+    "id": "D",
+    "text": "match the starter motor voltage, which is always 14 or 28 volts."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Generator rating (14/28 V) is slightly higher than the 12/24 V battery it must charge."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "System voltage is set by the battery selected (12 or 24 V). The generating source is rated slightly higher — about 14 or 28 V — so it can both carry the loads and recharge the battery.",
+   "whyOthersAreWrong": {
+    "B": "Equal voltage would give no charging; generator output must be slightly higher than battery voltage.",
+    "C": "Ratings are 14/28 V against 12/24 V batteries — only slightly higher, not double.",
+    "D": "The rating follows the battery/system voltage choice, not the starter."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-003",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The purpose of a voltage regulator (generator control unit) in an aircraft DC system is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "control generator field current so output stays within limits as engine speed and electrical load change."
+   },
+   {
+    "id": "B",
+    "text": "convert generator AC output into DC for the bus."
+   },
+   {
+    "id": "C",
+    "text": "step bus voltage up for starting and down for cruise."
+   },
+   {
+    "id": "D",
+    "text": "disconnect the battery whenever the generator is online."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Voltage regulation is achieved by controlling generator field current."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Generator output is governed by field strength. The regulator samples output against a reference and adjusts field current — more field current, more output — holding voltage within its set range.",
+   "whyOthersAreWrong": {
+    "B": "Rectification is done by the commutator (generator) or diodes (alternator), not the regulator.",
+    "C": "The regulator does not transform voltage; it adjusts field excitation.",
+    "D": "The battery normally stays connected to the bus as a buffer and emergency source."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-004",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Battery fumes and gases in an aircraft battery installation must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "sealed inside the battery box to keep them away from structure."
+   },
+   {
+    "id": "B",
+    "text": "dispersed by a venting system that flushes air through the enclosure to a safe overboard discharge point."
+   },
+   {
+    "id": "C",
+    "text": "routed into the cabin ventilation system for dilution."
+   },
+   {
+    "id": "D",
+    "text": "collected in the sump jar, which neutralizes all gases as well as liquid."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Battery venting disperses fumes/gases overboard with a positive pressure differential."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Battery venting uses ram pressure to flush fresh air through the case or enclosure to a safe overboard point, with a positive pressure differential and no traps for overflow fluid or condensation.",
+   "whyOthersAreWrong": {
+    "A": "Trapped gases can form an explosive mixture and contaminate the compartment; they must be vented overboard.",
+    "C": "Battery gases must never be discharged into occupied areas.",
+    "D": "The sump jar handles electrolyte overflow on the discharge side; gas dispersal is the vent system's job."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-005",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An inverter installed on an aircraft that has only a DC generating system is used to",
+  "options": [
+   {
+    "id": "A",
+    "text": "convert AC power into DC power for battery charging."
+   },
+   {
+    "id": "B",
+    "text": "increase DC voltage to crank the starter motor."
+   },
+   {
+    "id": "C",
+    "text": "convert DC power into AC power for equipment that requires AC."
+   },
+   {
+    "id": "D",
+    "text": "regulate generator field current during overvoltage."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Inverters convert DC to AC, commonly supplying 26 V and 115 V AC buses."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Inverters supply AC where only a small amount is needed, or as a backup AC source. Modern solid-state units commonly feed 26-volt and 115-volt AC buses from DC input.",
+   "whyOthersAreWrong": {
+    "A": "That conversion is done by a transformer-rectifier or alternator diodes, not an inverter.",
+    "B": "Inverters produce AC; they are not DC boosters for starting.",
+    "D": "Field regulation is the regulator/GCU function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-006",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When removing an aircraft battery, the correct lead sequence — and the reason for it — is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "remove the positive lead first, so the ground lead can carry away any spark."
+   },
+   {
+    "id": "B",
+    "text": "remove both leads simultaneously with one insulated tool."
+   },
+   {
+    "id": "C",
+    "text": "remove the ground lead last, after taping the positive terminal."
+   },
+   {
+    "id": "D",
+    "text": "remove the ground lead first, so a tool touching structure while working on the hot terminal cannot complete a short circuit."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Remove the battery ground lead first; connect it last on installation."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Insulate the terminals during handling, remove the grounding lead first on removal, and connect the grounding lead last on installation. This minimizes the risk of shorting the hot terminal and causing a damaging high-energy discharge.",
+   "whyOthersAreWrong": {
+    "A": "With the ground still connected, a tool bridging the hot terminal to structure would short the battery.",
+    "B": "Leads are removed one at a time; the ground lead comes off first.",
+    "C": "Installation is the reverse: the ground lead is connected last, for the same short-circuit reason."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-007",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An overvoltage protection circuit protects the aircraft electrical system by",
+  "options": [
+   {
+    "id": "A",
+    "text": "shorting the generator output to ground until voltage falls."
+   },
+   {
+    "id": "B",
+    "text": "disconnecting all electrical loads from the bus bar."
+   },
+   {
+    "id": "C",
+    "text": "opening the relay that controls field excitation current when sampled voltage exceeds the reference limit."
+   },
+   {
+    "id": "D",
+    "text": "increasing field current so the regulator can regain control."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Overvoltage protection opens the field excitation relay."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The overvoltage circuit compares sampled generator voltage with a reference. On an overvoltage it opens the field relay, de-exciting the generator so its output collapses before equipment is damaged.",
+   "whyOthersAreWrong": {
+    "A": "Shorting the output would damage the generator; protection works by removing excitation.",
+    "B": "Loads are not shed by the overvoltage circuit; the faulty source is taken offline.",
+    "D": "Overvoltage is corrected by reducing or removing field current, never by increasing it."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-008",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a split-bus distribution system on a twin-engine transport aircraft, the two engine-driven generators",
+  "options": [
+   {
+    "id": "A",
+    "text": "are paralleled on a synchronizing bus at all times in flight."
+   },
+   {
+    "id": "B",
+    "text": "both feed one common bus, with the APU generator feeding the second bus."
+   },
+   {
+    "id": "C",
+    "text": "take turns powering both buses through a rotating contactor."
+   },
+   {
+    "id": "D",
+    "text": "each power only their own main AC bus, and the buses are kept isolated because the generator outputs are not phase regulated."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Split-bus: each generator powers its own bus; buses stay isolated to avoid out-of-phase paralleling."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Split-bus systems isolate the buses so two generators never power the same bus simultaneously — out-of-phase generators on one bus would damage the system. Bus tie breakers let one generator feed both buses after a failure.",
+   "whyOthersAreWrong": {
+    "A": "That describes a parallel system; a split-bus system keeps the buses isolated.",
+    "B": "In split-bus operation each generator feeds its own bus; no bus is fed by two generators at once.",
+    "C": "Bus tie breakers reconfigure the system after a failure; there is no rotating sharing arrangement."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-009",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before engine-driven generators may be paralleled on a synchronizing (sync) bus, they must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "adjusted to exactly equal voltage only; phase does not matter for AC machines."
+   },
+   {
+    "id": "B",
+    "text": "adjusted so their outputs are in phase — reaching positive and negative peaks at the same time."
+   },
+   {
+    "id": "C",
+    "text": "disconnected from their loads so they can synchronize unloaded."
+   },
+   {
+    "id": "D",
+    "text": "run at slightly different frequencies to share load evenly."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Paralleled AC generators must be in phase on the synchronizing bus."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "In a parallel system all generators share the loads through the sync bus, so their frequencies must be adjusted and held in phase throughout the flight. A failed generator is simply isolated and flight continues.",
+   "whyOthersAreWrong": {
+    "A": "Voltage matching alone is insufficient; out-of-phase paralleling can damage the system.",
+    "C": "Paralleling is done with the generators supplying the buses through the sync bus, not unloaded.",
+    "D": "Paralleled generators must maintain the same frequency and phase."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-010",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "External (ground) power is commonly used during maintenance and starting in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "recharge a fully discharged battery to full capacity in a few minutes."
+   },
+   {
+    "id": "B",
+    "text": "operate aircraft systems and crank the engine without discharging the aircraft battery."
+   },
+   {
+    "id": "C",
+    "text": "replace the battery, which must be removed before external power is connected."
+   },
+   {
+    "id": "D",
+    "text": "test the generator regulators with the engines shut down."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "External power runs loads and starting without discharging the aircraft battery."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The external power receptacle, relay/solenoid and bus wiring let ground power run electrical loads and power the starter — often when the battery is weak — while preserving the ship's battery.",
+   "whyOthersAreWrong": {
+    "A": "External power runs loads and starting; it is not a rapid battery charger.",
+    "C": "The battery normally stays installed; on many aircraft the battery master must be closed to use external power for loads or starting.",
+    "D": "Regulators are exercised by the generating system itself, not by ground power."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-011",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A constant-speed drive (CSD) between the engine and an AC alternator is required because",
+  "options": [
+   {
+    "id": "A",
+    "text": "alternator voltage, not frequency, varies directly with engine rpm."
+   },
+   {
+    "id": "B",
+    "text": "the alternator must be slowed down to protect its bearings at high engine rpm."
+   },
+   {
+    "id": "C",
+    "text": "alternator frequency is set by rotational speed, and the CSD holds that speed constant at about 400 Hz output despite changing engine rpm."
+   },
+   {
+    "id": "D",
+    "text": "DC buses cannot accept power unless the alternator turns at constant speed."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "A CSD/IDG holds alternator speed constant so output stays near 400 Hz."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "AC alternators must turn at a specific speed to hold approximately 400 Hz. The hydraulic CSD — or an IDG when combined with the alternator in one unit — keeps output speed, and therefore frequency, constant from just above idle to maximum engine rpm.",
+   "whyOthersAreWrong": {
+    "A": "Both vary, but the CSD exists specifically to hold frequency constant.",
+    "B": "The CSD is a hydraulic speed control, not a bearing protection device.",
+    "D": "DC is produced through transformer-rectifiers; the constant-speed requirement is about AC frequency."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-012",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If generator No. 1 fails in a split-bus system, the automatic sequence that keeps AC bus 1 powered is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the GCU opens generator breaker 1, then the BPCU closes the bus tie breakers so generator 2 feeds bus 1 until the APU generator can take it over."
+   },
+   {
+    "id": "B",
+    "text": "both generator breakers open and the battery supplies AC bus 1 directly."
+   },
+   {
+    "id": "C",
+    "text": "generator 2 is paralleled onto bus 1 while generator 1 remains connected."
+   },
+   {
+    "id": "D",
+    "text": "the ram air turbine deploys immediately and takes over bus 1 permanently."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Split-bus failure response: GB opens, BPCU closes bus tie breakers, APU generator later restores split operation."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The GCU disconnects the failed generator, the BPCU closes BTB 1 and BTB 2 so the remaining generator feeds both buses, and once the APU generator is online the system is re-split with each source on its own bus.",
+   "whyOthersAreWrong": {
+    "B": "A battery supplies DC; AC bus 1 is re-fed from the other generator through the bus ties (essential AC can come via the static inverter).",
+    "C": "The failed generator is disconnected first; two generators are never left on the same bus in a split-bus system.",
+    "D": "The emergency generator is a later backup; the first reconfiguration uses generator 2 via the bus tie breakers."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-013",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.A",
+  "faaTopicTitle": "Generation and Distribution",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.A",
+    "title": "Generation and Distribution"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with a rotary (motor-generator) inverter, a modern static inverter is",
+  "options": [
+   {
+    "id": "A",
+    "text": "a solid-state device with no rotating parts that converts DC to AC electronically."
+   },
+   {
+    "id": "B",
+    "text": "a DC motor driving an AC generator on a common shaft."
+   },
+   {
+    "id": "C",
+    "text": "limited to producing DC output for emergency buses."
+   },
+   {
+    "id": "D",
+    "text": "used only to drive the constant-speed drive hydraulics."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Static inverters are solid-state DC-to-AC converters with no rotating parts."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.A",
+    "locator": "FAA-S-ACS-1 AMA.XI.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Modern inverters are solid-state: electronic circuitry converts DC input into AC output for the AC buses, with no rotating machinery. In a split-bus aircraft the static inverter, powered from the hot battery bus, feeds essential AC loads if all AC generators are lost.",
+   "whyOthersAreWrong": {
+    "B": "That is the rotary inverter arrangement; static inverters have no moving parts.",
+    "C": "Static inverters produce AC — e.g., essential AC from the hot battery bus when all AC generators fail.",
+    "D": "Inverters are electrical conversion devices, unrelated to CSD hydraulics."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-014",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the American Wire Gauge (AWG) system, as the gauge number increases, the wire",
+  "options": [
+   {
+    "id": "A",
+    "text": "diameter becomes smaller."
+   },
+   {
+    "id": "B",
+    "text": "diameter becomes larger."
+   },
+   {
+    "id": "C",
+    "text": "becomes stranded instead of solid."
+   },
+   {
+    "id": "D",
+    "text": "insulation voltage rating increases."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "AWG: higher gauge number means smaller wire diameter."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "AWG sizes run from 40 up to 0000; diameters get smaller as gauge numbers get larger. Larger wires are usually stranded for flexibility, and total area is found from strand area times the number of strands.",
+   "whyOthersAreWrong": {
+    "B": "The scale runs the other way: larger number, smaller wire.",
+    "C": "Gauge number describes size only, not construction.",
+    "D": "Insulation rating is a property of the insulation type, not the gauge number."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-015",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Aircraft conductors are normally stranded rather than solid because stranded wire",
+  "options": [
+   {
+    "id": "A",
+    "text": "carries more current than a solid wire of the same gauge in all cases."
+   },
+   {
+    "id": "B",
+    "text": "better resists fatigue breakage from in-flight vibration and flexing."
+   },
+   {
+    "id": "C",
+    "text": "eliminates the need for insulation."
+   },
+   {
+    "id": "D",
+    "text": "can be soldered without any flux or coating."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Stranded conductors are used to minimize fatigue breakage from vibration and flexing."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook states the reason directly in principle: because of in-flight vibration and flexing, round conductor wire should be stranded to minimize fatigue breakage.",
+   "whyOthersAreWrong": {
+    "A": "Current capacity depends on total cross-sectional area, not stranding alone.",
+    "C": "Stranded conductors still require insulation.",
+    "D": "Aircraft conductors are plated (tin, silver, nickel) partly because bare copper oxidizes and resists soldering."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-016",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wire identification markings on a directly marked wire should be placed",
+  "options": [
+   {
+    "id": "A",
+    "text": "at each end of the wire and at intervals of no more than 15 inches along its length."
+   },
+   {
+    "id": "B",
+    "text": "only at the connector end, to keep the run uncluttered."
+   },
+   {
+    "id": "C",
+    "text": "every 6 feet, matching the indirect sleeve spacing."
+   },
+   {
+    "id": "D",
+    "text": "only on wires longer than 7 inches, with no interval requirement."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Direct wire marking: each end and at 15-inch maximum intervals."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Direct markings go at each end and at 15-inch maximum intervals. Wires under 3 inches need no identification; wires 3 to 7 inches are identified once, in the center.",
+   "whyOthersAreWrong": {
+    "B": "Markings are required at both ends and along the run.",
+    "C": "Six feet is the maximum interval for printed sleeves in indirect marking; direct markings are at 15-inch maximum intervals.",
+    "D": "Wires 3–7 inches long still require identification (centered); the 15-inch interval rule applies along longer wires."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-017",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Splices in a wire bundle should be staggered so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "each splice carries an equal share of the bundle current."
+   },
+   {
+    "id": "B",
+    "text": "the splices can all be inspected through one access panel."
+   },
+   {
+    "id": "C",
+    "text": "electromagnetic interference between splices is cancelled."
+   },
+   {
+    "id": "D",
+    "text": "the bundle diameter does not grow at one point and cause congestion or prevent the bundle fitting its designated space."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Bundle splices are staggered to avoid increasing bundle size at one point."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Staggering keeps splices from stacking at one station, which would fatten the bundle, block its routing space, and hinder maintenance.",
+   "whyOthersAreWrong": {
+    "A": "Splices are in individual wires; staggering is a physical, not load-sharing, requirement.",
+    "B": "Splices must be located for periodic inspection, but staggering itself is about bundle size and congestion.",
+    "C": "Staggering is not an EMI technique; shielding addresses EMI."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-018",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A drip loop is formed in wiring entering a connector, junction box, or equipment so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "fluids and condensation run down to the bottom of the loop and drip away instead of entering the device."
+   },
+   {
+    "id": "B",
+    "text": "the wire has extra length for two future reterminations."
+   },
+   {
+    "id": "C",
+    "text": "vibration is absorbed before it reaches the terminal."
+   },
+   {
+    "id": "D",
+    "text": "the wire is kept at least 6 inches from fluid lines."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Drip loops keep fluids/condensation from running into connectors and boxes."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Wires should enter equipment upward where practicable, with a trap or drip loop so moisture travelling along the wire collects at the loop bottom and drips or evaporates rather than reaching the connector or box.",
+   "whyOthersAreWrong": {
+    "B": "That extra length is the slack allowance, provided in addition to the drip loop.",
+    "C": "Slack and clamping handle vibration; the drip loop is a moisture control feature.",
+    "D": "Separation from fluid lines is a routing rule; it is not the purpose of a drip loop."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-019",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pre-insulated crimp terminals are preferred for aircraft wiring, and a correct crimp is one in which",
+  "options": [
+   {
+    "id": "A",
+    "text": "the deepest possible crimp is used, since tighter is always better."
+   },
+   {
+    "id": "B",
+    "text": "crimp depth suits the wire size — deep enough to grip firmly without cutting strands, applied with a calibrated tool with the proper positioner."
+   },
+   {
+    "id": "C",
+    "text": "the barrel is soldered after crimping to guarantee conductivity."
+   },
+   {
+    "id": "D",
+    "text": "any pliers may be used provided the terminal feels tight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Crimp depth must match wire size; too deep cuts strands, too shallow causes high resistance."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Crimp tools crimp the barrel to the conductor and form the insulation support at the same time. Too deep cuts strands; too shallow leaves a loose joint that corrodes and gains resistance.",
+   "whyOthersAreWrong": {
+    "A": "Too deep a crimp can break or cut individual strands.",
+    "C": "Crimp terminals conforming to MIL-T-7928 are solderless; the crimp itself must provide the connection.",
+    "D": "A high-quality crimping tool with wire-size positioners is essential; loose crimps corrode and develop high resistance."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-020",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When selecting a wire size for a power run, the acceptable size is the one that satisfies current-carrying capacity together with",
+  "options": [
+   {
+    "id": "A",
+    "text": "minimum weight only, since voltage drop is corrected by the regulator."
+   },
+   {
+    "id": "B",
+    "text": "allowable voltage drop in the line and sufficient mechanical strength for service conditions."
+   },
+   {
+    "id": "C",
+    "text": "the largest conduit already installed on the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "matching the color code of the circuit it replaces."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Wire size selection considers current capacity, allowable voltage drop, and mechanical strength."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Sizing weighs power (I²R) loss and heating, the IR drop's effect on voltage regulation at the load, and mechanical strength — a compromise between electrical performance and conductor weight.",
+   "whyOthersAreWrong": {
+    "A": "Voltage drop at the load is a primary sizing limit and is not corrected by the regulator.",
+    "C": "Conduit is sized to the bundle (about 25% larger ID), not the other way around.",
+    "D": "Color/identification does not determine conductor size."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-021",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A single wire's free-air current rating cannot be applied directly to the same wire installed in a harness because",
+  "options": [
+   {
+    "id": "A",
+    "text": "bundle wires are always one gauge smaller than marked."
+   },
+   {
+    "id": "B",
+    "text": "bundled wires dissipate heat less effectively, so the current must be derated for bundle size and loading, and further derated at altitude."
+   },
+   {
+    "id": "C",
+    "text": "harness wires carry AC only, which has higher losses."
+   },
+   {
+    "id": "D",
+    "text": "the insulation rating doubles when wires are bundled."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Harness installation requires bundle derating, plus altitude derating."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Free-air curves assume one copper wire alone. In a bundle, mutual heating forces a reduction set by the number of wires and the percentage of bundle capacity used; reduced heat loss at altitude requires an additional derating factor.",
+   "whyOthersAreWrong": {
+    "A": "Marking reflects actual size; the derating is thermal, not a marking error.",
+    "C": "Derating applies regardless of current type; it is about heat dissipation.",
+    "D": "Bundling lowers, not raises, the allowable current for a given temperature rise."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-022",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Regarding splices in a single wire segment between two disconnect points, the general rule is",
+  "options": [
+   {
+    "id": "A",
+    "text": "no more than one splice per segment, with limited exceptions such as attaching to a potted connector's spare pigtail or adjusting wire size to a contact crimp barrel."
+   },
+   {
+    "id": "B",
+    "text": "up to three splices, provided they are staggered."
+   },
+   {
+    "id": "C",
+    "text": "splices are permitted anywhere, including within 12 inches of a termination."
+   },
+   {
+    "id": "D",
+    "text": "splicing is prohibited in all aircraft wiring without exception."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Maximum one splice per wire segment between disconnect points."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "One splice maximum per wire segment between connectors/disconnects, splices kept to a minimum, none within 12 inches of a termination (except the listed cases), and engineering approval for splices within bundles.",
+   "whyOthersAreWrong": {
+    "B": "Staggering applies across different wires in a bundle; one wire segment is limited to one splice.",
+    "C": "Splices should not be used within 12 inches of a termination device, apart from the stated exceptions.",
+    "D": "Splicing is permitted when it does not degrade reliability, kept to a minimum and avoided in extreme-vibration locations."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-023",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The minimum bend radius for a wire group or bundle is generally",
+  "options": [
+   {
+    "id": "A",
+    "text": "3 times the bundle diameter in all installations."
+   },
+   {
+    "id": "B",
+    "text": "10 times the outside diameter of the largest wire or cable in the bundle."
+   },
+   {
+    "id": "C",
+    "text": "6 times the diameter, the same as for coaxial cable."
+   },
+   {
+    "id": "D",
+    "text": "equal to the bundle diameter, provided the insulation is flexible."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Minimum bundle bend radius is 10× the largest wire/cable diameter."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "General minimum is 10× the largest cable's outside diameter; 3× is permitted only where wires break out at terminations and are suitably supported, and RF cables have their own 6× minimum.",
+   "whyOthersAreWrong": {
+    "A": "Three times is allowed only at terminal breakouts where the wire is suitably supported.",
+    "C": "Six times is the minimum for RF (coaxial/triaxial) cables specifically.",
+    "D": "That would kink and damage conductors and insulation; the general minimum is 10×."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-024",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wiring must be routed relative to lines carrying flammable fluids so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "it runs below the lines so leaking fluid drips away from the wiring."
+   },
+   {
+    "id": "B",
+    "text": "it may touch the line if both are clamped to the same structure."
+   },
+   {
+    "id": "C",
+    "text": "it runs above those lines with 6 inches or more separation where possible, and never less than the specified minimums when positively clamped."
+   },
+   {
+    "id": "D",
+    "text": "separation does not matter if the wire is shielded."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Route wiring above flammable-fluid lines, 6 in. separation preferred; 2 in. minimum (1/2 in. if positively clamped)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "An arcing fault can puncture a metallic flammable-fluid line and start a fire. Route wiring above such lines with 6 inches or more separation when possible; absolute minimums are 2 inches unclamped, or 1/2 inch when positively clamped.",
+   "whyOthersAreWrong": {
+    "A": "Wiring goes above fluid lines; a leak or arc fault must not let fluid reach wiring or let arcing puncture a line.",
+    "B": "Even clamped installations must maintain at least 1/2-inch separation.",
+    "D": "Shielding is for EMI; physical separation from flammable-fluid lines is still required."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-025",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Environmentally resistant (MS-type) circular connectors are selected for locations",
+  "options": [
+   {
+    "id": "A",
+    "text": "inside pressurized cabins only, where the environment is controlled."
+   },
+   {
+    "id": "B",
+    "text": "where frequent disconnection is never required."
+   },
+   {
+    "id": "C",
+    "text": "subject to fluids, vibration, heat, mechanical shock, or corrosive elements."
+   },
+   {
+    "id": "D",
+    "text": "only where coaxial contacts are needed."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Environment-resistant connectors are used where fluids, vibration, heat, shock, or corrosion are present."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Connector choice follows the environment: environmentally resistant connectors where fluids, vibration, heat, shock, or corrosion are expected; firewall-class connectors must also block fire penetration and keep functioning for a specified time.",
+   "whyOthersAreWrong": {
+    "A": "Hermetic connectors serve pressure-seal applications; environmental resistance is for harsh locations.",
+    "B": "Connectors exist to facilitate maintenance disconnection; environment-resistant types add protection for harsh areas.",
+    "D": "Coaxial capability is a contact option, not the defining purpose of environment-resistant connectors."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-026",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A conduit for a wire bundle should be selected with an inside diameter about",
+  "options": [
+   {
+    "id": "A",
+    "text": "25 percent larger than the maximum diameter of the wire bundle."
+   },
+   {
+    "id": "B",
+    "text": "equal to the bundle diameter for a snug, chafe-free fit."
+   },
+   {
+    "id": "C",
+    "text": "twice the bundle diameter to allow airflow cooling."
+   },
+   {
+    "id": "D",
+    "text": "10 percent smaller, compressing the bundle to prevent movement."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Conduit ID should be about 25% larger than the maximum bundle diameter."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Conduit primarily provides mechanical protection. Sizing the ID about 25% larger than the bundle eases installation and maintenance and allows for possible future circuit expansion; drain holes are provided at the lowest point of a run.",
+   "whyOthersAreWrong": {
+    "B": "A snug fit leaves no room for maintenance or future circuit expansion.",
+    "C": "Oversizing is not required; the rule is about 25 percent larger.",
+    "D": "Compressing a bundle damages insulation; conduit protects, it does not clamp the wires."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-027",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.B",
+  "faaTopicTitle": "Wiring Practices",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.B",
+    "title": "Wiring Practices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A technician must repair a broken aluminum conductor wire in service. The correct action is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "use the same crimped-splice emergency repair permitted for copper wire."
+   },
+   {
+    "id": "B",
+    "text": "not make a temporary splice — damaged aluminum wire must not be temporarily spliced; follow the manufacturer's instructions for a proper repair."
+   },
+   {
+    "id": "C",
+    "text": "solder the aluminum strands together and pot the joint."
+   },
+   {
+    "id": "D",
+    "text": "twist the strands together and cover with shrink sleeving."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Damaged aluminum wire must not be temporarily spliced; emergency splice repairs apply to copper only."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.B",
+    "locator": "FAA-S-ACS-1 AMA.XI.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook's emergency splicing repairs are explicitly for copper wire and are temporary in any case. Damaged aluminum wire must not be temporarily spliced, and some manufacturers prohibit splicing altogether — their instructions govern.",
+   "whyOthersAreWrong": {
+    "A": "Emergency splice repairs (crimped splice, cut-off terminal lugs, solder-and-pot) apply to copper wire only.",
+    "C": "Solder-and-pot is one of the temporary copper repairs; it is not permitted on aluminum.",
+    "D": "A twisted joint is not an approved repair for any aircraft power wire."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-028",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.C",
+  "faaTopicTitle": "Circuit Protection and Switching",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.C",
+    "title": "Circuit Protection and Switching"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A trip-free circuit breaker is one that",
+  "options": [
+   {
+    "id": "A",
+    "text": "resets itself automatically once the fault clears."
+   },
+   {
+    "id": "B",
+    "text": "can be held in the ON position to keep a circuit powered during a fault."
+   },
+   {
+    "id": "C",
+    "text": "opens the circuit on overload or fault regardless of the position of its operating control — it cannot be held closed against a fault."
+   },
+   {
+    "id": "D",
+    "text": "trips only when the pilot pulls it manually."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Trip-free breakers open on fault regardless of control position."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-S-ACS-1 AMA.XI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "All resettable aircraft circuit breakers must be trip-free: the contacts open on a fault even if the control is held. After a trip, find and remove the fault before resetting; one reset is acceptable if it trips for no apparent reason, but a second trip means troubleshoot first.",
+   "whyOthersAreWrong": {
+    "A": "Automatic-reset breakers should not be used as circuit protection devices in aircraft.",
+    "B": "That is the opposite of trip-free operation.",
+    "D": "A circuit breaker is automatically operated on overload or short circuit; manual pulling is an additional feature."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-029",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.C",
+  "faaTopicTitle": "Circuit Protection and Switching",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.C",
+    "title": "Circuit Protection and Switching"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fuse protects a circuit because its metal strip",
+  "options": [
+   {
+    "id": "A",
+    "text": "expands and pushes the contacts apart mechanically."
+   },
+   {
+    "id": "B",
+    "text": "changes resistance gradually to limit current to a safe value."
+   },
+   {
+    "id": "C",
+    "text": "absorbs voltage spikes and then recovers for reuse."
+   },
+   {
+    "id": "D",
+    "text": "has a low melting point and melts open when current exceeds the fuse rating, stopping current flow."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "A fuse opens when its low-melting-point strip melts on overcurrent."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-S-ACS-1 AMA.XI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The fuse sits in series so all circuit current passes through it. Its lead/tin/copper strip heats and breaks on overcurrent. Fast-acting types open quickly; slow-blow types tolerate brief surges and open on continued overload.",
+   "whyOthersAreWrong": {
+    "A": "A fuse has no contacts or mechanism; the strip itself melts.",
+    "B": "A fuse does not throttle current; it opens the circuit completely when it blows.",
+    "C": "A fuse operates once and must be replaced, unlike a resettable breaker."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-030",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.C",
+  "faaTopicTitle": "Circuit Protection and Switching",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.C",
+    "title": "Circuit Protection and Switching"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Relays and solenoids (contactors) are used in aircraft electrical systems so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "heavy power cables can be run all the way to the flight deck switches."
+   },
+   {
+    "id": "B",
+    "text": "AC can be converted to DC at the bus."
+   },
+   {
+    "id": "C",
+    "text": "circuit protection is no longer needed on high-current circuits."
+   },
+   {
+    "id": "D",
+    "text": "a small control current can switch a much larger current, such as battery or starter current, through heavy contacts."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Contactors let a small switch current control heavy battery/starter currents."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-S-ACS-1 AMA.XI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A solenoid/contactor's coil, energized through the master or starter switch, closes heavy contacts that connect the battery or starter to the bus. Technicians may treat relay, solenoid, and contactor as synonymous for general purposes, with solenoids typically handling the highest currents.",
+   "whyOthersAreWrong": {
+    "A": "The point of a contactor is the opposite: short heavy runs, light control wiring to the switch.",
+    "B": "Relays switch circuits; they do not convert power.",
+    "C": "High-current circuits still require protection matched to the conductor."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-031",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.C",
+  "faaTopicTitle": "Circuit Protection and Switching",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.C",
+    "title": "Circuit Protection and Switching"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Circuit breakers or fuses should be located",
+  "options": [
+   {
+    "id": "A",
+    "text": "at the load end of the run, next to the equipment they protect."
+   },
+   {
+    "id": "B",
+    "text": "anywhere convenient, since only the device rating matters."
+   },
+   {
+    "id": "C",
+    "text": "as close as possible to the electrical power source (bus), and must open the circuit before the conductor is damaged."
+   },
+   {
+    "id": "D",
+    "text": "only in the flight deck, where the crew can reach them."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Circuit protection is installed as close as possible to the power source bus."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-S-ACS-1 AMA.XI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Conductors are protected by breakers or fuses placed as close as possible to the source bus, with characteristics matched so the protector opens before the wire emits smoke or is damaged.",
+   "whyOthersAreWrong": {
+    "A": "Protection belongs at the source end so the whole conductor run is protected.",
+    "B": "Location matters: the protector's time-current characteristic must fall below the conductor's damage curve.",
+    "D": "Flight-deck panels are common, but the governing rule is proximity to the power source bus."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-032",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.C",
+  "faaTopicTitle": "Circuit Protection and Switching",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.C",
+    "title": "Circuit Protection and Switching"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A switch's nominal current rating must be derated for a lamp (incandescent) load primarily because",
+  "options": [
+   {
+    "id": "A",
+    "text": "lamps operate at a higher voltage than other loads."
+   },
+   {
+    "id": "B",
+    "text": "lamp filaments store magnetic energy that arcs at opening."
+   },
+   {
+    "id": "C",
+    "text": "lamp circuits are always AC, and switches are rated for DC."
+   },
+   {
+    "id": "D",
+    "text": "lamps draw a high inrush current — up to about 15 times their continuous current — when first switched on, which can burn or weld the contacts."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Switches are derated for lamp loads because of high inrush current (about 15× continuous)."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-S-ACS-1 AMA.XI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Derating factors account for load behavior: high inrush in lamp circuits, arcing from stored magnetic energy in inductive circuits, and starting current plus stored energy in motor circuits. For a 28 V lamp load the derating factor is 8.",
+   "whyOthersAreWrong": {
+    "A": "The problem is inrush current at switch-on, not operating voltage.",
+    "B": "Stored magnetic energy arcing is the inductive-load problem; lamps are a resistive load with high cold inrush.",
+    "C": "Aircraft switches are derated by load type per the derating table, for both systems."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-033",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.C",
+  "faaTopicTitle": "Circuit Protection and Switching",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.C",
+    "title": "Circuit Protection and Switching"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The battery master switch on a light aircraft actually controls the battery circuit indirectly, because it",
+  "options": [
+   {
+    "id": "A",
+    "text": "carries the full battery current through its own contacts."
+   },
+   {
+    "id": "B",
+    "text": "energizes the battery solenoid (contactor), whose heavy contacts connect the battery to the distribution bus."
+   },
+   {
+    "id": "C",
+    "text": "opens the battery vent line when the system is off."
+   },
+   {
+    "id": "D",
+    "text": "disconnects the battery from its ground return inside the battery case."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "The master switch operates the battery contactor, which connects the battery to the bus."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-S-ACS-1 AMA.XI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "With the master switch on, current flows through the solenoid coil and the contactor contacts connect the battery to the bus — which is why the battery switch is called the master switch: it turns the whole system on or off.",
+   "whyOthersAreWrong": {
+    "A": "Master switch contacts could not handle battery/starter currents; the solenoid contacts carry them.",
+    "C": "The master switch is electrical only; it has no vent function.",
+    "D": "The battery stays grounded; the contactor makes and breaks the feed to the bus."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-034",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.C",
+  "faaTopicTitle": "Circuit Protection and Switching",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.C",
+    "title": "Circuit Protection and Switching"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Starter motors are controlled through a solenoid and wired with large cable located close to the battery because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the starter switch on the panel is rated for the full cranking current."
+   },
+   {
+    "id": "B",
+    "text": "long starter cables would pick up radio interference during cranking."
+   },
+   {
+    "id": "C",
+    "text": "a starter can draw 100 amperes or more, so the high-current path must be short and heavy."
+   },
+   {
+    "id": "D",
+    "text": "the solenoid steps battery voltage up to cranking voltage."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Starter circuits use a solenoid and short, heavy cable because cranking current can exceed 100 A."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-S-ACS-1 AMA.XI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Because cranking current is so high, the starter circuit is connected as close as practical to the battery, with the battery, solenoid, and starter installed near each other. The starter can be powered from the battery or from external power.",
+   "whyOthersAreWrong": {
+    "A": "Panel switches carry only the solenoid coil current.",
+    "B": "Interference is not the reason; current magnitude and voltage drop dictate the short, heavy run.",
+    "D": "A solenoid is a switch, not a voltage converter."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-035",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.C",
+  "faaTopicTitle": "Circuit Protection and Switching",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.C",
+    "title": "Circuit Protection and Switching"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A three-unit regulator for a DC generator combines a voltage regulator, a current limiter, and a reverse-current relay. The current limiter's job is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "disconnect the generator from the bus when battery current flows back into it."
+   },
+   {
+    "id": "B",
+    "text": "open its points and insert resistance in the field circuit when generator output current exceeds a safe value, protecting the generator from overload."
+   },
+   {
+    "id": "C",
+    "text": "hold bus voltage constant as load changes."
+   },
+   {
+    "id": "D",
+    "text": "limit battery charging current by disconnecting the battery."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "The current limiter reduces field current when generator output current exceeds its limit."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.C",
+    "locator": "FAA-S-ACS-1 AMA.XI.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "When output current reaches the limit, current-limiter points open and field current must pass through a resistor, reducing excitation and output. The three units divide the jobs: voltage regulation, overload (current) limiting, and reverse-current cutout.",
+   "whyOthersAreWrong": {
+    "A": "That is the reverse-current relay's function.",
+    "C": "Voltage holding is the voltage regulator section's function.",
+    "D": "The limiter acts on the generator field circuit; it does not disconnect the battery."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-036",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bonding is best defined as",
+  "options": [
+   {
+    "id": "A",
+    "text": "connecting every circuit's return wire to a single battery terminal."
+   },
+   {
+    "id": "B",
+    "text": "insulating conducting objects from the airframe to prevent corrosion."
+   },
+   {
+    "id": "C",
+    "text": "painting over joints to seal them against moisture."
+   },
+   {
+    "id": "D",
+    "text": "electrically connecting two or more conducting objects that are not otherwise adequately connected, providing a low-impedance path to structure."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Bonding electrically connects conducting objects not otherwise adequately connected."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Bonding provides low-impedance paths for RF returns, EMI reduction, static dissipation, and lightning conduction. Bonding connections are made after removing nonconducting finishes from the contact surface.",
+   "whyOthersAreWrong": {
+    "A": "That describes a return arrangement; bonding joins conducting objects/structure for equipotential, EMI, static, and lightning paths.",
+    "B": "Bonding does the opposite — it deliberately connects them.",
+    "C": "Nonconducting finishes such as paint must actually be removed at bonding connections to keep resistance low."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-037",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Static discharger wicks are installed on trailing edges of control surfaces, wing tips, and the vertical stabilizer to",
+  "options": [
+   {
+    "id": "A",
+    "text": "conduct lightning strikes safely into the cabin ground system."
+   },
+   {
+    "id": "B",
+    "text": "generate static electricity to keep antennas de-iced."
+   },
+   {
+    "id": "C",
+    "text": "measure airspeed static pressure for the instruments."
+   },
+   {
+    "id": "D",
+    "text": "bleed precipitation static off the aircraft at points away from antennas, reducing radio receiver interference from corona discharge."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 11",
+    "note": "Static wicks discharge precipitation static away from antennas to reduce radio interference. (Content verified in Ch. 11, Static Discharge Wicks; question filed under AMA.XI.D.)"
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Precipitation static builds up in flight and discharges in noisy corona pulses. Wicks release it continuously at a critical distance from avionics antennas so the discharge does not couple into receivers; mount-to-airframe resistance should not exceed 0.1 ohm.",
+   "whyOthersAreWrong": {
+    "A": "Wicks handle precipitation static, not lightning attachment currents.",
+    "B": "Wicks dissipate charge; they generate nothing and have no de-icing function.",
+    "C": "That is the static port system, unrelated to discharger wicks."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-038",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Aircraft position (navigation) lights consist of",
+  "options": [
+   {
+    "id": "A",
+    "text": "a red light at the left wing tip, a green light at the right wing tip, and a white light visible from the rear."
+   },
+   {
+    "id": "B",
+    "text": "a green light at the left wing tip and a red light at the right wing tip, with a white light in the nose."
+   },
+   {
+    "id": "C",
+    "text": "three white lights, one at each extremity of the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "a red light on top of the fuselage and a green light on the bottom."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Position lights: red left, green right, white rear."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The green unit is always at the extreme tip of the right wing, the red unit at the left wing tip, and the white unit where it is clearly visible through a wide angle from the rear, usually on the vertical stabilizer.",
+   "whyOthersAreWrong": {
+    "B": "The colors are reversed: red is left (port), green is right (starboard), white is at the tail.",
+    "C": "Position lights are color-coded so other aircraft can judge orientation and direction.",
+    "D": "Top/bottom fuselage lights describe anticollision beacon placement, not position lights."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-039",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A white strobe light produces its extremely bright flash by",
+  "options": [
+   {
+    "id": "A",
+    "text": "rotating a mirror past a continuously burning lamp."
+   },
+   {
+    "id": "B",
+    "text": "burning a magnesium filament once per flash."
+   },
+   {
+    "id": "C",
+    "text": "switching a halogen lamp rapidly with a relay."
+   },
+   {
+    "id": "D",
+    "text": "discharging a capacitor at high voltage through a sealed xenon-filled tube, ionizing the gas."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Strobes flash by capacitor discharge through a xenon-filled tube."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "A dedicated power pack houses the capacitor and supplies the voltage to the xenon tube; when the voltage is applied the xenon ionizes with an intense intermittent flash. Strobes are usually mounted at the wing tips and possibly the empennage.",
+   "whyOthersAreWrong": {
+    "A": "Rotating mirrors describe the rotating-beam anticollision beacon, not a strobe.",
+    "B": "Strobes are reusable electronic flash units powered by a dedicated power pack, not consumable filaments.",
+    "C": "The flash comes from a capacitor discharge through xenon gas, giving far higher intensity than a switched filament."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-040",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The resistance of each bonding jumper connection should not exceed",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 ohm, the limit for static bonds on large objects."
+   },
+   {
+    "id": "B",
+    "text": "0.1 ohm, the limit measured from a static wick mount to the airframe."
+   },
+   {
+    "id": "C",
+    "text": "10 ohms, verified with a standard multimeter."
+   },
+   {
+    "id": "D",
+    "text": "0.003 ohm, with jumpers made as short as practicable."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Each bonding jumper connection must not exceed 0.003 ohm."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Bonding jumpers are kept short, must not interfere with movable elements, and each connection must measure no more than 0.003 ohm — tested after connection, before refinishing, with an instrument such as an AN/USM-21A or equivalent.",
+   "whyOthersAreWrong": {
+    "A": "Less than 1 ohm is the general static-dissipation criterion for larger objects; each bonding connection itself is limited to 0.003 ohm.",
+    "B": "0.1 ohm is the static discharger mount check, not the bonding jumper connection limit.",
+    "C": "Milliohm-level measurement requires a high-quality low-resistance instrument, not a standard multimeter check at 10 ohms."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-041",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Shielding is applied to aircraft wiring primarily to",
+  "options": [
+   {
+    "id": "A",
+    "text": "eliminate electromagnetic interference by covering wiring/equipment with a metallic shield so induced high-frequency voltages do not upset sensitive systems."
+   },
+   {
+    "id": "B",
+    "text": "protect wires mechanically against chafing in wheel wells."
+   },
+   {
+    "id": "C",
+    "text": "carry the circuit's return current in place of a ground wire."
+   },
+   {
+    "id": "D",
+    "text": "increase the current-carrying capacity of small wires."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Shielding (85%+ coverage recommended) prevents EMI from upsetting sensitive circuits."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "EMI occurs when electromagnetic fields induce HF voltages in wires or components, causing inaccuracies or failure. Shielding of 85% coverage or greater is recommended, with shields grounded at a single or multiple points depending on purpose; the grounded airframe structure itself can serve as a shield.",
+   "whyOthersAreWrong": {
+    "B": "Mechanical protection is provided by conduit, jacketing, and clamping — not by EMI shielding.",
+    "C": "A shield is an interference barrier (grounded at one or multiple points as specified), not a substitute return conductor.",
+    "D": "Shielding does not change conductor ampacity."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-042",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Rotating-beam anticollision lights differ from strobes in that they",
+  "options": [
+   {
+    "id": "A",
+    "text": "produce a continuous, non-flashing red beam."
+   },
+   {
+    "id": "B",
+    "text": "are white and mounted only at the wing tips."
+   },
+   {
+    "id": "C",
+    "text": "operate only on the ground during taxi."
+   },
+   {
+    "id": "D",
+    "text": "use an electric motor turning lamps or mirrors inside a red housing to produce flashes at about 40 to 100 cycles per minute."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Rotating anticollision beacons flash red at about 40–100 cycles per minute."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "An anticollision unit may have fixed lamps under rotating mirrors in a protruding red housing, flashing 40–100 times per minute, positioned so as not to impair crew vision or mask the position lights. Newer designs use LEDs.",
+   "whyOthersAreWrong": {
+    "A": "The rotating beam produces flashes as the beam or mirrors sweep; the rate is 40–100 per minute.",
+    "B": "White wing-tip flashers are strobes; rotating anticollision lights are red and sit on the fuselage or tail.",
+    "C": "Anticollision lights are safety lights used to warn other aircraft, including in flight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-043",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Landing lights and taxi lights differ mainly in that",
+  "options": [
+   {
+    "id": "A",
+    "text": "taxi lights are more powerful because taxiing lasts longer than landing."
+   },
+   {
+    "id": "B",
+    "text": "landing lights are red to distinguish them from taxi lights."
+   },
+   {
+    "id": "C",
+    "text": "landing lights are very powerful, reflector-directed lights for illuminating the runway at night, while taxi lights give lesser illumination directly ahead for ground movement."
+   },
+   {
+    "id": "D",
+    "text": "taxi lights are only fitted to aircraft without landing lights."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Landing lights are high-intensity runway lights; taxi lights provide lower ground-movement illumination."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Landing lights use sealed-beam, halogen, or xenon lamps with parabolic reflectors, usually in the wing leading edges. Taxi lights — often on the nose gear at an oblique angle — illuminate the path ahead and to the sides, but not to landing-light intensity.",
+   "whyOthersAreWrong": {
+    "A": "Taxi lights are deliberately less intense; landing lights provide maximum-range illumination.",
+    "B": "Both are white lights; color does not distinguish them.",
+    "D": "Many aircraft have both, sometimes in the same wing leading-edge area; some small aircraft use a dimmed landing light for taxiing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-044",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two adjacent unshielded wires run close together for a long distance, and interference appears in one circuit from the other. This effect is called",
+  "options": [
+   {
+    "id": "A",
+    "text": "crosstalk, and the only way to prevent it is to shield the wire."
+   },
+   {
+    "id": "B",
+    "text": "corona, prevented by using a larger diameter wire."
+   },
+   {
+    "id": "C",
+    "text": "bonding loss, prevented by adding more bonding jumpers."
+   },
+   {
+    "id": "D",
+    "text": "voltage drop, prevented by shortening the wire run."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Crosstalk is interference coupled between adjacent wires; shielding prevents it."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "When wires run close enough for their fields to interact in an operating mode that produces coupling, one circuit induces a charge in the other — crosstalk. Shielding the wire is the only prevention.",
+   "whyOthersAreWrong": {
+    "B": "Corona is discharge from a high-potential conductor; it is not circuit-to-circuit coupling.",
+    "C": "Bonding jumpers do not stop capacitive coupling between adjacent wires.",
+    "D": "Shortening may reduce coupling exposure, but the named effect and its cure are crosstalk and shielding."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-11-045",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XI",
+  "faaSectionTitle": "Aircraft Electrical Systems",
+  "faaTopicCode": "AMA.XI.D",
+  "faaTopicTitle": "Bonding, Shielding and Lighting",
+  "topicPath": [
+   {
+    "code": "AMA.XI",
+    "title": "Aircraft Electrical Systems"
+   },
+   {
+    "code": "AMA.XI.D",
+    "title": "Bonding, Shielding and Lighting"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Interior lighting on a commercial aircraft typically provides all of the following EXCEPT",
+  "options": [
+   {
+    "id": "A",
+    "text": "main cabin illumination, often with white and red settings."
+   },
+   {
+    "id": "B",
+    "text": "an independent reading-light system so passengers can read with cabin lights off."
+   },
+   {
+    "id": "C",
+    "text": "a single circuit that leaves passengers without any light whenever the main cabin lights are switched off."
+   },
+   {
+    "id": "D",
+    "text": "an emergency floor-level lighting system to aid evacuation."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-H-8083-31B, Chapter 9",
+    "note": "Interior systems provide cabin, independent reading, and emergency floor lighting."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XI - Aircraft Electrical Systems",
+    "topic": "AMA.XI.D",
+    "locator": "FAA-S-ACS-1 AMA.XI.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Commercial interiors combine main cabin lighting, independent passenger reading lights usable when the cabin is dark, and emergency floor lighting for evacuation — not a single all-or-nothing circuit.",
+   "whyOthersAreWrong": {
+    "A": "White and red interior settings are standard provision.",
+    "B": "Independent passenger reading lights are part of the typical interior system.",
+    "D": "Floor-level emergency lighting is a standard part of the interior lighting provision."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

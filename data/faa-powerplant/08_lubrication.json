@@ -1,0 +1,2450 @@
+[
+  {
+    "id": "FAA-PWR-08-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the primary purpose of an engine lubricant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To reduce friction between moving parts by separating the surfaces with an oil film so no metal-to-metal contact occurs."
+      },
+      {
+        "id": "B",
+        "text": "To increase the load-carrying pressure inside the cylinders."
+      },
+      {
+        "id": "C",
+        "text": "To replace the need for an engine cooling system."
+      },
+      {
+        "id": "D",
+        "text": "To seal the combustion chamber permanently."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Primary purpose of lubricant: reduce friction; fluid film separates surfaces, no metal-to-metal contact."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Fluid lubrication works by actual separation of surfaces; while the film is unbroken, metallic friction is replaced by the internal fluid friction of the lubricant, minimizing friction and wear.",
+      "whyOthersAreWrong": {
+        "B": "The oil film cushions loads but its primary purpose is friction reduction, not raising cylinder pressure.",
+        "C": "Oil cooling is only part of total engine cooling (up to about half); the cooling system is still required.",
+        "D": "Oil aids the piston-ring seal against gas leakage but does not permanently seal the chamber."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Sliding friction, as found in plain bearings, is best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "a roller or sphere rolling over another surface."
+      },
+      {
+        "id": "B",
+        "text": "one surface sliding over another surface."
+      },
+      {
+        "id": "C",
+        "text": "friction occurring between gear teeth under widely varying pressure."
+      },
+      {
+        "id": "D",
+        "text": "friction produced only when the oil film is intact."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Sliding friction: one surface sliding over another (plain bearings)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook defines sliding friction as one surface sliding over another, exemplified by plain bearings, whose microscopic surface defects generate the friction.",
+      "whyOthersAreWrong": {
+        "A": "Rolling over a surface defines rolling friction, as in ball or roller bearings.",
+        "C": "Gear teeth contact defines wiping friction, a separate type.",
+        "D": "Friction types exist regardless of the film; the film is what prevents metal contact and wear."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Rolling friction differs from sliding friction in that",
+    "options": [
+      {
+        "id": "A",
+        "text": "it occurs between gear teeth under extreme loads."
+      },
+      {
+        "id": "B",
+        "text": "it produces more friction than sliding friction."
+      },
+      {
+        "id": "C",
+        "text": "it is created when a roller or sphere rolls over another surface, as in ball or roller (antifriction) bearings, and it produces less friction than sliding."
+      },
+      {
+        "id": "D",
+        "text": "it occurs only in plain bearings with no rolling elements."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Rolling friction: roller/sphere rolling (ball/roller bearings), less than sliding friction."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Rolling friction uses balls or steel spheres rolling between races and is explicitly less than sliding friction.",
+      "whyOthersAreWrong": {
+        "A": "Gear-tooth contact is wiping friction, not rolling friction.",
+        "B": "The handbook states rolling friction is less than sliding friction.",
+        "D": "Plain bearings are the sliding-friction example; rolling requires rolling elements."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Wiping friction occurs at which interface, and what demand does it place on the lubricant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Between the piston and cylinder wall, where loads are always light."
+      },
+      {
+        "id": "B",
+        "text": "Between ball bearings and their races, where loads are constant."
+      },
+      {
+        "id": "C",
+        "text": "At the propeller shaft seal, where there is no load at all."
+      },
+      {
+        "id": "D",
+        "text": "Between gear teeth, where pressure varies widely and loads can be extreme, so the lubricant must be able to withstand the loads."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Wiping friction occurs between gear teeth; lubricant must withstand extreme, varying loads."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Wiping friction is the gear-tooth type; its widely varying pressure and extreme loads require a load-resistant lubricant.",
+      "whyOthersAreWrong": {
+        "A": "Piston/cylinder contact is a sliding interface, not the gear-tooth wiping case.",
+        "B": "Ball/race contact is rolling friction with rolling elements.",
+        "C": "A seal interface is not the gear-tooth wiping friction described."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Besides reducing friction, how does the oil film help reciprocating-engine crankshaft and connecting-rod bearings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a cushion between metal parts, and its load-bearing qualities must prevent the film from being squeezed out under power-stroke shock loading, which would cause metal-to-metal contact."
+      },
+      {
+        "id": "B",
+        "text": "It hardens the journal surface so loads cannot damage it."
+      },
+      {
+        "id": "C",
+        "text": "It replaces the bearing shells at high power settings."
+      },
+      {
+        "id": "D",
+        "text": "It increases the shock loads so the parts seat properly."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Oil film cushions shock-loaded parts (crankshaft, connecting rods); must not be squeezed out."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The cushioning effect is called out as particularly important for shock-loaded crankshaft and connecting-rod parts, and the film must resist being squeezed out.",
+      "whyOthersAreWrong": {
+        "B": "Oil does not harden metal surfaces; it separates and cushions them.",
+        "C": "Bearings remain mechanical parts; oil supplements them, it does not replace them.",
+        "D": "The film absorbs and cushions shock; increasing shock loads would defeat its purpose."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil cooling can account for up to what share of total engine cooling, and how is that heat removed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Up to 10 percent; heat is removed only through the cylinder fins."
+      },
+      {
+        "id": "B",
+        "text": "Up to 50 percent; circulating oil absorbs heat from pistons and cylinder walls and transfers it to the airstream through the oil cooler."
+      },
+      {
+        "id": "C",
+        "text": "Up to 90 percent; the oil cooler replaces the baffles and fins."
+      },
+      {
+        "id": "D",
+        "text": "Oil removes no heat; it only lubricates."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Oil cooling up to 50% of total engine cooling; heat rejected via oil cooler."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook credits oil with up to half of total cooling in reciprocating engines, whose pistons and walls depend heavily on oil, with the cooler rejecting the heat to the air.",
+      "whyOthersAreWrong": {
+        "A": "The figure given is up to 50%, not 10%, and the oil cooler is the rejection path.",
+        "C": "Fins and baffles still handle the rest; oil does not take over 90% or replace them.",
+        "D": "Absorbing and transferring heat is one of oil's listed functions."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does oil help seal the combustion chamber and clean the engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It glues the piston rings to the wall, and burns contaminants away in the chamber."
+      },
+      {
+        "id": "B",
+        "text": "It seals by foaming at the rings, and cleans by dissolving the filter element."
+      },
+      {
+        "id": "C",
+        "text": "It aids in forming a seal between piston and cylinder wall against gas leakage, and it picks up foreign particles and carries them to the filter, with the dispersant additive holding particles in suspension so the filter can trap them."
+      },
+      {
+        "id": "D",
+        "text": "It prevents all particles from ever entering the engine."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Oil aids piston/wall seal; carries particles to filter, dispersant holds them in suspension."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Both functions are stated: sealing assistance at the piston/wall interface, and transport of particles to the filter aided by the dispersant holding them in suspension.",
+      "whyOthersAreWrong": {
+        "A": "Rings are not glued, and contaminants are filtered out, not burned in the chamber.",
+        "B": "Foaming is a defect that reduces lubrication ability, and the filter element is not dissolved.",
+        "D": "Particles do enter; oil's cleaning role is carrying them to the filter for removal."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does viscosity mean, and how does temperature affect it in a way that matters for aircraft oil selection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Viscosity is the oil's weight per gallon; it does not change with temperature."
+      },
+      {
+        "id": "B",
+        "text": "Viscosity is the temperature at which oil ignites; hotter oil always lubricates better."
+      },
+      {
+        "id": "C",
+        "text": "Viscosity measures oil acidity; cold oil is always thinner."
+      },
+      {
+        "id": "D",
+        "text": "Viscosity is the oil's resistance to flow; oil must be light enough to circulate freely when cold yet heavy enough to maintain its film at operating temperature, because oil thins when hot and thickens when cold."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Viscosity = resistance to flow; thins hot, thickens cold; oil must suit both extremes."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Selection hinges on this balance precisely because viscosity shifts with temperature: too thin hot breaks the film, too thick cold prevents circulation.",
+      "whyOthersAreWrong": {
+        "A": "Weight per gallon is specific gravity, and viscosity does change markedly with temperature.",
+        "B": "Ignition-related temperatures are the flash and fire points, not viscosity.",
+        "C": "Acidity relates to oxidation; cold oil thickens rather than thins."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-009",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a high viscosity index indicate, and why is it desirable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only a small change in viscosity over a wide temperature range, resisting excessive thickening when cold (aiding cranking and prompt circulation) and excessive thinning when hot (maintaining film and bearing protection)."
+      },
+      {
+        "id": "B",
+        "text": "A large viscosity change with temperature, desirable for break-in."
+      },
+      {
+        "id": "C",
+        "text": "That the oil is a high quality oil regardless of its viscosity behavior."
+      },
+      {
+        "id": "D",
+        "text": "That the oil's flash point is unusually high."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "High viscosity index: small viscosity change with temperature; resists thickening cold and thinning hot."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Viscosity index measures temperature sensitivity of viscosity; high index is the desirable small-change case with the cold-start and hot-film benefits listed.",
+      "whyOthersAreWrong": {
+        "B": "A large change is the low viscosity index case, the opposite of desirable here.",
+        "C": "An SAE-type grade or index does not by itself certify quality; the index describes viscosity behavior only.",
+        "D": "Flash point is a separate laboratory property, not the viscosity index."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-010",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Flash point and fire point of an engine oil are determined in order to establish what?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lowest temperature at which the oil can be poured."
+      },
+      {
+        "id": "B",
+        "text": "That the oil can withstand the high temperatures encountered in an engine: flash point is where the liquid begins to give off ignitable vapors, and fire point is where there are sufficient vapors to support a fire."
+      },
+      {
+        "id": "C",
+        "text": "The temperature at which wax crystals make the oil cloudy."
+      },
+      {
+        "id": "D",
+        "text": "The oil's resistance to flow at 210 degrees F."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Flash point: vapors begin to ignite; fire point: vapors support fire; verify heat suitability."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Both points are laboratory vapor/ignition temperatures used to verify suitability for engine heat exposure.",
+      "whyOthersAreWrong": {
+        "A": "Pourability at low temperature is the pour point.",
+        "C": "Wax crystallization and cloudiness define the cloud point.",
+        "D": "Resistance to flow is viscosity, measured by flow timing, not ignition tests."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-011",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cloud point and pour point are distinguished as follows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cloud point is where vapors ignite; pour point is where vapors support a fire."
+      },
+      {
+        "id": "B",
+        "text": "Both terms describe the same temperature."
+      },
+      {
+        "id": "C",
+        "text": "Cloud point is where wax content begins to solidify into tiny crystals making the oil appear cloudy; pour point is the lowest temperature at which the oil flows or can be poured."
+      },
+      {
+        "id": "D",
+        "text": "Cloud point is a viscosity grade; pour point is a quality rating."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Cloud point: wax crystals appear, oil cloudy. Pour point: lowest temperature oil flows."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The two low-temperature properties are defined separately: wax appearance versus flow limit.",
+      "whyOthersAreWrong": {
+        "A": "Ignition descriptions belong to flash and fire points.",
+        "B": "They are distinct temperatures with distinct definitions.",
+        "D": "Neither is a grade or quality rating; both are physical low-temperature properties."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-012",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.A",
+    "faaTopicTitle": "Lubrication Theory & Oil Requirements",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.A",
+        "title": "Lubrication Theory & Oil Requirements"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An oil has a specific gravity of 0.9. Using the handbook's example that water weighs approximately 8 pounds per gallon, what does one gallon of this oil weigh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8.9 pounds per gallon (8 + 0.9 = 8.9)."
+      },
+      {
+        "id": "B",
+        "text": "0.9 pounds per gallon."
+      },
+      {
+        "id": "C",
+        "text": "7.1 pounds per gallon (8 - 0.9 = 7.1)."
+      },
+      {
+        "id": "D",
+        "text": "7.2 pounds per gallon (0.9 x 8 = 7.2)."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Specific gravity example: 0.9 SG oil weighs 7.2 lb/gal (water ~8 lb/gal)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.A",
+        "locator": "FAA-S-ACS-1 AMP.VIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Specific gravity compares the substance's weight to an equal volume of water: 0.9 x 8 lb/gal = 7.2 lb/gal, the handbook's own worked example.",
+      "whyOthersAreWrong": {
+        "A": "Specific gravity is a ratio applied by multiplication, not added to the water weight.",
+        "B": "0.9 is the ratio itself, not the weight of a gallon of oil.",
+        "C": "Subtraction is not how a specific-gravity ratio converts to weight."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-013",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the main difference between wet-sump and dry-sump lubrication systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A wet-sump system stores oil in a reservoir inside the engine (the crankcase), while a dry-sump system pumps oil from the crankcase to an external tank that stores it, using a scavenge pump and external tubing."
+      },
+      {
+        "id": "B",
+        "text": "Wet-sump engines use no oil pump; dry-sump engines use two pumps."
+      },
+      {
+        "id": "C",
+        "text": "Wet-sump oil is stored in the propeller hub; dry-sump oil in the wings."
+      },
+      {
+        "id": "D",
+        "text": "The systems differ only in the type of oil filter fitted."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Wet sump: oil stored in engine crankcase reservoir. Dry sump: external tank, scavenge pump, external tubing."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Storage location is the defining difference: internal crankcase reservoir versus external tank with scavenge pump and tubing.",
+      "whyOthersAreWrong": {
+        "B": "Both systems use pressure pumps; splash alone is never used, and pump count is not the distinction.",
+        "C": "Neither stores oil in the hub or wings; the choice is crankcase versus external tank.",
+        "D": "Filters are common components; the classification rests on where the oil is stored."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-014",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about splash lubrication on aircraft engines is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Splash alone is the standard method on modern aircraft engines."
+      },
+      {
+        "id": "B",
+        "text": "Splash lubrication may be used in addition to pressure lubrication, but it is never used by itself; aircraft systems are pressure type or combination pressure-and-splash, usually the latter."
+      },
+      {
+        "id": "C",
+        "text": "Pressure lubrication is only a backup to splash lubrication."
+      },
+      {
+        "id": "D",
+        "text": "Splash lubrication is prohibited in combination with pressure systems."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Splash never used alone; pressure principal; combination pressure+splash usual."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook is explicit: pressure is the principal method, splash is supplementary only, and the combination is the usual arrangement.",
+      "whyOthersAreWrong": {
+        "A": "Splash alone is never used on aircraft engines.",
+        "C": "Pressure is the principal method, not a backup to splash.",
+        "D": "The combination of pressure and splash is not only allowed, it is the usual case."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-015",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which are advantages of pressure lubrication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It eliminates the need for an oil filter."
+      },
+      {
+        "id": "B",
+        "text": "It allows the engine to run indefinitely with half the oil supply on the ground only."
+      },
+      {
+        "id": "C",
+        "text": "Positive introduction of oil to the bearings, a cooling effect from the large quantities of oil that can be circulated through a bearing, and satisfactory lubrication in various attitudes of flight."
+      },
+      {
+        "id": "D",
+        "text": "It removes the need to vent the crankcase."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Pressure lubrication advantages: positive oil introduction, cooling by circulation, lubrication in various flight attitudes."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The three listed advantages are positive delivery, cooling by circulation volume, and attitude tolerance.",
+      "whyOthersAreWrong": {
+        "A": "Pressure systems still filter the oil; the filter is a core component of the system described.",
+        "B": "Attitude capability is a flight advantage, and wet-sump design must still work at half supply in flight attitudes.",
+        "D": "Crankcase venting to atmosphere remains a separate design requirement to prevent leakage from excess pressure."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-016",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How much expansion space must each oil tank used with a reciprocating engine have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exactly 0.5 gallon regardless of tank size."
+      },
+      {
+        "id": "B",
+        "text": "5 percent of capacity with no minimum."
+      },
+      {
+        "id": "C",
+        "text": "No expansion space is required if the filler cap seals tightly."
+      },
+      {
+        "id": "D",
+        "text": "Not less than the greater of 10 percent of tank capacity or 0.5 gallon; for example, an 8-gallon tank needs at least 0.8 gallon (0.10 x 8 = 0.8, which is greater than 0.5)."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Oil tank expansion space: greater of 10% of capacity or 0.5 gallon."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The requirement is the greater of the two values; on the 8-gallon example, 10% gives 0.8 gal, exceeding the 0.5 gal floor, so 0.8 gal governs.",
+      "whyOthersAreWrong": {
+        "A": "0.5 gallon is only the floor; larger tanks need 10% when that is greater.",
+        "B": "The percentage is 10%, not 5%, and it is paired with the 0.5-gallon minimum.",
+        "C": "Expansion space is required in addition to an oil-tight filler cap seal."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-017",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What was the purpose of the hopper (temperature accelerating well) in some oil tanks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It separated a small circulating portion of oil from the main tank supply so less oil was circulated and the oil warmed up faster after engine start."
+      },
+      {
+        "id": "B",
+        "text": "It increased total tank capacity for long flights."
+      },
+      {
+        "id": "C",
+        "text": "It filtered the returning oil before it reached the outlet."
+      },
+      {
+        "id": "D",
+        "text": "It stored reserve oil for propeller feathering."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Hopper well: separates circulating oil so warm-up is faster; mostly radial installations."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "By isolating the circulating oil in the well, warm-up was hastened; these are mostly associated with older radial installations.",
+      "whyOthersAreWrong": {
+        "B": "Capacity was unchanged; the hopper rearranged which oil circulated.",
+        "C": "Filtering is done by screens and filters in the pressure system, not the hopper.",
+        "D": "Feathering reserve is provided by a standpipe outlet arrangement, a different feature."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-018",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is foaming managed in the oil tank design described?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Foam is removed by the oil filter on its next pass."
+      },
+      {
+        "id": "B",
+        "text": "The return line discharges oil against the tank wall in a swirling motion to reduce foaming, and baffles in the bottom of the tank break up the swirling so air is not drawn into the pressure pump inlet line."
+      },
+      {
+        "id": "C",
+        "text": "Foaming is prevented by filling the tank completely with no air space."
+      },
+      {
+        "id": "D",
+        "text": "Foam is vented overboard through the filler cap."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Tank return discharges in swirl against wall to reduce foaming; bottom baffles prevent air entering pump inlet."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Both features are tank-internal: tangential/swirl return discharge to limit foam formation, and bottom baffles to keep air out of the pump inlet.",
+      "whyOthersAreWrong": {
+        "A": "Filters remove particles, not foam; foam control here is by return geometry and baffles.",
+        "C": "A completely full tank would violate the required expansion space and worsen foaming problems.",
+        "D": "Tank venting goes to the crankcase breather path, and foam itself is controlled by the swirl-and-baffle design."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-019",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an oil tank for an oil-controlled propeller installation, why may the main outlet be a standpipe?",
+    "options": [
+      {
+        "id": "A",
+        "text": "So sediment can be drawn into the pump first."
+      },
+      {
+        "id": "B",
+        "text": "So the tank can be drained completely in flight."
+      },
+      {
+        "id": "C",
+        "text": "So a reserve supply of oil always remains for propeller feathering in case of engine failure."
+      },
+      {
+        "id": "D",
+        "text": "So foam collects at the outlet for removal."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Standpipe outlet preserves reserve oil for propeller feathering after engine failure."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The standpipe leaves an unusable-by-the-engine reserve at the tank bottom dedicated to feathering after an engine failure.",
+      "whyOthersAreWrong": {
+        "A": "Sediment is trapped in the tank sump and drained on the ground, not fed to the pump.",
+        "B": "In-flight draining is not a function; the standpipe preserves oil rather than releasing it.",
+        "D": "Foam management is by swirl return and baffles, not the standpipe."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-020",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The engine oil pressure pump described is what type, and how does it move oil?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A centrifugal pump that throws oil outward by impeller speed."
+      },
+      {
+        "id": "B",
+        "text": "A vane pump whose output falls to zero at high rpm."
+      },
+      {
+        "id": "C",
+        "text": "A gravity feed with no moving parts."
+      },
+      {
+        "id": "D",
+        "text": "A positive-displacement gear-type pump of two meshed gears in a housing with small tooth-to-housing clearance; oil is trapped between the teeth and the chamber sides, carried around the outside of the gears, and discharged from the pressure port."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Gear-type positive displacement pump: oil carried around outside of meshed gears to pressure port."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The gear pump's meshed gears carry oil around the outside of the gear chamber from inlet to discharge, giving positive displacement.",
+      "whyOthersAreWrong": {
+        "A": "Centrifugal action is not the mechanism; meshed gears trap and carry the oil.",
+        "B": "Output is positive displacement tied to gear rotation, not a vane design that quits at speed.",
+        "C": "Gravity assists feed to the pump inlet, but pressurization is by the gear pump."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-021",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the oil filter check valve (1 to 3 psi spring loading) on dry-sump radial installations prevent, and what hazard does that avoid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It stops gravity-fed oil from entering the engine while it is not operating and settling in the lower cylinders or sump, where oil seeping past the rings could fill a combustion chamber and cause a liquid lock on cranking, damaging the engine."
+      },
+      {
+        "id": "B",
+        "text": "It prevents oil pressure from exceeding 3 psi during operation."
+      },
+      {
+        "id": "C",
+        "text": "It stops the filter from draining during oil changes only."
+      },
+      {
+        "id": "D",
+        "text": "It prevents the scavenge pump from running dry in flight."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Filter check valve (1-3 psi spring) prevents gravity oil settling at rest; avoids liquid lock damage."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The light spring holds the valve closed at rest so tank oil cannot gravity-feed into the engine; the handbook traces the seepage path to a possible liquid (hydraulic) lock if a closed-valve cylinder is cranked.",
+      "whyOthersAreWrong": {
+        "B": "1-3 psi is the valve's closing spring load at rest, not an operating pressure limit; system pressures run far higher.",
+        "C": "Its purpose is in-engine oil migration at rest, not servicing convenience.",
+        "D": "Scavenge supply in flight is unrelated to this check valve's anti-settling role."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-022",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the oil filter becomes clogged, or cold congealed oil blocks it during start, what happens and why is that acceptable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The pump relief valve locks the engine oil supply off to protect the filter."
+      },
+      {
+        "id": "B",
+        "text": "The filter bypass valve opens before the pressure collapses the filter and routes unfiltered oil to the engine, because dirty oil is better than no lubrication."
+      },
+      {
+        "id": "C",
+        "text": "The engine must not be started until the filter is replaced."
+      },
+      {
+        "id": "D",
+        "text": "Oil flow stops until the oil warms enough to pass the filter."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Filter bypass valve: unfiltered oil rather than none; opens before filter collapse; helps cold congealed starts."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The bypass preserves lubrication at the cost of filtration, opening early enough to protect the filter element from collapse.",
+      "whyOthersAreWrong": {
+        "A": "The relief valve regulates system pressure; it does not shut off supply to protect a filter.",
+        "C": "The bypass exists precisely so operation can continue safely in this condition.",
+        "D": "Flow continues through the bypass; it does not wait for warm-up."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-023",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which four types of oil filters are listed for aircraft engines, and which is most widely used on reciprocating engines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paper, foam, fabric, and mesh; the foam type is most widely used."
+      },
+      {
+        "id": "B",
+        "text": "Depth, surface, magnetic, and centrifugal; the magnetic type is most widely used."
+      },
+      {
+        "id": "C",
+        "text": "Screen, Cuno, canister, and spin-on; the full-flow spin-on is the most widely used on reciprocating engines."
+      },
+      {
+        "id": "D",
+        "text": "Screen, Cuno, canister, and spin-on; the Cuno is most widely used on modern engines."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Oil filter types: screen, Cuno, canister, spin-on; full-flow spin-on most widely used (reciprocating)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The four listed types match the correct option, and the text identifies full-flow spin-on filters as the most widely used for reciprocating engines.",
+      "whyOthersAreWrong": {
+        "A": "Those are induction air filter media, not the engine oil filter types listed.",
+        "B": "Magnetic and centrifugal oil filters are not the listed set.",
+        "D": "The Cuno is noted as not often used on modern aircraft; the spin-on holds the widest use."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-024",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a full-flow spin-on filter installation, where is the filter placed and what internal valves does it contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "After the bearings, filtering oil on its way back to the tank only."
+      },
+      {
+        "id": "B",
+        "text": "Inside the oil tank, with no valves of its own."
+      },
+      {
+        "id": "C",
+        "text": "Between the cooler and the tank, filtering only when oil is hot."
+      },
+      {
+        "id": "D",
+        "text": "Between the oil pump and the engine bearings, so all oil is normally filtered before reaching bearing surfaces; the sealed disposable housing also contains an antidrain back valve and a pressure relief (bypass) valve for a clogged filter."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Full-flow spin-on: between pump and bearings; contains antidrain back valve and relief/bypass valve."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Full flow means all oil normally passes through the filter in the pump-to-bearings path, and the spin-on unit packages antidrain and relief functions in its disposable housing.",
+      "whyOthersAreWrong": {
+        "A": "Filtering after the bearings would let contaminants reach bearing surfaces first, defeating the stated arrangement.",
+        "B": "The filter is an engine-system unit in the pressure path, not a tank insert, and it does contain valves.",
+        "C": "Its position is pump-to-engine, not cooler-to-tank, and it filters continuously, not only when hot."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-025",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is oil pressure adjusted with the common regulating (relief) valve screw arrangement, and under what conditions should adjustment be made?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loosen the locknut and turn the adjusting screw clockwise to increase spring tension on the valve and raise pressure, counterclockwise to lower it; adjust only with the oil at operating temperature and the correct viscosity oil in the engine."
+      },
+      {
+        "id": "B",
+        "text": "Clockwise lowers pressure; adjust with the engine cold for accuracy."
+      },
+      {
+        "id": "C",
+        "text": "Add or remove oil from the tank until pressure is in range."
+      },
+      {
+        "id": "D",
+        "text": "Turn the screw fully in, then back it out exactly two turns regardless of reading."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Regulating valve: clockwise screw increases pressure; adjust hot with correct-viscosity oil."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Clockwise screw movement tightens the spring holding the valve on its seat, raising regulated pressure; the handbook conditions adjustment on hot oil of verified correct viscosity (some engines instead add or remove washers under the spring).",
+      "whyOthersAreWrong": {
+        "B": "Clockwise increases, not decreases, pressure, and cold adjustment would not reflect operating viscosity.",
+        "C": "Tank quantity does not set regulated pressure; the regulating valve does.",
+        "D": "The setting is made against the gauge reading at specified conditions, not a fixed turn count."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-026",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.B",
+    "faaTopicTitle": "Lubrication Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.B",
+        "title": "Lubrication Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why do scavenge pumps have greater capacity than the pressure pump?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because scavenge pumps run at twice engine speed."
+      },
+      {
+        "id": "B",
+        "text": "Because the oil's volume has generally increased due to foaming (mixing with air) by the time it collects in the sumps, so more volume must be moved to return it as quickly as it accumulates."
+      },
+      {
+        "id": "C",
+        "text": "Because the pressure pump leaks internally by design."
+      },
+      {
+        "id": "D",
+        "text": "Because return oil is diluted with fuel to twice its volume."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Scavenge pumps larger capacity than pressure pump because returned oil volume grows with foaming."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.B",
+        "locator": "FAA-S-ACS-1 AMP.VIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Aerated, foamed oil occupies more volume; scavenge capacity is sized to clear the sumps promptly despite that expansion.",
+      "whyOthersAreWrong": {
+        "A": "Capacity difference is a volume requirement, not a speed ratio.",
+        "C": "Internal leakage is a defect, not a design basis for scavenge sizing.",
+        "D": "Fuel dilution is a contamination fault, not the normal reason for greater scavenge capacity."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-027",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which oil is used during the break-in of a new or recently overhauled aviation piston engine, and what does it contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ashless dispersant oil, because its additives seat the rings faster."
+      },
+      {
+        "id": "B",
+        "text": "Fully synthetic turbine oil for its high temperature stability."
+      },
+      {
+        "id": "C",
+        "text": "Straight mineral oil (grades 65, 80, 100, 120) blended from selected high-viscosity-index base stocks, with essentially no additives except very small amounts of pour point depressant and an antioxidant."
+      },
+      {
+        "id": "D",
+        "text": "Multigrade oil with a full detergent package."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Break-in oil: straight mineral (65/80/100/120), only trace pour depressant and antioxidant."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Straight mineral oil is the break-in oil; its near-additive-free composition is the point, apart from trace pour-point depressant and antioxidant.",
+      "whyOthersAreWrong": {
+        "A": "Ashless dispersant additives can retard ring and cylinder-wall break-in, which is why mineral oil is used first.",
+        "B": "Turbine synthetic oils are formulated for gas turbines, not piston-engine break-in.",
+        "D": "A detergent-type package is not the break-in specification; dispersant is also not a detergent."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-028",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In designations such as W80, W100, and W120, what does the W indicate, and how is it distinguished from an SAE winter W?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It indicates the oil is approved for winter use only."
+      },
+      {
+        "id": "B",
+        "text": "It indicates the oil contains metallic ash-forming additives."
+      },
+      {
+        "id": "C",
+        "text": "It indicates a warranty rating from the oil manufacturer."
+      },
+      {
+        "id": "D",
+        "text": "The W in front of the aviation grade number indicates ashless dispersant type oil; it is not the W within an SAE number (such as SAE 20W), which indicates suitability for winter use in cold climates."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "W prefix on aviation grade = ashless dispersant; SAE 20W W = winter use. Do not confuse."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook explicitly separates the two W meanings: grade-prefix W = ashless dispersant; SAE-suffix W = winter suitability.",
+      "whyOthersAreWrong": {
+        "A": "Winter-only meaning belongs to the SAE designation, not the aviation grade prefix.",
+        "B": "W grades are the non-ash-forming (nonmetallic additive) oils, the opposite of metallic ash formers.",
+        "C": "W is a type designation, not a warranty mark."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-029",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is dispersancy, and what is it not?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the oil's ability to hold particles in suspension until they can be trapped by the filter or drained at the next oil change; the dispersant additive is not a detergent and does not clean previously formed deposits from the engine interior."
+      },
+      {
+        "id": "B",
+        "text": "It is a detergent action that scrubs old deposits off engine parts."
+      },
+      {
+        "id": "C",
+        "text": "It is the oil's ability to dissolve the filter element gradually."
+      },
+      {
+        "id": "D",
+        "text": "It is the separation of oil and fuel in the tank."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Dispersancy: holds particles in suspension for filter/drain removal; not a detergent, does not clean old deposits."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Dispersancy is suspension-and-removal via filter or drain; the handbook stresses it neither detergently cleans existing deposits.",
+      "whyOthersAreWrong": {
+        "B": "The not-a-detergent point is explicit; old deposits are not cleaned by the dispersant.",
+        "C": "The filter traps suspended particles; nothing dissolves the element.",
+        "D": "Tank fuel/oil separation is unrelated to the dispersant function."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-030",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why can using ashless dispersant oil in a new or newly overhauled engine cause high oil consumption, and what is the remedy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oil is too thin at operating temperature; add a viscosity improver."
+      },
+      {
+        "id": "B",
+        "text": "Its additives may retard break-in of the piston rings and cylinder walls; use mineral oil until normal oil consumption is obtained, then change to ashless dispersant oil (the same applies after replacing one or more cylinders, until consumption stabilizes)."
+      },
+      {
+        "id": "C",
+        "text": "The oil foams in the tank; fill the tank completely to stop it."
+      },
+      {
+        "id": "D",
+        "text": "The oil attacks the piston rings chemically; flush with turbine oil."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "AD oil in new/overhauled engine may retard ring break-in, raising consumption; use mineral oil until consumption normalizes."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The mechanism is delayed seating of rings and walls; the prescribed practice is mineral oil until consumption normalizes or stabilizes, then switch.",
+      "whyOthersAreWrong": {
+        "A": "Consumption here is a break-in seating issue, not a viscosity defect to be dosed.",
+        "C": "Foaming is managed by tank design, and overfilling violates expansion-space requirements.",
+        "D": "No chemical attack is described; the effect is retarded break-in, corrected by oil-type sequencing."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-031",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Aircraft leaving the factory may contain approved preservative lubricating oil. When must it be removed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the first 100-hour inspection."
+      },
+      {
+        "id": "B",
+        "text": "After the first oil analysis report."
+      },
+      {
+        "id": "C",
+        "text": "At the end of the first 25 hours of operation."
+      },
+      {
+        "id": "D",
+        "text": "It never needs removal; it mixes freely forever."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Preservative oil in new aircraft engines: remove at end of first 25 hours."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Preservative oil protects new engines from rust and corrosion and is removed at 25 hours; oil added during that period is straight mineral or ashless dispersant of the desired viscosity, as required.",
+      "whyOthersAreWrong": {
+        "A": "The stated removal point is 25 hours, not the 100-hour inspection.",
+        "B": "Removal is time-based at 25 hours, not conditional on analysis results.",
+        "D": "It is a temporary protective fill with a defined removal point."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-032",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which substances are listed as the main contaminants that degrade oil in service and drive regular oil changes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coolant, hydraulic fluid, and deicing fluid."
+      },
+      {
+        "id": "B",
+        "text": "Sand only, since filters remove everything else."
+      },
+      {
+        "id": "C",
+        "text": "Paint flakes and sealant from the cowling."
+      },
+      {
+        "id": "D",
+        "text": "Gasoline, moisture, acids, dirt, carbon, and metallic particles."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Main oil contaminants in service: gasoline, moisture, acids, dirt, carbon, metallic particles."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The oil-change section lists exactly these six in-service contaminants as the reason the whole system is drained and refilled at regular intervals.",
+      "whyOthersAreWrong": {
+        "A": "Those fluids are not the listed in-service oil contaminants.",
+        "B": "Filters help, but all six listed contaminants accumulate and justify draining.",
+        "C": "Cowling debris is not among the listed contaminants."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-033",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What precautions apply when switching an engine from straight mineral oil to ashless dispersant oil?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not mix them (drain the mineral oil and fill with dispersant oil), do not operate longer than 5 hours before the first oil change, check filters and screens for sludge or plugging and change oil every 10 hours while sludge is evident until screens come clean, and note that all turbocharged engines must be broken in and operated with ashless dispersant oil."
+      },
+      {
+        "id": "B",
+        "text": "Mix the two oils half and half for one interval to transition gradually."
+      },
+      {
+        "id": "C",
+        "text": "Run 50 hours before the first change so the dispersant can clean the engine."
+      },
+      {
+        "id": "D",
+        "text": "No precautions are needed; the oils are fully interchangeable in service."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Mineral to AD switch: drain, do not mix; first change <=5 h; screen checks, 10-h changes while sludge evident; turbocharged engines use AD."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The four numbered precautions match the correct option, reflecting the risk that dispersant cleaning action loosens sludge and can plug passages, especially in a dirty high-time mineral-oil engine, where the switch may be deferred until overhaul.",
+      "whyOthersAreWrong": {
+        "B": "Mixing is expressly prohibited; the mineral oil is drained first.",
+        "C": "The first change comes at no more than 5 hours, with 10-hour cycles while sludge persists, not 50 hours.",
+        "D": "The cautionary procedure exists precisely because the switch is not risk-free."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-034",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which servicing intervals are given as typical for oil and filter/screen service?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 hours for all systems, with no time limit."
+      },
+      {
+        "id": "B",
+        "text": "Oil change after the first 25 hours for new, remanufactured, newly overhauled, or new-cylinder engines; a typical 25-hour interval with pressure-screen cleaning and suction-screen check for pressure-screen systems; a typical 50-hour interval with filter replacement and suction-screen check for full-flow filtration systems; and a maximum of 4 months between servicing in any case."
+      },
+      {
+        "id": "C",
+        "text": "10 hours for full-flow systems and 100 hours for screen systems."
+      },
+      {
+        "id": "D",
+        "text": "Intervals are set by oil color alone."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Typical intervals: 25 h screen systems, 50 h full-flow, first change 25 h, max 4 months."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The intervals in the correct option reproduce the manufacturer's typical recommendations given in the handbook, including the 4-month calendar cap.",
+      "whyOthersAreWrong": {
+        "A": "The given intervals are 25/50 hours by system type with a 4-month maximum, not a flat 100 hours.",
+        "C": "The screen system interval (25 h) is shorter than the full-flow interval (50 h), the reverse of this option.",
+        "D": "Color is not the scheduling criterion; hours and calendar time are."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-035",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During filter and screen content inspection, what finding indicates possible internal engine wear or failure, and how is a spin-on filter inspected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A slight darkening of the oil indicates imminent engine failure."
+      },
+      {
+        "id": "B",
+        "text": "Spin-on filters are inspected by shaking them and listening for rattles."
+      },
+      {
+        "id": "C",
+        "text": "Metal particles, shavings, or flakes in the filter element or screens indicate premature or excessive component wear; a spin-on filter must be cut open with the special filter cutting tool to remove and examine its element."
+      },
+      {
+        "id": "D",
+        "text": "Any trapped dirt in the element means the engine must be removed."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Filter/screen inspection: metal particles/shavings/flakes = wear warning; spin-on cut open with special tool."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Metal in the filter, pressure screen, or sump suction screen is the wear warning that can require further service to find the source; spin-on elements are accessed by cutting the can open.",
+      "whyOthersAreWrong": {
+        "A": "Darkened oil is normal in service; metallic debris is the abnormal finding.",
+        "B": "Shaking tells nothing about trapped particles; the can is cut open and the element unfolded and examined.",
+        "D": "Ordinary trapped dirt is expected filtration; abnormal metal content is what triggers further action."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-08-036",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VIII",
+    "faaSectionTitle": "Engine Lubrication Systems",
+    "faaTopicCode": "AMP.VIII.C",
+    "faaTopicTitle": "Oil Servicing, Types & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VIII",
+        "title": "Engine Lubrication Systems"
+      },
+      {
+        "code": "AMP.VIII.C",
+        "title": "Oil Servicing, Types & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Spectrometric Oil Analysis Program, how are wear metals reported, what does an abnormal trend mean, and which source is iron associated with?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metals are reported as a percentage of oil volume; iron indicates oil cooler failure only."
+      },
+      {
+        "id": "B",
+        "text": "Results are a simple pass/fail color test; iron comes from the oil additive package."
+      },
+      {
+        "id": "C",
+        "text": "Metal content is measured by weighing the filter; iron indicates lead contamination."
+      },
+      {
+        "id": "D",
+        "text": "Wear metals suspended in the oil are identified and measured in parts per million by weight; an increase beyond the normal rate can signal component wear or impending failure so the operator can be alerted for repair or inspection, and iron is associated with rings, shafts, gears, valve train, cylinder walls, and pistons in some engines."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "SOAP: wear metals in PPM by weight; rising trend warns of wear/failure; iron from rings, shafts, gears, valve train, walls, some pistons."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VIII - Engine Lubrication Systems",
+        "topic": "AMP.VIII.C",
+        "locator": "FAA-S-ACS-1 AMP.VIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "SOAP quantifies microscopic wear metals in PPM by weight and trends them against normal rates as an early-warning tool usable on turbine and reciprocating engines; the iron source list matches the handbook.",
+      "whyOthersAreWrong": {
+        "A": "The unit is PPM by weight, and iron's listed sources are wear components, not the cooler (silver is the secondary cooler indicator).",
+        "B": "SOAP is a laboratory spectrometric measurement, not a color pass/fail, and iron is a wear metal.",
+        "C": "Lead is its own category, mostly from tetraethyl lead contamination; filter weighing is not the method."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

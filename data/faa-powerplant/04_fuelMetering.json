@@ -1,0 +1,3810 @@
+[
+  {
+    "id": "FAA-PWR-04-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which fuel pairing is correct for aircraft engines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jet A is used in reciprocating engines and AVGAS in turbine engines."
+      },
+      {
+        "id": "B",
+        "text": "Both engine types normally use 100LL AVGAS."
+      },
+      {
+        "id": "C",
+        "text": "AVGAS is the common fuel for reciprocating engines and Jet A, a kerosene-based fuel clear to straw in color, for turbine engines."
+      },
+      {
+        "id": "D",
+        "text": "Reciprocating engines use Jet A and turbine engines use diesel fuel."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "AVGAS for reciprocating engines; Jet A (kerosene-based, clear to straw) for turbine engines."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook identifies AVGAS (80 red or 100LL blue) for reciprocating engines and Jet A for turbine engines.",
+      "whyOthersAreWrong": {
+        "A": "The pairing is reversed: AVGAS serves reciprocating engines, Jet A serves turbines.",
+        "B": "Turbine engines use Jet A, not AVGAS.",
+        "D": "Neither half matches the handbook's stated fuels."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vapor lock is",
+    "options": [
+      {
+        "id": "A",
+        "text": "a mechanical seizure of the engine-driven fuel pump."
+      },
+      {
+        "id": "B",
+        "text": "ice blocking the fuel filter at low temperature."
+      },
+      {
+        "id": "C",
+        "text": "a locked selector valve that cannot be rotated."
+      },
+      {
+        "id": "D",
+        "text": "a partial or complete interruption of fuel flow caused by vapor pockets formed when fuel vaporizes prematurely in lines, pumps, or other units."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Vapor lock: premature fuel vaporization forms pockets that restrict flow and can interrupt it completely."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Fuel should stay liquid until discharged into the airstream. Premature vaporization forms pockets that restrict flow through units designed for liquids, not gases.",
+      "whyOthersAreWrong": {
+        "A": "Pump seizure is a mechanical failure; vapor lock is a fuel-vaporization phenomenon.",
+        "B": "Filter icing is a separate turbine fuel-system problem handled by fuel heaters.",
+        "C": "A stuck valve is mechanical; vapor lock is about vapor pockets restricting flow."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The main line strainer in a basic fuel system is located at the lowest part of the system and serves to",
+    "options": [
+      {
+        "id": "A",
+        "text": "meter fuel in proportion to airflow."
+      },
+      {
+        "id": "B",
+        "text": "raise fuel pressure for the discharge nozzles."
+      },
+      {
+        "id": "C",
+        "text": "vent vapor back to the fuel tank."
+      },
+      {
+        "id": "D",
+        "text": "remove water and dirt from the fuel as boost pump pressure forces fuel through it toward the metering device."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Main line strainer, at the lowest part of the system, removes water and dirt from the fuel."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The boost pump forces fuel through the selector valve to the main line strainer, which filters out water and dirt.",
+      "whyOthersAreWrong": {
+        "A": "Metering is done by the carburetor or fuel control, not the strainer.",
+        "B": "Pressure is supplied by the boost and engine-driven pumps.",
+        "C": "Vapor eliminators/vents handle vapor; the strainer's job is removing water and dirt."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A simple gravity-feed fuel system, as found on some small aircraft, consists essentially of",
+    "options": [
+      {
+        "id": "A",
+        "text": "a fuel tank, often installed in the overhead wing, feeding a small float-type carburetor."
+      },
+      {
+        "id": "B",
+        "text": "twin engine-driven pumps feeding a pressure carburetor."
+      },
+      {
+        "id": "C",
+        "text": "a crossfeed manifold connecting several tanks to several engines."
+      },
+      {
+        "id": "D",
+        "text": "a FADEC-controlled metering unit."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Simple gravity-feed system: tank (often in the overhead wing) feeding a small float-type carburetor."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "With gravity feed, tank position above the engine lets fuel flow down to the float carburetor without a pump doing the delivery work.",
+      "whyOthersAreWrong": {
+        "B": "Gravity feed is the simple system; it relies on tank elevation, not engine-driven pumps.",
+        "C": "Crossfeed is a feature of complex multiengine systems, not the simple gravity system.",
+        "D": "FADEC belongs to turbine fuel controls, not a small gravity-feed installation."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Incorporating booster pumps in the fuel system is the major improvement for reducing vapor lock because the pumps",
+    "options": [
+      {
+        "id": "A",
+        "text": "cool the fuel below its boiling point."
+      },
+      {
+        "id": "B",
+        "text": "filter vapor out of the fuel at the strainer."
+      },
+      {
+        "id": "C",
+        "text": "keep the fuel in the lines to the engine-driven pump under pressure, which reduces vapor formation and helps move a vapor pocket along."
+      },
+      {
+        "id": "D",
+        "text": "increase fuel turbulence so vapor mixes back into the liquid."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Booster pumps keep fuel to the engine-driven pump under pressure, reducing vapor formation and moving vapor pockets along."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Pressure on the fuel suppresses vapor formation; boost pumps also release vapor from fuel passing through them, and that vapor rises through the tank and out the vents.",
+      "whyOthersAreWrong": {
+        "A": "Boost pumps pressurize, they do not refrigerate the fuel.",
+        "B": "Filtering is the strainer's role; boost pumps act by pressurizing the lines.",
+        "D": "Excessive turbulence is one of the causes of vapor lock, not a cure."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a typical reciprocating engine, the engine fuel system (from where fuel enters the first control unit to injection) includes",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine-driven fuel pump, the air-fuel control unit (metering device), the fuel manifold valve, and the fuel discharge nozzles."
+      },
+      {
+        "id": "B",
+        "text": "only the fuel tanks and selector valve."
+      },
+      {
+        "id": "C",
+        "text": "the carburetor air scoop and exhaust manifold."
+      },
+      {
+        "id": "D",
+        "text": "the fuel quantity gauges and pressure warning lights."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Reciprocating engine fuel system: engine-driven pump, air-fuel control unit, manifold valve, discharge nozzles."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "That component chain defines the reciprocating engine fuel system; the airframe system, by contrast, begins at the tank and ends where the engine system begins.",
+      "whyOthersAreWrong": {
+        "B": "Tanks and selector valves belong to the airframe fuel system upstream of the engine system.",
+        "C": "Neither is part of the fuel delivery/metering chain described.",
+        "D": "Indicating devices are not part of the engine fuel system's metering chain."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The three general causes of vapor lock are",
+    "options": [
+      {
+        "id": "A",
+        "text": "high pressure on the fuel, cold fuel, and smooth laminar flow."
+      },
+      {
+        "id": "B",
+        "text": "water contamination, filter clogging, and pump wear."
+      },
+      {
+        "id": "C",
+        "text": "lowering of the pressure on the fuel, high fuel temperatures, and excessive fuel turbulence."
+      },
+      {
+        "id": "D",
+        "text": "lean mixtures, rich mixtures, and detonation."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Three causes of vapor lock: lowered fuel pressure, high fuel temperature, excessive fuel turbulence."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Low pressure lowers the boiling point, heat from the engine boils fuel in lines and pump, and turbulence (sloshing, pump action, sharp bends or rises) separates air/vapor pockets.",
+      "whyOthersAreWrong": {
+        "A": "Each item is the opposite of an actual cause.",
+        "B": "Those are fuel-system faults, but not the three stated causes of vapor lock.",
+        "D": "Mixture problems are combustion issues, not vapor lock causes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vapor eliminators are installed in some fuel systems",
+    "options": [
+      {
+        "id": "A",
+        "text": "inside the fuel tank to prevent sloshing."
+      },
+      {
+        "id": "B",
+        "text": "ahead of the metering device (or built into it) so the small amount of vapor remaining in the fuel does not upset its metering action."
+      },
+      {
+        "id": "C",
+        "text": "downstream of the discharge nozzles."
+      },
+      {
+        "id": "D",
+        "text": "in the exhaust system to condense fuel vapor."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Vapor eliminators sit ahead of (or are built into) the metering device to protect metering from residual vapor."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Even with boost pumps, a little vapor can remain; eliminators ahead of the metering device protect metering accuracy.",
+      "whyOthersAreWrong": {
+        "A": "Sloshing is a turbulence cause; eliminators protect the metering device downstream.",
+        "C": "By then the fuel is already metered and discharged; vapor must be removed before metering.",
+        "D": "The exhaust plays no part in fuel vapor elimination."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-009",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The fuel metering system of a typical gas turbine engine consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "a float chamber, venturi, and discharge nozzle only."
+      },
+      {
+        "id": "B",
+        "text": "an engine-driven pump, fuel flow transmitter, fuel control with an electronic engine control, a distribution system or manifold, a flow divider, and fuel discharge nozzles."
+      },
+      {
+        "id": "C",
+        "text": "a single gravity tank and a selector valve."
+      },
+      {
+        "id": "D",
+        "text": "a primer, a manifold valve, and an accelerating pump only."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Turbine fuel metering system: engine-driven pump, flow transmitter, fuel control with EEC, distribution manifold, flow divider, discharge nozzles."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "That is the handbook's component list for the turbine engine fuel system; delivery rate can depend on air mass flow, compressor inlet temperature, discharge pressure, rpm, EGT, and combustor pressure.",
+      "whyOthersAreWrong": {
+        "A": "That describes a float carburetor on a reciprocating engine, not a turbine fuel system.",
+        "C": "Turbine systems are pumped, metered systems with controls and distribution manifolds.",
+        "D": "Those are reciprocating-engine items and omit the turbine fuel control and flow transmitter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-010",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air-fuel mixture ratio is expressed by weight (for example 12:1 means 12 lb of air to 1 lb of fuel) rather than by volume because",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel cannot be measured by weight in an aircraft."
+      },
+      {
+        "id": "B",
+        "text": "volume ratios would require metric units."
+      },
+      {
+        "id": "C",
+        "text": "the volume of air varies greatly with temperature and pressure, while weight gives a consistent measure."
+      },
+      {
+        "id": "D",
+        "text": "air has no volume at altitude."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Mixture ratio is by weight because air volume varies greatly with temperature and pressure; 12:1 = 12 lb air : 1 lb fuel."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states the ratio in weight for exactly that reason; the same mixture can also be written as a decimal fuel-air ratio.",
+      "whyOthersAreWrong": {
+        "A": "Fuel flow is routinely expressed in pounds per hour; weight measurement is standard.",
+        "B": "Unit systems are not the reason; air volume variability is.",
+        "D": "Air still has volume at altitude; it is its density/volume relationship that changes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-011",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The stoichiometric (chemically correct) mixture for gasoline and air is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "12:1, the ratio giving maximum power."
+      },
+      {
+        "id": "B",
+        "text": "15:1 by weight (0.067 lb of fuel per pound of air), at which all the fuel and all the oxygen are completely used in combustion, producing the highest combustion temperatures."
+      },
+      {
+        "id": "C",
+        "text": "8:1, the richest mixture that will burn."
+      },
+      {
+        "id": "D",
+        "text": "0.080 fuel-air ratio, the top of the best-power range."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Stoichiometric mixture: 15:1 (0.067 fuel-air), complete use of fuel and oxygen, highest combustion temperatures."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "At 0.067 fuel-air ratio there is neither excess fuel nor excess oxygen left over, so the proportion of heat released per mass of charge is greatest.",
+      "whyOthersAreWrong": {
+        "A": "12:1 is approximately the maximum-power mixture, not the chemically correct one.",
+        "C": "8:1 is the rich burn limit, far richer than stoichiometric.",
+        "D": "0.080 is a best-power value with excess fuel, so oxygen/fuel are not both fully consumed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-012",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Regarding mixtures that will burn in an engine cylinder, the handbook states that",
+    "options": [
+      {
+        "id": "A",
+        "text": "mixtures from 4:1 to 25:1 burn equally well."
+      },
+      {
+        "id": "B",
+        "text": "maximum power occurs at the stoichiometric 15:1 mixture."
+      },
+      {
+        "id": "C",
+        "text": "lean blowout occurs at 12:1."
+      },
+      {
+        "id": "D",
+        "text": "mixtures as rich as 8:1 and as lean as 16:1 will burn, beyond which rich or lean blowout can occur, and maximum power is developed at about 12 parts air to 1 part gasoline by weight."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Burnable range 8:1 to 16:1; blowout beyond; maximum power at approximately 12:1."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The burnable band is bounded by blowout on both sides; best power sits well inside it at roughly 12:1.",
+      "whyOthersAreWrong": {
+        "A": "The stated burnable limits are 8:1 rich and 16:1 lean.",
+        "B": "Maximum power is at about 12:1; 15:1 is chemically correct and gives highest temperature, not most power.",
+        "C": "12:1 is the maximum-power point, safely inside the burnable range."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-013",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine burns 54 pounds of fuel per hour while producing 180 horsepower. Its specific fuel consumption is",
+    "options": [
+      {
+        "id": "A",
+        "text": "3.33 lb per horsepower-hour."
+      },
+      {
+        "id": "B",
+        "text": "0.54 lb per horsepower-hour."
+      },
+      {
+        "id": "C",
+        "text": "97.2 lb per horsepower-hour."
+      },
+      {
+        "id": "D",
+        "text": "0.30 lb per horsepower-hour. SFC = 54 lb/hr ÷ 180 hp = 0.30."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "SFC = pounds fuel/hour ÷ horsepower."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "SFC = (pounds of fuel per hour) / horsepower. Arithmetic: 54 ÷ 180 = 0.30 lb/hp·hr.",
+      "whyOthersAreWrong": {
+        "A": "That is the inverted ratio, 180 ÷ 54; SFC divides fuel flow by power, not the reverse.",
+        "B": "That uses 54 with a misplaced decimal; 54 ÷ 180 = 0.30, not 0.54.",
+        "C": "That is a multiplication (54 × 1.8), not the SFC division."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-014",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.A",
+    "faaTopicTitle": "Engine Fuel Systems & Components",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.A",
+        "title": "Engine Fuel Systems & Components"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For cruise operation with manual leaning, the best economy air-fuel ratio range is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.060 to 0.065 fuel-air ratio — leaner than stoichiometric (0.067) — where the required power is developed with the least fuel flow."
+      },
+      {
+        "id": "B",
+        "text": "0.0725 to 0.080, the best power range."
+      },
+      {
+        "id": "C",
+        "text": "0.083, equivalent to a 12:1 mixture."
+      },
+      {
+        "id": "D",
+        "text": "0.100 to 0.110 for best economy at cruise."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Best economy (cruise, manual leaning): fuel-air ratio 0.060 to 0.065."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.A",
+        "locator": "FAA-S-ACS-1 AMP.IV.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Below 0.067, power falls more slowly than fuel flow until best economy is reached in the 0.060–0.065 band; leaner still, SFC rises again.",
+      "whyOthersAreWrong": {
+        "B": "That band is best power, chosen for maximum power per airflow, not economy.",
+        "C": "0.083 (12:1) is a rich, maximum-power mixture, not best economy.",
+        "D": "Those ratios are richer than the burnable rich limit region and waste fuel; best economy is 0.060–0.065."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-015",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The venturi in a carburetor works on the principle that",
+    "options": [
+      {
+        "id": "A",
+        "text": "air pressure rises as velocity rises through a restriction."
+      },
+      {
+        "id": "B",
+        "text": "pressure in the throat is the highest in the venturi."
+      },
+      {
+        "id": "C",
+        "text": "as the velocity of air through the narrowed throat increases, its pressure decreases, and that pressure drop is proportional to velocity and measures airflow."
+      },
+      {
+        "id": "D",
+        "text": "the venturi heats the air to vaporize the fuel."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Venturi: velocity increase at the throat drops pressure; the drop is proportional to velocity and measures airflow."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The throat has the lowest pressure in the venturi; carburetors operate on the differential between inlet pressure and throat pressure.",
+      "whyOthersAreWrong": {
+        "A": "The relationship is inverse: velocity up, pressure down.",
+        "B": "Throat pressure is the lowest, which is why the discharge nozzle is placed there.",
+        "D": "The venturi measures airflow by pressure drop; it is not a heater."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-016",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The throttle valve in a carburetor",
+    "options": [
+      {
+        "id": "A",
+        "text": "is located between the venturi and the engine, is linked to the flight-deck throttle lever, and regulates airflow to the cylinders, thereby controlling engine power."
+      },
+      {
+        "id": "B",
+        "text": "meters the fuel directly by changing the metering jet size."
+      },
+      {
+        "id": "C",
+        "text": "is located upstream of the air inlet filter."
+      },
+      {
+        "id": "D",
+        "text": "controls only the idle mixture."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Throttle valve between venturi and engine; linked to flight-deck lever; regulates airflow and power."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "With the valve parallel to the flow (wide open) it obstructs airflow very little; rotating toward closed restricts airflow more and more.",
+      "whyOthersAreWrong": {
+        "B": "The throttle controls air; fuel follows through the venturi pressure differential.",
+        "C": "It sits between the venturi and the engine, on the engine side of the venturi.",
+        "D": "Idle mixture has its own adjusting device; the throttle regulates airflow and power across the range."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-017",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a float-type carburetor, the fuel level in the float chamber is maintained slightly below the discharge nozzle outlet (about 1/8 inch below the nozzle holes) in order to",
+    "options": [
+      {
+        "id": "A",
+        "text": "keep the fuel cool enough to avoid vapor lock."
+      },
+      {
+        "id": "B",
+        "text": "increase the pressure at the discharge nozzle."
+      },
+      {
+        "id": "C",
+        "text": "allow the accelerating pump to prime itself."
+      },
+      {
+        "id": "D",
+        "text": "prevent fuel from overflowing/leaking from the nozzle when the engine is not running, while keeping flow correct when running."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Float level held about 1/8 in. below discharge nozzle holes to prevent leakage when the engine is not operating."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The float-operated needle valve holds that level; if fuel leaks from the nozzle with the engine stopped, the likely cause is a leaking float needle valve and seat, which should be replaced.",
+      "whyOthersAreWrong": {
+        "A": "Level height is about preventing overflow, not cooling.",
+        "B": "Float-chamber fuel is at atmospheric pressure; the level does not pressurize the nozzle.",
+        "C": "The accelerating pump fills from the float chamber regardless of the small level offset."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-018",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The main metering system of a carburetor",
+    "options": [
+      {
+        "id": "A",
+        "text": "supplies fuel only during acceleration."
+      },
+      {
+        "id": "B",
+        "text": "supplies fuel to the engine at all speeds above idling, with the amount discharged determined by the pressure drop in the venturi throat."
+      },
+      {
+        "id": "C",
+        "text": "operates only at idle because venturi suction is strongest then."
+      },
+      {
+        "id": "D",
+        "text": "shuts off fuel flow when the mixture control is in idle cutoff."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Main metering system supplies fuel at all speeds above idling, governed by venturi throat pressure drop."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "It is one of six carburetor systems (main metering, idling, accelerating, mixture control, idle cutoff, power enrichment/economizer).",
+      "whyOthersAreWrong": {
+        "A": "Acceleration fuel is the accelerating system's job; main metering covers all speeds above idle.",
+        "C": "At idle the venturi drop is too weak, which is why a separate idling system exists.",
+        "D": "Shutoff is the idle cutoff system's function, incorporated in the mixture control."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-019",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A separate idling system is necessary in a carburetor because at low engine speeds",
+    "options": [
+      {
+        "id": "A",
+        "text": "the float chamber empties completely."
+      },
+      {
+        "id": "B",
+        "text": "the throttle is nearly closed, air velocity through the venturi is low, and the differential pressure is insufficient to make the main metering system discharge fuel."
+      },
+      {
+        "id": "C",
+        "text": "fuel pressure from the pump becomes excessive."
+      },
+      {
+        "id": "D",
+        "text": "the mixture becomes too rich for the main system to handle."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Idling system needed because venturi differential at low speed cannot operate the main metering system."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The idling system instead discharges fuel through an idling jet into the low-pressure area near the edge of the throttle valve, using piston suction on the engine side of the valve.",
+      "whyOthersAreWrong": {
+        "A": "The float maintains its level at idle; the problem is weak venturi suction, not an empty bowl.",
+        "C": "Pump pressure is not the idle problem; lack of metering force is.",
+        "D": "At idle the main nozzle may stop discharging altogether; the issue is no fuel, not excess fuel."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-020",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The chief disadvantage of the float-type carburetor is",
+    "options": [
+      {
+        "id": "A",
+        "text": "its inability to meter fuel at altitude."
+      },
+      {
+        "id": "B",
+        "text": "the weight of its float chamber."
+      },
+      {
+        "id": "C",
+        "text": "its icing tendency, because fuel must be discharged at the low-pressure venturi throat with the throttle valve on the engine side of the nozzle, so the temperature drop from fuel vaporization occurs within the venturi and ice readily forms there and on the throttle valve."
+      },
+      {
+        "id": "D",
+        "text": "its requirement for an engine-driven pump."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Chief disadvantage of float carburetor: icing tendency (vaporization temperature drop inside the venturi)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Float carburetors also suffer from abrupt maneuvers disturbing float action and from low-pressure discharge giving incomplete vaporization and difficulty feeding some supercharged systems — but icing is named the chief disadvantage.",
+      "whyOthersAreWrong": {
+        "A": "Mixture controls compensate at altitude; icing is the chief disadvantage.",
+        "B": "Weight is not cited; the operational hazards are icing, maneuver effects, and poor vaporization.",
+        "D": "Float carburetors can be gravity-fed; no pump requirement is the issue."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-021",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the main metering jet in a carburetor is replaced with a larger jet, the result is",
+    "options": [
+      {
+        "id": "A",
+        "text": "a leaner mixture because the larger hole drops fuel pressure."
+      },
+      {
+        "id": "B",
+        "text": "no change, because the float level controls mixture."
+      },
+      {
+        "id": "C",
+        "text": "increased fuel flow at each differential pressure and therefore a richer mixture; a smaller jet gives a leaner mixture."
+      },
+      {
+        "id": "D",
+        "text": "increased airflow through the venturi."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Metering jet size sets fuel discharge rate: larger jet = richer, smaller jet = leaner."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The jet is a sized hole the fuel must pass through; its size sets the discharge rate for a given pressure differential.",
+      "whyOthersAreWrong": {
+        "A": "A larger jet passes more fuel at the same differential, enriching the mixture.",
+        "B": "Float level prevents overflow; the jet size determines discharge rate.",
+        "D": "The jet is in the fuel passage; it does not change venturi airflow."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-022",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The air bleed in the main metering system improves carburetor operation by",
+    "options": [
+      {
+        "id": "A",
+        "text": "bleeding air into the fuel nozzle slightly below fuel level, which decreases fuel density and destroys surface tension, giving better vaporization and control of fuel discharge, especially at lower engine speeds."
+      },
+      {
+        "id": "B",
+        "text": "pressurizing the float chamber above atmospheric pressure."
+      },
+      {
+        "id": "C",
+        "text": "cooling the fuel to prevent vaporization ice."
+      },
+      {
+        "id": "D",
+        "text": "shutting off fuel flow at idle cutoff."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Air bleed decreases fuel density and destroys surface tension, improving vaporization and discharge control, especially at low speeds."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Without a bleed, fuel at low speeds tends to cling to nozzle walls and break off in large drops instead of a fine spray, and part of the metering force is spent lifting fuel to the nozzle outlet.",
+      "whyOthersAreWrong": {
+        "B": "The float chamber is vented to atmosphere; the bleed admits air into the nozzle, not pressure into the bowl.",
+        "C": "The bleed aids atomization; it is not a cooling device.",
+        "D": "Idle cutoff is a mixture-control function, not the air bleed's."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-023",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The accelerating system in a carburetor exists because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the main metering system discharges too much fuel on rapid throttle opening."
+      },
+      {
+        "id": "B",
+        "text": "the float cannot refill the chamber fast enough at cruise."
+      },
+      {
+        "id": "C",
+        "text": "when the throttle is opened suddenly, airflow increases faster than the main metering system's fuel discharge can follow, so the system supplies extra fuel during the lag to prevent a temporary leaning of the mixture and give smooth acceleration."
+      },
+      {
+        "id": "D",
+        "text": "idle fuel flow must be boosted after starting."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Accelerating system supplies extra fuel during sudden throttle opening to prevent temporary mixture leaning."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "A throttle-linked piston pump does this: pushed rapidly it sprays fuel into the venturi; pushed slowly, fuel merely seeps past the piston back to the float chamber.",
+      "whyOthersAreWrong": {
+        "A": "The transient problem is too little fuel (leaning), not too much.",
+        "B": "The accelerating system addresses sudden throttle opening, not steady cruise refill.",
+        "D": "Starting/idle fuel is handled by the primer and idling system, not the accelerator pump."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-024",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A mixture control is needed as an aircraft climbs because",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel density increases with altitude, leaning the mixture."
+      },
+      {
+        "id": "B",
+        "text": "air density decreases with altitude while the venturi responds to volume/velocity, so the carburetor tends to deliver about the same fuel to thinner air and the mixture naturally enriches; the mixture control leans it back to the proper ratio."
+      },
+      {
+        "id": "C",
+        "text": "the venturi pressure drop disappears at altitude."
+      },
+      {
+        "id": "D",
+        "text": "engine power requirements fall, so less air is needed."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Carburetors naturally enrich with altitude (venturi senses volume, air weight falls); mixture control leans to compensate."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "At 18,000 ft air is about half as dense as at sea level. Manual or automatic mixture controls compensate for this natural enrichment.",
+      "whyOthersAreWrong": {
+        "A": "It is air density that falls; the resulting error is enrichment, not leaning.",
+        "C": "The venturi still works on velocity; the mismatch is fuel volume versus reduced air weight.",
+        "D": "Power demand does not explain the enrichment; density change does."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-025",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft engine is normally stopped using the idle cutoff (fuel shutoff) rather than by switching off the ignition because",
+    "options": [
+      {
+        "id": "A",
+        "text": "with ignition off but fuel still supplied, combustible mixture would keep passing through the induction system and could be ignited by hot spots, causing kickback or continued running, or remain in the cylinders/exhaust as an unsafe condition; with idle cutoff, the spark plugs keep igniting the mixture until fuel discharge ceases."
+      },
+      {
+        "id": "B",
+        "text": "turning off the ignition damages the magnetos."
+      },
+      {
+        "id": "C",
+        "text": "fuel left in the lines would evaporate harmlessly anyway."
+      },
+      {
+        "id": "D",
+        "text": "the idle cutoff also disconnects the battery."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Stop the engine by idle cutoff (fuel), not ignition, to avoid kickback/continued running from residual combustible mixture."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Idle cutoff is incorporated in the manual mixture control and stops fuel discharge completely at the cutoff position.",
+      "whyOthersAreWrong": {
+        "B": "Ignition switch-off is normal after shutdown; the hazard is unburned mixture, not magneto damage.",
+        "C": "Residual combustible mixture is precisely the hazard the procedure avoids.",
+        "D": "Idle cutoff is a fuel control function; it does not switch electrical power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-026",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The power enrichment (economizer) system is described as a fuel-saving device even though it adds fuel at high power because",
+    "options": [
+      {
+        "id": "A",
+        "text": "it leans the mixture at full throttle to save fuel."
+      },
+      {
+        "id": "B",
+        "text": "it recycles exhaust gas into the intake."
+      },
+      {
+        "id": "C",
+        "text": "it shuts off the main metering jet at cruise."
+      },
+      {
+        "id": "D",
+        "text": "it stays closed at cruise, where a lean mixture is used for economy, and opens only at high power to add the fuel needed for maximum power and cylinder cooling — without it, the engine would have to run richer than necessary across the whole power range."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Economizer/power enrichment: closed at cruise (lean economy), opens at high power for power and cooling; saves fuel by avoiding an all-range rich calibration."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The economizer valve begins to open around 60–70% of rated power (throttle-linked needle type) and supplements main-nozzle flow as the throttle opens further.",
+      "whyOthersAreWrong": {
+        "A": "At high power it enriches; the saving comes from permitting lean cruise operation.",
+        "B": "No exhaust recycling is involved; it is a fuel valve.",
+        "C": "Main metering continues at cruise; the economizer simply stays closed until high power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-027",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pressure-type carburetor has major advantages over a float-type because it",
+    "options": [
+      {
+        "id": "A",
+        "text": "uses a vented float chamber to keep fuel level constant."
+      },
+      {
+        "id": "B",
+        "text": "discharges fuel at a pressure well above atmospheric on the engine side of the throttle valve, giving better vaporization, practically eliminating fuel vaporization icing (the temperature drop occurs after the throttle, where engine heat offsets it), and making maneuver/rough-air effects negligible since its fuel chambers stay filled."
+      },
+      {
+        "id": "C",
+        "text": "discharges fuel at the venturi throat like a float carburetor."
+      },
+      {
+        "id": "D",
+        "text": "eliminates the need for any mixture control."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Pressure carburetor: pressurized discharge engine-side of throttle; better vaporization, vaporization icing practically eliminated, maneuver effects negligible."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Pressure carburetors have largely been replaced by fuel injection systems and now have limited use on modern engines.",
+      "whyOthersAreWrong": {
+        "A": "Pressure carburetors have no vented float chamber; they use a closed pressurized feed system.",
+        "C": "Its nozzle is on the engine side of the throttle, not at the throat — that relocation is what defeats icing.",
+        "D": "Pressure carburetors include automatic/manual mixture control functions (auto-rich/auto-lean)."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-028",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Throttle ice forms",
+    "options": [
+      {
+        "id": "A",
+        "text": "only inside the float chamber at temperatures below 0 °F."
+      },
+      {
+        "id": "B",
+        "text": "on the carburetor inlet screen from snow and sleet."
+      },
+      {
+        "id": "C",
+        "text": "wherever fuel evaporates, at temperatures up to 100 °F."
+      },
+      {
+        "id": "D",
+        "text": "on the rear (low-pressure) side of the throttle valve, usually with the throttle partially closed, as the rush of air around the valve creates a pressure differential with a cooling effect; it seldom occurs above 38 °F, can greatly reduce airflow and manifold pressure, and can jam the throttle."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Throttle ice: rear side of partially closed throttle, cooling from pressure differential, seldom above 38 °F."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This distinguishes it from fuel evaporation ice (which can form at carburetor air temperatures as high as 100 °F) and impact ice (from atmospheric water striking surfaces below 32 °F).",
+      "whyOthersAreWrong": {
+        "A": "Throttle ice forms at the throttle valve and can occur up to about 38 °F.",
+        "B": "Screen/inlet accumulation describes impact ice, not throttle ice.",
+        "C": "That temperature range and mechanism describe fuel evaporation (refrigeration) ice."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-029",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a pressure injection carburetor regulator, chamber C (metered fuel) is held at 5 psi and the air metering force establishes a 1/4 psi differential across the metering jets. If nozzle pressure in chamber C rises to 5.5 psi, the diaphragm/poppet assembly rebalances with chamber D at",
+    "options": [
+      {
+        "id": "A",
+        "text": "5.5 psi, equal to chamber C."
+      },
+      {
+        "id": "B",
+        "text": "5.25 psi, unchanged from the original balance."
+      },
+      {
+        "id": "C",
+        "text": "6.0 psi, double the original differential."
+      },
+      {
+        "id": "D",
+        "text": "5.75 psi. The assembly opens the poppet until D = C + 0.25 = 5.5 + 0.25 = 5.75 psi, restoring the 1/4 psi drop across the jets."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Pressure injection regulator maintains a 1/4 psi differential between chambers C and D across the metering jets."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Arithmetic: required differential is fixed at 1/4 psi, so D must rise by the same 0.5 psi as C: 5.25 → 5.75 psi.",
+      "whyOthersAreWrong": {
+        "A": "Equal pressures would mean zero drop across the jets and no metered flow.",
+        "B": "That would leave only a −0.25 psi (reversed) differential against the new C pressure.",
+        "C": "Doubling gives a 0.5 psi drop; the regulator maintains the established 1/4 psi differential."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-030",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.B",
+    "faaTopicTitle": "Carburetors",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.B",
+        "title": "Carburetors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a pressure injection carburetor, if the vapor vent valve sticks in the closed position (or the vent line clogs), the result is",
+    "options": [
+      {
+        "id": "A",
+        "text": "vapor builds up in the carburetor and passes through the metering jets with the fuel, reducing the quantity of fuel metered and leaning the mixture, usually intermittently."
+      },
+      {
+        "id": "B",
+        "text": "a richer mixture because vapor displaces air in the venturi."
+      },
+      {
+        "id": "C",
+        "text": "immediate engine stoppage in all cases."
+      },
+      {
+        "id": "D",
+        "text": "fuel overflowing the tank through the vent line."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Vapor vent stuck closed: vapor passes through metering jets, fuel quantity metered drops, mixture leans intermittently."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.B",
+        "locator": "FAA-S-ACS-1 AMP.IV.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Conversely, a vent valve stuck open (or a fuel-filled, sunken vent float) sends a continuous flow of fuel and vapor back to the tank, which can overflow the tank and increase fuel consumption — checked with the boost pump on, mixture to auto-rich then idle cutoff, expecting an initial ejection then cutoff to no more than a steady drip.",
+      "whyOthersAreWrong": {
+        "B": "Metering vapor through the jets reduces metered fuel, leaning — not enriching — the mixture.",
+        "C": "The stated effect is intermittent leaning from reduced fuel metering, not instant stoppage.",
+        "D": "Overflow via the vent line is the stuck-open vent valve failure, the opposite fault."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-031",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A key advantage of fuel injection over a conventional carburetor system is that",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel is vaporized in the venturi, cooling the intake air more."
+      },
+      {
+        "id": "B",
+        "text": "it eliminates the need for an engine-driven fuel pump."
+      },
+      {
+        "id": "C",
+        "text": "there is less danger of induction system icing, because the temperature drop from fuel vaporization takes place in or near the cylinder; injection also improves acceleration and fuel distribution, reducing overheating of individual cylinders."
+      },
+      {
+        "id": "D",
+        "text": "it meters fuel only once per power stroke per cylinder."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Fuel injection advantages: less induction icing (vaporization in/near cylinder), better acceleration, distribution, and economy."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Better distribution also improves fuel economy, since the mixture to most cylinders no longer has to be richer than necessary for the leanest cylinder.",
+      "whyOthersAreWrong": {
+        "A": "Vaporizing at the venturi is the carburetor arrangement that causes icing; injection moves vaporization to the cylinder.",
+        "B": "Injection systems use engine-driven pumps (e.g., rotary vane or RSA supply pressure).",
+        "D": "The Bendix and Continental systems described are continuous-flow systems."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-032",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The Bendix/Precision RSA fuel-injection system consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "a float chamber, a venturi float, and a single discharge nozzle."
+      },
+      {
+        "id": "B",
+        "text": "an injector, a flow divider, and fuel discharge nozzles; it is a continuous-flow system that measures engine air consumption and uses airflow forces to control fuel flow."
+      },
+      {
+        "id": "C",
+        "text": "a timed rotary pump injecting once per cylinder cycle."
+      },
+      {
+        "id": "D",
+        "text": "a FADEC computer and a fuel metering unit."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Bendix RSA: injector + flow divider + discharge nozzles; continuous-flow, airflow forces control fuel flow."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Distribution to individual cylinders is obtained through the flow divider and air bleed nozzles.",
+      "whyOthersAreWrong": {
+        "A": "There is no float chamber in the RSA system; it is a continuous-flow injection system.",
+        "C": "RSA is continuous-flow using airflow forces, not a timed intermittent system.",
+        "D": "FADEC is the turbine control architecture, not the reciprocating RSA injector."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-033",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The flow divider in the Bendix RSA system",
+    "options": [
+      {
+        "id": "A",
+        "text": "measures engine airflow with impact tubes."
+      },
+      {
+        "id": "B",
+        "text": "keeps metered fuel under pressure, divides fuel to the various cylinders at all engine speeds, and shuts off the individual nozzle lines when the control is placed in idle cutoff."
+      },
+      {
+        "id": "C",
+        "text": "returns vapor to the fuel tank."
+      },
+      {
+        "id": "D",
+        "text": "adjusts the idle mixture linkage."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Flow divider: keeps metered fuel pressurized, divides it among cylinders at all speeds, shuts off nozzle lines at idle cutoff."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "At idle the divider itself divides fuel to the cylinders through a very small valve opening; as flow rises, pressure fully opens the divider valve and distribution becomes a function of the discharge nozzles.",
+      "whyOthersAreWrong": {
+        "A": "Airflow measurement happens in the injector's airflow section, not the flow divider.",
+        "C": "Vapor separation/return is a function in the Continental pump's swirl well, not the RSA flow divider.",
+        "D": "Idle mixture adjustment is external at the injector linkage, not a flow-divider function."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-034",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bendix RSA fuel discharge nozzles are",
+    "options": [
+      {
+        "id": "A",
+        "text": "installed in the throttle body upstream of the venturi."
+      },
+      {
+        "id": "B",
+        "text": "shared, one nozzle serving two cylinders."
+      },
+      {
+        "id": "C",
+        "text": "air bleed type, one for each cylinder, located in the cylinder head with the outlet directed into the intake port, each incorporating a calibrated jet; fuel is mixed with air in the nozzle's ambient-pressure chamber to aid atomization before entering the intake valve chamber."
+      },
+      {
+        "id": "D",
+        "text": "purely mechanical poppet valves timed to the intake stroke."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "RSA discharge nozzles: air bleed, one per cylinder in the cylinder head, outlet into intake port, calibrated jet."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbocharged (turbosupercharged) installations must use shrouded nozzles vented by an air manifold to injector air inlet pressure.",
+      "whyOthersAreWrong": {
+        "A": "RSA nozzles are at the cylinder heads/intake ports, not in the throttle body.",
+        "B": "There is one nozzle per cylinder.",
+        "D": "They are air bleed nozzles in a continuous-flow system, not timed poppets."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-035",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The Continental/TCM fuel-injection system is a continuous-flow type, which permits the use of",
+    "options": [
+      {
+        "id": "A",
+        "text": "a rotary vane (positive-displacement) fuel pump that does not require timing to the engine; the system consists of the injector pump, a control unit, a fuel manifold, and discharge nozzles injecting into the intake valve port of each cylinder head."
+      },
+      {
+        "id": "B",
+        "text": "a gravity feed with no pump at all."
+      },
+      {
+        "id": "C",
+        "text": "a float-type carburetor as its metering device."
+      },
+      {
+        "id": "D",
+        "text": "an intermittent timed injection pump."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Continental/TCM: continuous-flow; rotary vane positive-displacement pump, no timing required; pump, control unit, manifold, nozzles."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Because the pump is positive displacement, pump flow changes in proportion to engine speed, and excess capacity is handled by a calibrated orifice and relief valve in a recirculation path.",
+      "whyOthersAreWrong": {
+        "B": "The Continental system depends on its engine-driven rotary vane pump.",
+        "C": "Metering is by the control unit's rotary metering and mixture valves linked to the air throttle.",
+        "D": "Continuous flow is exactly why no pump timing is required."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-036",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Bendix RSA injector, the air metering force is produced by",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel pressure acting on both sides of the fuel diaphragm."
+      },
+      {
+        "id": "B",
+        "text": "a mechanical cam linked to the throttle shaft."
+      },
+      {
+        "id": "C",
+        "text": "channeling impact pressure and venturi suction pressure to opposite sides of an air diaphragm; the usable force equals the diaphragm area times the pressure difference, and it opens the ball valve as airflow increases."
+      },
+      {
+        "id": "D",
+        "text": "spring pressure from the constant-head idle spring."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Air metering force: impact pressure vs. venturi suction on opposite sides of the air diaphragm (area × pressure difference)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "When airflow increases, venturi throat pressure on one side of the diaphragm falls while impact tubes pick up inlet pressure for the other side.",
+      "whyOthersAreWrong": {
+        "A": "Fuel pressures on the fuel diaphragm create the fuel metering force, which opposes the air metering force.",
+        "B": "The throttle changes air consumption, but the metering force itself is pneumatic (impact vs. venturi suction).",
+        "D": "The idle spring supplements regulation at low power; it does not create the air metering force."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-037",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Bendix RSA regulator section, the fuel metering force is",
+    "options": [
+      {
+        "id": "A",
+        "text": "the absolute fuel inlet pressure alone."
+      },
+      {
+        "id": "B",
+        "text": "the spring force of the constant-head idle spring."
+      },
+      {
+        "id": "C",
+        "text": "the pressure drop across the flow divider."
+      },
+      {
+        "id": "D",
+        "text": "the differential pressure across the fuel diaphragm — fuel inlet pressure on one side versus metered fuel pressure (after the strainer and manual mixture control) on the other — which, opposing the air metering force, positions the ball valve and thus controls fuel flow in proportion to airflow."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Fuel metering force: differential across the fuel diaphragm (inlet vs. metered pressure), opposing the air metering force at the ball valve."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The ball valve opening is determined by the difference between the forces on the diaphragms, and that difference is proportional to airflow through the injector.",
+      "whyOthersAreWrong": {
+        "A": "It is a differential across the fuel diaphragm, balanced against the air metering force.",
+        "B": "The idle spring provides a constant differential at low power; the metering force is the fuel pressure differential.",
+        "C": "The flow divider is downstream; the metering force acts inside the injector's regulator section."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-038",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The constant-head idle spring in the Bendix RSA injector is needed because",
+    "options": [
+      {
+        "id": "A",
+        "text": "at low power settings the venturi pressure difference is insufficient for consistent fuel regulation, so the spring provides a constant fuel differential pressure and an adequate final flow in the idle range."
+      },
+      {
+        "id": "B",
+        "text": "the ball valve would otherwise open fully at idle."
+      },
+      {
+        "id": "C",
+        "text": "fuel pressure is highest at idle and must be relieved."
+      },
+      {
+        "id": "D",
+        "text": "the flow divider closes all nozzle lines at idle."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Constant-head idle spring provides constant fuel differential at low power where venturi difference is insufficient."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The same low-airflow regulation problem is solved in pressure carburetors by an idle spring holding the poppet off its seat.",
+      "whyOthersAreWrong": {
+        "B": "The problem at idle is too little metering force, not too much.",
+        "C": "Relief of excess pressure is a pump relief-valve function; the spring addresses weak venturi signal.",
+        "D": "The divider divides fuel at idle through a small opening; it does not close the lines except at idle cutoff."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-039",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With the Bendix RSA system, a fuel pressure gauge calibrated in pounds per hour can serve as a fuel flow meter because",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel pressure is constant at all power settings."
+      },
+      {
+        "id": "B",
+        "text": "the gauge is connected to the flow divider and senses discharge nozzle pressure, which is in direct proportion to fuel flow (and thus indicates power output and fuel consumption)."
+      },
+      {
+        "id": "C",
+        "text": "the gauge measures pump discharge pressure directly."
+      },
+      {
+        "id": "D",
+        "text": "the gauge counts pump revolutions."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "RSA fuel-flow indication: flow-divider (nozzle) pressure is directly proportional to fuel flow; gauge calibrated in lb/hr."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Nozzle pressure before the individual nozzles rises and falls in direct proportion to flow through the calibrated nozzle jets.",
+      "whyOthersAreWrong": {
+        "A": "If pressure were constant it could not indicate flow; it varies in proportion to flow.",
+        "C": "It senses flow-divider/nozzle pressure, not pump outlet pressure.",
+        "D": "No counting mechanism is involved; it is a pressure indication calibrated in flow units."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-040",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Continental fuel-injection pump, vapor is handled by",
+    "options": [
+      {
+        "id": "A",
+        "text": "venting vapor overboard through the pump relief valve."
+      },
+      {
+        "id": "B",
+        "text": "a float-operated vapor vent in the fuel control unit."
+      },
+      {
+        "id": "C",
+        "text": "condensing vapor in the fuel manifold valve."
+      },
+      {
+        "id": "D",
+        "text": "a swirl well in the vapor separator where swirling separates vapor so only liquid fuel reaches the pump; vapor is drawn from the top center of the swirl well by a small pressure jet of fuel and sent through the vapor return line back to the fuel tank."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Continental pump: swirl-well vapor separator; vapor drawn off top center by a pressure jet and returned to the tank."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "A check valve also lets boost pump pressure bypass the engine-driven pump for starting, suppresses vapor formation at high fuel temperatures, and lets the auxiliary pump supply pressure if the engine-driven pump fails.",
+      "whyOthersAreWrong": {
+        "A": "Vapor is returned to the fuel tank, not vented overboard.",
+        "B": "That float vent belongs to pressure injection carburetors, not the Continental pump's swirl well.",
+        "C": "The manifold valve divides fuel to cylinders; vapor separation happens at the pump inlet swirl well."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-041",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On an RSA fuel-injection engine, the idle mixture check is satisfactory when moving the mixture control slowly toward idle cutoff produces",
+    "options": [
+      {
+        "id": "A",
+        "text": "no rpm change at all before cutoff."
+      },
+      {
+        "id": "B",
+        "text": "a rise of 150–200 rpm."
+      },
+      {
+        "id": "C",
+        "text": "an immediate rpm drop with no rise, which is ideal."
+      },
+      {
+        "id": "D",
+        "text": "a rise of 25–50 rpm before the engine ceases to fire — rich enough for satisfactory acceleration under all conditions, yet lean enough to prevent spark plug fouling or rough operation; the adjustment itself is made by lengthening or shortening the linkage between the throttle lever and the idle lever."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "RSA idle mixture: 25–50 rpm rise toward idle cutoff; adjusted via throttle-to-idle-lever linkage length."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "For comparison, conventional carburetor idle checks look for a 10–50 rpm rise depending on installation.",
+      "whyOthersAreWrong": {
+        "A": "A correct RSA idle setting shows a 25–50 rpm rise; no rise indicates the setting is off.",
+        "B": "That far exceeds the specified 25–50 rpm rise and indicates an excessively rich idle mixture.",
+        "C": "An immediate drop with no gain indicates a too-lean idle mixture, not the optimum."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-042",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.C",
+    "faaTopicTitle": "Fuel Injection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.C",
+        "title": "Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the Continental TCM fuel-injection system, the idle mixture is adjusted at the locknut on the linkage between the metering valve and the air throttle levers, and",
+    "options": [
+      {
+        "id": "A",
+        "text": "tightening the nut to shorten the linkage gives a richer mixture, while backing off the nut to lengthen the linkage gives a leaner mixture; the target is a slight, momentary gain in idle speed as the mixture control is slowly moved toward idle cutoff, and pump pressures must be set correctly first because they are part of the basic calibration."
+      },
+      {
+        "id": "B",
+        "text": "tightening the nut lengthens the linkage and leans the mixture."
+      },
+      {
+        "id": "C",
+        "text": "the adjustment is made on the idle speed stop screw."
+      },
+      {
+        "id": "D",
+        "text": "pump pressure settings do not affect the idle adjustment."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "TCM idle mixture: shorten linkage (tighten nut) = richer; lengthen = leaner; verify pump pressures first."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.C",
+        "locator": "FAA-S-ACS-1 AMP.IV.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If the idle mixture is set too lean, idle speed drops with no gain in speed during the check.",
+      "whyOthersAreWrong": {
+        "B": "Tightening shortens the linkage; shortening enriches.",
+        "C": "The stop screw sets idle speed; the linkage locknut sets idle mixture.",
+        "D": "Pump pressure is part of the basic calibration and must be verified before idle adjustments."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-043",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Gas turbine engine fuel controls are divided into three basic groups:",
+    "options": [
+      {
+        "id": "A",
+        "text": "hydromechanical, hydromechanical/electronic, and full authority digital engine control (FADEC)."
+      },
+      {
+        "id": "B",
+        "text": "pneumatic, hydraulic, and mechanical."
+      },
+      {
+        "id": "C",
+        "text": "float-type, pressure-type, and injection-type."
+      },
+      {
+        "id": "D",
+        "text": "simplex, duplex, and airblast."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Three turbine fuel control groups: hydromechanical, hydromechanical/electronic, FADEC."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The hybrid hydromechanical/electronic type can function solely as a hydromechanical control; FADEC gives the electronic controller complete control.",
+      "whyOthersAreWrong": {
+        "B": "Those describe actuation media, not the three control groups named in the handbook.",
+        "C": "Those are reciprocating carburetor/injection categories, not turbine fuel controls.",
+        "D": "Those are fuel nozzle configurations."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-044",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Regardless of type, every turbine fuel control accomplishes essentially the same function, which is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "maintain a constant fuel flow at all power settings."
+      },
+      {
+        "id": "B",
+        "text": "schedule (meter) the fuel flow to match the power required by the pilot, sensing engine variables as needed for the specific engine."
+      },
+      {
+        "id": "C",
+        "text": "control propeller blade angle on all turbine engines."
+      },
+      {
+        "id": "D",
+        "text": "regulate oil pressure to the bearings."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "All turbine fuel controls schedule fuel flow to match pilot-required power."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Sensed inputs can include power lever position, spool rpm, compressor inlet pressure and temperature, burner pressure, and compressor discharge pressure.",
+      "whyOthersAreWrong": {
+        "A": "Flow must vary with power demand and ambient conditions; constant flow would stall or overtemp the engine.",
+        "C": "Blade angle control applies to some turboprops and is shared with fuel flow there; it is not the universal fuel-control function.",
+        "D": "That is the lubrication system's role, not the fuel control's."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-045",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Rich blowout in a turbine engine occurs when",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel flow is reduced proportionally below the air quantity."
+      },
+      {
+        "id": "B",
+        "text": "the fuel nozzles carbon up at shutdown."
+      },
+      {
+        "id": "C",
+        "text": "water injection is armed with no water available."
+      },
+      {
+        "id": "D",
+        "text": "the fuel quantity becomes excessive relative to mass airflow, so there is insufficient oxygen to support combustion and the excess fuel cools the mixture below combustion temperature; excessive fuel can also exceed turbine blade temperature limits or cause compressor stall."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Rich blowout: excess fuel vs. airflow — oxygen insufficient and mixture cooled below combustion temperature."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The opposite extreme, too little fuel relative to air, is lean flameout.",
+      "whyOthersAreWrong": {
+        "A": "That describes lean flameout, not rich blowout.",
+        "B": "Nozzle carbonization relates to fuel dribbling/cutoff, not rich blowout in operation.",
+        "C": "With no water available, the handbook notes nothing happens when the water injection switch is actuated."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-046",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pure hydromechanical fuel control has two sections — computing and metering — and",
+    "options": [
+      {
+        "id": "A",
+        "text": "has no electronic interface assisting in computing or metering; it is generally driven by the gas generator gear train to sense engine speed, and also senses parameters such as compressor discharge pressure, burner pressure, exhaust temperature, and inlet air temperature and pressure."
+      },
+      {
+        "id": "B",
+        "text": "uses an EEC to fine-tune metering in normal operation."
+      },
+      {
+        "id": "C",
+        "text": "cannot sense engine speed."
+      },
+      {
+        "id": "D",
+        "text": "meters fuel more accurately than electronic controls."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Hydromechanical control: computing + metering sections, no electronic interface, gear-train driven speed sensing."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Once the computing section determines the correct flow, the metering section delivers it through cams and servo valves; its metering is less accurate than electronic types.",
+      "whyOthersAreWrong": {
+        "B": "Electronic fine-tuning describes the hydromechanical/electronic hybrid, not the pure hydromechanical control.",
+        "C": "It senses speed mechanically from the gas generator gear train.",
+        "D": "The handbook states electronic controls receive more inputs with greater accuracy."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-047",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A true FADEC system differs from earlier controls in that it",
+    "options": [
+      {
+        "id": "A",
+        "text": "keeps a hydromechanical control as a full backup at all times."
+      },
+      {
+        "id": "B",
+        "text": "meters fuel mechanically and uses electronics only for monitoring."
+      },
+      {
+        "id": "C",
+        "text": "has no hydromechanical fuel control backup; electronic sensors feed engine parameters to the EEC, the EEC determines the required fuel flow, and the fuel metering valve simply reacts to EEC commands."
+      },
+      {
+        "id": "D",
+        "text": "is used only on small APU engines."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "True FADEC: no hydromechanical backup; EEC computes from sensor inputs, metering valve obeys EEC outputs."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The EEC is the computing section and the metering valve meters the flow. FADEC is used on many turbine engines, from APUs to the largest propulsion engines.",
+      "whyOthersAreWrong": {
+        "A": "That backup arrangement describes early electronic/hybrid controls; a true FADEC has none.",
+        "B": "In FADEC the metering valve acts only on EEC outputs; electronics do the computing and commanding.",
+        "D": "FADEC spans APUs to the largest propulsion engines."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-048",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a hydromechanical/electronic fuel control system, normal (automatic) operation versus manual mode works as follows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "in automatic mode the EEC (EFCU) controls fuel metering — thrust setting, speed governing, and acceleration/deceleration limiting — while in manual mode, entered on electrical/EFCU failure or by pilot selection, the hydromechanical portion takes over and the engine operates at reduced power."
+      },
+      {
+        "id": "B",
+        "text": "manual mode gives higher power than automatic mode."
+      },
+      {
+        "id": "C",
+        "text": "in automatic mode the mechanical governor sets all fuel flow."
+      },
+      {
+        "id": "D",
+        "text": "failure of the EFCU stops the engine."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Hydromechanical/electronic: EEC controls in automatic mode; hydromechanical takes over at reduced power in manual mode."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "In manual mode the torque motor current is zero, establishing a fixed Wf/P3 ratio (surge-free, at least 90% thrust up to 30,000 ft in the example system), and the mechanical governor acts as an all-speed governor responding to power lever angle.",
+      "whyOthersAreWrong": {
+        "B": "Manual mode is a reduced-power fallback, not a boost mode.",
+        "C": "In automatic mode the manual-mode solenoid restricts the mechanical governor to a single overspeed setting above the electronically controlled range.",
+        "D": "The hydromechanical portion takes over so the engine keeps operating at reduced power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-049",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the FADEC turbofan fuel system operation described, metered fuel reaches the injectors in this order:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel goes from the FMU directly to the injectors, bypassing the manifolds."
+      },
+      {
+        "id": "B",
+        "text": "the high-pressure stage feeds the fuel/oil cooler after metering."
+      },
+      {
+        "id": "C",
+        "text": "the pump's low-pressure boost stage sends fuel through the fuel/oil cooler and the pump filter to the high-pressure main stage, which sends it to the fuel metering unit; metered fuel then passes through the fuel flow transmitter to the distribution valve, then to the fuel supply manifolds, and finally to the fuel injectors."
+      },
+      {
+        "id": "D",
+        "text": "the flow transmitter is located between the tank and the boost stage."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Fuel path: boost stage → fuel/oil cooler → filter → high-pressure stage → FMU → flow transmitter → distribution valve → manifolds → injectors."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Unfiltered fuel can bypass the filter element if it clogs, and the filter differential pressure switch signals the EEC of an impending clogged-filter condition.",
+      "whyOthersAreWrong": {
+        "A": "Metered fuel passes through the flow transmitter and distribution valve to manifolds before the injectors.",
+        "B": "The cooler and filter are upstream of the high-pressure stage, before metering.",
+        "D": "The transmitter is downstream of the FMU, in the metered fuel path."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-050",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The main (second) stage of a turbine engine-driven fuel pump is generally a positive-displacement gear type, meaning",
+    "options": [
+      {
+        "id": "A",
+        "text": "its output falls to zero whenever discharge pressure rises."
+      },
+      {
+        "id": "B",
+        "text": "it supplies a fixed quantity of fuel for every revolution of the pump gears; because it therefore has excess capacity over most of the operating range, a pressure relief valve bypasses excess fuel back to the pump inlet."
+      },
+      {
+        "id": "C",
+        "text": "it needs no relief valve because gear pumps self-limit pressure."
+      },
+      {
+        "id": "D",
+        "text": "it delivers a variable quantity per revolution set by the EEC."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Positive-displacement gear stage: fixed quantity per revolution; relief valve bypasses excess to the inlet."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "By contrast, the nonpositive-displacement boost (impeller) stage has output that varies with pressure and provides positive flow to the main stage. The pump is lubricated by the fuel through it and should never be turned without fuel at its inlet.",
+      "whyOthersAreWrong": {
+        "A": "Zero output under blockage describes a nonpositive-displacement pump slipping internally.",
+        "C": "Gear pumps require a relief valve precisely because they keep displacing a fixed volume.",
+        "D": "Fixed quantity per revolution is the definition of positive displacement here; the EEC meters downstream."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-051",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbine fuel heaters protect the engine fuel system because",
+    "options": [
+      {
+        "id": "A",
+        "text": "they burn off water dissolved in the fuel."
+      },
+      {
+        "id": "B",
+        "text": "when fuel cools to 32 °F or below, residual water in the fuel freezes into ice crystals that can be trapped in the filter and block fuel flow; the heater — a heat exchanger using engine bleed air (air-to-liquid) or engine oil (liquid-to-liquid) — keeps fuel above freezing and can also thaw ice already on the filter screen."
+      },
+      {
+        "id": "C",
+        "text": "they cool hot fuel to prevent vapor lock."
+      },
+      {
+        "id": "D",
+        "text": "they pressurize the fuel so ice cannot form."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Fuel heater: heat exchanger (bleed air or oil) preventing filter icing from frozen residual water at/below 32 °F; can thaw filter ice."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Heater use is intermittent, controlled manually from the flight deck or automatically by a thermostatic sensing element; in a FADEC system the computer senses fuel temperature and heats as needed. Most filters have a pressure-drop warning switch that lights a flight-deck warning as ice collects.",
+      "whyOthersAreWrong": {
+        "A": "The heater warms fuel to prevent/thaw ice; it does not remove water by burning.",
+        "C": "Turbine fuel heaters warm fuel against filter icing; vapor lock is the reciprocating-system concern addressed by boost pumps.",
+        "D": "Pressure is supplied by pumps; the heater works by heat exchange."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-052",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Micron fuel filters are especially valuable between the fuel tank and the engine because",
+    "options": [
+      {
+        "id": "A",
+        "text": "they remove particles down to 200 microns only."
+      },
+      {
+        "id": "B",
+        "text": "they never clog, so no bypass is needed."
+      },
+      {
+        "id": "C",
+        "text": "their porous cellulose cartridges remove foreign matter of about 10–25 microns and also absorb water, keeping it from the pumps; because the minute openings clog readily, a bypass valve is a necessary safety factor, and periodic element servicing/replacement is imperative since pump and control elements depend on the fuel for lubrication."
+      },
+      {
+        "id": "D",
+        "text": "they add water to the fuel for combustion cooling."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Micron filter: cellulose, removes 10–25 micron particles, absorbs water; bypass valve required due to clogging susceptibility."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "A micron is one thousandth of a millimeter. Water that does seep through a saturated element can quickly damage pump and control working elements.",
+      "whyOthersAreWrong": {
+        "A": "10–25 microns is the stated removal range; 200-micron is a coarse inlet screen rating used elsewhere.",
+        "B": "Their fine openings make them susceptible to clogging — the bypass is a necessary safety factor.",
+        "D": "They absorb water to keep it out of the pumps; they add nothing to the fuel."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-053",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A duplex fuel nozzle is widely used on gas turbine engines because it",
+    "options": [
+      {
+        "id": "A",
+        "text": "needs only a single manifold like the simplex."
+      },
+      {
+        "id": "B",
+        "text": "produces two different spray patterns and offers a desirable spray pattern over a wide range of operating pressures — with better atomization at starting and idling than the simplex nozzle it largely replaced — but it requires a dual manifold and a pressurizing valve or flow divider to divide primary and secondary fuel flow."
+      },
+      {
+        "id": "C",
+        "text": "sprays a single fixed pattern at all pressures."
+      },
+      {
+        "id": "D",
+        "text": "eliminates the need for a flow divider."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Duplex nozzle: two spray patterns, wide pressure range, better low-speed atomization; requires dual manifold and flow divider/pressurizing valve."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The simplex nozzle, the first type used, needs only a single manifold and is still used in several installations.",
+      "whyOthersAreWrong": {
+        "A": "Duplex requires a dual manifold plus a flow divider/pressurizing valve; single manifold is the simplex arrangement.",
+        "C": "Duplex is defined by its two spray patterns (primary only, then primary plus main).",
+        "D": "A flow divider or pressurizing valve is required to split primary and secondary flow."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-054",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The FADEC EEC (electronic engine control) on a large turbofan",
+    "options": [
+      {
+        "id": "A",
+        "text": "has one channel, with a hydromechanical unit as the second channel."
+      },
+      {
+        "id": "B",
+        "text": "is powered only by the aircraft battery at all times."
+      },
+      {
+        "id": "C",
+        "text": "stores no maintenance data."
+      },
+      {
+        "id": "D",
+        "text": "contains two physically separated electronic channels, each an independent computer able to completely control the engine; cross-talk logic compares the channels and can shift control of a specific output driver bank to the healthier channel, and when the engine is running the EEC is powered directly by the permanent magnet alternator (PMA)."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "EEC: two independent channels, cross-talk logic selects control per driver bank, PMA-powered when engine running."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The programming plug — which stays with the engine on a lanyard when the EEC is removed — selects the software for the engine's thrust rating. Channel A sensor wiring is blue, channel B is green, thermocouple signals are yellow.",
+      "whyOthersAreWrong": {
+        "A": "A true FADEC has no hydromechanical backup; redundancy is two electronic channels.",
+        "B": "Aircraft power or the PMA can supply it; with the engine running, the PMA supplies it directly.",
+        "C": "The EEC has volatile and nonvolatile memory storing performance and maintenance data; fault data is recorded in nonvolatile memory at a run-to-cutoff reset."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-055",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Field maintenance of a turbine engine fuel control is very limited: the only permitted field actions are",
+    "options": [
+      {
+        "id": "A",
+        "text": "complete overhaul of the metering section on the line."
+      },
+      {
+        "id": "B",
+        "text": "trimming using sea-level corrected barometric pressure."
+      },
+      {
+        "id": "C",
+        "text": "trimming a FADEC engine with the idle and trim screws."
+      },
+      {
+        "id": "D",
+        "text": "replacement of the control and the adjustments afterward, limited to idle rpm and maximum speed (trimming); trimming uses ambient temperature and field barometric pressure (not sea-level pressure), a stabilization period of about 5 minutes at full throttle, and must never be done in icing conditions — while most electronic/FADEC systems require no trimming or mechanical adjustment at all, changes being made through software or by changing the EEC."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Fuel control field repair: replacement + idle/max-speed (trim) adjustments only; field pressure, ~5 min stabilization, never in icing; FADEC needs no trimming."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Trim checks also cover acceleration and deceleration, with bleed valves confirmed fully closed and uncorrected accessory bleed turned off.",
+      "whyOthersAreWrong": {
+        "A": "Overhaul is not a field repair; field work is replacement plus idle/max-speed adjustment.",
+        "B": "The procedure specifies field barometric pressure, explicitly not sea level.",
+        "C": "FADEC/electronic systems are not trimmed mechanically; changes are software or EEC replacement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-04-056",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.IV",
+    "faaSectionTitle": "Engine Fuel and Fuel Metering Systems",
+    "faaTopicCode": "AMP.IV.D",
+    "faaTopicTitle": "Turbine Fuel Controls & FADEC",
+    "topicPath": [
+      {
+        "code": "AMP.IV",
+        "title": "Engine Fuel and Fuel Metering Systems"
+      },
+      {
+        "code": "AMP.IV.D",
+        "title": "Turbine Fuel Controls & FADEC"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fuel pressurizing valve on an engine with duplex nozzles normally passes about 90 percent of total fuel through the secondary line at maximum flow. At a maximum total flow of 1,000 lb/hr, the secondary flow is approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "900 lb/hr. Arithmetic: 0.90 × 1,000 lb/hr = 900 lb/hr, leaving about 100 lb/hr through the primary line."
+      },
+      {
+        "id": "B",
+        "text": "90 lb/hr."
+      },
+      {
+        "id": "C",
+        "text": "500 lb/hr."
+      },
+      {
+        "id": "D",
+        "text": "990 lb/hr."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Pressurizing valve: at maximum flow the secondary line passes approximately 90 percent of the fuel."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area IV - Engine Fuel and Fuel Metering Systems",
+        "topic": "AMP.IV.D",
+        "locator": "FAA-S-ACS-1 AMP.IV.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The pressurizing valve also traps fuel forward of the manifold at shutdown, giving positive cutoff that prevents dribbling into the nozzles and limits afterfires and nozzle carbonization.",
+      "whyOthersAreWrong": {
+        "B": "That is 9% of total flow; the stated secondary share at maximum flow is approximately 90%.",
+        "C": "That is an even split; at maximum flow the secondary line carries about 90%, not half.",
+        "D": "That would be 99%; the handbook figure is approximately 90 percent."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

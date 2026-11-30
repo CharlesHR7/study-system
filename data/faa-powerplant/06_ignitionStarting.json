@@ -1,0 +1,3810 @@
+[
+  {
+    "id": "FAA-PWR-06-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A magneto is best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "an engine-driven AC generator that uses a permanent magnet as its source of energy."
+      },
+      {
+        "id": "B",
+        "text": "a battery-powered DC motor that cranks the engine for starting."
+      },
+      {
+        "id": "C",
+        "text": "a transformer that only steps up battery voltage for the spark plugs."
+      },
+      {
+        "id": "D",
+        "text": "an electronic control unit that meters fuel and ignition together."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The magneto is a special type of engine-driven AC generator using a permanent magnet as the source of energy."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The magneto generates electrical power by rotating a permanent magnet past coil windings; interrupting the primary current collapses the field and induces the high-voltage pulse that fires the plug.",
+      "whyOthersAreWrong": {
+        "B": "That describes a starter motor; a magneto generates ignition energy and needs no battery.",
+        "C": "That describes a battery-ignition coil; the magneto generates its own power from a rotating permanent magnet.",
+        "D": "That is a FADEC ECU; the magneto is a self-contained mechanical ignition generator."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For study purposes, the high-tension magneto system is divided into three distinct circuits:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the starting circuit, the charging circuit, and the lighting circuit."
+      },
+      {
+        "id": "B",
+        "text": "the magnetic circuit, the primary electrical circuit, and the secondary electrical circuit."
+      },
+      {
+        "id": "C",
+        "text": "the field circuit, the armature circuit, and the bus circuit."
+      },
+      {
+        "id": "D",
+        "text": "the low-tension circuit, the booster circuit, and the vibrator circuit."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The high-tension magneto system is divided into magnetic, primary electrical, and secondary electrical circuits."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The magnetic circuit supplies the flux, the primary circuit builds and interrupts current, and the secondary circuit delivers the high-voltage pulse to the distributor and plug.",
+      "whyOthersAreWrong": {
+        "A": "Those are aircraft electrical system groupings, not the three circuits inside a magneto.",
+        "C": "Field and armature circuits belong to generators; the magneto is analyzed as magnetic, primary, and secondary circuits.",
+        "D": "Booster coils and vibrators are starting aids, not one of the magneto's three basic circuits."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The magnetic circuit of a magneto consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "breaker points, a condenser, and an insulated primary coil."
+      },
+      {
+        "id": "B",
+        "text": "the secondary winding, distributor rotor, and ignition leads."
+      },
+      {
+        "id": "C",
+        "text": "a permanent multi-pole rotating magnet, a soft iron core, and pole shoes."
+      },
+      {
+        "id": "D",
+        "text": "a battery, an ignition switch, and a booster coil."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The magnetic circuit consists of a permanent multi-pole rotating magnet, a soft iron core, and pole shoes."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The rotating magnet turns in the gap between the pole shoes and furnishes the flux through the soft iron coil core needed to induce voltage.",
+      "whyOthersAreWrong": {
+        "A": "Those three items make up the primary electrical circuit, not the magnetic circuit.",
+        "B": "Those belong to the secondary electrical circuit that carries the high-voltage to the plugs.",
+        "D": "A magneto needs no battery; those parts belong to battery-ignition or starting-aid systems."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The rotating magnet is in the full register position when",
+    "options": [
+      {
+        "id": "A",
+        "text": "one pole is centered between the pole shoes and flux through the core is maximum."
+      },
+      {
+        "id": "B",
+        "text": "the breaker points have just opened at the E-gap position."
+      },
+      {
+        "id": "C",
+        "text": "the distributor rotor aligns with the No. 1 electrode."
+      },
+      {
+        "id": "D",
+        "text": "two magnetically opposite poles are perfectly aligned with the pole shoes and flux through the coil core is maximum; 45 degrees later, at the neutral position, no flux flows through the core."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Full register gives maximum flux through the coil core; the neutral position, 45 degrees away, gives zero core flux."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Full register = maximum flux through the core. Rotating 45 degrees from there reaches neutral, where the flux lines take the short path through the pole shoe ends and core flux falls to zero.",
+      "whyOthersAreWrong": {
+        "A": "A pole centered between the shoes is the neutral position, where all flux is short-circuited through the pole shoe ends and core flux is zero.",
+        "B": "E-gap is a few degrees past neutral, a timing position, not the full register position of maximum flux.",
+        "C": "Distributor alignment is a secondary-circuit event; full register describes magnet-to-pole-shoe alignment and maximum flux."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A dual magneto differs from two separate single magnetos in that the dual unit",
+    "options": [
+      {
+        "id": "A",
+        "text": "uses one rotating magnet and one cam, common to two sets of breaker points and coils, inside a single housing with two distributor units."
+      },
+      {
+        "id": "B",
+        "text": "uses two rotating magnets geared together in one housing."
+      },
+      {
+        "id": "C",
+        "text": "fires both spark plugs of a cylinder from the same coil."
+      },
+      {
+        "id": "D",
+        "text": "requires an aircraft battery to energize one of its two sections."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "A dual magneto uses one rotating magnet and cam common to two sets of breaker points and coils in one housing."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The dual design packages two complete magneto systems in one housing while sharing the rotating magnet and cam drive.",
+      "whyOthersAreWrong": {
+        "B": "The dual magneto has a single rotating magnet shared by both magneto sections.",
+        "C": "Each section has its own coil and distributor and serves its own set of plugs.",
+        "D": "Both sections are magneto sections and generate their own power; no battery is required."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Besides carrying high-voltage current to the spark plugs, the shielded ignition harness also",
+    "options": [
+      {
+        "id": "A",
+        "text": "pressurizes the magneto interior for high-altitude operation."
+      },
+      {
+        "id": "B",
+        "text": "conducts stray magnetic fields to ground, reducing interference with the aircraft radio and other sensitive equipment."
+      },
+      {
+        "id": "C",
+        "text": "stores the charge that fires the next cylinder."
+      },
+      {
+        "id": "D",
+        "text": "grounds the primary circuit when the ignition switch is off."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The ignition harness also serves as a shield, conducting stray magnetic fields to ground to cut radio interference."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The metal mesh braid around each lead shields the radiation the magneto emits and carries stray magnetic fields to ground, protecting radio reception.",
+      "whyOthersAreWrong": {
+        "A": "Pressurization is a separate magneto feature on some turbocharged installations; the harness braid does not pressurize anything.",
+        "C": "The lead does act slightly as a capacitor, but its stated second purpose is shielding against radio interference, not charge storage for firing.",
+        "D": "Primary grounding for shutdown is done by the ignition switch and P-lead, not by the harness shielding."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The primary electrical circuit of a high-tension magneto consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "a coil of about 13,000 turns of fine wire, the distributor, and the spark plug."
+      },
+      {
+        "id": "B",
+        "text": "the rotating magnet, coil core, and pole shoes."
+      },
+      {
+        "id": "C",
+        "text": "a set of breaker contact points, a condenser, and an insulated coil of a few turns of heavy copper wire."
+      },
+      {
+        "id": "D",
+        "text": "a battery, a vibrator, and a retard breaker."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The primary circuit consists of breaker contact points, a condenser, and an insulated coil of a few turns of heavy wire."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "One end of the primary coil is grounded to the core and the other goes to the ungrounded breaker point; the condenser is wired in parallel with the points.",
+      "whyOthersAreWrong": {
+        "A": "That is the secondary circuit; the primary coil has only a few turns of heavy wire.",
+        "B": "Those form the magnetic circuit that supplies flux to the primary coil.",
+        "D": "Those are starting-system components; the magneto primary circuit is self-contained."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The condenser (capacitor) wired in parallel with the breaker points serves to",
+    "options": [
+      {
+        "id": "A",
+        "text": "store the high-voltage charge until the distributor rotor aligns."
+      },
+      {
+        "id": "B",
+        "text": "step up the primary voltage by transformer action."
+      },
+      {
+        "id": "C",
+        "text": "ground the primary circuit when the ignition switch is off."
+      },
+      {
+        "id": "D",
+        "text": "prevent arcing at the points when the circuit opens and hasten the collapse of the magnetic field about the primary coil."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The condenser prevents arcing at the breaker points and hastens collapse of the primary magnetic field."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "By absorbing the surge as the points open, the condenser stops point arcing and lets the primary field collapse as fast as possible, which is what induces the strong secondary pulse.",
+      "whyOthersAreWrong": {
+        "A": "The condenser works in the low-voltage primary circuit; it does not store the secondary spark energy.",
+        "B": "Voltage step-up comes from the turns ratio of primary to secondary windings, not from the condenser.",
+        "C": "Shutdown grounding is the ignition switch's job through the P-lead."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-009",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Three events must coincide for a spark plug to fire at the prescribed piston position:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the magneto must be in the E-gap position, the breaker contact points must be open, and the distributor must be aligned correctly."
+      },
+      {
+        "id": "B",
+        "text": "the points must be closed, the magnet at full register, and the switch on BOTH."
+      },
+      {
+        "id": "C",
+        "text": "the impulse coupling must snap, the vibrator must buzz, and the points must be closed."
+      },
+      {
+        "id": "D",
+        "text": "the magnet must be at neutral, the condenser discharged, and the rotor between electrodes."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Firing requires E-gap position, breaker points open, and correct distributor alignment."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "E-gap is the rotor position a few degrees past neutral where magnetic stress is greatest; opening the points there while the distributor finger is on the correct electrode fires the right plug.",
+      "whyOthersAreWrong": {
+        "B": "With the points closed the primary current is still flowing and no high-voltage pulse is produced; the points must be opening at E-gap.",
+        "C": "Impulse couplings and vibrators are starting aids; normal firing needs E-gap, open points, and correct distributor alignment.",
+        "D": "At neutral the core flux is zero and the rotor must be aligned with an electrode, not between electrodes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-010",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The secondary coil of a high-tension magneto, and the voltage it can produce, are characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a few turns of heavy wire producing about 200 volts."
+      },
+      {
+        "id": "B",
+        "text": "about 13,000 turns of fine insulated wire, producing voltages often as high as 20,000 volts."
+      },
+      {
+        "id": "C",
+        "text": "about 180 turns of wire producing about 2,000 volts."
+      },
+      {
+        "id": "D",
+        "text": "about 1,300 turns producing about 6,000 volts."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The secondary coil has approximately 13,000 turns of fine wire and can generate about 20,000 volts."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Induced voltage rises with the number of turns; the secondary's roughly 13,000 turns over the primary's few turns is what steps the pulse up to spark-plug voltage, often 20,000 volts.",
+      "whyOthersAreWrong": {
+        "A": "A few turns of heavy wire describe the primary coil, whose voltage is low.",
+        "C": "Roughly 180 turns is the primary winding figure; the secondary has thousands of turns and reaches about 20,000 volts.",
+        "D": "The secondary winding has about ten times that many turns, which is why its induced voltage is so high."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-011",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a four-stroke engine, the distributor rotates at one-half crankshaft speed, and the numbers on the distributor block represent",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine cylinder numbers in numerical order around the block."
+      },
+      {
+        "id": "B",
+        "text": "the magneto sparking order, and the distributor turns at crankshaft speed."
+      },
+      {
+        "id": "C",
+        "text": "the magneto sparking order, not the engine cylinder numbers; electrode 1 goes to the No. 1 cylinder, electrode 2 to the second cylinder in firing order, and so on."
+      },
+      {
+        "id": "D",
+        "text": "the cylinder numbers, read opposite the direction of rotor travel."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The distributor rotates at one-half crankshaft speed; its numbers denote magneto sparking order rather than cylinder numbers."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Because each cylinder fires once per two crankshaft revolutions, the distributor turns at half speed, with one electrode per cylinder served, sequenced by firing order.",
+      "whyOthersAreWrong": {
+        "A": "The block is numbered in sparking (firing) order; for example, on a nine-cylinder radial with firing order 1-3-5-7-9-2-4-6-8, electrode 3 fires cylinder No. 5.",
+        "B": "The numbering is sparking order, but distributor speed is half crankshaft speed on four-stroke engines.",
+        "D": "Electrodes are numbered consecutively in the direction of rotor travel and denote firing sequence, not cylinder number."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-012",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Moisture absorbed by a magneto's distributor block or coil case can cause flashover, whose lasting evidence is carbon tracking, which appears as",
+    "options": [
+      {
+        "id": "A",
+        "text": "a white powdery deposit that wipes off and causes no further trouble."
+      },
+      {
+        "id": "B",
+        "text": "heavy pitting of the breaker contact surfaces."
+      },
+      {
+        "id": "C",
+        "text": "a swollen, softened distributor rotor that must be replaced for size."
+      },
+      {
+        "id": "D",
+        "text": "a fine pencil-like line on the part, a conducting carbon path that keeps diverting the spark to ground even after the moisture is gone."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Flashover can leave carbon tracking, a fine pencil-like carbon line that forms a conducting path to ground."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Flashover burns dirt particles containing hydrocarbons; the water evaporates and leaves carbon forming a permanent conducting path, so the affected cylinder stops firing.",
+      "whyOthersAreWrong": {
+        "A": "Carbon tracking is a burned carbon trail, not a harmless powder; it remains conductive when dry.",
+        "B": "Pitting is a breaker-point condition; carbon tracking is the trail left on dielectric parts by flashover.",
+        "C": "Moisture causes an electrical path across the surface, not swelling of the rotor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-013",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For one full revolution (360 degrees) of a four-pole rotating magnet, the flux through the coil core reaches a maximum, falls to zero, and reverses how many times?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Four positions of maximum flux, four positions of zero flux, and four flux reversals — one cycle each 90 degrees of magnet travel."
+      },
+      {
+        "id": "B",
+        "text": "Two maxima, two zeros, and two reversals — one cycle each 180 degrees."
+      },
+      {
+        "id": "C",
+        "text": "Eight maxima, eight zeros, and eight reversals — one cycle each 45 degrees."
+      },
+      {
+        "id": "D",
+        "text": "One maximum, one zero, and one reversal per revolution."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "A four-pole magnet gives four maximum-flux positions, four zero-flux positions, and four flux reversals per revolution."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Arithmetic: full register to the next full register of opposite polarity takes 90 degrees of rotation, so 360 / 90 = 4 cycles per revolution, hence 4 maxima, 4 zero-flux (neutral) positions, and 4 reversals.",
+      "whyOthersAreWrong": {
+        "B": "That would fit a two-pole magnet; a four-pole magnet completes a flux cycle every 90 degrees, giving four of each per revolution.",
+        "C": "45 degrees is the travel from full register to neutral (maximum to zero), only half a cycle; a full cycle takes 90 degrees.",
+        "D": "The alternating pole arrangement produces repeated cycles: 360 / 90 = 4 complete flux cycles per revolution."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-014",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In accordance with Lenz's law, the current induced in the primary coil while the points are closed",
+    "options": [
+      {
+        "id": "A",
+        "text": "aids the rotating magnet, letting the flux reverse early at the neutral position."
+      },
+      {
+        "id": "B",
+        "text": "flows in a direction whose magnetism opposes the change in flux, holding the core flux at a high value past the neutral position until the E-gap point, so that opening the points produces an extremely rapid flux reversal."
+      },
+      {
+        "id": "C",
+        "text": "flows only in the secondary winding and charges the condenser."
+      },
+      {
+        "id": "D",
+        "text": "stops as soon as the magnet reaches full register."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Primary current opposes the flux change (Lenz's law), holding flux until E-gap so point opening gives a rapid flux reversal."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The held-back flux is in the opposite polarity when the points open a few degrees past neutral, so the rotor quickly reverses the field through the core — the high rate of change that induces the secondary high-voltage.",
+      "whyOthersAreWrong": {
+        "A": "The induced current opposes, not aids, the flux change; that opposition is what stores the magnetic stress released at point opening.",
+        "C": "Primary current flows in the primary circuit; the secondary pulse appears only when the points open and the field collapses.",
+        "D": "The points close near full register and current builds from there; it is interrupted later, at E-gap."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-015",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A compensated breaker cam used on large radial engines is recognizable because its lobes",
+    "options": [
+      {
+        "id": "A",
+        "text": "are all ground at exactly equal intervals for uniform E-gap on every cylinder."
+      },
+      {
+        "id": "B",
+        "text": "have one lobe per two cylinders to halve the breaker speed."
+      },
+      {
+        "id": "C",
+        "text": "are machine-ground at unequal intervals to compensate for the varying top dead center positions caused by the elliptical path of the articulated connecting rods, and the cam is marked with the engine series, master rod location, timing lobe, direction of rotation, and E-gap specification."
+      },
+      {
+        "id": "D",
+        "text": "are marked only with the direction of rotation and a part number."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Compensated cams have unequally spaced lobes matched to a specific radial engine and carry engine/timing markings."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Because articulated rods make each piston's top center occur at slightly different crankshaft angles, lobe spacing is tailored per cylinder; the slight E-gap variation this causes is accepted by design.",
+      "whyOthersAreWrong": {
+        "A": "Equal spacing describes an uncompensated cam; compensation requires deliberately unequal lobe spacing for a specific engine.",
+        "B": "A compensated cam has one lobe for each cylinder the magneto fires.",
+        "D": "The markings also identify the engine series, master rod locations, the lobe used for timing, and the E-gap specification."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-016",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.A",
+    "faaTopicTitle": "Magneto & Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.A",
+        "title": "Magneto & Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At high altitude, ignition flashover becomes more likely, and the handbook's two design answers to high-voltage leakage at altitude are",
+    "options": [
+      {
+        "id": "A",
+        "text": "hermetically sealing the magneto so no air can enter or leave."
+      },
+      {
+        "id": "B",
+        "text": "fitting larger spark plug gaps and heavier breaker springs."
+      },
+      {
+        "id": "C",
+        "text": "waxing the distributor block more heavily before each flight."
+      },
+      {
+        "id": "D",
+        "text": "pressurizing the magneto interior to maintain normal air pressure inside it, and the low-tension system, which carries only low voltage to a transformer coil at each plug so high voltage exists only in very short leads."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Pressurized magnetos counter altitude flashover; low-tension systems confine high voltage to short transformer-to-plug leads."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.A",
+        "locator": "FAA-S-ACS-1 AMP.VI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Thin air lets electricity jump gaps more easily. Pressurization keeps sea-level-like pressure inside the magneto, while the low-tension system removes high voltage from the distributor and long leads entirely, using a brush-type distributor.",
+      "whyOthersAreWrong": {
+        "A": "Magnetos cannot be hermetically sealed because of pressure and temperature changes with altitude; pressurized units still vent and bleed air.",
+        "B": "Gap and spring changes do not address leakage through thin air; wider gaps would make arcing to ground easier, not harder.",
+        "C": "Waxing resists moisture absorption, but the altitude answers are pressurization and the low-tension layout."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-017",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The ignition switch is unlike other aircraft switches because in the OFF position it",
+    "options": [
+      {
+        "id": "A",
+        "text": "completes a circuit through the switch to ground, short-circuiting the primary circuit so the magneto cannot produce a spark."
+      },
+      {
+        "id": "B",
+        "text": "opens the primary circuit so current cannot flow."
+      },
+      {
+        "id": "C",
+        "text": "disconnects the battery from the magneto."
+      },
+      {
+        "id": "D",
+        "text": "grounds the secondary circuit through the distributor."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "In the OFF position the ignition switch completes a circuit to ground, short-circuiting the breaker points."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "With the switch closed (OFF), primary current still has a path to ground when the points open, so the field never collapses suddenly and no high voltage is induced. ON is switch open.",
+      "whyOthersAreWrong": {
+        "B": "Opening is what normal switches do; the ignition switch turns the magneto off by closing a path to ground.",
+        "C": "A magneto has no battery connection to disconnect; it is disabled by grounding its primary.",
+        "D": "The switch connects to the primary circuit between coil and breaker points, not to the secondary."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-018",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For an ignition system to be correctly timed, four conditions must occur at the same instant. They are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the No. 1 piston at top center, the magnet at full register, the points just closing, and the rotor between electrodes."
+      },
+      {
+        "id": "B",
+        "text": "the No. 1 piston at the prescribed degrees before top dead center on the compression stroke, the rotating magnet in E-gap position, the breaker points just opening on the No. 1 cam lobe, and the distributor finger aligned with the No. 1 cylinder electrode."
+      },
+      {
+        "id": "C",
+        "text": "the No. 1 piston on the exhaust stroke, the magnet at neutral, the points open, and the rotor on the last electrode."
+      },
+      {
+        "id": "D",
+        "text": "both magnetos grounded, the switch on BOTH, and the propeller at any position."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Correct timing requires piston position, E-gap, points just opening, and distributor alignment to coincide."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If any one of the four — piston position, E-gap, point opening, distributor alignment — is out of synchronization with the others, the system is out of time and performance falls.",
+      "whyOthersAreWrong": {
+        "A": "Timing is referenced to true top dead center at a prescribed advance, points just opening at E-gap, with the rotor on the No. 1 electrode.",
+        "C": "Timing is set on the compression stroke with the magnet past neutral at E-gap, not at neutral on the exhaust stroke.",
+        "D": "Grounding disables the magnetos; timing requires a precise crankshaft position and synchronized magneto internals."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-019",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ignition timing that is too early and timing that is too late harm the engine differently:",
+    "options": [
+      {
+        "id": "A",
+        "text": "early timing causes incomplete combustion; late timing causes detonation."
+      },
+      {
+        "id": "B",
+        "text": "both early and late timing simply reduce power with no other effect."
+      },
+      {
+        "id": "C",
+        "text": "early timing opposes the rising piston with full combustion force, causing power loss, overheating, and possible detonation and pre-ignition; late timing leaves combustion incomplete, causing power loss and requiring a larger throttle opening for the same load."
+      },
+      {
+        "id": "D",
+        "text": "early timing only matters at idle; late timing only matters at takeoff."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Early timing risks overheating, detonation, and pre-ignition; late timing causes incomplete combustion and power loss."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The spark must arrive at the optimum crankshaft position; before it, combustion fights the piston, and after it, there is not enough time to burn the charge fully.",
+      "whyOthersAreWrong": {
+        "A": "The effects are reversed: detonation/pre-ignition risk belongs to early timing, incomplete combustion to late timing.",
+        "B": "Early timing also overheats and can detonate; late timing wastes the charge through incomplete burning.",
+        "D": "Timing errors degrade performance across the operating range, not at a single power setting."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-020",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The heat range of a spark plug is set mainly by the length of its insulator nose:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a hot plug has a short nose for rapid heat transfer, and low-compression engines use cold plugs."
+      },
+      {
+        "id": "B",
+        "text": "heat range is set by the electrode material, not the insulator."
+      },
+      {
+        "id": "C",
+        "text": "hot and cold plugs differ only in thread length."
+      },
+      {
+        "id": "D",
+        "text": "a hot plug has a long nose creating a long heat-transfer path, while a cold plug has a short nose that transfers heat rapidly to the cylinder head; high-compression engines tend to use colder plugs."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Hot plugs have a long insulator nose and slow heat transfer; cold plugs have a short nose and suit high-compression engines."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The plug must run hot enough to burn off carbon yet cool enough to avoid glowing electrodes that cause pre-ignition; nose length controls how fast combustion heat reaches the cylinder head.",
+      "whyOthersAreWrong": {
+        "A": "Both halves are reversed: long nose = hot plug, and high-compression engines tend toward colder plugs.",
+        "B": "Electrode material affects erosion life and cost; the nose-core length is the principal factor in heat range.",
+        "C": "Thread length is reach, a separate characteristic from heat range."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-021",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Spark plug reach is",
+    "options": [
+      {
+        "id": "A",
+        "text": "the length of the threaded portion inserted into the cylinder's spark plug bushing; a plug with too long a reach can collect carbon on its exposed threads, become a pre-ignition source, and in extreme cases contact a piston or valve."
+      },
+      {
+        "id": "B",
+        "text": "the distance the spark jumps between the electrodes."
+      },
+      {
+        "id": "C",
+        "text": "the length of the insulator nose inside the combustion chamber."
+      },
+      {
+        "id": "D",
+        "text": "how far the ignition lead terminal seats into the plug barrel."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Reach is the length of the threaded portion in the bushing; excessive reach invites carbon fouling, pre-ignition, and damage."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Correct reach puts the electrode end in the best position for ignition. Too short degrades combustion; too long exposes threads to carbon and heat and risks mechanical damage.",
+      "whyOthersAreWrong": {
+        "B": "That distance is the spark gap, not the reach.",
+        "C": "The nose length sets heat range; reach is specifically the threaded portion's length.",
+        "D": "Lead seating is a harness connection matter; reach concerns the shell threads in the bushing."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-022",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the run-up magneto check, switching from BOTH to one magneto at a time normally shows",
+    "options": [
+      {
+        "id": "A",
+        "text": "no rpm drop at all if the system is healthy."
+      },
+      {
+        "id": "B",
+        "text": "an rpm drop of about 25 to 75 rpm for each magneto, roughly even between the two, because combustion on one plug per cylinder is less efficient."
+      },
+      {
+        "id": "C",
+        "text": "an rpm rise of about 25 to 75 rpm on the stronger magneto."
+      },
+      {
+        "id": "D",
+        "text": "a drop of 200 to 300 rpm on each magneto."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The magneto check normally shows about a 25–75 rpm drop per magneto, roughly even for both."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The check tests magnetos, harnesses, and plugs together. An excessive or uneven drop isolates the weak side by running on that magneto alone. Always confirm limits in the aircraft operating manual.",
+      "whyOthersAreWrong": {
+        "A": "A drop is expected: with one magneto, each cylinder burns on a single spark and combustion is less efficient.",
+        "C": "Single-magneto operation never raises rpm; it reduces combustion efficiency and rpm falls.",
+        "D": "A 200–300 rpm drop is the figure observed in the ignition switch (grounding) check at low rpm, not the normal mag check drop."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-023",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When using a typical two-light timing light (buzz box) on a magneto, the lights behave so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the light glows brightest while the points are closed."
+      },
+      {
+        "id": "B",
+        "text": "both lights always glow together regardless of point position."
+      },
+      {
+        "id": "C",
+        "text": "with the points closed, most current flows through the points and the light stays off; when the points open, current flows through the light's transformer and the light glows (some models work in reverse)."
+      },
+      {
+        "id": "D",
+        "text": "the light indicates distributor alignment rather than point opening."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "A timing light glows when its breaker points open and stays off while they are closed (some models reverse this)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Weak timing-light batteries give erroneous readings because of low current flow, so battery condition matters before trusting the indication.",
+      "whyOthersAreWrong": {
+        "A": "Closed points shunt the current away from the light circuit; the light responds when the points open.",
+        "B": "Each light is operated separately by the breaker set it is connected to, which is what makes synchronization checks possible.",
+        "D": "The timing light shows the instant of breaker point opening; distributor alignment is checked by its own marks."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-024",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bench timing (E-gap setting) of an S-200 magneto specifies rotating the magnet 10 degrees past neutral to the E-gap position, where the points should open, and a breaker point clearance of 0.018 inch plus or minus 0.006 inch. The acceptable clearance range is therefore",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.018 to 0.024 inch."
+      },
+      {
+        "id": "B",
+        "text": "0.012 to 0.018 inch."
+      },
+      {
+        "id": "C",
+        "text": "0.006 to 0.030 inch."
+      },
+      {
+        "id": "D",
+        "text": "0.012 to 0.024 inch (0.018 - 0.006 = 0.012; 0.018 + 0.006 = 0.024)."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "S-200 bench timing: points open at 10 degrees past neutral; breaker clearance 0.018 in ± 0.006 in."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Arithmetic: nominal 0.018 in, tolerance ±0.006 in, so minimum = 0.012 in and maximum = 0.024 in (0.46 mm ± 0.15 mm). If clearance is out of limits, adjust and recheck point opening; if opening cannot be set correctly, replace the points.",
+      "whyOthersAreWrong": {
+        "A": "The tolerance applies on both sides of nominal: subtract 0.006 for the lower limit, giving 0.012 inch.",
+        "B": "The upper limit adds the tolerance: 0.018 + 0.006 = 0.024 inch, not 0.018.",
+        "C": "That doubles the tolerance band; plus-or-minus 0.006 around 0.018 gives a total band of 0.012 wide, from 0.012 to 0.024."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-025",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The ignition switch check is made at about 700 rpm by momentarily selecting OFF. A satisfactory check, and the hazard it guards against, are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine should completely quit firing (a 200–300 rpm drop is observed before returning quickly to BOTH to avoid afterfire); if the engine keeps firing, a P-lead is open and the magneto stays live, so turning the propeller could start the engine and injure personnel."
+      },
+      {
+        "id": "B",
+        "text": "rpm should rise slightly, proving the ground lead is open and safe."
+      },
+      {
+        "id": "C",
+        "text": "the engine should keep running smoothly on one magneto."
+      },
+      {
+        "id": "D",
+        "text": "a drop of 25 to 75 rpm confirms the ground leads are good."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The switch check verifies magneto ground leads; an open P-lead leaves a magneto live with the switch off."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Return the switch to BOTH as rapidly as possible once the drop is seen; if left off until the engine stops, leave it off and put the mixture in idle-cutoff to avoid loading the cylinders and exhaust with raw fuel.",
+      "whyOthersAreWrong": {
+        "B": "Continued firing in OFF is the failure, not the pass: it means the magneto is not grounded and the propeller is dangerous to move.",
+        "C": "In OFF both magnetos are grounded; smooth running means the grounding failed.",
+        "D": "25–75 rpm is the normal mag-check drop on one magneto; the switch check expects the engine to quit firing entirely."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-026",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Lead fouling of spark plugs is caused by leaded fuel because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the lead melts the electrodes at cruise power."
+      },
+      {
+        "id": "B",
+        "text": "lead oxide formed in combustion deposits on the plug and is a good electrical conductor at high temperatures, causing misfiring; ethylene dibromide is added to the fuel as a scavenger to combine with the lead and reduce deposits."
+      },
+      {
+        "id": "C",
+        "text": "lead deposits are insulators at all temperatures and block the spark mechanically."
+      },
+      {
+        "id": "D",
+        "text": "lead fouling only occurs with an over-rich idle mixture."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Lead oxide deposits from leaded fuel conduct at high temperature and foul plugs; ethylene dibromide scavenges the lead."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Thermal shock — a sharp rise or fall in combustion temperature, such as about a minute at takeoff power — can chip loosened lead deposits off so they are scavenged out the exhaust.",
+      "whyOthersAreWrong": {
+        "A": "Lead fouling is a deposit problem on the firing end, not electrode melting; erosion is a separate, gradual process.",
+        "C": "The deposits conduct at high temperature and insulate at low temperature; either behavior prevents normal plug operation.",
+        "D": "Rich idle mixtures cause carbon fouling; lead fouling can occur at any power setting, with lean cruise especially conducive."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-027",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "As spark plug gaps erode wider in service, the consequences include",
+    "options": [
+      {
+        "id": "A",
+        "text": "lower voltage required and easier starting."
+      },
+      {
+        "id": "B",
+        "text": "no effect, because the magneto always produces 20,000 volts."
+      },
+      {
+        "id": "C",
+        "text": "higher voltage required to jump the gap, a greater tendency to discharge at weak insulation points, and a raised magneto coming-in speed that causes hard starting; a hermetically sealed resistor in the center electrode reduces peak firing current and slows electrode disintegration."
+      },
+      {
+        "id": "D",
+        "text": "automatic compensation by the distributor advancing the spark."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Gap erosion raises required voltage and magneto coming-in speed; a sealed center-electrode resistor reduces erosion."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Gap resistance also rises with cylinder pressure, so wide gaps are doubly dangerous at takeoff and sudden acceleration, where insulation breakdown and carbon tracking follow.",
+      "whyOthersAreWrong": {
+        "A": "A wider gap raises the resistance the spark must overcome, so required voltage goes up, not down.",
+        "B": "Magneto output is finite; at takeoff pressures a wide gap can exceed what the system delivers cleanly, causing misfire and flashover.",
+        "D": "Nothing in the distributor compensates for gap erosion; plugs must be serviced or replaced and gaps reset."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-028",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During breaker point inspection, the contact surfaces and handling limits that separate serviceable points from scrap are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a normal surface is mirror-bright and polished; any dullness means replacement."
+      },
+      {
+        "id": "B",
+        "text": "peaks can always be dressed flat to restore the points."
+      },
+      {
+        "id": "C",
+        "text": "spreading the points up to 1/8 inch is acceptable for cleaning access."
+      },
+      {
+        "id": "D",
+        "text": "a normal surface looks dull gray and sandblasted where contact is made; slight smooth irregularities are acceptable, but well-defined peaks with matching pits require replacement — and the points must never be spread more than 1/16 inch, or the mainspring takes a permanent set and the points bounce or float."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Normal breaker surfaces are dull gray; well-defined peaks/pits require replacement; never spread points over 1/16 inch."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Coarse, crystalline, blackened 'frosted' points point to an open-circuited condenser; pitted points usually trace to dirt on the surfaces; built-up points to slow break, weak spring action, or a poor condenser/connection.",
+      "whyOthersAreWrong": {
+        "A": "A dull gray, sandblasted appearance is the normal, well-mated condition; bright polishing is not the standard.",
+        "B": "A deep pit penetrates the platinum pad; when peaks/pits are well defined the assembly is replaced, not dressed indefinitely.",
+        "C": "The limit is 1/16 inch; beyond it the mainspring loses closing tension and normal induction buildup is prevented."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-029",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Correct spark plug installation practice includes",
+    "options": [
+      {
+        "id": "A",
+        "text": "coating only the first two or three threads from the electrode end with graphite-base antiseize (never letting it reach the electrodes), starting the plug by hand until it seats on the gasket, then tightening with a torque wrench to the specified torque."
+      },
+      {
+        "id": "B",
+        "text": "coating all threads heavily, including the first thread, for easy future removal."
+      },
+      {
+        "id": "C",
+        "text": "running the plug down with a wrench from the start to save time."
+      },
+      {
+        "id": "D",
+        "text": "torquing by feel, since gasket compression is not critical."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Install plugs with antiseize on the first 2–3 threads only, start by hand, and finish with a torque wrench."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Graphite is an excellent conductor, so antiseize contamination permanently fouls a plug. Finger seating proves the threads are clean; the torque wrench then compresses the new gasket for a gastight seal.",
+      "whyOthersAreWrong": {
+        "B": "Antiseize on the electrodes or nose causes graphite fouling and shorting; it goes on the first two or three threads from the electrode end, carefully kept off the firing end.",
+        "C": "A plug must start by hand; needing high torque to install indicates dirty or damaged threads that must be corrected first.",
+        "D": "Excess torque stretches the shell, opens the seal between shell and insulator, and destroys gas tightness; a torque wrench is required."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-030",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.B",
+    "faaTopicTitle": "Ignition Maintenance, Timing & Spark Plugs",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.B",
+        "title": "Ignition Maintenance, Timing & Spark Plugs"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Two spark plug handling and measurement rules that protect the plug are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a dropped plug is acceptable if the insulator shows no visible crack."
+      },
+      {
+        "id": "B",
+        "text": "a plug dropped on a hard surface must be discarded because the impact usually causes small invisible insulator cracks, and the gap must be checked with a round wire-thickness gauge because a flat gauge reads incorrectly against the contoured massive ground electrodes."
+      },
+      {
+        "id": "C",
+        "text": "a flat feeler gauge is preferred because it bridges both ground electrodes."
+      },
+      {
+        "id": "D",
+        "text": "plugs may be stored loose in a bin if they are cleaned afterward."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Dropped spark plugs are discarded for hidden insulator cracks; gaps are measured with a round wire gauge."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.B",
+        "locator": "FAA-S-ACS-1 AMP.VI.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Used and replacement plugs are handled individually; the tray also records which cylinder each plug came from so rotation and diagnosis stay meaningful.",
+      "whyOthersAreWrong": {
+        "A": "The damage from a drop is typically invisible micro-cracking; the rule is to discard the plug, not to judge by eye.",
+        "C": "Flat gauges give an incorrect clearance indication on contoured electrodes; the round wire gauge, inserted parallel to the center electrode, is correct.",
+        "D": "Plugs are stored individually, typically in a drilled tray that prevents bumping damage and preserves cylinder identification and rotation."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-031",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Unlike a reciprocating engine ignition system, a turbine engine ignition system",
+    "options": [
+      {
+        "id": "A",
+        "text": "must fire every power stroke of every cylinder in firing order."
+      },
+      {
+        "id": "B",
+        "text": "operates continuously at full energy whenever the engine runs."
+      },
+      {
+        "id": "C",
+        "text": "is needed only to ignite the fuel in the combustor during starting; once combustion begins the flame is continuous and the system is switched off, so it does not need to be timed to an exact point in the operating cycle."
+      },
+      {
+        "id": "D",
+        "text": "uses magnetos timed to the compressor shaft."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Turbine ignition is required only for starting; combustion is then continuous and ignition is switched off."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Because the combustor flame sustains itself, turbine ignition is a starting aid plus a relight safeguard, which is why these systems are generally more trouble-free than reciprocating ignition.",
+      "whyOthersAreWrong": {
+        "A": "Turbine combustion is continuous, not a series of cylinder power strokes; there is no firing order to time.",
+        "B": "Normal operation switches ignition off after start; continuous ignition, when used, runs at a lower energy level for specific conditions.",
+        "D": "Turbine ignition is a high-energy capacitor-type electrical system, not a magneto system."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-032",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Continuous ignition, at a lower voltage and energy level than starting ignition, is used",
+    "options": [
+      {
+        "id": "A",
+        "text": "as the normal mode for all cruise flight."
+      },
+      {
+        "id": "B",
+        "text": "to time the fuel nozzles during acceleration."
+      },
+      {
+        "id": "C",
+        "text": "only during ground maintenance runs."
+      },
+      {
+        "id": "D",
+        "text": "for critical flight conditions such as takeoff and landing and for abnormal or emergency situations, so the engine can relight if it flames out."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Continuous ignition is used at takeoff, landing, and in abnormal/emergency conditions as flameout relight protection."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Fan air cools the exciter and igniter hardware because continuous ignition may run for extended periods and overheating must be prevented.",
+      "whyOthersAreWrong": {
+        "A": "Continuous ignition is reserved for critical phases and emergencies; it is off in normal cruise.",
+        "B": "Fuel scheduling is the fuel control's job; continuous ignition only keeps a relight source available.",
+        "C": "Its purpose is in-flight flameout protection, including takeoff and landing, not a ground-test mode."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-033",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A typical turbine ignition system is built as a dual system, meaning",
+    "options": [
+      {
+        "id": "A",
+        "text": "two identical, independent ignition units operate from a common low-voltage source — the aircraft battery, 115 VAC, or the engine's permanent magnet generator — and fire two igniter plugs."
+      },
+      {
+        "id": "B",
+        "text": "one exciter fires both igniter plugs through a single lead."
+      },
+      {
+        "id": "C",
+        "text": "both units must work together to produce one spark."
+      },
+      {
+        "id": "D",
+        "text": "a magneto backs up the capacitor system."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Typical turbine ignition is a dual system of two independent units on a common low-voltage source, firing two igniter plugs."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "A typical installation includes two exciter units, two transformers, two intermediate ignition leads, and two high-tension leads.",
+      "whyOthersAreWrong": {
+        "B": "The system has two exciters and separate lead paths; a single shared lead would defeat the redundancy.",
+        "C": "Each unit is independent and capable of igniting the fuel; duplication is a safety factor.",
+        "D": "Both units are capacitor-type units fed from the common low-voltage source; no magneto is involved."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-034",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the capacitor-type turbine ignition system, the storage capacitor accumulates a charge of up to approximately",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 watts of continuous power."
+      },
+      {
+        "id": "B",
+        "text": "4 joules (and since 1 joule per second equals 1 watt, releasing 4 joules in a fraction of a second concentrates a very high peak power at the igniter)."
+      },
+      {
+        "id": "C",
+        "text": "40 joules per discharge."
+      },
+      {
+        "id": "D",
+        "text": "400 volts on the input side."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The storage capacitor in a capacitor-type turbine ignition system charges to approximately 4 joules."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Repeated pulses from the auto-transformer and rectifier charge the capacitor; because both cams share one shaft, the capacitor always accumulates the same number of pulses before the contactor discharges it.",
+      "whyOthersAreWrong": {
+        "A": "The figure is stored energy, about 4 joules, not a continuous wattage rating.",
+        "C": "The storage capacitor charges to a maximum of approximately 4 joules, not ten times that.",
+        "D": "The input is low voltage (for example 24 VDC); 4 joules is the stored-energy figure for the capacitor."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-035",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the older capacitor-type system, the discharge sequence at the igniter is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the storage capacitor discharges first, and the trigger pulse follows to sustain the spark."
+      },
+      {
+        "id": "B",
+        "text": "the breaker points arc directly across the igniter gap."
+      },
+      {
+        "id": "C",
+        "text": "the triggering transformer first produces a high voltage that ionizes the igniter gap, making it conductive; the storage capacitor then discharges the remainder of its accumulated energy through the now-conductive gap."
+      },
+      {
+        "id": "D",
+        "text": "the rectifier converts the capacitor charge back to AC for the igniter."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "The triggering transformer ionizes the igniter gap first, then the storage capacitor discharges through it."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Concentrating maximum energy in minimum time gives a spark able to blast away carbon deposits and vaporize globules of fuel.",
+      "whyOthersAreWrong": {
+        "A": "The order is reversed: ionization by the trigger pulse must come first so the main discharge has a conductive path.",
+        "B": "The breaker works in the low-voltage exciter input circuit; the igniter is fired by the capacitor discharge through the triggering transformer.",
+        "D": "The rectifier only limits current to one direction while charging the capacitor; it plays no part in the discharge path."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-036",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbine ignition exciters are hermetically sealed and fan-air cooled because",
+    "options": [
+      {
+        "id": "A",
+        "text": "sealing keeps the igniter plugs from fouling with carbon."
+      },
+      {
+        "id": "B",
+        "text": "cooling air is needed only during the few seconds of a normal start."
+      },
+      {
+        "id": "C",
+        "text": "the exciter generates the engine's cooling airflow."
+      },
+      {
+        "id": "D",
+        "text": "sealing protects the components from adverse conditions and eliminates altitude flashover from pressure change (while shielding radio interference), and cooling is needed because continuous ignition can run for extended periods."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Exciters are hermetically sealed against altitude flashover and fan-air cooled for extended continuous ignition."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "All high voltage in the triggering circuits is isolated from the primary circuits inside the sealed exciter.",
+      "whyOthersAreWrong": {
+        "A": "Plug fouling is minimized by the high-intensity spark itself; sealing protects the exciter internals.",
+        "B": "A normal start is brief; the cooling provision matters for extended continuous-ignition use.",
+        "C": "Fan air is ducted to the exciter for its own cooling; the exciter does not supply engine cooling."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-037",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a reciprocating-engine spark plug, a turbine igniter plug",
+    "options": [
+      {
+        "id": "A",
+        "text": "has a much larger electrode gap because operating pressures are much lower and the spark arcs more easily, and its electrodes must withstand much higher energy, with erosion kept acceptable by the short operating periods."
+      },
+      {
+        "id": "B",
+        "text": "has a smaller gap because combustor pressure is higher than cylinder pressure."
+      },
+      {
+        "id": "C",
+        "text": "is identical in construction and can be interchanged with a spark plug."
+      },
+      {
+        "id": "D",
+        "text": "fouls more readily because its spark is weaker."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Igniter plugs use a larger gap than spark plugs, withstand higher energy, and erode little due to short duty."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The annular-gap (long-reach) igniter projects slightly into the combustion chamber liner; the constrained-gap type stays cooler, does not project, and its spark arcs beyond the liner face.",
+      "whyOthersAreWrong": {
+        "B": "Combustor pressures at ignition are much lower than reciprocating cylinder pressures, so the igniter gap is larger, not smaller.",
+        "C": "Igniter plugs differ considerably in gap, energy duty, and design (annular-gap and constrained-gap types).",
+        "D": "The high-intensity igniter spark minimizes fouling and can burn away foreign deposits."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-038",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before disconnecting the high-voltage cable from a turbine igniter plug, the required safety practice is to",
+    "options": [
+      {
+        "id": "A",
+        "text": "discharge the cable by shorting it with a screwdriver immediately after shutdown."
+      },
+      {
+        "id": "B",
+        "text": "disconnect the low-voltage primary lead from the exciter first and wait at least one minute to let stored energy dissipate, because the system's high energy and voltage can cause injury or death."
+      },
+      {
+        "id": "C",
+        "text": "remove the igniter plug first, then disconnect the cable."
+      },
+      {
+        "id": "D",
+        "text": "no wait is needed because the exciter stops storing energy at shutdown."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Disconnect primary power and wait at least one minute for stored energy to dissipate before handling turbine ignition leads."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The same caution applies when checking an igniter by removing it and cycling the start system: treat the activated system as lethal.",
+      "whyOthersAreWrong": {
+        "A": "Stored energy is allowed to bleed off by waiting at least a minute after removing primary power; improvised shorting is not the procedure.",
+        "C": "The lead is disconnected from the plug as part of removal, but only after primary power is removed and the wait observed.",
+        "D": "Capacitors retain a charge after shutdown; that stored energy is exactly the hazard the one-minute wait addresses."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-039",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the capacitor discharge exciter unit, the two storage capacitors work together at firing so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "both capacitors discharge in series to double the gap voltage."
+      },
+      {
+        "id": "B",
+        "text": "the second capacitor recharges the first between sparks."
+      },
+      {
+        "id": "C",
+        "text": "a triggering discharge first lowers the gap resistance enough for the larger capacitor to discharge across the gap, while the second capacitor delivers a low-voltage but very high-energy discharge — producing a spark of great heat intensity that can ignite abnormal mixtures and burn deposits off the electrodes."
+      },
+      {
+        "id": "D",
+        "text": "one capacitor serves each igniter plug, with no interaction."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Capacitor discharge exciters use two storage capacitors per circuit to trigger, then deliver a high-energy spark."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This is why turbine ignition stays reliable across altitude, pressure, temperature, fuel vaporization, and input-voltage variations.",
+      "whyOthersAreWrong": {
+        "A": "The roles are divided: ionization/triggering first, then the main and high-energy discharges; they are not simply series voltage doublers.",
+        "B": "Both capacitors are charged in the exciter and discharged at firing; neither recharges the other.",
+        "D": "Each discharge circuit incorporates two storage capacitors working in one firing event; the dual plugs are served by the dual exciter arrangement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-040",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.C",
+    "faaTopicTitle": "Turbine Engine Ignition Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.C",
+        "title": "Turbine Engine Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An operational check and inspection of a turbine ignition system include",
+    "options": [
+      {
+        "id": "A",
+        "text": "a magneto-style rpm drop check on each exciter."
+      },
+      {
+        "id": "B",
+        "text": "checking igniter operation with the system energized while holding the lead."
+      },
+      {
+        "id": "C",
+        "text": "measuring breaker point clearance in the exciter with a feeler gauge."
+      },
+      {
+        "id": "D",
+        "text": "listening for a snapping noise from the igniters as the engine begins to turn under the starter, and inspecting lead ceramic terminals for arcing, carbon tracking and cracks, grommet seals for flashover, and insulation for flexibility and arcing damage."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-H-8083-32B, Chapter 4",
+        "note": "Check turbine ignition by the igniter snapping sound and inspect terminals, seals, and insulation for arcing and tracking."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.C",
+        "locator": "FAA-S-ACS-1 AMP.VI.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The complete system is also checked for security of mounting, shorts or high-voltage arcing, and loose connections; faulty components and wiring are replaced, and everything is tightened, secured, and safetied.",
+      "whyOthersAreWrong": {
+        "A": "Turbine ignition has no magneto drop check; operation is verified by the igniter snapping sound or, only if the manual allows, by observing the spark with the igniter removed.",
+        "B": "The system's energy can injure or kill; handling an activated lead is prohibited practice.",
+        "C": "Inspection centers on terminals, seals, insulation, mounting security, and connections — not on a breaker clearance measurement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-041",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The most widely used starting system on reciprocating engines is",
+    "options": [
+      {
+        "id": "A",
+        "text": "the direct cranking electric starter, which provides instant and continual cranking when energized."
+      },
+      {
+        "id": "B",
+        "text": "the inertia starter, energized by hand crank."
+      },
+      {
+        "id": "C",
+        "text": "the air turbine starter."
+      },
+      {
+        "id": "D",
+        "text": "hand propping of the propeller."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Direct cranking electric starters are the most widely used reciprocating engine starting system."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "A direct cranking starter combines an electric motor, reduction gears, and an automatic engaging/disengaging mechanism working through an adjustable torque overload release clutch.",
+      "whyOthersAreWrong": {
+        "B": "Inertia starters survive only on a few older aircraft; direct cranking is the widely used system.",
+        "C": "Air turbine starters are used on turbine engines, not as the standard reciprocating-engine system.",
+        "D": "Propping remains only on some small, low-powered aircraft and is not the widely used system."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-042",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An inertia starter cranks the engine using",
+    "options": [
+      {
+        "id": "A",
+        "text": "compressed air stored in a bottle."
+      },
+      {
+        "id": "B",
+        "text": "kinetic energy stored slowly in a rapidly rotating flywheel during energizing (by hand, by a small electric motor, or both), then released to the crankshaft through reduction gears and a torque overload release clutch when the starter is meshed."
+      },
+      {
+        "id": "C",
+        "text": "the battery's electrical energy delivered directly to a cranking motor."
+      },
+      {
+        "id": "D",
+        "text": "a wound spring that is released by the starter switch."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Inertia starters store kinetic energy in a flywheel and release it through gears and an overload clutch."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "There are three general types: hand, electric, and combination hand and electric inertia starters.",
+      "whyOthersAreWrong": {
+        "A": "Stored compressed air drives air turbine starters; the inertia starter stores energy mechanically in a flywheel.",
+        "C": "That is direct cranking; the inertia starter interposes a flywheel that is spun up first and then engaged.",
+        "D": "A spring is used in impulse couplings; the inertia starter's energy store is its flywheel's rotation."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-043",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A typical reciprocating-engine starter motor and its circuit are characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a 115 VAC shunt motor drawing about 10 amperes."
+      },
+      {
+        "id": "B",
+        "text": "a permanent-magnet motor with no reduction gearing."
+      },
+      {
+        "id": "C",
+        "text": "a 12- or 24-volt series-wound motor developing high starting torque, with heavy-duty cables carrying roughly 100 to 350 amperes and a solenoid so the remote switch handles only control current."
+      },
+      {
+        "id": "D",
+        "text": "direct battery connection with no solenoid, to save weight."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Starter motors are 12/24 V series-wound units drawing about 100–350 A through heavy cables via a solenoid."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Series winding gives the high starting torque cranking demands; after a predetermined engine speed the starter disengages automatically.",
+      "whyOthersAreWrong": {
+        "A": "Starter motors are low-voltage DC series machines drawing hundreds of amperes, not light AC loads.",
+        "B": "Starter torque reaches the engine through reduction gears and an overload clutch; the motor itself is series-wound.",
+        "D": "Solenoids and heavy wiring with remote control are used precisely to cut cable weight and voltage drop."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-044",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For a turbine engine start to succeed, the starter must",
+    "options": [
+      {
+        "id": "A",
+        "text": "only spin the engine until the fuel is first ignited, then cut out immediately."
+      },
+      {
+        "id": "B",
+        "text": "turn only the low-pressure compressor on a dual-spool engine."
+      },
+      {
+        "id": "C",
+        "text": "supply ignition energy to the combustor."
+      },
+      {
+        "id": "D",
+        "text": "rotate the engine to a speed giving enough airflow for ignition, then keep assisting until the engine accelerates to a self-sustaining speed."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Turbine starters must assist the engine up to and beyond a self-sustaining (self-accelerating) speed."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If starter assistance is cut off below self-accelerating speed, the result can be a failure to reach idle or a hot or hung start.",
+      "whyOthersAreWrong": {
+        "A": "Cutting assistance at light-off is too early; below self-accelerating speed the engine would decelerate or hang.",
+        "B": "On dual-spool axial engines the starter rotates the high-pressure compressor system.",
+        "C": "Ignition is the ignition system's role; the starter's role is rotation and acceleration assistance."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-045",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air turbine starters are supplied from one source at a time — a ground air cart, the APU, or cross-bleed air from an operating engine — at about",
+    "options": [
+      {
+        "id": "A",
+        "text": "30 to 50 psi, with about 30 psi as the normal minimum duct pressure, which must be checked before the start attempt."
+      },
+      {
+        "id": "B",
+        "text": "5 to 10 psi, since only a small pressure is needed."
+      },
+      {
+        "id": "C",
+        "text": "100 to 150 psi from the engine bleed system."
+      },
+      {
+        "id": "D",
+        "text": "any pressure, because the starter regulates it internally."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Air turbine starters use about 30–50 psi supply air, with roughly 30 psi minimum duct pressure."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Only one source is used at a time to start the engines.",
+      "whyOthersAreWrong": {
+        "B": "Turbine starter ducts run at tens of psi; 30 psi is the normal minimum for a complete start.",
+        "C": "The specified operating range is about 30–50 psi, far below that figure.",
+        "D": "Duct pressure must be verified before starting; a pressure-regulating valve manages flow but cannot create pressure that is not supplied."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-046",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Starter operating (cranking) limits exist because of the high energy used during cranking. The standard limit pattern given is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "crank up to 5 minutes continuously, then cool 1 minute."
+      },
+      {
+        "id": "B",
+        "text": "after 1 minute of cranking, allow at least 1 minute of cooling; after a second or subsequent 1-minute cranking period, allow 5 minutes of cooling, or overheating and starter damage result."
+      },
+      {
+        "id": "C",
+        "text": "no cooling is needed between attempts on electric starters."
+      },
+      {
+        "id": "D",
+        "text": "cool 5 minutes after the first attempt and 1 minute after later attempts."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Cranking limit: 1 minute on, at least 1 minute off; after later attempts, 5 minutes of cooling."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Small-aircraft starter motors have their own specified limits and cooldown times, which must likewise be observed.",
+      "whyOthersAreWrong": {
+        "A": "Continuous cranking is limited to about 1 minute per attempt, not 5.",
+        "C": "All starting systems have operating time limits; ignoring them overheats and damages the starter.",
+        "D": "The pattern is the reverse: the longer 5-minute cool applies after the second or subsequent cranking periods."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-047",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a large reciprocating-engine direct cranking starter, the gear section converts the motor's output by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a belt drive that increases speed at the starter jaw."
+      },
+      {
+        "id": "B",
+        "text": "direct drive, since the motor alone makes enough torque."
+      },
+      {
+        "id": "C",
+        "text": "planetary gear reduction that turns high-speed, low-torque motor output into the low-speed, high-torque output needed to crank the engine, with a clutch pack whose interleaved steel and bronze plates slip when engine torque exceeds the clutch setting."
+      },
+      {
+        "id": "D",
+        "text": "a hydraulic coupling that multiplies voltage to the motor."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Large starters use planetary reduction for low-speed, high-torque cranking, protected by a slipping clutch pack."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The slipping clutch protects the engine and starter from the shock when the fast-spinning starter jaw first engages the stationary engine jaw.",
+      "whyOthersAreWrong": {
+        "A": "Cranking needs more torque at lower speed, the opposite of a speed-increasing drive.",
+        "B": "Without reduction the motor could not crank a large engine; the gear train performs the conversion.",
+        "D": "The conversion is mechanical gearing plus a friction clutch pack, not hydraulics or voltage change."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-048",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A starter-generator differs from a direct cranking starter in that it",
+    "options": [
+      {
+        "id": "A",
+        "text": "disengages after start like any other starter and cannot generate."
+      },
+      {
+        "id": "B",
+        "text": "uses its shunt field for starting torque and its series field for generating."
+      },
+      {
+        "id": "C",
+        "text": "requires no external power source for starting."
+      },
+      {
+        "id": "D",
+        "text": "stays permanently engaged with the engine and, after starting, uses a second set of windings to work as a generator — during starting its heavy series (C) field, compensating, and commutating windings are used and the shunt field is not practically used, while as a generator the C field is not used."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Starter-generators remain engaged and generate after starting; the series C field is used only for starting."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The unit is basically a shunt generator with an additional heavy series winding, so one machine does both jobs with fewer spare parts.",
+      "whyOthersAreWrong": {
+        "A": "Permanent engagement and the switch to generating are the starter-generator's defining advantages, saving weight and space.",
+        "B": "The roles are reversed: the heavy series C field makes starting torque; generation uses the shunt field in the voltage control circuit.",
+        "C": "Starting typically needs a source of about 24 volts and up to 1,500 peak amperes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-049",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a starter-generator system with an undercurrent controller, the start ends automatically when",
+    "options": [
+      {
+        "id": "A",
+        "text": "motor current falls below about 200 amperes as the engine accelerates, opening the undercurrent relay, which de-energizes the motor, ignition, and battery cutout relays."
+      },
+      {
+        "id": "B",
+        "text": "the start switch is released by the pilot."
+      },
+      {
+        "id": "C",
+        "text": "bus voltage rises above 28 volts."
+      },
+      {
+        "id": "D",
+        "text": "the battery cutout relay connects the battery to help the starter."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "The undercurrent relay opens below about 200 A to end the starter-generator start sequence."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If the engine fails to reach sufficient speed, the stop switch can break the circuit manually.",
+      "whyOthersAreWrong": {
+        "B": "The start switch is allowed to return off early; the undercurrent relay holds the start in until current decays.",
+        "C": "The terminating signal is starter current decay below about 200 A, not a voltage threshold.",
+        "D": "The battery cutout relay disconnects the battery during the start to protect it from the starter's heavy drain — the opposite action."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-050",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An air turbine starter's weight and cutoff behavior are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "it weighs about twice as much as an electric starter but is simpler."
+      },
+      {
+        "id": "B",
+        "text": "it weighs about one-fourth to one-half as much as an electric starter of equal capability while developing considerably more torque, and at cutout speed a rotor switch opens, signalling the start valve to close and shut off the air; the sprag clutch then lets the gear train coast to a halt while the drive coupling keeps turning with the engine."
+      },
+      {
+        "id": "C",
+        "text": "the sprag clutch locks the gear train to the engine for the whole flight."
+      },
+      {
+        "id": "D",
+        "text": "cutoff is manual only, by closing the bleed valve from the cockpit."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Air turbine starters weigh 1/4 to 1/2 of comparable electric starters and cut out automatically via a rotor switch."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The turbine housing also carries a containment ring to dissipate blade-fragment energy in the event of rotor failure from overspeed.",
+      "whyOthersAreWrong": {
+        "A": "The air turbine starter's advantage is being much lighter — a quarter to a half the weight — with more torque.",
+        "C": "The sprag clutch disengages at overrun; only the output shaft and drive coupling continue with the engine.",
+        "D": "A rotor switch actuator opens the turbine switch at cutout speed, which interrupts the signal to the start valve automatically."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-051",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a manually engaged small-aircraft starting system, the starter lever must be adjusted so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the switch closes first, spinning the motor, and the pinion engages afterward."
+      },
+      {
+        "id": "B",
+        "text": "the pinion stays engaged whenever the master switch is on."
+      },
+      {
+        "id": "C",
+        "text": "the drive pinion travels its specified distance into engagement before the adjustable lever stud contacts the starter switch, and after the engine starts the overrunning clutch protects the pinion until the lever is released."
+      },
+      {
+        "id": "D",
+        "text": "the overrunning clutch locks the pinion to the gear during cranking and frees it only at shutdown."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Manual starter levers engage the pinion a specified distance before the switch closes; an overrunning clutch protects the drive."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Automatic small-aircraft systems instead use a solenoid, push button, or ignition key, engaging through an overrunning clutch in the starter adapter with worm reduction gears.",
+      "whyOthersAreWrong": {
+        "A": "The pinion must be properly engaged before the switch contacts meet, or the spinning pinion would clash with the crankshaft gear.",
+        "B": "Engagement is by the lever for starting only; the return spring brings the lever and control back to off.",
+        "D": "The overrunning action protects the starter drive as soon as the engine begins turning on its own power, not at shutdown."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-052",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Starter motor brush and commutator maintenance practice includes",
+    "options": [
+      {
+        "id": "A",
+        "text": "replacing brushes only when fully worn to the pigtail."
+      },
+      {
+        "id": "B",
+        "text": "cleaning the commutator with emery cloth for a faster cut."
+      },
+      {
+        "id": "C",
+        "text": "lubricating the commutator lightly to reduce brush wear."
+      },
+      {
+        "id": "D",
+        "text": "replacing brushes worn to about one-half their original length, keeping brush spring tension firm, and cleaning a glazed or dirty commutator with double-0 sandpaper or a brush seating stone moved back and forth — never emery paper or carborundum, because of their possible shorting action."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Replace starter brushes at about half length; clean commutators with double-0 sandpaper, never emery or carborundum."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Roughness, out-of-roundness, or high mica are reasons to turn the commutator down, undercutting the mica afterward; drive and ring gears, connections, and mounting security are also checked.",
+      "whyOthersAreWrong": {
+        "A": "Brushes are replaced at about half their original length, well before the pigtail stage.",
+        "B": "Emery and carborundum are prohibited for commutator cleaning because their residue can short the commutator.",
+        "C": "Oil on a commutator is contamination, not maintenance; the surface is cleaned dry with the approved abrasives."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-053",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The troubleshooting chart for small-aircraft starting systems matches symptoms to causes. 'Starter motor runs but does not turn the crankshaft' points to",
+    "options": [
+      {
+        "id": "A",
+        "text": "a defective overrunning clutch or drive, or a starter lever adjusted to activate the switch without engaging the pinion with the crankshaft gear (with damaged pinion or crankshaft gear teeth also possible)."
+      },
+      {
+        "id": "B",
+        "text": "a low battery or burned starter switch contacts."
+      },
+      {
+        "id": "C",
+        "text": "a defective master switch."
+      },
+      {
+        "id": "D",
+        "text": "a worn starter pinion causing excessive noise only."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "A starter that runs without cranking indicates overrunning clutch/drive defects or pinion engagement maladjustment."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Each symptom has its own branch: no operation — switch/circuit or defective starter; drags — battery, contacts, brushes, or commutator; noisy — worn pinion or crankshaft gear teeth.",
+      "whyOthersAreWrong": {
+        "B": "Those cause a dragging starter, where the motor turns weakly — not a motor running freely without cranking.",
+        "C": "A defective master or switch circuit makes the starter not operate at all.",
+        "D": "Worn pinion teeth are listed under excessive noise; a free-running motor with no cranking indicates clutch/drive or engagement faults."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-054",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The correct gas turbine starting sequence, and the reason for its order, are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel first, then ignition, then starter, to prime the combustor."
+      },
+      {
+        "id": "B",
+        "text": "starter accelerates the compressor to establish airflow, then ignition is turned on, then fuel is introduced — because there must be sufficient airflow through the engine to support combustion before the air-fuel mixture is ignited; an EGT rise then indicates light-up."
+      },
+      {
+        "id": "C",
+        "text": "ignition first, then starter, then fuel, so the igniters are proven before rotation."
+      },
+      {
+        "id": "D",
+        "text": "starter and fuel together, with ignition added at idle speed."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Turbine start sequence: starter airflow first, then ignition, then fuel; EGT rise confirms light-up."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The starter keeps assisting considerably above self-accelerating speed to avoid a delayed start cycle that produces a hot or hung start.",
+      "whyOthersAreWrong": {
+        "A": "Fuel without airflow and rotation would pool and risk a hot start; rotation and airflow come first, fuel last.",
+        "C": "Ignition is switched on after the starter has established airflow, immediately before fuel — not before rotation begins.",
+        "D": "Ignition must be on before fuel arrives; adding it at idle would mean the fuel was never lit during acceleration."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-055",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air turbine starter servicing centers on its transmission-housing oil:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the starter shares the engine oil supply and needs no separate checks."
+      },
+      {
+        "id": "B",
+        "text": "any metal on the magnetic plug, even fine fuzz, requires starter replacement."
+      },
+      {
+        "id": "C",
+        "text": "the starter uses turbine oil, the same as the engine, but the oil does not circulate through the engine; level is checked at the sight gauge, the magnetic drain plug/chip detector is inspected, and while small fuzzy particles on the plug indicate normal wear, chips or slivers indicate internal difficulty and the starter is replaced."
+      },
+      {
+        "id": "D",
+        "text": "oil level is checked only at overhaul."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "Air turbine starters carry their own turbine-oil sump; fuzzy plug particles are normal, chips or slivers are not."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "External leakage is traced to high oil level, loose vent/filler/magnetic plugs, or a loose clamp band; a leaking rear seal at the drive coupling means removing and replacing the starter.",
+      "whyOthersAreWrong": {
+        "A": "The starter has its own sump in the transmission housing, filled through its own port, even though the oil type matches the engine's.",
+        "B": "Small fuzzy particles are normal wear with no action required; coarse chips and slivers are the replacement criterion.",
+        "D": "Checking oil level, the chip detector, and leaks is normal line maintenance for the starter."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-06-056",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VI",
+    "faaSectionTitle": "Engine Ignition and Starting Systems",
+    "faaTopicCode": "AMP.VI.D",
+    "faaTopicTitle": "Engine Starting Systems",
+    "topicPath": [
+      {
+        "code": "AMP.VI",
+        "title": "Engine Ignition and Starting Systems"
+      },
+      {
+        "code": "AMP.VI.D",
+        "title": "Engine Starting Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the large starter's jaw-engagement mechanism, the sun gear shaft extension turns six times faster than the starter jaw, and its spiral splines drive the traveling nut and jaw out to full engagement travel of about",
+    "options": [
+      {
+        "id": "A",
+        "text": "1/16 inch in approximately 90 degrees of jaw rotation."
+      },
+      {
+        "id": "B",
+        "text": "5/8 inch in approximately 12 degrees of jaw rotation."
+      },
+      {
+        "id": "C",
+        "text": "5/16 inch in approximately 72 degrees of jaw rotation."
+      },
+      {
+        "id": "D",
+        "text": "5/16 inch in approximately 12 degrees of jaw rotation."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-H-8083-32B, Chapter 5",
+        "note": "The starter jaw reaches full travel of about 5/16 inch in about 12 degrees of jaw rotation."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VI - Engine Ignition and Starting Systems",
+        "topic": "AMP.VI.D",
+        "locator": "FAA-S-ACS-1 AMP.VI.D",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Arithmetic check: the shaft turns 6x the jaw, so in 12 degrees of jaw rotation the shaft turns 72 degrees — that fast relative motion is what drives the nut and jaw out their 5/16-inch travel so quickly. When the engine fires and overruns, the jaw teeth ramps force the jaw back in against its spring.",
+      "whyOthersAreWrong": {
+        "A": "Full travel is about 5/16 inch, reached in roughly 12 degrees because of the 6-to-1 speed relationship.",
+        "B": "The rotation figure is right but the travel is about 5/16 inch, half the stated distance.",
+        "C": "72 degrees would be the shaft rotation equivalent thinking (12 x 6); the travel is achieved in about 12 degrees of jaw rotation."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

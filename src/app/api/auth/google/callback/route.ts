@@ -57,6 +57,10 @@ export async function GET(req: NextRequest) {
               { licenseId: 'e', plan: 'basic' },
               { licenseId: 's', plan: 'basic' },
               { licenseId: 'balloons', plan: 'basic' },
+              // FAA One (30/nov/2026): tier gratuito das três provas.
+              { licenseId: 'faa-general', plan: 'basic' },
+              { licenseId: 'faa-airframe', plan: 'basic' },
+              { licenseId: 'faa-powerplant', plan: 'basic' },
             ],
           },
         },

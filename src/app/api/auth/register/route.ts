@@ -66,6 +66,11 @@ export async function POST(req: Request) {
             { licenseId: 'e', plan: 'basic' },
             { licenseId: 's', plan: 'basic' },
             { licenseId: 'balloons', plan: 'basic' },
+            // FAA One (30/nov/2026): a conta nasce com o tier gratuito
+            // das três provas também — mesmo modelo das licenças AME.
+            { licenseId: 'faa-general', plan: 'basic' },
+            { licenseId: 'faa-airframe', plan: 'basic' },
+            { licenseId: 'faa-powerplant', plan: 'basic' },
           ],
         },
       },

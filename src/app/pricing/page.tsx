@@ -115,7 +115,7 @@ function BuyPlanCard({
   features,
   highlight,
 }: {
-  kind: 'licence' | 'bundle' | 'regs' | 'balloons' | 'logbook';
+  kind: 'licence' | 'bundle' | 'regs' | 'balloons' | 'logbook' | 'faa-licence' | 'faa-bundle';
   title: string;
   save?: string;
   subtitle: string;
@@ -125,9 +125,11 @@ function BuyPlanCard({
 }) {
   const { t } = useLang();
   const [licence, setLicence] = useState<CheckoutProduct>('m');
+  const [faaExam, setFaaExam] = useState<CheckoutProduct>('faa-general');
   const [plan, setPlan] = useState<CheckoutPlan>('one-time');
 
-  const product: CheckoutProduct = kind === 'licence' ? licence : kind;
+  const product: CheckoutProduct =
+    kind === 'licence' ? licence : kind === 'faa-licence' ? faaExam : kind;
   const monthlyAvailable = hasMonthly(product);
   const effPlan: CheckoutPlan = monthlyAvailable ? plan : 'one-time';
   const price =
@@ -167,6 +169,34 @@ function BuyPlanCard({
                 ].join(' ')}
               >
                 {k.toUpperCase()}
+              </button>
+            ))}
+          </div>
+        )}
+
+        {kind === 'faa-licence' && (
+          <div className="flex gap-2" role="radiogroup" aria-label={t('coChooseProduct')}>
+            {(
+              [
+                ['faa-general', 'General'],
+                ['faa-airframe', 'Airframe'],
+                ['faa-powerplant', 'Powerplant'],
+              ] as const
+            ).map(([k, label]) => (
+              <button
+                key={k}
+                type="button"
+                role="radio"
+                aria-checked={faaExam === k}
+                onClick={() => setFaaExam(k)}
+                className={[
+                  'h-10 flex-1 rounded-xl border text-[13px] font-bold transition-colors',
+                  faaExam === k
+                    ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+                    : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]',
+                ].join(' ')}
+              >
+                {label}
               </button>
             ))}
           </div>
@@ -406,6 +436,43 @@ export default function PricingPage() {
         <p className="text-center text-sm font-medium text-[#b45309]">
           {t('foundingEndsNote')}
         </p>
+
+        {/* FAA One (LIVE 30/nov/2026) — seção própria, mesmo molde de
+            preços do AME (espelho aprovado no lançamento). */}
+        <div className="space-y-4 pt-2">
+          <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+            {t('prFaaHeading')}
+          </h2>
+          <div className="grid gap-6 md:grid-cols-2 items-start">
+            <BuyPlanCard
+              kind="faa-licence"
+              title={t('hmPlanFaaLicence')}
+              save={t('prSaveLicence')}
+              subtitle={t('prSub99')}
+              monthlyHint={t('prOrMonthly1199')}
+              features={[
+                t('prFaaF1'),
+                t('prFaaF2'),
+                t('prFaaF3'),
+                t('prFaaF4'),
+              ]}
+            />
+            <BuyPlanCard
+              kind="faa-bundle"
+              title={t('hmPlanFaaBundle')}
+              save={t('prSaveBundle')}
+              subtitle={t('prSub199')}
+              monthlyHint={t('prOrMonthly2199')}
+              highlight
+              features={[
+                t('prFaaB1'),
+                t('prFaaF1'),
+                t('prFaaF2'),
+                t('prFaaF4'),
+              ]}
+            />
+          </div>
+        </div>
 
         <GlassPanel className="p-6">
           <div className="grid gap-4 md:grid-cols-2">

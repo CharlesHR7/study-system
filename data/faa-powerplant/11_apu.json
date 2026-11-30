@@ -1,0 +1,546 @@
+[
+  {
+    "id": "FAA-PWR-11-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XI",
+    "faaSectionTitle": "Auxiliary Power Units",
+    "faaTopicCode": "AMP.XI.A",
+    "faaTopicTitle": "APU Fuel Control & Operation",
+    "topicPath": [
+      {
+        "code": "AMP.XI",
+        "title": "Auxiliary Power Units"
+      },
+      {
+        "code": "AMP.XI.A",
+        "title": "APU Fuel Control & Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An APU engine obtains its fuel",
+    "options": [
+      {
+        "id": "A",
+        "text": "from a dedicated APU-only fuel tank in the tail cone."
+      },
+      {
+        "id": "B",
+        "text": "by gravity feed from the wing tanks only."
+      },
+      {
+        "id": "C",
+        "text": "from the aircraft fuel system, which supplies fuel to the APU fuel control; an electric boost pump may be used to supply the fuel under pressure to the control."
+      },
+      {
+        "id": "D",
+        "text": "from the engine-driven pump of a propulsion engine."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "APU uses the aircraft fuel system; an electric boost pump may supply fuel under pressure to the control."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-S-ACS-1 AMP.XI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The APU does not have a separate fuel supply of its own in this installation; it draws on the aircraft system like the propulsion engines.",
+      "whyOthersAreWrong": {
+        "A": "The handbook states the APU uses the aircraft fuel system.",
+        "B": "Supply is through the aircraft fuel system, with an electric boost pump possibly providing pressure — not gravity-only.",
+        "D": "The APU fuel control has its own gear-type pump; aircraft supply may be boosted electrically."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-11-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XI",
+    "faaSectionTitle": "Auxiliary Power Units",
+    "faaTopicCode": "AMP.XI.A",
+    "faaTopicTitle": "APU Fuel Control & Operation",
+    "topicPath": [
+      {
+        "code": "AMP.XI",
+        "title": "Auxiliary Power Units"
+      },
+      {
+        "code": "AMP.XI.A",
+        "title": "APU Fuel Control & Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel entering the APU fuel control unit first passes through",
+    "options": [
+      {
+        "id": "A",
+        "text": "a 70-micron screen."
+      },
+      {
+        "id": "B",
+        "text": "the metering valve."
+      },
+      {
+        "id": "C",
+        "text": "the flow divider."
+      },
+      {
+        "id": "D",
+        "text": "a 10-micron filter; if the filter becomes contaminated, the resulting pressure drop opens the filter bypass valve and unfiltered fuel is then supplied to the APU."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "APU FCU inlet: 10-micron filter; contamination pressure drop opens bypass, supplying unfiltered fuel."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-S-ACS-1 AMP.XI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The bypass protects fuel supply continuity at the cost of filtration when the element clogs.",
+      "whyOthersAreWrong": {
+        "A": "The 70-micron screen is downstream of the pump, filtering pump wear debris; the inlet filter is 10-micron.",
+        "B": "The metering valve is reached only after the inlet filter and the pump/screen path.",
+        "C": "The flow divider is at the outlet/atomizer end of the system, not the inlet."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-11-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XI",
+    "faaSectionTitle": "Auxiliary Power Units",
+    "faaTopicCode": "AMP.XI.A",
+    "faaTopicTitle": "APU Fuel Control & Operation",
+    "topicPath": [
+      {
+        "code": "AMP.XI",
+        "title": "Auxiliary Power Units"
+      },
+      {
+        "code": "AMP.XI.A",
+        "title": "APU Fuel Control & Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The APU fuel control's pump is",
+    "options": [
+      {
+        "id": "A",
+        "text": "a centrifugal boost pump."
+      },
+      {
+        "id": "B",
+        "text": "a positive-displacement, gear-type pump; the control also provides inlet and discharge pressure access plugs so a fuel pressure gauge can be installed for troubleshooting."
+      },
+      {
+        "id": "C",
+        "text": "a rotary vane pump."
+      },
+      {
+        "id": "D",
+        "text": "an electric pump driven by the ECU."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "APU fuel pump: positive-displacement gear type; pressure access plugs provided for troubleshooting gauges."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-S-ACS-1 AMP.XI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Positive displacement means the gear pump moves a fixed quantity per revolution, consistent with the metering arrangement downstream.",
+      "whyOthersAreWrong": {
+        "A": "Centrifugal describes a nonpositive-displacement boost stage; the APU pump is gear-type positive displacement.",
+        "C": "Rotary vane is the Continental reciprocating injection pump type, not the APU pump described here.",
+        "D": "An electric boost pump may feed the control, but the FCU pump itself is gear-type."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-11-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XI",
+    "faaSectionTitle": "Auxiliary Power Units",
+    "faaTopicCode": "AMP.XI.A",
+    "faaTopicTitle": "APU Fuel Control & Operation",
+    "topicPath": [
+      {
+        "code": "AMP.XI",
+        "title": "Auxiliary Power Units"
+      },
+      {
+        "code": "AMP.XI.A",
+        "title": "APU Fuel Control & Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the APU fuel supply arrangement, the aircraft shutoff valve that the fuel usually passes through is",
+    "options": [
+      {
+        "id": "A",
+        "text": "operated only by the APU torque motor."
+      },
+      {
+        "id": "B",
+        "text": "installed downstream of the atomizer."
+      },
+      {
+        "id": "C",
+        "text": "a manual valve with no system connections."
+      },
+      {
+        "id": "D",
+        "text": "tied to the fire detecting/extinguishing system, and an aircraft-furnished inline fuel filter may also be used in the supply line."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "APU supply fuel passes an aircraft shutoff valve tied to the fire detecting/extinguishing system; an aircraft inline filter may also be used."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-S-ACS-1 AMP.XI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This links APU fuel shutoff to the aircraft's fire protection logic.",
+      "whyOthersAreWrong": {
+        "A": "The torque motor modulates the metering valve inside the FCU; the aircraft shutoff valve is tied to fire detection/extinguishing.",
+        "B": "The shutoff valve is in the supply path to the fuel control, upstream of the FCU.",
+        "C": "It is specifically tied to the fire detecting/extinguishing system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-11-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XI",
+    "faaSectionTitle": "Auxiliary Power Units",
+    "faaTopicCode": "AMP.XI.A",
+    "faaTopicTitle": "APU Fuel Control & Operation",
+    "topicPath": [
+      {
+        "code": "AMP.XI",
+        "title": "Auxiliary Power Units"
+      },
+      {
+        "code": "AMP.XI.A",
+        "title": "APU Fuel Control & Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After discharge from the APU fuel pump, the fuel passes through a 70-micron screen installed at that point to",
+    "options": [
+      {
+        "id": "A",
+        "text": "remove water absorbed from the fuel tanks."
+      },
+      {
+        "id": "B",
+        "text": "filter out any wear debris that might be discharged from the pump element, before the fuel branches to the metering valve, the differential pressure valve, and the ultimate relief valve."
+      },
+      {
+        "id": "C",
+        "text": "meter the fuel in proportion to metering valve area."
+      },
+      {
+        "id": "D",
+        "text": "cool the fuel before it reaches the metering valve."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "70-micron screen after the APU pump filters pump wear debris before fuel branches to metering/differential-pressure/relief valves."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-S-ACS-1 AMP.XI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This protects the metering and pressure-regulating components from debris generated by the pump itself.",
+      "whyOthersAreWrong": {
+        "A": "Water removal/absorption is a cellulose micron-filter function in engine fuel systems; this screen targets pump wear debris.",
+        "C": "Metering is done by the metering valve under differential-pressure control, not by the screen.",
+        "D": "The screen is a filter, not a heat exchanger."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-11-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XI",
+    "faaSectionTitle": "Auxiliary Power Units",
+    "faaTopicCode": "AMP.XI.A",
+    "faaTopicTitle": "APU Fuel Control & Operation",
+    "topicPath": [
+      {
+        "code": "AMP.XI",
+        "title": "Auxiliary Power Units"
+      },
+      {
+        "code": "AMP.XI.A",
+        "title": "APU Fuel Control & Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Metering valve area in the APU FADEC fuel control is modulated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "a torque motor that receives variable current from the engine control unit (ECU)."
+      },
+      {
+        "id": "B",
+        "text": "a flyweight governor driven by the APU gear train."
+      },
+      {
+        "id": "C",
+        "text": "compressor discharge pressure acting on a bellows."
+      },
+      {
+        "id": "D",
+        "text": "the aircraft shutoff valve linkage."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "APU metering valve area is modulated by a torque motor receiving variable current from the ECU."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-S-ACS-1 AMP.XI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This is the FADEC pattern in miniature: the ECU computes, and the torque motor positions the metering valve — there is no hydromechanical metering schedule doing this.",
+      "whyOthersAreWrong": {
+        "B": "Flyweight governing belongs to hydromechanical controls; the APU metering valve is torque-motor driven from the ECU.",
+        "C": "P3 bellows/servo arrangements belong to hydromechanical and hybrid propulsion controls described elsewhere in the chapter.",
+        "D": "The shutoff valve only starts/stops supply; it does not modulate metering area."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-11-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XI",
+    "faaSectionTitle": "Auxiliary Power Units",
+    "faaTopicCode": "AMP.XI.A",
+    "faaTopicTitle": "APU Fuel Control & Operation",
+    "topicPath": [
+      {
+        "code": "AMP.XI",
+        "title": "Auxiliary Power Units"
+      },
+      {
+        "code": "AMP.XI.A",
+        "title": "APU Fuel Control & Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The differential pressure valve in the APU fuel control maintains a constant pressure drop across the metering valve by bypassing fuel to the pump inlet, so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "metered fuel flow is proportional to metering valve area — letting the ECU, through the torque motor, set flow simply by changing the valve area."
+      },
+      {
+        "id": "B",
+        "text": "metered flow depends only on pump speed."
+      },
+      {
+        "id": "C",
+        "text": "the metering valve area has no effect on flow."
+      },
+      {
+        "id": "D",
+        "text": "fuel pressure downstream of the atomizer stays constant."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Differential pressure valve holds constant drop across the APU metering valve (bypassing to pump inlet); metered flow proportional to valve area."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-S-ACS-1 AMP.XI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Constant differential pressure removes pressure variation as a variable, leaving area as the single determinant of metered flow.",
+      "whyOthersAreWrong": {
+        "B": "With constant differential, flow follows valve area; pump speed variations are absorbed by the bypass action.",
+        "C": "Area is precisely what determines flow under a constant pressure drop.",
+        "D": "The valve regulates the drop across the metering valve inside the FCU, not atomizer downstream pressure."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-11-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XI",
+    "faaSectionTitle": "Auxiliary Power Units",
+    "faaTopicCode": "AMP.XI.A",
+    "faaTopicTitle": "APU Fuel Control & Operation",
+    "topicPath": [
+      {
+        "code": "AMP.XI",
+        "title": "Auxiliary Power Units"
+      },
+      {
+        "code": "AMP.XI.A",
+        "title": "APU Fuel Control & Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The ultimate relief valve in the APU fuel control opens to bypass excess fuel back to the pump inlet whenever system pressure exceeds a predetermined pressure — which occurs at each shutdown because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the torque motor drives the metering valve fully open at shutdown."
+      },
+      {
+        "id": "B",
+        "text": "the 10-micron filter bypass opens and floods the pump."
+      },
+      {
+        "id": "C",
+        "text": "all flow is stopped by the shutoff valve while the differential pressure valve is unable to bypass the full pump capacity, so pressure rises until the ultimate relief valve relieves it."
+      },
+      {
+        "id": "D",
+        "text": "the boost pump keeps running after shutdown."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-H-8083-32B, Chapter 2",
+        "note": "Ultimate relief valve bypasses excess fuel to pump inlet above a set pressure; this occurs each shutdown because the differential pressure valve cannot bypass full pump capacity."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XI - Auxiliary Power Units",
+        "topic": "AMP.XI.A",
+        "locator": "FAA-S-ACS-1 AMP.XI.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "From the metering valve, fuel normally flows out of the FCU through the solenoid shutoff valve to the atomizer — initially through the primary nozzle tip only, with the flow divider opening at higher pressure to add the secondary path.",
+      "whyOthersAreWrong": {
+        "A": "At shutdown flow is stopped by the shutoff valve; the relief event is a pressure-capacity problem, not a metering-valve command.",
+        "B": "Filter bypass concerns inlet contamination during operation, not the shutdown pressure rise.",
+        "D": "The stated cause is the differential pressure valve's inability to bypass full pump capacity once flow is stopped."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

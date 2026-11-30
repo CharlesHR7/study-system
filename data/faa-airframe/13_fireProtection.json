@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "FAA-AIR-13-001",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fire involving flammable liquids, petroleum oils, greases, solvents, and flammable gases is classified as a",
+    "options": [
+      {
+        "id": "A",
+        "text": "Class A fire."
+      },
+      {
+        "id": "B",
+        "text": "Class B fire."
+      },
+      {
+        "id": "C",
+        "text": "Class C fire."
+      },
+      {
+        "id": "D",
+        "text": "Class D fire."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Class B fires involve flammable liquids, oils, greases, solvents, and flammable gases."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The NFPA-based classes used in the handbook: A = ordinary combustibles, B = flammable liquids/gases, C = energized electrical equipment, D = combustible metals.",
+      "whyOthersAreWrong": {
+        "A": "Class A covers ordinary combustibles such as wood, cloth, paper, rubber, and plastics.",
+        "C": "Class C covers fires involving energized electrical equipment.",
+        "D": "Class D covers combustible metals such as magnesium and titanium."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-002",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A thermal switch (thermoswitch) fire detection system warns of fire when",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rate of temperature rise generates a voltage in a dissimilar-metal junction."
+      },
+      {
+        "id": "B",
+        "text": "the resistance of a salt-filled sensing element drops sharply."
+      },
+      {
+        "id": "C",
+        "text": "smoke particles refract light onto a photoelectric cell."
+      },
+      {
+        "id": "D",
+        "text": "a heat-sensitive switch closes at a set temperature, completing the circuit to the warning light; the switches are wired in parallel with each other and in series with the light."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Thermoswitches close at a set temperature, wired in parallel, in series with the warning light."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Thermal switches are spot heat detectors: any one switch closing at its set temperature completes the light circuit. Several switches may share one light or each drive its own.",
+      "whyOthersAreWrong": {
+        "A": "That is the thermocouple principle, which responds to rate of rise.",
+        "B": "That describes the Fenwal continuous-loop element.",
+        "C": "That is a photoelectric smoke detector, used in cargo/lavatory areas."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-003",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A continuous-loop detection system is preferred for engine fire protection because it",
+    "options": [
+      {
+        "id": "A",
+        "text": "uses no electrical power from the aircraft."
+      },
+      {
+        "id": "B",
+        "text": "provides more complete coverage of the hazard area than spot-type detectors and survives the harsh turbofan environment."
+      },
+      {
+        "id": "C",
+        "text": "detects smoke in cargo compartments better than any other system."
+      },
+      {
+        "id": "D",
+        "text": "requires no testing provision in the flight deck."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Continuous-loop systems give fuller coverage than spot detectors and are standard for powerplant protection."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Transport aircraft almost exclusively use continuous thermal sensing elements for powerplant and wheel-well protection because of their coverage, detection performance, and ruggedness.",
+      "whyOthersAreWrong": {
+        "A": "Continuous-loop systems operate from aircraft power through a control unit.",
+        "C": "Cargo areas use smoke detectors; continuous loops protect powerplant and wheel well areas.",
+        "D": "An ideal detector system includes a means of electrically testing it from the flight deck."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-004",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Fenwal continuous-loop system, an overheat or fire at any point along the sensing element causes warning because",
+    "options": [
+      {
+        "id": "A",
+        "text": "helium pressure inside the tube rises and closes a pressure switch."
+      },
+      {
+        "id": "B",
+        "text": "two wires embedded in a thermistor core change the loop's total resistance to ground."
+      },
+      {
+        "id": "C",
+        "text": "the resistance of the thermally sensitive eutectic salt packing drops sharply, letting current flow between the outer Inconel sheath and the nickel center conductor."
+      },
+      {
+        "id": "D",
+        "text": "a hot junction generates millivoltage that closes a sensitive relay."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Fenwal: eutectic salt resistance drops sharply with heat, passing current sheath-to-center-conductor."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The Fenwal element is a slender Inconel tube packed with eutectic salt around a nickel center wire. Heat anywhere along it collapses the salt's resistance; the control unit senses the current and actuates the alarm relay, and the system resets automatically when temperature falls.",
+      "whyOthersAreWrong": {
+        "A": "That is the pneumatic (Lindberg/Systron-Donner) principle.",
+        "B": "That describes the Kidde thermistor system.",
+        "D": "That is the thermocouple system, a spot/rate-of-rise detector."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-005",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A thermocouple fire warning system will NOT give a warning when an engine slowly overheats because",
+    "options": [
+      {
+        "id": "A",
+        "text": "it responds to rate of temperature rise — if both the hot junction and the reference junction heat at the same rate, no voltage is produced."
+      },
+      {
+        "id": "B",
+        "text": "its switches only close at one fixed temperature."
+      },
+      {
+        "id": "C",
+        "text": "its sensing element resistance increases with temperature."
+      },
+      {
+        "id": "D",
+        "text": "the warning light is disabled during gradual temperature changes."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Thermocouple systems respond to rate of rise; slow uniform overheating produces no junction difference."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The thermocouple produces voltage from the difference between its exposed hot junction and its insulated reference junction. Gradual uniform heating raises both together, so no current flows; a fire heats the hot junction rapidly, and at more than about 4 milliamperes the sensitive relay closes and drives the slave relay and warning light.",
+      "whyOthersAreWrong": {
+        "B": "Fixed-temperature closing describes the thermoswitch system.",
+        "C": "Resistance change with temperature is the continuous-loop thermistor principle.",
+        "D": "Nothing is disabled; with no temperature difference between junctions there is simply no signal."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-006",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Kidde continuous-loop system, the same sensing loop can produce both an overheat warning and a fire warning because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the loop contains two separate elements, one set for overheat and one for fire."
+      },
+      {
+        "id": "B",
+        "text": "a second loop is switched in when the first reaches its limit."
+      },
+      {
+        "id": "C",
+        "text": "as core temperature rises, resistance to ground falls through two distinct set points — a higher resistance for overheat (with a time delay) and a lower resistance for fire."
+      },
+      {
+        "id": "D",
+        "text": "the Fenwal salt melts at the fire point after softening at the overheat point."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Kidde: one thermistor loop, two resistance set points for overheat then fire."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The Kidde control unit monitors loop resistance: a fall to the overheat set point (typically with a 10-second delay) gives an overheat indication, and a further fall to the fire set point gives a fire warning. The rate of resistance change also lets the unit distinguish an electrical short from a fire.",
+      "whyOthersAreWrong": {
+        "A": "One thermistor loop serves both levels; the control unit interprets the resistance value.",
+        "B": "Dual loops are for redundancy (AND logic), not for the two warning levels.",
+        "D": "That mixes in the Fenwal design; Kidde uses a thermistor core whose resistance falls continuously with temperature."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-007",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A photoelectric (light-refraction) smoke detector alarms when",
+    "options": [
+      {
+        "id": "A",
+        "text": "heat from the smoke melts a solder seal and releases the cell's spring contact."
+      },
+      {
+        "id": "B",
+        "text": "smoke particles refract light onto a photoelectric cell, and the resulting current change triggers the warning."
+      },
+      {
+        "id": "C",
+        "text": "ion density in a sensing chamber changes due to smoke."
+      },
+      {
+        "id": "D",
+        "text": "radiation at 4.3 micrometers strikes a sensing surface."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Photoelectric smoke detectors alarm when smoke refracts light onto a photocell."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Light-refraction detectors are used where an anticipated fire will produce substantial smoke before enough heat to trigger heat detectors — cargo and baggage compartments and lavatories.",
+      "whyOthersAreWrong": {
+        "A": "Melting solder seals belong to the lavatory extinguisher bottle nozzles, not smoke detection.",
+        "C": "That is the ionization-type smoke detector.",
+        "D": "That is the infrared optical flame detector's operating band."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-008",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Dual-loop fire detection with AND logic improves reliability because",
+    "options": [
+      {
+        "id": "A",
+        "text": "either loop signalling alone immediately gives a fire warning with no fault indication."
+      },
+      {
+        "id": "B",
+        "text": "the two loops share one sensing element to save weight."
+      },
+      {
+        "id": "C",
+        "text": "both loops must signal before a fire warning is given, greatly reducing false warnings; if one loop is found inoperative, the system can be dispatched in single-loop operation."
+      },
+      {
+        "id": "D",
+        "text": "the loops are wired in series so an open in one disables both."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Dual-loop AND logic: both loops must agree for a fire warning; single-loop dispatch is permitted."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "AND logic requires agreement of both loops for a fire warning. Automatic self-interrogation goes further: it tests the other loop in milliseconds and outputs a fire signal only if that loop is inoperative, suppressing false warnings without delaying a real one.",
+      "whyOthersAreWrong": {
+        "A": "With AND logic a single-loop signal produces a fault alert, not a fire warning, until single-loop operation is selected.",
+        "B": "Dual-loop means two complete, independent detection systems.",
+        "D": "The loops are independent; one inoperative loop can be deselected and the other used alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-009",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Powerplant fire zones are classified by airflow. A Class C zone is an area",
+    "options": [
+      {
+        "id": "A",
+        "text": "of heavy airflow past regular arrangements of similarly shaped obstructions."
+      },
+      {
+        "id": "B",
+        "text": "of very little or no airflow, such as a wheel well."
+      },
+      {
+        "id": "C",
+        "text": "of heavy airflow with deeply recessed pockets where agent distribution is difficult."
+      },
+      {
+        "id": "D",
+        "text": "of relatively low airflow, such as an engine accessory compartment separated from the power section."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Class C fire zone: relatively low airflow, e.g., engine accessory compartment."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Zone classes: A — heavy airflow past regular obstructions; B — heavy airflow past aerodynamically clean obstructions; C — relatively low airflow (accessory compartment); D — very little/no airflow (wing compartments, wheel wells); X — heavy airflow, unusual construction.",
+      "whyOthersAreWrong": {
+        "A": "That is a Class A zone, e.g., a reciprocating engine power section.",
+        "B": "That is a Class D zone.",
+        "C": "That is a Class X zone, whose agent requirement is about double that of a Class A zone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-010",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The flight-deck test switch on a continuous-loop system verifies the system by",
+    "options": [
+      {
+        "id": "A",
+        "text": "applying heat to a section of the sensing element."
+      },
+      {
+        "id": "B",
+        "text": "grounding the center conductor to check for shorts only."
+      },
+      {
+        "id": "C",
+        "text": "switching the sensing loop to a test circuit in the control unit that simulates the resistance change of a fire — proving loop continuity, the alarm circuit, and the control circuits."
+      },
+      {
+        "id": "D",
+        "text": "discharging a small amount of agent to prove the plumbing."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "The built-in test simulates a fire resistance change to prove loop, control unit, and alarm circuit."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If the loop is unbroken, the control unit sees the simulated fire resistance and the alarm activates. The thermistor element itself is unchanged by heating and works for its whole life as long as it stays electrically connected.",
+      "whyOthersAreWrong": {
+        "A": "No actual heating occurs; the resistance change is simulated electrically.",
+        "B": "Grounding the center conductor is a troubleshooting continuity check for a single-wire loop, not the built-in test.",
+        "D": "The test is electrical only; no extinguishing agent is released."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-011",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Optical flame detectors used on light turboprop and helicopter engines alarm on",
+    "options": [
+      {
+        "id": "A",
+        "text": "any bright light in the engine compartment."
+      },
+      {
+        "id": "B",
+        "text": "the specific radiation emissions of hydrocarbon flames — infrared or ultraviolet — with processing that rejects false sources such as sunlight and incandescent lights."
+      },
+      {
+        "id": "C",
+        "text": "a rise in compartment air temperature above a set point."
+      },
+      {
+        "id": "D",
+        "text": "smoke density inside a sampling chamber."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Optical flame detectors respond to flame radiation (IR band near 4.3 micrometers for IR types), rejecting sunlight/incandescent sources."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.A",
+        "locator": "FAA-S-ACS-1 AMA.XIII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "IR detectors pass only a tight band centered on 4.3 micrometers to the sensing surface; the small thermoelectric signal is amplified and analyzed against the known signature of hydrocarbon flames, with digitally controlled sensitivity.",
+      "whyOthersAreWrong": {
+        "A": "The processing electronics are tailored to the flame time signature and ignore incandescent light and sunlight.",
+        "C": "Flame detectors sense radiation, not air temperature; that is the heat detectors' role.",
+        "D": "Smoke sampling is the cargo smoke detector's method."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-012",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Halon 1301 and Halon 1211 must NOT be used on a Class D (combustible metal) fire because",
+    "options": [
+      {
+        "id": "A",
+        "text": "Halon agents may react vigorously with the burning metal."
+      },
+      {
+        "id": "B",
+        "text": "Halons leave a corrosive residue on metal surfaces."
+      },
+      {
+        "id": "C",
+        "text": "Halons are electrically conductive when discharged."
+      },
+      {
+        "id": "D",
+        "text": "burning metals are too cool to vaporize the agent."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Never use Halons on Class D fires; they may react vigorously with burning metal."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Halons are appropriate for Class A, B, and C fires only. Class D metal fires require specialized dry powder applied per the extinguisher manufacturer's recommendations.",
+      "whyOthersAreWrong": {
+        "B": "Halons are clean agents leaving no residue; the Class D prohibition is about vigorous reaction with burning metal.",
+        "C": "Halons are electrically nonconducting, which is why they suit Class C fires.",
+        "D": "Temperature is not the issue; chemical reaction with the metal is."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-013",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A high-rate-of-discharge (HRD) fire extinguishing system delivers its agent",
+    "options": [
+      {
+        "id": "A",
+        "text": "slowly over about 3 minutes to maintain agent concentration."
+      },
+      {
+        "id": "B",
+        "text": "through open-end tubes, discharging the container's contents in about 1 to 2 seconds."
+      },
+      {
+        "id": "C",
+        "text": "only after the container pressure has been vented."
+      },
+      {
+        "id": "D",
+        "text": "through perforated tubing at cabin pressure."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "HRD systems discharge through open-end tubes in 1 to 2 seconds."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "HRD bottles store liquid halogenated agent pressurized with nitrogen, most commonly in spherical stainless-steel containers. Halon 1301 is the usual agent for its effectiveness and low toxicity.",
+      "whyOthersAreWrong": {
+        "A": "Slow metered discharge is the cargo system's second stage; HRD engine systems dump in 1–2 seconds.",
+        "C": "The stored nitrogen pressure is what drives the rapid discharge.",
+        "D": "Perforated tubing/nozzles distribute agent in some systems, but HRD specifically uses open-end tubes for a 1–2 second discharge."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-014",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The explosive cartridge (squib) in a discharge valve works by",
+    "options": [
+      {
+        "id": "A",
+        "text": "melting when compartment temperature reaches about 170 °F."
+      },
+      {
+        "id": "B",
+        "text": "puncturing the container's safety relief diaphragm on overpressure."
+      },
+      {
+        "id": "C",
+        "text": "driving a pump that pressurizes the agent at discharge."
+      },
+      {
+        "id": "D",
+        "text": "being electrically fired to rupture the frangible disc/diaphragm sealing the container outlet, releasing the pressurized agent."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "A squib is an explosive device in the discharge valve that ruptures the sealing disc to release agent."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Standard cartridges drive a slug that ruptures a segmented closure disc; hermetically sealed/high-temperature units use direct explosive impact against a prestressed diaphragm. Metallic gasket seals allow refurbishment after discharge.",
+      "whyOthersAreWrong": {
+        "A": "Heat-melted solder seals operate the lavatory waste-bin bottle, not engine HRD squibs.",
+        "B": "The safety relief diaphragm protects against excessive temperature/pressure; the squib fires the discharge outlet.",
+        "C": "The agent is already stored under nitrogen pressure; no pump is involved."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-015",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Carbon dioxide extinguishes a fire primarily by",
+    "options": [
+      {
+        "id": "A",
+        "text": "cooling the fuel below its ignition temperature as its main effect."
+      },
+      {
+        "id": "B",
+        "text": "chemically interrupting the combustion chain reaction."
+      },
+      {
+        "id": "C",
+        "text": "diluting the air and reducing the oxygen content so combustion is no longer supported, helped by its weight — about 1½ times as heavy as air — which lets it blanket the burning surface."
+      },
+      {
+        "id": "D",
+        "text": "forming a crust over the fuel that seals in vapors."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "CO2 extinguishes mainly by diluting oxygen; it is about 1.5× as heavy as air."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "CO2 suits flammable-fluid and electrical fires, but it cannot extinguish fires in materials carrying their own oxygen (e.g., cellulose nitrate) or burning magnesium/titanium, and in extinguishing concentrations it can suffocate a person within 20–30 minutes.",
+      "whyOthersAreWrong": {
+        "A": "Some cooling occurs, but CO2's primary action is oxygen dilution/smothering; water is the cooling agent for Class A.",
+        "B": "Chemical chain interruption is the halogenated agents' characteristic action, not CO2's.",
+        "D": "A crust/coating describes dry powder behavior, not CO2 gas."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-016",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The two discharge indicator discs on a fire extinguishing system tell maintenance different things:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a blown red disc means the container dumped overboard through its relief fitting due to excessive heat; a blown yellow disc means the flight crew activated the system."
+      },
+      {
+        "id": "B",
+        "text": "red means the crew fired the system; yellow means thermal relief occurred."
+      },
+      {
+        "id": "C",
+        "text": "both discs indicate crew activation, on different containers."
+      },
+      {
+        "id": "D",
+        "text": "the discs show container pressure remaining after discharge."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Red disc = thermal relief discharge; yellow disc = crew-activated discharge."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Both are skin-mounted visual indicators. Thermal (red) = contents lost overboard from overheating, via the relief fitting. Discharge (yellow) = system fired by the crew. Either way, the container must be replaced before the next flight.",
+      "whyOthersAreWrong": {
+        "B": "The colors are the reverse of this statement.",
+        "C": "Only the yellow disc indicates crew activation; the red disc indicates thermal relief discharge.",
+        "D": "The discs are go/no-go evidence of discharge, not pressure gauges; pressure is checked on the container gauge/chart."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-017",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A two-shot extinguishing system needs a two-way check valve because it",
+    "options": [
+      {
+        "id": "A",
+        "text": "prevents agent from the reserve container from flowing back into the already-emptied main container instead of reaching the engine."
+      },
+      {
+        "id": "B",
+        "text": "keeps both containers at equal pressure during storage."
+      },
+      {
+        "id": "C",
+        "text": "allows either container to be removed without losing the other's pressure."
+      },
+      {
+        "id": "D",
+        "text": "meters the second discharge over 180 minutes."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Two-way check valves stop the reserve shot from backing up into the emptied main container."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "In a two-shot layout one reserve container can serve a second discharge to either engine. Without the check valve, the second shot would waste agent refilling the empty first container.",
+      "whyOthersAreWrong": {
+        "B": "Stored containers are independent; the valve matters at discharge time.",
+        "C": "Removal isolation is a servicing matter; the check valve's stated purpose is preventing backflow into the empty container during the second shot.",
+        "D": "Long metered discharge is a cargo-system feature using separate metered bottles and a filter/regulator."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-018",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a cargo compartment system, the dump bottles and metered bottles work together so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "the dump bottles discharge immediately to knock down the fire, then the metered bottles discharge slowly to maintain extinguishing concentration (for up to about 180 minutes) against leakage."
+      },
+      {
+        "id": "B",
+        "text": "the metered bottles fire first to test the plumbing, then the dump bottles fire."
+      },
+      {
+        "id": "C",
+        "text": "both bottle types discharge at the same rate through the same nozzles."
+      },
+      {
+        "id": "D",
+        "text": "the metered bottles recharge the dump bottles in flight."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Cargo: dump bottles extinguish immediately; metered bottles sustain concentration for about 180 minutes."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Cargo bottles hold Halon 1301 (or equivalent) pressurized with nitrogen, fired by squibs that break the bottle diaphragm. A pressure switch then signals the flight deck that discharge occurred.",
+      "whyOthersAreWrong": {
+        "B": "The order is reversed: immediate dump first, metered sustain afterwards.",
+        "C": "Dump is immediate and direct; metered flow is slow and controlled through a filter/regulator.",
+        "D": "Metered bottles discharge into the compartment, not into the dump bottles."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-019",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The lavatory waste-bin extinguisher discharges automatically when",
+    "options": [
+      {
+        "id": "A",
+        "text": "the lavatory smoke detector alarms in the flight deck."
+      },
+      {
+        "id": "B",
+        "text": "a flight attendant pulls the lavatory fire handle."
+      },
+      {
+        "id": "C",
+        "text": "temperature in the waste compartment reaches about 170 °F and melts the solder sealing its nozzles."
+      },
+      {
+        "id": "D",
+        "text": "the squib is fired from the cargo fire panel."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Lavatory extinguisher: solder melts at about 170 °F, discharging automatically; check by weighing."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Each lavatory (on aircraft with 20+ passengers, which also require lavatory smoke detection) has a built-in bottle of Halon 1301 or equivalent with two solder-sealed nozzles. Weighing the bottle is often the only way to tell whether it is full or empty.",
+      "whyOthersAreWrong": {
+        "A": "The bottle is purely thermal/automatic; the smoke detector is a separate warning system.",
+        "B": "There is no manual handle; discharge is automatic on temperature.",
+        "D": "Lavatory bottles have no squib; their nozzles are solder-sealed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-020",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Halon production has been banned by international agreement because Halon",
+    "options": [
+      {
+        "id": "A",
+        "text": "is highly toxic at extinguishing concentrations."
+      },
+      {
+        "id": "B",
+        "text": "leaves residues that corrode airframe structure."
+      },
+      {
+        "id": "C",
+        "text": "loses effectiveness at altitude."
+      },
+      {
+        "id": "D",
+        "text": "depletes the ozone layer (and is a global-warming chemical), though aviation holds an exemption and compliant replacements include HCFC Blend B, HFC-227ea, and HFC-236fa."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Halon production is banned for ozone depletion; replacements include HCFC Blend B, HFC-227ea, HFC-236fa."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Halons served aviation for over 45 years as clean, electrically nonconducting, highly effective agents. Production is banned for ozone depletion; existing Halon remains in service under exemption while halocarbon replacements are adopted.",
+      "whyOthersAreWrong": {
+        "A": "Halon 1301 has relatively low toxicity (UL Group 6); the ban is environmental, not toxicity-driven.",
+        "B": "Halon is a clean, noncorrosive agent requiring no cleanup — part of why replacements are hard to match.",
+        "C": "Halon is effective over a wide range of aircraft environmental conditions, which is why it became the standard."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-021",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.B",
+        "title": "Fire Extinguishing Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When the flight crew activates an engine fire switch, in addition to arming/firing the extinguishing system the switch typically",
+    "options": [
+      {
+        "id": "A",
+        "text": "stops the engine by shutting off fuel, and isolates the engine from the aircraft systems."
+      },
+      {
+        "id": "B",
+        "text": "opens the passenger oxygen masks over the affected side."
+      },
+      {
+        "id": "C",
+        "text": "deploys the ram air turbine to power the extinguishing pumps."
+      },
+      {
+        "id": "D",
+        "text": "closes the cargo ventilation shutoff valves."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Activating a fire switch shuts off fuel, isolates the engine, and activates extinguishing."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.B",
+        "locator": "FAA-S-ACS-1 AMA.XIII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Fire switches on the overhead panel are locked against accidental use and released when fire is detected (with manual override). Pulling/activating one shuts down and isolates the engine and activates the extinguishing system.",
+      "whyOthersAreWrong": {
+        "B": "Fire switches have no role in the oxygen system.",
+        "C": "Extinguishing agent is stored under pressure; no pumps or RAT are involved.",
+        "D": "Cargo ventilation control belongs to the cargo fire system on cargo (Class E) operations, not the engine fire switch."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-022",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.C",
+    "faaTopicTitle": "Inspection and Maintenance of Fire Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.C",
+        "title": "Inspection and Maintenance of Fire Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fire extinguisher container's pressure check is judged against",
+    "options": [
+      {
+        "id": "A",
+        "text": "a pressure-temperature chart giving minimum and maximum gauge readings for the ambient temperature; outside those limits, the container is replaced."
+      },
+      {
+        "id": "B",
+        "text": "one fixed pressure value valid at all temperatures."
+      },
+      {
+        "id": "C",
+        "text": "the pressure recorded at the last inspection, regardless of temperature change."
+      },
+      {
+        "id": "D",
+        "text": "the squib's date stamp, which sets the allowable pressure."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.C",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Container pressure must fall within the pressure-temperature chart limits; otherwise replace the container."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.C",
+        "locator": "FAA-S-ACS-1 AMA.XIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Containers are checked periodically to confirm pressure is between prescribed minimum and maximum for the temperature. Some systems use a temperature-compensated pressure switch with a sealed reference chamber to track these variations automatically.",
+      "whyOthersAreWrong": {
+        "B": "Container pressure varies with temperature, which is exactly why the chart (or a temperature-compensated switch) is used.",
+        "C": "Comparisons are only valid when corrected for ambient temperature via the chart.",
+        "D": "The cartridge date stamp governs cartridge service life, not container pressure limits."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-023",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.C",
+    "faaTopicTitle": "Inspection and Maintenance of Fire Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.C",
+        "title": "Inspection and Maintenance of Fire Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The service life of a fire extinguisher discharge cartridge is determined from",
+    "options": [
+      {
+        "id": "A",
+        "text": "the container's pressure gauge reading."
+      },
+      {
+        "id": "B",
+        "text": "the color of the discharge indicator discs."
+      },
+      {
+        "id": "C",
+        "text": "a resistance check of the squib bridge wire alone."
+      },
+      {
+        "id": "D",
+        "text": "the manufacturer's date stamp on the face of the cartridge; lives of 5 years or more are typical, and checking it requires removing the electrical leads and discharge line so the plug body can be removed."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.C",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Cartridge service life comes from the manufacturer's date stamp (typically 5+ years)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.C",
+        "locator": "FAA-S-ACS-1 AMA.XIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Cartridge life is a calendar limit stamped by the manufacturer. Note also: a cartridge removed from a discharge valve should not be reused in another valve assembly, because contact protrusion differs between units and continuity may be lost.",
+      "whyOthersAreWrong": {
+        "A": "The gauge shows agent charge status, not cartridge life.",
+        "B": "Discs show whether a discharge occurred; they carry no life information.",
+        "C": "Continuity checks prove the firing circuit, but life is governed by the stamped date."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-024",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.C",
+    "faaTopicTitle": "Inspection and Maintenance of Fire Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.C",
+        "title": "Inspection and Maintenance of Fire Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During inspection of a continuous-loop sensing element, a dented or kinked section that is within manufacturer limits should be",
+    "options": [
+      {
+        "id": "A",
+        "text": "straightened carefully with hand pressure to restore the loop's shape."
+      },
+      {
+        "id": "B",
+        "text": "left as is — no attempt made to straighten it, because straightening sets up stresses that could cause tubing failure."
+      },
+      {
+        "id": "C",
+        "text": "replaced immediately, since any dent grounds the loop."
+      },
+      {
+        "id": "D",
+        "text": "filled with solder to restore the tube's roundness."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.C",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "Do not straighten acceptable dents/kinks in sensing elements; stresses may cause tubing failure."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.C",
+        "locator": "FAA-S-ACS-1 AMA.XIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The inspection also covers cracked/crushed sections, abrasion, metal particles that could short terminals, grommet condition, end-nut tightness and safetying (with copper crush gaskets renewed whenever a joint is separated), and clamp spacing — typically 8–10 inches on straight runs, first clamp 4–6 inches from the end connector.",
+      "whyOthersAreWrong": {
+        "A": "Straightening acceptable dents/kinks is expressly prohibited due to stress and possible tubing failure.",
+        "C": "Manufacturers specify acceptable dent/kink limits; within-limit damage is acceptable.",
+        "D": "Soldering a sensing element is not an approved repair."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-AIR-13-025",
+    "ratingCode": "AMA",
+    "examCode": "FAA-AIR",
+    "faaSectionCode": "AMA.XIII",
+    "faaSectionTitle": "Airframe Fire Protection Systems",
+    "faaTopicCode": "AMA.XIII.C",
+    "faaTopicTitle": "Inspection and Maintenance of Fire Systems",
+    "topicPath": [
+      {
+        "code": "AMA.XIII",
+        "title": "Airframe Fire Protection Systems"
+      },
+      {
+        "code": "AMA.XIII.C",
+        "title": "Inspection and Maintenance of Fire Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fire warning persists with no fire present, and disconnecting the engine sensing loop at the control unit makes the warning stop. The fault is",
+    "options": [
+      {
+        "id": "A",
+        "text": "in the control unit, which must be replaced."
+      },
+      {
+        "id": "B",
+        "text": "a defective warning light bulb drawing excess current."
+      },
+      {
+        "id": "C",
+        "text": "moisture in the system, which always causes this symptom."
+      },
+      {
+        "id": "D",
+        "text": "in the disconnected sensing loop — inspect it for sections bent into contact with hot engine parts or worn/shorted insulation, isolating elements one by one around the loop to find the shorted section."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-31B",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.C",
+        "locator": "FAA-H-8083-31B, Chapter 17",
+        "note": "False-alarm isolation: disconnect the loop at the control unit to separate loop faults from control-unit faults."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMA Area XIII - Airframe Fire Protection Systems",
+        "topic": "AMA.XIII.C",
+        "locator": "FAA-S-ACS-1 AMA.XIII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "This is the standard isolation procedure: disconnect the loop at the control unit — warning stops, fault is in the loop; warning continues, fault is elsewhere. Intermittent alarms are usually intermittent shorts from loose or frayed wiring or an element rubbing structure.",
+      "whyOthersAreWrong": {
+        "A": "If the warning stops when the loop is disconnected, the control unit is exonerated and the loop is at fault.",
+        "B": "A bulb fault cannot produce a loop-dependent warning that clears on disconnect.",
+        "C": "Moisture seldom causes false alarms; and the disconnect test has already localized the fault to the loop."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

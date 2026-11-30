@@ -1,0 +1,2450 @@
+[
+  {
+    "id": "FAA-PWR-05-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a basic reciprocating-engine induction system, inlet air is collected by the air scoop and then passes through which component before reaching the fuel metering device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inlet air filter, which keeps dirt and other foreign matter out of the engine."
+      },
+      {
+        "id": "B",
+        "text": "The intake manifold, which distributes the charge before any filtering occurs."
+      },
+      {
+        "id": "C",
+        "text": "The supercharger impeller, which is fitted ahead of the filter on all engines."
+      },
+      {
+        "id": "D",
+        "text": "The exhaust collector, which preheats the air before metering."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Basic induction system: air scoop, ducting, inlet filter, then carburetor or fuel-injection controller."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook flow path is scoop, ducting, inlet filter, then the carburetor or fuel-injection controller, so filtration happens before fuel metering.",
+      "whyOthersAreWrong": {
+        "B": "The manifold is downstream of the metering device; it distributes the air-fuel mixture to the cylinders, it does not filter inlet air.",
+        "C": "Many engines are nonsupercharged and have no impeller; where fitted, a supercharger is not ahead of the filter in the basic system.",
+        "D": "The exhaust collector handles burned gases leaving the engine and plays no part in filtering incoming air."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of the balance tube in an updraft induction system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It drains condensed fuel from the lowest point of the manifold."
+      },
+      {
+        "id": "B",
+        "text": "It reduces pressure imbalances between the two side induction runners so each cylinder receives an equal share of the charge."
+      },
+      {
+        "id": "C",
+        "text": "It carries exhaust gas back into the intake for smoother idling."
+      },
+      {
+        "id": "D",
+        "text": "It supports the carburetor against vibration loads."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Updraft system balance tube reduces pressure imbalances between the two side runners."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The updraft system has two runners joined by a balance tube whose stated job is to even out pressure between the sides, which matters because carbureted engines need even pressure for equal fuel distribution.",
+      "whyOthersAreWrong": {
+        "A": "Fuel drainage is not the balance tube's function; it connects the two runners to equalize pressure.",
+        "C": "No exhaust gas is recirculated through the balance tube in the system described.",
+        "D": "Structural support is provided by mountings, not by the balance tube."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air leaving the throttle of a carbureted induction system is referred to by what name, and in what unit is it measured?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deck pressure, measured in pounds per square inch."
+      },
+      {
+        "id": "B",
+        "text": "Ram pressure, measured in inches of water."
+      },
+      {
+        "id": "C",
+        "text": "Manifold pressure, measured in inches of mercury."
+      },
+      {
+        "id": "D",
+        "text": "Boost pressure, measured only in millimeters of mercury."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Air out of the throttle is manifold pressure, measured in inches of mercury, controlling power output."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states that air coming out of the throttle is called manifold pressure, measured in inches of mercury (\"Hg), and it controls engine power output.",
+      "whyOthersAreWrong": {
+        "A": "Deck (upper deck) pressure is the turbocharger compressor outlet pressure ahead of the throttle, a different quantity.",
+        "B": "Ram effect describes how air is forced into the intake by aircraft motion, not the name of post-throttle air.",
+        "D": "Manifold pressure in this context is expressed in inches of mercury, not millimeters."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does the throttle plate control engine power output in a carbureted induction system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By changing the fuel nozzle size as power is selected."
+      },
+      {
+        "id": "B",
+        "text": "By varying the compression ratio of the cylinders."
+      },
+      {
+        "id": "C",
+        "text": "By opening the exhaust waste gate."
+      },
+      {
+        "id": "D",
+        "text": "By regulating the flow of air (manifold pressure) delivered to the engine."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Throttle plate regulates airflow/manifold pressure and thereby power output."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The flight-deck-controlled throttle plate regulates airflow, hence manifold pressure, and in that way power output is controlled.",
+      "whyOthersAreWrong": {
+        "A": "The carburetor meters fuel in proportion to airflow; the throttle does not resize the nozzle.",
+        "B": "Compression ratio is fixed by engine geometry and is not varied by the throttle.",
+        "C": "A waste gate belongs to a turbosupercharger exhaust system, not to a basic carbureted throttle."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What advantage does a downdraft balanced induction system provide over a wide operational range?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Optimum airflow to each individual cylinder, giving better matched air-fuel ratios and smoother, more efficient operation."
+      },
+      {
+        "id": "B",
+        "text": "It eliminates the need for an air filter at altitude."
+      },
+      {
+        "id": "C",
+        "text": "It raises manifold pressure above ambient pressure without a compressor."
+      },
+      {
+        "id": "D",
+        "text": "It allows the engine to run with the throttle fully closed at cruise."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Downdraft balanced system: optimum airflow per cylinder, better matched air-fuel ratios, smoother operation."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook credits the downdraft balanced system with optimum airflow to each cylinder across a wide range, and better matched ratios produce smoother, more efficient running.",
+      "whyOthersAreWrong": {
+        "B": "A filter is still required; the downdraft layout does not remove the need to keep dirt out of the engine.",
+        "C": "Raising manifold pressure above ambient requires supercharging; a balanced manifold alone cannot do it.",
+        "D": "Cruise operation still requires an open throttle to deliver the needed airflow."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What produces the ram effect at the induction air intake?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The supercharger impeller drawing air in at idle."
+      },
+      {
+        "id": "B",
+        "text": "The intake opening is placed in the slipstream so aircraft motion forces air into the induction system."
+      },
+      {
+        "id": "C",
+        "text": "The exhaust ejector pumping air into the intake duct."
+      },
+      {
+        "id": "D",
+        "text": "The carburetor venturi accelerating the air at the filter face."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Ram effect: intake opening in the slipstream, air forced in by aircraft motion."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook describes the ram-air intake opening located in the slipstream, so the air is forced in by the aircraft moving through the air, giving a ram effect.",
+      "whyOthersAreWrong": {
+        "A": "Ram effect exists on nonsupercharged engines with no impeller; it comes from aircraft motion, not a compressor.",
+        "C": "Exhaust ejectors induce cooling airflow through the engine compartment, not intake ram air.",
+        "D": "Venturi acceleration happens inside the carburetor throat, downstream of the intake opening."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the normal induction airflow path becomes blocked, how can air still reach the engine in the basic carburetor system described?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The air filter element collapses inward to open a bypass hole."
+      },
+      {
+        "id": "B",
+        "text": "The carburetor heat valve locks fully open by centrifugal force."
+      },
+      {
+        "id": "C",
+        "text": "A spring-loaded alternate air door is sucked open by engine suction."
+      },
+      {
+        "id": "D",
+        "text": "The throttle plate bends under manifold vacuum."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Alternate air door is spring loaded closed and opened by engine suction if the normal path is blocked."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The alternate air door is spring loaded closed and is pulled open by engine suction if the normal route is blocked, preserving an air supply.",
+      "whyOthersAreWrong": {
+        "A": "The filter is a servicing item that stops foreign matter; it is not designed to collapse as a bypass.",
+        "B": "The carburetor heat valve is selected by a push-pull flight-deck control, not by centrifugal force.",
+        "D": "The throttle plate is a rigid control plate; bending it is damage, not a design feature."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement correctly distinguishes internally driven superchargers from externally driven turbosuperchargers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internally driven units compress air before the carburetor; turbochargers compress the mixture after it."
+      },
+      {
+        "id": "B",
+        "text": "Both types are driven by exhaust gas turbines."
+      },
+      {
+        "id": "C",
+        "text": "Both types compress only pure air ahead of the carburetor."
+      },
+      {
+        "id": "D",
+        "text": "Internally driven superchargers compress the air-fuel mixture after it leaves the carburetor; turbosuperchargers compress the air before it is mixed with metered fuel."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Internal superchargers compress mixture after the carburetor; turbosuperchargers compress air before fuel metering."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "By definition in the handbook: internal (engine-driven) superchargers act on the mixture downstream of the carburetor, while external turbosuperchargers deliver compressed air to the inlet of the carburetor or fuel control.",
+      "whyOthersAreWrong": {
+        "A": "This reverses the two arrangements described in the handbook.",
+        "B": "Only the turbosupercharger is exhaust driven; the internal supercharger is driven mechanically from the engine.",
+        "C": "The internal supercharger handles the air-fuel mixture, not pure air alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-009",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What must a supercharger do for an engine to be considered truly supercharged (ground boosted)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boost manifold pressure above 30 inches of mercury, i.e., above ambient pressure."
+      },
+      {
+        "id": "B",
+        "text": "Maintain exactly 29.92 inches of mercury at all altitudes."
+      },
+      {
+        "id": "C",
+        "text": "Compress the intake air by any amount at all."
+      },
+      {
+        "id": "D",
+        "text": "Restore sea-level pressure at altitude without exceeding it."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "True (ground-boost) supercharging boosts manifold pressure above 30 in. Hg."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook defines a true supercharger by boost above 30 \"Hg; systems that only restore pressure lost with altitude are normalizers, not ground-boost systems.",
+      "whyOthersAreWrong": {
+        "B": "Holding standard sea-level pressure is normalizing, which the handbook explicitly says is not ground boost.",
+        "C": "Any compression at all includes normalizing systems, which do not meet the true-supercharger definition.",
+        "D": "Restoring, but never exceeding, sea-level pressure is the normalizer's job, the opposite of the ground-boost case."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-010",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A normalizing turbocharger system differs from a ground-boosted system because the normalizer",
+    "options": [
+      {
+        "id": "A",
+        "text": "operates only on the ground during engine run-up."
+      },
+      {
+        "id": "B",
+        "text": "only compensates for the pressure lost as altitude increases and is not used to boost manifold pressure above 30 inches of mercury."
+      },
+      {
+        "id": "C",
+        "text": "is driven mechanically from the crankshaft instead of by exhaust gas."
+      },
+      {
+        "id": "D",
+        "text": "boosts manifold pressure to about 40 inches of mercury at sea level."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Normalizing turbocharger restores altitude-lost pressure only; never above 30 in. Hg."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Normalizing systems regain the air pressure lost with altitude; the handbook states they are not ground-boost systems and never boost above 30 \"Hg.",
+      "whyOthersAreWrong": {
+        "A": "Normalizers are flight systems, often used only above an altitude such as 5,000 ft, not ground run-up devices.",
+        "C": "A turbocharger normalizer is exhaust driven; mechanical drive describes the internally driven supercharger.",
+        "D": "Boosting to about 40 \"Hg at sea level is the ground-boosted (sea level) turbosupercharger case, not a normalizer."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-011",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why do internally driven supercharger induction systems need provisions to cool the charge air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compression cools the air below freezing, so it must be warmed to prevent icing only."
+      },
+      {
+        "id": "B",
+        "text": "The impeller adds fuel vapor that must be condensed out of the charge."
+      },
+      {
+        "id": "C",
+        "text": "Compressing the intake air heats it, and air that is too hot reduces volumetric efficiency and can cause detonation."
+      },
+      {
+        "id": "D",
+        "text": "Cooling is needed only to protect the manifold pressure gauge."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Compressed air gains heat; too-hot charge reduces volumetric efficiency and can cause detonation."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook notes that with any supercharging the air gains heat as it is compressed and sometimes must be cooled before the intake ports, because excessive charge temperature cuts volumetric efficiency and invites detonation.",
+      "whyOthersAreWrong": {
+        "A": "Compression raises, not lowers, air temperature; warming for icing is a separate carburetor-heat function.",
+        "B": "Fuel distribution is handled by impellers and manifold design; cooling is about charge temperature, not condensing fuel.",
+        "D": "Gauges sense pressure and temperature but are not the reason the charge itself is cooled."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-012",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is the supercharger (blower) impeller driven, and how does that differ from the radial-engine distribution impeller?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both impellers are bolted directly to the crankshaft and run at the same speed."
+      },
+      {
+        "id": "B",
+        "text": "The blower impeller is exhaust driven; the distribution impeller is belt driven."
+      },
+      {
+        "id": "C",
+        "text": "The distribution impeller is gear driven faster than the crankshaft to raise pressure."
+      },
+      {
+        "id": "D",
+        "text": "The blower impeller is driven through a gear train from the crankshaft; the distribution impeller is bolted directly to the crankshaft and runs at crankshaft speed."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Blower impeller gear-driven from crankshaft; distribution impeller direct on crankshaft at engine speed."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook contrasts the two: the distribution impeller turns with the crankshaft and does not materially boost pressure, while the blower impeller in the diffuser section is gear driven to obtain greater charge pressure.",
+      "whyOthersAreWrong": {
+        "A": "Only the distribution impeller runs at crankshaft speed; the blower impeller is geared up through a gear train.",
+        "B": "Exhaust drive describes a turbosupercharger, not the internally driven blower.",
+        "C": "The distribution impeller's purpose is breaking up fuel globules for distribution, not raising pressure."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-013",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air enters the carburetor scoop at 100 degrees F. Approximately what temperature drop results from partial vaporization of fuel at the discharge nozzle, and what is the resulting approximate mixture temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "About a 50 degree F drop, giving roughly 50 degrees F (100 - 50 = 50)."
+      },
+      {
+        "id": "B",
+        "text": "About a 10 degree F drop, giving roughly 90 degrees F (100 - 10 = 90)."
+      },
+      {
+        "id": "C",
+        "text": "No drop occurs until the mixture reaches the cylinders."
+      },
+      {
+        "id": "D",
+        "text": "About a 100 degree F drop, giving roughly 0 degrees F (100 - 100 = 0)."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Handbook example: 100 F inlet, approx. 50 F drop from partial fuel vaporization at the nozzle."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook's own example: at a 100 °F scoop inlet temperature there is approximately a 50 °F drop from partial vaporization at the nozzle, so 100 - 50 = 50 °F at that point; final vaporization occurs in the cylinders.",
+      "whyOthersAreWrong": {
+        "B": "The stated drop in the handbook example is about 50 °F, not 10 °F.",
+        "C": "A large drop does occur at the nozzle due to heat absorbed by vaporization; it is not deferred entirely to the cylinders.",
+        "D": "A 100 °F drop would put the mixture at freezing in this example, which is not the figure given."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-014",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.A",
+    "faaTopicTitle": "Induction Systems, Supercharging & Turbocharging",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.A",
+        "title": "Induction Systems, Supercharging & Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a climb with an automatically controlled turbosupercharger, what happens to the waste gate as altitude increases below critical altitude, and what defines critical altitude?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The waste gate progressively opens to reduce boost; critical altitude is where the waste gate first starts to move."
+      },
+      {
+        "id": "B",
+        "text": "The waste gate progressively closes to hold the preselected manifold pressure; critical altitude is the maximum altitude at which the specified power or manifold pressure can still be maintained at the specified rotational speed in standard atmosphere."
+      },
+      {
+        "id": "C",
+        "text": "The waste gate stays fully open until critical altitude, then slams shut."
+      },
+      {
+        "id": "D",
+        "text": "Critical altitude is the altitude at which manifold pressure first exceeds 40 inches of mercury."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Waste gate closes progressively in climb; critical altitude = max altitude to maintain specified power/manifold pressure at specified rpm, standard atmosphere."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.A",
+        "locator": "FAA-S-ACS-1 AMP.V.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook describes the waste gate nearly fully open at sea level, closing progressively with climb to hold manifold pressure, fully closed at critical altitude, above which pressure falls off; the definition given matches the correct option.",
+      "whyOthersAreWrong": {
+        "A": "Opening the waste gate bypasses exhaust around the turbine and reduces boost, the opposite of what a climb requires.",
+        "C": "Control is progressive through the climb, not a single slam-shut event at one altitude.",
+        "D": "Critical altitude is defined by the ability to maintain a specified power/manifold pressure, not by reaching 40 \"Hg."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-015",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Induction system icing is generally classified into which three types?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rime ice, clear ice, and frost."
+      },
+      {
+        "id": "B",
+        "text": "Carburetor ice, intake ice, and propeller ice."
+      },
+      {
+        "id": "C",
+        "text": "Impact ice, fuel evaporation ice, and throttle ice."
+      },
+      {
+        "id": "D",
+        "text": "Structural ice, induction ice, and pitot ice."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Three induction ice types: impact, fuel evaporation, throttle ice."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook lists exactly three induction icing types: impact ice, fuel evaporation ice, and throttle ice.",
+      "whyOthersAreWrong": {
+        "A": "Rime and clear ice are structural airframe icing descriptions, not the induction-system classification given.",
+        "B": "Propeller ice is not one of the three induction-system types listed.",
+        "D": "Pitot ice affects instruments, not the induction classification in this chapter."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-016",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Induction system ice can form in which atmospheric conditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only in visible precipitation below 0 degrees C."
+      },
+      {
+        "id": "B",
+        "text": "Only inside clouds at altitudes above 10,000 feet."
+      },
+      {
+        "id": "C",
+        "text": "Only when the outside air temperature is below -20 degrees C."
+      },
+      {
+        "id": "D",
+        "text": "In clouds, fog, rain, sleet, snow, or even clear air with high moisture content (high humidity)."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Induction ice can form in clouds, fog, rain, sleet, snow, or humid clear air."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook stresses that induction icing is not limited to visible moisture or deep cold; high-humidity clear air can also produce it.",
+      "whyOthersAreWrong": {
+        "A": "High-humidity clear air with no precipitation can still ice the induction system.",
+        "B": "Altitude is not the deciding factor; moisture content and local temperature drop are.",
+        "C": "Icing depends on moisture freezing at local cold spots, which can occur well above -20 °C ambient."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-017",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where does the warm air for carburetor heat come from in the typical system described?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Air collected by a duct surrounding the exhaust manifold, or warm air circulating in the engine compartment around the exhaust."
+      },
+      {
+        "id": "B",
+        "text": "A dedicated electric heating element in the air filter."
+      },
+      {
+        "id": "C",
+        "text": "Bleed air tapped from the supercharger compressor."
+      },
+      {
+        "id": "D",
+        "text": "The cabin heating system return duct."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Carburetor heat source: duct around exhaust manifold / warm engine-compartment air."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Carburetor heat air is gathered around the exhaust manifold by a surrounding duct and admitted through the heat control valve ahead of the icing zones.",
+      "whyOthersAreWrong": {
+        "B": "No electric element in the filter is described; the heat source is exhaust heat.",
+        "C": "Compressor bleed is a turbine-engine concept, not the carburetor heat source here.",
+        "D": "Cabin heat uses exhaust shrouds for the cabin; carburetor heat has its own ducting around the exhaust manifold."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-018",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What happens to engine power when carburetor heat is applied with no icing present and the throttle setting unchanged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Power increases because warm air vaporizes fuel more completely."
+      },
+      {
+        "id": "B",
+        "text": "Power decreases because the heated air expands, its density and the weight of charge delivered fall, reducing volumetric efficiency, and the mixture becomes richer."
+      },
+      {
+        "id": "C",
+        "text": "Power is unchanged because density does not affect the charge."
+      },
+      {
+        "id": "D",
+        "text": "Power decreases because the mixture becomes too lean to burn."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Carb heat with no ice: density falls, charge weight and power drop, mixture enriches."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Heating the intake air lowers its density, so less charge weight reaches the cylinders and power falls through reduced volumetric efficiency; the handbook adds that with no ice present the mixture becomes richer.",
+      "whyOthersAreWrong": {
+        "A": "Any vaporization benefit is outweighed by the density loss; the handbook calls the power loss noticeable.",
+        "C": "Density directly sets the weight of charge delivered, so power cannot be unchanged.",
+        "D": "The no-ice case enriches the mixture, per the handbook; leaning is not the stated effect."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-019",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why should carburetor heat not be used while starting the engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because warm air prevents the primer from vaporizing."
+      },
+      {
+        "id": "B",
+        "text": "Because the exhaust duct is not yet attached during starting."
+      },
+      {
+        "id": "C",
+        "text": "To protect the heater valves from damage in case of a backfire."
+      },
+      {
+        "id": "D",
+        "text": "Because carburetor heat leans the starting mixture."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Do not use carburetor heat during starting: backfire could damage heater valves."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook's stated reason is backfire protection for the heater valves during starting.",
+      "whyOthersAreWrong": {
+        "A": "Priming and vaporization are not the reason given; backfire damage to the valves is.",
+        "B": "The exhaust and its heat ducting are permanent installations, present during starting.",
+        "D": "The starting concern stated is mechanical damage from backfire, not mixture leaning."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-020",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which technique best removes throttle ice or ice that is restricting airflow and reducing manifold pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use partial heat for an extended cruise period."
+      },
+      {
+        "id": "B",
+        "text": "Close the throttle fully and wait for ram pressure to melt the ice."
+      },
+      {
+        "id": "C",
+        "text": "Switch to the alternate air door and leave heat off."
+      },
+      {
+        "id": "D",
+        "text": "Use full carburetor heat; if applied without delay and engine-compartment heat is sufficient, the ice clears within a few minutes."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Full carburetor heat best removes throttle/restrictive ice, clearing in minutes if not delayed."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states throttle ice or airflow-restricting ice is best removed with full carburetor heat, clearing in a few minutes when application is not delayed.",
+      "whyOthersAreWrong": {
+        "A": "Partial heat may leave temperatures in the icing range; full heat is the stated remedy for restrictive ice.",
+        "B": "A closed throttle worsens the low-pressure, low-temperature condition behind the throttle that forms throttle ice.",
+        "C": "Alternate air bypasses a blocked normal path but does not melt ice already restricting the system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-021",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is the carburetor heat control normally left in the cold position when dry snow or ice particles are in the air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat could melt the snow or ice, and the resulting moisture could collect and freeze on the induction system walls."
+      },
+      {
+        "id": "B",
+        "text": "Cold air increases the density of snow so it passes through the filter."
+      },
+      {
+        "id": "C",
+        "text": "Heat would crack the induction ducts in cold weather."
+      },
+      {
+        "id": "D",
+        "text": "The exhaust heat duct is blocked by snow in flight."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "With dry snow/ice particles, keep heat cold: melted moisture could refreeze on induction walls."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook warns that melting airborne snow/ice with heat creates moisture that can refreeze inside the induction system, so cold is preferred in those conditions.",
+      "whyOthersAreWrong": {
+        "B": "The concern is refreezing of melt water inside the system, not snow density at the filter.",
+        "C": "Duct cracking from heat is not the stated reason.",
+        "D": "The duct is an internal engine-compartment installation; the hazard described is internal refreezing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-022",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What mechanism produces throttle ice during part-throttle operation, such as in a glide with a fixed-pitch propeller?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fuel evaporation at the discharge nozzle freezes the throttle plate directly."
+      },
+      {
+        "id": "B",
+        "text": "The partly closed throttle creates high air velocity and a very low-pressure area behind it, dropping local air temperature below freezing so moisture freezes on the throttle and nearby parts."
+      },
+      {
+        "id": "C",
+        "text": "Impact ice builds on the throttle shaft from supercooled droplets in clouds."
+      },
+      {
+        "id": "D",
+        "text": "Exhaust gas leaking into the intake freezes on contact with the throttle."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Throttle ice: part-throttle low-pressure area drops temperature below freezing behind the throttle."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Part-throttle operation restricts airflow while the windmilling propeller makes the engine consume more air, producing high velocity and an extremely low-pressure, cold zone behind the throttle where ice forms if moisture is present.",
+      "whyOthersAreWrong": {
+        "A": "Fuel evaporation ice is a separate listed type; the throttle-ice mechanism described is the pressure/temperature drop behind the partly closed throttle.",
+        "C": "Impact ice forms where droplets strike surfaces in the airstream, not by the part-throttle pressure drop mechanism.",
+        "D": "Exhaust leakage into the intake is a heat-exchanger failure hazard, not the throttle-icing mechanism."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-023",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does ingested dust damage an engine if induction filtering and servicing are neglected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dust only discolors the air filter and has no internal effect."
+      },
+      {
+        "id": "B",
+        "text": "Dust raises manifold pressure until the relief valve opens."
+      },
+      {
+        "id": "C",
+        "text": "Abrasive particles grind cylinder walls and piston rings, contaminate the oil so wear spreads to bearings and gears, can upset fuel metering, and in extreme cases can clog an oil passage and cause oil starvation."
+      },
+      {
+        "id": "D",
+        "text": "Dust cools the cylinders unevenly, causing thermal cracking only."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Dust: abrades walls/rings, contaminates oil (bearing/gear wear), upsets metering, may clog oil passage."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook traces dust through the engine: abrasion of walls and rings, contamination of oil spreading wear to bearings and gears, deposits on metering elements upsetting fuel-air relation, and possible oil-passage blockage.",
+      "whyOthersAreWrong": {
+        "A": "The handbook calls dust a serious source of trouble with extensive internal wear, not a cosmetic issue.",
+        "B": "Dust does not raise manifold pressure; a clogged filter lowers power and can prevent starting.",
+        "D": "Thermal cracking is not the dust mechanism described; abrasion and oil contamination are."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-024",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.B",
+    "faaTopicTitle": "Carburetor Icing & Induction Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.B",
+        "title": "Carburetor Icing & Induction Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During induction troubleshooting, an engine with low power is found to have a dirty air filter. What is the correct action and expected relationship?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace the carburetor; filter condition does not affect power."
+      },
+      {
+        "id": "B",
+        "text": "Ignore the filter and adjust the mixture richer to compensate permanently."
+      },
+      {
+        "id": "C",
+        "text": "Remove the filter element permanently for maximum airflow."
+      },
+      {
+        "id": "D",
+        "text": "Clean the air filter; a dirty or excessively dirty filter restricts airflow and causes loss of power, and if bad enough can prevent the engine from starting."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Troubleshooting: low power - dirty air filter - clean filter; excessively dirty filter can prevent starting."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.B",
+        "locator": "FAA-S-ACS-1 AMP.V.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The troubleshooting chart pairs low power with a dirty air filter corrected by cleaning it, and the text adds that an excessively dirty filter causes power loss or failure to start.",
+      "whyOthersAreWrong": {
+        "A": "The chart isolates the dirty filter as the cause with cleaning as the correction; carburetor replacement is not indicated.",
+        "B": "Richening cannot restore airflow lost to a restricted filter and is not the chart's correction.",
+        "C": "Operating without filtration exposes the engine to the dust damage the chapter describes."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-025",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the fundamental function of a reciprocating engine exhaust system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a scavenging system that collects and disposes of the high-temperature, noxious gases discharged by the engine, safely for the airframe and occupants."
+      },
+      {
+        "id": "B",
+        "text": "It compresses the exhaust gases to drive the induction system."
+      },
+      {
+        "id": "C",
+        "text": "It stores exhaust gas for cabin heating."
+      },
+      {
+        "id": "D",
+        "text": "It returns exhaust gas to the cylinders for reburning."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Exhaust system is fundamentally a scavenging system disposing of hot, noxious gases safely."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook defines the exhaust system as fundamentally a scavenging system whose first duty is protection against the destructive action of the exhaust gases while disposing of them safely.",
+      "whyOthersAreWrong": {
+        "B": "Compression of exhaust to drive a turbine applies only to turbosupercharged installations, not the fundamental function of every exhaust system.",
+        "C": "Cabin heat uses a shroud around the collector; storage of exhaust gas is not a function.",
+        "D": "Exhaust gas is disposed of overboard, not returned for reburning in these systems."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-026",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The short stack (open) exhaust system is generally used on which engines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All turbosupercharged engines."
+      },
+      {
+        "id": "B",
+        "text": "Nonsupercharged and low-powered engines where the noise level is not too objectionable."
+      },
+      {
+        "id": "C",
+        "text": "Large radial engines in pressurized aircraft only."
+      },
+      {
+        "id": "D",
+        "text": "Turbine engines with convergent nozzles."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Short stack system: nonsupercharged, low-powered engines where noise is acceptable."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Short stack systems suit nonsupercharged, low-powered engines; collector systems serve most large nonsupercharged and all turbosupercharged engines.",
+      "whyOthersAreWrong": {
+        "A": "Turbosupercharged engines must collect exhaust to drive the turbine, requiring a collector system.",
+        "C": "Collector systems, not short stacks, are used on most large engines.",
+        "D": "Turbine exhaust nozzles are a separate turbine-engine topic, not a reciprocating short stack application."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-027",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does black soot around an exhaust gasket indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal sealing after the first engine run."
+      },
+      {
+        "id": "B",
+        "text": "A rich mixture adjustment is required."
+      },
+      {
+        "id": "C",
+        "text": "The gasket has failed and exhaust is leaking."
+      },
+      {
+        "id": "D",
+        "text": "The gasket is due for routine rotation."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Black soot around an exhaust gasket indicates gasket failure/leakage."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The maintenance section states plainly that black soot around an exhaust gasket shows the gasket has failed, one of the detectable precursors to complete failure.",
+      "whyOthersAreWrong": {
+        "A": "Soot at a joint is a leak signature, not a normal condition.",
+        "B": "Mixture adjustment does not explain soot localized at a gasket joint; leakage does.",
+        "D": "Exhaust gaskets are replaced when failed, never rotated as routine servicing."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-028",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Although a collector exhaust system raises exhaust back pressure, why is it still worthwhile on a turbosupercharged engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Back pressure actually increases engine power on its own."
+      },
+      {
+        "id": "B",
+        "text": "The collector eliminates the need for a tailpipe."
+      },
+      {
+        "id": "C",
+        "text": "The collector system weighs less than any short stack."
+      },
+      {
+        "id": "D",
+        "text": "The horsepower gained from turbosupercharging more than offsets the horsepower lost to the increased back pressure, and the gases must be collected to drive the turbine."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Collector raises back pressure, but turbosupercharging gain more than offsets the loss."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook makes the trade explicit: collecting the gases is necessary to drive the supercharger turbine, and the boost gain outweighs the back-pressure loss.",
+      "whyOthersAreWrong": {
+        "A": "Back pressure itself costs horsepower; the offset comes from turbosupercharging gain.",
+        "B": "A tailpipe routes the collected gas from the collector outlet to the turbosupercharger.",
+        "C": "Weight is not the stated justification; the power trade and turbine drive requirement are."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-029",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How do exhaust ejectors assist engine cooling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their throat-and-duct assembly uses the pumping action of the exhaust gases to induce a flow of cooling air through the engine compartment (augmenter tube action)."
+      },
+      {
+        "id": "B",
+        "text": "They spray fuel into the exhaust to cool the compartment."
+      },
+      {
+        "id": "C",
+        "text": "They block the cowl exit to raise cooling air pressure."
+      },
+      {
+        "id": "D",
+        "text": "They route exhaust gas directly over the cylinders."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Exhaust ejectors use exhaust pumping action to induce cooling airflow (augmenter action)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Collector tubes are tapered to deliver exhaust at the proper velocity into the ejectors, whose pumping action pulls cooling air through all parts of the engine compartment.",
+      "whyOthersAreWrong": {
+        "B": "No fuel spraying is involved; the mechanism is gas-velocity pumping action.",
+        "C": "Blocking the exit would reduce cooling airflow; ejectors increase induced flow.",
+        "D": "Exhaust gas itself is far too hot to cool cylinders; it induces separate cooling air to move."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-030",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the 14-cylinder radial collector ring described, how is the ring constructed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single cast aluminum ring in one piece."
+      },
+      {
+        "id": "B",
+        "text": "A welded corrosion-resistant steel assembly in seven sections, each collecting exhaust from two cylinders, graduated in size from small inboard sections to the largest at the tailpipe connection."
+      },
+      {
+        "id": "C",
+        "text": "Fourteen separate stacks with no common collector."
+      },
+      {
+        "id": "D",
+        "text": "A copper ring in two halves bolted at the firewall."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Radial collector ring: 7 welded corrosion-resistant steel sections, 2 cylinders each, graduated in size."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Seven sections times two cylinders each serves the 14 cylinders (7 x 2 = 14), in corrosion-resistant steel, growing in size toward the tailpipe outlet.",
+      "whyOthersAreWrong": {
+        "A": "The ring is sectional welded steel, not a one-piece aluminum casting.",
+        "C": "Fourteen cylinders are grouped two per section into a common collector ring, not left as separate stacks.",
+        "D": "The material is corrosion-resistant steel and the construction is seven graduated sections."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-031",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is the exhaust tailpipe joined to the collector ring with a telescoping expansion joint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lets the tailpipe rotate to aim the exhaust outlet."
+      },
+      {
+        "id": "B",
+        "text": "It seals the joint with exhaust pressure alone."
+      },
+      {
+        "id": "C",
+        "text": "It allows enough slack to remove segments of the collector ring without removing the tailpipe, while accommodating expansion."
+      },
+      {
+        "id": "D",
+        "text": "It converts the tailpipe into a muffler."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Telescoping expansion joint permits collector segment removal without removing the tailpipe."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook states the telescoping expansion joint gives the slack needed to remove collector ring segments without disturbing the tailpipe.",
+      "whyOthersAreWrong": {
+        "A": "The joint provides axial slack for removal and expansion, not aiming rotation.",
+        "B": "Joints are mechanically connected; pressure alone is not the seal concept described.",
+        "D": "Muffling is a separate function of muffler/heat-exchanger units, not of this joint."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-032",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must exhaust system parts never be marked with a lead pencil, and galvanized or zinc-plated tools never used on them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lead and zinc marks make inspection stamps unreadable."
+      },
+      {
+        "id": "B",
+        "text": "The marks contaminate the exhaust gas stream."
+      },
+      {
+        "id": "C",
+        "text": "Zinc tools spark and could ignite exhaust gases."
+      },
+      {
+        "id": "D",
+        "text": "Lead or zinc is absorbed by the hot metal, changing its molecular structure and softening it at the mark, which leads to cracks and eventual failure."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Never mark exhaust parts with lead pencil or use galvanized/zinc tools: absorbed metal softens part, causing cracks."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook explains the metallurgical mechanism: the mark is absorbed when heated, softens the metal locally, and cracking and failure follow.",
+      "whyOthersAreWrong": {
+        "A": "Readability is not the hazard; structural softening and cracking are.",
+        "B": "The danger is to the metal itself, not gas-stream contamination.",
+        "C": "Sparking is not the stated reason; absorption and molecular change are."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-033",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After a complete exhaust system is installed and the cowl secured, what post-installation check is performed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Run the engine to normal operating temperature, shut down, remove the cowling, and inspect each clamped and exhaust port connection for leakage, shown by a flat gray or sooty black streak."
+      },
+      {
+        "id": "B",
+        "text": "Pressure test every pipe at 30 psi with shop air while cold."
+      },
+      {
+        "id": "C",
+        "text": "Fly the aircraft for one hour, then inspect only the tailpipe outlet."
+      },
+      {
+        "id": "D",
+        "text": "Torque all nuts again to twice the specified value while hot."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Post-installation: heat cycle, shut down, decowl, inspect all joints; leak = flat gray or sooty black streak."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The prescribed sequence is a heat cycle with the cowl on, then cowl removal and leak inspection at every joint, correcting leaks by loosening clamps and repositioning the members for a gas-tight fit.",
+      "whyOthersAreWrong": {
+        "B": "The water-submersion pressure check uses about 2 psi on removed components, not 30 psi on the installed system.",
+        "C": "The check is a ground heat-cycle inspection of all connections, not a flight followed by a tailpipe-only look.",
+        "D": "Retorquing beyond specification is prohibited; nuts are tightened only enough within specified torque, and stretched hardware is replaced."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-034",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is a hidden exhaust component checked for leaks when thorough visual inspection is not possible in place?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fill it with fuel and watch for wet spots."
+      },
+      {
+        "id": "B",
+        "text": "Remove it, plug its openings, apply about 2 psi internal pressure, and submerge it in water; leaks show as bubbles."
+      },
+      {
+        "id": "C",
+        "text": "Apply full exhaust manifold pressure and listen for hissing."
+      },
+      {
+        "id": "D",
+        "text": "Coat it with oil and run the engine at full power."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Hidden component leak check: plug, ~2 psi internal pressure, submerge in water, watch for bubbles."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook's method for inaccessible components is removal, plugging, approximately 2 psi internal pressure, and water submersion, with bubbles marking the leak.",
+      "whyOthersAreWrong": {
+        "A": "Fuel filling is a fire hazard and is not the prescribed leak test.",
+        "C": "Manifold pressure is uncontrolled for this purpose; the specified test pressure is about 2 psi.",
+        "D": "Running at full power with a suspected leak risks fire and carbon monoxide exposure and is not the test described."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-035",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the primary cause of internal muffler failures, and what can those failures do to the engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vibration fatigue of the outer shell; the only effect is increased noise."
+      },
+      {
+        "id": "B",
+        "text": "Corrosion from road salt; the only effect is discoloration."
+      },
+      {
+        "id": "C",
+        "text": "Erosion and carburization from extreme thermal conditions; broken internal baffling can partially or totally block exhaust flow and cause engine failure."
+      },
+      {
+        "id": "D",
+        "text": "Back pressure from the collector; the only effect is reduced cabin heat."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Internal muffler failure: erosion/carburization primary; loose baffles can block exhaust and fail the engine."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Internal failures are attributed primarily to erosion and carburization under extreme heat, and loose baffle pieces blocking exhaust flow can cause partial or complete power loss up to engine failure.",
+      "whyOthersAreWrong": {
+        "A": "Fatigue at welded/clamped points describes manifold and stack failures; internal failures are erosion/carburization driven.",
+        "B": "The consequence is exhaust blockage and possible engine failure, far beyond noise or appearance.",
+        "D": "Collector back pressure is a design trade, not the cause of internal muffler disintegration."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-05-036",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.V",
+    "faaSectionTitle": "Induction and Exhaust Systems",
+    "faaTopicCode": "AMP.V.C",
+    "faaTopicTitle": "Exhaust Systems",
+    "topicPath": [
+      {
+        "code": "AMP.V",
+        "title": "Induction and Exhaust Systems"
+      },
+      {
+        "code": "AMP.V.C",
+        "title": "Exhaust Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which repair practices are correct for exhaust system components?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weld-repair all cracks in place; reuse gaskets if they look intact."
+      },
+      {
+        "id": "B",
+        "text": "Substitute hardware-store self-locking nuts for high-temperature locknuts to save cost."
+      },
+      {
+        "id": "C",
+        "text": "Leave internal weld beads protruding to strengthen the joint."
+      },
+      {
+        "id": "D",
+        "text": "Replace stacks, mufflers, and tailpipes with new or reconditioned parts rather than repairing them where possible; never reuse old gaskets; never substitute steel or low-temperature self-locking nuts for the manufacturer's brass or special high-temperature locknuts."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-H-8083-32B, Chapter 3",
+        "note": "Exhaust repairs: replace rather than repair; new gaskets always; no low-temp nut substitution."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area V - Induction and Exhaust Systems",
+        "topic": "AMP.V.C",
+        "locator": "FAA-S-ACS-1 AMP.V.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook recommends replacement over repair, new gaskets of the same type at every disassembly, and correct high-temperature hardware; protruding internal beads are unacceptable because they cause hot spots and restrict flow.",
+      "whyOthersAreWrong": {
+        "A": "Welded repair is complicated by base-metal identification and is not the general recommendation; gaskets are never reused.",
+        "B": "Substitution of low-temperature nuts for brass/high-temperature locknuts is explicitly prohibited.",
+        "C": "Internal protruding beads create local hot spots and restrict exhaust flow and are expressly unacceptable."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

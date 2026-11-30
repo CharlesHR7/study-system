@@ -1,0 +1,2382 @@
+[
+ {
+  "id": "FAA-AIR-07-001",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a turbine-powered transport aircraft, what is the usual source of the air used to pressurize the cabin?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Outside air drawn in only through ram-air scoops in flight."
+   },
+   {
+    "id": "B",
+    "text": "Bleed air taken from the engine compressor stages."
+   },
+   {
+    "id": "C",
+    "text": "Air produced by the vapor cycle cooling pack."
+   },
+   {
+    "id": "D",
+    "text": "Oxygen from the crew oxygen cylinders."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Engine compressor bleed air is the normal pressurization source on turbine aircraft."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Turbine transports pressurize the cabin with compressor bleed air routed through the air conditioning packs.",
+   "whyOthersAreWrong": {
+    "A": "Ram scoops may supply ventilation air, but pressurization air on turbine transports comes from engine compressor bleed air.",
+    "C": "The vapor cycle system cools air; it does not supply the pressurization air mass.",
+    "D": "Cylinder oxygen is for breathing supplementation, never for cabin pressurization."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-002",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which component controls how much air is allowed to leave the cabin so that cabin pressure can be regulated?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The outflow valve."
+   },
+   {
+    "id": "B",
+    "text": "The cabin air safety valve."
+   },
+   {
+    "id": "C",
+    "text": "The pressure equalization check valve."
+   },
+   {
+    "id": "D",
+    "text": "The pack flow control valve."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "The outflow valve regulates cabin pressure by controlling air leaving the cabin."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin pressure is regulated primarily by modulating the outflow valve, which meters air leaving the pressure vessel.",
+   "whyOthersAreWrong": {
+    "B": "The safety valve is a protective relief device, not the normal modulating control of cabin pressure.",
+    "C": "Check valves prevent reverse flow; they do not meter cabin outflow for pressure control.",
+    "D": "The pack valve controls air entering the cabin, not the controlled release of air from it."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-003",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cabin differential pressure is best defined as the difference between which two pressures?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cabin air pressure and sea-level standard pressure."
+   },
+   {
+    "id": "B",
+    "text": "Bleed air pressure and cabin air pressure."
+   },
+   {
+    "id": "C",
+    "text": "Cabin air pressure and the ambient air pressure outside the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "Cabin altitude pressure and flight altitude pressure in feet."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Cabin differential pressure is cabin pressure minus ambient pressure, expressed in psid."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Differential pressure (psid) equals cabin pressure minus ambient pressure, and it is the load the structure must withstand.",
+   "whyOthersAreWrong": {
+    "A": "Differential is measured against the actual outside ambient pressure, not a fixed standard value.",
+    "B": "Bleed supply pressure is upstream of the system and is not part of the differential definition.",
+    "D": "Differential pressure is expressed in psi, as a pressure difference, not as a difference in feet."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-004",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of a cabin air pressure safety valve?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To hold cabin pressure constant during the isobaric portion of flight."
+   },
+   {
+    "id": "B",
+    "text": "To supply emergency air if a pack fails."
+   },
+   {
+    "id": "C",
+    "text": "To prevent the cabin from ever going below outside pressure on the ground."
+   },
+   {
+    "id": "D",
+    "text": "To open and relieve cabin pressure before the maximum differential pressure is exceeded."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Pressurization safety valves prevent over-pressurization beyond the maximum differential."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Safety valves are pressure-relief devices, typically set to open before the structural differential limit is reached.",
+   "whyOthersAreWrong": {
+    "A": "Holding a constant cabin altitude is the controller/outflow valve function in isobaric mode, not the safety valve's.",
+    "B": "The safety valve only relieves pressure outward; it supplies no air.",
+    "C": "Ground negative-pressure relief is a separate function; the safety valve described protects against excessive positive differential."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-005",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is cruising in the isobaric mode of pressurization control. What is happening to cabin altitude?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cabin altitude is being held constant even though the aircraft may climb or descend within limits."
+   },
+   {
+    "id": "B",
+    "text": "Cabin altitude is changing at the same rate as the aircraft."
+   },
+   {
+    "id": "C",
+    "text": "Cabin pressure is being held at a constant differential above ambient."
+   },
+   {
+    "id": "D",
+    "text": "The outflow valve is fully closed and cabin pressure is rising."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "In isobaric mode, cabin pressure is maintained at a constant selected cabin altitude."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "In isobaric mode the controller maintains a selected constant cabin altitude by modulating the outflow valve.",
+   "whyOthersAreWrong": {
+    "B": "That describes unpressurized or differential-limited operation, not isobaric control.",
+    "C": "Constant differential is the differential mode, used when the differential limit is reached.",
+    "D": "A fully closed outflow valve would drive differential up, not hold a steady cabin altitude."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-006",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do pressurization controllers include a rate-of-change (rate) control for cabin altitude?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To keep differential pressure from ever reaching its maximum."
+   },
+   {
+    "id": "B",
+    "text": "To speed up depressurization after landing."
+   },
+   {
+    "id": "C",
+    "text": "To limit how fast cabin pressure changes, for passenger and crew comfort and to protect ears and sinuses."
+   },
+   {
+    "id": "D",
+    "text": "To synchronize cabin pressure with engine bleed pressure changes."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Rate control limits the rate of cabin pressure change for occupant comfort."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The rate control limits cabin altitude change, commonly to a few hundred feet per minute, so pressure changes stay comfortable.",
+   "whyOthersAreWrong": {
+    "A": "The differential limit is protected by mode changeover and safety valves, not by the rate control.",
+    "B": "Rate control governs climb/descent of cabin altitude in flight; landing depressurization is handled by system logic and the outflow valve schedule.",
+    "D": "Bleed pressure varies with engine power and is regulated separately; the rate control is about cabin pressure change per minute."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-007",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As an aircraft climbs above the altitude where the selected cabin altitude can no longer be held without exceeding the structural limit, what does the pressurization system do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It opens the safety valve and dumps cabin pressure to ambient."
+   },
+   {
+    "id": "B",
+    "text": "It transitions from isobaric control to a constant differential mode, so cabin altitude rises with the aircraft while differential stays at its maximum."
+   },
+   {
+    "id": "C",
+    "text": "It shuts down one air conditioning pack to reduce inflow."
+   },
+   {
+    "id": "D",
+    "text": "It freezes the outflow valve in its last position."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "At the differential limit the system switches from isobaric to constant differential control."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Once the maximum differential is reached, control switches to differential mode: differential is held constant and cabin altitude climbs with flight altitude.",
+   "whyOthersAreWrong": {
+    "A": "The safety valve is an emergency relief; normal high-altitude operation uses differential control, not dumping.",
+    "C": "Pack shutdown is a failure response, not the normal means of respecting the differential limit.",
+    "D": "Freezing the valve would let differential vary uncontrolled with altitude changes."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-008",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a pressurization ground check, a technician notices the outflow valve does not respond to controller inputs. What is the most likely operational consequence in flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No consequence, because the safety valve will take over normal pressure control."
+   },
+   {
+    "id": "B",
+    "text": "The cabin will automatically pressurize using the second pack."
+   },
+   {
+    "id": "C",
+    "text": "Differential pressure will be held by the check valves in the ducting."
+   },
+   {
+    "id": "D",
+    "text": "Cabin pressure cannot be properly controlled, so the flight may have to be limited to unpressurized operation or a lower altitude."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Loss of outflow valve control removes normal cabin pressure regulation."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Without a functioning outflow valve the controller has no means of regulating cabin pressure, removing normal pressurized operation.",
+   "whyOthersAreWrong": {
+    "A": "The safety valve only relieves excess pressure; it cannot perform normal modulating control.",
+    "B": "Packs supply air; without outflow control the cabin pressure still cannot be regulated.",
+    "C": "Duct check valves do not regulate cabin pressure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-009",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must the pressure vessel structure (fuselage skin, frames, and door seals) be inspected carefully on pressurized aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Repeated pressurization cycles fatigue the structure, and cracks or seal failures can cause rapid loss of cabin pressure."
+   },
+   {
+    "id": "B",
+    "text": "Pressurization corrodes the inside of the fuselage faster than the outside."
+   },
+   {
+    "id": "C",
+    "text": "High cabin pressure permanently stretches the fuselage on every flight."
+   },
+   {
+    "id": "D",
+    "text": "Door seals are only cosmetic and rarely leak."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Pressurization cycles fatigue the pressure vessel; cracks and seal leaks threaten pressure retention."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Each flight is a pressure cycle on the vessel; fatigue cracks and leaking seals are the classic pressurization structural findings.",
+   "whyOthersAreWrong": {
+    "B": "Corrosion is a separate inspection concern; the pressurization-specific risk is cyclic fatigue of the pressure vessel.",
+    "C": "Normal differentials are within elastic limits; the concern is accumulated fatigue cycling, not one-flight stretching.",
+    "D": "Door and window seals are part of the pressure vessel; leakage directly affects pressurization performance."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-010",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft with a maximum differential of about 8.6 psid is cruising where ambient pressure is about 3.5 psia. Approximately what cabin pressure will the system maintain in differential mode?",
+  "options": [
+   {
+    "id": "A",
+    "text": "About 5.1 psia, the difference between ambient and the differential limit."
+   },
+   {
+    "id": "B",
+    "text": "About 14.7 psia, standard sea-level pressure."
+   },
+   {
+    "id": "C",
+    "text": "About 12.1 psia, the sum of ambient pressure and the maximum differential."
+   },
+   {
+    "id": "D",
+    "text": "About 8.6 psia, equal to the differential value itself."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Cabin pressure equals ambient pressure plus the differential pressure."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin pressure = ambient pressure + differential: 3.5 + 8.6 = 12.1 psia in constant differential operation.",
+   "whyOthersAreWrong": {
+    "A": "That subtracts instead of adding; cabin pressure must be higher than ambient by the differential amount.",
+    "B": "Maintaining sea-level pressure at that altitude would exceed the structural differential limit.",
+    "D": "8.6 psi is the difference, not the absolute cabin pressure; it must be added to ambient."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-011",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.A",
+  "faaTopicTitle": "Cabin Pressurization",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.A",
+    "title": "Cabin Pressurization"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After landing, the cabin still shows a slight positive differential and a passenger door cannot be opened normally. What should be done?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Have two people pull harder on the door handle."
+   },
+   {
+    "id": "B",
+    "text": "Open a cockpit window to equalize, then force the door."
+   },
+   {
+    "id": "C",
+    "text": "Ignore it; residual pressure always disappears in a few seconds."
+   },
+   {
+    "id": "D",
+    "text": "Do not force the door; verify the cabin is fully depressurized (outflow valve open / dump function) before opening it."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Aircraft must be fully depressurized, with zero differential, before doors are opened."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.A",
+    "locator": "FAA-S-ACS-1 AMA.VII.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Residual differential makes plug doors dangerous to force; the correct action is to complete depressurization and confirm zero differential.",
+   "whyOthersAreWrong": {
+    "A": "Forcing a plug-type door against residual pressure can cause injury and damage; the pressure must be relieved first.",
+    "B": "Equalization must be confirmed through the pressurization system indications, not assumed after opening a window.",
+    "C": "A persistent differential indicates the outflow/dump function has not completed; it must be corrected, not waited out blindly."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-012",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an air cycle cooling system, what does the air cycle machine (ACM) turbine do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It compresses outside ram air before it enters the heat exchangers."
+   },
+   {
+    "id": "B",
+    "text": "It expands the compressed air, dropping its pressure and temperature, producing the cold air for the cabin."
+   },
+   {
+    "id": "C",
+    "text": "It pumps liquid refrigerant through the evaporator."
+   },
+   {
+    "id": "D",
+    "text": "It separates water from the cooled air."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "The ACM turbine expands air to produce the cold air in an air cycle system."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Expansion across the ACM turbine is what produces the large temperature drop in an air cycle system.",
+   "whyOthersAreWrong": {
+    "A": "Compression is done by the ACM compressor section (and engine bleed pressure upstream); the turbine expands and cools.",
+    "C": "Air cycle systems use air as the working fluid; there is no liquid refrigerant loop.",
+    "D": "Water removal is the job of the water separator, downstream of the turbine/condenser section."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-013",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the heat exchangers in an air cycle pack?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They transfer heat from the hot bleed air to cooler ram air flowing through them."
+   },
+   {
+    "id": "B",
+    "text": "They add heat to the air before it reaches the turbine."
+   },
+   {
+    "id": "C",
+    "text": "They filter contaminants out of the bleed air."
+   },
+   {
+    "id": "D",
+    "text": "They store cold air for use during ground operations."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Pack heat exchangers cool hot bleed air using ram air."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Primary and secondary heat exchangers reject bleed-air heat to ram air so the turbine can expand already-cooled air.",
+   "whyOthersAreWrong": {
+    "B": "Heat exchangers remove heat; adding heat before expansion would defeat the cooling process.",
+    "C": "Filtration is not their function; they are air-to-air heat transfer devices.",
+    "D": "Heat exchangers hold no storage volume; cooling is continuous while air flows."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-014",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the water separator in an air cycle system remove, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Oil mist carried over from the engine compressor."
+   },
+   {
+    "id": "B",
+    "text": "Refrigerant that leaks from the vapor cycle system."
+   },
+   {
+    "id": "C",
+    "text": "Moisture condensed from the cooled air, to prevent ice formation and water being blown into the cabin."
+   },
+   {
+    "id": "D",
+    "text": "Carbon dioxide absorbed during pressurization."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "The water separator removes condensed moisture from air cycle cooling air."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Cooling humid air condenses water; the separator extracts it so ducts and the cabin do not get wet or freeze downstream.",
+   "whyOthersAreWrong": {
+    "A": "Oil contamination is a bleed-air quality fault, not what the water separator is designed to extract.",
+    "B": "Air cycle and vapor cycle systems are separate; the separator handles water in the air stream.",
+    "D": "CO2 is not condensed out by the water separator; it handles liquid water droplets."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-015",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a typical air cycle machine, the compressor and turbine are arranged how?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On separate shafts driven by two electric motors."
+   },
+   {
+    "id": "B",
+    "text": "On a common shaft, so the turbine drives the compressor (and often a fan) as it expands the air."
+   },
+   {
+    "id": "C",
+    "text": "The compressor is engine-driven and only the turbine is in the pack."
+   },
+   {
+    "id": "D",
+    "text": "They are in series in different packs on opposite sides of the aircraft."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "In an ACM, turbine, compressor, and fan share a common shaft."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The ACM is a single rotating group: turbine, compressor, and usually a ram-air fan on one shaft.",
+   "whyOthersAreWrong": {
+    "A": "The ACM is air-driven on one shaft; electric motors are not the drive source.",
+    "C": "In the pack ACM, both elements share the machine's shaft inside the pack.",
+    "D": "Each pack's ACM contains its own compressor-turbine unit on a common shaft."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-016",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a vapor cycle air conditioning system, in which component does the refrigerant absorb heat from the cabin air?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The condenser."
+   },
+   {
+    "id": "B",
+    "text": "The receiver-dryer."
+   },
+   {
+    "id": "C",
+    "text": "The compressor."
+   },
+   {
+    "id": "D",
+    "text": "The evaporator."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "In a vapor cycle system, refrigerant absorbs cabin heat in the evaporator."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin air blown across the evaporator gives up heat as the liquid refrigerant inside boils to a vapor.",
+   "whyOthersAreWrong": {
+    "A": "The condenser rejects heat to outside air; absorption of cabin heat happens in the evaporator.",
+    "B": "The receiver-dryer stores liquid refrigerant and removes moisture; it absorbs no cabin heat.",
+    "C": "The compressor raises refrigerant pressure and temperature; it does not absorb cabin heat."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-017",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the expansion valve (or expansion device) in a vapor cycle system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To meter refrigerant into the evaporator and drop its pressure, so it can boil and absorb heat at low temperature."
+   },
+   {
+    "id": "B",
+    "text": "To compress the refrigerant vapor leaving the evaporator."
+   },
+   {
+    "id": "C",
+    "text": "To store spare refrigerant for long flights."
+   },
+   {
+    "id": "D",
+    "text": "To condense hot refrigerant gas back into a liquid."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "The expansion valve meters refrigerant and drops its pressure before the evaporator."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The expansion valve creates the pressure drop that lets refrigerant evaporate at a low temperature in the evaporator.",
+   "whyOthersAreWrong": {
+    "B": "Compression is the compressor's job, on the high-pressure side of the system.",
+    "C": "Storage is the receiver-dryer's role; the expansion valve meters flow.",
+    "D": "Condensing occurs in the condenser, cooled by outside air."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-018",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the receiver-dryer do in a vapor cycle system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It removes moisture from the cabin air before the evaporator."
+   },
+   {
+    "id": "B",
+    "text": "It separates oil from the refrigerant vapor."
+   },
+   {
+    "id": "C",
+    "text": "It stores liquid refrigerant and contains a desiccant that removes moisture from the refrigerant."
+   },
+   {
+    "id": "D",
+    "text": "It regulates evaporator temperature by cycling the compressor."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "The receiver-dryer stores liquid refrigerant and removes moisture with a desiccant."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Positioned on the liquid line, the receiver-dryer holds reserve liquid refrigerant and its desiccant protects the system from internal moisture.",
+   "whyOthersAreWrong": {
+    "A": "Cabin air moisture is handled at the evaporator coil surface; the receiver-dryer dries the refrigerant, not the air.",
+    "B": "Oil circulates with the refrigerant by design; the receiver-dryer is a storage and drying vessel.",
+    "D": "Temperature control is done by system controls/cycling switches, not by the receiver-dryer."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-019",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a vapor cycle system be evacuated (pulled into a vacuum) before charging with refrigerant after it has been opened?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To check that the compressor shaft seals hold pressure."
+   },
+   {
+    "id": "B",
+    "text": "To remove air and moisture, which would otherwise impair cooling and form acids and ice inside the system."
+   },
+   {
+    "id": "C",
+    "text": "To draw the full refrigerant charge in by suction alone."
+   },
+   {
+    "id": "D",
+    "text": "To cool the evaporator before startup."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Vapor cycle systems are evacuated before charging to remove air and moisture."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Air reduces condenser efficiency and moisture can freeze at the expansion valve and form corrosive acids, so the system is evacuated before charging.",
+   "whyOthersAreWrong": {
+    "A": "Evacuation is about removing air/moisture; seal checks are done by other means.",
+    "C": "Charging follows the manufacturer's procedure; vacuum's purpose is contaminant removal, not charge metering.",
+    "D": "Evacuation does not meaningfully cool components; it removes non-condensables and water."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-020",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A technician servicing a vapor cycle system notices frost on the suction line and poor cabin cooling. Which condition is a plausible cause?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Low refrigerant charge or a restriction, causing abnormal pressure drop and superheat in the evaporator circuit."
+   },
+   {
+    "id": "B",
+    "text": "An overfilled receiver-dryer adding too much liquid."
+   },
+   {
+    "id": "C",
+    "text": "The condenser fan running too fast."
+   },
+   {
+    "id": "D",
+    "text": "Too much oil added to the compressor."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Low refrigerant charge causes poor vapor cycle cooling and abnormal frosting."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Low charge or a restriction starves the evaporator, dropping pressures/temperatures abnormally and frosting lines while cooling suffers.",
+   "whyOthersAreWrong": {
+    "B": "Excess charge raises pressures and degrades cooling differently; frost with poor cooling points to low charge/restriction.",
+    "C": "More condenser airflow improves heat rejection; it would not cause suction-line frost.",
+    "D": "Excess oil reduces heat transfer but is not the classic cause of a frosting suction line with weak cooling."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-021",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.B",
+  "faaTopicTitle": "Air Cycle and Vapor Cycle Cooling",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.B",
+    "title": "Air Cycle and Vapor Cycle Cooling"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is it dangerous to expose refrigerant or an open vapor cycle system to an open flame or very hot surface?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Refrigerant is highly flammable and will explode on contact with flame."
+   },
+   {
+    "id": "B",
+    "text": "The flame will freeze the refrigerant lines instantly."
+   },
+   {
+    "id": "C",
+    "text": "Some refrigerants decompose into highly toxic gases (such as phosgene-type compounds) when heated in a flame."
+   },
+   {
+    "id": "D",
+    "text": "Flame consumes the refrigerant so the charge is lost."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Refrigerant exposed to flame can decompose into toxic gases; keep it away from heat sources."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.B",
+    "locator": "FAA-S-ACS-1 AMA.VII.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Heating certain refrigerants in a flame produces toxic decomposition gases, a key servicing safety rule for vapor cycle systems.",
+   "whyOthersAreWrong": {
+    "A": "Common aircraft refrigerants are not flammable in that way; the hazard is toxic decomposition products.",
+    "B": "Heat does not freeze lines; the stated hazard is chemical decomposition, not temperature shock.",
+    "D": "Charge loss is trivial compared with the toxic gas hazard to the technician."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-022",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What fuel do most combustion (Janitrol-type) cabin heaters burn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A separate supply of heating oil carried in the heater."
+   },
+   {
+    "id": "B",
+    "text": "Propane from a dedicated bottle in the baggage compartment."
+   },
+   {
+    "id": "C",
+    "text": "Alcohol, to keep combustion products non-toxic."
+   },
+   {
+    "id": "D",
+    "text": "Aircraft fuel, drawn from the aircraft fuel system."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Combustion heaters burn aircraft fuel in a sealed combustion chamber."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Combustion heaters burn aircraft fuel in a sealed chamber; ventilation air is heated around the chamber without mixing with exhaust gases.",
+   "whyOthersAreWrong": {
+    "A": "Aircraft combustion heaters burn the aircraft's own gasoline or jet fuel, not a separate heating-oil supply.",
+    "B": "Propane bottles are not the fuel source for installed aircraft combustion heaters.",
+    "C": "Alcohol is not used; the heater burns aircraft fuel in a sealed combustion chamber."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-023",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is carbon monoxide (CO) the principal hazard associated with exhaust-type and combustion cabin heaters?",
+  "options": [
+   {
+    "id": "A",
+    "text": "CO is visible as white smoke, so leaks are easy to miss in daylight."
+   },
+   {
+    "id": "B",
+    "text": "CO is a colorless, odorless gas produced by combustion that can leak into cabin air through cracks and poison occupants."
+   },
+   {
+    "id": "C",
+    "text": "CO only forms when the heater is first started."
+   },
+   {
+    "id": "D",
+    "text": "CO is harmless below cabin altitudes of 10,000 feet."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Carbon monoxide is a colorless, odorless combustion gas that readily binds hemoglobin."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "CO binds hemoglobin far more readily than oxygen and gives no sensory warning, so heater heat-exchanger integrity is critical.",
+   "whyOthersAreWrong": {
+    "A": "CO itself is invisible and odorless; that is exactly why it is so dangerous.",
+    "C": "CO can be produced whenever combustion occurs; a cracked heat exchanger can leak it at any time.",
+    "D": "CO toxicity does not depend on cabin altitude in that way; even small amounts bind hemoglobin strongly."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-024",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is an exhaust-type (exhaust shroud) heater inspected for the cracks that could admit carbon monoxide?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By pressure testing / inspecting the exhaust muffler and shroud assembly for cracks, corrosion, and leakage, per the manufacturer's instructions."
+   },
+   {
+    "id": "B",
+    "text": "By smelling the cabin air during a ground run."
+   },
+   {
+    "id": "C",
+    "text": "By checking that the cabin heat knob moves freely."
+   },
+   {
+    "id": "D",
+    "text": "By measuring CO only once, at the heater's first installation."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Exhaust-type heaters require inspection of the muffler/shroud for cracks that could leak CO."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Exhaust heaters rely on the muffler/shroud being gas-tight; recurring inspection and pressure checks find cracks before CO reaches the cabin.",
+   "whyOthersAreWrong": {
+    "B": "CO is odorless; smell cannot detect it, and ground runs do not replace the required inspection.",
+    "C": "Control travel says nothing about the integrity of the exhaust heat exchanger.",
+    "D": "Cracks develop in service from heat cycling and corrosion, so inspection is recurring, not one-time."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-025",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which safety control will shut down a combustion heater if the ventilation air flow stops or the heater overheats?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The cabin pressure safety valve."
+   },
+   {
+    "id": "B",
+    "text": "The fuel quantity gauge sender."
+   },
+   {
+    "id": "C",
+    "text": "Thermal limit switches and an airflow proving switch that cut off fuel and ignition."
+   },
+   {
+    "id": "D",
+    "text": "The CO detector in the cabin."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Combustion heaters are protected by overheat limit and airflow proving switches."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Combustion heaters use limit switches and airflow switches so loss of ventilation air or overtemperature removes fuel and ignition.",
+   "whyOthersAreWrong": {
+    "A": "That valve belongs to the pressurization system and has no role in heater protection.",
+    "B": "Quantity indication does not shut the heater down on overheat or airflow loss.",
+    "D": "A CO detector warns occupants but is not the heater's built-in fuel/ignition cutoff control."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-026",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During preflight, the combustion heater will not ignite. The fuel supply and circuit breakers check good. What else is a likely cause?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The cabin outflow valve is stuck closed."
+   },
+   {
+    "id": "B",
+    "text": "The oxygen system pressure is low."
+   },
+   {
+    "id": "C",
+    "text": "The vapor cycle system is low on refrigerant."
+   },
+   {
+    "id": "D",
+    "text": "The ignition unit or spark plug has failed, or the heater's safety switches have locked it out after an overheat."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Combustion heater ignition depends on its ignition unit and safety switch circuit."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "No-ignition faults center on the ignition system and on safety-switch lockout, after fuel and electrical power are verified.",
+   "whyOthersAreWrong": {
+    "A": "Outflow valve faults affect pressurization, not heater ignition.",
+    "B": "Oxygen system state has no connection to combustion heater ignition.",
+    "C": "Refrigerant charge affects cooling only; it cannot prevent heater ignition."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-027",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does bleed-air heating differ from a combustion heater as a cabin heat source?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bleed-air heating uses hot engine compressor air mixed with cooler air to control temperature, with no separate burner or fuel burn in the cabin system."
+   },
+   {
+    "id": "B",
+    "text": "Bleed-air heating burns fuel in a heat exchanger in the tailpipe."
+   },
+   {
+    "id": "C",
+    "text": "Bleed-air heating requires a refrigerant loop to move the heat."
+   },
+   {
+    "id": "D",
+    "text": "Bleed-air heating only works on the ground with the APU running."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Bleed-air heating uses hot compressor air, temperature controlled by mixing."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Turbine aircraft heat the cabin with compressor bleed air, temperature-controlled by mixing, rather than by burning fuel in a heater.",
+   "whyOthersAreWrong": {
+    "B": "That describes an exhaust-type heater; bleed air is tapped directly from the compressor.",
+    "C": "No refrigerant is involved; the hot air itself is ducted and mixed.",
+    "D": "Engine bleed air is available in flight as well; APU bleed is mainly a ground source."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-028",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the two basic types of aircraft oxygen systems in common use for occupants?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Liquid oxygen and gaseous oxygen only."
+   },
+   {
+    "id": "B",
+    "text": "Diluter-demand and pressure-demand only."
+   },
+   {
+    "id": "C",
+    "text": "Gaseous (stored gas) systems and chemical oxygen generator systems."
+   },
+   {
+    "id": "D",
+    "text": "Continuous-flow and candle systems only."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "The two primary oxygen system types are gaseous and chemical generator systems."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Occupant oxygen is provided either from stored gaseous oxygen or from chemical generators that produce oxygen on demand.",
+   "whyOthersAreWrong": {
+    "A": "Liquid oxygen is a military/special case; the handbook's two common occupant systems are gaseous and chemical.",
+    "B": "Those are regulator/flow types within gaseous systems, not the two system types.",
+    "D": "Continuous flow describes mask delivery; the chemical system is defined by its generators, not just 'candles' as a system class."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-029",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the most important servicing rule when handling oxygen system components and fittings?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lubricate all fittings generously with petroleum grease to prevent leaks."
+   },
+   {
+    "id": "B",
+    "text": "Keep oil and grease completely away from oxygen equipment, because hydrocarbons can ignite violently in contact with high-pressure oxygen."
+   },
+   {
+    "id": "C",
+    "text": "Use any shop rag to wipe fittings before assembly."
+   },
+   {
+    "id": "D",
+    "text": "Paint the fittings green before installation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Oil and grease must never contact oxygen system components; keep oxygen equipment clean."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Oxygen equipment must be kept scrupulously clean and free of oil and grease; 'USE NO OIL' applies throughout servicing.",
+   "whyOthersAreWrong": {
+    "A": "Petroleum grease in an oxygen system is a fire/explosion hazard, the opposite of the rule.",
+    "C": "Rags can carry oil contamination; only clean, approved materials and procedures may be used.",
+    "D": "Color coding identifies cylinders, but paint is not the servicing safety rule for fittings."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-030",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a chemical oxygen generator produce oxygen, and what is its key limitation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It separates oxygen from cabin air electrically and can run indefinitely."
+   },
+   {
+    "id": "B",
+    "text": "It releases stored liquid oxygen when a valve opens and can be reclosed."
+   },
+   {
+    "id": "C",
+    "text": "It produces oxygen only while aircraft power is applied."
+   },
+   {
+    "id": "D",
+    "text": "A chemical reaction (ignited candle/core) generates oxygen for a fixed period; once started it cannot be shut off and the unit is spent."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Chemical oxygen generators produce oxygen by a one-time chemical reaction for a fixed duration."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Chemical generators burn a chlorate-type core to release oxygen for a set duration and must be replaced after use.",
+   "whyOthersAreWrong": {
+    "A": "Generators are one-shot chemical devices, not electrical separators.",
+    "B": "Chemical generators store no liquid oxygen and cannot be stopped once ignited.",
+    "C": "The reaction, once initiated (usually by a pull/lanyard), continues chemically without power."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-031",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must oxygen cylinders be handled and stored with special care regarding heat and physical damage?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They contain gas at very high pressure; heat raises pressure further and damage to the cylinder or valve can cause violent failure."
+   },
+   {
+    "id": "B",
+    "text": "Oxygen cylinders are filled with flammable gas."
+   },
+   {
+    "id": "C",
+    "text": "The cylinders are made of thin plastic that melts easily."
+   },
+   {
+    "id": "D",
+    "text": "Heat turns oxygen into carbon monoxide inside the cylinder."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Oxygen cylinders store gas at high pressure and require careful handling and hydrostatic testing."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "High-pressure cylinders are pressure vessels: protect the valve, avoid dropping, and keep away from heat that raises internal pressure.",
+   "whyOthersAreWrong": {
+    "B": "Oxygen itself is not flammable; it supports combustion, and the stored pressure is the handling hazard.",
+    "C": "Oxygen cylinders are metal pressure vessels, hydrostatically tested; they are not plastic.",
+    "D": "No such conversion occurs; heat simply raises the stored gas pressure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-032",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A mechanic is about to service an oxygen system with shop air to blow out a line. What is the correct action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Proceed, since shop air is mostly oxygen anyway."
+   },
+   {
+    "id": "B",
+    "text": "Proceed if a rag is held over the line outlet."
+   },
+   {
+    "id": "C",
+    "text": "Do not use shop air; use only clean, dry, oil-free approved gas/procedures specified for oxygen systems."
+   },
+   {
+    "id": "D",
+    "text": "Use shop air only if pressure is kept below 50 psi."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Only clean, oil-free approved materials may be used when servicing oxygen systems."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Only approved, oil-free, dry servicing media may contact oxygen systems; ordinary shop air is contaminated with compressor oil.",
+   "whyOthersAreWrong": {
+    "A": "Shop air contains oil and moisture contamination and is mostly nitrogen; it must never enter an oxygen system.",
+    "B": "A rag does not remove oil contamination and may add fibers and hydrocarbons.",
+    "D": "The prohibition is about contamination, not just pressure level."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-033",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During an oxygen system inspection, a cylinder is found past its hydrostatic test date. What must happen?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It may be used until empty, then discarded."
+   },
+   {
+    "id": "B",
+    "text": "The cylinder must be removed and hydrostatically retested by an approved facility before further service."
+   },
+   {
+    "id": "C",
+    "text": "It can be returned to service if it shows no external dents."
+   },
+   {
+    "id": "D",
+    "text": "Only the valve needs replacement to restore it to service."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Oxygen cylinders must be hydrostatically tested at required intervals."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Pressure cylinders have life/test intervals; an expired hydrostatic date grounds the cylinder until retested.",
+   "whyOthersAreWrong": {
+    "A": "An out-of-test pressure vessel may not remain in service until empty; it must be retested.",
+    "C": "External appearance does not substitute for the required periodic hydrostatic test.",
+    "D": "Valve work does not satisfy the cylinder's hydrostatic test requirement."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-034",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A chemical oxygen generator has been inadvertently activated in the shop. What is the correct handling?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Immediately cap the outlet to stop the reaction and save it for later."
+   },
+   {
+    "id": "B",
+    "text": "Cool it rapidly with water so it can be reinstalled."
+   },
+   {
+    "id": "C",
+    "text": "Reinstall it if less than half its rated time has elapsed."
+   },
+   {
+    "id": "D",
+    "text": "Treat it as a hot, expended unit: let it complete its reaction, avoid touching the hot casing, and replace it; it cannot be reused."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "An activated chemical oxygen generator is expended and must be replaced."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Activated generators run to completion, get very hot, and are single-use items that must be replaced.",
+   "whyOthersAreWrong": {
+    "A": "The reaction cannot be stopped by capping, and a spent generator is not reusable.",
+    "B": "Quenching does not restore the chemical core; the unit remains expended.",
+    "C": "Partially used generators are unreliable and are replaced, not reinstalled."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-07-035",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.VII",
+  "faaSectionTitle": "Environmental Systems",
+  "faaTopicCode": "AMA.VII.C",
+  "faaTopicTitle": "Heating and Oxygen Systems",
+  "topicPath": [
+   {
+    "code": "AMA.VII",
+    "title": "Environmental Systems"
+   },
+   {
+    "code": "AMA.VII.C",
+    "title": "Heating and Oxygen Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are only approved, oxygen-compatible thread compounds and materials permitted on oxygen fittings?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ordinary compounds contain hydrocarbons that can ignite in high-pressure oxygen, and incompatible materials can contaminate the system."
+   },
+   {
+    "id": "B",
+    "text": "Approved compounds are cheaper and easier to apply."
+   },
+   {
+    "id": "C",
+    "text": "Any compound works if the fitting is torqued correctly."
+   },
+   {
+    "id": "D",
+    "text": "Oxygen dissolves all sealants within a few flights anyway."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-H-8083-31B, Chapter 16",
+    "note": "Only oxygen-approved materials may be used on oxygen system fittings."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area VII - Environmental Systems",
+    "topic": "AMA.VII.C",
+    "locator": "FAA-S-ACS-1 AMA.VII.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Material compatibility is a fire-prevention requirement unique to oxygen systems; substitutions are not permitted.",
+   "whyOthersAreWrong": {
+    "B": "Cost is not the reason; compatibility and fire safety govern material selection.",
+    "C": "Torque cannot make a hydrocarbon compound safe in an oxygen environment.",
+    "D": "Approved oxygen-compatible materials are chosen precisely because they remain safe and effective."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -37,9 +37,12 @@ export const MERIT_WORLDS: MeritWorld[] = [
   { key: 's', one: 'ame', emblem: '/emblems/ame.png' },
   { key: 'balloons', one: 'ame', emblem: '/emblems/ame.png' },
   { key: 'regs', one: 'ame', emblem: '/emblems/ame.png' },
-  // Futuro (quando os irmãos lançarem — o motor passa a reportar com
-  // licenseId próprio e a linha entra aqui):
-  // { key: 'faa-general', one: 'faa', emblem: '/emblems/faa.png' },
+  // FAA One (lançado 30/nov/2026): o motor reporta com o licenseId de
+  // cada prova e cada uma tem o seu Top 10 + medalhão da águia.
+  { key: 'faa-general', one: 'faa', emblem: '/emblems/faa.png' },
+  { key: 'faa-airframe', one: 'faa', emblem: '/emblems/faa.png' },
+  { key: 'faa-powerplant', one: 'faa', emblem: '/emblems/faa.png' },
+  // Futuro (quando os irmãos lançarem):
   // { key: 'anac-...', one: 'anac', emblem: '/emblems/anac.png' },
   // { key: 'easa-...', one: 'easa', emblem: '/emblems/easa.png' },
 ];
@@ -55,6 +58,9 @@ export const MERIT_WORLD_NAME_KEYS: Record<string, DictKey> = {
   s: 'rkWorldS',
   balloons: 'rkWorldBalloons',
   regs: 'rkWorldRegs',
+  'faa-general': 'rkWorldFaaGeneral',
+  'faa-airframe': 'rkWorldFaaAirframe',
+  'faa-powerplant': 'rkWorldFaaPowerplant',
 };
 
 export function meritWorld(key: string | null | undefined): MeritWorld | null {

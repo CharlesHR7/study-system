@@ -127,6 +127,21 @@ export async function GET() {
         logbook: eff.logbook,
         ...meta,
       };
+    } else if (key.startsWith('faa-')) {
+      // FAA One (30/nov/2026): mesma régua das licenças — vigência pelo
+      // relógio da linha e limites do mapeamento central sobre o plano
+      // efetivo (o webhook grava plan='premium' sem tocar nas colunas de
+      // acesso, igual às licenças AME).
+      const eff = effectiveEntitlement(r);
+      const exp = experienceForPlan(eff.plan);
+      licenseEntitlements[key] = {
+        plan: eff.plan,
+        flashcards: exp.flashcards,
+        practice: exp.practice,
+        test: exp.test,
+        logbook: eff.logbook,
+        ...meta,
+      };
     } else {
       licenseEntitlements[key] = {
         plan: r.plan,
@@ -187,8 +202,13 @@ export async function GET() {
   };
 
   if (hasOverride) {
-    // O override de validador cobre também a linha FAM One (todos os cursos).
-    for (const lic of ['m', 'e', 's', 'balloons', 'regs', ...FAM_COURSES.map((c) => c.product)]) {
+    // O override de validador cobre também a linha FAM One (todos os
+    // cursos) e as três provas do FAA One (desde 30/nov/2026).
+    for (const lic of [
+      'm', 'e', 's', 'balloons', 'regs',
+      'faa-general', 'faa-airframe', 'faa-powerplant',
+      ...FAM_COURSES.map((c) => c.product),
+    ]) {
       licenseEntitlements[lic] = premiumEntry(true);
     }
 

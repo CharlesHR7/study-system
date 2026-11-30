@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "FAA-AIR-14-001",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.A",
+  "faaTopicTitle": "Rotor Systems and Structures",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.A",
+    "title": "Rotor Systems and Structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a fully articulated rotor system, what blade motions do the individual hinges permit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Blades can only feather; flapping is prevented by the hub design."
+   },
+   {
+    "id": "B",
+    "text": "Blades flap as a pair on a single teetering hinge."
+   },
+   {
+    "id": "C",
+    "text": "Blades bend but have no hinges at all."
+   },
+   {
+    "id": "D",
+    "text": "Each blade can flap up and down, lead and lag in the plane of rotation, and feather (change pitch) about its own axis."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-H-8083-31B, Chapter 1",
+    "note": "Fully articulated rotors have flapping, lead-lag, and feathering hinges for each blade."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-S-ACS-1 AMA.XIV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Fully articulated hubs (three or more blades) provide flapping, lead-lag (drag), and feathering hinges for each blade.",
+   "whyOthersAreWrong": {
+    "A": "Preventing flapping describes a rigid system; articulated blades flap freely on their hinges.",
+    "B": "Teetering describes a semirigid two-blade system, not a fully articulated hub.",
+    "C": "Bending without hinges is the hingeless/rigid concept; articulated systems use real hinges."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-002",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.A",
+  "faaTopicTitle": "Rotor Systems and Structures",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.A",
+    "title": "Rotor Systems and Structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a semirigid (teetering) rotor system accommodate flapping?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The two blades are joined at a common hub that teeters on a single flapping hinge, so one blade rises as the other falls."
+   },
+   {
+    "id": "B",
+    "text": "Each blade has its own lead-lag and flapping hinges."
+   },
+   {
+    "id": "C",
+    "text": "The blades are bolted rigidly and rely only on blade flexing."
+   },
+   {
+    "id": "D",
+    "text": "The hub slides up and down the mast to equalize lift."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-H-8083-31B, Chapter 1",
+    "note": "Semirigid rotors use a teetering hinge so the two blades flap as one unit."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-S-ACS-1 AMA.XIV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The classic two-blade semirigid rotor seesaws on its teeter bolt, with underslinging to minimize vibration from the geometry change.",
+   "whyOthersAreWrong": {
+    "B": "Independent hinges per blade define the fully articulated system.",
+    "C": "That is the rigid/hingeless concept; semirigid blades teeter on a hinge.",
+    "D": "The mast does not slide; the hub rocks (teeters) on its hinge."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-003",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.A",
+  "faaTopicTitle": "Rotor Systems and Structures",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.A",
+    "title": "Rotor Systems and Structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What distinguishes a rigid rotor system from the other types?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It uses a teetering hinge like a semirigid system."
+   },
+   {
+    "id": "B",
+    "text": "It cannot change blade pitch."
+   },
+   {
+    "id": "C",
+    "text": "It has no flapping or lead-lag hinges; blade motions are accommodated by flexing of the blades and hub structure (feathering bearings are still provided)."
+   },
+   {
+    "id": "D",
+    "text": "It is only used on tail rotors."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-H-8083-31B, Chapter 1",
+    "note": "Rigid rotor systems have no flapping or lead-lag hinges; flexure accommodates blade motion."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-S-ACS-1 AMA.XIV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Hingeless designs trade mechanical hinges for engineered flexure, gaining hub simplicity and control response at the cost of high structural loads.",
+   "whyOthersAreWrong": {
+    "A": "A teeter hinge makes it semirigid by definition; rigid systems have no such hinge.",
+    "B": "Feathering for pitch control is still required and provided in rigid systems.",
+    "D": "Rigid/hingeless designs are used on main rotors of several helicopters."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-004",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.A",
+  "faaTopicTitle": "Rotor Systems and Structures",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.A",
+    "title": "Rotor Systems and Structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the helicopter's antitorque system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To add lift during a hover."
+   },
+   {
+    "id": "B",
+    "text": "To counteract the torque reaction of the main rotor and provide directional (yaw) control."
+   },
+   {
+    "id": "C",
+    "text": "To drive the main rotor at constant speed."
+   },
+   {
+    "id": "D",
+    "text": "To reduce main rotor vibration."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-H-8083-31B, Chapter 1",
+    "note": "Antitorque systems counter main rotor torque and provide yaw control."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-S-ACS-1 AMA.XIV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Newton's third law tries to spin the fuselage opposite the rotor; the tail rotor (or equivalent) pushes back and steers the nose.",
+   "whyOthersAreWrong": {
+    "A": "Antitorque thrust is horizontal for yaw control; it is not a lifting system.",
+    "C": "Rotor drive comes from the transmission; antitorque systems only oppose torque and steer.",
+    "D": "Vibration is managed by design, tracking, and balancing — not by the tail rotor's thrust."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-005",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.A",
+  "faaTopicTitle": "Rotor Systems and Structures",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.A",
+    "title": "Rotor Systems and Structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a Fenestron antitorque system differ from a conventional tail rotor?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It uses a multi-blade fan enclosed in a duct (shroud) built into the tail fin, instead of an exposed two-blade rotor."
+   },
+   {
+    "id": "B",
+    "text": "It has no rotating parts and uses only bleed air."
+   },
+   {
+    "id": "C",
+    "text": "It is mounted at the end of the main rotor mast."
+   },
+   {
+    "id": "D",
+    "text": "It reverses main rotor torque by reversing engine rotation."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-H-8083-31B, Chapter 1",
+    "note": "A Fenestron is a ducted multi-blade fan in the tail fin providing antitorque thrust."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-S-ACS-1 AMA.XIV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The ducted fan is protected from ground strikes and obstacles and is quieter, at the cost of duct weight and power at some conditions.",
+   "whyOthersAreWrong": {
+    "B": "That describes NOTAR; a Fenestron has a real rotating fan inside its duct.",
+    "C": "The Fenestron is in the vertical fin at the tail, like the tail rotor it replaces.",
+    "D": "Engine rotation is fixed; the fan's thrust opposes torque aerodynamically."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-006",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.A",
+  "faaTopicTitle": "Rotor Systems and Structures",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.A",
+    "title": "Rotor Systems and Structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the NOTAR antitorque system work?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It uses two counter-rotating tail rotors on the fin."
+   },
+   {
+    "id": "B",
+    "text": "It vents engine exhaust through the main rotor blades."
+   },
+   {
+    "id": "C",
+    "text": "A fan inside the fuselage forces air through slots and a rotating nozzle in the tail boom, using Coanda-effect circulation and direct jet thrust for yaw control — with no external tail rotor."
+   },
+   {
+    "id": "D",
+    "text": "It relies entirely on the vertical fin in forward flight only."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-H-8083-31B, Chapter 1",
+    "note": "NOTAR uses fan-driven air through the tail boom and a jet nozzle for antitorque control."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-S-ACS-1 AMA.XIV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "NOTAR replaces the tail rotor with pressurized air in the boom: slot flow creates side force and the tail nozzle provides direct thrust and control.",
+   "whyOthersAreWrong": {
+    "A": "NOTAR's defining feature is the absence of any tail rotor, counter-rotating or otherwise.",
+    "B": "Air comes from an internal fan through the boom, not through the main blades.",
+    "D": "The boom circulation system works in a hover as well; the fin alone would not."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-007",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.A",
+  "faaTopicTitle": "Rotor Systems and Structures",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.A",
+    "title": "Rotor Systems and Structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the main transmission (gearbox) do in a helicopter drive system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases rotor RPM above engine RPM for efficiency."
+   },
+   {
+    "id": "B",
+    "text": "It converts reciprocating motion to rotary motion."
+   },
+   {
+    "id": "C",
+    "text": "It stores rotational energy for autorotation landings."
+   },
+   {
+    "id": "D",
+    "text": "It reduces engine RPM to the much lower main rotor RPM and drives the rotor mast, tail rotor drive, and accessories such as generators and hydraulic pumps."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-H-8083-31B, Chapter 1",
+    "note": "The main transmission reduces engine RPM to rotor RPM and drives the tail rotor and accessories."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-S-ACS-1 AMA.XIV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The main gearbox is the heart of the drive system, including reduction gearing and the freewheeling unit that permits autorotation.",
+   "whyOthersAreWrong": {
+    "A": "Rotors turn far slower than engines; the gearbox is a reduction drive.",
+    "B": "That conversion happens inside the engine itself; the transmission only changes speed and direction of rotation.",
+    "C": "Energy storage in autorotation is in the rotor's inertia; the gearbox includes a freewheeling unit, not an energy store."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-008",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.A",
+  "faaTopicTitle": "Rotor Systems and Structures",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.A",
+    "title": "Rotor Systems and Structures"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do main rotor blades require such careful handling, preservation, and storage?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because they are made of wood that rots within weeks outdoors."
+   },
+   {
+    "id": "B",
+    "text": "They are precision, fatigue-limited airfoils whose balance, surface condition, and structural integrity directly affect vibration and safety; damage or improper storage can warp or degrade them."
+   },
+   {
+    "id": "C",
+    "text": "Because their paint color determines their balance."
+   },
+   {
+    "id": "D",
+    "text": "Because stored blades lose their pitch setting permanently."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-H-8083-31B, Chapter 1",
+    "note": "Rotor blades are precision components requiring careful handling and specified storage."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.A",
+    "locator": "FAA-S-ACS-1 AMA.XIV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Blades are stored supported as the manufacturer specifies, protected from damage and environment, because small defects become vibration and fatigue problems.",
+   "whyOthersAreWrong": {
+    "A": "Modern blades are metal/composite; the care requirement is about precision and fatigue, not rapid rotting.",
+    "C": "Paint is part of finish protection; balance is set by weight distribution, not color.",
+    "D": "Pitch is set at installation/rigging; storage concerns are support, protection from moisture, heat, and impact."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-009",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is dissymmetry of lift in forward flight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The advancing blade experiences higher relative airflow (and more lift) than the retreating blade, because of the helicopter's forward speed adding to one side and subtracting from the other."
+   },
+   {
+    "id": "B",
+    "text": "The left side of the disc always makes more lift than the right in a hover."
+   },
+   {
+    "id": "C",
+    "text": "Lift is greater at the blade tips than at the roots."
+   },
+   {
+    "id": "D",
+    "text": "The tail rotor produces more lift than the main rotor."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Dissymmetry of lift is the unequal lift between advancing and retreating blades in forward flight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Forward speed adds to the advancing blade's rotational speed and subtracts from the retreating blade's, unbalancing lift across the disc.",
+   "whyOthersAreWrong": {
+    "B": "In a hover with no wind the lift is symmetrical; dissymmetry arises with forward (or lateral) airflow.",
+    "C": "That spanwise variation exists but is not dissymmetry of lift, which is the advancing/retreating difference.",
+    "D": "The tail rotor's thrust is small and horizontal; it is not part of this definition."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-010",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does blade flapping compensate for dissymmetry of lift?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both blades flap up together to shed excess lift."
+   },
+   {
+    "id": "B",
+    "text": "The retreating blade flaps up to reduce its angle of attack further."
+   },
+   {
+    "id": "C",
+    "text": "The advancing blade flaps up, decreasing its angle of attack, and the retreating blade flaps down, increasing its angle of attack, equalizing lift across the disc."
+   },
+   {
+    "id": "D",
+    "text": "Flapping slows the rotor on the advancing side."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Flapping equalizes lift: advancing blade flaps up, retreating blade flaps down."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Flapping (plus cyclic feathering) is the rotor's built-in equalizer, balancing lift despite the airflow difference.",
+   "whyOthersAreWrong": {
+    "A": "Flapping is differential: up on the advancing side, down on the retreating side.",
+    "B": "That would worsen the imbalance; the retreating blade needs more angle of attack, gained by flapping down.",
+    "D": "Rotor RPM stays essentially constant; flapping changes angles of attack, not side speeds."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-011",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is effective translational lift (ETL)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The lift gained only at maximum cruise speed."
+   },
+   {
+    "id": "B",
+    "text": "The improved rotor efficiency, felt as extra lift, that occurs as the helicopter moves from a hover into forward flight (roughly 16-24 knots) and the rotor works in cleaner, more horizontal airflow."
+   },
+   {
+    "id": "C",
+    "text": "Lift produced by the tail rotor in forward flight."
+   },
+   {
+    "id": "D",
+    "text": "The extra lift from ground effect at liftoff."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Effective translational lift is the efficiency gain as the rotor moves into undisturbed airflow."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Passing through ETL, the nose tends to pitch up and roll slightly if uncorrected — a familiar training milestone.",
+   "whyOthersAreWrong": {
+    "A": "ETL is a low-speed transition phenomenon as induced flow decreases, not a top-speed effect.",
+    "C": "The tail rotor does not produce the ETL benefit; it is a main rotor airflow effect.",
+    "D": "Ground effect is a separate, height-dependent phenomenon; ETL comes from translational airflow through the disc."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-012",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between hovering in ground effect (IGE) and out of ground effect (OGE)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "IGE hover, within about one rotor diameter of the surface, needs less power because the surface restricts induced flow and reduces induced drag; OGE hover needs more power for the same weight."
+   },
+   {
+    "id": "B",
+    "text": "OGE hover needs less power because there is no surface interference."
+   },
+   {
+    "id": "C",
+    "text": "IGE and OGE power requirements are identical below 10,000 feet."
+   },
+   {
+    "id": "D",
+    "text": "Ground effect only applies to fixed-wing aircraft."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Ground effect reduces induced flow and power required when hovering near the surface."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Hover ceilings are published IGE and OGE precisely because ground effect changes the power required to hover.",
+   "whyOthersAreWrong": {
+    "B": "The opposite is true: ground effect helps the rotor, so OGE costs more power.",
+    "C": "The difference is significant and is charted in hover ceiling performance data.",
+    "D": "Helicopters experience strong ground effect, central to hover performance planning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-013",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is autorotation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The rotor spinning on the ground at flat pitch before takeoff."
+   },
+   {
+    "id": "B",
+    "text": "Automatic rotation of the tail rotor when the engine fails."
+   },
+   {
+    "id": "C",
+    "text": "A flight state in which the main rotor is driven by air flowing up through the disc during descent, with no engine power to the rotor, allowing a controlled descent and landing after power loss."
+   },
+   {
+    "id": "D",
+    "text": "A maneuver where the engine automatically restarts in flight."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "In autorotation, upward airflow through the disc keeps the rotor turning without engine power."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "In autorotation the freewheeling unit disconnects the engine, upward airflow sustains rotor RPM, and stored rotor energy cushions the touchdown.",
+   "whyOthersAreWrong": {
+    "A": "Ground idle spinning is not autorotation; the term is the power-off flight condition.",
+    "B": "The tail rotor is driven through the drive system in autorotation, but the term defines the main rotor's windmilling state.",
+    "D": "No automatic restart is involved; autorotation is an aerodynamic, pilot-flown descent."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-014",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is there no main-rotor torque reaction to counteract during a steady autorotation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the tail rotor automatically speeds up in autorotation."
+   },
+   {
+    "id": "B",
+    "text": "Because the fuselage is streamlined in a descent."
+   },
+   {
+    "id": "C",
+    "text": "Because collective is fully lowered, locking the fuselage to the rotor."
+   },
+   {
+    "id": "D",
+    "text": "Because the rotor is being driven by the airflow rather than by the engine, so the engine-to-rotor torque that twists the fuselage is absent."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "During autorotation there is no engine torque reaction because the rotor is airflow-driven."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "With the freewheeling unit disengaged, the fuselage no longer feels the reaction torque, changing pedal requirements in the descent.",
+   "whyOthersAreWrong": {
+    "A": "Tail rotor speed follows rotor RPM; the point is the driving torque itself is gone.",
+    "B": "Streamlining does not cancel torque; the torque vanishes because its source (engine drive) is disconnected.",
+    "C": "Lowered collective enables autorotation but does not lock anything; torque is absent because the rotor is windmilling."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-015",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does gyroscopic precession appear in helicopter rotor behavior?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A control input (or force) applied at one point of the disc produces its maximum effect about 90 degrees later in the direction of rotation, which is why swashplate inputs are phased ahead of the desired disc tilt."
+   },
+   {
+    "id": "B",
+    "text": "The disc tilts exactly where the force is applied, with no lag."
+   },
+   {
+    "id": "C",
+    "text": "Precession only affects the tail rotor, not the main disc."
+   },
+   {
+    "id": "D",
+    "text": "The rotor slows down whenever a control input is made."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Rotor control systems account for gyroscopic precession with about 90 degrees of phase lag."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Designers build the 90-degree phase lag into the control system so a forward cyclic input tilts the disc forward, not sideways.",
+   "whyOthersAreWrong": {
+    "B": "Precession displaces the response by roughly 90 degrees; control phasing exists because of it.",
+    "C": "Main rotor control phasing is a primary application of precession in helicopters.",
+    "D": "Precession concerns the direction of tilt response, not rotor speed changes."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-016",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the Coriolis effect on a helicopter rotor, and how is it accommodated?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is the tendency of the fuselage to drift sideways in a hover."
+   },
+   {
+    "id": "B",
+    "text": "It causes the compass to deviate in the rotor's magnetic field."
+   },
+   {
+    "id": "C",
+    "text": "As blades flap, their center of mass moves in and out, tending to speed up and slow down each blade (conservation of angular momentum); lead-lag hinges or blade flexing accommodate these hunting motions."
+   },
+   {
+    "id": "D",
+    "text": "It only occurs in autorotation."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "The Coriolis effect causes blade lead-lag motion as flapping changes blade radius."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The figure-skater effect on each flapping blade produces lead-lag (hunting) loads that articulated hubs absorb with drag hinges and dampers.",
+   "whyOthersAreWrong": {
+    "A": "Sideways drift is translating tendency; Coriolis concerns in-plane blade acceleration from flapping.",
+    "B": "Compass deviation is unrelated to this aerodynamic/structural effect.",
+    "D": "Coriolis forces occur whenever blades flap in normal powered flight as well."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-017",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.B",
+  "faaTopicTitle": "Helicopter Aerodynamics",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.B",
+    "title": "Helicopter Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is translating tendency, and how is it usually counteracted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The tendency to climb when forward speed increases through ETL."
+   },
+   {
+    "id": "B",
+    "text": "The helicopter's tendency to drift in the direction of tail rotor thrust (sideways in a hover), counteracted by rigging/design tilt of the main rotor or by the pilot holding slight lateral cyclic."
+   },
+   {
+    "id": "C",
+    "text": "The tendency of the nose to yaw left when power is applied."
+   },
+   {
+    "id": "D",
+    "text": "Drift caused by a mis-rigged collective."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Translating tendency is lateral drift caused by tail rotor thrust in a hover."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.B",
+    "locator": "FAA-S-ACS-1 AMA.XIV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Designers often tilt the mast or rig the controls slightly so the helicopter hovers level instead of hanging tilted against the drift.",
+   "whyOthersAreWrong": {
+    "A": "That pitch/climb behavior is associated with translational lift, not tail-rotor drift.",
+    "C": "Yaw with power is torque effect, countered by the antitorque system itself — translating tendency is the lateral drift its thrust causes.",
+    "D": "Collective rigging affects vertical response; lateral drift in a hover is the tail rotor thrust effect."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-018",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.C",
+  "faaTopicTitle": "Rotorcraft Controls, Tracking and Vibration",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.C",
+    "title": "Rotorcraft Controls, Tracking and Vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the collective pitch control do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It tilts the swashplate to move the helicopter in a chosen direction."
+   },
+   {
+    "id": "B",
+    "text": "It changes tail rotor pitch for yaw control."
+   },
+   {
+    "id": "C",
+    "text": "It adjusts engine RPM only, with no blade pitch change."
+   },
+   {
+    "id": "D",
+    "text": "It changes the pitch of all main rotor blades simultaneously and equally, controlling the total lift (climb and descent)."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "The collective changes all blade pitches together to control lift."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-S-ACS-1 AMA.XIV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Raising the collective increases pitch (and power via the correlator/governor) to climb; lowering it reduces lift to descend.",
+   "whyOthersAreWrong": {
+    "A": "Tilting the disc for directional movement is the cyclic's function.",
+    "B": "Yaw is controlled by the antitorque pedals, not the collective.",
+    "C": "The collective directly changes blade pitch; throttle/governor correlation accompanies it."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-019",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.C",
+  "faaTopicTitle": "Rotorcraft Controls, Tracking and Vibration",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.C",
+    "title": "Rotorcraft Controls, Tracking and Vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the cyclic pitch control do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It changes blade pitch cyclically as blades rotate, tilting the rotor disc (through the swashplate) to move the helicopter in the direction the control is pushed."
+   },
+   {
+    "id": "B",
+    "text": "It raises and lowers all blades' pitch at once."
+   },
+   {
+    "id": "C",
+    "text": "It controls only the tail rotor pitch."
+   },
+   {
+    "id": "D",
+    "text": "It sets engine RPM for takeoff."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "The cyclic tilts the rotor disc via cyclic pitch change to control horizontal movement."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-S-ACS-1 AMA.XIV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Cyclic feathering tilts the tip-path plane; the fuselage follows the disc, producing horizontal movement.",
+   "whyOthersAreWrong": {
+    "B": "Simultaneous pitch change is the collective; the cyclic varies pitch around the rotation cycle.",
+    "C": "Tail rotor pitch is set by the pedals through their own control path.",
+    "D": "RPM is governed by the throttle/governor system, not the cyclic."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-020",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.C",
+  "faaTopicTitle": "Rotorcraft Controls, Tracking and Vibration",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.C",
+    "title": "Rotorcraft Controls, Tracking and Vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the swashplate assembly?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It drives the tail rotor through the tail boom."
+   },
+   {
+    "id": "B",
+    "text": "It supports the main transmission on the airframe."
+   },
+   {
+    "id": "C",
+    "text": "It transfers stationary control inputs from the cockpit into rotating pitch changes at the blades, through its non-rotating and rotating rings connected by pitch links."
+   },
+   {
+    "id": "D",
+    "text": "It balances the rotor blades during tracking."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "The swashplate converts cockpit control inputs into blade pitch changes."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-S-ACS-1 AMA.XIV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The swashplate slides (collective) and tilts (cyclic) while its upper ring rotates with the mast — the mechanical bridge between cockpit and rotor.",
+   "whyOthersAreWrong": {
+    "A": "The tail rotor is driven by a shaft/gearboxes; the swashplate is in the main rotor control path.",
+    "B": "The transmission is mounted separately; the swashplate surrounds the mast for control transfer.",
+    "D": "Tracking uses adjustments at pitch links/blade tabs, not a balancing function of the swashplate."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-021",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.C",
+  "faaTopicTitle": "Rotorcraft Controls, Tracking and Vibration",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.C",
+    "title": "Rotorcraft Controls, Tracking and Vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On helicopters without a full governor, what does the throttle correlator do as the collective is raised?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It decreases throttle to prevent overspeed when climbing."
+   },
+   {
+    "id": "B",
+    "text": "It automatically increases throttle (engine power) in coordination with the collective increase, helping maintain rotor RPM."
+   },
+   {
+    "id": "C",
+    "text": "It disconnects the engine from the rotor."
+   },
+   {
+    "id": "D",
+    "text": "It adjusts tail rotor pitch with power changes."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "A throttle correlator adds power as collective is raised to help maintain rotor RPM."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-S-ACS-1 AMA.XIV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Correlators and governors exist because rotor RPM must stay in a narrow band while collective changes load the rotor.",
+   "whyOthersAreWrong": {
+    "A": "Climbing demands more power; the correlator adds throttle as collective rises.",
+    "C": "Disconnection is the freewheeling unit's role during power loss, not the correlator's.",
+    "D": "Antitorque compensation with power is via pedals/control mixing, not the throttle correlator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-022",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.C",
+  "faaTopicTitle": "Rotorcraft Controls, Tracking and Vibration",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.C",
+    "title": "Rotorcraft Controls, Tracking and Vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What do the antitorque pedals control?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Main rotor blade pitch."
+   },
+   {
+    "id": "B",
+    "text": "Engine throttle position."
+   },
+   {
+    "id": "C",
+    "text": "The angle of the horizontal stabilizer."
+   },
+   {
+    "id": "D",
+    "text": "Tail rotor blade pitch (or equivalent yaw control), changing antitorque thrust to point the nose left or right."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Antitorque pedals vary tail rotor pitch to control yaw."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-S-ACS-1 AMA.XIV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Pedal inputs change tail rotor thrust to oppose torque and to maneuver in yaw, coordinated with power changes.",
+   "whyOthersAreWrong": {
+    "A": "Main rotor pitch is set by collective and cyclic; pedals act on the antitorque system.",
+    "B": "Throttle is on the collective twist grip (or governor-controlled), not the pedals.",
+    "C": "Stabilizer incidence is fixed or scheduled by design, not pedal-controlled."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-023",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.C",
+  "faaTopicTitle": "Rotorcraft Controls, Tracking and Vibration",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.C",
+    "title": "Rotorcraft Controls, Tracking and Vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is blade tracking, and what does the flag-and-pole (or modern electronic) method check?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tracking checks that all blade tips follow the same path (tip plane) in flight; the flag-and-pole method marks each blade tip's height on a target so out-of-track blades can be identified and adjusted."
+   },
+   {
+    "id": "B",
+    "text": "It checks that blade serial numbers match the hub positions."
+   },
+   {
+    "id": "C",
+    "text": "It measures blade chord length for balance records."
+   },
+   {
+    "id": "D",
+    "text": "It verifies the rotor turns at the correct RPM."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Blade tracking ensures all blade tips rotate in the same plane to minimize vibration."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-S-ACS-1 AMA.XIV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Out-of-track blades cause vertical (once-per-rev) vibration; tracking adjustments use pitch links and trim tabs per the maintenance manual.",
+   "whyOthersAreWrong": {
+    "B": "Serial position records matter for configuration, but tracking is about the tip path in rotation.",
+    "C": "Chord measurement is not tracking; tracking compares tip heights/paths.",
+    "D": "RPM is read on the tachometer; tracking is a geometric/vibration adjustment."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-024",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.C",
+  "faaTopicTitle": "Rotorcraft Controls, Tracking and Vibration",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.C",
+    "title": "Rotorcraft Controls, Tracking and Vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A helicopter develops a strong low-frequency, once-per-revolution vertical vibration. Which cause is most likely?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A high-frequency engine accessory failure."
+   },
+   {
+    "id": "B",
+    "text": "A mis-rigged throttle correlator."
+   },
+   {
+    "id": "C",
+    "text": "A rotor out of track or out of balance — a blade not following the same tip path or a mass imbalance in the rotating system."
+   },
+   {
+    "id": "D",
+    "text": "Low transmission oil quantity alone."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Low-frequency 1-per-rev vibration typically indicates rotor track or balance problems."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-S-ACS-1 AMA.XIV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Vibration frequency is the diagnostic key: main-rotor problems appear at low, per-revolution frequencies; engine/turbine problems at high frequencies.",
+   "whyOthersAreWrong": {
+    "A": "Accessory failures produce high-frequency vibration, not a 1-per-rev vertical bounce.",
+    "B": "Correlator rigging affects RPM control, not rotor track vibration.",
+    "D": "Low oil is serious for the gearbox but does not characteristically produce a 1-per-rev vertical vibration."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-AIR-14-025",
+  "ratingCode": "AMA",
+  "examCode": "FAA-AIR",
+  "faaSectionCode": "AMA.XIV",
+  "faaSectionTitle": "Rotorcraft Fundamentals",
+  "faaTopicCode": "AMA.XIV.C",
+  "faaTopicTitle": "Rotorcraft Controls, Tracking and Vibration",
+  "topicPath": [
+   {
+    "code": "AMA.XIV",
+    "title": "Rotorcraft Fundamentals"
+   },
+   {
+    "code": "AMA.XIV.C",
+    "title": "Rotorcraft Controls, Tracking and Vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are helicopter vibrations generally categorized for troubleshooting?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the color of the warning placard displayed."
+   },
+   {
+    "id": "B",
+    "text": "By frequency — low (main rotor, per-revolution), medium (engine/fans, several per revolution), and high (turbine/accessory, very high frequency) — which points the mechanic to the source system."
+   },
+   {
+    "id": "C",
+    "text": "By whether they occur on Tuesdays or weekends."
+   },
+   {
+    "id": "D",
+    "text": "Only by pilot opinion, with no measurement possible."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-H-8083-31B, Chapter 2",
+    "note": "Helicopter vibrations are categorized by frequency to identify the source system."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMA Area XIV - Rotorcraft Fundamentals",
+    "topic": "AMA.XIV.C",
+    "locator": "FAA-S-ACS-1 AMA.XIV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Matching measured frequency to rotating-component speeds is the standard first step in helicopter vibration troubleshooting.",
+   "whyOthersAreWrong": {
+    "A": "No placard color system categorizes vibration; frequency analysis does.",
+    "C": "Scheduling is irrelevant; the rotating source's frequency is the diagnostic.",
+    "D": "Vibration can be measured with test equipment and charted against known source frequencies."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

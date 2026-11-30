@@ -38,6 +38,14 @@ const LICENCE_LABEL: Record<string, string> = {
   regs: 'REGS',
 };
 
+// FAA One (LIVE 30/nov/2026): as três provas escritas — mapa próprio pra
+// a linha de estado da porta não se misturar com a do AME.
+const FAA_LICENCE_LABEL: Record<string, string> = {
+  'faa-general': 'General',
+  'faa-airframe': 'Airframe',
+  'faa-powerplant': 'Powerplant',
+};
+
 function fill(template: string, vars: Record<string, string | number>): string {
   let s = template;
   for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
@@ -128,6 +136,19 @@ export default function ChooserDoors({
       ? fill(t('chAmeActive'), { list: premiumLicences.map((id) => LICENCE_LABEL[id]).join(', ') })
       : t('chAmeFree');
 
+  // Estado real da porta FAA: provas com plano pago, mesma fonte.
+  const faaPremium = state
+    ? Object.keys(FAA_LICENCE_LABEL).filter((id) => {
+        const plan = state.licenseEntitlements?.[id]?.plan;
+        return plan && plan !== 'basic';
+      })
+    : [];
+  const faaState = !state
+    ? '\u00a0'
+    : faaPremium.length > 0
+      ? fill(t('chAmeActive'), { list: faaPremium.map((id) => FAA_LICENCE_LABEL[id]).join(', ') })
+      : t('chAmeFree');
+
   // Estado real da porta FAM: cursos com premium no mapa de produtos.
   const famOwned = state
     ? FAM_COURSES.filter((c) => state.products?.[c.product] === 'premium').length
@@ -188,13 +209,14 @@ export default function ChooserDoors({
         </DoorShell>
       </Link>
 
-      {/* FAA One — em breve (porta visível, sem clique) */}
-      <div aria-disabled="true">
-        <DoorShell muted>
-          <DoorHead emblem={<Medallion src="/emblems/faa.png" alt="FAA One" />} name="FAA One" badge={t('fmComingSoon')} />
+      {/* FAA One — no ar (30/nov/2026) */}
+      <Link href={ROUTES.faa} className="block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead emblem={<Medallion src="/emblems/faa.png" alt="FAA One" />} name="FAA One" />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
+          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{faaState}</p>
         </DoorShell>
-      </div>
+      </Link>
 
       {/* ANAC One — em breve */}
       <div aria-disabled="true">

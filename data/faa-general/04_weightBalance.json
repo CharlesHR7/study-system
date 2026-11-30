@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "FAA-GEN-04-001",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In weight and balance terms, the datum is",
+  "options": [
+   {
+    "id": "A",
+    "text": "an imaginary vertical reference plane from which all horizontal distances (arms) are measured."
+   },
+   {
+    "id": "B",
+    "text": "the point where the aircraft balances."
+   },
+   {
+    "id": "C",
+    "text": "the heaviest point of the airframe."
+   },
+   {
+    "id": "D",
+    "text": "the line through both main landing gear axles."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "The datum is an imaginary vertical plane from which arms are measured."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The datum is a manufacturer-selected imaginary vertical plane; every arm is the horizontal distance from that plane to the item being considered.",
+   "whyOthersAreWrong": {
+    "B": "The point where the aircraft balances is the center of gravity, not the datum.",
+    "C": "The datum is a reference plane, not a structural weight point.",
+    "D": "The gear axle line is one possible datum location on some aircraft, but the datum is defined as the reference plane itself, wherever the manufacturer places it."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-002",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The arm of an item is defined as",
+  "options": [
+   {
+    "id": "A",
+    "text": "its weight multiplied by its moment."
+   },
+   {
+    "id": "B",
+    "text": "the distance between the front and rear seats."
+   },
+   {
+    "id": "C",
+    "text": "the horizontal distance from the datum to the item's center of gravity."
+   },
+   {
+    "id": "D",
+    "text": "the length of the fuselage."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Arm is the horizontal distance from the datum to the item."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Arm is simply a distance: the horizontal measurement, in inches, from the datum to the center of gravity of the item.",
+   "whyOthersAreWrong": {
+    "A": "Weight multiplied by arm gives the moment, not the arm.",
+    "B": "Seat spacing is not a weight and balance definition; each seat has its own arm from the datum.",
+    "D": "Fuselage length is a dimension of the aircraft, not the arm of a specific item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-003",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The moment of an item is calculated by",
+  "options": [
+   {
+    "id": "A",
+    "text": "dividing its weight by its arm."
+   },
+   {
+    "id": "B",
+    "text": "multiplying its weight by its arm."
+   },
+   {
+    "id": "C",
+    "text": "adding its weight and its arm."
+   },
+   {
+    "id": "D",
+    "text": "multiplying its weight by the total aircraft weight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Moment equals weight times arm, in inch-pounds."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Moment = weight × arm, expressed in inch-pounds (or pound-inches). Total moment divided by total weight gives the CG location.",
+   "whyOthersAreWrong": {
+    "A": "Dividing weight by arm produces a meaningless value in weight and balance work.",
+    "C": "Adding weight and arm mixes unlike units and is never used.",
+    "D": "Total aircraft weight is used later, when the CG is found by dividing total moment by total weight."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-004",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Empty weight of an aircraft, as used in weight and balance records, includes",
+  "options": [
+   {
+    "id": "A",
+    "text": "the crew, passengers, and baggage."
+   },
+   {
+    "id": "B",
+    "text": "full usable fuel and all cargo."
+   },
+   {
+    "id": "C",
+    "text": "only the bare airframe structure."
+   },
+   {
+    "id": "D",
+    "text": "the airframe, engines, and fixed equipment, plus unusable fuel and full engine oil as specified."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Empty weight includes fixed equipment, unusable fuel, and full oil."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Empty weight includes the airframe, powerplants, and fixed equipment, and by definition includes unusable fuel and full engine oil (undrainable oil), as established when the aircraft is weighed and from the equipment list.",
+   "whyOthersAreWrong": {
+    "A": "Crew, passengers, and baggage are useful load items, not part of empty weight.",
+    "B": "Usable fuel and cargo are useful load; only unusable fuel is in empty weight.",
+    "C": "Empty weight is more than the bare structure: engines and fixed equipment are included."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-005",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Useful load is the difference between",
+  "options": [
+   {
+    "id": "A",
+    "text": "empty weight and zero fuel weight."
+   },
+   {
+    "id": "B",
+    "text": "maximum takeoff weight and empty weight."
+   },
+   {
+    "id": "C",
+    "text": "ramp weight and landing weight."
+   },
+   {
+    "id": "D",
+    "text": "payload and fuel weight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Useful load is maximum takeoff weight minus empty weight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Useful load = maximum takeoff (gross) weight − empty weight. It is the weight available for crew, passengers, baggage, cargo, and usable fuel.",
+   "whyOthersAreWrong": {
+    "A": "Zero fuel weight is the weight of the aircraft with everything except usable fuel; it is not used to define useful load.",
+    "C": "Ramp and landing weights are operating limits, not the definition of useful load.",
+    "D": "Payload (passengers/cargo) plus fuel together make up the useful load; their difference is not."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-006",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An item located forward of the datum has",
+  "options": [
+   {
+    "id": "A",
+    "text": "a positive arm and positive moment on all aircraft."
+   },
+   {
+    "id": "B",
+    "text": "no effect on the CG."
+   },
+   {
+    "id": "C",
+    "text": "an arm measured only in feet."
+   },
+   {
+    "id": "D",
+    "text": "a negative arm, which produces a negative moment."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Arms forward of the datum are negative; aft are positive."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "By convention, distances aft of the datum are positive and distances forward of the datum are negative, so a forward item carries a negative arm and a negative moment in the computation.",
+   "whyOthersAreWrong": {
+    "A": "Forward items are negative whenever the datum is not at the extreme nose of the aircraft.",
+    "B": "Every item's moment, positive or negative, affects the total moment and therefore the CG.",
+    "C": "Arms are recorded in inches in U.S. weight and balance practice."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-007",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Mean aerodynamic chord (MAC) is best described as",
+  "options": [
+   {
+    "id": "A",
+    "text": "the chord of an imaginary rectangular wing with the same aerodynamic characteristics as the actual wing, used to express CG position as a percentage."
+   },
+   {
+    "id": "B",
+    "text": "the average distance between the two wingtips."
+   },
+   {
+    "id": "C",
+    "text": "the arm of the fuel tanks."
+   },
+   {
+    "id": "D",
+    "text": "a line drawn through the fuselage datum."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "MAC is the equivalent rectangular wing chord used for %MAC CG expression."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "MAC is the chord of an equivalent rectangular wing; CG limits for many aircraft are stated as a percentage of MAC measured aft of its leading edge (LEMAC).",
+   "whyOthersAreWrong": {
+    "B": "The distance between wingtips is the wingspan, not the MAC.",
+    "C": "Tank arms are ordinary station measurements and are unrelated to the MAC definition.",
+    "D": "The MAC is a wing reference, independent of the fuselage datum line."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-008",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Maximum zero fuel weight (MZFW) limits the aircraft so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aircraft may never carry fuel."
+   },
+   {
+    "id": "B",
+    "text": "fuel must be burned before passengers board."
+   },
+   {
+    "id": "C",
+    "text": "the weight of the aircraft plus all load except usable fuel does not exceed a structural limit, ensuring fuel in the wing tanks provides required bending relief."
+   },
+   {
+    "id": "D",
+    "text": "the landing gear can be retracted."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "MZFW caps all weight except usable fuel for wing structural protection."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "MZFW is a structural limit: everything except usable fuel must stay at or below it, because fuel carried in the wings relieves wing bending; load in the fuselage does not.",
+   "whyOthersAreWrong": {
+    "A": "The aircraft obviously carries fuel; MZFW excludes only the usable fuel portion from that particular limit.",
+    "B": "Boarding order is an operational matter, not the purpose of MZFW.",
+    "D": "Gear retraction is unrelated to the zero fuel weight limit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-009",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft's CG range (CG envelope limits) is found in",
+  "options": [
+   {
+    "id": "A",
+    "text": "the mechanic's personal notes."
+   },
+   {
+    "id": "B",
+    "text": "the fuel placard at the filler cap only."
+   },
+   {
+    "id": "C",
+    "text": "the tire data plate."
+   },
+   {
+    "id": "D",
+    "text": "the Type Certificate Data Sheet and the aircraft's approved weight and balance documents."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "CG limits and datum are published in the TCDS and approved W&B data."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The approved CG limits, maximum weights, datum location, and leveling means are published in the Type Certificate Data Sheet (TCDS) and carried into the aircraft's weight and balance records and flight manual.",
+   "whyOthersAreWrong": {
+    "A": "Personal notes are not approved data and cannot establish CG limits.",
+    "B": "Fuel placards state fuel type and capacity, not CG limits.",
+    "C": "Tire data concerns tire pressure and size, not the CG envelope."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-010",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.A",
+  "faaTopicTitle": "Theory and Terminology",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.A",
+    "title": "Theory and Terminology"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the datum is placed at the nose of the aircraft, then",
+  "options": [
+   {
+    "id": "A",
+    "text": "all arms will be positive, which simplifies computation and reduces sign errors."
+   },
+   {
+    "id": "B",
+    "text": "all arms will be negative."
+   },
+   {
+    "id": "C",
+    "text": "moments cannot be computed."
+   },
+   {
+    "id": "D",
+    "text": "the CG will always be at the datum."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "A nose datum makes all arms positive."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.A",
+    "locator": "FAA-S-ACS-1 AMG.IV.A",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Manufacturers often place the datum at or ahead of the nose so every item lies aft of it; all arms and moments are then positive, simplifying the math.",
+   "whyOthersAreWrong": {
+    "B": "With the datum at the nose, items are aft of it and therefore positive, not negative.",
+    "C": "Moments are computed exactly the same way, weight times arm.",
+    "D": "The CG is wherever the total moment divided by total weight places it, well aft of a nose datum."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-011",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before weighing an aircraft, it must be prepared by",
+  "options": [
+   {
+    "id": "A",
+    "text": "loading it with a typical passenger load."
+   },
+   {
+    "id": "B",
+    "text": "filling all fuel tanks completely in every case."
+   },
+   {
+    "id": "C",
+    "text": "cleaning it, removing loose equipment not on the equipment list, and configuring fluids to the specified condition."
+   },
+   {
+    "id": "D",
+    "text": "removing the engines."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Prepare the aircraft clean, per the equipment list, fluids at the specified condition."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Weighing preparation follows the manufacturer/TCDS instructions: the aircraft is clean and dry, loose items are removed, equipment matches the equipment list, and fluids are drained or serviced to the defined condition (fuel typically drained to unusable, oil full).",
+   "whyOthersAreWrong": {
+    "A": "Passengers and cargo are never aboard during an empty-weight weighing.",
+    "B": "Fuel is normally drained down to the unusable quantity, not filled, unless the procedure specifies otherwise with a later deduction.",
+    "D": "Engines are part of empty weight and remain installed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-012",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During weighing, the aircraft must be leveled",
+  "options": [
+   {
+    "id": "A",
+    "text": "by eye from the front."
+   },
+   {
+    "id": "B",
+    "text": "using the leveling means specified by the manufacturer, such as leveling lugs, a plumb bob, or a spirit level at specified points."
+   },
+   {
+    "id": "C",
+    "text": "only after the weights are recorded."
+   },
+   {
+    "id": "D",
+    "text": "with the nose gear fully extended on a ramp outdoors in the wind."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Level the aircraft with the manufacturer's specified leveling means, indoors."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Accurate weights and arms require the aircraft in its specified level flight attitude, established with the manufacturer's leveling means; weighing is done indoors, out of wind, so scale readings are stable.",
+   "whyOthersAreWrong": {
+    "A": "Eyeballing cannot achieve the accuracy required for CG determination.",
+    "C": "Leveling must be established before readings are taken; leveling afterward invalidates them.",
+    "D": "Wind disturbs scale readings, which is why weighing is performed inside a closed hangar."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-013",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Weight and balance records for an aircraft must be updated when",
+  "options": [
+   {
+    "id": "A",
+    "text": "equipment is installed or removed, or a change affects weight or CG, with the change recorded in the permanent records/equipment list."
+   },
+   {
+    "id": "B",
+    "text": "the aircraft is washed."
+   },
+   {
+    "id": "C",
+    "text": "the pilot changes."
+   },
+   {
+    "id": "D",
+    "text": "every 100 hours regardless of changes."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Update W&B records and the equipment list after any weight-affecting change."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Any alteration or equipment change that affects weight or balance must be computed and recorded: revised empty weight, empty CG, and the equipment list are kept current in the aircraft's permanent records.",
+   "whyOthersAreWrong": {
+    "B": "Washing does not change the recorded empty weight or equipment.",
+    "C": "Crew identity does not alter the aircraft's empty weight records.",
+    "D": "The trigger is a weight/CG-affecting change, not a fixed flight-hour interval."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-014",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The equipment list for an aircraft is important to weight and balance because it",
+  "options": [
+   {
+    "id": "A",
+    "text": "lists the tools in the mechanic's box."
+   },
+   {
+    "id": "B",
+    "text": "replaces the Type Certificate Data Sheet."
+   },
+   {
+    "id": "C",
+    "text": "identifies every item of equipment installed, with its weight and arm, so the empty weight and CG can be verified or recomputed."
+   },
+   {
+    "id": "D",
+    "text": "is only used by the parts department."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "The equipment list records installed items with weight and arm."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The equipment list records each installed item, its weight, and its arm; adding or removing items on the list is how empty weight and empty-weight CG are maintained between weighings.",
+   "whyOthersAreWrong": {
+    "A": "The list covers aircraft equipment, not the mechanic's tools.",
+    "B": "The TCDS remains the certification source for limits and datum; the equipment list applies that data to one specific aircraft.",
+    "D": "It is a working weight and balance document used by mechanics and operators, not just parts staff."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-015",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is weighed with the following nose gear result: scale reading 340 lb, tare 20 lb. The net nose gear weight is",
+  "options": [
+   {
+    "id": "A",
+    "text": "360 lb."
+   },
+   {
+    "id": "B",
+    "text": "320 lb."
+   },
+   {
+    "id": "C",
+    "text": "340 lb."
+   },
+   {
+    "id": "D",
+    "text": "300 lb."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Subtract tare from the scale reading to get net weight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Net = reading − tare = 340 − 20 = 320 lb. Tare (such as a chock or jack pad on the platform) is never part of the aircraft's weight.",
+   "whyOthersAreWrong": {
+    "A": "360 lb adds the tare instead of subtracting it.",
+    "C": "340 lb ignores the tare entirely.",
+    "D": "300 lb subtracts the tare twice."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-016",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The tare weight recorded during weighing refers to",
+  "options": [
+   {
+    "id": "A",
+    "text": "the weight of the fuel drained from the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "the weight of the mechanics standing nearby."
+   },
+   {
+    "id": "C",
+    "text": "the manufacturer's original empty weight."
+   },
+   {
+    "id": "D",
+    "text": "the weight of equipment placed on the scales with the aircraft, such as chocks, jacks, or supports, which must be subtracted."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Tare is non-aircraft weight on the scales, subtracted from readings."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Tare is anything on the scale besides the aircraft itself, for example jack pads or chocks resting on the platform; it is weighed and subtracted to get the net aircraft weight at each point.",
+   "whyOthersAreWrong": {
+    "A": "Drained fuel is accounted for by the weighing configuration, not as tare.",
+    "B": "People must be clear of the scales entirely; their weight is never a tare entry.",
+    "C": "The original empty weight is a record value, not tare."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-017",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When platform scales are used, the weight at each gear is found by",
+  "options": [
+   {
+    "id": "A",
+    "text": "adding the tare to the scale reading."
+   },
+   {
+    "id": "B",
+    "text": "subtracting the tare weight from the scale reading at that point."
+   },
+   {
+    "id": "C",
+    "text": "dividing the total by three regardless of readings."
+   },
+   {
+    "id": "D",
+    "text": "using only the nose gear reading."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Net weight equals scale reading minus tare at each point."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Net weight at each weighing point = scale reading − tare at that point. The net weights are then summed and their moments computed about the datum.",
+   "whyOthersAreWrong": {
+    "A": "Tare must be removed from the reading, not added to it.",
+    "C": "Each gear carries a different load; dividing evenly would falsify both weight and CG.",
+    "D": "All weighing points are required; the nose gear alone cannot establish weight or CG."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-018",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which document establishes the datum location, CG range, and maximum weights that the weighing results must be checked against?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft registration certificate."
+   },
+   {
+    "id": "B",
+    "text": "The mechanic's certificate."
+   },
+   {
+    "id": "C",
+    "text": "The fuel receipt."
+   },
+   {
+    "id": "D",
+    "text": "The Type Certificate Data Sheet (TCDS)."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "The TCDS establishes datum, CG range, and weight limits."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The TCDS is the certification document listing the datum, leveling means, CG limits, and weight limits for the model; weighing results and records are validated against it.",
+   "whyOthersAreWrong": {
+    "A": "The registration certificate identifies ownership and registration, not engineering limits.",
+    "B": "A mechanic certificate authorizes the person, not the aircraft's limits.",
+    "C": "A fuel receipt documents a purchase only."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-019",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.B",
+  "faaTopicTitle": "Weighing Procedures and Documentation",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.B",
+    "title": "Weighing Procedures and Documentation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If weighing shows the empty-weight CG is outside the approved empty CG range but the loaded CG can still be kept within limits for all operations, the correct action is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "follow the manufacturer's and TCDS provisions: some aircraft permit operation when the loaded CG stays within limits for every loading condition, and the condition must be documented and placarded as required."
+   },
+   {
+    "id": "B",
+    "text": "ignore the empty CG because only loaded CG matters in all cases."
+   },
+   {
+    "id": "C",
+    "text": "falsify the weighing sheet to match the range."
+   },
+   {
+    "id": "D",
+    "text": "remove the datum from the records."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Disposition an out-of-range empty CG with approved data and documentation."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.B",
+    "locator": "FAA-S-ACS-1 AMG.IV.B",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Some aircraft have no separate empty CG limit problem if it can be shown the CG remains within the approved range under every possible loading condition; where the data requires it, ballast or loading restrictions are applied and documented. Records are never falsified.",
+   "whyOthersAreWrong": {
+    "B": "An out-of-range empty CG cannot simply be ignored; it must be dispositioned with approved data.",
+    "C": "Falsifying records is illegal and grounds for certificate action.",
+    "D": "The datum is fixed by the manufacturer and cannot be removed from the records."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-020",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An item weighing 150 lb is located at an arm of 80 inches. Its moment is",
+  "options": [
+   {
+    "id": "A",
+    "text": "1,200 in-lb."
+   },
+   {
+    "id": "B",
+    "text": "230 in-lb."
+   },
+   {
+    "id": "C",
+    "text": "12,000 in-lb."
+   },
+   {
+    "id": "D",
+    "text": "70 in-lb."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Moment = weight × arm."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Moment = weight × arm = 150 × 80 = 12,000 in-lb.",
+   "whyOthersAreWrong": {
+    "A": "1,200 in-lb would be 150 × 8; the arm is 80 inches.",
+    "B": "230 is the sum of weight and arm, which is not a moment.",
+    "D": "70 comes from subtracting the arm from the weight, which has no meaning here."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-021",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two items rest on a beam: 800 lb at arm 30 in and 400 lb at arm 60 in. The CG of the combined load is at arm",
+  "options": [
+   {
+    "id": "A",
+    "text": "45 in."
+   },
+   {
+    "id": "B",
+    "text": "35 in."
+   },
+   {
+    "id": "C",
+    "text": "50 in."
+   },
+   {
+    "id": "D",
+    "text": "40 in."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "CG = total moment divided by total weight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Moments: 800 × 30 = 24,000 and 400 × 60 = 24,000. Total moment = 48,000 in-lb; total weight = 1,200 lb. CG = 48,000 ÷ 1,200 = 40 in.",
+   "whyOthersAreWrong": {
+    "A": "45 in is the unweighted average of the two arms, which ignores that the weights differ.",
+    "B": "35 in would require a total moment of 42,000 in-lb, which the numbers do not produce.",
+    "C": "50 in would require a total moment of 60,000 in-lb."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-022",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Baggage weighing 50 lb is loaded at arm 95 in. The moment added to the aircraft is",
+  "options": [
+   {
+    "id": "A",
+    "text": "4,750 in-lb."
+   },
+   {
+    "id": "B",
+    "text": "145 in-lb."
+   },
+   {
+    "id": "C",
+    "text": "475 in-lb."
+   },
+   {
+    "id": "D",
+    "text": "9,500 in-lb."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Moment is weight times arm: 50 × 95 = 4,750 in-lb."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Moment = 50 × 95 = 4,750 in-lb.",
+   "whyOthersAreWrong": {
+    "B": "145 is the sum of the weight and arm, not their product.",
+    "C": "475 drops a zero; 50 × 95 = 4,750.",
+    "D": "9,500 doubles the correct product, as if the baggage weighed 100 lb."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-023",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft has the following loading: empty weight 1,200 lb at arm 40 in; pilot 170 lb at arm 37 in; fuel 240 lb at arm 48 in. The loaded CG is",
+  "options": [
+   {
+    "id": "A",
+    "text": "39.2 in."
+   },
+   {
+    "id": "B",
+    "text": "41.7 in."
+   },
+   {
+    "id": "C",
+    "text": "40.9 in."
+   },
+   {
+    "id": "D",
+    "text": "42.5 in."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Sum weights and moments, then divide total moment by total weight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Moments: 1,200 × 40 = 48,000; 170 × 37 = 6,290; 240 × 48 = 11,520. Total weight = 1,610 lb; total moment = 65,810 in-lb. CG = 65,810 ÷ 1,610 = 40.9 in.",
+   "whyOthersAreWrong": {
+    "A": "39.2 in results from understating the fuel moment; the fuel contributes 11,520 in-lb.",
+    "B": "41.7 in would require a total moment near 67,137 in-lb, more than the items produce.",
+    "D": "42.5 in would require a total moment of 68,425 in-lb, well above the actual 65,810."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-024",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A radio weighing 20 lb is mounted 15 inches forward of the datum. Its moment is",
+  "options": [
+   {
+    "id": "A",
+    "text": "300 in-lb."
+   },
+   {
+    "id": "B",
+    "text": "−300 in-lb."
+   },
+   {
+    "id": "C",
+    "text": "−35 in-lb."
+   },
+   {
+    "id": "D",
+    "text": "5 in-lb."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Forward-of-datum items produce negative moments."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "The arm is −15 in because the item is forward of the datum. Moment = 20 × (−15) = −300 in-lb. The negative sign must be carried into the total moment.",
+   "whyOthersAreWrong": {
+    "A": "+300 drops the sign; a forward-of-datum item must reduce the total moment.",
+    "C": "−35 adds the weight and arm values, which is not a moment computation.",
+    "D": "5 comes from dividing or subtracting the values, neither of which computes a moment."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-025",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft's total moment is 98,400 in-lb at a total weight of 2,400 lb, and the approved CG range is 36 to 40 inches. The CG is",
+  "options": [
+   {
+    "id": "A",
+    "text": "41.0 in, aft of the approved range."
+   },
+   {
+    "id": "B",
+    "text": "40.0 in, exactly at the aft limit."
+   },
+   {
+    "id": "C",
+    "text": "39.0 in, within the range."
+   },
+   {
+    "id": "D",
+    "text": "42.0 in, aft of the approved range."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Compare the computed CG against both limits of the approved range."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "CG = 98,400 ÷ 2,400 = 41.0 in. The aft limit is 40 in, so this loading places the CG 1.0 inch behind the approved range and must be corrected before flight.",
+   "whyOthersAreWrong": {
+    "B": "40.0 in would require a total moment of 96,000 in-lb.",
+    "C": "39.0 in would require a total moment of 93,600 in-lb.",
+    "D": "42.0 in would require a total moment of 100,800 in-lb; the actual CG is 41.0 in."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-026",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Using a moment index with a reduction factor of 100, a total moment of 84,500 in-lb is expressed as an index of",
+  "options": [
+   {
+    "id": "A",
+    "text": "84.5."
+   },
+   {
+    "id": "B",
+    "text": "8,450."
+   },
+   {
+    "id": "C",
+    "text": "845."
+   },
+   {
+    "id": "D",
+    "text": "84,500."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Index units are moments divided by a constant such as 100 or 1,000."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Index = moment ÷ reduction factor = 84,500 ÷ 100 = 845. Index units shrink large moment numbers to a convenient size for charts and forms; the CG is recovered by reversing the same factor.",
+   "whyOthersAreWrong": {
+    "A": "84.5 would be the index for a reduction factor of 1,000, not 100.",
+    "B": "8,450 divides by 10 only.",
+    "D": "84,500 is the unreduced moment itself."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-027",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The leading edge of the MAC (LEMAC) is at station 120 in and the MAC is 60 in long. A CG at station 141 in is located at",
+  "options": [
+   {
+    "id": "A",
+    "text": "25% MAC."
+   },
+   {
+    "id": "B",
+    "text": "35% MAC."
+   },
+   {
+    "id": "C",
+    "text": "41% MAC."
+   },
+   {
+    "id": "D",
+    "text": "21% MAC."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "%MAC = distance of CG aft of LEMAC divided by MAC length, times 100."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "%MAC = (CG station − LEMAC) ÷ MAC length × 100 = (141 − 120) ÷ 60 × 100 = 21 ÷ 60 × 100 = 35% MAC.",
+   "whyOthersAreWrong": {
+    "A": "25% MAC would place the CG at station 135 in.",
+    "C": "41% confuses the CG station's last digits with a percentage; the distance aft of LEMAC is 21 in, not 41.",
+    "D": "21 is the distance in inches aft of LEMAC, not the percentage; it must be divided by the 60-in chord."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-028",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An item produces a moment of 9,600 in-lb and weighs 120 lb. Its arm is",
+  "options": [
+   {
+    "id": "A",
+    "text": "60 in."
+   },
+   {
+    "id": "B",
+    "text": "70 in."
+   },
+   {
+    "id": "C",
+    "text": "90 in."
+   },
+   {
+    "id": "D",
+    "text": "80 in."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Arm equals moment divided by weight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Arm = moment ÷ weight = 9,600 ÷ 120 = 80 in. This rearrangement of moment = weight × arm is used to find an unknown arm from weighing data.",
+   "whyOthersAreWrong": {
+    "A": "60 in would produce a moment of only 7,200 in-lb at 120 lb.",
+    "B": "70 in would produce 8,400 in-lb.",
+    "C": "90 in would produce 10,800 in-lb."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-029",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft weighs 2,000 lb with a CG at 45.0 in. It then burns 300 lb of fuel located at arm 48 in. The new CG is",
+  "options": [
+   {
+    "id": "A",
+    "text": "45.5 in."
+   },
+   {
+    "id": "B",
+    "text": "44.5 in."
+   },
+   {
+    "id": "C",
+    "text": "44.9 in."
+   },
+   {
+    "id": "D",
+    "text": "43.8 in."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Removing weight aft of the CG moves the CG forward; recompute moment and weight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Initial moment = 2,000 × 45.0 = 90,000 in-lb. Fuel removed: 300 × 48 = 14,400 in-lb. New moment = 75,600 in-lb; new weight = 1,700 lb. New CG = 75,600 ÷ 1,700 = 44.5 in. Because the fuel arm (48) is aft of the CG (45), burning it moves the CG forward.",
+   "whyOthersAreWrong": {
+    "A": "45.5 in moves the wrong direction; removing aft weight moves the CG forward.",
+    "C": "44.9 in understates the shift; the correct division is 75,600 ÷ 1,700 = 44.47, which rounds to 44.5.",
+    "D": "43.8 in would require removing about 20,400 in-lb of moment, more than the fuel carried."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-030",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft weighing 1,500 lb has a CG at 39.0 in. A 180-lb passenger boards at arm 70 in. The new CG is",
+  "options": [
+   {
+    "id": "A",
+    "text": "40.1 in."
+   },
+   {
+    "id": "B",
+    "text": "41.0 in."
+   },
+   {
+    "id": "C",
+    "text": "43.5 in."
+   },
+   {
+    "id": "D",
+    "text": "42.3 in."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Adding weight well aft of the CG moves the CG noticeably aft."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Initial moment = 1,500 × 39.0 = 58,500 in-lb. Passenger moment = 180 × 70 = 12,600 in-lb. New totals: 1,680 lb and 71,100 in-lb. CG = 71,100 ÷ 1,680 = 42.3 in.",
+   "whyOthersAreWrong": {
+    "A": "40.1 in would result from adding only about 4,680 in-lb of moment, far less than the passenger's 12,600.",
+    "B": "41.0 in would require a total moment of 68,880 in-lb, not 71,100.",
+    "C": "43.5 in would require a total moment of 73,080 in-lb."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-031",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.C",
+  "faaTopicTitle": "CG Computations",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.C",
+    "title": "CG Computations"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Loading data: empty 1,000 lb at 38 in; crew 340 lb at 36 in; baggage 100 lb at 80 in. The CG of this aircraft is",
+  "options": [
+   {
+    "id": "A",
+    "text": "40.4 in."
+   },
+   {
+    "id": "B",
+    "text": "39.1 in."
+   },
+   {
+    "id": "C",
+    "text": "41.8 in."
+   },
+   {
+    "id": "D",
+    "text": "38.6 in."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Total all weights and moments before dividing."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.C",
+    "locator": "FAA-S-ACS-1 AMG.IV.C",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Moments: 1,000 × 38 = 38,000; 340 × 36 = 12,240; 100 × 80 = 8,000. Total moment = 58,240 in-lb; total weight = 1,440 lb. CG = 58,240 ÷ 1,440 = 40.4 in.",
+   "whyOthersAreWrong": {
+    "B": "39.1 in would require a total moment of about 56,304 in-lb, less than the items produce.",
+    "C": "41.8 in would require a total moment of about 60,192 in-lb.",
+    "D": "38.6 in barely moves from the empty CG and ignores most of the baggage moment."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-032",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Permanent ballast installed to correct an out-of-limit empty CG must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "loose lead shot carried in a baggage compartment."
+   },
+   {
+    "id": "B",
+    "text": "removed before every flight."
+   },
+   {
+    "id": "C",
+    "text": "securely installed, identified/marked as ballast, and accounted for in the weight and balance records as part of empty weight."
+   },
+   {
+    "id": "D",
+    "text": "hidden so passengers cannot see it."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Permanent ballast is secured, marked, and included in empty weight records."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Permanent ballast becomes part of the aircraft's empty weight: it must be firmly attached so it cannot shift, marked so it is not removed in error, and included in the revised weight and balance records.",
+   "whyOthersAreWrong": {
+    "A": "Loose material can shift in flight and change the CG; ballast must be fixed and secured.",
+    "B": "Permanent ballast stays installed; removing it would restore the out-of-limit condition it corrects.",
+    "D": "Ballast must be plainly identified, the opposite of hiding it."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-033",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "One hundred pounds of cargo is shifted from station 30 to station 90 in an aircraft weighing 2,000 lb. The CG moves",
+  "options": [
+   {
+    "id": "A",
+    "text": "1.5 in forward."
+   },
+   {
+    "id": "B",
+    "text": "6.0 in aft."
+   },
+   {
+    "id": "C",
+    "text": "0.3 in aft."
+   },
+   {
+    "id": "D",
+    "text": "3.0 in aft."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "CG shift = weight shifted times distance shifted, divided by total weight."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Weight-shift formula: CG change = (weight shifted × distance shifted) ÷ total weight = (100 × 60) ÷ 2,000 = 3.0 in. The cargo moved aft, so the CG moves aft by 3.0 in.",
+   "whyOthersAreWrong": {
+    "A": "The direction is wrong; moving weight aft moves the CG aft, not forward.",
+    "B": "6.0 in results from using 1,000 lb as the total weight instead of 2,000 lb.",
+    "C": "0.3 in results from dividing by 20,000; the total weight is 2,000 lb."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-034",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An adverse-loaded (extreme condition) CG check is performed to verify that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the CG stays within limits under the most unfavorable combinations of loading, such as maximum load forward with minimum fuel and the reverse."
+   },
+   {
+    "id": "B",
+    "text": "the aircraft is at its heaviest possible weight."
+   },
+   {
+    "id": "C",
+    "text": "the paint scheme is balanced left to right."
+   },
+   {
+    "id": "D",
+    "text": "the cargo door can be closed with maximum cargo."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Adverse-loaded checks verify CG limits under worst-case loading combinations."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Extreme condition checks test the worst cases: for the forward limit, the heaviest items are placed at their forward-most positions with minimum fuel; for the aft limit, the reverse. If the CG stays in range under those conditions, normal loadings are covered.",
+   "whyOthersAreWrong": {
+    "B": "Maximum weight is a separate check against the weight limits, not the purpose of the adverse CG check.",
+    "C": "Lateral (left-right) balance is a different consideration from the longitudinal adverse-loaded check.",
+    "D": "Door clearance is a loading practicality, not a CG-limit verification."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-035",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft's current weight is 2,350 lb and its maximum gross weight is 2,400 lb. A mechanic proposes adding 80 lb of equipment. This installation",
+  "options": [
+   {
+    "id": "A",
+    "text": "is acceptable because equipment weight does not count."
+   },
+   {
+    "id": "B",
+    "text": "is acceptable if the CG stays in range, regardless of weight."
+   },
+   {
+    "id": "C",
+    "text": "would raise the weight to 2,430 lb, exceeding maximum gross weight, so the loading is not acceptable as proposed."
+   },
+   {
+    "id": "D",
+    "text": "reduces the useful load available by 0 lb."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Check added weight against maximum gross weight as well as CG."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "2,350 + 80 = 2,430 lb, which is 30 lb over the 2,400-lb maximum. Both limits, total weight and CG, must be satisfied; an in-range CG does not excuse an overweight condition. The added equipment also permanently reduces useful load by 80 lb.",
+   "whyOthersAreWrong": {
+    "A": "Installed equipment is part of empty weight and absolutely counts toward gross weight.",
+    "B": "Weight and CG are independent limits; both must be met.",
+    "D": "Every pound added to empty weight removes a pound of useful load."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-036",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Temporary ballast used for a specific test flight or ferry condition must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "treated as permanent and never removed."
+   },
+   {
+    "id": "B",
+    "text": "clearly identified, secured against shifting, recorded for that flight, and removed (with records restored) when the condition ends."
+   },
+   {
+    "id": "C",
+    "text": "carried loose so it can be dropped in flight."
+   },
+   {
+    "id": "D",
+    "text": "excluded from the weight and balance computation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Temporary ballast is secured, computed, documented, and removed afterward."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Temporary ballast is part of the load for that flight: it is computed, secured, and documented, and when it is removed the aircraft returns to its recorded empty weight configuration.",
+   "whyOthersAreWrong": {
+    "A": "Temporary ballast by definition is removed after the purpose is served; leaving it corrupts the empty weight records.",
+    "C": "Nothing may be carried loose where it can shift, and dropping ballast in flight is not a maintenance practice.",
+    "D": "All weight aboard, ballast included, must be in the computation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-037",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft weighs 1,600 lb with its CG at 38.0 in. How much weight must be added at arm 90 in to bring the CG to 40.0 in?",
+  "options": [
+   {
+    "id": "A",
+    "text": "64 lb."
+   },
+   {
+    "id": "B",
+    "text": "32 lb."
+   },
+   {
+    "id": "C",
+    "text": "50 lb."
+   },
+   {
+    "id": "D",
+    "text": "80 lb."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Use the adding-weight formula and verify with a full moment check."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Weight to add = total weight × (desired CG − present CG) ÷ (arm of added weight − desired CG) = 1,600 × (40 − 38) ÷ (90 − 40) = 3,200 ÷ 50 = 64 lb. Check: new moment = 60,800 + 64 × 90 = 66,560; new weight = 1,664; 66,560 ÷ 1,664 = 40.0 in.",
+   "whyOthersAreWrong": {
+    "B": "32 lb is half the required amount; it would move the CG only about 1 in.",
+    "C": "50 lb gives a CG of about 39.6 in, short of the 40.0 target.",
+    "D": "80 lb overshoots, giving a CG of about 40.2 in."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-038",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft weighs 1,800 lb with a CG at 44.0 in. A 100-lb item at arm 20 in is removed. The new CG is",
+  "options": [
+   {
+    "id": "A",
+    "text": "43.1 in."
+   },
+   {
+    "id": "B",
+    "text": "44.0 in (unchanged)."
+   },
+   {
+    "id": "C",
+    "text": "45.4 in."
+   },
+   {
+    "id": "D",
+    "text": "46.2 in."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Removing weight forward of the CG moves the CG aft."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Initial moment = 1,800 × 44.0 = 79,200 in-lb. Removed moment = 100 × 20 = 2,000 in-lb. New totals: 1,700 lb and 77,200 in-lb. CG = 77,200 ÷ 1,700 = 45.4 in. Removing weight forward of the CG moves the CG aft.",
+   "whyOthersAreWrong": {
+    "A": "43.1 in moves the wrong way; removing forward weight cannot move the CG forward.",
+    "B": "Any removal changes both total weight and total moment, so the CG always moves unless the item sits exactly at the CG.",
+    "D": "46.2 in would require removing about 4,340 in-lb of moment, more than the item's 2,000."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-039",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft weighing 2,500 lb needs its CG moved 2.0 inches. Cargo can be shifted between two compartments 50 inches apart. How much cargo must be shifted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "50 lb."
+   },
+   {
+    "id": "B",
+    "text": "100 lb."
+   },
+   {
+    "id": "C",
+    "text": "125 lb."
+   },
+   {
+    "id": "D",
+    "text": "200 lb."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Weight to shift = total weight times desired CG change, divided by shift distance."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Rearranging the shift formula: weight to shift = (total weight × CG change desired) ÷ distance between stations = (2,500 × 2.0) ÷ 50 = 5,000 ÷ 50 = 100 lb.",
+   "whyOthersAreWrong": {
+    "A": "50 lb would move the CG only 1.0 in: (50 × 50) ÷ 2,500 = 1.0.",
+    "C": "125 lb would move the CG 2.5 in, overshooting the requirement.",
+    "D": "200 lb would move the CG 4.0 in, twice what is needed."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "FAA-GEN-04-040",
+  "ratingCode": "AMG",
+  "examCode": "FAA-GEN",
+  "faaSectionCode": "AMG.IV",
+  "faaSectionTitle": "Aircraft Weight and Balance",
+  "faaTopicCode": "AMG.IV.D",
+  "faaTopicTitle": "Loading, Shifting and Ballast",
+  "topicPath": [
+   {
+    "code": "AMG.IV",
+    "title": "Aircraft Weight and Balance"
+   },
+   {
+    "code": "AMG.IV.D",
+    "title": "Loading, Shifting and Ballast"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft weighs 2,000 lb with a CG at 46.0 in. A 50-lb item at arm 110 in is removed from the aft compartment. The new CG is",
+  "options": [
+   {
+    "id": "A",
+    "text": "46.8 in."
+   },
+   {
+    "id": "B",
+    "text": "45.2 in."
+   },
+   {
+    "id": "C",
+    "text": "46.0 in (unchanged)."
+   },
+   {
+    "id": "D",
+    "text": "44.4 in."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-H-8083-30B, Chapter 6",
+    "note": "Removing aft weight moves the CG forward; recompute both totals."
+   },
+   {
+    "doc": "FAA-S-ACS-1",
+    "area": "AMG Area IV - Aircraft Weight and Balance",
+    "topic": "AMG.IV.D",
+    "locator": "FAA-S-ACS-1 AMG.IV.D",
+    "note": "Mechanic ACS area/task code for this question."
+   }
+  ],
+  "explanation": {
+   "correct": "Initial moment = 2,000 × 46.0 = 92,000 in-lb. Removed moment = 50 × 110 = 5,500 in-lb. New totals: 1,950 lb and 86,500 in-lb. CG = 86,500 ÷ 1,950 = 44.4 in. Removing weight well aft of the CG moves the CG forward.",
+   "whyOthersAreWrong": {
+    "A": "46.8 in moves the wrong direction and overstates the change.",
+    "B": "45.2 in understates the shift; the removed moment is large because the arm is long.",
+    "C": "Removing 50 lb at arm 110 changes both weight and moment, so the CG must move."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

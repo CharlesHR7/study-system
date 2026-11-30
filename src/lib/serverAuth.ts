@@ -77,6 +77,11 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
       // o curso volta a mostrar só os módulos gratuitos.
       const eff = effectiveEntitlement(r);
       licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
+    } else if (key.startsWith('faa-')) {
+      // FAA One (30/nov/2026): mesma régua de vigência das licenças —
+      // passe vencido (único 12 meses / mensal pelo período) cai pra basic.
+      const eff = effectiveEntitlement(r);
+      licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
     } else {
       licenseEntitlements[key] = { plan: r.plan, logbook: !!r.logbook };
     }
@@ -92,7 +97,7 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
   if (grantScope.kind === 'blanket') hasOverride = true;
 
   if (hasOverride) {
-    for (const lic of ['m', 'e', 's', 'balloons', 'regs']) {
+    for (const lic of ['m', 'e', 's', 'balloons', 'regs', 'faa-general', 'faa-airframe', 'faa-powerplant']) {
       licenseEntitlements[lic] = { plan: 'premium', logbook: true };
     }
     for (const course of FAM_COURSES) {

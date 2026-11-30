@@ -400,14 +400,14 @@ async function buildBregs(): Promise<DeckPayload> {
 }
 
 // --- FAA One · General / Airframe / Powerplant (data/faa-*) -----------------
-// Hidden skeleton (faa-one/DESIGN.md): one deck per written exam, ACS areas
-// as sections via metadata.json (mirrors the data/e metadata shape). No set
-// files are published yet — draft banks live under each folder's drafts/.
-// The /api/study/deck entitlement guard runs BEFORE these builders and the
-// guard keys ('faa.general' etc.) resolve to a licence prefix nobody can
-// hold, so these builders are unreachable in production today; they still
-// tolerate missing metadata/set files by returning empty sections instead
-// of throwing, so a future partial bank can never crash the route.
+// LIVE (30/nov/2026): one deck per written exam, ACS areas as sections via
+// metadata.json. The phase-1 bank (1,500 questions: General 400, Airframe
+// 600, Powerplant 500) is published as set files in each folder — the same
+// house format as the AME banks. The /api/study/deck entitlement guard runs
+// BEFORE these builders with guard keys in the standard licence-first shape
+// ('faa-general.general' etc.), resolving to the FAA licence entitlements.
+// The builders still tolerate missing metadata/set files by returning empty
+// sections instead of throwing, so a partial bank can never crash the route.
 async function buildFaaDeck(
   dir: string,
   fallbackTitle: string,
@@ -564,12 +564,13 @@ const BUILDERS: Record<string, { guardModuleKey: string; build: () => Promise<De
   's/rating-structures': { guardModuleKey: 's.rating-structures', build: buildSRatingStructures },
   'regs/core': { guardModuleKey: 'regs.core', build: buildRegs },
   'balloons/bregs': { guardModuleKey: 'balloons.bregs', build: buildBregs },
-  // FAA One (hidden): pass mark is the engine-wide 70% (AdvancedEngine),
+  // FAA One (live): pass mark is the engine-wide 70% (AdvancedEngine),
   // which already matches the FAA written-exam cut — no per-licence cut
-  // config exists or is needed.
-  'faa-general/general': { guardModuleKey: 'faa.general', build: buildFaaGeneral },
-  'faa-airframe/airframe': { guardModuleKey: 'faa.airframe', build: buildFaaAirframe },
-  'faa-powerplant/powerplant': { guardModuleKey: 'faa.powerplant', build: buildFaaPowerplant },
+  // config exists or is needed. Test size (100) comes from the study
+  // pages' defaultTestQuestionCount; the timer is 1 min/question.
+  'faa-general/general': { guardModuleKey: 'faa-general.general', build: buildFaaGeneral },
+  'faa-airframe/airframe': { guardModuleKey: 'faa-airframe.airframe', build: buildFaaAirframe },
+  'faa-powerplant/powerplant': { guardModuleKey: 'faa-powerplant.powerplant', build: buildFaaPowerplant },
   // ANAC One (hidden): the ANAC theoretical-exam cut is nota ≥ 7 (70%),
   // which the engine-wide 70% pass mark (AdvancedEngine) already matches
   // — no per-licence cut config exists or is needed.

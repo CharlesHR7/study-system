@@ -1,0 +1,1770 @@
+[
+  {
+    "id": "FAA-PWR-07-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Even the most efficient aircraft engines waste approximately how much of the fuel's original energy, and why does that matter for cooling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "About 60 to 70 percent is wasted, so most of that waste heat must be removed rapidly or the cylinders can overheat to complete engine failure."
+      },
+      {
+        "id": "B",
+        "text": "About 5 to 10 percent, so cooling is a minor design concern."
+      },
+      {
+        "id": "C",
+        "text": "About 25 percent, all of which leaves with the exhaust."
+      },
+      {
+        "id": "D",
+        "text": "About 90 percent, so liquid cooling is mandatory on all engines."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Efficient engines waste 60-70% of fuel energy; waste heat must be removed rapidly."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The cooling section states efficient engines may waste 60-70% of the fuel energy, and unless most of the waste heat is rapidly removed, complete engine failure can follow.",
+      "whyOthersAreWrong": {
+        "B": "The waste fraction given is 60-70%, far more than 5-10%; cooling is a primary survival requirement.",
+        "C": "Roughly a quarter becomes useful power; the remainder must be dissipated, not all of it via the exhaust.",
+        "D": "Most aircraft reciprocating engines are air cooled; the 60-70% figure does not mandate liquid cooling."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which are the three principal reasons excessive heat is undesirable in an internal-combustion engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases oil viscosity, raises compression, and improves detonation margin."
+      },
+      {
+        "id": "B",
+        "text": "It affects combustion behavior of the air-fuel charge, weakens and shortens the life of engine parts, and impairs lubrication."
+      },
+      {
+        "id": "C",
+        "text": "It melts the cooling fins, boils the fuel in the tank, and stops the magnetos."
+      },
+      {
+        "id": "D",
+        "text": "It causes the engine to run too lean, too cold, and too slowly."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Excessive heat: affects combustion, weakens/shortens part life, impairs lubrication."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook lists exactly these three: combustion behavior, weakened/shortened part life, and impaired lubrication.",
+      "whyOthersAreWrong": {
+        "A": "Excessive heat thins oil rather than thickening it, and it promotes detonation rather than improving the margin.",
+        "C": "Those dramatic effects are not the three reasons listed; the listed reasons are combustion, part life, and lubrication.",
+        "D": "Excessive heat is a too-hot problem; running too cold is the separate opposite concern."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a typical aircraft powerplant, approximately how is the released heat divided?",
+    "options": [
+      {
+        "id": "A",
+        "text": "About half becomes useful power and half is absorbed by the engine."
+      },
+      {
+        "id": "B",
+        "text": "About three-fourths becomes useful power and one-fourth is absorbed."
+      },
+      {
+        "id": "C",
+        "text": "About one-fourth becomes useful power, about half goes out with the exhaust, and the rest is absorbed by the engine and must be removed by the oil and the cooling system."
+      },
+      {
+        "id": "D",
+        "text": "Nearly all of it leaves with the exhaust, so the engine absorbs almost none."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Heat division: ~1/4 useful power, ~1/2 out exhaust, remainder absorbed by engine."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook's division: roughly one-fourth to useful power, half out with the exhaust, and the remainder soaked into the engine, split between oil cooling and the engine cooling system.",
+      "whyOthersAreWrong": {
+        "A": "Only about one-fourth becomes useful power, not half.",
+        "B": "Useful power is the smaller share, about one-fourth, not three-fourths.",
+        "D": "About half leaves with the exhaust; a substantial remainder is absorbed by the engine and needs active removal."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What do cooling fins do for a cylinder, and what happens if too much fin area is broken off?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fins strengthen the cylinder barrel; their loss only affects appearance."
+      },
+      {
+        "id": "B",
+        "text": "Fins slow the airflow to keep air in contact longer; loss improves cooling."
+      },
+      {
+        "id": "C",
+        "text": "Fins store heat during climb and release it in descent; loss has no temperature effect."
+      },
+      {
+        "id": "D",
+        "text": "Fins greatly increase the outer surface presented to the cooling air, increasing heat transfer by convection; excessive fin loss prevents proper cooling and creates a hotspot, so the cylinder is normally replaced past a specified missing area."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Cooling fins increase surface area for convection; excess fin loss causes hotspot, cylinder replaced."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Fins expand a jug-sized cylinder's surface to roughly a barrel-sized exterior for convection; the handbook warns that too much broken fin area means inadequate cooling and a hotspot, with replacement limits specified.",
+      "whyOthersAreWrong": {
+        "A": "Fins are a heat-transfer feature, not primarily structural, and their loss degrades cooling.",
+        "B": "Fins increase area for heat transfer; removing them reduces, not improves, cooling.",
+        "C": "Fins transfer heat continuously to the airstream; they are not a heat-storage device."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the job of cowling and baffles around the cylinders?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They force air over the cylinder cooling fins and direct it close around the cylinders, preventing hot pools of stagnant air from forming while the main stream rushes by unused."
+      },
+      {
+        "id": "B",
+        "text": "They insulate the cylinders to keep heat in during cruise."
+      },
+      {
+        "id": "C",
+        "text": "They mix exhaust gas with cooling air to even out temperatures."
+      },
+      {
+        "id": "D",
+        "text": "They support the exhaust collector against vibration."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Cowling/baffles force air over fins, prevent stagnant hot pools."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Baffles direct air close around the cylinders so it picks up fin heat instead of bypassing, and cowling forms the envelope that makes that flow happen.",
+      "whyOthersAreWrong": {
+        "B": "Insulation would trap heat; the system's purpose is heat removal by directed airflow.",
+        "C": "Exhaust gas is never mixed into cylinder cooling air in this system.",
+        "D": "Exhaust support is a mounting function, not the cooling role of cowling and baffles."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What do blast tubes built into the baffles cool?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They cool only the exhaust stacks at the cowl exit."
+      },
+      {
+        "id": "B",
+        "text": "Jets of cooling air are directed onto the rear spark plug elbows of each cylinder to protect ignition leads, and blast tubes also cool accessories such as alternators, generators, and starters."
+      },
+      {
+        "id": "C",
+        "text": "They cool the cabin air before it reaches the occupants."
+      },
+      {
+        "id": "D",
+        "text": "They cool the oil tank in dry-sump installations."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Blast tubes cool rear spark plug elbows/ignition leads and accessories (alternators, generators, starters)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook names the rear spark plug elbows/ignition leads as the blast-tube target, with engine accessories also receiving blast-tube cooling.",
+      "whyOthersAreWrong": {
+        "A": "Exhaust stacks are cooled by the general compartment airflow and ejectors, not baffle blast tubes.",
+        "C": "Cabin air heating/cooling is a separate shroud and duct system.",
+        "D": "Oil cooling is handled by the oil cooler in the lubrication system, not baffle blast tubes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why must an engine also be protected against running too cold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cold operation cracks the cooling fins by thermal shock."
+      },
+      {
+        "id": "B",
+        "text": "Cold operation raises manifold pressure above limits."
+      },
+      {
+        "id": "C",
+        "text": "Fuel evaporation and distribution and oil circulation depend on the engine being kept at its optimum operating temperature."
+      },
+      {
+        "id": "D",
+        "text": "Cold operation is only a comfort issue for the cabin heater."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Too-cold operation harms fuel evaporation/distribution and oil circulation; optimum temperature required."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook ties warm-up and in-flight temperature control to fuel evaporation/distribution and oil circulation, all of which need optimum temperature.",
+      "whyOthersAreWrong": {
+        "A": "Fin cracking is an inspection topic, not the stated reason for temperature control.",
+        "B": "Manifold pressure limits are a supercharging concern, not the too-cold rationale given.",
+        "D": "The stated dependencies are engine functions (fuel and oil behavior), not cabin comfort."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How should cowl flaps be managed on takeoff and during ground operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fully open on takeoff for maximum cooling; fully closed on the ground to keep dirt out."
+      },
+      {
+        "id": "B",
+        "text": "Fully closed on takeoff for streamlining; opened only in cruise."
+      },
+      {
+        "id": "C",
+        "text": "Cowl flaps are left in trail for all operations."
+      },
+      {
+        "id": "D",
+        "text": "On takeoff, open them only enough to keep the engine below red-line temperature, accepting higher temperature to keep drag low; on the ground, open them wide for maximum cooling since drag does not matter."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Cowl flaps: takeoff only enough to stay below red line; ground operation wide open."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Extended cowl flaps trade streamlining for cooling; the handbook's technique minimizes takeoff drag while respecting red line, and maximizes ground cooling where drag is irrelevant.",
+      "whyOthersAreWrong": {
+        "A": "This reverses the handbook technique on both counts.",
+        "B": "Closing on takeoff would sacrifice cooling exactly when power and heat are highest.",
+        "C": "Trail position describes augmentor vanes, not the cowl-flap technique given."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-009",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the pressure-cooling arrangement shown for light aircraft, how is cooling achieved without controllable cowl flaps?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Air enters through two nose-cowling openings beside the spinner into a baffled pressure chamber on top of the engine, and warm air is drawn from the lower compartment by the pumping action of the exhaust gases through the exhaust ejectors."
+      },
+      {
+        "id": "B",
+        "text": "A large electric fan behind the propeller pushes air over the cylinders."
+      },
+      {
+        "id": "C",
+        "text": "Liquid coolant is circulated through jackets around the cylinders."
+      },
+      {
+        "id": "D",
+        "text": "The propeller slipstream alone is ducted under the engine with no baffles."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Pressure cooling: nose openings, baffled top pressure chamber, exhaust ejectors draw warm air out; no cowl flaps needed."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The described system seals a pressure chamber over the engine with baffles and uses exhaust-ejector pumping to evacuate warm air below, assuring cooling at all speeds with no controllable cowl flaps.",
+      "whyOthersAreWrong": {
+        "B": "No electric fan is part of the described installation.",
+        "C": "Liquid jackets describe the diesel liquid-cooled example, not this air-cooled pressure system.",
+        "D": "Baffles are central to the design; slipstream alone without baffling is exactly what the system improves on."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-010",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Of the total ram airflow approaching an airborne engine nacelle, approximately how much actually enters the cowling for engine cooling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "About 70 to 85 percent; only a small part flows outside."
+      },
+      {
+        "id": "B",
+        "text": "Only about 15 to 30 percent; the rest flows over the outside of the cowling."
+      },
+      {
+        "id": "C",
+        "text": "Essentially 100 percent in a well-designed installation."
+      },
+      {
+        "id": "D",
+        "text": "About 50 percent, split evenly inside and outside."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Only ~15-30% of ram airflow enters cowling for cooling; rest flows outside."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The maintenance section gives 15-30% entering the cowl, which is why the external cowl shape must be faired for smooth flow with minimum energy loss.",
+      "whyOthersAreWrong": {
+        "A": "The figures are reversed; the majority of ram air flows over the outside.",
+        "C": "Even good installations pass most air outside; 100% capture is not the figure given.",
+        "D": "The stated range is 15-30%, not an even split."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-011",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What pressure arrangement drives cooling air through a baffled engine installation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A vacuum pump draws air downward through the engine."
+      },
+      {
+        "id": "B",
+        "text": "The exhaust collector pressurizes the top of the cowling directly."
+      },
+      {
+        "id": "C",
+        "text": "Air piling up at the top of the engine creates a high-pressure area above the cylinders while the outlet at the bottom rear of the cowling creates a low-pressure area; the differential forces air past the cylinders through the deflector passages."
+      },
+      {
+        "id": "D",
+        "text": "Cooling depends only on propeller slipstream velocity, with no pressure differential."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Differential cooling: high pressure above cylinders, low pressure at bottom-rear exit drives flow."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Differential air cooling works because baffles demand an appreciable pressure differential across the engine: high pressure on top, low pressure at the bottom-rear exit.",
+      "whyOthersAreWrong": {
+        "A": "No vacuum pump is used; the differential comes from ram air piling up and the cowl exit.",
+        "B": "The collector handles exhaust gas and does not pressurize the cooling inlet.",
+        "D": "Slipstream contributes, but the handbook mechanism is the top-to-bottom pressure differential through the baffle passages."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-012",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.A",
+    "faaTopicTitle": "Cooling Principles & Airflow",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.A",
+        "title": "Cooling Principles & Airflow"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine burns fuel at a rate such that one gallon of gasoline holds enough heat to boil 75 gallons of water. If the engine burns 4 gallons in a minute, the heat released equals the energy to boil how many gallons of water per minute?",
+    "options": [
+      {
+        "id": "A",
+        "text": "79 gallons per minute (4 + 75 = 79)."
+      },
+      {
+        "id": "B",
+        "text": "19 gallons per minute (75 / 4 = 18.75, about 19)."
+      },
+      {
+        "id": "C",
+        "text": "150 gallons per minute (2 x 75 = 150)."
+      },
+      {
+        "id": "D",
+        "text": "300 gallons per minute (4 x 75 = 300)."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Handbook comparison: 1 gal gasoline heat value boils 75 gal water; engine burning 4 gal/min releases tremendous heat."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.A",
+        "locator": "FAA-S-ACS-1 AMP.VII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Using the handbook's heat-value comparison: 4 gal/min x 75 gal of water boiled per gallon of fuel = 300 gal/min equivalent, illustrating why so much heat must be dissipated.",
+      "whyOthersAreWrong": {
+        "A": "The relationship is multiplicative (rate times per-gallon value), not additive.",
+        "B": "Division reverses the relationship; burning more fuel releases proportionally more heat, not less.",
+        "C": "150 would correspond to burning 2 gallons per minute, not 4."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-013",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What two functions does the engine cowling perform?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It streamlines the bulky engine to reduce drag, and it forms an envelope around the engine that forces air to pass around and between the cylinders to absorb fin heat."
+      },
+      {
+        "id": "B",
+        "text": "It supports the engine mount and carries the propeller thrust loads."
+      },
+      {
+        "id": "C",
+        "text": "It muffles exhaust noise and filters the induction air."
+      },
+      {
+        "id": "D",
+        "text": "It stores reserve oil and coolant for the engine."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Cowling functions: streamline to reduce drag; envelope forcing air around/between cylinders."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The maintenance section lists exactly these two cowling functions: drag reduction by streamlining, and forming the envelope that drives cooling air around the cylinders.",
+      "whyOthersAreWrong": {
+        "B": "Mount and thrust loads are carried by the engine mount structure, not the cowling.",
+        "C": "Noise and induction filtering belong to the exhaust and induction systems respectively.",
+        "D": "The cowling stores nothing; oil is in the sump or tank and this engine is air cooled."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-014",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What happens to engine temperature when the cowl flaps are closed, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temperature decreases because the trapped air insulates the cylinders."
+      },
+      {
+        "id": "B",
+        "text": "Temperature tends to increase because closing the flaps decreases the cowl exit area, reducing the air circulating over the fins so less heat is carried away."
+      },
+      {
+        "id": "C",
+        "text": "Temperature is unaffected because airflow is set by the propeller alone."
+      },
+      {
+        "id": "D",
+        "text": "Temperature increases because the exhaust is blocked."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Closing cowl flaps decreases exit area and airflow, engine temperature increases."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Exit area controls how much air can circulate; a smaller exit means less flow over the fins and less heat removal, so temperature rises.",
+      "whyOthersAreWrong": {
+        "A": "Trapped air does not insulate an engine into cooling down; reduced circulation means reduced heat removal and higher temperature.",
+        "C": "Propeller slipstream alone does not fix airflow; the exit area is the control the flaps provide.",
+        "D": "Cowl flaps act on the cooling-air exit, not on the exhaust path."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-015",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the purpose of the rubber air seal on the cowl panel of a fully baffled engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It waterproofs the cowling against rain in flight."
+      },
+      {
+        "id": "B",
+        "text": "It bonds the cowl panels together structurally."
+      },
+      {
+        "id": "C",
+        "text": "It seals air inside the engine section so air cannot escape along the inner surface of the panel without circulating around the cylinders through the baffle system."
+      },
+      {
+        "id": "D",
+        "text": "It insulates the cowl panel from exhaust heat."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Cowl air seal prevents air escaping along panel without circulating through baffle system."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The air seal forces the captured air to do cooling work through the baffles instead of leaking uselessly along the panel's inner surface.",
+      "whyOthersAreWrong": {
+        "A": "Rain protection is not the seal's stated purpose; air management for cooling is.",
+        "B": "Panels are joined by latches and supports; the seal is an air seal, not a structural bond.",
+        "D": "Heat insulation of panels is handled by other means where needed; this seal is about airflow."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-016",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During cowling inspection, which items should be checked?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the external paint condition."
+      },
+      {
+        "id": "B",
+        "text": "Only the latch handles, since panels cannot fail."
+      },
+      {
+        "id": "C",
+        "text": "The propeller spinner alignment only."
+      },
+      {
+        "id": "D",
+        "text": "Panels for scratches, dents, and tears; latches for pulled rivets and loose or damaged handles; internal reinforcing ribs for cracks; the air seal for damage; and cowl flap hinges and bondings for security and cracks."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Cowl inspection: panel damage, latch rivets/handles, rib cracks, air seal, flap hinges/bondings."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook's cowl inspection covers panel damage (which weakens structure, adds drag, and starts corrosion), latch condition, rib cracks, air-seal damage, and flap hinge condition.",
+      "whyOthersAreWrong": {
+        "A": "Panel scratches, dents, and tears are structural and aerodynamic findings, well beyond paint.",
+        "B": "Panels, ribs, seals, and hinges are all inspectable and all listed.",
+        "C": "Spinner alignment is not the cowling inspection described."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-017",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is cooling fin area defined for inspection purposes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total area of both sides of the fin that is exposed to the air."
+      },
+      {
+        "id": "B",
+        "text": "The area of one side of the largest fin only."
+      },
+      {
+        "id": "C",
+        "text": "The projected frontal area of the cylinder."
+      },
+      {
+        "id": "D",
+        "text": "The area of the cylinder head casting without fins."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Fin area = total area, both sides, exposed to air."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Fin area, the acceptance criterion for broken fins, counts both sides of the fin exposed to the airstream.",
+      "whyOthersAreWrong": {
+        "B": "Both sides count, not one side of one fin.",
+        "C": "Frontal projected area ignores the fin surfaces that actually transfer heat.",
+        "D": "The fins themselves are the area of interest, not the bare casting."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-018",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the typical example engine discussed, which fin damage requires cylinder removal and replacement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any single crack found in any fin."
+      },
+      {
+        "id": "B",
+        "text": "More than 12 inches in length of any one fin broken off completely (measured at its base), or total broken fin area on one cylinder head exceeding 83 square inches."
+      },
+      {
+        "id": "C",
+        "text": "More than 2 square inches total broken area on a head."
+      },
+      {
+        "id": "D",
+        "text": "Only complete loss of an entire cylinder head fin row."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Example limits: >12 in. of one fin at base, or >83 sq in. total on one head = remove cylinder (example-specific)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The example limits are quantitative: a single fin broken over 12 in. at the base, or over 83 sq in. total on a head, means removal because that area loss creates a hotspot; the handbook stresses these numbers are example-specific and the manufacturer's instructions govern each engine.",
+      "whyOthersAreWrong": {
+        "A": "Small cracks alone are not removal criteria; they may be filled or stop-drilled.",
+        "C": "2 sq in. is far below the example's 83 sq in. head limit.",
+        "D": "Removal thresholds are reached well before an entire fin row is lost."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-019",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How are small cooling-fin cracks and rough or sharp fin corners treated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any crack requires immediate cylinder replacement with no repair option."
+      },
+      {
+        "id": "B",
+        "text": "Cracks are welded closed with the cylinder installed."
+      },
+      {
+        "id": "C",
+        "text": "Small cracks may be filled or stop-drilled to prevent further cracking, and rough or sharp corners can be smoothed by filing, after consulting the manufacturer's manual for allowable limits before reprofiling."
+      },
+      {
+        "id": "D",
+        "text": "Sharp corners are left alone because they cannot start cracks."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Small fin cracks: fill or stop-drill; smooth sharp corners by filing; check manufacturer limits."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The inspection section allows filling or stop-drilling small cracks and filing sharp corners smooth to remove crack starters, within manufacturer limits.",
+      "whyOthersAreWrong": {
+        "A": "Replacement is reserved for breakage beyond the area/length limits; small cracks have repair options.",
+        "B": "In-place welding of fins is not the treatment described.",
+        "D": "Sharp corners are explicitly a possible source of new cracks and are smoothed for that reason."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-020",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For the example engine, adjacent fins are broken in the same area. What is the permissible breakage pattern before the cylinder must be removed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Twelve inches on any number of adjacent fins."
+      },
+      {
+        "id": "B",
+        "text": "No breakage of adjacent fins is ever permitted."
+      },
+      {
+        "id": "C",
+        "text": "The same 12-inch limit applies regardless of how many fins are involved."
+      },
+      {
+        "id": "D",
+        "text": "Six inches on any two adjacent fins, four inches on any three, two inches on any four, and one inch on any five adjacent fins; exceeding these requires removal."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Adjacent fin breakage limits (example): 6 in./2 fins, 4 in./3, 2 in./4, 1 in./5."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Adjacent-fin limits shrink as more fins are involved (6/4/2/1 inches for 2/3/4/5 fins) because concentrated loss in one area creates a hotspot; these are the example engine's figures.",
+      "whyOthersAreWrong": {
+        "A": "The 12-inch figure is the single-fin limit, not the adjacent-fin rule.",
+        "B": "Limited adjacent breakage is permitted within the stated lengths.",
+        "C": "The limit deliberately tightens as the number of adjacent broken fins grows."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-021",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When inspecting cylinder baffles and deflectors, what should be checked and what minor repairs are permitted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Check for cracks, dents, and loose hold-down studs; a just-started crack can be stop-drilled and dents can be straightened, while severe damage requires repair or replacement."
+      },
+      {
+        "id": "B",
+        "text": "Baffles are life-limited parts replaced at every inspection regardless of condition."
+      },
+      {
+        "id": "C",
+        "text": "Only the deflector color is checked for heat discoloration."
+      },
+      {
+        "id": "D",
+        "text": "Baffle cracks are always welded without exception."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Baffle/deflector inspection: cracks, dents, loose studs; stop-drill new cracks, straighten dents."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Baffles and deflectors are inspected whenever the cowling is off; stop-drilling and straightening keep serviceable parts in use, severe cracks or dents do not.",
+      "whyOthersAreWrong": {
+        "B": "Inspection is condition-based at regular inspections and whenever the cowl is removed, not automatic replacement.",
+        "C": "The listed checks are cracks, dents, and stud security, not color.",
+        "D": "Stop-drilling is the stated treatment for a just-started crack; welding is not the blanket rule."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-022",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does a cylinder head temperature thermocouple produce its signal, and which metals are generally used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It uses a Bourdon tube filled with oil whose pressure rises with temperature."
+      },
+      {
+        "id": "B",
+        "text": "It joins two dissimilar metals, generally constantan and iron; when the junction temperature differs from the other connection point, a voltage is produced that drives the current-measuring indicator graduated in degrees."
+      },
+      {
+        "id": "C",
+        "text": "It measures the resistance change of a single copper wire."
+      },
+      {
+        "id": "D",
+        "text": "It uses a bimetal spring that winds and unwinds with temperature."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "CHT thermocouple: dissimilar metals (constantan and iron), temperature difference produces voltage."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The CHT system described is a thermocouple of constantan and iron whose temperature-difference voltage is read on a current-measuring instrument.",
+      "whyOthersAreWrong": {
+        "A": "Bourdon tubes are used on the oil pressure gauge, not the CHT thermocouple.",
+        "C": "A single-metal resistance bulb is a different sensing method; the CHT unit described is a two-metal thermocouple.",
+        "D": "Winding bimetal elements appear in the floating oil-temperature thermostat, not in the CHT probe."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-023",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the two cylinder-end types of CHT thermocouple, and where is the probe installed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Threaded type screwed into the exhaust stack, and clamp type on the intake pipe; installed on the coolest cylinder."
+      },
+      {
+        "id": "B",
+        "text": "Bayonet type on the oil tank, and gasket type on the carburetor; installed on any convenient cylinder."
+      },
+      {
+        "id": "C",
+        "text": "Bayonet type, locked into a cylinder head socket by pushing the knurled nut down and turning clockwise, and gasket type, fitted under the spark plug in place of the normal plug gasket; the probe goes on the hottest cylinder as determined in the block test."
+      },
+      {
+        "id": "D",
+        "text": "Magnetic type on the crankcase, and welded type on the muffler; installed on the front cylinder."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "CHT probes: bayonet (head socket) or gasket (under spark plug); installed on hottest cylinder per block test."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The handbook describes the bayonet (socket, push-and-turn nut) and gasket (under the spark plug) probes, installed on the hottest cylinder found by block test so the indication protects the limiting cylinder.",
+      "whyOthersAreWrong": {
+        "A": "Exhaust-stack probes belong to the EGT system, and the coolest cylinder would under-report the limiting temperature.",
+        "B": "Oil tank and carburetor locations belong to other temperature systems, not CHT.",
+        "D": "Neither mounting matches the bayonet socket or spark-plug gasket arrangements described."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-024",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A CHT thermocouple lead is longer than needed. What must be done with the excess, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cut the lead to length and splice it; resistance does not affect the reading."
+      },
+      {
+        "id": "B",
+        "text": "Cut the lead and recalibrate by bending the indicator needle."
+      },
+      {
+        "id": "C",
+        "text": "Discard the lead and use any available wire of the right length."
+      },
+      {
+        "id": "D",
+        "text": "Coil and tie up the excess length; never cut the lead, because the thermocouple is designed for a given resistance and shortening the lead produces an incorrect temperature reading."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Never cut CHT thermocouple lead (calibrated resistance); coil and tie excess."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Lead length is part of the calibrated resistance of the thermocouple circuit; the handbook directs coiling and tying the excess and inspecting that tie for security and chafing.",
+      "whyOthersAreWrong": {
+        "A": "Cutting changes the designed resistance and falsifies the reading, which is why it is prohibited.",
+        "B": "Needle bending is not a calibration method and does not fix the resistance change.",
+        "C": "Substitute wire would change circuit resistance and invalidate the indication."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-025",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where is the exhaust gas temperature thermocouple placed, and what is the system used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the exhaust stream just after the cylinder port, connected to the panel instrument, so the mixture can be adjusted, which has a large effect on engine temperature, letting temperature be controlled and monitored."
+      },
+      {
+        "id": "B",
+        "text": "In the oil cooler outlet, to regulate the oil temperature control valve."
+      },
+      {
+        "id": "C",
+        "text": "In the induction duct ahead of the carburetor, to control carburetor heat."
+      },
+      {
+        "id": "D",
+        "text": "In the cabin duct, to regulate cabin heating."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "EGT probe in exhaust stream just after cylinder port; used for mixture adjustment/temperature control."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "EGT sensing at the exhaust port feeds mixture adjustment, the pilot's main lever over engine temperature, per the handbook.",
+      "whyOthersAreWrong": {
+        "B": "Oil temperature sensing uses its own bulb in the oil system, not the EGT probe.",
+        "C": "Induction temperature sensing serves carburetor air temperature indication, a different system.",
+        "D": "Cabin heat regulation does not use an exhaust-stream thermocouple at the cylinder port."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-07-026",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.VII",
+    "faaSectionTitle": "Engine Cooling Systems",
+    "faaTopicCode": "AMP.VII.B",
+    "faaTopicTitle": "Cooling System Components & Maintenance",
+    "topicPath": [
+      {
+        "code": "AMP.VII",
+        "title": "Engine Cooling Systems"
+      },
+      {
+        "code": "AMP.VII.B",
+        "title": "Cooling System Components & Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How do augmentors increase cooling airflow, and how are their vanes normally positioned?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Augmentors pump outside air mechanically with an engine-driven fan; vanes are normally closed."
+      },
+      {
+        "id": "B",
+        "text": "Exhaust gas fed into the inner augmentor tubes mixes with air that has passed over the engine, forming a high-temperature, low-pressure jet-like exhaust whose low-pressure area draws additional cooling air over the engine; the vanes are usually left in the trail position for maximum flow."
+      },
+      {
+        "id": "C",
+        "text": "Augmentors route exhaust gas directly across the cylinder fins; vanes are normally half closed."
+      },
+      {
+        "id": "D",
+        "text": "Augmentors cool by spraying oil over the nacelle; vanes control the spray."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-H-8083-32B, Chapter 6",
+        "note": "Augmentors: exhaust jet creates low pressure drawing extra cooling air; vanes usually in trail."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area VII - Engine Cooling Systems",
+        "topic": "AMP.VII.B",
+        "locator": "FAA-S-ACS-1 AMP.VII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The augmentor's low-pressure jet effect pulls extra air over the engine so cooling is not entirely dependent on prop wash; vanes control volume and are usually trailed for maximum flow, closing only to retain heat or add cabin/anti-ice heat.",
+      "whyOthersAreWrong": {
+        "A": "No mechanical fan is involved; the energy comes from exhaust gas velocity.",
+        "C": "Exhaust gas stays inside the inner tubes and mixes downstream; it is not blown across the fins.",
+        "D": "No oil spraying exists in this system; it is an exhaust-driven airflow device."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

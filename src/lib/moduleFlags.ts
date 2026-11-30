@@ -30,11 +30,11 @@ export const licenseFlags: Record<LicenseId, Flag> = {
   s: { status: 'active' },
   balloons: { status: 'active' },
   regs: { status: 'active' },
-  // FAA One (hidden skeleton): flagged coming_soon so any gate that ever
-  // resolves these ids renders "Coming soon", never the content.
-  'faa-general': { status: 'coming_soon', message: 'Coming soon.' },
-  'faa-airframe': { status: 'coming_soon', message: 'Coming soon.' },
-  'faa-powerplant': { status: 'coming_soon', message: 'Coming soon.' },
+  // FAA One — LIVE (lançado 30/nov/2026, decisão do Charles: liberar já,
+  // sem esperar o tráfego do AME). As três provas escritas ativas.
+  'faa-general': { status: 'active' },
+  'faa-airframe': { status: 'active' },
+  'faa-powerplant': { status: 'active' },
   // ANAC One (hidden skeleton): flagged coming_soon so any gate that ever
   // resolves these ids renders "Coming soon", never the content.
   'anac-basico': { status: 'coming_soon', message: 'Coming soon.' },
@@ -92,16 +92,15 @@ export const moduleFlags: {
     standards: { status: 'active' },
   },
 
-  // FAA One (hidden skeleton): modules exist only so the flag maps stay
-  // exhaustive — status coming_soon keeps every gate closed.
+  // FAA One — LIVE (30/nov/2026): um deck por prova escrita.
   'faa-general': {
-    general: { status: 'coming_soon', message: 'Coming soon.' },
+    general: { status: 'active' },
   },
   'faa-airframe': {
-    airframe: { status: 'coming_soon', message: 'Coming soon.' },
+    airframe: { status: 'active' },
   },
   'faa-powerplant': {
-    powerplant: { status: 'coming_soon', message: 'Coming soon.' },
+    powerplant: { status: 'active' },
   },
 
   // ANAC One (hidden skeleton): modules exist only so the flag maps stay

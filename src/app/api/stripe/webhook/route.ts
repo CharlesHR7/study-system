@@ -1,6 +1,18 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { getStripe, ALL_LICENCES } from '@/lib/stripe';
+import { getStripe, ALL_LICENCES, ALL_FAA_LICENCES } from '@/lib/stripe';
+
+// Alvos de concessão de um produto de checkout: o pacote AME libera as 5
+// licenças; o pacote A&P (FAA One, 30/nov/2026) libera as 3 provas.
+function grantTargets(licence: string): string[] {
+  if (licence === 'bundle') return ALL_LICENCES;
+  if (licence === 'faa-bundle') return ALL_FAA_LICENCES;
+  return [licence];
+}
+
+function isBundleLicence(licence: string | null | undefined): boolean {
+  return licence === 'bundle' || licence === 'faa-bundle';
+}
 
 // Webhook do Stripe: pagamento confirmado -> libera a licença (plano premium + logbook).
 //
@@ -112,7 +124,7 @@ export async function POST(req: NextRequest) {
         });
       }
     } else if (userId && licence) {
-      const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
+      const targets = grantTargets(licence);
       const now = new Date();
       // Mensal: a vigência é o fim do período vigente da assinatura
       // (renovações chegam por customer.subscription.updated). Único:
@@ -221,8 +233,13 @@ export async function POST(req: NextRequest) {
           where: { userId, logbook: true },
           data: { logbookExpiresAt: periodEnd },
         });
-      } else if (licence && (licence === 'bundle' || ALL_LICENCES.includes(licence))) {
-        const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
+      } else if (
+        licence &&
+        (isBundleLicence(licence) ||
+          ALL_LICENCES.includes(licence) ||
+          ALL_FAA_LICENCES.includes(licence))
+      ) {
+        const targets = grantTargets(licence);
         await prisma.licenseEntitlement.updateMany({
           where: { userId, licenseId: { in: targets }, planType: 'monthly' },
           data: { expiresAt: periodEnd },
@@ -245,14 +262,20 @@ export async function POST(req: NextRequest) {
     const sub: any = event.data.object;
     const userId = sub?.metadata?.userId;
     const licence = sub?.metadata?.licence;
-    if (userId && (licence === 'bundle' || ALL_LICENCES.includes(licence))) {
+    if (
+      userId &&
+      (isBundleLicence(licence) ||
+        ALL_LICENCES.includes(licence) ||
+        ALL_FAA_LICENCES.includes(licence))
+    ) {
       // Assinatura MENSAL de passe encerrada: rebaixa a(s) licença(s) dela
-      // pra basic (bundle → as 5). Só o `plan` muda: o logbook NÃO é tocado
-      // aqui (o conteúdo do logbook é permanente e o acesso avulso dele tem
-      // o ramo próprio abaixo). Limitação conhecida: se o usuário também
-      // tem passe único da mesma licença, o schema atual não distingue a
-      // origem do premium — o rebaixamento vale pra licença inteira.
-      const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
+      // pra basic (bundle → as 5; faa-bundle → as 3 provas). Só o `plan`
+      // muda: o logbook NÃO é tocado aqui (o conteúdo do logbook é
+      // permanente e o acesso avulso dele tem o ramo próprio abaixo).
+      // Limitação conhecida: se o usuário também tem passe único da mesma
+      // licença, o schema atual não distingue a origem do premium — o
+      // rebaixamento vale pra licença inteira.
+      const targets = grantTargets(licence);
       await prisma.licenseEntitlement.updateMany({
         where: { userId, licenseId: { in: targets } },
         data: { plan: 'basic', planType: null, expiresAt: null },

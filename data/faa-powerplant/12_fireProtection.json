@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "FAA-PWR-12-001",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Under 14 CFR parts 23 and 25 as summarized in the handbook, a fixed engine fire protection system is mandatory on",
+    "options": [
+      {
+        "id": "A",
+        "text": "multiengine turbine-powered aircraft, turbocharger-equipped multiengine reciprocating aircraft, aircraft whose engines are not readily visible from the flight deck, all commuter and transport category aircraft, and the APU compartment of any aircraft with an APU."
+      },
+      {
+        "id": "B",
+        "text": "every single-engine general aviation aircraft."
+      },
+      {
+        "id": "C",
+        "text": "only transport category aircraft with more than 30 seats."
+      },
+      {
+        "id": "D",
+        "text": "only aircraft equipped with an APU."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Mandatory fire protection: multiengine turbine, turbocharged multiengine recip, engines not visible from flight deck, commuter/transport, APU compartments."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-S-ACS-1 AMP.XII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The chapter lists the mandatory categories directly, and contrasts them with many single/twin reciprocating GA aircraft, for which systems are not mandatory.",
+      "whyOthersAreWrong": {
+        "B": "Many single and twin reciprocating GA aircraft are expressly not required to have fire protection systems.",
+        "C": "The mandate is broader and is defined by aircraft/engine categories listed, not a seat count.",
+        "D": "The APU compartment is one item in a longer mandatory list that includes multiengine turbine and transport/commuter aircraft."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-002",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A complete fire protection system consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "a detection system only, since crews carry portable extinguishers."
+      },
+      {
+        "id": "B",
+        "text": "both a fire detection system and a fire extinguishing system, with detectors placed in the zones to be monitored."
+      },
+      {
+        "id": "C",
+        "text": "an extinguishing system only, triggered by crew observation."
+      },
+      {
+        "id": "D",
+        "text": "smoke detectors in every zone, including engine nacelles."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "A complete system includes detection and extinguishing; engine fire detection uses overheat, rate-of-temperature-rise, and flame detectors."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-S-ACS-1 AMP.XII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Detection methods for engine fires are overheat, rate-of-rise, and flame detection. Smoke and carbon monoxide detectors serve other areas and are not used to detect engine fires.",
+      "whyOthersAreWrong": {
+        "A": "Portable (hand-held) equipment is by definition not the fixed system; a complete fixed system includes extinguishing as well as detection.",
+        "C": "Current-production systems do not rely on crew observation as the primary detection method.",
+        "D": "Smoke detectors suit slow/smothering fires in baggage/lavatory areas; engine zones use overheat, rate-of-rise, and flame detectors."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-003",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a thermal switch (thermoswitch) detection system, a fire or overheat is indicated when",
+    "options": [
+      {
+        "id": "A",
+        "text": "a dissimilar-metal junction generates voltage from a rapid temperature rise."
+      },
+      {
+        "id": "B",
+        "text": "helium pressure in a sealed tube closes a responder switch."
+      },
+      {
+        "id": "C",
+        "text": "any heat-sensitive switch closes at its set temperature, completing the indicator light circuit; the switches are wired in parallel with each other and in series with the light."
+      },
+      {
+        "id": "D",
+        "text": "the resistance of a thermistor core falls to a set point."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Thermoswitches close at a set temperature, wired in parallel with each other, in series with the indicator lights."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-S-ACS-1 AMP.XII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Because the switches are in parallel, any one hot zone closes the circuit. Some installations put all switches on one light; others give each switch its own light.",
+      "whyOthersAreWrong": {
+        "A": "That is the thermocouple principle.",
+        "B": "That is the pneumatic thermal detector.",
+        "D": "That is the Kidde continuous-loop principle."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-004",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A thermocouple fire warning system differs from a thermoswitch system in that the thermocouple system",
+    "options": [
+      {
+        "id": "A",
+        "text": "responds to an absolute temperature set point only."
+      },
+      {
+        "id": "B",
+        "text": "alarms whenever compartment temperature exceeds ambient by any amount."
+      },
+      {
+        "id": "C",
+        "text": "uses a salt-filled tube whose resistance drops with heat."
+      },
+      {
+        "id": "D",
+        "text": "responds to rate of temperature rise and gives no warning during a slow, uniform engine overheat, because both junctions then heat at the same rate and no voltage is produced."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Thermocouple systems depend on rate of rise; >4 mA closes the sensitive relay, which drives the slave relay and warning light."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-S-ACS-1 AMP.XII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Fire heats the exposed hot junction faster than the insulated reference (cold) junction, generating voltage. Above 4 milliamperes the sensitive relay closes and the slave relay completes the warning light circuit; total circuit resistance usually does not exceed 5 ohms.",
+      "whyOthersAreWrong": {
+        "A": "Absolute set-point response is the thermoswitch behavior.",
+        "B": "A gradual normal rise heats hot and reference junctions together, producing no signal by design.",
+        "C": "That is the Fenwal continuous-loop element."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-005",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Fenwal continuous-loop system, heating any part of the sensing element causes an alarm because",
+    "options": [
+      {
+        "id": "A",
+        "text": "gas pressure inside the tube rises until a pressure switch closes."
+      },
+      {
+        "id": "B",
+        "text": "the thermally sensitive eutectic salt packing loses resistance sharply, allowing current to flow between the Inconel tube and the nickel center conductor; the system resets automatically when temperature falls."
+      },
+      {
+        "id": "C",
+        "text": "two wires in a thermistor core change resistance to ground through two set points."
+      },
+      {
+        "id": "D",
+        "text": "a photoelectric cell detects flame radiation at 4.3 micrometers."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Fenwal: slender Inconel tube, eutectic salt packing, nickel center wire; salt resistance drops sharply with heat; auto-reset on cooling."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-S-ACS-1 AMP.XII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The Fenwal loop can be wired as a loop circuit so a single open still signals fire/overheat; only the section between multiple breaks becomes inoperative.",
+      "whyOthersAreWrong": {
+        "A": "Pressure rise in a helium tube is the pneumatic detector's method.",
+        "C": "Two-wire thermistor behavior with overheat/fire set points describes the Kidde system.",
+        "D": "That describes an infrared optical flame detector, not the Fenwal loop."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-006",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The Kidde continuous-loop system can give both overheat and fire warnings from one loop because",
+    "options": [
+      {
+        "id": "A",
+        "text": "it has two separate tubes, one calibrated for overheat and one for fire."
+      },
+      {
+        "id": "B",
+        "text": "its salt melts at the overheat point and vaporizes at the fire point."
+      },
+      {
+        "id": "C",
+        "text": "as core temperature rises, resistance to ground falls through two set points - reaching the overheat set point gives an overheat indication, and falling further to the fire set point gives a fire warning."
+      },
+      {
+        "id": "D",
+        "text": "a second loop is switched in automatically at high temperature."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Kidde: two wires embedded in a thermistor core in an Inconel tube; resistance to ground decreases with temperature through overheat then fire set points."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-S-ACS-1 AMP.XII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The control unit also uses the rate of resistance change to distinguish a genuine fire from an electrical short, and the loop can supply nacelle temperature data to the aircraft condition monitoring function.",
+      "whyOthersAreWrong": {
+        "A": "One thermistor loop serves both warnings; the control unit interprets the resistance level.",
+        "B": "Melting-salt resistance change is Fenwal construction, and Kidde uses a thermistor core.",
+        "D": "Dual loops in transport systems are redundancy loops, not the source of Kidde's two warning levels."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-007",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pneumatic thermal fire detector alarms when",
+    "options": [
+      {
+        "id": "A",
+        "text": "the helium contracts and opens the alarm switch."
+      },
+      {
+        "id": "B",
+        "text": "a eutectic salt melts and bridges two conductors."
+      },
+      {
+        "id": "C",
+        "text": "flame radiation strikes a filtered sensing surface."
+      },
+      {
+        "id": "D",
+        "text": "heat raises the pressure of the helium sealed in its sensing tube until the alarm threshold is reached and a switch in the responder assembly closes; a separate integrity pressure switch gives a fault alarm if the tube loses pressure."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Pneumatic detectors work on gas laws: closed helium-filled tube + responder; heat raises pressure to the alarm threshold; integrity switch faults on pressure loss."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-S-ACS-1 AMP.XII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The two switches have opposite meanings: rising pressure to threshold = fire alarm; falling/lost pressure (leak) = fault alarm from the integrity pressure switch.",
+      "whyOthersAreWrong": {
+        "A": "Heating expands/raises gas pressure; loss of pressure is the fault (integrity) case, not the fire case.",
+        "B": "That is Fenwal loop operation.",
+        "C": "That is optical flame detection."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-008",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.A",
+    "faaTopicTitle": "Fire Detection Systems",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.A",
+        "title": "Fire Detection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An infrared optical flame detector rejects false alarms from sunlight and lighting because",
+    "options": [
+      {
+        "id": "A",
+        "text": "its filter passes only a tight waveband centered near 4.3 micrometers to the sensing surface, and the signal is processed against the known radiation signature of hydrocarbon flames."
+      },
+      {
+        "id": "B",
+        "text": "it alarms on any bright visible light in the nacelle."
+      },
+      {
+        "id": "C",
+        "text": "it measures nacelle air temperature instead of radiation."
+      },
+      {
+        "id": "D",
+        "text": "its sensing tube is filled with helium."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "IR optical detectors (light turboprops/helicopters): filter passes a tight band near 4.3 micrometers; small thermoelectric signal processed for flame signature."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.A",
+        "locator": "FAA-S-ACS-1 AMP.XII.A",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Radiation crosses the window, is filtered to the 4.3-micrometer band, and minutely heats the sensing device, producing small thermoelectric voltages that the electronics evaluate - giving dependable, economical protection in those relatively benign installations.",
+      "whyOthersAreWrong": {
+        "B": "Unfiltered brightness response would false-alarm constantly; the design is deliberately selective.",
+        "C": "Temperature measurement is the heat detectors' role; the optical detector senses flame radiation.",
+        "D": "Helium fill belongs to the pneumatic detector."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-009",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems & Agents",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.B",
+        "title": "Fire Extinguishing Systems & Agents"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A high-rate-of-discharge (HRD) extinguishing system delivers agent",
+    "options": [
+      {
+        "id": "A",
+        "text": "through perforated tubing over about 3 minutes."
+      },
+      {
+        "id": "B",
+        "text": "only after container pressure is vented to ambient."
+      },
+      {
+        "id": "C",
+        "text": "through open-end tubes, discharging the container contents in about 1 to 2 seconds."
+      },
+      {
+        "id": "D",
+        "text": "by a pump driven from the engine accessory gearbox."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "HRD systems use open-end tubes and discharge in 1 to 2 seconds; Halon 1301 is the most common agent (effective, relatively low toxicity)."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-S-ACS-1 AMP.XII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The rapid dump is needed to build extinguishing concentration in a high-airflow engine zone before the agent is carried away.",
+      "whyOthersAreWrong": {
+        "A": "Perforated tubing/nozzles distribute agent in other systems; HRD is defined by the 1-2 second open-end discharge.",
+        "B": "Stored nitrogen pressure is what expels the agent rapidly; venting would prevent discharge.",
+        "D": "HRD bottles are stored-pressure containers; no pump delivers the agent."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-010",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems & Agents",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.B",
+        "title": "Fire Extinguishing Systems & Agents"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The discharge cartridge (squib) in an HRD container's discharge valve works by",
+    "options": [
+      {
+        "id": "A",
+        "text": "melting at a set temperature like a thermal fuse."
+      },
+      {
+        "id": "B",
+        "text": "opening whenever container pressure exceeds test pressure."
+      },
+      {
+        "id": "C",
+        "text": "metering agent flow for the second shot of a two-shot system."
+      },
+      {
+        "id": "D",
+        "text": "being electrically fired so its slug/explosive action ruptures the frangible disc sealing the outlet, releasing the pressurized agent."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Discharge valves use a cartridge (squib) and frangible disc; electrically firing the squib ruptures the disc to release agent."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-S-ACS-1 AMP.XII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "On the B777-type installation described, each container has discharge assemblies with squibs - when fired, the squib drives a slug through the breakable disc and nitrogen pressure pushes the Halon out the discharge port.",
+      "whyOthersAreWrong": {
+        "A": "Thermal melting operates solder-sealed lavatory bottles, not engine HRD squibs.",
+        "B": "Overpressure protection is the temperature/pressure safety relief diaphragm's job, a separate fitting.",
+        "C": "Second-shot routing is handled by selector/check valves; the squib simply fires the container outlet."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-011",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems & Agents",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.B",
+        "title": "Fire Extinguishing Systems & Agents"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The two skin-mounted discharge indicators are interpreted as follows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a missing red disc means the container dumped overboard through its relief fitting because of excessive heat; a missing yellow disc means the flight crew activated the system."
+      },
+      {
+        "id": "B",
+        "text": "red means crew activation; yellow means thermal relief."
+      },
+      {
+        "id": "C",
+        "text": "both discs indicate crew activation on different bottles."
+      },
+      {
+        "id": "D",
+        "text": "the discs indicate how much pressure remains in the container."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Red disc = thermal (relief) discharge; yellow disc = crew-activated discharge; either way the container must be replaced."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-S-ACS-1 AMP.XII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Both indicators give maintenance immediate visual evidence without opening panels: heat dumped it (red) or the crew fired it (yellow).",
+      "whyOthersAreWrong": {
+        "B": "The colors are reversed in this option.",
+        "C": "Only the yellow disc indicates crew activation; red is thermal relief.",
+        "D": "The discs are discharge evidence, not pressure readouts; pressure is checked at the container gauge/chart."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-012",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems & Agents",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.B",
+        "title": "Fire Extinguishing Systems & Agents"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Carbon dioxide is used as an extinguishing agent in this chapter mainly",
+    "options": [
+      {
+        "id": "A",
+        "text": "as the standard fixed-system agent in transport engine nacelles."
+      },
+      {
+        "id": "B",
+        "text": "in portable/ramp extinguishers for exterior fires such as engine or APU fires, while Halon 1301 remains the common fixed-system agent for commercial aircraft (only recycled Halon 1301 is available because it depletes the ozone layer)."
+      },
+      {
+        "id": "C",
+        "text": "because it is more effective than Halon 1301 in high-airflow zones."
+      },
+      {
+        "id": "D",
+        "text": "mixed inside the HRD bottles with nitrogen as the active agent."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "CO2: effective agent used mostly in ramp/portable extinguishers for exterior engine/APU fires. Halon 1301: fixed-system standard, ozone-depleting, recycled only."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-S-ACS-1 AMP.XII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The distinction is installation, not effectiveness slogans: fixed engine systems use Halon 1301 HRD bottles; CO2 serves the ramp role for exterior engine/APU fires.",
+      "whyOthersAreWrong": {
+        "A": "The chapter names Halon 1301 as the current fixed-system agent for commercial aircraft, with a replacement under development.",
+        "C": "No such superiority is claimed; CO2's described role is ramp/portable use on exterior fires.",
+        "D": "Nitrogen in HRD bottles is the pressurizing gas; the agent stored is the liquid halogenated agent."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-013",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems & Agents",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.B",
+        "title": "Fire Extinguishing Systems & Agents"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A two-shot extinguishing system requires a two-way check valve so that",
+    "options": [
+      {
+        "id": "A",
+        "text": "agent from the reserve container cannot flow back into the already-emptied main container instead of going to the engine."
+      },
+      {
+        "id": "B",
+        "text": "both containers stay at equal pressure while stored."
+      },
+      {
+        "id": "C",
+        "text": "the crew can refill the main container from the reserve in flight."
+      },
+      {
+        "id": "D",
+        "text": "container pressure can be checked without a gauge."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Two-way check valves are required in two-shot systems to prevent reserve agent backing up into the emptied main container."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-S-ACS-1 AMP.XII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Regulations summarized in the chapter require two discharges for designated fire zones, each producing adequate concentration - which only works if the second shot actually reaches the zone.",
+      "whyOthersAreWrong": {
+        "B": "The valve's purpose is discharge routing, not storage pressure equalization.",
+        "C": "Reserve agent is discharged to the fire zone for the second shot, not transferred into the other bottle.",
+        "D": "Pressure checking uses the container gauge and pressure-temperature chart, not the check valve."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-014",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.B",
+    "faaTopicTitle": "Fire Extinguishing Systems & Agents",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.B",
+        "title": "Fire Extinguishing Systems & Agents"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When an engine fire switch is pulled and rotated to a DISCH position on the transport installation described, the sequence includes",
+    "options": [
+      {
+        "id": "A",
+        "text": "discharging both bottles simultaneously into both engines."
+      },
+      {
+        "id": "B",
+        "text": "firing the selected bottle's squib to release agent into the nacelle, with the fire switch also having isolated the engine (fuel/hydraulic shutoff functions per the panel logic) - and if the fire persists, selecting the other DISCH position to fire the second bottle."
+      },
+      {
+        "id": "C",
+        "text": "venting the bottles overboard through the red-disc relief."
+      },
+      {
+        "id": "D",
+        "text": "stopping the APU as its first action on any engine fire switch."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Engine fire switch: pull/rotate to DISCH fires the bottle squib into that nacelle; second DISCH position fires the other bottle if fire persists."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.B",
+        "locator": "FAA-S-ACS-1 AMP.XII.B",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The described procedure holds the switch at the discharge stop (about one second on the APU procedure), verifies the bottle discharge light, and uses the second position only if the first bottle does not extinguish the fire.",
+      "whyOthersAreWrong": {
+        "A": "Bottles are fired selectively to the affected engine; the second bottle is a separate, later selection.",
+        "C": "Overboard relief discharge is the thermal safety function, not the crew's firefighting action.",
+        "D": "APU shutdown belongs to the APU fire system/mode logic, not the engine DISCH selection."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-015",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.C",
+    "faaTopicTitle": "Fire Protection Maintenance & Safety",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.C",
+        "title": "Fire Protection Maintenance & Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During inspection of a continuous-loop sensing element, a dent or kink that is within manufacturer limits should be",
+    "options": [
+      {
+        "id": "A",
+        "text": "straightened carefully with hand tools to restore contour."
+      },
+      {
+        "id": "B",
+        "text": "rejected automatically, whatever its size."
+      },
+      {
+        "id": "C",
+        "text": "left as it is - no attempt should be made to straighten it, because straightening can set up stresses that cause tubing failure."
+      },
+      {
+        "id": "D",
+        "text": "filled and sanded smooth."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.C",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Sensing element inspection includes dents/kinks; manufacturer sets limits; never straighten an acceptable dent/kink."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.C",
+        "locator": "FAA-S-ACS-1 AMP.XII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "The inspection list also covers crushed/broken sections, abrasion, metal particles shorting terminals, grommet condition, end-nut tightness/safety wire, frayed shielded leads, and clamp spacing/routing.",
+      "whyOthersAreWrong": {
+        "A": "The handbook expressly prohibits straightening acceptable dents/kinks.",
+        "B": "Limits for diameter, dents, and kinks are manufacturer-specified; within-limit damage is acceptable (but not to be straightened).",
+        "D": "Filling/sanding is not a sensing-element repair in the guidance."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-016",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.C",
+    "faaTopicTitle": "Fire Protection Maintenance & Safety",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.C",
+        "title": "Fire Protection Maintenance & Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fire extinguisher container serviceability is checked by",
+    "options": [
+      {
+        "id": "A",
+        "text": "discharging a small test quantity and weighing the bottle."
+      },
+      {
+        "id": "B",
+        "text": "checking only that the gauge needle is above zero."
+      },
+      {
+        "id": "C",
+        "text": "reading the cartridge date stamp."
+      },
+      {
+        "id": "D",
+        "text": "verifying that container pressure falls between the prescribed minimum and maximum for the ambient temperature on the pressure-temperature chart; if it falls outside the chart limits, the container is replaced."
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.C",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Containers are checked periodically against pressure-temperature chart limits; out-of-limits containers are replaced."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.C",
+        "locator": "FAA-S-ACS-1 AMP.XII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Pressure naturally varies with ambient temperature, which is why the check is a chart comparison rather than a single fixed psi value.",
+      "whyOthersAreWrong": {
+        "A": "Test discharging is not the periodic check; pressure versus temperature on the chart is.",
+        "B": "Any positive pressure is not enough; pressure must be within chart limits for the temperature.",
+        "C": "The date stamp determines cartridge service life, not container pressure serviceability."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-017",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.C",
+    "faaTopicTitle": "Fire Protection Maintenance & Safety",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.C",
+        "title": "Fire Protection Maintenance & Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Intermittent fire alarms are most often caused by",
+    "options": [
+      {
+        "id": "A",
+        "text": "moisture in the detection system, which is the most common cause."
+      },
+      {
+        "id": "B",
+        "text": "an intermittent short in the detector system wiring - for example a loose wire touching a terminal, a frayed wire brushing structure, or a sensing element rubbing through its insulation - and can often be located by moving wires to re-create the short."
+      },
+      {
+        "id": "C",
+        "text": "a weak warning light bulb."
+      },
+      {
+        "id": "D",
+        "text": "normal thermocouple response to gradual warm-up."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.C",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Troubleshooting: intermittent alarms most often = intermittent wiring short; false alarms isolated by disconnecting the loop from the control unit."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.C",
+        "locator": "FAA-S-ACS-1 AMP.XII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "If a false alarm stops when the sensing loop is disconnected from the control unit, the fault is in that loop - then isolate sections consecutively around the loop, checking for element bent into contact with hot engine parts.",
+      "whyOthersAreWrong": {
+        "A": "Moisture seldom causes a false alarm; when it does, the warning persists until contamination is removed or boils away.",
+        "C": "A bulb fault affects indication, not intermittent alarm generation in the loop.",
+        "D": "Thermocouples produce no signal on gradual uniform heating by design."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FAA-PWR-12-018",
+    "ratingCode": "AMP",
+    "examCode": "FAA-PWR",
+    "faaSectionCode": "AMP.XII",
+    "faaSectionTitle": "Engine Fire Protection Systems",
+    "faaTopicCode": "AMP.XII.C",
+    "faaTopicTitle": "Fire Protection Maintenance & Safety",
+    "topicPath": [
+      {
+        "code": "AMP.XII",
+        "title": "Engine Fire Protection Systems"
+      },
+      {
+        "code": "AMP.XII.C",
+        "title": "Fire Protection Maintenance & Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A removed discharge cartridge must not be installed into a different discharge valve assembly because",
+    "options": [
+      {
+        "id": "A",
+        "text": "the cartridge loses its explosive charge when removed."
+      },
+      {
+        "id": "B",
+        "text": "cartridges are matched to containers by pressure rating."
+      },
+      {
+        "id": "C",
+        "text": "the protrusion of its contact point may have been indented by the first valve's contact, and a different valve's shorter contact point might then fail to make continuity, so the cartridge might not fire."
+      },
+      {
+        "id": "D",
+        "text": "its service-life date stamp becomes invalid on removal."
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "FAA-H-8083-32B",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.C",
+        "locator": "FAA-H-8083-32B, Chapter 9",
+        "note": "Cartridge caution: a cartridge removed from one discharge valve should not be used in another - contact protrusion differences can break continuity."
+      },
+      {
+        "doc": "FAA-S-ACS-1",
+        "area": "AMP Area XII - Engine Fire Protection Systems",
+        "topic": "AMP.XII.C",
+        "locator": "FAA-S-ACS-1 AMP.XII.C",
+        "note": "Mechanic ACS area/task code for this question."
+      }
+    ],
+    "explanation": {
+      "correct": "Related maintenance facts in the same section: cartridge service life is calculated from the manufacturer's date stamp (commonly 5 years or more), and new containers usually arrive with cartridge and discharge valve disassembled, to be assembled with the swivel nut against the packing ring gasket before installation.",
+      "whyOthersAreWrong": {
+        "A": "Removal does not discharge it; the issue is contact geometry and firing continuity.",
+        "B": "The stated reason is contact-point protrusion/continuity between specific valve assemblies, not pressure matching.",
+        "D": "Service life runs from the manufacturer's date stamp regardless; removal for life determination is a normal procedure."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
+]

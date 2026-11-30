@@ -9,8 +9,8 @@ export type LicenseId =
   | 's'
   | 'balloons'
   | 'regs'
-  // FAA One (hidden skeleton — no pages, no routes, no purchase path yet;
-  // see ~/workspace/hangar101/faa-one/DESIGN.md). Lib-level recognition only.
+  // FAA One — LIVE (30/nov/2026): três produtos-prova, páginas e compra
+  // no mesmo molde do AME One (ver ~/workspace/hangar101/faa-one/DESIGN.md).
   | 'faa-general'
   | 'faa-airframe'
   | 'faa-powerplant'
@@ -163,6 +163,16 @@ export const ROUTES = {
   // REGS subpages
   regsCars: '/app/regs/cars',
   regsStandards: '/app/regs/standards',
+
+  // FAA One (área própria, irmã do AME One): a home da família FAA e as
+  // três provas escritas (cada prova é uma "licença" de um módulo só).
+  faa: '/app/faa',
+  faaGeneral: '/app/faa-general',
+  faaAirframe: '/app/faa-airframe',
+  faaPowerplant: '/app/faa-powerplant',
+  faaGeneralExam: '/app/faa-general/general',
+  faaAirframeExam: '/app/faa-airframe/airframe',
+  faaPowerplantExam: '/app/faa-powerplant/powerplant',
 
   // FAM One (linha separada das licenças)
   fam: '/app/fam',

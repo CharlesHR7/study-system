@@ -16,6 +16,7 @@ import {
   Landmark,
   Wrench,
   GraduationCap,
+  Plane,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -222,6 +223,7 @@ export default function HomePage() {
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {[
                 { icon: GraduationCap, name: 'AME One', sub: t('hmDoorAmeSub') },
+                { icon: Plane, name: 'FAA One', sub: t('hmDoorFaaSub') },
                 { icon: Wrench, name: 'FAM One', sub: t('hmDoorFamSub') },
                 { icon: Users, name: 'Hub One', sub: t('hmDoorHubSub') },
                 { icon: Newspaper, name: 'Aviation News', sub: t('hmDoorNewsSub') },
@@ -249,9 +251,8 @@ export default function HomePage() {
             <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/50">
               {t('hmComingLabel')}
             </div>
-            <div className="grid gap-3 sm:grid-cols-3">
+            <div className="grid gap-3 sm:grid-cols-2">
               {[
-                { emblem: '/emblems/faa.png', name: 'FAA One', sub: t('hmDoorFaaSub') },
                 { emblem: '/emblems/anac.png', name: 'ANAC One', sub: t('hmDoorAnacSub') },
                 { emblem: '/emblems/easa.png', name: 'EASA One', sub: t('hmDoorEasaSub') },
               ].map((d) => (
@@ -283,8 +284,8 @@ export default function HomePage() {
           {/* Stats strip */}
           <div className="mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 md:grid-cols-4">
             {[
-              ['1,441', t('hmStatQuestions')],
-              ['5', t('hmStatLicences')],
+              ['2,941', t('hmStatQuestions')],
+              ['8', t('hmStatLicences')],
               ['1,166', t('hmStatFam')],
               ['100%', t('hmStatLogbook')],
             ].map(([num, label]) => (

@@ -12,7 +12,13 @@ export type CheckoutProduct =
   | 'balloons'
   | 'regs'
   | 'bundle'
-  | 'logbook';
+  | 'logbook'
+  // FAA One (LIVE 30/nov/2026): um passe por prova escrita + o pacote
+  // A&P. Preços ESPELHAM o AME One (decisão registrada no backlog).
+  | 'faa-general'
+  | 'faa-airframe'
+  | 'faa-powerplant'
+  | 'faa-bundle';
 
 export type CheckoutPlan = 'one-time' | 'monthly';
 
@@ -24,6 +30,10 @@ export const CHECKOUT_PRODUCTS: CheckoutProduct[] = [
   'balloons',
   'bundle',
   'logbook',
+  'faa-general',
+  'faa-airframe',
+  'faa-powerplant',
+  'faa-bundle',
 ];
 
 // Preço fundador do passe único (logbook = assinatura anual avulsa).
@@ -35,6 +45,10 @@ export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
   regs: 'C$38.20',
   bundle: 'C$198.40',
   logbook: 'C$48.20',
+  'faa-general': 'C$98.40',
+  'faa-airframe': 'C$98.40',
+  'faa-powerplant': 'C$98.40',
+  'faa-bundle': 'C$198.40',
 };
 
 // Preço regular do passe único (riscado ao lado do fundador). Logbook
@@ -46,6 +60,10 @@ export const REGULAR_PRICE: Partial<Record<CheckoutProduct, string>> = {
   balloons: 'C$48.40',
   regs: 'C$48.40',
   bundle: 'C$248.20',
+  'faa-general': 'C$128.20',
+  'faa-airframe': 'C$128.20',
+  'faa-powerplant': 'C$128.20',
+  'faa-bundle': 'C$248.20',
 };
 
 // Mensal fundador — só licenças e bundle. FAM é compra única e o
@@ -58,6 +76,10 @@ export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = {
   balloons: 'C$4.40',
   regs: 'C$4.40',
   bundle: 'C$21.20',
+  'faa-general': 'C$11.20',
+  'faa-airframe': 'C$11.20',
+  'faa-powerplant': 'C$11.20',
+  'faa-bundle': 'C$21.20',
 };
 
 export function hasMonthly(product: CheckoutProduct): boolean {

@@ -1,1 +1,111 @@
-{"module":"faa-airframe","moduleDescription":"FAA Mechanic Airframe written exam preparation, structured by the Mechanic ACS (FAA-S-ACS-1) AMA areas. Draft bank only — no published sets yet; draft files live in drafts/.","moduleTitle":"Airframe – FAA (AMA)","exam":{"format":"written","regulator":"FAA — 14 CFR Part 65 (FAA-S-ACS-1, AMA)","questionsPerExam":100,"passPercent":70,"note":"FAA Mechanic Airframe written exam: 100 questions, pass mark 70%."},"submodules":[{"folder":"faa-airframe","id":"ama","name":"Airframe (AMA)","sets":[{"file":"01_structures.json","id":"01_structures","name":"Structures & Repairs (Wood, Fabric, Metal, Composites)","shortTitle":"Structures"},{"file":"02_hydraulics.json","id":"02_hydraulics","name":"Hydraulic & Pneumatic Systems","shortTitle":"Hydraulics"},{"file":"03_landingGear.json","id":"03_landingGear","name":"Landing Gear","shortTitle":"Landing Gear"},{"file":"04_fuel.json","id":"04_fuel","name":"Fuel Systems","shortTitle":"Fuel"},{"file":"05_electrical.json","id":"05_electrical","name":"Electrical Systems","shortTitle":"Electrical"},{"file":"06_instruments.json","id":"06_instruments","name":"Instrument Systems","shortTitle":"Instruments"},{"file":"07_commNav.json","id":"07_commNav","name":"Communication & Navigation Systems","shortTitle":"Comm/Nav"},{"file":"08_protection.json","id":"08_protection","name":"Ice, Rain & Fire Protection","shortTitle":"Protection"},{"file":"09_cabinEnvironment.json","id":"09_cabinEnvironment","name":"Cabin Atmosphere & Environment","shortTitle":"Cabin Env."},{"file":"10_positionWarning.json","id":"10_positionWarning","name":"Position & Warning Systems","shortTitle":"Position/Warn."}]}]}
+{
+  "module": "faa-airframe",
+  "moduleDescription": "FAA Mechanic Airframe written exam preparation, structured by the Mechanic ACS (FAA-S-ACS-1) AMA areas — 600 questions, each explained with its official source.",
+  "moduleTitle": "Airframe – FAA (AMA)",
+  "exam": {
+    "format": "written",
+    "regulator": "FAA — 14 CFR Part 65 (FAA-S-ACS-1, AMA)",
+    "questionsPerExam": 100,
+    "passPercent": 70,
+    "note": "FAA Mechanic Airframe written exam: 100 questions, pass mark 70%."
+  },
+  "submodules": [
+    {
+      "folder": "faa-airframe",
+      "id": "ama",
+      "name": "Airframe (AMA)",
+      "sets": [
+        {
+          "file": "01_metallicStructures.json",
+          "id": "01_metallicStructures",
+          "name": "Metallic Structures",
+          "shortTitle": "Metallic"
+        },
+        {
+          "file": "02_nonmetallicStructures.json",
+          "id": "02_nonmetallicStructures",
+          "name": "Non-Metallic Structures",
+          "shortTitle": "Non-Metallic"
+        },
+        {
+          "file": "03_flightControls.json",
+          "id": "03_flightControls",
+          "name": "Flight Controls",
+          "shortTitle": "Flight Controls"
+        },
+        {
+          "file": "04_airframeInspection.json",
+          "id": "04_airframeInspection",
+          "name": "Airframe Inspection",
+          "shortTitle": "Inspection"
+        },
+        {
+          "file": "05_landingGear.json",
+          "id": "05_landingGear",
+          "name": "Landing Gear Systems",
+          "shortTitle": "Landing Gear"
+        },
+        {
+          "file": "06_hydraulicPneumatic.json",
+          "id": "06_hydraulicPneumatic",
+          "name": "Hydraulic and Pneumatic Systems",
+          "shortTitle": "Hydraulics"
+        },
+        {
+          "file": "07_environmental.json",
+          "id": "07_environmental",
+          "name": "Environmental Systems",
+          "shortTitle": "Environmental"
+        },
+        {
+          "file": "08_instruments.json",
+          "id": "08_instruments",
+          "name": "Aircraft Instrument Systems",
+          "shortTitle": "Instruments"
+        },
+        {
+          "file": "09_commNav.json",
+          "id": "09_commNav",
+          "name": "Communication and Navigation Systems",
+          "shortTitle": "Comm/Nav"
+        },
+        {
+          "file": "10_fuel.json",
+          "id": "10_fuel",
+          "name": "Aircraft Fuel Systems",
+          "shortTitle": "Fuel"
+        },
+        {
+          "file": "11_electrical.json",
+          "id": "11_electrical",
+          "name": "Aircraft Electrical Systems",
+          "shortTitle": "Electrical"
+        },
+        {
+          "file": "12_iceRain.json",
+          "id": "12_iceRain",
+          "name": "Ice and Rain Control Systems",
+          "shortTitle": "Ice & Rain"
+        },
+        {
+          "file": "13_fireProtection.json",
+          "id": "13_fireProtection",
+          "name": "Airframe Fire Protection Systems",
+          "shortTitle": "Fire Protection"
+        },
+        {
+          "file": "14_rotorcraft.json",
+          "id": "14_rotorcraft",
+          "name": "Rotorcraft Fundamentals",
+          "shortTitle": "Rotorcraft"
+        },
+        {
+          "file": "15_waterWaste.json",
+          "id": "15_waterWaste",
+          "name": "Water and Waste Systems",
+          "shortTitle": "Water & Waste"
+        }
+      ]
+    }
+  ]
+}
