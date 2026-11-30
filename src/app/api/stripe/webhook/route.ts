@@ -17,6 +17,12 @@ function plusTwelveMonths(from: Date): Date {
   return d;
 }
 
+function plusSixMonths(from: Date): Date {
+  const d = new Date(from);
+  d.setUTCMonth(d.getUTCMonth() + 6);
+  return d;
+}
+
 // current_period_end: nas APIs novas do Stripe ele mora no item da
 // assinatura; nas antigas, na própria assinatura. Aceita os dois.
 function subscriptionPeriodEnd(sub: any): Date | null {
@@ -109,11 +115,16 @@ export async function POST(req: NextRequest) {
       const targets = licence === 'bundle' ? ALL_LICENCES : [licence];
       const now = new Date();
       // Mensal: a vigência é o fim do período vigente da assinatura
-      // (renovações chegam por customer.subscription.updated). Único
-      // (licenças E FAM One): 12 meses a partir da compra.
+      // (renovações chegam por customer.subscription.updated). Único:
+      // licenças = 12 meses da compra; FAM One = 6 meses da compra
+      // (decisão do dono, 30/nov/2026 — só compras NOVAS: a vigência é
+      // GRAVADA aqui no expiresAt, então quem comprou FAM antes mantém
+      // os 12 meses já gravados, sem encurtamento retroativo).
       let expiresAt: Date | null = null;
       if (planType === 'monthly') {
         expiresAt = await retrievePeriodEnd(stripe, s?.subscription);
+      } else if (licence.startsWith('fam-')) {
+        expiresAt = plusSixMonths(now);
       } else {
         expiresAt = plusTwelveMonths(now);
       }

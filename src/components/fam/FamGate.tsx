@@ -139,7 +139,7 @@ function LockedCard({
               <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11px] font-bold text-[#111827]">
                 {t('prSaveSmall')}
               </span>{' '}
-              · {t('fmOneTime')} · {t('fmTwelveMonths')}
+              · {t('fmOneTime')} · {t('fmSixMonths')}
             </div>
             <div className="text-xs text-[#64748b]">
               {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}

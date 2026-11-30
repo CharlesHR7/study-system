@@ -80,7 +80,7 @@ function CourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
               {t('prSaveSmall')}
             </span>
             <div className="text-xs text-[#64748b]">
-              {t('fmOneTime')} · {t('fmTwelveMonths')}
+              {t('fmOneTime')} · {t('fmSixMonths')}
             </div>
           </div>
           <div className="rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm px-4 py-2 inline-flex items-center gap-2">
