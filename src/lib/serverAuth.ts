@@ -67,9 +67,14 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
     const key = String(r.licenseId).trim().toLowerCase();
     if (LICENCES.includes(key)) {
       // Vigência: passe vencido (expiresAt no passado) cai pra basic.
-      // Linhas sem relógio (null) nunca expiram. FAM One: a expiração é
-      // gravada na compra, mas a vigência dela NÃO é aplicada aqui
-      // (acesso FAM segue permanente por ora — decisão registrada).
+      // Linhas sem relógio (null) nunca expiram. FAM One: mesma régua
+      // desde 29/nov/2026 (decisão do dono: validade de 12 meses) — o
+      // ramo fam-* abaixo aplica effectiveEntitlement igual às licenças.
+      const eff = effectiveEntitlement(r);
+      licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
+    } else if (key.startsWith('fam-')) {
+      // FAM One com vigência: compra vencida (12 meses) cai pra basic —
+      // o curso volta a mostrar só os módulos gratuitos.
       const eff = effectiveEntitlement(r);
       licenseEntitlements[key] = { plan: eff.plan, logbook: eff.logbook };
     } else {

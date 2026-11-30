@@ -895,7 +895,8 @@ function AdvancedEngine({
       );
 
       setQuestions(testQuestions);
-      setTimeLeft(testQuestions.length > 25 ? 45 * 60 : 22 * 60);
+      // Tempo proporcional ao nº de questões: 1 min/questão (decisão do dono, 29/nov/2026).
+      setTimeLeft(testQuestions.length * 60);
       setIsTimerRunning(true);
     } else {
       setQuestions(deck);
@@ -1034,7 +1035,7 @@ function AdvancedEngine({
       );
 
       setQuestions(newTestQuestions);
-      setTimeLeft(newTestQuestions.length > 25 ? 45 * 60 : 22 * 60);
+      setTimeLeft(newTestQuestions.length * 60);
       setIsTimerRunning(true);
     } else {
       const deck = buildDeckForSections(selectedSections);

@@ -95,13 +95,28 @@ export async function GET() {
     };
     if (LICENCE_IDS.includes(key)) {
       // Vigência do passe: vencido → a experiência emitida é a basic
-      // (o cliente segue o payload). FAM One não entra aqui: a
-      // expiração é gravada, mas a vigência FAM não é aplicada por ora.
+      // (o cliente segue o payload). FAM One segue a mesma régua desde
+      // 29/nov/2026 (validade de 12 meses, decisão do dono) — ver o
+      // ramo fam-* abaixo.
       // Os limites vêm SEMPRE do mapeamento central experienceForPlan
       // sobre o plano efetivo — nunca das colunas cruas da linha: o
       // webhook do Stripe concede plan='premium' sem atualizar
       // flashcards/practice/test, e a linha crua exibiria os limites
       // basic (daily_limit/cooldown/weekly_limit) no cartão premium.
+      const eff = effectiveEntitlement(r);
+      const exp = experienceForPlan(eff.plan);
+      licenseEntitlements[key] = {
+        plan: eff.plan,
+        flashcards: exp.flashcards,
+        practice: exp.practice,
+        test: exp.test,
+        logbook: eff.logbook,
+        ...meta,
+      };
+    } else if (key.startsWith('fam-')) {
+      // FAM One: vigência de 12 meses aplicada (decisão do dono,
+      // 29/nov/2026). Vencido → basic; limites sempre do mapeamento
+      // central sobre o plano efetivo, como nas licenças.
       const eff = effectiveEntitlement(r);
       const exp = experienceForPlan(eff.plan);
       licenseEntitlements[key] = {
