@@ -327,12 +327,19 @@ async function buildRegs(): Promise<DeckPayload> {
   const stdQ = await readJson<RawQuestion[]>('regs/Standards.json');
   const sub = m.submodules?.[0];
 
+  // Sections are defined by tcSectionCode, not by which file a question
+  // happens to sit in: 22 questions live in CARs.json while their code
+  // belongs to Standards sets, so filter the pooled union of both files.
+  // Pooling is safe — the two files have zero ID overlap and every
+  // tcSectionCode maps to exactly one metadata set (code→set is 1:1), so
+  // each question is still served exactly once.
+  const pooled = [...carsQ, ...stdQ];
+
   const sections: DeckSection[] =
     sub?.sets?.map((set) => {
-      const all = set.file === 'CARs.json' ? carsQ : stdQ;
       const sectionCode = extractSectionCode(set.name, set.shortTitle);
       const questions = sectionCode
-        ? (all as any[]).filter((q) => (q?.tcSectionCode ?? '') === sectionCode)
+        ? (pooled as any[]).filter((q) => (q?.tcSectionCode ?? '') === sectionCode)
         : [];
       return {
         id: set.id,
