@@ -112,6 +112,12 @@ function LoginPageForm() {
               />
             </div>
 
+            {searchParams?.get('reason') === 'session' && (
+              <p className="rounded-xl border border-[#f59e0b] bg-[#fef3c7] px-3 py-2 text-sm text-[#92400e]">
+                {t('auSessionReplaced')}
+              </p>
+            )}
+
             {error && <p className="text-sm text-red-600">{error}</p>}
 
             <Button className="btn-amber w-full" disabled={loading}>

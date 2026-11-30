@@ -179,8 +179,18 @@ export default function AppLayout({
       try {
         const res = await fetch('/api/auth/me', { cache: 'no-store' });
         if (!alive || res.status !== 401) return;
-        const next = pathname || ROUTES.appHome;
-        router.replace(`${ROUTES.login}?next=${encodeURIComponent(next)}`);
+        // Sessão morta — inclusive a SESSÃO ÚNICA (30/nov/2026): um
+        // login novo em outro aparelho apaga a sessão deste, e o /me
+        // responde 401 com o cookie ainda assinado. Ir direto pro
+        // login faria o middleware (que só confere a assinatura)
+        // devolver o usuário pra cá — loop. Antes, passa pelo logout
+        // (POST, navegação de verdade): o servidor limpa o cookie e
+        // redireciona pra tela de login com o aviso (?reason=session).
+        const form = document.createElement('form');
+        form.method = 'POST';
+        form.action = `/api/auth/logout?next=${encodeURIComponent(`${ROUTES.login}?reason=session`)}`;
+        document.body.appendChild(form);
+        form.submit();
       } catch {
         // offline / transient — leave the page as it is
       }

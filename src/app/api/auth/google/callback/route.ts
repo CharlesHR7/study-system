@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import crypto from 'crypto';
 import { prisma } from '@/lib/prisma';
 import { hashPassword, signSessionId } from '@/lib/auth';
+import { createSingleSession } from '@/lib/singleSession';
 
 export async function GET(req: NextRequest) {
   const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? req.nextUrl.origin;
@@ -67,7 +68,9 @@ export async function GET(req: NextRequest) {
   // pós-login é a ANTE-SALA (/app): quem loga escolhe a porta — não cai
   // mais direto dentro do AME One (Charles, 2026-11-29).
   const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30);
-  const session = await prisma.session.create({ data: { userId: user.id, expiresAt } });
+  // Sessão única por conta (anti-sharing, 30/nov/2026): o login com
+  // Google também apaga as sessões anteriores do usuário.
+  const session = await createSingleSession(user.id, expiresAt);
   // Destino pós-login guardado no início do fluxo (ex.: a revisão de
   // compra de um botão Buy) — sem ele, o destino é a ante-sala.
   const nextCookie = req.cookies.get('google_oauth_next')?.value;

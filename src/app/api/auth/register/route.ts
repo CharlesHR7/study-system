@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { hashPassword, signSessionId } from '@/lib/auth';
+import { createSingleSession } from '@/lib/singleSession';
 import {
   REGISTER_MAX_ATTEMPTS,
   clientIp,
@@ -72,9 +73,9 @@ export async function POST(req: Request) {
   });
 
   const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30); // 30d
-  const session = await prisma.session.create({
-    data: { userId: user.id, expiresAt },
-  });
+  // Sessão única por conta (anti-sharing, 30/nov/2026): o registro
+  // também é uma entrada — vale a mesma regra dos logins.
+  const session = await createSingleSession(user.id, expiresAt);
 
   const cookieValue = signSessionId(session.id);
   const res = NextResponse.json({ ok: true });

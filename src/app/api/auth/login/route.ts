@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { verifyPassword, signSessionId } from '@/lib/auth';
+import { createSingleSession } from '@/lib/singleSession';
 import {
   LOGIN_MAX_FAILURES,
   clearThrottle,
@@ -61,9 +62,9 @@ export async function POST(req: Request) {
   // revocation point (serverAuth checks expiresAt on every API call).
   const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30);
 
-  const session = await prisma.session.create({
-    data: { userId: user.id, expiresAt },
-  });
+  // Sessão única por conta: este login apaga as sessões anteriores
+  // do usuário (anti-sharing, 30/nov/2026).
+  const session = await createSingleSession(user.id, expiresAt);
 
   // funciona se signSessionId for sync ou async
   const cookieValue = await Promise.resolve(signSessionId(session.id));
