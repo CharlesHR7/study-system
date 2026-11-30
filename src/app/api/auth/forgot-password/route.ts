@@ -1,6 +1,12 @@
 import { NextResponse } from 'next/server';
 
 import { prisma } from '@/lib/prisma';
+import {
+  FORGOT_MAX_REQUESTS,
+  clientIp,
+  recordThrottleFailure,
+  throttleLockMinutes,
+} from '@/lib/loginThrottle';
 import { generateRawToken, hashToken } from '@/lib/token';
 import { Resend } from 'resend';
 
@@ -22,6 +28,15 @@ export async function POST(req: Request) {
   if (!user) {
     return NextResponse.json({ ok: true });
   }
+
+  // Throttle (anti mail-bomb / enumeration noise): at most 5 reset emails
+  // per account+IP inside the window; past that, sends pause silently —
+  // the response stays { ok: true } either way.
+  const ip = clientIp(req);
+  if ((await throttleLockMinutes('forgot', normalizedEmail, ip)) > 0) {
+    return NextResponse.json({ ok: true });
+  }
+  await recordThrottleFailure('forgot', normalizedEmail, ip, FORGOT_MAX_REQUESTS);
 
   const token = generateRawToken();
   const expiresAt = new Date(Date.now() + 1000 * 60 * 30); // 30 minutes

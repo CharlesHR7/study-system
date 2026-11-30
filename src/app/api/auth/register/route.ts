@@ -1,6 +1,12 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { hashPassword, signSessionId } from '@/lib/auth';
+import {
+  REGISTER_MAX_ATTEMPTS,
+  clientIp,
+  recordThrottleFailure,
+  throttleLockMinutes,
+} from '@/lib/loginThrottle';
 
 export async function POST(req: Request) {
   const { email, username, password } = await req.json().catch(() => ({}));
@@ -21,6 +27,22 @@ export async function POST(req: Request) {
 
   const normalizedEmail = String(email).trim().toLowerCase();
   const normalizedUsername = username ? String(username).trim() : null;
+
+  // Throttle (anti signup-spam): at most 10 registration attempts per
+  // account+IP inside the window.
+  const ip = clientIp(req);
+  const lockMinutes = await throttleLockMinutes('register', normalizedEmail, ip);
+  if (lockMinutes > 0) {
+    return NextResponse.json(
+      {
+        message: `Too many attempts. Try again in ${lockMinutes} minutes.`,
+        code: 'too_many_attempts',
+        retryAfterMinutes: lockMinutes,
+      },
+      { status: 429 },
+    );
+  }
+  await recordThrottleFailure('register', normalizedEmail, ip, REGISTER_MAX_ATTEMPTS);
 
   const existing = await prisma.user.findUnique({ where: { email: normalizedEmail } });
   if (existing) {

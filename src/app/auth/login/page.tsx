@@ -52,7 +52,16 @@ function LoginPageForm() {
 
     if (!res.ok) {
       const data = await res.json().catch(() => ({}));
-      setError(data?.message ?? t('auErrInvalid'));
+      if (data?.code === 'too_many_attempts') {
+        setError(
+          t('auErrThrottled').replace(
+            '{minutes}',
+            String(data?.retryAfterMinutes ?? 15),
+          ),
+        );
+      } else {
+        setError(data?.message ?? t('auErrInvalid'));
+      }
       return;
     }
 

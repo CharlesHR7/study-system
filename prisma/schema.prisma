@@ -199,6 +199,20 @@ model PasswordResetToken {
   @@index([userId])
 }
 
+// Auth throttling (security hardening, Nov 29 2026): one row per
+// sha256(scope|email|ip) key. The runtime reads/writes this table with RAW
+// SQL (src/lib/loginThrottle.ts) because the generated client cannot be
+// regenerated in the build VM; this declaration keeps the schema truthful
+// for the next successful `prisma generate`. Table created in prod by
+// ~/workspace/hangar101/login-throttle-prod.sql.
+model LoginThrottle {
+  key         String    @id
+  failures    Int       @default(0)
+  windowStart DateTime
+  lockedUntil DateTime?
+  updatedAt   DateTime  @updatedAt
+}
+
 model Logbook {
   id        String   @id @default(cuid())
   createdAt DateTime @default(now())
