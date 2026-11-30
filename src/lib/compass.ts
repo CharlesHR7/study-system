@@ -38,7 +38,13 @@ export type CompassSubjectContent = {
   /** Parágrafo de "Leia o original" — nomeia a fonte oficial exata. */
   readOriginal: string;
   /** Ilustração original/domínio público desenhada por componente. */
-  illustration?: 'safety-wire' | 'flight-controls' | 'four-stroke' | 'cars-hierarchy';
+  illustration?:
+    | 'safety-wire'
+    | 'flight-controls'
+    | 'four-stroke'
+    | 'cars-hierarchy'
+    | 'five-stresses'
+    | 'riveted-joint';
   /** Legenda da ilustração (com o crédito/proveniência). */
   illustrationCaption?: string;
 };
@@ -483,6 +489,176 @@ const STANDARDS_REGS: Record<Lang, CompassSubjectContent> = {
 };
 
 // ---------------------------------------------------------------------
+// Onda S (30/nov/2026) — Standard Practices e Structures (Rating) da
+// Licença S, os dois assuntos do mundo S (gates próprios
+// 's.standard-practices' e 's.rating-structures', o passe S).
+// Texto 100% original nosso, no mesmo padrão do piloto e das ondas 1 e
+// REGS. ATENÇÃO (régua do levantamento): o Standard Practices da S NÃO
+// é cópia do piloto da M — a lista é a de estruturas (conjuntos 01–12
+// do índice S) e o texto foi escrito pra ela; o que se aproveita é a
+// estrutura de 5 blocos, não o conteúdo.
+// Fontes nomeadas em "Leia o original": TP 14038E (lista da Licença S)
+// e os paralelos da FAA já na Biblioteca — FAA-H-8083-31B (capítulos
+// de estruturas) e AC 43.13-1B (métodos aceitáveis de reparo).
+// Ilustrações: DOIS SVG originais novos — FiveStressesDiagram (os
+// cinco esforços: o conceito de abertura dos conceitos estruturais
+// básicos) no Standard Practices, e RivetedJointDiagram (a emenda
+// rebitada e o caminho de carga) no Structures. Nenhum valor
+// específico (tolerância, torque, especificação) foi inventado: onde
+// o número depende de dados aprovados, o texto manda pros dados.
+// ---------------------------------------------------------------------
+
+const STANDARD_PRACTICES_S: Record<Lang, CompassSubjectContent> = {
+  en: {
+    whatIs:
+      'Standard Practices for the Structures licence is the foundation layer of all structural work. It covers the knowledge every structures task stands on: how loads act on an airframe and the basic structural concepts behind them, the mathematics and physics used in the shop, structural hardware and materials, drawings and diagrams, weight and balance, corrosion and metallurgy, the basics of non-destructive testing, tools and measuring devices, servicing, and the maintenance procedures that close a job. Where standard practices for the M licence serve maintenance in general, this list is aimed at one thing: the structure itself.',
+    whatFor:
+      'A structural repair succeeds or fails on judgment made before the first cut: is this primary or secondary structure, what does the drawing actually call for, is this corrosion within limits, what did the repair do to the weight? This subject exists to build that judgment. The S licence holder certifies that a repaired structure carries its loads as the designer intended — and that certificate is only as good as the foundation underneath it. Master this layer and the specialist subjects of the rating — sheet metal, composites, tubular structures — become applications of principles you already understand, instead of collections of tricks.',
+    howWorks: [
+      'Start with the loads. Air loads and inertia loads enter at the skin and travel through stringers, frames and spars along the load path, and every structural member works against the five basic stresses in the illustration — tension, compression, bending, torsion and shear, usually in combination. Basic structural concepts give the map: primary structure, whose failure would be catastrophic, against secondary structure; monocoque and semi-monocoque construction; and the design philosophies — safe-life and fail-safe — that decide how a structure is inspected. The mathematics and physics of the list are the shop arithmetic behind it all: areas and volumes, forces and moments, leverage, pressure, and the thermal expansion that makes dissimilar materials fight each other on a hot ramp.',
+      'Then come the working tools of the trade. Hardware and materials are identified, never guessed: structural fasteners and alloys carry specifications and markings, and a repair is only as strong as its weakest fastener — substitution without approved data builds a hidden defect into the structure. Drawings and structural diagrams are where every repair begins: station lines locate the work on the airframe, and the schemes in the structural repair manual show how the manufacturer allows that damage to be fixed. Tools and measuring devices finish the triad — drills, rivet guns, shears and brakes do the work, but micrometers, gauges and straightedges decide whether the result is inside the limits the data allows.',
+      'Protection and proof close the subject. Corrosion and metallurgy explain the slow enemy: corrosion is metal returning to its natural state, it removes load-carrying material, and the heat treatment of an alloy is part of its strength — which is why uncontrolled heat destroys what the specification built. Non-destructive testing is how you see without destroying: visual inspection first, then penetrant, eddy current, ultrasonic and radiographic methods, each with defects it can find and defects it cannot. A repair can also change weight and, on some aircraft, balance — the record must follow the metal. Servicing and maintenance procedures tie it together: approved data before work, inspection after it, and the technical record and maintenance release that make a repair complete and legal.',
+    ],
+    keyPoints: [
+      'Follow the load path: every practice in this subject exists to protect it — a repair that does not restore strength and stiffness is not a repair.',
+      'Primary or secondary? Know which structure you are touching before you touch it — the data, the inspection and the certification all change.',
+      'Hardware and materials are identified by specification and marking, never by appearance. No substitution without approved data.',
+      'The drawing and the structural repair manual are the authority: read the scheme, locate by station lines, then cut metal.',
+      'Corrosion is lost strength, not dirt: find it early, measure what material remains, treat it by approved data, record it.',
+      'Measure, weigh and record: dimensions, weight changes and findings belong in the technical record — an unrecorded repair is unfinished.',
+    ],
+    readOriginal:
+      "This Compass is a guide, not the source. The required reading for this subject is the official material: Transport Canada's Study and Reference Guide for the Aircraft Maintenance Engineer licence (TP 14038E), Structures (S) Standard Practices topic list — sets 1 to 12 — and the FAA Aviation Maintenance Technician Handbook — Airframe (FAA-H-8083-31B), whose structures chapters cover the same ground in full detail. The FAA handbook is free in the Hangar 101 Library.",
+    illustration: 'five-stresses',
+    illustrationCaption:
+      'The five basic stresses: tension, compression, bending, torsion and shear. Original illustration by Hangar 101.',
+  },
+  pt: {
+    whatIs:
+      'Práticas Padrão da Licença de Estruturas (S) é a camada-base de todo o trabalho estrutural. Ela cobre o conhecimento sobre o qual qualquer tarefa de estruturas se apoia: como as cargas agem sobre a célula e os conceitos estruturais básicos por trás delas, a matemática e a física usadas na oficina, ferragens e materiais estruturais, desenhos e diagramas, peso e balanceamento, corrosão e metalurgia, o básico dos ensaios não destrutivos (NDT), ferramentas e instrumentos de medição, serviços gerais (servicing) e os procedimentos de manutenção que fecham um serviço. Onde as práticas padrão da Licença M servem à manutenção em geral, esta lista mira uma coisa só: a estrutura em si.',
+    whatFor:
+      'Um reparo estrutural dá certo ou errado no julgamento feito antes do primeiro corte: isto é estrutura primária ou secundária? O que o desenho realmente pede? Esta corrosão está dentro do limite? O que o reparo fez com o peso? Esta matéria existe para construir esse julgamento. Quem detém a Licença S certifica que uma estrutura reparada carrega suas cargas como o projetista pretendia — e essa certificação vale tanto quanto a base que está debaixo dela. Dominando esta camada, as matérias especialistas da habilitação — chapas metálicas, compósitos, estruturas tubulares — viram aplicação de princípios que você já entende, e não coleção de truques.',
+    howWorks: [
+      'Comece pelas cargas. As cargas do ar e as cargas de inércia entram pelo revestimento e viajam por longarinas (stringers), cavernas e longarinas principais (spars) ao longo do caminho de carga — e cada membro estrutural trabalha contra os cinco esforços básicos da ilustração: tração, compressão, flexão, torção e cisalhamento, normalmente combinados. Os conceitos estruturais básicos dão o mapa: estrutura primária, cuja falha seria catastrófica, contra estrutura secundária; construção monocoque e semimonocoque; e as filosofias de projeto — vida segura (safe-life) e falha segura (fail-safe) — que decidem como uma estrutura é inspecionada. A matemática e a física da lista são a aritmética de oficina por trás de tudo: áreas e volumes, forças e momentos, alavancas, pressão e a expansão térmica que faz materiais diferentes brigarem entre si numa pista quente.',
+      'Depois vêm as ferramentas de trabalho do ofício. Ferragens e materiais se identificam, nunca se adivinham: fixadores estruturais e ligas carregam especificações e marcações, e um reparo é tão forte quanto o seu fixador mais fraco — substituir sem dados aprovados é embutir um defeito escondido na estrutura. Desenhos e diagramas estruturais são onde todo reparo começa: as linhas de estação (station lines) localizam o serviço na célula, e os esquemas do manual de reparos estruturais (SRM) mostram como o fabricante permite consertar aquele dano. Ferramentas e instrumentos de medição fecham o trio — furadeiras, rebitadeiras, tesouras e dobradeiras fazem o serviço, mas micrômetros, calibradores e réguas decidem se o resultado está dentro dos limites que os dados permitem.',
+      'Proteção e prova fecham a matéria. Corrosão e metalurgia explicam o inimigo lento: corrosão é o metal voltando ao seu estado natural, ela remove material que carrega carga, e o tratamento térmico de uma liga faz parte da resistência dela — por isso o calor sem controle destrói o que a especificação construiu. Os ensaios não destrutivos são como enxergar sem destruir: inspeção visual primeiro, depois líquido penetrante, correntes parasitas (eddy current), ultrassom e radiografia, cada método com defeitos que ele acha e defeitos que ele não acha. Um reparo também pode mudar o peso e, em algumas aeronaves, o balanceamento — o registro precisa acompanhar o metal. Serviços gerais e procedimentos de manutenção amarram tudo: dados aprovados antes do serviço, inspeção depois dele, e o registro técnico e a liberação de manutenção (maintenance release) que tornam o reparo completo e legal.',
+    ],
+    keyPoints: [
+      'Siga o caminho de carga: toda prática desta matéria existe para protegê-lo — reparo que não restaura resistência e rigidez não é reparo.',
+      'Primária ou secundária? Saiba qual estrutura você vai tocar antes de tocar — os dados, a inspeção e a certificação mudam todos.',
+      'Ferragens e materiais se identificam por especificação e marcação, nunca pela aparência. Nada de substituição sem dados aprovados.',
+      'O desenho e o manual de reparos estruturais são a autoridade: leia o esquema, localize pelas linhas de estação, depois corte o metal.',
+      'Corrosão é resistência perdida, não sujeira: ache cedo, meça o material que restou, trate por dados aprovados, registre.',
+      'Meça, pese e registre: dimensões, mudanças de peso e achados pertencem ao registro técnico — reparo sem registro é reparo inacabado.',
+    ],
+    readOriginal:
+      'Esta Bússola é um guia, não a fonte. A leitura obrigatória desta matéria é o material oficial: o Study and Reference Guide da Transport Canada para a licença de Aircraft Maintenance Engineer (TP 14038E), lista de tópicos de Standard Practices da Licença de Estruturas (S) — conjuntos 1 a 12 — e o FAA Aviation Maintenance Technician Handbook — Airframe (FAA-H-8083-31B), cujos capítulos de estruturas cobrem o mesmo terreno em detalhes. O handbook da FAA está grátis na Biblioteca do Hangar 101.',
+    illustration: 'five-stresses',
+    illustrationCaption:
+      'Os cinco esforços básicos: tração, compressão, flexão, torção e cisalhamento. Ilustração original do Hangar 101.',
+  },
+  es: {
+    whatIs:
+      'Prácticas Estándar de la Licencia de Estructuras (S) es la capa base de todo el trabajo estructural. Cubre el conocimiento sobre el que se apoya cualquier tarea de estructuras: cómo actúan las cargas sobre la célula y los conceptos estructurales básicos detrás de ellas, las matemáticas y la física usadas en el taller, herrajes y materiales estructurales, dibujos y diagramas, peso y balanceo, corrosión y metalurgia, lo básico de los ensayos no destructivos (NDT), herramientas e instrumentos de medición, servicios generales (servicing) y los procedimientos de mantenimiento que cierran un trabajo. Donde las prácticas estándar de la Licencia M sirven al mantenimiento en general, esta lista apunta a una sola cosa: la estructura misma.',
+    whatFor:
+      'Una reparación estructural sale bien o mal en el criterio formado antes del primer corte: ¿esto es estructura primaria o secundaria?, ¿qué pide realmente el dibujo?, ¿esta corrosión está dentro del límite?, ¿qué hizo la reparación con el peso? Esta materia existe para construir ese criterio. Quien posee la Licencia S certifica que una estructura reparada soporta sus cargas como pretendía el diseñador — y esa certificación vale lo que vale la base que tiene debajo. Dominando esta capa, las materias especialistas de la habilitación — chapa metálica, compuestos, estructuras tubulares — se vuelven aplicación de principios que ya entiendes, y no una colección de trucos.',
+    howWorks: [
+      'Empieza por las cargas. Las cargas del aire y las cargas de inercia entran por el revestimiento y viajan por larguerillos (stringers), cuadernas y largueros principales (spars) a lo largo de la ruta de carga — y cada miembro estructural trabaja contra los cinco esfuerzos básicos de la ilustración: tracción, compresión, flexión, torsión y cizallamiento, normalmente combinados. Los conceptos estructurales básicos dan el mapa: estructura primaria, cuya falla sería catastrófica, frente a estructura secundaria; construcción monocasco y semimonocasco; y las filosofías de diseño — vida segura (safe-life) y falla segura (fail-safe) — que deciden cómo se inspecciona una estructura. Las matemáticas y la física de la lista son la aritmética de taller detrás de todo: áreas y volúmenes, fuerzas y momentos, palancas, presión y la expansión térmica que hace que materiales distintos peleen entre sí en una pista caliente.',
+      'Después vienen las herramientas del oficio. Los herrajes y materiales se identifican, nunca se adivinan: los sujetadores estructurales y las aleaciones llevan especificaciones y marcas, y una reparación es tan fuerte como su sujetador más débil — sustituir sin datos aprobados es construir un defecto oculto dentro de la estructura. Los dibujos y diagramas estructurales son donde empieza toda reparación: las líneas de estación (station lines) ubican el trabajo en la célula, y los esquemas del manual de reparaciones estructurales (SRM) muestran cómo permite el fabricante reparar ese daño. Las herramientas y los instrumentos de medición cierran el trío — taladros, remachadoras, tijeras y dobladoras hacen el trabajo, pero micrómetros, calibres y reglas deciden si el resultado está dentro de los límites que permiten los datos.',
+      'Protección y prueba cierran la materia. Corrosión y metalurgia explican al enemigo lento: la corrosión es el metal volviendo a su estado natural, elimina material que soporta carga, y el tratamiento térmico de una aleación es parte de su resistencia — por eso el calor sin control destruye lo que construyó la especificación. Los ensayos no destructivos son cómo ver sin destruir: inspección visual primero, luego líquidos penetrantes, corrientes inducidas (eddy current), ultrasonido y radiografía, cada método con defectos que puede encontrar y defectos que no puede. Una reparación también puede cambiar el peso y, en algunas aeronaves, el balanceo — el registro debe seguir al metal. Los servicios generales y los procedimientos de mantenimiento lo atan todo: datos aprobados antes del trabajo, inspección después, y el registro técnico y la liberación de mantenimiento (maintenance release) que hacen la reparación completa y legal.',
+    ],
+    keyPoints: [
+      'Sigue la ruta de carga: toda práctica de esta materia existe para protegerla — una reparación que no restaura resistencia y rigidez no es una reparación.',
+      '¿Primaria o secundaria? Sabe qué estructura vas a tocar antes de tocarla — los datos, la inspección y la certificación cambian por completo.',
+      'Herrajes y materiales se identifican por especificación y marca, nunca por la apariencia. Nada de sustituciones sin datos aprobados.',
+      'El dibujo y el manual de reparaciones estructurales son la autoridad: lee el esquema, ubica por las líneas de estación, después corta el metal.',
+      'La corrosión es resistencia perdida, no suciedad: encuéntrala temprano, mide el material que queda, trátala con datos aprobados, regístrala.',
+      'Mide, pesa y registra: dimensiones, cambios de peso y hallazgos pertenecen al registro técnico — una reparación sin registro está inacabada.',
+    ],
+    readOriginal:
+      'Esta Brújula es una guía, no la fuente. La lectura obligatoria de esta materia es el material oficial: el Study and Reference Guide de Transport Canada para la licencia de Aircraft Maintenance Engineer (TP 14038E), lista de temas de Prácticas Estándar de la Licencia de Estructuras (S) — conjuntos 1 a 12 — y el FAA Aviation Maintenance Technician Handbook — Airframe (FAA-H-8083-31B), cuyos capítulos de estructuras cubren el mismo terreno en detalle. El manual de la FAA está gratis en la Biblioteca de Hangar 101.',
+    illustration: 'five-stresses',
+    illustrationCaption:
+      'Los cinco esfuerzos básicos: tracción, compresión, flexión, torsión y cizallamiento. Ilustración original de Hangar 101.',
+  },
+};
+
+const STRUCTURES_S: Record<Lang, CompassSubjectContent> = {
+  en: {
+    whatIs:
+      'The Structures rating is the specialist core of the S licence: the eight construction families the structures AME actually repairs. Sheet metal and tubular structures are the metallic families. Wood and fabric, composites, and thermoplastics with the transparencies are the non-metallic ones. Corrosion and non-destructive testing run across all of them as the enemy and the eyes, and fluid lines and fittings complete the list — the plumbing that lives inside the structure and suffers with it. Each family has its own materials, its own way of failing, and its own approved way back to full strength.',
+    whatFor:
+      'Damage arrives at the hangar by family: a dented and cracked skin, a bent tube cluster, a composite panel with a barely visible impact mark, a crazed windshield. The rating exists because the right repair for one family is damage to another — you do not sand a laminate like a skin, do not weld a tube cluster like a bracket, do not polish corrosion away and call it treated. This subject teaches you to recognize the family in front of you, understand how it carries load and how it fails, and follow its approved repair path from inspection to release.',
+    howWorks: [
+      'The metallic families come first. Sheet metal is the semi-monocoque world: skin panels stiffened by stringers and frames, joined by rivets and fasteners, carrying load in the sheet itself. Work here is forming, drilling, riveting and patching — a repair removes the damage and restores the load path around it with a splice like the one in the illustration, designed from the structural repair manual, never improvised to cover a hole. Tubular structures are the welded world: steel tube fuselages, engine mounts and landing gear parts, where strength lives in triangulated clusters. Heat is the danger and the tool — welding can restore a tube or quietly ruin its heat treatment and alignment, so tubular repairs follow approved data and hold geometry as carefully as strength.',
+      'The non-metallic families each hide their damage differently. Wood and fabric — the construction of older aircraft — fails by rot, moisture and broken glue joints inside the wood, and by deteriorated covering outside it; inspection looks for what the surface hides. Composites invert the problem: a fibre-and-resin laminate can take an impact that leaves a small mark outside and a large delamination inside, so the real damage is mapped by inspection before anyone speaks of repair; the repair itself is bonded and layered, built back ply by ply and cured under controlled conditions, with strict discipline on material storage, shelf life and resin safety. Thermoplastics and transparencies — windows, windshields and canopies — craze, scratch and crack, and they punish haste: wrong solvents attack them chemically, and careless drilling starts the crack the pilot finds later.',
+      'Three disciplines run across every family. Corrosion, studied here at system level, is typed before it is treated — surface and pitting attack, intergranular and exfoliation inside the metal, galvanic attack where dissimilar metals meet — because the type decides how deep it goes and what treatment is legal; the job ends with the remaining material measured, protected and recorded. Non-destructive testing applied to structures is the art of choosing the method the defect and the material demand: tap testing and ultrasound for composite delamination, eddy current for cracks hiding under paint, penetrant for surface cracks — and knowing what each method is blind to. Fluid lines and fittings close the list: rigid and flexible lines routed through structure must be identified, supported and protected, because a line chafing against structure is two defects growing at once. Over all of it stands the same rule: approved data designs the repair, the technician executes, inspects and records it.',
+    ],
+    keyPoints: [
+      'Identify the family first: the material decides the damage modes, the tools and the repair. Another family\u2019s technique is damage, not repair.',
+      'A sheet metal splice restores the load path: it is designed from the structural repair manual, not improvised to cover the hole.',
+      'Composite damage hides below the surface: map the real extent by inspection before judging the repair by the mark outside.',
+      'Welding and bonding are controlled processes: heat, alignment, cleanliness and cure decide the strength of the finished repair.',
+      'Corrosion is typed, removed completely, measured and protected — polishing the surface is cosmetics, not treatment.',
+      'NDT is chosen, not habitual: match the method to the material and the defect, and respect what that method cannot see.',
+    ],
+    readOriginal:
+      "This Compass is a guide, not the source. The required reading for this subject is the official material: Transport Canada's Study and Reference Guide for the Aircraft Maintenance Engineer licence (TP 14038E), Structures (S) rating topic list — sets 13 to 20 — together with the FAA Aviation Maintenance Technician Handbook — Airframe (FAA-H-8083-31B) and the FAA's Acceptable Methods, Techniques, and Practices (AC 43.13-1B), the classic references for sheet metal, wood, fabric and composite repairs. Both FAA documents are free in the Hangar 101 Library.",
+    illustration: 'riveted-joint',
+    illustrationCaption:
+      'A riveted lap splice: the load steps from one sheet through the rivets into the next. Original illustration by Hangar 101.',
+  },
+  pt: {
+    whatIs:
+      'A habilitação de Estruturas (Structures rating) é o núcleo especialista da Licença S: as oito famílias de construção que o técnico de estruturas realmente repara. Chapas metálicas e estruturas tubulares são as famílias metálicas. Madeira e tela (fabric), compósitos, e termoplásticos com as transparências são as não metálicas. Corrosão e ensaios não destrutivos atravessam todas elas como o inimigo e os olhos, e linhas de fluidos e conexões (fluid lines and fittings) completam a lista — as tubulações que vivem dentro da estrutura e sofrem junto com ela. Cada família tem seus materiais, seu jeito de falhar e seu caminho aprovado de volta à resistência total.',
+    whatFor:
+      'O dano chega ao hangar por família: um revestimento amassado e trincado, um conjunto tubular torto, um painel de compósito com uma marca de impacto quase invisível, um para-brisa craquelado (crazing). A habilitação existe porque o reparo certo para uma família é dano para outra — não se lixa um laminado como um revestimento, não se solda um conjunto tubular como um suporte, não se trata corrosão polindo até sumir. Esta matéria ensina a reconhecer a família à sua frente, entender como ela carrega carga e como falha, e seguir o caminho aprovado de reparo, da inspeção à liberação.',
+    howWorks: [
+      'As famílias metálicas vêm primeiro. Chapa metálica é o mundo semimonocoque: painéis de revestimento enrijecidos por longarinas (stringers) e cavernas, unidos por rebites e fixadores, carregando carga na própria chapa. O trabalho aqui é conformar, furar, rebitar e remendar — um reparo remove o dano e restaura o caminho de carga ao redor dele com uma emenda como a da ilustração, projetada a partir do manual de reparos estruturais, nunca improvisada para tapar um buraco. Estruturas tubulares são o mundo soldado: fuselagens de tubos de aço, berços de motor e peças de trem de pouso, onde a resistência mora em conjuntos triangulados. O calor é o perigo e a ferramenta — a solda pode restaurar um tubo ou arruinar em silêncio o tratamento térmico e o alinhamento dele; por isso reparos tubulares seguem dados aprovados e guardam a geometria com o mesmo cuidado que a resistência.',
+      'As famílias não metálicas escondem o dano de jeitos diferentes. Madeira e tela — a construção das aeronaves mais antigas — falham por apodrecimento, umidade e juntas de cola rompidas dentro da madeira, e por revestimento deteriorado por fora; a inspeção procura o que a superfície esconde. Compósitos invertem o problema: um laminado de fibra e resina pode sofrer um impacto que deixa uma marca pequena por fora e uma delaminação grande por dentro — então o dano real é mapeado por inspeção antes de qualquer conversa sobre reparo; o reparo em si é colado e em camadas, reconstruído lâmina por lâmina e curado sob condições controladas, com disciplina estrita de armazenamento, validade dos materiais e segurança com resinas. Termoplásticos e transparências — janelas, para-brisas e canopies — craquelam, riscam e trincam, e punem a pressa: solvente errado os ataca quimicamente, e uma furação descuidada começa a trinca que o piloto encontra depois.',
+      'Três disciplinas atravessam todas as famílias. A corrosão, estudada aqui no nível de sistema, é classificada antes de ser tratada — ataque superficial e por pites (pitting), intergranular e por esfoliação dentro do metal, ataque galvânico onde metais diferentes se encontram — porque o tipo decide a profundidade e o tratamento legal; o serviço termina com o material restante medido, protegido e registrado. Os ensaios não destrutivos aplicados a estruturas são a arte de escolher o método que o defeito e o material pedem: teste de percussão (tap test) e ultrassom para delaminação de compósitos, correntes parasitas (eddy current) para trincas escondidas sob a tinta, líquido penetrante para trincas superficiais — e saber ao que cada método é cego. Linhas de fluidos e conexões fecham a lista: linhas rígidas e flexíveis que passam pela estrutura precisam ser identificadas, apoiadas e protegidas, porque uma linha roçando na estrutura são dois defeitos crescendo ao mesmo tempo. Sobre tudo isso vale a mesma regra: os dados aprovados projetam o reparo; o técnico executa, inspeciona e registra.',
+    ],
+    keyPoints: [
+      'Identifique a família primeiro: o material decide os modos de dano, as ferramentas e o reparo. A técnica de outra família é dano, não reparo.',
+      'Uma emenda em chapa metálica restaura o caminho de carga: ela é projetada do manual de reparos estruturais, não improvisada para tapar o buraco.',
+      'O dano em compósito se esconde sob a superfície: mapeie a extensão real por inspeção antes de julgar o reparo pela marca de fora.',
+      'Solda e colagem são processos controlados: calor, alinhamento, limpeza e cura decidem a resistência do reparo pronto.',
+      'Corrosão se classifica, se remove por completo, se mede e se protege — polir a superfície é cosmética, não tratamento.',
+      'NDT se escolhe, não se usa por hábito: combine o método com o material e o defeito, e respeite o que esse método não enxerga.',
+    ],
+    readOriginal:
+      'Esta Bússola é um guia, não a fonte. A leitura obrigatória desta matéria é o material oficial: o Study and Reference Guide da Transport Canada para a licença de Aircraft Maintenance Engineer (TP 14038E), lista de tópicos da habilitação de Estruturas (S) — conjuntos 13 a 20 — junto com o FAA Aviation Maintenance Technician Handbook — Airframe (FAA-H-8083-31B) e o Acceptable Methods, Techniques, and Practices da FAA (AC 43.13-1B), as referências clássicas para reparos em chapa metálica, madeira, tela e compósitos. Os dois documentos da FAA estão grátis na Biblioteca do Hangar 101.',
+    illustration: 'riveted-joint',
+    illustrationCaption:
+      'Uma emenda rebitada sobreposta: a carga passa de uma chapa, pelos rebites, para a próxima. Ilustração original do Hangar 101.',
+  },
+  es: {
+    whatIs:
+      'La habilitación de Estructuras (Structures rating) es el núcleo especialista de la Licencia S: las ocho familias de construcción que el técnico de estructuras realmente repara. La chapa metálica y las estructuras tubulares son las familias metálicas. La madera y la tela (fabric), los compuestos, y los termoplásticos con las transparencias son las no metálicas. La corrosión y los ensayos no destructivos atraviesan todas ellas como el enemigo y los ojos, y las líneas de fluidos y conexiones (fluid lines and fittings) completan la lista — las tuberías que viven dentro de la estructura y sufren junto con ella. Cada familia tiene sus materiales, su manera de fallar y su camino aprobado de vuelta a la resistencia total.',
+    whatFor:
+      'El daño llega al hangar por familia: un revestimiento abollado y agrietado, un conjunto tubular doblado, un panel de compuesto con una marca de impacto casi invisible, un parabrisas agrietado por crazing. La habilitación existe porque la reparación correcta para una familia es daño para otra — no se lija un laminado como un revestimiento, no se suelda un conjunto tubular como un soporte, no se trata la corrosión puliendo hasta que desaparezca. Esta materia enseña a reconocer la familia que tienes delante, entender cómo soporta carga y cómo falla, y seguir su camino aprobado de reparación, de la inspección a la liberación.',
+    howWorks: [
+      'Las familias metálicas van primero. La chapa metálica es el mundo semimonocasco: paneles de revestimiento rigidizados por larguerillos (stringers) y cuadernas, unidos por remaches y sujetadores, soportando carga en la propia chapa. El trabajo aquí es conformar, taladrar, remachar y parchar — una reparación elimina el daño y restaura la ruta de carga a su alrededor con un empalme como el de la ilustración, diseñado desde el manual de reparaciones estructurales, nunca improvisado para tapar un agujero. Las estructuras tubulares son el mundo soldado: fuselajes de tubos de acero, bancadas de motor y piezas del tren de aterrizaje, donde la resistencia vive en conjuntos triangulados. El calor es el peligro y la herramienta — la soldadura puede restaurar un tubo o arruinar en silencio su tratamiento térmico y su alineación; por eso las reparaciones tubulares siguen datos aprobados y cuidan la geometría con el mismo cuidado que la resistencia.',
+      'Las familias no metálicas esconden el daño de maneras distintas. La madera y la tela — la construcción de las aeronaves más antiguas — fallan por pudrición, humedad y uniones de cola rotas dentro de la madera, y por entelado deteriorado por fuera; la inspección busca lo que la superficie esconde. Los compuestos invierten el problema: un laminado de fibra y resina puede recibir un impacto que deja una marca pequeña por fuera y una delaminación grande por dentro — así que el daño real se mapea por inspección antes de hablar de reparación; la reparación en sí es pegada y por capas, reconstruida lámina a lámina y curada bajo condiciones controladas, con disciplina estricta de almacenamiento, vida útil de los materiales y seguridad con resinas. Los termoplásticos y las transparencias — ventanas, parabrisas y cúpulas — se agrietan por crazing, se rayan y se fisuran, y castigan la prisa: el solvente equivocado los ataca químicamente, y un taladrado descuidado inicia la grieta que el piloto encuentra después.',
+      'Tres disciplinas atraviesan todas las familias. La corrosión, estudiada aquí a nivel de sistema, se clasifica antes de tratarse — ataque superficial y por picaduras (pitting), intergranular y por exfoliación dentro del metal, ataque galvánico donde se encuentran metales distintos — porque el tipo decide la profundidad y el tratamiento legal; el trabajo termina con el material restante medido, protegido y registrado. Los ensayos no destructivos aplicados a estructuras son el arte de elegir el método que piden el defecto y el material: prueba de percusión (tap test) y ultrasonido para la delaminación de compuestos, corrientes inducidas (eddy current) para grietas escondidas bajo la pintura, líquidos penetrantes para grietas superficiales — y saber a qué es ciego cada método. Las líneas de fluidos y conexiones cierran la lista: las líneas rígidas y flexibles que pasan por la estructura deben identificarse, apoyarse y protegerse, porque una línea rozando la estructura son dos defectos creciendo a la vez. Sobre todo ello vale la misma regla: los datos aprobados diseñan la reparación; el técnico la ejecuta, la inspecciona y la registra.',
+    ],
+    keyPoints: [
+      'Identifica la familia primero: el material decide los modos de daño, las herramientas y la reparación. La técnica de otra familia es daño, no reparación.',
+      'Un empalme de chapa metálica restaura la ruta de carga: se diseña desde el manual de reparaciones estructurales, no se improvisa para tapar el agujero.',
+      'El daño en compuestos se esconde bajo la superficie: mapea la extensión real por inspección antes de juzgar la reparación por la marca exterior.',
+      'La soldadura y el pegado son procesos controlados: calor, alineación, limpieza y curado deciden la resistencia de la reparación terminada.',
+      'La corrosión se clasifica, se elimina por completo, se mide y se protege — pulir la superficie es cosmética, no tratamiento.',
+      'El NDT se elige, no se usa por costumbre: combina el método con el material y el defecto, y respeta lo que ese método no puede ver.',
+    ],
+    readOriginal:
+      'Esta Brújula es una guía, no la fuente. La lectura obligatoria de esta materia es el material oficial: el Study and Reference Guide de Transport Canada para la licencia de Aircraft Maintenance Engineer (TP 14038E), lista de temas de la habilitación de Estructuras (S) — conjuntos 13 a 20 — junto con el FAA Aviation Maintenance Technician Handbook — Airframe (FAA-H-8083-31B) y el Acceptable Methods, Techniques, and Practices de la FAA (AC 43.13-1B), las referencias clásicas para reparaciones en chapa metálica, madera, tela y compuestos. Ambos documentos de la FAA están gratis en la Biblioteca de Hangar 101.',
+    illustration: 'riveted-joint',
+    illustrationCaption:
+      'Un empalme remachado solapado: la carga pasa de una chapa, a través de los remaches, a la siguiente. Ilustración original de Hangar 101.',
+  },
+};
+
+// ---------------------------------------------------------------------
 // Registro de mundos e assuntos (agência → licença → assunto)
 // ---------------------------------------------------------------------
 
@@ -535,11 +711,13 @@ export const COMPASS_WORLDS: CompassWorld[] = [
         key: 'standard-practices',
         nameKey: 'cpSubjStandardPractices',
         gateKey: 's.standard-practices',
+        content: STANDARD_PRACTICES_S,
       },
       {
         key: 'rating-structures',
         nameKey: 'cpSubjStructures',
         gateKey: 's.rating-structures',
+        content: STRUCTURES_S,
       },
     ],
   },
