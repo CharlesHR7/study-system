@@ -37,6 +37,35 @@ function fmtSize(bytes: number): string {
   return mb >= 1 ? `${mb.toFixed(1)} MB` : `${Math.round(bytes / 1024)} KB`;
 }
 
+/** URL http(s) apontando pra um PDF (.pdf no caminho, query string ok). */
+function isPdfHttpUrl(s: string): boolean {
+  try {
+    const u = new URL(s);
+    return (u.protocol === 'http:' || u.protocol === 'https:') && u.pathname.toLowerCase().endsWith('.pdf');
+  } catch {
+    return false;
+  }
+}
+
+function urlBasename(s: string): string {
+  try {
+    const parts = new URL(s).pathname.split('/').filter(Boolean);
+    return parts.length ? decodeURIComponent(parts[parts.length - 1]) : '';
+  } catch {
+    return '';
+  }
+}
+
+/** "92.5 MB", "850 KB", "1234567" (bytes) → bytes; vazio → 0; inválido → null. */
+function parseSizeInput(s: string): number | null {
+  const t = s.trim().replace(',', '.');
+  if (!t) return 0;
+  const m = t.match(/^(\d+(?:\.\d+)?)\s*(b|kb|mb|gb)?$/i);
+  if (!m) return null;
+  const mult = { b: 1, kb: 1024, mb: 1024 * 1024, gb: 1024 * 1024 * 1024 }[(m[2] || 'b').toLowerCase()] ?? 1;
+  return Math.round(parseFloat(m[1]) * mult);
+}
+
 function toDateInput(iso: string | null | undefined): string {
   if (!iso) return '';
   return iso.slice(0, 10);
@@ -67,6 +96,12 @@ function LibraryAdmin() {
   const [fileSizeBytes, setFileSizeBytes] = useState(0);
   const [pickedFile, setPickedFile] = useState<File | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  // Link direto (decisão do dono, 2026-11-29): em vez de subir o PDF, a
+  // entrada aponta pra URL oficial do documento na editora. Preenchido
+  // (e sem arquivo novo escolhido), o upload é pulado por completo.
+  const [directUrl, setDirectUrl] = useState('');
+  const [sizeText, setSizeText] = useState('');
 
   const [busy, setBusy] = useState(false);
   const [uploading, setUploading] = useState(false);
@@ -105,6 +140,8 @@ function LibraryAdmin() {
     setFileName('');
     setFileSizeBytes(0);
     setPickedFile(null);
+    setDirectUrl('');
+    setSizeText('');
     if (fileInputRef.current) fileInputRef.current.value = '';
   }
 
@@ -141,8 +178,26 @@ function LibraryAdmin() {
         }
       }
 
+      // Link direto preenchido (e nenhum arquivo novo escolhido): a
+      // entrada aponta pra URL oficial — nenhum upload acontece.
+      const direct = directUrl.trim();
+      if (!pickedFile && direct) {
+        if (!isPdfHttpUrl(direct)) {
+          setMsg('The direct URL must be an http(s) link ending in .pdf.');
+          return;
+        }
+        const parsedSize = parseSizeInput(sizeText);
+        if (parsedSize === null) {
+          setMsg('File size not understood — use e.g. "92.5 MB" or "850 KB", or leave it empty.');
+          return;
+        }
+        finalUrl = direct;
+        finalName = urlBasename(direct) || 'document.pdf';
+        finalSize = parsedSize;
+      }
+
       if (!finalUrl) {
-        setMsg('Choose the PDF file first — an entry cannot exist without its document.');
+        setMsg('Choose the PDF file first — or fill in the Direct PDF URL below.');
         return;
       }
 
@@ -187,7 +242,7 @@ function LibraryAdmin() {
   }
 
   async function remove(d: Doc) {
-    if (!window.confirm(`Delete "${d.title}"? The entry is removed and its PDF is deleted from storage. This cannot be undone.`)) return;
+    if (!window.confirm(`Delete "${d.title}"? The entry is removed — a hosted PDF is also deleted from storage; a direct link is simply dropped. This cannot be undone.`)) return;
     setBusy(true); setMsg('');
     try {
       const r = await fetch(`/api/admin/library?id=${encodeURIComponent(d.id)}`, { method: 'DELETE' });
@@ -212,9 +267,21 @@ function LibraryAdmin() {
     setVerifiedCurrentOn(toDateInput(d.verifiedCurrentOn));
     setSortOrder(String(d.sortOrder));
     setPublished(d.published);
-    setFileUrl(d.fileUrl);
-    setFileName(d.fileName);
-    setFileSizeBytes(d.fileSizeBytes);
+    if (d.fileUrl.includes('blob.vercel-storage.com')) {
+      // Arquivo hospedado no Blob: mora nos campos de upload.
+      setFileUrl(d.fileUrl);
+      setFileName(d.fileName);
+      setFileSizeBytes(d.fileSizeBytes);
+      setDirectUrl('');
+      setSizeText('');
+    } else {
+      // Entrada por link direto: a URL mora no campo próprio.
+      setFileUrl('');
+      setFileName('');
+      setFileSizeBytes(0);
+      setDirectUrl(d.fileUrl);
+      setSizeText(d.fileSizeBytes > 0 ? fmtSize(d.fileSizeBytes) : '');
+    }
     setPickedFile(null);
     if (fileInputRef.current) fileInputRef.current.value = '';
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -232,7 +299,8 @@ function LibraryAdmin() {
         </Link>
         <h1 className="mt-2 text-xl font-bold text-[#0d213f]">Reference Library — documents</h1>
         <p className="text-sm text-[#64748b]">
-          Public reference documents hosted on the site for download. Always the most current
+          Public reference documents for download — hosted on the site, or linked straight
+          from the official publisher. Always the most current
           edition — when a publisher releases a newer one, replace the file and update the
           edition label and the verified date.
         </p>
@@ -251,7 +319,8 @@ function LibraryAdmin() {
           <strong>File storage is not configured.</strong> PDF uploads stay disabled until the
           project has a Blob store: in Vercel, open the <em>ameone</em> project → Storage →
           Create → Blob, and connect it — that sets <code>BLOB_READ_WRITE_TOKEN</code> for the
-          app. Entries already saved keep working; only new uploads wait.
+          app. Entries already saved keep working; only new uploads wait. Direct-URL
+          entries (below) do not need storage and keep working either way.
         </div>
       )}
 
@@ -372,7 +441,7 @@ function LibraryAdmin() {
           </div>
         </div>
         <div>
-          <label className={labelCls}>PDF file</label>
+          <label className={labelCls}>PDF file — upload</label>
           {fileName && !pickedFile && (
             <div className="mb-1 text-sm text-[#475569]">
               Current file: <span className="font-semibold text-[#0d213f]">{fileName}</span>
@@ -392,6 +461,31 @@ function LibraryAdmin() {
               New file: <span className="font-semibold text-[#0d213f]">{pickedFile.name}</span> · {fmtSize(pickedFile.size)} — uploaded when you save.
             </div>
           )}
+        </div>
+        <div>
+          <label className={labelCls}>Direct PDF URL (optional — skips the upload)</label>
+          <input
+            type="url"
+            value={directUrl}
+            onChange={(e) => setDirectUrl(e.target.value)}
+            placeholder="https://www.faa.gov/…/handbook.pdf"
+            className={inputCls}
+            maxLength={1000}
+          />
+          <div className="mt-1 text-[13px] text-[#64748b]">
+            Filled in, no file is uploaded: the entry&apos;s Download button points straight at
+            this official PDF. Leave it empty to use the upload above.
+          </div>
+        </div>
+        <div>
+          <label className={labelCls}>File size for the direct link (optional)</label>
+          <input
+            value={sizeText}
+            onChange={(e) => setSizeText(e.target.value)}
+            placeholder="e.g. 92.5 MB — leave empty if unknown (the card just hides the size)"
+            className={inputCls}
+            maxLength={30}
+          />
         </div>
         <div className="flex items-center gap-2">
           <button
@@ -432,7 +526,9 @@ function LibraryAdmin() {
               </div>
               <div className="mt-2 font-semibold text-[#0d213f]">{d.title}</div>
               <div className="mt-0.5 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
-                {d.editionLabel} · {fmtSize(d.fileSizeBytes)} · {d.fileName}
+                {d.editionLabel}
+                {fmtSize(d.fileSizeBytes) ? ` · ${fmtSize(d.fileSizeBytes)}` : ''}
+                {' · '}{d.fileName}
               </div>
               {d.description && <p className="mt-1 line-clamp-2 text-sm text-[#475569]">{d.description}</p>}
               <div className="mt-1 text-xs text-[#94a3b8]">

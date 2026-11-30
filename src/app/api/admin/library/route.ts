@@ -47,6 +47,26 @@ function isHttpUrl(s: string): boolean {
   }
 }
 
+/** URL aponta pra um PDF? (.pdf no caminho, caixa-insensível, query string ok) */
+function isPdfUrl(s: string): boolean {
+  try {
+    return new URL(s).pathname.toLowerCase().endsWith('.pdf');
+  } catch {
+    return false;
+  }
+}
+
+/** Nome do arquivo a partir da URL (último segmento do caminho). */
+function urlBasename(s: string): string {
+  try {
+    const parts = new URL(s).pathname.split('/').filter(Boolean);
+    if (!parts.length) return '';
+    return decodeURIComponent(parts[parts.length - 1]).slice(0, 300);
+  } catch {
+    return '';
+  }
+}
+
 function parseDate(v: unknown): Date | null {
   const s = String(v ?? '').trim();
   if (!s) return null;
@@ -94,10 +114,21 @@ function validateDoc(body: any, partial: boolean): { error?: string; data?: Reco
     if (!fileUrl || !isHttpUrl(fileUrl)) {
       return { error: 'A PDF file is required — upload the file first, then save.' };
     }
+    // Entrada por LINK DIRETO (decisão do dono, 2026-11-29): a URL tem
+    // que apontar pra um PDF de verdade (.pdf no caminho, query string
+    // ok). As URLs do Blob também terminam em .pdf (o upload só aceita
+    // PDF), então a checagem vale pros dois caminhos.
+    if (!isPdfUrl(fileUrl)) {
+      return { error: 'The file URL must point to a PDF (.pdf).' };
+    }
     data.fileUrl = fileUrl;
   }
   if (!partial || body?.fileName !== undefined) {
-    const fileName = str(body?.fileName, 300);
+    let fileName = str(body?.fileName, 300);
+    // Sem nome conhecido (caso típico do link direto), deriva da URL.
+    if (!fileName && typeof data.fileUrl === 'string') {
+      fileName = urlBasename(data.fileUrl);
+    }
     if (!fileName) return { error: 'File name is required (set by the upload).' };
     data.fileName = fileName;
   }
@@ -187,9 +218,10 @@ export async function DELETE(req: NextRequest) {
   try {
     const doc = await prisma.referenceDoc.findUnique({ where: { id }, select: { fileUrl: true } });
     await prisma.referenceDoc.delete({ where: { id } });
-    // Limpa o PDF do Blob quando possível — uma falha aqui não pode
-    // desfazer a exclusão do cadastro (o arquivo órfão é inofensivo).
-    if (doc?.fileUrl && isBlobConfigured()) {
+    // Limpa o PDF do Blob quando é um arquivo hospedado — entrada por
+    // link direto aponta pra editora oficial e não tem o que apagar.
+    // Uma falha aqui não pode desfazer a exclusão do cadastro.
+    if (doc?.fileUrl && doc.fileUrl.includes('blob.vercel-storage.com') && isBlobConfigured()) {
       try {
         const { del } = await import('@vercel/blob');
         await del(doc.fileUrl);
