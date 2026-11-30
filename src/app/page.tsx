@@ -175,17 +175,6 @@ export default function HomePage() {
                 <Button
                   asChild
                   size="lg"
-                  variant="outline"
-                  className="rounded-full border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
-                >
-                  <Link href={ROUTES.appHub} className="flex items-center gap-2">
-                    {t('hmHub')} <Layers className="h-4 w-4" />
-                  </Link>
-                </Button>
-
-                <Button
-                  asChild
-                  size="lg"
                   variant="ghost"
                   className="rounded-full text-white/80 hover:text-white hover:bg-white/10"
                 >
