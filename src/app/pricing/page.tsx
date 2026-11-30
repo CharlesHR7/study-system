@@ -32,6 +32,8 @@ function Feature({ children }: { children: React.ReactNode }) {
 function Plan({
   title,
   price,
+  regularPrice,
+  save,
   subtitle,
   monthly,
   features,
@@ -39,6 +41,8 @@ function Plan({
 }: {
   title: string;
   price: string;
+  regularPrice?: string;
+  save?: string;
   subtitle: string;
   monthly?: string;
   features: string[];
@@ -48,16 +52,24 @@ function Plan({
     <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
       <div className="p-7 space-y-3">
         <div className="flex items-start justify-between gap-3">
-          <div>
-            <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
-            <div className="text-[#64748b] text-sm">{subtitle}</div>
-            {monthly ? (
-              <div className="text-sm font-semibold text-[#b45309] mt-0.5">{monthly}</div>
-            ) : null}
-          </div>
-          <Badge className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
-            {price}
-          </Badge>
+          <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
+          {save ? (
+            <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
+              {save}
+            </span>
+          ) : null}
+        </div>
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+          <span className="font-mono text-3xl font-bold text-[#0d213f]">{price}</span>
+          {regularPrice ? (
+            <s className="text-base font-medium text-[#94a3b8]">{regularPrice}</s>
+          ) : null}
+        </div>
+        <div>
+          <div className="text-[#64748b] text-sm">{subtitle}</div>
+          {monthly ? (
+            <div className="text-sm font-semibold text-[#b45309] mt-0.5">{monthly}</div>
+          ) : null}
         </div>
         <div className="space-y-2.5">
           {features.map((f) => (
@@ -166,7 +178,9 @@ export default function PricingPage() {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
           <Plan
             title={t('hmPlanLicence')}
-            price="C$128.20"
+            price="C$98.40"
+            regularPrice="C$128.20"
+            save={t('prSaveLicence')}
             subtitle={t('prSub99')}
             monthly={t('prOrMonthly1199')}
             features={[
@@ -178,7 +192,9 @@ export default function PricingPage() {
           />
           <Plan
             title={t('hmPlanBundle')}
-            price="C$248.20"
+            price="C$198.40"
+            regularPrice="C$248.20"
+            save={t('prSaveBundle')}
             subtitle={t('prSub199')}
             monthly={t('prOrMonthly2199')}
             highlight
@@ -191,7 +207,9 @@ export default function PricingPage() {
           />
           <Plan
             title={t('hmPlanRegs')}
-            price="C$48.40"
+            price="C$38.20"
+            regularPrice="C$48.40"
+            save={t('prSaveSmall')}
             subtitle={t('prSub39')}
             monthly={t('prOrMonthly499')}
             features={[
@@ -202,7 +220,9 @@ export default function PricingPage() {
           />
           <Plan
             title={t('hmPlanBalloons')}
-            price="C$48.40"
+            price="C$38.20"
+            regularPrice="C$48.40"
+            save={t('prSaveSmall')}
             subtitle={t('prSub39')}
             monthly={t('prOrMonthly499')}
             features={[

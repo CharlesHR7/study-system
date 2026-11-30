@@ -74,10 +74,14 @@ function CourseCard({ course, wings }: { course: FamCourse; wings: boolean }) {
 
         <CardFooter className="px-5 pt-0 pb-5 flex items-center justify-between gap-3">
           <div className="text-sm text-[#0d213f]">
-            <strong>{course.price}</strong> {t('fmOneTime')}{' '}
-            <span className="text-[#64748b]">
-              · {t('fmFoundingWord')} {course.foundingPrice}
+            <strong>{course.foundingPrice}</strong> {t('fmFoundingWord')}{' '}
+            <s className="text-[#94a3b8]">{course.price}</s>{' '}
+            <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11px] font-bold text-[#111827]">
+              {t('prSaveSmall')}
             </span>
+            <div className="text-xs text-[#64748b]">
+              {t('fmOneTime')} · {t('fmTwelveMonths')}
+            </div>
           </div>
           <div className="rounded-xl border border-[#0b1e3a] bg-[#0b1e3a] text-white text-sm px-4 py-2 inline-flex items-center gap-2">
             {t('fmOpenCourse')} <ArrowRight className="h-4 w-4" />

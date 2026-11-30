@@ -69,7 +69,8 @@ export default function CoursePageClient({ slug }: { slug: string }) {
               ) : (
                 <span className="inline-flex items-center gap-1 rounded-full border border-[#f59e0b] bg-[#fef3c7] px-3 py-1 text-[#92400e]">
                   <Sparkles className="h-3 w-3" /> {t('fmSampleLineA')}{' '}
-                  {course.price} ({t('fmFoundingWord')} {course.foundingPrice})
+                  {course.foundingPrice} ({t('fmFoundingWord')} · <s>{course.price}</s> ·{' '}
+                  {t('prSaveSmall')})
                 </span>
               )
             ) : null}

@@ -134,8 +134,12 @@ function LockedCard({
 
           <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
             <div className="text-sm text-[#0d213f]">
-              <strong>{course.price}</strong> {t('fmOneTime')} · {t('fmFoundingPrice')}{' '}
-              <strong>{course.foundingPrice}</strong>
+              <strong>{course.foundingPrice}</strong> {t('fmFoundingPrice')} ·{' '}
+              <s className="text-[#94a3b8]">{course.price}</s>{' '}
+              <span className="rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11px] font-bold text-[#111827]">
+                {t('prSaveSmall')}
+              </span>{' '}
+              · {t('fmOneTime')} · {t('fmTwelveMonths')}
             </div>
             <div className="text-xs text-[#64748b]">
               {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}

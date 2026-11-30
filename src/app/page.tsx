@@ -22,7 +22,6 @@ import { ROUTES } from '@/lib/routes';
 import { useLang, LanguageSwitcher } from '@/lib/i18n';
 
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { GlassCard } from '@/components/ui/glass';
 
@@ -38,6 +37,8 @@ function Feature({ children }: { children: React.ReactNode }) {
 function PlanCard({
   title,
   price,
+  regularPrice,
+  save,
   subtitle,
   monthly,
   features,
@@ -45,6 +46,8 @@ function PlanCard({
 }: {
   title: string;
   price: string;
+  regularPrice?: string;
+  save?: string;
   subtitle: string;
   monthly?: string;
   features: string[];
@@ -55,9 +58,17 @@ function PlanCard({
       <CardHeader className="space-y-2 px-7 pt-7">
         <div className="flex items-start justify-between gap-3">
           <CardTitle className="text-[#0d213f]">{title}</CardTitle>
-          <Badge className="border-[#d7dee8] bg-[#fef3c7] text-[#92400e]" variant="outline">
-            {price}
-          </Badge>
+          {save ? (
+            <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
+              {save}
+            </span>
+          ) : null}
+        </div>
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+          <span className="font-mono text-3xl font-bold text-[#0d213f]">{price}</span>
+          {regularPrice ? (
+            <s className="text-base font-medium text-[#94a3b8]">{regularPrice}</s>
+          ) : null}
         </div>
         <CardDescription className="text-[#64748b]">{subtitle}</CardDescription>
         {monthly ? (
@@ -340,14 +351,18 @@ export default function HomePage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
             <PlanCard
               title={t('hmPlanLicence')}
-              price="C$128.20"
+              price="C$98.40"
+              regularPrice="C$128.20"
+              save={t('prSaveLicence')}
               subtitle={t('prSub99')}
               monthly={t('prOrMonthly1199')}
               features={[t('prF1'), t('prF2'), t('prF3'), t('prF4')]}
             />
             <PlanCard
               title={t('hmPlanBundle')}
-              price="C$248.20"
+              price="C$198.40"
+              regularPrice="C$248.20"
+              save={t('prSaveBundle')}
               subtitle={t('prSub199')}
               monthly={t('prOrMonthly2199')}
               highlight
@@ -355,14 +370,18 @@ export default function HomePage() {
             />
             <PlanCard
               title={t('hmPlanRegs')}
-              price="C$48.40"
+              price="C$38.20"
+              regularPrice="C$48.40"
+              save={t('prSaveSmall')}
               subtitle={t('prSub39')}
               monthly={t('prOrMonthly499')}
               features={[t('prF9'), t('prF10'), t('prF11')]}
             />
             <PlanCard
               title={t('hmPlanBalloons')}
-              price="C$48.40"
+              price="C$38.20"
+              regularPrice="C$48.40"
+              save={t('prSaveSmall')}
               subtitle={t('prSub39')}
               monthly={t('prOrMonthly499')}
               features={[t('prF12'), t('prF2'), t('prF11')]}
@@ -490,7 +509,9 @@ export default function HomePage() {
             <div className="w-full md:w-[380px]">
               <PlanCard
                 title={t('hmFamCardTitle')}
-                price="C$38.40"
+                price="C$28.20"
+                regularPrice="C$38.40"
+                save={t('prSaveSmall')}
                 subtitle={t('hmFamCardSub')}
                 highlight
                 features={[
