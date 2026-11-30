@@ -19,6 +19,8 @@ import FourStrokeDiagram from '@/components/compass/FourStrokeDiagram';
 import CarsHierarchyDiagram from '@/components/compass/CarsHierarchyDiagram';
 import FiveStressesDiagram from '@/components/compass/FiveStressesDiagram';
 import RivetedJointDiagram from '@/components/compass/RivetedJointDiagram';
+import ElectricalDistributionDiagram from '@/components/compass/ElectricalDistributionDiagram';
+import DataBusDiagram from '@/components/compass/DataBusDiagram';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -221,6 +223,12 @@ export default function CompassSubjectClient({
               )}
               {content.illustration === 'riveted-joint' && (
                 <RivetedJointDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
+              )}
+              {content.illustration === 'electrical-distribution' && (
+                <ElectricalDistributionDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
+              )}
+              {content.illustration === 'data-bus' && (
+                <DataBusDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
               )}
               {content.illustrationCaption && (
                 <figcaption className="mt-2 text-xs text-[#64748b]">

@@ -44,7 +44,9 @@ export type CompassSubjectContent = {
     | 'four-stroke'
     | 'cars-hierarchy'
     | 'five-stresses'
-    | 'riveted-joint';
+    | 'riveted-joint'
+    | 'electrical-distribution'
+    | 'data-bus';
   /** Legenda da ilustração (com o crédito/proveniência). */
   illustrationCaption?: string;
 };
@@ -659,6 +661,186 @@ const STRUCTURES_S: Record<Lang, CompassSubjectContent> = {
 };
 
 // ---------------------------------------------------------------------
+// Onda E (30/nov/2026) — Standard Practices (versão aviônica) e
+// Avionics (Rating), os dois assuntos do mundo E (gates próprios
+// 'e.standard-practices' e 'e.rating-avionics', o passe E).
+// Texto 100% original nosso, no mesmo padrão das ondas anteriores.
+// O Standard Practices da E é texto NOVO pra lista de aviônica
+// (conjuntos 01–09 do índice E: Science & Math, Wiring Practices,
+// Hardware, Tools & Measuring Devices, Basic Aircraft Systems, Basic
+// Electricity, Basic Electronics, Corrosion & Prevention, NDT) — NÃO
+// é cópia do piloto da M nem do texto da S (régua do levantamento: a
+// estrutura de 5 blocos se aproveita, o conteúdo não). O Avionics
+// cobre as cinco seções TC do rating (24.0–28.0: Navigation and
+// Communication, Autoflight, Electrical, Recording and Emergency,
+// Instrument Systems), com a camada digital (sistemas digitais e
+// barramentos de dados) como o tecido que liga as cinco.
+// Fontes nomeadas em "Leia o original": TP 14038E (listas da Licença
+// E) e os paralelos da FAA já na Biblioteca — FAA-H-8083-30B (General:
+// eletricidade e eletrônica básicas) e FAA-H-8083-31B (Airframe:
+// sistemas elétricos, instrumentos e aviônica).
+// Ilustrações: DOIS SVG originais novos — ElectricalDistributionDiagram
+// (o caminho da distribuição elétrica: geração + bateria → barra →
+// ramais protegidos — o conceito de abertura do núcleo elétrico) no
+// Standard Practices, e DataBusDiagram (fontes publicando uma vez no
+// barramento digital, usuários assinando — o conceito central da
+// aviônica moderna) no Avionics. Nenhum valor específico (tolerância,
+// torque, especificação, limite) foi inventado: eletricidade é
+// descrita em nível conceitual, e onde o número depende de dados
+// aprovados, o texto manda pros dados.
+// ---------------------------------------------------------------------
+
+const STANDARD_PRACTICES_E: Record<Lang, CompassSubjectContent> = {
+  en: {
+    whatIs:
+      'Standard Practices for the Avionics (E) licence is the foundation layer of all electrical and electronic work on the aircraft. It covers the science and mathematics behind the trade, basic electricity and basic electronics, wiring practices, avionics hardware and connectors, tools and measuring devices, an overview of the aircraft systems the avionics live in, corrosion and its prevention, and the basics of non-destructive testing. It is not about one radio or one instrument. It is about the physical rules — current, voltage, connection and protection — that every avionics system on the aircraft obeys.',
+    whatFor:
+      'Every avionics fault is, at the bottom, an electrical fact: a voltage that is missing, a resistance that quietly grew, a signal that never arrived. The E licence holder installs, inspects and certifies the aircraft\u2019s electrical and electronic systems, and this subject exists so the fundamentals underneath them become automatic. You cannot troubleshoot a power bus, a sensor or a glass display if you cannot reason about the circuit below it. Master this layer and the rating subjects — communication, navigation, autoflight, instruments — become applications of principles you already understand, instead of collections of part numbers.',
+    howWorks: [
+      'Start with the physics. Science and mathematics supply the working language: units and prefixes, forces, and how materials behave under electricity, heat and vibration. Basic electricity builds the core model — voltage as electrical pressure, current as flow, resistance as opposition, joined together by Ohm\u2019s law; series and parallel circuits; magnetism, and the induced voltage that appears when a magnetic field moves — the principle inside every generator; capacitance and inductance, which store energy and oppose change; and alternating current. Basic electronics continues one level down: semiconductors, the diode that passes current one way, the transistor that switches and amplifies, and the logic gates from which all digital systems are built. Nothing in the rating floats free of this layer: a transponder, an autopilot and an EFIS display are these principles, packaged.',
+      'Then the physical craft — where theory meets the airframe. Wiring practices decide whether a good design survives the aircraft: wire is selected by size and insulation for its load and its environment, routed away from heat, chafing and fluids, supported along its run, and terminated in crimped or soldered connections that must carry current without adding resistance. Avionics hardware means connectors above all — shells, pins and sockets, backshells and strain relief — plus the bonding jumpers that hold structure and equipment at one electrical potential. Bonding is not decoration: it is the controlled path that static charge, lightning energy and fault currents are given, instead of finding their own way through bearings and hinges. Tools and measuring devices make the invisible visible — the multimeter for voltage, resistance and continuity, the oscilloscope for waveforms, and the test sets of the trade — under one discipline: a meter measures only what its leads actually connect to.',
+      'Protection and awareness close the subject. Corrosion attacks electrical connections as surely as structure: moisture and dissimilar metals at a terminal or a ground raise resistance slowly, until the system fails intermittently — the hardest class of fault in the trade, because it hides when you test and returns in flight. Prevention is cleanliness, correct materials, protective finishes and sealed connectors. Non-destructive testing appears here in its inspection forms — visual examination under light and magnification, continuity and insulation checks — the first line of proof that a harness is healthy. And basic aircraft systems give the map the avionics live on: the E technician works inside airframes and around engines certified by other licences, so this subject teaches how those systems are laid out and where the avionics interfaces with them. Over all of it stands approved data: the wiring diagram manual and the standard wiring practices manual say how the manufacturer wants the work done, and they outrank habit, memory and what the last aircraft looked like.',
+    ],
+    keyPoints: [
+      'Ohm\u2019s law is the first tool: voltage, current and resistance explain most electrical faults before any expensive test set is opened.',
+      'A connection is a component: a corroded, loose or badly crimped terminal adds resistance, drops voltage and fails intermittently.',
+      'Wire is chosen and routed, never just run: size for the load, insulation for the environment, routing away from heat, chafe and fluids.',
+      'Bonding is safety: structure and equipment at one potential give static, lightning and fault currents a controlled path.',
+      'Measure with discipline: right instrument, right range, right reference — a reading is only as honest as its ground.',
+      'Intermittent faults are usually physical: chafe, corrosion, a pin backing out of its connector. Inspect with eyes and hands before condemning a box.',
+    ],
+    readOriginal:
+      "This Compass is a guide, not the source. The required reading for this subject is the official material: Transport Canada's Study and Reference Guide for the Aircraft Maintenance Engineer licence (TP 14038E), Avionics (E) Standard Practices topic list — sets 1 to 9 — together with the FAA Aviation Maintenance Technician Handbooks — General (FAA-H-8083-30B), which covers basic electricity and electronics in full, and Airframe (FAA-H-8083-31B), whose electrical chapters cover wiring, distribution and protection. Both FAA handbooks are free in the Hangar 101 Library.",
+    illustration: 'electrical-distribution',
+    illustrationCaption:
+      'Electrical distribution: generation and battery feed the main bus; every branch is protected. Original illustration by Hangar 101.',
+  },
+  pt: {
+    whatIs:
+      'Práticas Padrão da Licença de Aviônica (E) é a camada-base de todo o trabalho elétrico e eletrônico na aeronave. Ela cobre a ciência e a matemática por trás do ofício, eletricidade básica e eletrônica básica, práticas de fiação (wiring), ferragens e conectores de aviônica, ferramentas e instrumentos de medição, uma visão geral dos sistemas da aeronave onde a aviônica vive, corrosão e sua prevenção, e o básico dos ensaios não destrutivos. Não trata de um rádio ou de um instrumento só. Trata das regras físicas — corrente, tensão, conexão e proteção — às quais todo sistema de aviônica da aeronave obedece.',
+    whatFor:
+      'Toda pane de aviônica é, no fundo, um fato elétrico: uma tensão que sumiu, uma resistência que cresceu em silêncio, um sinal que nunca chegou. Quem detém a Licença E instala, inspeciona e certifica os sistemas elétricos e eletrônicos da aeronave — e esta matéria existe para os fundamentos debaixo deles virarem automáticos. Não dá para diagnosticar uma barra de alimentação, um sensor ou uma tela de vidro (glass display) sem raciocinar sobre o circuito embaixo. Dominando esta camada, as matérias da habilitação — comunicação, navegação, voo automático, instrumentos — viram aplicação de princípios que você já entende, e não coleção de números de peça.',
+    howWorks: [
+      'Comece pela física. Ciência e matemática fornecem a linguagem de trabalho: unidades e prefixos, forças, e como os materiais se comportam sob eletricidade, calor e vibração. A eletricidade básica constrói o modelo central — tensão como pressão elétrica, corrente como fluxo, resistência como oposição, ligadas pela lei de Ohm; circuitos em série e em paralelo; magnetismo, e a tensão induzida que aparece quando um campo magnético se move — o princípio dentro de todo gerador; capacitância e indutância, que armazenam energia e se opõem à mudança; e a corrente alternada. A eletrônica básica continua um nível abaixo: semicondutores, o diodo que deixa a corrente passar num sentido só, o transistor que chaveia e amplifica, e as portas lógicas das quais todos os sistemas digitais são construídos. Nada na habilitação flutua separado desta camada: um transponder, um piloto automático e uma tela EFIS são esses princípios, embalados.',
+      'Depois vem o ofício físico — onde a teoria encontra a célula. As práticas de fiação decidem se um bom projeto sobrevive à aeronave: o fio é escolhido por bitola e isolação para a sua carga e o seu ambiente, roteado longe de calor, atrito e fluidos, apoiado ao longo do percurso, e terminado em conexões crimpadas ou soldadas que precisam conduzir corrente sem adicionar resistência. Ferragem, no mundo da aviônica, significa conectores acima de tudo — carcaças (shells), pinos e soquetes, backshells e alívio de tensão (strain relief) — mais os jumpers de ligação (bonding) que mantêm estrutura e equipamentos num potencial elétrico só. Bonding não é enfeite: é o caminho controlado dado à carga estática, à energia do raio e às correntes de falha, em vez de elas acharem o próprio caminho por rolamentos e dobradiças. Ferramentas e instrumentos de medição tornam o invisível visível — o multímetro para tensão, resistência e continuidade, o osciloscópio para formas de onda, e os conjuntos de teste do ofício — sob uma disciplina só: um instrumento só mede aquilo a que suas configurações, sua escala e suas pontas realmente se conectam.',
+      'Proteção e consciência fecham a matéria. A corrosão ataca conexões elétricas com a mesma certeza com que ataca a estrutura: umidade e metais diferentes num terminal ou num terra aumentam a resistência devagar, até o sistema falhar de forma intermitente — a classe de pane mais difícil do ofício, porque ela se esconde quando você testa e volta em voo. Prevenção é limpeza, materiais corretos, acabamentos protetores e conectores selados. Os ensaios não destrutivos aparecem aqui nas suas formas de inspeção — exame visual com luz e ampliação, verificações de continuidade e de isolação — a primeira linha de prova de que um chicote (harness) está saudável. E os sistemas básicos da aeronave dão o mapa onde a aviônica vive: o técnico E trabalha dentro de células e ao redor de motores certificados por outras licenças, então esta matéria ensina como esses sistemas são organizados e onde a aviônica faz interface com eles. Sobre tudo isso valem os dados aprovados: o manual de diagramas de fiação e o manual de práticas padrão de fiação dizem como o fabricante quer o serviço feito — e eles passam por cima de hábito, memória e de como a última aeronave era.',
+    ],
+    keyPoints: [
+      'A lei de Ohm é a primeira ferramenta: tensão, corrente e resistência explicam a maioria das panes elétricas antes de qualquer conjunto de teste caro ser aberto.',
+      'Conexão é componente: um terminal corroído, frouxo ou mal crimpado adiciona resistência, derruba a tensão e falha de forma intermitente.',
+      'Fio se escolhe e se roteia, nunca só se passa: bitola para a carga, isolação para o ambiente, roteiro longe de calor, atrito e fluidos.',
+      'Bonding é segurança: estrutura e equipamentos num potencial só dão à estática, ao raio e às correntes de falha um caminho controlado.',
+      'Meça com disciplina: instrumento certo, escala certa, referência certa — uma leitura vale tanto quanto o seu terra.',
+      'Pane intermitente costuma ser física: atrito, corrosão, um pino saindo do conector. Inspecione com olhos e mãos antes de condenar uma caixa.',
+    ],
+    readOriginal:
+      'Esta Bússola é um guia, não a fonte. A leitura obrigatória desta matéria é o material oficial: o Study and Reference Guide da Transport Canada para a licença de Aircraft Maintenance Engineer (TP 14038E), lista de tópicos de Standard Practices da Licença de Aviônica (E) — conjuntos 1 a 9 — junto com os FAA Aviation Maintenance Technician Handbooks — General (FAA-H-8083-30B), que cobre eletricidade e eletrônica básicas por completo, e Airframe (FAA-H-8083-31B), cujos capítulos elétricos cobrem fiação, distribuição e proteção. Os dois handbooks da FAA estão grátis na Biblioteca do Hangar 101.',
+    illustration: 'electrical-distribution',
+    illustrationCaption:
+      'Distribuição elétrica: geração e bateria alimentam a barra principal; todo ramal é protegido. Ilustração original do Hangar 101.',
+  },
+  es: {
+    whatIs:
+      'Prácticas Estándar de la Licencia de Aviónica (E) es la capa base de todo el trabajo eléctrico y electrónico en la aeronave. Cubre la ciencia y las matemáticas detrás del oficio, electricidad básica y electrónica básica, prácticas de cableado (wiring), herrajes y conectores de aviónica, herramientas e instrumentos de medición, una visión general de los sistemas de la aeronave donde vive la aviónica, la corrosión y su prevención, y lo básico de los ensayos no destructivos. No trata de una radio o de un instrumento solo. Trata de las reglas físicas — corriente, tensión, conexión y protección — a las que obedece todo sistema de aviónica de la aeronave.',
+    whatFor:
+      'Toda falla de aviónica es, en el fondo, un hecho eléctrico: una tensión que desapareció, una resistencia que creció en silencio, una señal que nunca llegó. Quien posee la Licencia E instala, inspecciona y certifica los sistemas eléctricos y electrónicos de la aeronave — y esta materia existe para que los fundamentos debajo de ellos se vuelvan automáticos. No puedes diagnosticar una barra de alimentación, un sensor o una pantalla de vidrio (glass display) sin razonar sobre el circuito que tiene debajo. Dominando esta capa, las materias de la habilitación — comunicación, navegación, vuelo automático, instrumentos — se vuelven aplicación de principios que ya entiendes, y no una colección de números de pieza.',
+    howWorks: [
+      'Empieza por la física. La ciencia y las matemáticas aportan el lenguaje de trabajo: unidades y prefijos, fuerzas, y cómo se comportan los materiales bajo electricidad, calor y vibración. La electricidad básica construye el modelo central — la tensión como presión eléctrica, la corriente como flujo, la resistencia como oposición, unidas por la ley de Ohm; circuitos en serie y en paralelo; el magnetismo, y la tensión inducida que aparece cuando un campo magnético se mueve — el principio dentro de todo generador; la capacitancia y la inductancia, que almacenan energía y se oponen al cambio; y la corriente alterna. La electrónica básica continúa un nivel más abajo: semiconductores, el diodo que deja pasar la corriente en un solo sentido, el transistor que conmuta y amplifica, y las puertas lógicas de las que se construyen todos los sistemas digitales. Nada en la habilitación flota separado de esta capa: un transponder, un piloto automático y una pantalla EFIS son estos principios, empaquetados.',
+      'Después viene el oficio físico — donde la teoría se encuentra con la célula. Las prácticas de cableado deciden si un buen diseño sobrevive a la aeronave: el cable se elige por calibre y aislamiento para su carga y su entorno, se enruta lejos del calor, el roce y los fluidos, se apoya a lo largo de su recorrido, y se termina en conexiones crimpadas o soldadas que deben conducir corriente sin añadir resistencia. El herraje, en el mundo de la aviónica, significa conectores por encima de todo — carcasas (shells), pines y zócalos, backshells y alivio de tensión (strain relief) — más los puentes de unión (bonding) que mantienen estructura y equipos a un solo potencial eléctrico. El bonding no es adorno: es el camino controlado que se da a la carga estática, a la energía del rayo y a las corrientes de falla, en vez de que encuentren su propio camino por rodamientos y bisagras. Las herramientas y los instrumentos de medición hacen visible lo invisible — el multímetro para tensión, resistencia y continuidad, el osciloscopio para formas de onda, y los equipos de prueba del oficio — bajo una sola disciplina: un instrumento solo mide aquello a lo que su configuración, su escala y sus puntas realmente se conectan.',
+      'La protección y la conciencia cierran la materia. La corrosión ataca las conexiones eléctricas con la misma certeza con que ataca la estructura: la humedad y los metales distintos en un terminal o una masa aumentan la resistencia despacio, hasta que el sistema falla de forma intermitente — la clase de falla más difícil del oficio, porque se esconde cuando pruebas y vuelve en vuelo. La prevención es limpieza, materiales correctos, acabados protectores y conectores sellados. Los ensayos no destructivos aparecen aquí en sus formas de inspección — examen visual con luz y aumento, verificaciones de continuidad y de aislamiento — la primera línea de prueba de que un mazo de cables (harness) está sano. Y los sistemas básicos de la aeronave dan el mapa donde vive la aviónica: el técnico E trabaja dentro de células y alrededor de motores certificados por otras licencias, así que esta materia enseña cómo están organizados esos sistemas y dónde la aviónica hace interfaz con ellos. Sobre todo ello valen los datos aprobados: el manual de diagramas de cableado y el manual de prácticas estándar de cableado dicen cómo quiere el fabricante que se haga el trabajo — y pasan por encima del hábito, la memoria y de cómo era la última aeronave.',
+    ],
+    keyPoints: [
+      'La ley de Ohm es la primera herramienta: tensión, corriente y resistencia explican la mayoría de las fallas eléctricas antes de abrir cualquier equipo de prueba caro.',
+      'La conexión es un componente: un terminal corroído, flojo o mal crimpado añade resistencia, hace caer la tensión y falla de forma intermitente.',
+      'El cable se elige y se enruta, nunca solo se pasa: calibre para la carga, aislamiento para el entorno, ruta lejos del calor, el roce y los fluidos.',
+      'El bonding es seguridad: estructura y equipos a un solo potencial dan a la estática, al rayo y a las corrientes de falla un camino controlado.',
+      'Mide con disciplina: instrumento correcto, escala correcta, referencia correcta — una lectura vale lo que vale su masa.',
+      'La falla intermitente suele ser física: roce, corrosión, un pin saliendo de su conector. Inspecciona con ojos y manos antes de condenar una caja.',
+    ],
+    readOriginal:
+      'Esta Brújula es una guía, no la fuente. La lectura obligatoria de esta materia es el material oficial: el Study and Reference Guide de Transport Canada para la licencia de Aircraft Maintenance Engineer (TP 14038E), lista de temas de Prácticas Estándar de la Licencia de Aviónica (E) — conjuntos 1 a 9 — junto con los FAA Aviation Maintenance Technician Handbooks — General (FAA-H-8083-30B), que cubre electricidad y electrónica básicas por completo, y Airframe (FAA-H-8083-31B), cuyos capítulos eléctricos cubren cableado, distribución y protección. Ambos manuales de la FAA están gratis en la Biblioteca de Hangar 101.',
+    illustration: 'electrical-distribution',
+    illustrationCaption:
+      'Distribución eléctrica: generación y batería alimentan la barra principal; cada ramal está protegido. Ilustración original de Hangar 101.',
+  },
+};
+
+const AVIONICS_E: Record<Lang, CompassSubjectContent> = {
+  en: {
+    whatIs:
+      'The Avionics rating is the specialist core of the E licence: the aircraft\u2019s electronic systems, organized in the Transport Canada guide into five sections — navigation and communication systems, autoflight systems, electrical systems, recording and emergency systems, and instrument systems. Radios that speak and listen, navigation aids that fix the aircraft\u2019s position, sensors that measure the air, computers that help fly it, recorders that remember everything, and displays that present it all to the crew: this subject is the working map of that world.',
+    whatFor:
+      'A modern aircraft is a flying network, and the crew trusts what it shows them. The displays trust the sensors, the autopilot trusts the displays\u2019 sources, and the recorders trust nothing — they write everything down. The E licence holder installs, tests and certifies these systems. This rating exists so you understand each system the way the guide organizes it: what it does, what it depends on, how it fails and how that failure announces itself. Because in avionics the box is rarely the whole story — a wrong indication can be a failed sensor, a dead bus, or a pin that backed out three connectors away.',
+    howWorks: [
+      'Communication and navigation come first (section 24.0), and radio is their raw material: a transmitter writes information onto a carrier wave — by varying its amplitude or its frequency — an antenna radiates and receives it, and a receiver recovers it. Communication systems carry the voices: VHF and HF radios, the interphone and the passenger address. Navigation systems turn signals into position and guidance: VOR and distance measuring equipment from ground stations, the instrument landing system for the approach, satellite navigation from GNSS, and the radio altimeter measuring the height above the ground directly below. Around them stand the protective systems of the same family: weather radar painting precipitation ahead, the transponder answering ground radar with the aircraft\u2019s identity and altitude, the traffic alert and collision avoidance system watching other transponder-equipped aircraft, the ground proximity warning system calling out when the ground is too close, and the compass systems that keep heading honest.',
+      'Electrical and instrument systems are the body the avionics live in (sections 26.0 and 28.0). Every electronic system stands on electrical power: engine-driven generation and batteries, alternating-current generation, and the distribution buses that divide the aircraft into protected electrical neighbourhoods — lose a bus, lose a family of systems. Instrument systems measure the flight itself: the pitot-static system and the air data computer turn air pressures into altitude, airspeed and vertical speed; attitude and heading sources — gyroscopic yesterday, solid-state today — orient the aircraft in space; and engine and aircraft systems instruments report the state of the machine. In a modern flight deck the electronic flight instrument system replaces rows of separate gauges with displays fed by those sources — which moves the failure point away from the gauge and into the data feeding it.',
+      'Autoflight, digital integration and the recorders close the map (sections 25.0 and 27.0). The autopilot and flight director compare what the aircraft is doing with what the crew selected, and drive the servos that move the controls; the flight management system adds navigation and performance computation, the autothrottle manages thrust, and automatic landing and Mach trim extend the envelope. Almost none of this travels point-to-point any more: digital systems and data buses let each source publish its data once — air data, attitude, position — and every user subscribe, as the illustration shows: displays, autopilot and recorders all drinking from the same stream. That architecture is why built-in test equipment belongs to this rating: the system reports its own faults, and the skill is knowing when to believe the report. The recording and emergency systems preserve the evidence and call for help: flight data and cockpit voice recorders, built to survive the accident and be found after it, and the emergency locator transmitter that speaks for an aircraft that can no longer speak for itself. Over all five sections stands one discipline: approved data, correct test equipment, and configuration control — in avionics, the part number and the software version are part of the airworthiness.',
+    ],
+    keyPoints: [
+      'Every avionics indication is source, path and display: find which of the three failed before replacing any of them.',
+      'Navigation is layered — ground aids, satellites, radio altimeter and surveillance each answer a different question. Know what each can and cannot tell you.',
+      'Power is the first suspect: buses, breakers and grounds feed everything, and a lost or dirty supply imitates many box failures at once.',
+      'Data buses changed the trade: one source publishes, many systems subscribe — a single bad source can raise faults across the whole flight deck.',
+      'BITE is a witness, not a judge: use its reports to aim the search, then prove the fault with approved data and test equipment.',
+      'Configuration is airworthiness: part numbers, software versions and wiring configuration must match the approved data exactly.',
+    ],
+    readOriginal:
+      "This Compass is a guide, not the source. The required reading for this subject is the official material: Transport Canada's Study and Reference Guide for the Aircraft Maintenance Engineer licence (TP 14038E), Avionics (E) rating topic list — sections 24.0 to 28.0 — together with the FAA Aviation Maintenance Technician Handbooks — General (FAA-H-8083-30B) and Airframe (FAA-H-8083-31B), whose chapters cover aircraft electrical systems, instruments, communication and navigation in full detail. Both FAA handbooks are free in the Hangar 101 Library.",
+    illustration: 'data-bus',
+    illustrationCaption:
+      'The data bus: each source publishes its data once, and every user subscribes. Original illustration by Hangar 101.',
+  },
+  pt: {
+    whatIs:
+      'A habilitação de Aviônica (Avionics rating) é o núcleo especialista da Licença E: os sistemas eletrônicos da aeronave, organizados no guia da Transport Canada em cinco seções — sistemas de navegação e comunicação, sistemas de voo automático (autoflight), sistemas elétricos, sistemas de gravação e emergência, e sistemas de instrumentos. Rádios que falam e escutam, auxílios à navegação que fixam a posição da aeronave, sensores que medem o ar e a atitude, computadores que ajudam a voar a aeronave, gravadores que lembram de tudo, e telas que apresentam tudo isso à tripulação: esta matéria é o mapa de trabalho desse mundo.',
+    whatFor:
+      'Uma aeronave moderna é uma rede voadora, e a tripulação confia no que ela mostra. As telas confiam nos sensores, o piloto automático confia nas fontes das telas, e os gravadores não confiam em nada — anotam tudo. Quem detém a Licença E instala, testa e certifica esses sistemas. Esta habilitação existe para você entender cada sistema do jeito que o guia organiza: o que ele faz, de que ele depende, como ele falha e como essa falha se anuncia. Porque em aviônica a caixa raramente é a história inteira — uma indicação errada pode ser um sensor falhado, uma barra morta, ou um pino que saiu três conectores atrás.',
+    howWorks: [
+      'Comunicação e navegação vêm primeiro (seção 24.0), e o rádio é a matéria-prima delas: um transmissor escreve informação sobre uma onda portadora — variando sua amplitude ou sua frequência — uma antena a irradia e a recebe, e um receptor a recupera. Os sistemas de comunicação carregam as vozes: rádios VHF e HF, o interfone e o sistema de avisos aos passageiros (passenger address). Os sistemas de navegação transformam sinais em posição e orientação: VOR e equipamento medidor de distância (DME) de estações em terra, o sistema de pouso por instrumentos (ILS) para a aproximação, navegação por satélite (GNSS), e o rádio-altímetro medindo a altura sobre o solo logo abaixo. Ao redor deles estão os sistemas de proteção da mesma família: o radar meteorológico desenhando a precipitação à frente, o transponder respondendo ao radar de terra com a identidade e a altitude da aeronave, o sistema de alerta de tráfego e anticolisão (TCAS) vigiando outras aeronaves equipadas com transponder, o sistema de alerta de proximidade do solo (GPWS) avisando quando o solo está perto demais, e os sistemas de bússola que mantêm o rumo honesto.',
+      'Sistemas elétricos e de instrumentos são o corpo onde a aviônica vive (seções 26.0 e 28.0). Todo sistema eletrônico se apoia na energia elétrica: geração acionada pelos motores e baterias, geração de corrente alternada, e as barras de distribuição que dividem a aeronave em vizinhanças elétricas protegidas — perdeu uma barra, perdeu uma família de sistemas; por isso o diagrama de fiação se lê como um mapa. Os sistemas de instrumentos medem o próprio voo: o sistema pitot-estático e o computador de dados do ar (air data computer) transformam pressões do ar em altitude, velocidade e razão de subida; as fontes de atitude e rumo — giroscópicas ontem, de estado sólido hoje — orientam a aeronave no espaço; e os instrumentos de motor e de sistemas da aeronave relatam o estado da máquina. Numa cabine moderna, o sistema eletrônico de instrumentos de voo (EFIS) substitui fileiras de relógios separados por telas alimentadas por essas fontes — o que move o ponto de falha para longe do relógio e para dentro dos dados que o alimentam.',
+      'Voo automático, integração digital e gravadores fecham o mapa (seções 25.0 e 27.0). O piloto automático e o diretor de voo comparam o que a aeronave está fazendo com o que a tripulação selecionou, e acionam os servos que movem os comandos; o sistema de gerenciamento de voo (FMS) adiciona computação de navegação e desempenho, o autothrottle gerencia a tração, e o pouso automático e o Mach trim estendem o envelope em que a aeronave pode voar. Quase nada disso viaja mais ponto a ponto: sistemas digitais e barramentos de dados deixam cada fonte publicar seus dados uma vez — dados do ar, atitude, posição — e cada usuário assinar, como mostra a ilustração: telas, piloto automático e gravadores bebendo do mesmo fluxo. Essa arquitetura é o motivo de o equipamento de teste embutido (BITE) e o diagnóstico disciplinado pertencerem a esta habilitação: o sistema relata as próprias panes, e a habilidade do técnico é saber quando acreditar no relatório. Os sistemas de gravação e emergência preservam a evidência e chamam ajuda: os gravadores de dados de voo e de voz da cabine, construídos para sobreviver ao acidente e serem achados depois dele, e o transmissor localizador de emergência (ELT), que fala por uma aeronave que não pode mais falar por si. Sobre as cinco seções vale uma disciplina só: dados aprovados, equipamento de teste correto e controle de configuração — em aviônica, o número de peça e a versão do software fazem parte da aeronavegabilidade.',
+    ],
+    keyPoints: [
+      'Toda indicação de aviônica é fonte, caminho e tela: descubra qual dos três falhou antes de trocar qualquer um deles.',
+      'Navegação é em camadas — auxílios de terra, satélites, rádio-altímetro e vigilância respondem perguntas diferentes. Saiba o que cada um pode e não pode te dizer.',
+      'Energia é a primeira suspeita: barras, disjuntores e terras alimentam tudo, e uma alimentação perdida ou suja imita várias panes de caixa ao mesmo tempo.',
+      'Barramentos de dados mudaram o ofício: uma fonte publica, muitos sistemas assinam — uma única fonte ruim pode levantar panes pela cabine inteira.',
+      'BITE é testemunha, não juiz: use os relatórios dele para mirar a busca, depois prove a pane com dados aprovados e equipamento de teste.',
+      'Configuração é aeronavegabilidade: números de peça, versões de software e configuração de fiação precisam bater exatamente com os dados aprovados.',
+    ],
+    readOriginal:
+      'Esta Bússola é um guia, não a fonte. A leitura obrigatória desta matéria é o material oficial: o Study and Reference Guide da Transport Canada para a licença de Aircraft Maintenance Engineer (TP 14038E), lista de tópicos da habilitação de Aviônica (E) — seções 24.0 a 28.0 — junto com os FAA Aviation Maintenance Technician Handbooks — General (FAA-H-8083-30B) e Airframe (FAA-H-8083-31B), cujos capítulos cobrem sistemas elétricos da aeronave, instrumentos, comunicação e navegação por completo. Os dois handbooks da FAA estão grátis na Biblioteca do Hangar 101.',
+    illustration: 'data-bus',
+    illustrationCaption:
+      'O barramento de dados: cada fonte publica seus dados uma vez, e cada usuário assina. Ilustração original do Hangar 101.',
+  },
+  es: {
+    whatIs:
+      'La habilitación de Aviónica (Avionics rating) es el núcleo especialista de la Licencia E: los sistemas electrónicos de la aeronave, organizados en la guía de Transport Canada en cinco secciones — sistemas de navegación y comunicación, sistemas de vuelo automático (autoflight), sistemas eléctricos, sistemas de grabación y emergencia, y sistemas de instrumentos. Radios que hablan y escuchan, ayudas a la navegación que fijan la posición de la aeronave, sensores que miden el aire y la actitud, computadoras que ayudan a volar la aeronave, grabadores que lo recuerdan todo, y pantallas que presentan todo eso a la tripulación: esta materia es el mapa de trabajo de ese mundo.',
+    whatFor:
+      'Una aeronave moderna es una red voladora, y la tripulación confía en lo que ella muestra. Las pantallas confían en los sensores, el piloto automático confía en las fuentes de las pantallas, y los grabadores no confían en nada — lo anotan todo. Quien posee la Licencia E instala, prueba y certifica estos sistemas. Esta habilitación existe para que entiendas cada sistema como lo organiza la guía: qué hace, de qué depende, cómo falla y cómo se anuncia esa falla. Porque en aviónica la caja rara vez es toda la historia — una indicación equivocada puede ser un sensor fallado, una barra muerta, o un pin que salió tres conectores atrás.',
+    howWorks: [
+      'La comunicación y la navegación van primero (sección 24.0), y la radio es su materia prima: un transmisor escribe información sobre una onda portadora — variando su amplitud o su frecuencia — una antena la irradia y la recibe, y un receptor la recupera. Los sistemas de comunicación llevan las voces: radios VHF y HF, el interfono y el sistema de avisos a los pasajeros (passenger address). Los sistemas de navegación convierten señales en posición y guía: VOR y equipo medidor de distancia (DME) desde estaciones en tierra, el sistema de aterrizaje por instrumentos (ILS) para la aproximación, la navegación por satélite (GNSS), y el radioaltímetro midiendo la altura sobre el suelo justo debajo. A su alrededor están los sistemas de protección de la misma familia: el radar meteorológico dibujando la precipitación por delante, el transponder respondiendo al radar de tierra con la identidad y la altitud de la aeronave, el sistema de alerta de tráfico y anticolisión (TCAS) vigilando otras aeronaves equipadas con transponder, el sistema de alerta de proximidad al suelo (GPWS) avisando cuando el suelo está demasiado cerca, y los sistemas de brújula que mantienen el rumbo honesto.',
+      'Los sistemas eléctricos y de instrumentos son el cuerpo donde vive la aviónica (secciones 26.0 y 28.0). Todo sistema electrónico se apoya en la energía eléctrica: generación accionada por los motores y baterías, generación de corriente alterna, y las barras de distribución que dividen la aeronave en vecindarios eléctricos protegidos — pierdes una barra y pierdes una familia de sistemas; por eso el diagrama de cableado se lee como un mapa. Los sistemas de instrumentos miden el propio vuelo: el sistema pitot-estático y la computadora de datos del aire (air data computer) convierten presiones del aire en altitud, velocidad y velocidad vertical; las fuentes de actitud y rumbo — giroscópicas ayer, de estado sólido hoy — orientan la aeronave en el espacio; y los instrumentos de motor y de sistemas de la aeronave informan del estado de la máquina. En una cabina moderna, el sistema electrónico de instrumentos de vuelo (EFIS) reemplaza filas de relojes separados por pantallas alimentadas por esas fuentes — lo que mueve el punto de falla lejos del reloj y dentro de los datos que lo alimentan.',
+      'El vuelo automático, la integración digital y los grabadores cierran el mapa (secciones 25.0 y 27.0). El piloto automático y el director de vuelo comparan lo que la aeronave está haciendo con lo que la tripulación seleccionó, y accionan los servos que mueven los mandos; el sistema de gestión de vuelo (FMS) añade computación de navegación y rendimiento, el autothrottle gestiona el empuje, y el aterrizaje automático y el Mach trim extienden la envolvente en la que la aeronave puede volar. Casi nada de esto viaja ya punto a punto: los sistemas digitales y los buses de datos permiten que cada fuente publique sus datos una vez — datos del aire, actitud, posición — y cada usuario se suscriba, como muestra la ilustración: pantallas, piloto automático y grabadores bebiendo del mismo flujo. Esa arquitectura es el motivo de que el equipo de prueba incorporado (BITE) y el diagnóstico disciplinado pertenezcan a esta habilitación: el sistema informa de sus propias fallas, y la habilidad del técnico es saber cuándo creer el informe. Los sistemas de grabación y emergencia preservan la evidencia y piden ayuda: los grabadores de datos de vuelo y de voz de cabina, construidos para sobrevivir al accidente y ser encontrados después de él, y el transmisor localizador de emergencia (ELT), que habla por una aeronave que ya no puede hablar por sí misma. Sobre las cinco secciones vale una sola disciplina: datos aprobados, equipo de prueba correcto y control de configuración — en aviónica, el número de pieza y la versión del software forman parte de la aeronavegabilidad.',
+    ],
+    keyPoints: [
+      'Toda indicación de aviónica es fuente, camino y pantalla: descubre cuál de los tres falló antes de cambiar cualquiera de ellos.',
+      'La navegación es por capas — ayudas de tierra, satélites, radioaltímetro y vigilancia responden preguntas distintas. Sabe qué puede y qué no puede decirte cada uno.',
+      'La energía es la primera sospechosa: barras, interruptores y masas alimentan todo, y una alimentación perdida o sucia imita varias fallas de caja a la vez.',
+      'Los buses de datos cambiaron el oficio: una fuente publica, muchos sistemas se suscriben — una sola fuente mala puede levantar fallas por toda la cabina.',
+      'El BITE es un testigo, no un juez: usa sus informes para apuntar la búsqueda, después prueba la falla con datos aprobados y equipo de prueba.',
+      'La configuración es aeronavegabilidad: números de pieza, versiones de software y configuración de cableado deben coincidir exactamente con los datos aprobados.',
+    ],
+    readOriginal:
+      'Esta Brújula es una guía, no la fuente. La lectura obligatoria de esta materia es el material oficial: el Study and Reference Guide de Transport Canada para la licencia de Aircraft Maintenance Engineer (TP 14038E), lista de temas de la habilitación de Aviónica (E) — secciones 24.0 a 28.0 — junto con los FAA Aviation Maintenance Technician Handbooks — General (FAA-H-8083-30B) y Airframe (FAA-H-8083-31B), cuyos capítulos cubren los sistemas eléctricos de la aeronave, los instrumentos, la comunicación y la navegación por completo. Ambos manuales de la FAA están gratis en la Biblioteca de Hangar 101.',
+    illustration: 'data-bus',
+    illustrationCaption:
+      'El bus de datos: cada fuente publica sus datos una vez, y cada usuario se suscribe. Ilustración original de Hangar 101.',
+  },
+};
+
+// ---------------------------------------------------------------------
 // Registro de mundos e assuntos (agência → licença → assunto)
 // ---------------------------------------------------------------------
 
@@ -698,8 +880,14 @@ export const COMPASS_WORLDS: CompassWorld[] = [
         key: 'standard-practices',
         nameKey: 'cpSubjStandardPractices',
         gateKey: 'e.standard-practices',
+        content: STANDARD_PRACTICES_E,
       },
-      { key: 'rating-avionics', nameKey: 'cpSubjAvionics', gateKey: 'e.rating-avionics' },
+      {
+        key: 'rating-avionics',
+        nameKey: 'cpSubjAvionics',
+        gateKey: 'e.rating-avionics',
+        content: AVIONICS_E,
+      },
     ],
   },
   {
