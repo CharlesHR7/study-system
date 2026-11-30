@@ -625,6 +625,37 @@ model NewsPost {
   @@index([published, publishedAt])
 }
 
+// Biblioteca de Referências do Hangar 101 (Charles, 2026-11-29):
+// documentos de referência PÚBLICOS hospedados no próprio site pra
+// download — sempre a edição mais atual, com edição/data exibidos.
+// REGRA DURA dele: nada com direitos autorais ou proibido de
+// redistribuir — só domínio público ou liberação oficial (ex.: obras
+// do governo dos EUA, como handbooks e ACs da FAA); na dúvida, fica
+// FORA. sourceUrl (a fonte oficial) é obrigatória em toda entrada.
+// O PDF mora no Vercel Blob (fileUrl); git não é lugar de PDF de
+// dezenas de MB. Sem relação com User: autor é snapshot de e-mail.
+model ReferenceDoc {
+  id               String   @id @default(cuid())
+  title            String   // título do documento, no idioma original
+  publisher        String   // regulador/editora — agrupa as prateleiras (ex.: "FAA")
+  category         String   @default("") // subgrupo livre dentro da editora (ex.: "Handbooks", "Advisory Circulars")
+  editionLabel     String   // edição/versão exibida (ex.: "FAA-H-8083-30B · 2023 edition")
+  docDate          DateTime // data do documento/edição
+  description      String   @default("")
+  fileUrl          String   // URL pública do PDF no Vercel Blob
+  fileName         String   // nome do arquivo baixado
+  fileSizeBytes    Int      @default(0)
+  sourceUrl        String   // fonte oficial (obrigatória) — de onde a edição atual foi verificada
+  verifiedCurrentOn DateTime // quando conferimos que esta é a edição atual
+  sortOrder        Int      @default(0)
+  published        Boolean  @default(false)
+  authorEmail      String   // snapshot (minúsculas) de quem cadastrou
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([published, publisher, sortOrder])
+}
+
 model HistoryEntry {
   id           String   @id @default(cuid())
   year         Int      // ano do marco (ordenação cronológica da linha do tempo)

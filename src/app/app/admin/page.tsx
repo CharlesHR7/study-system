@@ -70,6 +70,11 @@ export default async function AdminPanelPage() {
       body: 'Feed the chronological timeline — manufacturers and aircraft, ordered by year. Editorial content is always in English. Drafts stay invisible until published.',
     },
     {
+      href: '/app/admin/library',
+      title: 'Reference Library',
+      body: 'Public reference documents hosted for download (FAA handbooks, advisory circulars) — always the current edition. Copyright rule: public-domain or officially redistributable only, official source URL required.',
+    },
+    {
       href: '/app/admin/admins',
       title: 'Admin access',
       body: 'Owner only: grant or revoke the admin role itself. Every grant and revoke is logged. One day, this is how a new admin is promoted.',

@@ -150,7 +150,8 @@ export default function AppLayout({
           pathname?.startsWith('/app/account') ||
           pathname?.startsWith('/app/notifications') ||
           pathname?.startsWith('/app/news') ||
-          pathname?.startsWith('/app/history')
+          pathname?.startsWith('/app/history') ||
+          pathname?.startsWith('/app/library')
         ? 'hangar'
         : 'ame';
   const brand =

@@ -169,6 +169,10 @@ export const ROUTES = {
   news: '/app/news',
   history: '/app/history',
 
+  // Biblioteca de Referências (nível do guarda-chuva): documentos
+  // públicos hospedados pra download, sempre a edição atual.
+  library: '/app/library',
+
   // (deprecated – se ainda existir link antigo não quebra build)
   regsCertification: '/app/regs/certification',
   regsMaintenancePrm: '/app/regs/maintenance-prm',

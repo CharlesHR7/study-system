@@ -1,0 +1,134 @@
+import Link from 'next/link';
+import Image from 'next/image';
+import { redirect } from 'next/navigation';
+import { ArrowLeft, Download } from 'lucide-react';
+
+import { getHubUser } from '@/lib/hub/server';
+import {
+  formatDocDate,
+  formatFileSize,
+  getPublishedReferenceDocs,
+  groupIntoShelves,
+} from '@/lib/library';
+import { ROUTES } from '@/lib/routes';
+import { T } from '@/lib/i18n';
+
+export const dynamic = 'force-dynamic';
+
+/**
+ * Biblioteca de Referências — aba própria do Hangar 101 (Charles,
+ * 2026-11-29): documentos de referência PÚBLICOS hospedados no próprio
+ * site, pra download, sempre a edição mais atual (edição e data
+ * exibidas em cada cartão; a fonte oficial fica registrada no
+ * cadastro). A cromagem segue o idioma da interface (EN/PT/ES); os
+ * títulos dos documentos ficam no idioma original. Sem documentos
+ * (ou antes do SQL de produção), a página mostra o estado vazio
+ * desenhado — nunca conteúdo inventado.
+ */
+export default async function LibraryPage() {
+  const user = await getHubUser();
+  if (!user) redirect(ROUTES.login);
+
+  const docs = await getPublishedReferenceDocs();
+  const shelves = groupIntoShelves(docs);
+
+  return (
+    <div className="mx-auto max-w-4xl space-y-8">
+      <div>
+        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
+          <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
+        </Link>
+        <div className="mt-3 flex items-center gap-3">
+          <Image
+            src="/emblems/library.png"
+            alt=""
+            width={48}
+            height={48}
+            className="h-12 w-12 shrink-0"
+            aria-hidden
+          />
+          <div>
+            <h1 className="font-display text-2xl font-extrabold tracking-tight text-[#0d213f]">
+              <T k="chLibName" />
+            </h1>
+            <p className="text-sm text-[#64748b]">
+              <T k="libSub" />
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {docs.length === 0 ? (
+        <div className="rounded-[26px] border border-[#d7dee8] bg-white p-8 text-center shadow-sm">
+          <div className="font-semibold text-[#0d213f]">
+            <T k="libEmptyTitle" />
+          </div>
+          <p className="mx-auto mt-1 max-w-md text-sm text-[#64748b]">
+            <T k="libEmptyBody" />
+          </p>
+        </div>
+      ) : (
+        shelves.map((shelf) => (
+          <section key={shelf.publisher} className="space-y-4">
+            <h2 className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+              {shelf.publisher}
+            </h2>
+            {shelf.categories.map((cat) => (
+              <div key={cat.category || '_'} className="space-y-3">
+                {cat.category && (
+                  <div className="text-xs font-bold uppercase tracking-wider text-[#d97706]">
+                    {cat.category}
+                  </div>
+                )}
+                {cat.docs.map((d) => (
+                  <article
+                    key={d.id}
+                    className="rounded-[26px] border border-[#d7dee8] bg-white p-6 shadow-sm"
+                  >
+                    <div className="flex flex-wrap items-start justify-between gap-4">
+                      <div className="min-w-0 flex-1">
+                        <h3 className="font-display text-lg font-bold leading-snug text-[#0d213f]">
+                          {d.title}
+                        </h3>
+                        <div className="mt-1 text-xs font-semibold uppercase tracking-wide text-[#64748b]">
+                          {d.editionLabel}
+                          {' · '}
+                          {formatDocDate(d.docDate)}
+                          {d.fileSizeBytes > 0 && (
+                            <>
+                              {' · '}
+                              {formatFileSize(d.fileSizeBytes)}
+                              {' · PDF'}
+                            </>
+                          )}
+                        </div>
+                        {d.description && (
+                          <p className="mt-2 text-sm leading-relaxed text-[#475569]">
+                            {d.description}
+                          </p>
+                        )}
+                        <div className="mt-2 text-xs text-[#94a3b8]">
+                          <T k="libVerified" vars={{ date: formatDocDate(d.verifiedCurrentOn) }} />
+                        </div>
+                      </div>
+                      <a
+                        href={d.fileUrl}
+                        download={d.fileName}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#0b1e3a] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#122e56]"
+                      >
+                        <Download className="h-4 w-4 text-[#f59e0b]" />
+                        <T k="libDownload" />
+                      </a>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            ))}
+          </section>
+        ))
+      )}
+    </div>
+  );
+}
