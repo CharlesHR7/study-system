@@ -231,15 +231,40 @@ export default function HomePage() {
                 </div>
               ))}
             </div>
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="text-sm font-semibold text-white/85">{t('hmComingSoon')}:</span>
-              {['FAA One', 'ANAC One', 'EASA One'].map((name) => (
-                <span
-                  key={name}
-                  className="rounded-full border border-dashed border-white/30 px-3 py-1 text-xs font-medium text-white/60"
+          </div>
+
+          {/* What's coming — future doors, shown but not open */}
+          <div className="mt-10 space-y-4">
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/50">
+              {t('hmComingLabel')}
+            </div>
+            <div className="grid gap-3 sm:grid-cols-3">
+              {[
+                { emblem: '/emblems/faa.png', name: 'FAA One', sub: t('hmDoorFaaSub') },
+                { emblem: '/emblems/anac.png', name: 'ANAC One', sub: t('hmDoorAnacSub') },
+                { emblem: '/emblems/easa.png', name: 'EASA One', sub: t('hmDoorEasaSub') },
+              ].map((d) => (
+                <div
+                  key={d.name}
+                  className="flex items-start gap-3 rounded-2xl border border-dashed border-white/25 bg-white/[0.03] p-4"
                 >
-                  {name}
-                </span>
+                  <Image
+                    src={d.emblem}
+                    alt={d.name}
+                    width={48}
+                    height={48}
+                    className="h-12 w-12 shrink-0 opacity-75 saturate-[.55]"
+                  />
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="text-sm font-semibold text-white/85">{d.name}</span>
+                      <span className="rounded-full border border-dashed border-white/30 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white/55">
+                        {t('hmComingSoon')}
+                      </span>
+                    </div>
+                    <div className="mt-1 text-sm text-white/55">{d.sub}</div>
+                  </div>
+                </div>
               ))}
             </div>
           </div>
