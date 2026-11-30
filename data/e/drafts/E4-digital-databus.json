@@ -1,0 +1,3810 @@
+[
+ {
+  "id": "AV-266-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an ARINC 429 installation, how does data flow between a source unit (for example an ADC) and the units that use its data?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One transmitter sends its data over a single shielded twisted pair to as many as 20 receivers; the bus is unidirectional, so a unit that must also send data needs its own separate bus."
+   },
+   {
+    "id": "B",
+    "text": "The same pair is shared in both directions, with units taking turns to transmit."
+   },
+   {
+    "id": "C",
+    "text": "Any receiver may reply to the transmitter on the same pair when the bus is free."
+   },
+   {
+    "id": "D",
+    "text": "There is no limit to the number of receivers on one bus."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 429 is a one-way broadcast bus: a single source talks, many listeners receive, and two-way exchange is built from two separate one-way buses.",
+   "whyOthersAreWrong": {
+    "B": "Two-way sharing of one pair describes buses such as ARINC 629 or 1553, not 429.",
+    "C": "A 429 receiver has no transmitter on that bus and cannot reply on it.",
+    "D": "Each receiver loads the bus electrically, so the standard limits the count (20)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many bits are there in one ARINC 429 data word, and what do bits 1 to 8 of the word contain?",
+  "options": [
+   {
+    "id": "A",
+    "text": "16 bits; bits 1 to 8 carry the first half of the data value."
+   },
+   {
+    "id": "B",
+    "text": "32 bits; bits 1 to 8 carry the label, which identifies the type of data in the word."
+   },
+   {
+    "id": "C",
+    "text": "32 bits; bits 1 to 8 carry the parity and error-correction code."
+   },
+   {
+    "id": "D",
+    "text": "64 bits; bits 1 to 8 identify the transmitting unit's address."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Every ARINC 429 word is 32 bits long, and it begins with an 8-bit label so each receiver can recognize which parameter the word carries.",
+   "whyOthersAreWrong": {
+    "A": "429 words are 32 bits, not 16.",
+    "C": "Parity is a single bit (bit 32), not the first eight bits.",
+    "D": "The label identifies the data type, not a unit address; 429 words are not 64 bits."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In what number format is the label of an ARINC 429 word expressed, and why does this matter when reading bus data on a test set?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The label is expressed in hexadecimal, like memory addresses."
+   },
+   {
+    "id": "B",
+    "text": "The label is a plain decimal number with no special format."
+   },
+   {
+    "id": "C",
+    "text": "The label is expressed in octal; the technician must interpret the label shown by the tester in octal to identify the parameter correctly."
+   },
+   {
+    "id": "D",
+    "text": "The label is written in binary-coded decimal digits."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 429 labels are defined and displayed in octal (digits 0-7), so a label read as if it were decimal would point to the wrong parameter.",
+   "whyOthersAreWrong": {
+    "A": "Labels are not hexadecimal; testers display them in octal by standard.",
+    "B": "The format is specifically octal, not plain decimal.",
+    "D": "BCD is a way of encoding data values in the word, not the label format."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of bit 32, the last bit, of an ARINC 429 word?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It corrects any single-bit error in the word automatically."
+   },
+   {
+    "id": "B",
+    "text": "It marks the sign of the data value in all formats."
+   },
+   {
+    "id": "C",
+    "text": "It tells the receiver the speed of the bus."
+   },
+   {
+    "id": "D",
+    "text": "It is a parity bit, set so the total number of 1 bits in the word is odd (odd parity), allowing the receiver to detect a corrupted word."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 429 uses odd parity for error detection: if the received word does not have odd parity, the receiver treats the data as suspect.",
+   "whyOthersAreWrong": {
+    "A": "Parity detects errors; it cannot correct them.",
+    "B": "Sign information is carried in the SSM bits for BNR data, not in the parity bit.",
+    "C": "Bus speed is a wiring/configuration property, not signalled per word."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an ARINC 429 word using BNR (binary) encoding, how is the value of the parameter carried?",
+  "options": [
+   {
+    "id": "A",
+    "text": "As a binary number in the data field of the word, with the value's range and resolution defined for that label."
+   },
+   {
+    "id": "B",
+    "text": "As four separate decimal digits, one per group of bits."
+   },
+   {
+    "id": "C",
+    "text": "As a series of ASCII characters spelling the value."
+   },
+   {
+    "id": "D",
+    "text": "As an analogue voltage level added to the bus signal."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "BNR words carry the parameter as a true binary value (with sign/status in the SSM); each label's documentation defines its scale and resolution.",
+   "whyOthersAreWrong": {
+    "B": "Decimal digits in groups of bits describe BCD encoding, not BNR.",
+    "C": "ASCII text is not used inside a 429 word.",
+    "D": "The bus carries digital words only; there is no analogue level encoding."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does BCD encoding in an ARINC 429 word differ from BNR encoding?",
+  "options": [
+   {
+    "id": "A",
+    "text": "BCD and BNR are identical; only the label changes."
+   },
+   {
+    "id": "B",
+    "text": "BCD represents the value as decimal digits, each digit coded in four bits, while BNR represents the value as one binary number."
+   },
+   {
+    "id": "C",
+    "text": "BCD carries the value as an analogue pulse width."
+   },
+   {
+    "id": "D",
+    "text": "BNR is used only for labels and BCD only for parity."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Both formats fill the same 32-bit word, but BCD packs human-style decimal digits (used for values such as selected frequencies) while BNR packs a scaled binary value.",
+   "whyOthersAreWrong": {
+    "A": "The two formats encode the data field differently; they are not interchangeable.",
+    "C": "BCD is fully digital; pulse width is not part of the 429 word.",
+    "D": "Labels and parity have their own fixed fields in both formats."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What do the Sign/Status Matrix (SSM) bits of an ARINC 429 word tell the receiving unit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Which physical unit transmitted the word."
+   },
+   {
+    "id": "B",
+    "text": "The baud rate the transmitter is using."
+   },
+   {
+    "id": "C",
+    "text": "The condition of the data: for example normal operation, no computed data, functional test, or a failure warning (and, for BNR data, the sign of the value)."
+   },
+   {
+    "id": "D",
+    "text": "The maintenance history of the source unit."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The SSM lets a receiver judge whether the number in the word may be used: data flagged as failed or not computed must not be presented as valid.",
+   "whyOthersAreWrong": {
+    "A": "Source identity, when needed, is given by the SDI bits, not the SSM.",
+    "B": "Bus rate is fixed by installation, not announced in the SSM.",
+    "D": "BITE history is stored in maintenance systems, not in each data word."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the Source/Destination Identifier (SDI) bits in an ARINC 429 word?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To provide the parity check for the word."
+   },
+   {
+    "id": "B",
+    "text": "To carry the two most significant bits of the data value in all cases."
+   },
+   {
+    "id": "C",
+    "text": "To set the transmission speed of the bus."
+   },
+   {
+    "id": "D",
+    "text": "To identify which of several identical sources sent the word (for example ADC 1 or ADC 2), or to address the word to a specific destination in some applications."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Where identical units feed similar data, the SDI bits let receivers and test equipment tell the sources apart.",
+   "whyOthersAreWrong": {
+    "A": "Parity is bit 32 alone.",
+    "B": "In some formats SDI bits can extend the data field, but their defined role is source/destination identification.",
+    "C": "Speed is an installation property, not set by data bits."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which transmission rates are defined for ARINC 429, and what must be true of all units connected to one bus?",
+  "options": [
+   {
+    "id": "A",
+    "text": "High speed at 100 kilobits per second and low speed at about 12.5 kilobits per second; every unit on a given bus must be set to that bus's rate."
+   },
+   {
+    "id": "B",
+    "text": "1 megabit and 10 megabits per second, selected by each receiver."
+   },
+   {
+    "id": "C",
+    "text": "The transmitter changes speed from word to word as the label requires."
+   },
+   {
+    "id": "D",
+    "text": "Low speed 400 bits per second and high speed 400 kilobits per second."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "429 defines a low-speed (12-14.5 kbps) and a high-speed (100 kbps) bus; mixing rates on one pair would make the words unreadable to the other units.",
+   "whyOthersAreWrong": {
+    "B": "Megabit rates belong to Ethernet-based buses such as AFDX, not 429.",
+    "C": "The rate is fixed for the bus, not changed per word.",
+    "D": "400 appears in aircraft AC power (400 Hz), not in 429 bit rates."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an ARINC 429 receiver know where one word ends and the next begins?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each word starts with a special start byte, like a serial printer port."
+   },
+   {
+    "id": "B",
+    "text": "Words are separated by a gap of at least four bit times with no signal on the pair; the receiver synchronizes on this gap."
+   },
+   {
+    "id": "C",
+    "text": "A separate clock wire runs beside the data pair."
+   },
+   {
+    "id": "D",
+    "text": "The transmitter sends an address header before every word."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "429 is self-clocking and word separation is by the silent gap between words; there is no separate clock line or start byte.",
+   "whyOthersAreWrong": {
+    "A": "Start/stop bytes belong to other serial formats, not to 429.",
+    "C": "No clock wire is used; timing is recovered from the signal itself.",
+    "D": "The label identifies the data, but separation is by the gap, not a header."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During troubleshooting, the two wires of an ARINC 429 bus are found transposed (A and B swapped) at a connector. What is the effect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No effect; a differential bus works the same with the wires swapped."
+   },
+   {
+    "id": "B",
+    "text": "The data is received correctly but with the opposite sign."
+   },
+   {
+    "id": "C",
+    "text": "The receivers cannot decode the inverted signal as valid data, so the affected data is lost or flagged invalid even though a signal is present on the pair."
+   },
+   {
+    "id": "D",
+    "text": "The bus speed doubles because the signal is inverted."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Polarity matters on a 429 pair: with A and B reversed, the waveform is inverted and receivers reject it, which is why wire identification during repair is critical.",
+   "whyOthersAreWrong": {
+    "A": "Differential signalling still depends on correct polarity for the defined waveform.",
+    "B": "A swap does not produce a clean sign change; it produces undecodable words.",
+    "D": "Inversion has no relation to bit rate."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-014",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the ARINC 429 standard limit the number of receivers that may be connected to one transmitter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because there are not enough label codes for more units."
+   },
+   {
+    "id": "B",
+    "text": "Because the parity bit can only check 20 receivers."
+   },
+   {
+    "id": "C",
+    "text": "Because longer buses would need a different label format."
+   },
+   {
+    "id": "D",
+    "text": "Each receiver loads the bus electrically; beyond the specified number the signal levels and waveform fall outside the limits receivers need to decode the words reliably."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 20-receiver limit is an electrical loading limit: too many input impedances in parallel degrade the transmitted signal.",
+   "whyOthersAreWrong": {
+    "A": "Labels identify data types and are not consumed by receivers.",
+    "B": "Parity checks the word content, independent of receiver count.",
+    "C": "Label format does not change with bus length or loading."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does ARINC 629 differ from ARINC 429 in the way units share the bus?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On 629, many units both transmit and receive on the same twisted pair through current-mode couplers, each transmitting in its own timed turn without a central bus controller."
+   },
+   {
+    "id": "B",
+    "text": "629 is simply a faster one-way version of 429 with one transmitter."
+   },
+   {
+    "id": "C",
+    "text": "629 requires a bus controller that commands each unit to speak."
+   },
+   {
+    "id": "D",
+    "text": "629 uses fibre-optic cable instead of a twisted pair."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 629 (used on the Boeing 777) is a multi-transmitter, bidirectional bus: terminal controllers in each unit manage access by timing, not by a master controller.",
+   "whyOthersAreWrong": {
+    "B": "629 changes the access method, not only the speed; it is not one-way.",
+    "C": "A commanding bus controller is the MIL-STD-1553 concept, not 629.",
+    "D": "629 still uses a twisted pair with inductive current-mode couplers."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-016",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a MIL-STD-1553 data bus system, what controls all transfers on the bus?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Any remote terminal may transmit whenever the bus is quiet."
+   },
+   {
+    "id": "B",
+    "text": "A bus controller (BC) commands each remote terminal (RT) to transmit or receive; a terminal never transmits unless the controller tells it to."
+   },
+   {
+    "id": "C",
+    "text": "The central maintenance computer schedules all 1553 traffic."
+   },
+   {
+    "id": "D",
+    "text": "Control passes from terminal to terminal as a token."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "1553 is a command/response bus: the BC issues commands and the addressed RT answers, which makes traffic deterministic for flight-critical data.",
+   "whyOthersAreWrong": {
+    "A": "Free access by any terminal describes contention buses, not 1553.",
+    "C": "The maintenance computer is a user of data, not the bus scheduler.",
+    "D": "1553 does not use token passing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-017",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ARINC 664 Part 7, known as AFDX, is based on which network technology, and at what typical link speed does it operate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ARINC 429 wiring operated at 1 megabit per second."
+   },
+   {
+    "id": "B",
+    "text": "A token-ring network at 4 megabits per second."
+   },
+   {
+    "id": "C",
+    "text": "Switched, full-duplex Ethernet, typically operating at 100 megabits per second."
+   },
+   {
+    "id": "D",
+    "text": "The CAN bus used in automobiles at 500 kilobits per second."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AFDX adapts commercial Ethernet switching to avionics, giving two-way high-bandwidth communication at 100 Mbps between end systems.",
+   "whyOthersAreWrong": {
+    "A": "AFDX is Ethernet-based, not an extension of the 429 bus.",
+    "B": "Token ring is not the basis of AFDX.",
+    "D": "CAN is a different, much slower bus and is not AFDX."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-018",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an AFDX (ARINC 664) network, what is a virtual link (VL)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A spare physical cable that is connected only after a failure."
+   },
+   {
+    "id": "B",
+    "text": "A wireless backup path between two LRUs."
+   },
+   {
+    "id": "C",
+    "text": "A temporary link created by the pilot for a single flight."
+   },
+   {
+    "id": "D",
+    "text": "A logical, one-way connection from one end system to one or more destinations, with a guaranteed share of bandwidth that the switches police."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Virtual links are the AFDX traffic contracts: each VL has an allocated bandwidth (set by its bandwidth allocation gap), so one function cannot flood the network and starve another.",
+   "whyOthersAreWrong": {
+    "A": "A VL is logical, not a spare cable.",
+    "B": "AFDX is a wired switched network.",
+    "C": "VLs are defined in the network configuration, not created by the crew."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-019",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an AFDX installation protect data against the failure of one network?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each frame is sent over two independent networks (A and B); the receiving end system accepts the first valid copy and discards the duplicate."
+   },
+   {
+    "id": "B",
+    "text": "The sending unit retransmits the frame until the receiver acknowledges it."
+   },
+   {
+    "id": "C",
+    "text": "A single network is used, but with a much thicker cable."
+   },
+   {
+    "id": "D",
+    "text": "The standby network is kept powered off and is switched on after a failure."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AFDX redundancy is by duplication, not retransmission: both networks carry the same frames at the same time, so losing one network causes no interruption.",
+   "whyOthersAreWrong": {
+    "B": "AFDX does not rely on acknowledge-and-retry for this protection.",
+    "C": "Cable size is not the redundancy mechanism.",
+    "D": "Both networks are active continuously; there is no cold standby to switch on."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-020",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the basic idea of Integrated Modular Avionics (IMA)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All avionics are replaced by one single central computer with no separation between functions."
+   },
+   {
+    "id": "B",
+    "text": "Several avionics functions that once needed separate dedicated LRUs are hosted as software applications on shared computing modules installed in a common cabinet."
+   },
+   {
+    "id": "C",
+    "text": "IMA is a new type of cockpit display only."
+   },
+   {
+    "id": "D",
+    "text": "IMA removes the need for data buses between systems."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "IMA shares certified computing resources among functions to save weight, space and spares, while the hosted functions remain logically separate applications.",
+   "whyOthersAreWrong": {
+    "A": "IMA uses multiple shared modules with strict separation, not one undivided computer.",
+    "C": "Displays are only one possible hosted function; IMA is about the computing platform.",
+    "D": "Hosted functions still exchange data over buses and networks."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-021",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an IMA platform, what does robust partitioning (as in ARINC 653) guarantee between hosted applications?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All applications share one memory area so they can exchange data faster."
+   },
+   {
+    "id": "B",
+    "text": "Partitions are separated only by being in different cabinets."
+   },
+   {
+    "id": "C",
+    "text": "A fault in one application cannot corrupt another application's memory or take more than its guaranteed share of processing time; each partition receives protected space and scheduled time."
+   },
+   {
+    "id": "D",
+    "text": "Partitioning makes every application run at maximum speed at all times."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Partitioning is the safety basis of IMA: time and space isolation, enforced by the platform's operating system, keeps a faulty application contained.",
+   "whyOthersAreWrong": {
+    "A": "Free memory sharing is exactly what partitioning prevents.",
+    "B": "Partitioning works between applications on the same module; separate cabinets are not required.",
+    "D": "Each application gets a guaranteed window, not unlimited maximum speed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-022",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a fly-by-wire aircraft, how do the flight control computers obtain air data and inertial data for their control laws?",
+  "options": [
+   {
+    "id": "A",
+    "text": "From dedicated pitot tubes connected straight into each flight control computer."
+   },
+   {
+    "id": "B",
+    "text": "From values the pilots type into the control display unit before takeoff."
+   },
+   {
+    "id": "C",
+    "text": "Only from synchro signals, because digital data is not used for flight controls."
+   },
+   {
+    "id": "D",
+    "text": "Digitally, over data buses from the air data inertial reference units, with several sources compared or voted so a single bad source can be rejected."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fly-by-wire computers are bus-fed: ADIRUs supply air and inertial data digitally, and the control laws use redundancy management to select valid data.",
+   "whyOthersAreWrong": {
+    "A": "Flight control computers receive processed data from ADIRUs, not raw pitot connections.",
+    "B": "Crew entries set up the FMS; they are not the control laws' data source.",
+    "C": "Digital buses are the standard feed; synchros belong to older installations."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-035",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a classic EFIS installation, what is the function of the symbol generator (SG)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It receives data from the aircraft systems over the data buses (ADC, IRS, FMS, radios) and generates the symbols and formats that the display units draw."
+   },
+   {
+    "id": "B",
+    "text": "It generates the electrical power for the display units."
+   },
+   {
+    "id": "C",
+    "text": "It stores the navigation database used by the FMS."
+   },
+   {
+    "id": "D",
+    "text": "It converts the aircraft AC power into DC for the instrument panel."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The SG is the EFIS computer: source data comes in digitally, and the SG builds the PFD/ND pictures for its display units.",
+   "whyOthersAreWrong": {
+    "B": "Power generation is part of the electrical system, not the SG.",
+    "C": "The navigation database lives in the FMS, not in the SG.",
+    "D": "Power conversion is done by TRUs and converters, not by the symbol generator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-036",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a typical transport-aircraft EFIS/EICAS flight deck, which display units are installed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "One single display in the centre of the panel shared by both pilots."
+   },
+   {
+    "id": "B",
+    "text": "A primary flight display and a navigation display for each pilot, plus one or two central displays for engine and system information (EICAS or ECAM)."
+   },
+   {
+    "id": "C",
+    "text": "Only standby displays, because EFIS has no central display."
+   },
+   {
+    "id": "D",
+    "text": "Two displays in total: one for attitude and one for the engines."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standard glass-cockpit layout gives each pilot a PFD and an ND, with engine/system data presented centrally so both pilots can monitor it.",
+   "whyOthersAreWrong": {
+    "A": "Each pilot has dedicated PFD/ND units; a single shared display is not the layout.",
+    "C": "Standby instruments are separate and additional to the EFIS units.",
+    "D": "A full installation has four pilot displays plus the central engine/system display(s)."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-037",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the primary flight display, where do the attitude, airspeed and altitude indications normally come from?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All three are computed inside the display unit from its own internal sensors."
+   },
+   {
+    "id": "B",
+    "text": "All three are supplied by the flight management computer."
+   },
+   {
+    "id": "C",
+    "text": "Attitude comes from the inertial/attitude reference system and the airspeed and altitude from the air data system (ADIRU/ADC); the PFD only presents what its source systems supply."
+   },
+   {
+    "id": "D",
+    "text": "Attitude comes from the GPS and airspeed from the FMS performance pages."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A PFD is a presentation device: if the IRS or ADC source fails or is flagged, the corresponding PFD indication is removed or flagged with it.",
+   "whyOthersAreWrong": {
+    "A": "Main-panel DUs do not carry the primary flight sensors; standby units do.",
+    "B": "The FMS supplies route and predictions, not the basic attitude and air data.",
+    "D": "GPS does not provide attitude, and the FMS does not measure airspeed."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-038",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What selections does the EFIS control panel give the pilot?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Engine thrust rating and autobrake selection."
+   },
+   {
+    "id": "B",
+    "text": "Radio frequency tuning for the VHF radios."
+   },
+   {
+    "id": "C",
+    "text": "Autopilot servo torque and yaw damper gain."
+   },
+   {
+    "id": "D",
+    "text": "Navigation display mode and range, barometric setting, and display options such as weather radar, terrain or traffic overlays and VOR/ADF bearing pointers."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The EFIS control panel is the pilot's interface to the display system: it shapes what the ND shows and sets the baro reference for the altitude readout.",
+   "whyOthersAreWrong": {
+    "A": "Thrust and autobrake are selected on their own panels, not the EFIS panel.",
+    "B": "Frequencies are tuned on the radio tuning panels or via the FMS radio page, not the EFIS panel.",
+    "C": "Servo and gain values are not pilot selections on any EFIS panel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-039",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between the navigation display MAP mode and PLAN mode?",
+  "options": [
+   {
+    "id": "A",
+    "text": "MAP is a moving, aircraft-centred display (usually track-up) of the active route around the aircraft; PLAN is a static, north-up view of the whole route, used to check or edit the flight plan."
+   },
+   {
+    "id": "B",
+    "text": "PLAN mode shows only the weather radar picture."
+   },
+   {
+    "id": "C",
+    "text": "MAP mode is used only on the ground for maintenance."
+   },
+   {
+    "id": "D",
+    "text": "The two modes are identical except for their colours."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "MAP supports flying the route; PLAN supports reviewing it, because the plan view does not move with the aircraft and shows the complete route geometry.",
+   "whyOthersAreWrong": {
+    "B": "Weather can be overlaid in MAP modes; PLAN is a route-review mode.",
+    "C": "MAP is the normal in-flight navigation mode.",
+    "D": "The modes differ in orientation and behaviour, not just colour."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-040",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Weather radar information is presented mainly on which display, and under what condition?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the primary flight display, drawn over the attitude indicator."
+   },
+   {
+    "id": "B",
+    "text": "On the navigation display, when weather radar is selected on and the ND is in a mode and range that can show it."
+   },
+   {
+    "id": "C",
+    "text": "On the standby attitude indicator in an emergency only."
+   },
+   {
+    "id": "D",
+    "text": "It appears automatically on every display whenever rain is detected."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ND is the weather display: the radar picture is overlaid on the navigation format, with tilt and gain managed from the radar control panel.",
+   "whyOthersAreWrong": {
+    "A": "The PFD attitude area is kept clear for flight symbology; weather is not drawn over it.",
+    "C": "Standby instruments do not show weather radar.",
+    "D": "Radar display requires crew selection; it is not automatic on all displays."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-041",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an EFIS cockpit, where are TCAS indications presented to the crew?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only as aural warnings, with no visual display."
+   },
+   {
+    "id": "B",
+    "text": "Only on the central maintenance computer pages."
+   },
+   {
+    "id": "C",
+    "text": "Traffic symbols appear on the navigation display, and a resolution advisory is shown on the primary flight display as vertical-speed or pitch guidance to follow."
+   },
+   {
+    "id": "D",
+    "text": "Only on the standby instruments."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "TCAS uses both displays: the ND shows where the traffic is, and the PFD shows the escape manoeuvre the crew must fly.",
+   "whyOthersAreWrong": {
+    "A": "Aural alerts accompany, but do not replace, the visual indications.",
+    "B": "Maintenance pages are for ground use, not for collision avoidance in flight.",
+    "D": "Standby instruments have no TCAS function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-042",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is enhanced GPWS (EGPWS) terrain presented to the crew in an EFIS cockpit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "As a list of terrain heights on the engine display."
+   },
+   {
+    "id": "B",
+    "text": "By changing the colour of the attitude ball on the PFD."
+   },
+   {
+    "id": "C",
+    "text": "Only as a written message on the FMS control display unit."
+   },
+   {
+    "id": "D",
+    "text": "As a colour-coded terrain image on the navigation display: terrain well below the aircraft in green shades, terrain near the aircraft altitude in yellow, and terrain above it in red."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The terrain display paints relative height, so the crew can see at a glance which terrain threatens the aircraft and where the safe areas are.",
+   "whyOthersAreWrong": {
+    "A": "The engine display shows engine/system data, not terrain pictures.",
+    "B": "The attitude indicator colour is not used for terrain.",
+    "C": "A CDU message alone would not give the crew the terrain picture."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-043",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the captain's primary flight display unit fails in flight, what does a typical EFIS installation provide?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The PFD format is transferred — automatically or by the display reversion switch — onto the other display unit on that side, so primary flight data remains available in a composite format."
+   },
+   {
+    "id": "B",
+    "text": "All displays on the captain's side go blank with no recovery possible."
+   },
+   {
+    "id": "C",
+    "text": "The engine display takes over and shows attitude on the centre panel only."
+   },
+   {
+    "id": "D",
+    "text": "Nothing; the captain must fly using the first officer's instruments across the cockpit."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Display reversion keeps the essential format on the surviving unit of the pair; some information (such as the full ND) is sacrificed, but attitude and air data stay in front of the pilot.",
+   "whyOthersAreWrong": {
+    "B": "Reversion is a designed feature; the side is not simply lost.",
+    "C": "The reversion happens on the same side's remaining unit, not on the centre display.",
+    "D": "Cross-cockpit flying is the last resort, not the designed response."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-044",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens on one pilot's side if that side's symbol generator fails, and how is it recovered?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing happens, because each display stores a permanent video picture."
+   },
+   {
+    "id": "B",
+    "text": "That side's displays lose their formats; selecting the remaining symbol generator with the SG reversion switch drives both sides from the serviceable SG."
+   },
+   {
+    "id": "C",
+    "text": "Only the engine display is affected by an SG failure."
+   },
+   {
+    "id": "D",
+    "text": "The displays continue to work from the standby batteries indefinitely."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Without an SG there is no picture generation for that side; reversion cross-feeds the good SG so both pilots keep their primary formats.",
+   "whyOthersAreWrong": {
+    "A": "Displays draw live generated symbology; they hold no stored picture.",
+    "C": "The SG feeds the pilot displays; the engine display has its own generation path.",
+    "D": "Battery power does not replace the missing symbol generation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-045",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an EFIS comparison monitor flag (for example an amber 'CHECK ATT' type indication) tell the crew?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The two pilots have selected different display ranges."
+   },
+   {
+    "id": "B",
+    "text": "The symbol generators are due for a software update."
+   },
+   {
+    "id": "C",
+    "text": "The data shown on the two sides disagree by more than the allowed tolerance — for example the two attitude sources differ — so the crew must cross-check and identify the faulty source."
+   },
+   {
+    "id": "D",
+    "text": "The displays are too hot and must be dimmed."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Comparators continuously cross-check the captain's and first officer's source data; a flag means the two pictures cannot both be right.",
+   "whyOthersAreWrong": {
+    "A": "Different ND range selections are normal and are not monitored as faults.",
+    "B": "Software status is a maintenance matter, not a comparator function.",
+    "D": "Overheat has its own warnings; it is not what a comparison flag means."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-046",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why have liquid crystal display (LCD) units replaced cathode ray tube (CRT) units in modern EFIS installations?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because LCD units do not need a symbol generator."
+   },
+   {
+    "id": "B",
+    "text": "Because CRT units cannot display colour."
+   },
+   {
+    "id": "C",
+    "text": "Because LCD units work without any cooling."
+   },
+   {
+    "id": "D",
+    "text": "LCD units are lighter, shallower, use less power, need no high-voltage CRT supply, and offer better reliability and readability in bright light."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The move to LCD is a weight, volume, power and reliability improvement; the EFIS architecture around the displays stays the same.",
+   "whyOthersAreWrong": {
+    "A": "LCD displays are still driven by symbol generation, in the DU or in an SG.",
+    "B": "CRT EFIS displays were full-colour; that was not the limitation.",
+    "C": "LCD units still dissipate heat and require cooling provision."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-047",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do EFIS display units and symbol generators depend on cooling air, and what can loss of cooling cause?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Their electronics dissipate heat in a confined panel; loss of cooling can overheat the units and cause degraded pictures or automatic shutdown to protect them."
+   },
+   {
+    "id": "B",
+    "text": "Cooling air is only for crew comfort behind the panel."
+   },
+   {
+    "id": "C",
+    "text": "Loss of cooling has no effect because the units are sealed."
+   },
+   {
+    "id": "D",
+    "text": "The units use the cooling air as their power source."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Avionics cooling is an airworthiness item: overheated displays protect themselves by failing, which is why cooling fans and their warnings are monitored.",
+   "whyOthersAreWrong": {
+    "B": "The cooling system exists for the equipment, not for comfort.",
+    "C": "Sealed units still rely on air flowing over their cases or heat exchangers.",
+    "D": "Cooling air carries no electrical power."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-048",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How do many EFIS display units adjust brightness for changing cockpit light?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Brightness is fixed at manufacture and cannot change."
+   },
+   {
+    "id": "B",
+    "text": "A light sensor measures the ambient light and adjusts the display luminance automatically, with the pilot able to trim or override with the brightness control."
+   },
+   {
+    "id": "C",
+    "text": "The air data computer sets brightness from the altitude."
+   },
+   {
+    "id": "D",
+    "text": "Brightness follows the clock time stored in the FMS."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Automatic brightness keeps the displays readable in sunlight and not blinding at night, while manual control remains available to the crew.",
+   "whyOthersAreWrong": {
+    "A": "Brightness is adjustable in service, automatically and manually.",
+    "C": "The ADC has no role in display lighting.",
+    "D": "Time of day is not the control input; measured ambient light is."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-049",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an integrated standby instrument system (ISIS) differ from the older set of separate standby instruments?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is a purely mechanical instrument with three separate dials."
+   },
+   {
+    "id": "B",
+    "text": "It depends on the captain's symbol generator for its picture."
+   },
+   {
+    "id": "C",
+    "text": "It combines attitude, airspeed, altitude and (on many installations) heading and landing guidance in one electronic unit with its own internal sensors and backup power."
+   },
+   {
+    "id": "D",
+    "text": "It only works when the aircraft is on the ground."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ISIS replaces several standby gauges with one self-contained electronic unit, independent of the main EFIS sources so it survives their failure.",
+   "whyOthersAreWrong": {
+    "A": "ISIS is electronic and integrated, not three mechanical dials.",
+    "B": "Independence from the main SG/EFIS is the point of a standby system.",
+    "D": "Standby instruments exist precisely for in-flight failures."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-050",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On EICAS, how does the colour of a message or indication rank its importance to the crew?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All EICAS messages are the same colour; only their position matters."
+   },
+   {
+    "id": "B",
+    "text": "Red indicates a normal condition and green a failure."
+   },
+   {
+    "id": "C",
+    "text": "Colour is decorative and carries no meaning."
+   },
+   {
+    "id": "D",
+    "text": "Red is used for warnings needing immediate action, amber for cautions needing timely attention, and other colours (such as white, green or cyan) for advisories and normal status."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Colour coding is the first filter the crew uses on EICAS: it separates 'act now' from 'be aware' in a crowded failure situation.",
+   "whyOthersAreWrong": {
+    "A": "Position alone does not rank messages; colour is a primary coding.",
+    "B": "Red is reserved for the most urgent level, the opposite of normal.",
+    "C": "The colour code is a defined human-factors standard, not decoration."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For its performance predictions — fuel and time at each waypoint, and the vertical profile — which continuously updated data does the FMC use besides the stored flight plan?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Actual fuel quantity and gross weight, plus air data received over the buses (wind, temperature, altitude and speed) and engine performance data."
+   },
+   {
+    "id": "B",
+    "text": "Only the distances between the waypoints in the navigation database."
+   },
+   {
+    "id": "C",
+    "text": "The number of passengers typed into the load sheet printer."
+   },
+   {
+    "id": "D",
+    "text": "Data from the cockpit voice recorder."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Predictions are only as good as their live inputs: the FMC combines the route with real weight, real fuel and real atmosphere/engine data arriving on the data buses.",
+   "whyOthersAreWrong": {
+    "B": "Distances alone cannot produce fuel or time predictions.",
+    "C": "A passenger count is not an FMC prediction input.",
+    "D": "The CVR records audio; it supplies no flight data to the FMC."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the cost index entered by the crew tell the flight management computer?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The maximum speed the aircraft structure allows."
+   },
+   {
+    "id": "B",
+    "text": "How to balance time-related costs against fuel cost when it computes the ECON speed schedule: a high cost index gives faster speeds and higher fuel burn, a low one gives slower, more economical speeds."
+   },
+   {
+    "id": "C",
+    "text": "The price of the navigation database subscription."
+   },
+   {
+    "id": "D",
+    "text": "The number of waypoints the flight plan may contain."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cost index is an economic input: it trades minutes against kilograms of fuel, and the FMC turns it into target speeds for climb, cruise and descent.",
+   "whyOthersAreWrong": {
+    "A": "Structural limits come from the aircraft design and the performance database, not from the cost index.",
+    "C": "Database cost is a commercial matter outside the FMC.",
+    "D": "Flight plan size is a memory/format matter, unrelated to cost index."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Besides the navigation database, which other database does a typical FMC carry, and what is in it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A database of all maintenance faults recorded by the CMC."
+   },
+   {
+    "id": "B",
+    "text": "A database of weather charts for the whole world."
+   },
+   {
+    "id": "C",
+    "text": "A performance database containing the aircraft and engine performance model — thrust, drag and fuel-flow data — used for predictions and vertical navigation."
+   },
+   {
+    "id": "D",
+    "text": "A database of crew licence expiry dates."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FMC needs two knowledge bases: where to go (navigation database) and how the aircraft performs (performance database).",
+   "whyOthersAreWrong": {
+    "A": "Fault recording belongs to the maintenance system, not the FMC.",
+    "B": "The FMC receives weather as data or uplink; it does not store world weather charts.",
+    "D": "Crew records are company administration, not an FMC function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are FMS navigation databases and FMC software loaded into the unit on the aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By typing the database contents into the CDU, page by page."
+   },
+   {
+    "id": "B",
+    "text": "Automatically by satellite, with no maintenance action or check."
+   },
+   {
+    "id": "C",
+    "text": "By replacing the complete FMC at every database cycle."
+   },
+   {
+    "id": "D",
+    "text": "Through a data loader connected to the aircraft's data load system (ARINC 615 type loading), following the loading procedure and verifying the loaded part number and effectivity afterwards."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Controlled loading with the correct loader and media, plus a post-load check of part number and database cycle, is what keeps the FMS data configuration legal and traceable.",
+   "whyOthersAreWrong": {
+    "A": "A database of millions of records is never typed in by hand.",
+    "B": "Uplink loading still follows controlled procedures and verification; it is not invisible or unchecked.",
+    "C": "The FMC stays installed; only its data and software change."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On an aircraft with two flight management computers, how do the two units keep one consistent flight plan?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They exchange data over a cross-talk bus: normally one FMC is master and the other synchronizes with it, and the second can take over if the master fails."
+   },
+   {
+    "id": "B",
+    "text": "They never exchange data; each pilot works with a fully independent plan."
+   },
+   {
+    "id": "C",
+    "text": "The second FMC is switched off until the first one fails."
+   },
+   {
+    "id": "D",
+    "text": "Consistency is checked only during maintenance on the ground."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dual FMCs act as one system through cross-talk synchronization, so both CDUs show the same route and a master failure does not lose the plan.",
+   "whyOthersAreWrong": {
+    "B": "Independent, unsynchronized plans would defeat the purpose of dual FMCs.",
+    "C": "The standby FMC is powered and synchronized in flight, not off.",
+    "D": "Synchronization is continuous in operation, not a ground-only check."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pilot types a value into the CDU scratchpad that the FMC cannot accept. What happens?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The FMC executes the value anyway and corrects it later."
+   },
+   {
+    "id": "B",
+    "text": "The value stays in the scratchpad and the FMC displays an advisory message (such as an invalid-entry or format message); nothing is executed until the entry is corrected or cleared."
+   },
+   {
+    "id": "C",
+    "text": "The CDU locks and must be replaced before further entries."
+   },
+   {
+    "id": "D",
+    "text": "The FMC shuts down to protect itself."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The scratchpad is a buffer: entries are validated before execution, and rejected entries are explained by a message so the crew can fix the format or value.",
+   "whyOthersAreWrong": {
+    "A": "Invalid entries are not executed; validation is the point of the scratchpad system.",
+    "C": "A bad entry is a routine event handled by a message, not a hardware failure.",
+    "D": "The FMC continues operating normally while the entry waits."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the vertical navigation (VNAV) function of the FMS compute?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the list of lateral waypoints between departure and destination."
+   },
+   {
+    "id": "B",
+    "text": "The tuning of the navigation radios along the route."
+   },
+   {
+    "id": "C",
+    "text": "The vertical profile of the flight — climb and descent paths, top of climb and top of descent, altitude constraints at waypoints, and the speed and thrust targets needed to fly that profile."
+   },
+   {
+    "id": "D",
+    "text": "The sequence for extending the landing gear and flaps."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "VNAV turns the lateral route plus performance data into a flyable vertical path and couples it to the autopilot and autothrottle.",
+   "whyOthersAreWrong": {
+    "A": "The waypoint list is the lateral (LNAV) side of the plan.",
+    "B": "Radio tuning is an FMS convenience function, not VNAV.",
+    "D": "Gear and flap sequencing is not an FMS computation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The route drawn on the navigation display in MAP mode comes from which system's data?",
+  "options": [
+   {
+    "id": "A",
+    "text": "From the weather radar computer, which draws the route as it scans."
+   },
+   {
+    "id": "B",
+    "text": "Directly from the GPS receiver, bypassing the FMS."
+   },
+   {
+    "id": "C",
+    "text": "From the air data computer's route memory."
+   },
+   {
+    "id": "D",
+    "text": "From the flight management system, which supplies the active flight plan legs and waypoints that the symbol generator draws on the ND."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ND map is an FMS product: the FMS owns the flight plan, and the display system only renders what the FMS sends it.",
+   "whyOthersAreWrong": {
+    "A": "The radar adds weather echoes to the ND; it does not create the route.",
+    "B": "GPS supplies position to the FMS; the displayed route is the FMS flight plan.",
+    "C": "The ADC supplies air data and has no route function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must the crew enter zero fuel weight (or gross weight) and check the fuel data on the FMC performance initialization page?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the FMC needs the aircraft weight to compute takeoff and climb speeds, performance predictions and VNAV targets; a wrong weight produces wrong speeds and predictions."
+   },
+   {
+    "id": "B",
+    "text": "Because the FMC cannot receive any data until a weight is typed."
+   },
+   {
+    "id": "C",
+    "text": "Because the weight is printed on the passenger tickets."
+   },
+   {
+    "id": "D",
+    "text": "Because the engines will not start without an FMC weight entry."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Weight is a primary performance input: predictions, optimum altitudes and speeds all scale with it, so the entered value must match the load sheet.",
+   "whyOthersAreWrong": {
+    "B": "Other FMC functions work without it; it is the performance computations that need weight.",
+    "C": "Ticket printing is not an FMC function.",
+    "D": "Engine starting does not depend on FMC entries."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-014",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the only (or master) flight management computer fails in flight, what is the operational effect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All flight deck displays go blank immediately."
+   },
+   {
+    "id": "B",
+    "text": "FMS guidance and the map display are lost (or revert to the second FMC where fitted); the crew continues with raw navigation data — VOR, ILS and basic autopilot modes — until the FMS is restored."
+   },
+   {
+    "id": "C",
+    "text": "The engines stop being controlled and must be shut down."
+   },
+   {
+    "id": "D",
+    "text": "Nothing changes, because the FMS has no role in navigation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Losing the FMS removes managed navigation, not the aircraft's basic instruments or engines; raw-data navigation is the designed fallback.",
+   "whyOthersAreWrong": {
+    "A": "The EFIS is fed by its own sources and keeps working.",
+    "C": "Engine control is independent of the FMS.",
+    "D": "Managed guidance and predictions are core FMS roles, so the loss is significant but manageable."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the FMS help the crew obtain takeoff speeds V1, VR and V2?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The speeds are fixed values stored permanently in the navigation database."
+   },
+   {
+    "id": "B",
+    "text": "The air data computer measures the speeds during the takeoff roll and displays them afterwards."
+   },
+   {
+    "id": "C",
+    "text": "It computes them from the entered weight, flap setting, runway and environmental data using its performance database, for the crew to verify and select."
+   },
+   {
+    "id": "D",
+    "text": "Takeoff speeds are always copied from the previous flight."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FMC's performance model turns the day's conditions into the day's speeds; the crew cross-checks them against the load sheet and runway data before accepting.",
+   "whyOthersAreWrong": {
+    "A": "The speeds change with weight and conditions; they are not fixed database constants.",
+    "B": "Speeds must be known before the roll begins, not measured during it.",
+    "D": "Each takeoff is computed for its own conditions, not copied."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-016",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On FMS installations with a datalink (ACARS) interface, what can be loaded into the FMC from the company?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ATC clearances that execute automatically without crew review."
+   },
+   {
+    "id": "B",
+    "text": "New FMC software that installs itself in flight without checks."
+   },
+   {
+    "id": "C",
+    "text": "Passenger connecting-flight information for the cabin displays."
+   },
+   {
+    "id": "D",
+    "text": "Company routes/flight plans and updated wind data can be uplinked for the crew to review on the CDU and accept before they become active."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Datalink feeds the FMS with operational data, but the crew remains the gatekeeper: uplinked routes and winds are reviewed and accepted, never silently executed.",
+   "whyOthersAreWrong": {
+    "A": "Clearances and routes require crew acceptance; nothing flies itself from an uplink.",
+    "B": "Software loading follows controlled ground procedures, not in-flight self-installation.",
+    "C": "Cabin information systems are separate from the FMC datalink function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of built-in test equipment (BITE) in a modern avionics LRU?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The LRU tests itself and its inputs, detects and isolates faults to the unit or its interface, and reports the results for display or storage by the maintenance system."
+   },
+   {
+    "id": "B",
+    "text": "BITE repairs the fault automatically so no maintenance is needed."
+   },
+   {
+    "id": "C",
+    "text": "BITE is a bench instrument that is connected only in the workshop."
+   },
+   {
+    "id": "D",
+    "text": "BITE runs only once, at manufacture, to accept the unit."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "BITE turns each LRU into its own first-line tester: faults are found in service, identified, and handed to the crew/maintenance system with useful information.",
+   "whyOthersAreWrong": {
+    "B": "BITE detects and reports; it does not repair hardware.",
+    "C": "BITE is built into the LRU — that is what 'built-in' means.",
+    "D": "Testing continues throughout the unit's service life, not only at manufacture."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a central maintenance computer (CMC) add beyond the BITE of individual LRUs?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It replaces BITE, so LRUs no longer need self-test."
+   },
+   {
+    "id": "B",
+    "text": "It collects fault reports from many systems over the data buses, correlates them, stores them by flight leg, and presents consolidated fault messages and ground-test menus to maintenance."
+   },
+   {
+    "id": "C",
+    "text": "It flies the aircraft while the autopilot is being repaired."
+   },
+   {
+    "id": "D",
+    "text": "It stores the cockpit voice recording."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CMC is the systems-level view: one LRU's report plus another's often identifies the real culprit, and the CMC keeps the history organized by leg.",
+   "whyOthersAreWrong": {
+    "A": "LRU BITE remains the source of the reports the CMC collects.",
+    "C": "Flight control is not a maintenance-computer function.",
+    "D": "Voice recording is the CVR's separate, protected function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where are faults that occur in flight recorded so that maintenance can review them after landing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only in the crew's written technical log, from memory."
+   },
+   {
+    "id": "B",
+    "text": "In volatile memory that is erased when power is removed at the gate."
+   },
+   {
+    "id": "C",
+    "text": "In non-volatile memory in the maintenance computer (and in the LRUs), organized by flight leg with the date, time and flight phase at which each fault occurred."
+   },
+   {
+    "id": "D",
+    "text": "On a paper printer that runs continuously in flight."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Non-volatile storage is essential: the fault history must survive shutdown so the post-flight report reflects what actually happened in the air.",
+   "whyOthersAreWrong": {
+    "A": "The tech log records crew observations; the detailed fault data comes from the stored BITE/CMC records.",
+    "B": "Volatile storage would lose exactly the data maintenance needs.",
+    "D": "Printouts are made on demand from stored data; nothing prints continuously."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Working on the ground through the CMC menus on the control display unit, what can a technician do besides reading stored fault messages?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rewrite the flight control laws to remove a nuisance fault."
+   },
+   {
+    "id": "B",
+    "text": "Load a new navigation database into the FMC."
+   },
+   {
+    "id": "C",
+    "text": "Permanently disable a protection function that keeps tripping."
+   },
+   {
+    "id": "D",
+    "text": "Run ground tests of connected systems, view live system status and input data, and re-test after rectification to confirm the fault is cleared."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CMC is an interactive maintenance tool: interrogate, test, rectify, and prove the fix — all through the same interface used to read the faults.",
+   "whyOthersAreWrong": {
+    "A": "Control laws are certified software, not editable through maintenance menus.",
+    "B": "Database loading is a data-loader/FMS procedure, not a CMC function.",
+    "C": "Disabling protections is not a maintenance-menu option."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A CMC message blames a system whose LRU passes its own BITE test on the ground. What should the technician consider before replacing that LRU?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fault may be in the wiring, the data bus or the input data the LRU receives from another system; an LRU can correctly report that its inputs are invalid without being faulty itself."
+   },
+   {
+    "id": "B",
+    "text": "CMC messages are always wrong and should be ignored."
+   },
+   {
+    "id": "C",
+    "text": "The CMC itself must be replaced first in every such case."
+   },
+   {
+    "id": "D",
+    "text": "A passed BITE proves the whole system, wiring included, is serviceable."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "BITE proves the box, not the installation: intermittent wiring, bus faults and bad source data are classic causes of messages against a healthy LRU, which is why the fault isolation procedure checks inputs and interconnects.",
+   "whyOthersAreWrong": {
+    "B": "Messages are evidence to work from, not noise to ignore.",
+    "C": "Replacing the CMC does not fix a wiring or source-data fault.",
+    "D": "LRU BITE does not test the aircraft wiring between systems."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between power-up BITE and continuous monitoring in an avionics LRU?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They are the same test with two names."
+   },
+   {
+    "id": "B",
+    "text": "Power-up BITE is a self-test run when the unit is energized; continuous monitoring watches the unit's operation and inputs during use and records failures as they happen."
+   },
+   {
+    "id": "C",
+    "text": "Power-up BITE runs only in flight, and monitoring only on the ground."
+   },
+   {
+    "id": "D",
+    "text": "Continuous monitoring is performed by a technician watching the unit."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The two layers complement each other: the power-up test proves the unit at the start, and monitoring catches the faults that only appear in operation.",
+   "whyOthersAreWrong": {
+    "A": "They run at different times and catch different fault types.",
+    "C": "Power-up test happens at energization — typically on the ground — and monitoring runs whenever the unit operates.",
+    "D": "Monitoring is automatic and electronic, not a human watch."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an aircraft condition monitoring system (ACMS) differ from the central maintenance function?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ACMS is the radio used to send maintenance messages to the ground."
+   },
+   {
+    "id": "B",
+    "text": "The central maintenance function records only performance trends and never faults."
+   },
+   {
+    "id": "C",
+    "text": "ACMS records engine and system performance parameters and trends over time to detect gradual deterioration, while the central maintenance function concentrates on fault detection, fault messages and maintenance tests."
+   },
+   {
+    "id": "D",
+    "text": "They are two names for exactly the same function."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "One watches health trends (condition monitoring), the other handles failures (maintenance): both support the same goal of keeping the aircraft reliable, with different data.",
+   "whyOthersAreWrong": {
+    "A": "Transmitting reports may use ACARS; ACMS itself is the recording/analysis function.",
+    "B": "Fault messages are precisely the central maintenance function's business.",
+    "D": "Trend monitoring and fault management are distinct functions."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does a CMC fault message normally carry a code or a reference into the fault isolation documentation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The code is the part number of the CMC itself."
+   },
+   {
+    "id": "B",
+    "text": "The code exists only for warranty claims against the manufacturer."
+   },
+   {
+    "id": "C",
+    "text": "The codes are random numbers with no technical meaning."
+   },
+   {
+    "id": "D",
+    "text": "So the technician is directed to the isolation procedure for that exact symptom — the probable causes and the step-by-step checks that separate them."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The message-to-manual link is what makes BITE efficient: the detected symptom arrives with a tested troubleshooting path instead of a guess.",
+   "whyOthersAreWrong": {
+    "A": "Part numbers identify hardware; fault codes identify symptoms and procedures.",
+    "B": "Warranty use is incidental; the code's purpose is fault isolation.",
+    "C": "Codes are structured references into the isolation documentation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

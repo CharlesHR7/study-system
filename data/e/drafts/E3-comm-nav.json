@@ -1,0 +1,4082 @@
+[
+ {
+  "id": "AV-241-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the wavelength of a 120 MHz VHF communication signal in free space?",
+  "options": [
+   {
+    "id": "A",
+    "text": "About 2.5 metres, from wavelength = speed of light divided by frequency (300,000,000 ÷ 120,000,000)."
+   },
+   {
+    "id": "B",
+    "text": "About 25 metres."
+   },
+   {
+    "id": "C",
+    "text": "About 0.25 metres."
+   },
+   {
+    "id": "D",
+    "text": "About 250 metres."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Wavelength and frequency are inversely related through the speed of light: at 120 MHz the wave is about 2.5 m long, which is why VHF antennas are of a size that can be fitted to an airframe.",
+   "whyOthersAreWrong": {
+    "B": "25 m corresponds to about 12 MHz, in the HF band.",
+    "C": "0.25 m corresponds to about 1,200 MHz, in the UHF/L-band region.",
+    "D": "250 m corresponds to about 1.2 MHz, in the MF band."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an amplitude-modulated (AM) transmission, how is the voice information carried?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The frequency of the carrier is varied while its amplitude stays constant."
+   },
+   {
+    "id": "B",
+    "text": "The amplitude of the carrier wave is varied in step with the voice signal, while the carrier frequency stays constant."
+   },
+   {
+    "id": "C",
+    "text": "The phase of the carrier is reversed for each syllable."
+   },
+   {
+    "id": "D",
+    "text": "The carrier is switched fully off between words."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AM impresses the audio onto the carrier by changing its strength; the receiver recovers the audio from those amplitude changes. VHF airband voice uses AM.",
+   "whyOthersAreWrong": {
+    "A": "Varying the frequency with constant amplitude describes FM.",
+    "C": "Phase reversal describes a digital/phase modulation scheme, not AM voice.",
+    "D": "Switching the carrier off between words describes keyed (CW) operation, not voice AM."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does an FM receiver generally give cleaner audio than an AM receiver in the presence of electrical noise?",
+  "options": [
+   {
+    "id": "A",
+    "text": "FM transmitters always use much more power than AM transmitters."
+   },
+   {
+    "id": "B",
+    "text": "FM signals cannot be reflected by the airframe."
+   },
+   {
+    "id": "C",
+    "text": "Most electrical noise is amplitude-based, and an FM receiver responds to frequency changes, using a limiter to strip amplitude variations before detection."
+   },
+   {
+    "id": "D",
+    "text": "FM receivers do not need an antenna."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Noise spikes add amplitude disturbances; the FM limiter removes them and the detector only follows frequency changes, so the noise largely disappears from the audio.",
+   "whyOthersAreWrong": {
+    "A": "Power levels are comparable; the advantage is in the detection method, not power.",
+    "B": "FM signals reflect like any other radio wave.",
+    "D": "Every radio receiver needs an antenna to collect the signal."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-014",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pilot reports that an HF frequency that worked well on a daytime flight is unusable on the same route at night, while a lower HF frequency works. What propagation change explains this?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At night the speed of radio waves decreases."
+   },
+   {
+    "id": "B",
+    "text": "At night the aircraft antenna becomes shorter electrically."
+   },
+   {
+    "id": "C",
+    "text": "At night ground waves travel further over land."
+   },
+   {
+    "id": "D",
+    "text": "At night the ionosphere changes height and density, so the higher frequency passes through it instead of being refracted back, while the lower frequency is still returned to Earth."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "HF long-range communication depends on ionospheric refraction (sky wave). Solar radiation maintains the layers by day; after dark the layers rise and thin, changing which frequencies are bent back to Earth.",
+   "whyOthersAreWrong": {
+    "A": "The speed of light in the atmosphere does not change with darkness.",
+    "B": "Antenna electrical length does not change at night.",
+    "C": "Ground-wave range does not explain the loss of a long-distance sky-wave path."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between a receiver's sensitivity and its selectivity?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sensitivity is the ability to receive weak signals usefully; selectivity is the ability to accept the wanted channel while rejecting signals on nearby frequencies."
+   },
+   {
+    "id": "B",
+    "text": "Sensitivity is audio volume; selectivity is the squelch setting."
+   },
+   {
+    "id": "C",
+    "text": "Sensitivity applies to transmitters; selectivity applies to antennas only."
+   },
+   {
+    "id": "D",
+    "text": "They are two names for the same receiver quality."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A sensitive receiver hears weak stations; a selective receiver keeps strong neighbouring channels out. Both are needed for clear reception in a crowded band.",
+   "whyOthersAreWrong": {
+    "B": "Volume and squelch are operator controls, not these RF performance measures.",
+    "C": "Both terms describe receiver performance.",
+    "D": "They measure different things: weak-signal ability versus adjacent-channel rejection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-016",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the squelch circuit in an aircraft communication receiver do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases transmitter power when the signal is weak."
+   },
+   {
+    "id": "B",
+    "text": "It mutes the receiver audio output until a signal of sufficient strength is received, so the crew does not listen to constant background noise."
+   },
+   {
+    "id": "C",
+    "text": "It tunes the receiver automatically to the strongest station."
+   },
+   {
+    "id": "D",
+    "text": "It prevents two stations from transmitting at the same time."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Squelch gates the audio: below the set threshold only noise would be heard, so the output stays silent; a usable signal opens the gate.",
+   "whyOthersAreWrong": {
+    "A": "Squelch acts on the receiver, not on transmitter power.",
+    "C": "Automatic tuning is a different function found in some HF sets.",
+    "D": "Squelch cannot control other stations' transmissions."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-017",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a superheterodyne receiver, why is the incoming signal converted to a fixed intermediate frequency (IF)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To change the modulation from AM to FM."
+   },
+   {
+    "id": "B",
+    "text": "To increase the frequency of the signal for the antenna."
+   },
+   {
+    "id": "C",
+    "text": "Amplification and selective filtering are much easier and more stable at one fixed frequency than at the varying tuned frequency."
+   },
+   {
+    "id": "D",
+    "text": "To eliminate the need for a local oscillator."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Mixing the signal with a local oscillator produces a constant IF where high-gain amplifiers and sharp filters can be optimized once, whatever station is tuned.",
+   "whyOthersAreWrong": {
+    "A": "The conversion keeps the same modulation; only the carrier frequency changes.",
+    "B": "The IF is internal; the antenna still works at the original frequency.",
+    "D": "A local oscillator is essential to the conversion process."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-018",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Aircraft VHF communication antennas are vertically polarized. What happens if a vertically polarized signal is received on a horizontally polarized antenna?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The signal becomes twice as strong."
+   },
+   {
+    "id": "B",
+    "text": "Only the audio pitch changes."
+   },
+   {
+    "id": "C",
+    "text": "Nothing; polarization has no effect on reception."
+   },
+   {
+    "id": "D",
+    "text": "The received signal is greatly weakened, because the antenna responds best to a wave whose electric field is aligned with its elements."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Polarization mismatch between transmitting and receiving antennas causes large losses; matching polarization is why aircraft comm antennas are mounted vertically.",
+   "whyOthersAreWrong": {
+    "A": "Mismatch loses signal, it does not gain it.",
+    "B": "Pitch is set by the audio/modulation, not antenna orientation.",
+    "C": "Polarization is a real and significant coupling factor."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-019",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which propagation path carries an HF signal to a point far beyond the horizon?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The sky wave: the signal travels up to the ionosphere and is refracted back down to Earth at a distant point."
+   },
+   {
+    "id": "B",
+    "text": "The ground wave, which follows the Earth's surface for thousands of miles."
+   },
+   {
+    "id": "C",
+    "text": "The direct (space) wave between the two antennas."
+   },
+   {
+    "id": "D",
+    "text": "Diffraction around the edge of the Earth at HF only."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "HF sky-wave (skip) propagation is what makes intercontinental aeronautical HF communication possible; the region between ground-wave limit and first sky-wave return is the skip zone.",
+   "whyOthersAreWrong": {
+    "B": "Ground wave is useful at lower frequencies over modest distances, not intercontinental ranges.",
+    "C": "A direct wave needs line of sight between the antennas.",
+    "D": "Diffraction plays only a minor role at these frequencies and ranges."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-020",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two VHF stations transmit on the same frequency at the same time and both are received. What will the crew usually hear?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the weaker station, clearly."
+   },
+   {
+    "id": "B",
+    "text": "A garbled mixture of both transmissions, often with a squeal or beat note, so neither message is reliably understood."
+   },
+   {
+    "id": "C",
+    "text": "Perfect reception of both, one in each headset ear."
+   },
+   {
+    "id": "D",
+    "text": "An automatic priority given to the station that started first."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With AM airband radios, simultaneous transmissions heterodyne and mix; the stronger may partly capture the receiver but the result is normally unreadable, which is why disciplined transmissions matter.",
+   "whyOthersAreWrong": {
+    "A": "The weaker station is not selected; both signals are present together.",
+    "C": "There is no stereo separation of two stations on one channel.",
+    "D": "No automatic priority exists between two aircraft transmitters."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A quarter-wave monopole antenna is used for VHF communication on a metal-skinned aircraft. What provides the 'other half' of the antenna?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A second vertical rod mounted beside it."
+   },
+   {
+    "id": "B",
+    "text": "The coaxial cable shield run back to the radio."
+   },
+   {
+    "id": "C",
+    "text": "The metal skin of the aircraft, which acts as the ground plane (counterpoise) for the vertical element."
+   },
+   {
+    "id": "D",
+    "text": "A resistor inside the radio."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "24.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A quarter-wave whip works against the conducting airframe surface; the skin forms the ground plane that completes the antenna system, which is why good bonding at the antenna base matters.",
+   "whyOthersAreWrong": {
+    "A": "No second rod is fitted in a monopole installation.",
+    "B": "The coax carries the signal; it is not the radiating counterpoise.",
+    "D": "There is no such resistor completing the antenna."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is the base of a fuselage-mounted antenna sealed and its mounting surface checked for corrosion during inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To keep the antenna from rotating in the slipstream."
+   },
+   {
+    "id": "B",
+    "text": "Because the base carries the aircraft's static charge to the wicks."
+   },
+   {
+    "id": "C",
+    "text": "Only for cosmetic reasons on a polished airframe."
+   },
+   {
+    "id": "D",
+    "text": "Corrosion or a poor bond at the base raises the resistance of the ground-plane connection, reducing radiation efficiency and range, and can let moisture into the structure."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "24.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The antenna's electrical performance depends on a clean, low-resistance bond to the skin; sealing also prevents water ingress and structural corrosion under the mount.",
+   "whyOthersAreWrong": {
+    "A": "Rotation is prevented by the fasteners, not the sealant.",
+    "B": "Static discharge is the wicks' function, not the antenna base's.",
+    "C": "The reasons are electrical and structural, not cosmetic."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is special about the ADF loop antenna's reception pattern, and how is it used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The loop receives most strongly broadside to its plane and has a sharp null when its plane points at the station; rotating the loop to find the null gives an accurate bearing."
+   },
+   {
+    "id": "B",
+    "text": "It receives equally in all directions, giving range."
+   },
+   {
+    "id": "C",
+    "text": "It receives only signals from behind the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "It has a null broadside and maximum signal pointing at the station."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "24.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The loop's figure-of-eight pattern has very sharp nulls; direction finding uses the null because it can be located much more precisely than the broad maximum.",
+   "whyOthersAreWrong": {
+    "B": "Equal reception in all directions describes the separate sense antenna, used to resolve ambiguity.",
+    "C": "The loop pattern is symmetrical front/back, which is why a sense antenna is added.",
+    "D": "The maximum and null positions are the reverse of that statement."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a coaxial antenna feeder not be crushed, kinked or bent below its minimum bend radius during installation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the centre conductor will short to the shield in all cases."
+   },
+   {
+    "id": "B",
+    "text": "Deforming the cable changes the spacing between its conductors, altering its characteristic impedance at that point and causing reflections and signal loss."
+   },
+   {
+    "id": "C",
+    "text": "Because bending lets the signal leak out as light."
+   },
+   {
+    "id": "D",
+    "text": "Because the cable's resistance becomes zero."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "24.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Characteristic impedance is set by the cable's geometry; crushing or sharp bending disturbs that geometry, creating a mismatch that reflects power and weakens the signal.",
+   "whyOthersAreWrong": {
+    "A": "A kink does not automatically short the cable, though severe damage might.",
+    "C": "Radio signals do not leak out as light.",
+    "D": "Damage raises losses; it does not make resistance zero."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is a GPS/GNSS antenna normally mounted, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the belly, beside the marker antenna."
+   },
+   {
+    "id": "B",
+    "text": "Inside the radome, behind the weather radar."
+   },
+   {
+    "id": "C",
+    "text": "On top of the fuselage, where it has the clearest possible view of the sky and the satellites, away from shadowing by the airframe."
+   },
+   {
+    "id": "D",
+    "text": "On the vertical fin tip only, for all aircraft."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "24.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "GNSS signals are weak and line-of-sight; a top-mounted antenna minimizes airframe masking as the aircraft banks and turns.",
+   "whyOthersAreWrong": {
+    "A": "A belly antenna would be shadowed by the fuselage from most satellites.",
+    "B": "The radome houses the weather radar; a GPS antenna there would be masked and is not the standard location.",
+    "D": "Fin-tip mounting is used for some comm antennas, not as the general GPS standard."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During an antenna inspection, the fibreglass housing of a belly-mounted antenna is found cracked. Besides the crack itself, what is the main technical concern?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The crack lets engine exhaust into the cabin."
+   },
+   {
+    "id": "B",
+    "text": "The antenna will transmit on a different frequency permanently."
+   },
+   {
+    "id": "C",
+    "text": "The crack increases the aircraft's radar cross-section."
+   },
+   {
+    "id": "D",
+    "text": "Water can enter and collect around the element and connector, detuning the antenna, corroding the connection and degrading performance."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "24.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Antenna housings protect the element and feed connection from the environment; a crack admits moisture that causes corrosion, detuning and intermittent faults.",
+   "whyOthersAreWrong": {
+    "A": "The housing is outside the pressure vessel; exhaust cannot enter the cabin through it.",
+    "B": "Cracks do not retune the radio's frequency synthesis.",
+    "C": "Radar cross-section is not a maintenance concern for a cracked antenna housing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A dipole antenna's total length for a given frequency is approximately",
+  "options": [
+   {
+    "id": "A",
+    "text": "One half wavelength at the operating frequency, with each leg about a quarter wavelength long."
+   },
+   {
+    "id": "B",
+    "text": "One full wavelength, in a single straight rod."
+   },
+   {
+    "id": "C",
+    "text": "One eighth of a wavelength in total."
+   },
+   {
+    "id": "D",
+    "text": "Independent of frequency."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "24.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The basic resonant dipole is a half-wave structure; length therefore falls as frequency rises, which is why HF dipoles are long and VHF dipoles short.",
+   "whyOthersAreWrong": {
+    "B": "A full wavelength describes a different, longer element arrangement.",
+    "C": "An eighth-wave element would not be a resonant dipole.",
+    "D": "Antenna dimensions are directly set by the wavelength at the operating frequency."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas – Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas – Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are VHF communication antennas often built as streamlined blades while HF antennas on older aircraft were long wires?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Blades are used because VHF signals cannot travel along a wire."
+   },
+   {
+    "id": "B",
+    "text": "At VHF the antenna is physically short, so it can be enclosed in a low-drag blade; at HF the wavelength is so long that a wire strung between the fuselage and the fin was needed to approach an efficient length."
+   },
+   {
+    "id": "C",
+    "text": "Long wires were only decorative on older aircraft."
+   },
+   {
+    "id": "D",
+    "text": "HF antennas must always be longer than the aircraft itself."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "24.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Antenna size follows wavelength: roughly 2.5 m at VHF comm frequencies versus tens of metres in HF, so form follows the physics and the drag budget.",
+   "whyOthersAreWrong": {
+    "A": "VHF signals travel along wires (coax) perfectly well; the blade is about element length and drag.",
+    "C": "The wires were working antennas, not decoration.",
+    "D": "HF wires were a practical fraction of a wavelength, not longer than the aircraft."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the 8.33 kHz channel spacing used in congested VHF airspace?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases transmitter range by narrowing the signal."
+   },
+   {
+    "id": "B",
+    "text": "It allows two aircraft to use one frequency without interference in all cases."
+   },
+   {
+    "id": "C",
+    "text": "It divides each 25 kHz channel into three narrower channels, creating more assignable frequencies in the same band."
+   },
+   {
+    "id": "D",
+    "text": "It is a spacing used only for emergency frequencies."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Spectrum congestion, not range, drove 8.33 kHz spacing: more channels fit into 118–137 MHz, at the cost of tighter frequency stability and filtering requirements.",
+   "whyOthersAreWrong": {
+    "A": "Narrower spacing does not extend propagation range.",
+    "B": "Sharing one frequency simultaneously still causes interference.",
+    "D": "Emergency frequencies use the standard channel plan; 8.33 is a general airspace measure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is single sideband (SSB) preferred over full AM for long-range HF voice communication?",
+  "options": [
+   {
+    "id": "A",
+    "text": "SSB makes the signal travel faster through the ionosphere."
+   },
+   {
+    "id": "B",
+    "text": "SSB removes the need for an antenna coupler."
+   },
+   {
+    "id": "C",
+    "text": "SSB allows the receiver to work without a local oscillator or detector product detector."
+   },
+   {
+    "id": "D",
+    "text": "SSB concentrates the transmitter power into one sideband carrying the information, giving better range and using less bandwidth than AM, which wastes power in the carrier and a duplicate sideband."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Removing the carrier and one sideband puts the available power where the information is and halves the occupied bandwidth — decisive advantages on weak, crowded HF paths.",
+   "whyOthersAreWrong": {
+    "A": "Propagation speed is unchanged by the modulation type.",
+    "B": "A coupler is still needed to match the antenna across the HF band.",
+    "C": "SSB reception requires a stable replacement carrier (product detector/BFO)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of SELCAL in an HF/VHF equipped aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It monitors an assigned code and alerts the crew (chime/light) only when ground calls that aircraft, so the crew need not listen continuously to noisy HF audio."
+   },
+   {
+    "id": "B",
+    "text": "It selects the best HF frequency automatically."
+   },
+   {
+    "id": "C",
+    "text": "It encrypts the voice transmission."
+   },
+   {
+    "id": "D",
+    "text": "It calibrates the radio altimeter on oceanic routes."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Selective calling lets crews turn down fatiguing HF audio while remaining reachable: the decoder recognizes the aircraft's tone code and raises the alert.",
+   "whyOthersAreWrong": {
+    "B": "Frequency selection remains a crew/propagation task.",
+    "C": "SELCAL provides no encryption.",
+    "D": "It has no connection with the radio altimeter."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A microphone button is found stuck in the transmit position ('stuck mic'). What is the operational effect?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The receiver becomes twice as sensitive."
+   },
+   {
+    "id": "B",
+    "text": "That transmitter keys continuously, blocking the frequency for other users and possibly overheating the transmitter; the crew must isolate that radio/mic circuit."
+   },
+   {
+    "id": "C",
+    "text": "Only that aircraft's reception is affected, nobody else's."
+   },
+   {
+    "id": "D",
+    "text": "The transmitter switches automatically to the emergency frequency."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A stuck mic ties up a shared channel and can damage the transmitter, which is not designed for continuous keying; audio panels and mic jacks are common culprits.",
+   "whyOthersAreWrong": {
+    "A": "Sensitivity is a receiver quality, unaffected by a keyed transmitter.",
+    "C": "Everyone on the frequency is blocked, not only that aircraft.",
+    "D": "There is no automatic move to 121.5 MHz."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does VHF communication range increase when the aircraft climbs?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The air is thinner, so radio waves speed up."
+   },
+   {
+    "id": "B",
+    "text": "The transmitter produces more power at altitude."
+   },
+   {
+    "id": "C",
+    "text": "VHF travels in near-straight lines, so a higher antenna extends the radio horizon: range in nautical miles is roughly 1.23 times the square root of height in feet to a ground station."
+   },
+   {
+    "id": "D",
+    "text": "Ionospheric reflection begins at high altitude for VHF."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Line-of-sight propagation means the horizon sets the limit; climbing raises the horizon for both the aircraft and the ground antenna.",
+   "whyOthersAreWrong": {
+    "A": "Wave speed does not depend on air density in this way.",
+    "B": "Transmitter power is fixed by the equipment.",
+    "D": "VHF normally penetrates the ionosphere rather than reflecting from it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For HF communication, why does the usable frequency generally need to be higher by day and lower by night?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because ground stations reduce power at night."
+   },
+   {
+    "id": "B",
+    "text": "Because the aircraft flies slower at night."
+   },
+   {
+    "id": "C",
+    "text": "Because antennas are shorter when cold."
+   },
+   {
+    "id": "D",
+    "text": "Sunlight ionizes the upper layers more strongly, supporting refraction of higher frequencies; at night only lower frequencies are returned reliably, and higher ones escape into space."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The maximum usable frequency follows ionospheric conditions, which follow the sun; choosing the wrong part of the band for the time of day is a common cause of 'HF failure' reports that are really propagation.",
+   "whyOthersAreWrong": {
+    "A": "Station power is not scheduled by time of day in this way.",
+    "B": "Aircraft speed does not affect ionospheric refraction.",
+    "C": "Temperature effects on antenna length are negligible for propagation choice."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an HF antenna coupler (tuner) do each time the crew selects a new HF frequency?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It automatically adjusts its internal reactances to match the fixed-length antenna to the transmitter at that frequency, so power is radiated instead of reflected."
+   },
+   {
+    "id": "B",
+    "text": "It changes the physical length of the antenna wire."
+   },
+   {
+    "id": "C",
+    "text": "It selects a different antenna for each band."
+   },
+   {
+    "id": "D",
+    "text": "It amplifies the received signal only."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An HF antenna is electrically the wrong length on most of the band; the coupler presents the transmitter with the correct impedance at each frequency, and a coupler fault shows up as poor range and high reflected power.",
+   "whyOthersAreWrong": {
+    "B": "The antenna's physical length never changes.",
+    "C": "One antenna is normally used with the coupler across the band.",
+    "D": "The coupler works on transmit matching; receive benefit follows from the same match."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the role of the audio integrating panel (audio selector panel) in the communication system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It generates the carrier for all transmitters."
+   },
+   {
+    "id": "B",
+    "text": "It routes transmitter selection and receiver audio from the several radios to each crew member's headset and speakers, and manages interphone connections."
+   },
+   {
+    "id": "C",
+    "text": "It is the emergency battery for the radios."
+   },
+   {
+    "id": "D",
+    "text": "It tunes all receivers to the same frequency."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With several comm and nav receivers aboard, the audio panel is the switching centre that lets each pilot choose what to transmit on and what to listen to.",
+   "whyOthersAreWrong": {
+    "A": "Carriers are generated inside each transmitter.",
+    "C": "The panel is a switching/routing unit, not a power source.",
+    "D": "Receivers are tuned at their own control heads, not by the audio panel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What information does ACARS exchange over its VHF data link?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Radar pictures of other traffic."
+   },
+   {
+    "id": "B",
+    "text": "Passenger entertainment audio."
+   },
+   {
+    "id": "C",
+    "text": "Short digital data messages between the aircraft and the airline's ground system, such as OOOI times, weather, maintenance and operational reports, without voice transmissions."
+   },
+   {
+    "id": "D",
+    "text": "The flight data recorder stream in real time."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ACARS is a character-oriented data link: it automates routine reporting that would otherwise occupy voice channels and crew attention.",
+   "whyOthersAreWrong": {
+    "A": "Traffic pictures come from TCAS/ADS-B, not ACARS.",
+    "B": "Entertainment is a separate cabin system.",
+    "D": "FDR data stays in the recorder; ACARS carries brief operational messages."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is 121.5 MHz significant in aircraft communication installations?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is the frequency of the localizer signal."
+   },
+   {
+    "id": "B",
+    "text": "It is reserved for airline company operations."
+   },
+   {
+    "id": "C",
+    "text": "It is the GPS L1 carrier frequency."
+   },
+   {
+    "id": "D",
+    "text": "It is the international aeronautical emergency (distress) frequency, guarded by ground stations and used by ELTs and survival radios."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "121.5 MHz is the VHF guard/emergency channel; communication radios and monitoring arrangements are built around reaching help on it.",
+   "whyOthersAreWrong": {
+    "A": "Localizers operate around 108–112 MHz.",
+    "B": "Company operations use assigned discrete frequencies.",
+    "C": "GPS L1 is 1575.42 MHz."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A crew reports sidetone is present in their headsets when transmitting, but ground stations report no signal received. What does the presence of sidetone prove, and where should troubleshooting start?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sidetone proves only that the microphone and audio path into the transmitter modulator are alive; troubleshooting should start with the transmitter RF output, antenna path and coax, which sidetone does not test."
+   },
+   {
+    "id": "B",
+    "text": "Sidetone proves the antenna is radiating correctly."
+   },
+   {
+    "id": "C",
+    "text": "Sidetone proves the receiver is working."
+   },
+   {
+    "id": "D",
+    "text": "Sidetone proves the fault is in the ground station."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Sidetone is the transmitted audio fed back locally for the speaker's comfort; it confirms the audio chain, not RF generation or radiation.",
+   "whyOthersAreWrong": {
+    "B": "Radiation depends on the PA stage, feedline and antenna, none of which sidetone verifies.",
+    "C": "Reception is a separate chain from sidetone.",
+    "D": "A ground-station fault cannot be assumed while the aircraft's RF path is untested."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do aircraft HF installations use a bonding and counterpoise arrangement around the antenna feed point?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To make the HF signal travel only inside the fuselage."
+   },
+   {
+    "id": "B",
+    "text": "The airframe must serve as the counterpoise (ground plane) for the HF antenna; poor bonding raises losses, detunes the coupler and can cause RF burns and interference in other systems."
+   },
+   {
+    "id": "C",
+    "text": "To connect the antenna to the static wicks."
+   },
+   {
+    "id": "D",
+    "text": "To allow the antenna to double as a lightning rod."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "HF wavelengths are long, so the structure itself is part of the antenna system; solid, low-impedance bonding around the feed is essential for efficiency and for keeping RF out of other wiring.",
+   "whyOthersAreWrong": {
+    "A": "The signal must radiate outside the aircraft to be useful.",
+    "C": "Static wicks are separate trailing-edge devices.",
+    "D": "Lightning protection is a separate design function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-014",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What advantage does satellite communication (SATCOM) offer over VHF and HF for oceanic operations?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It works with the aircraft's normal VHF whip antenna."
+   },
+   {
+    "id": "B",
+    "text": "It is completely free of any coverage gaps."
+   },
+   {
+    "id": "C",
+    "text": "It provides reliable voice and data coverage beyond line of sight without depending on ionospheric conditions, by relaying through geostationary satellites."
+   },
+   {
+    "id": "D",
+    "text": "It replaces the need for navigation systems."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "SATCOM removes both the VHF horizon limit and HF's propagation variability on remote routes, at the cost of dedicated antennas and avionics.",
+   "whyOthersAreWrong": {
+    "A": "SATCOM uses its own steerable or phased antenna, not the VHF whip.",
+    "B": "Polar regions have poor geostationary coverage, so gaps exist.",
+    "D": "SATCOM is a communication system; navigation remains separate."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A noise-cancelling (differential) boom microphone is used in cockpits because",
+  "options": [
+   {
+    "id": "A",
+    "text": "It amplifies all sounds equally, including noise."
+   },
+   {
+    "id": "B",
+    "text": "It converts noise into electrical power for the radio."
+   },
+   {
+    "id": "C",
+    "text": "It works without being connected to the audio panel."
+   },
+   {
+    "id": "D",
+    "text": "It responds mainly to the close speech at the lips and rejects ambient cockpit noise arriving equally at both sides of the diaphragm."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Differential microphones compare pressure at two ports; distant noise cancels while near speech, stronger at the front port, produces a clear signal.",
+   "whyOthersAreWrong": {
+    "A": "Equal amplification of noise would defeat its purpose.",
+    "B": "It produces a signal, not usable power.",
+    "C": "It connects through the mic jack to the audio system like any microphone."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the term 'radial' mean in VOR navigation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A magnetic bearing extending outward FROM the VOR station; the aircraft's radial is the bearing line it is on, measured from the station."
+   },
+   {
+    "id": "B",
+    "text": "The distance from the station in nautical miles."
+   },
+   {
+    "id": "C",
+    "text": "A bearing TO the station from the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "The altitude above the station."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "VOR information is angular: the receiver determines which of the 360 magnetic radials from the station the aircraft occupies; distance must come from DME.",
+   "whyOthersAreWrong": {
+    "B": "Distance is DME information, not part of a radial.",
+    "C": "A bearing to the station is the reciprocal of the radial.",
+    "D": "Altitude plays no part in the VOR signal."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the VOR receiver determine the aircraft's radial?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It measures the time delay of pulses from the station."
+   },
+   {
+    "id": "B",
+    "text": "It compares the phase of two 30 Hz signals radiated by the station — a reference phase that is the same in all directions and a variable phase that changes with azimuth."
+   },
+   {
+    "id": "C",
+    "text": "It counts the station's Morse ident letters."
+   },
+   {
+    "id": "D",
+    "text": "It measures the signal strength in two antennas."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The phase difference between the reference and variable 30 Hz components equals the magnetic bearing of the aircraft from the station.",
+   "whyOthersAreWrong": {
+    "A": "Pulse timing is the DME principle, not VOR's.",
+    "C": "The ident confirms which station is tuned; it carries no bearing.",
+    "D": "VOR bearing is a phase comparison, not a signal-strength comparison."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pilot selects a course on the OBS and the CDI needle centres with a FROM indication. What does this tell the pilot?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft is approaching the station on the selected course."
+   },
+   {
+    "id": "B",
+    "text": "The selected course is the reciprocal of the radial."
+   },
+   {
+    "id": "C",
+    "text": "The aircraft is on the selected radial, flying (in bearing terms) away from the station along that radial's direction from the VOR."
+   },
+   {
+    "id": "D",
+    "text": "The VOR signal is unreliable."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "TO/FROM resolves the ambiguity of a centred needle: FROM means the selected course points away from the station, i.e., the aircraft is on that radial outbound.",
+   "whyOthersAreWrong": {
+    "A": "Approaching the station on the course would give a TO indication.",
+    "B": "A centred needle with FROM means the course equals the radial, not its reciprocal.",
+    "D": "TO/FROM is normal bearing information, not a failure flag."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does VOR guidance become unreliable when the aircraft passes directly over the station?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The station switches off when an aircraft is overhead."
+   },
+   {
+    "id": "B",
+    "text": "The receiver's battery is shielded by the station."
+   },
+   {
+    "id": "C",
+    "text": "DME interference blocks the VOR there."
+   },
+   {
+    "id": "D",
+    "text": "In the 'cone of confusion' above the antenna the radiated pattern has no usable bearing information, so the needle fluctuates and the TO/FROM flag flips as the aircraft crosses."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Directly overhead, azimuth is undefined — every radial converges — so indications swing until the aircraft exits the cone and the flag settles on FROM.",
+   "whyOthersAreWrong": {
+    "A": "The station transmits continuously.",
+    "B": "Receiver power is unrelated to station passage.",
+    "C": "The effect is geometric, caused by the antenna pattern, not DME interference."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In which frequency band do VOR stations operate, and how are VOR/DME facilities usually paired?",
+  "options": [
+   {
+    "id": "A",
+    "text": "VOR operates in VHF, 108.00 to 117.95 MHz, and a co-located DME uses a paired UHF channel automatically selected when the VOR frequency is tuned."
+   },
+   {
+    "id": "B",
+    "text": "VOR operates in HF; DME is paired in VHF."
+   },
+   {
+    "id": "C",
+    "text": "VOR operates in UHF; DME is paired in LF."
+   },
+   {
+    "id": "D",
+    "text": "VOR operates in MF; DME must be tuned separately by hand."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Channel pairing lets one tuning action select both the VOR and its associated DME, the standard arrangement at VORTAC and VOR/DME sites.",
+   "whyOthersAreWrong": {
+    "B": "Neither system uses HF or LF for this pairing.",
+    "C": "The bands are reversed in that option.",
+    "D": "Pairing is automatic with the VHF tuning, not a separate manual action."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What guidance does the ILS localizer provide, and in which band does it operate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Vertical guidance to the touchdown point, in UHF."
+   },
+   {
+    "id": "B",
+    "text": "Lateral (left-right) guidance to the runway centreline, transmitting in VHF between 108.10 and 111.95 MHz on odd-tenth frequencies."
+   },
+   {
+    "id": "C",
+    "text": "Lateral guidance, in the HF band."
+   },
+   {
+    "id": "D",
+    "text": "Distance to touchdown, in UHF."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The localizer's two overlapping lobes (90 Hz and 150 Hz) tell the receiver how far the aircraft is displaced from the extended centreline.",
+   "whyOthersAreWrong": {
+    "A": "Vertical guidance is the glideslope's job, in UHF.",
+    "C": "HF is not used for ILS signals.",
+    "D": "Distance information is not provided by the localizer."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the ILS receiver detect displacement from the localizer centreline or the glideslope path?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It measures the difference in arrival time of the two tones."
+   },
+   {
+    "id": "B",
+    "text": "It compares the carrier frequencies of the two lobes."
+   },
+   {
+    "id": "C",
+    "text": "It compares the depths of modulation of the 90 Hz and 150 Hz tones radiated in the two lobes; equal depths mean the aircraft is on the beam centre."
+   },
+   {
+    "id": "D",
+    "text": "It counts pulses per second from the transmitter."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each lobe is modulated predominantly with one tone; the difference in depth of modulation (DDM) is proportional to displacement and drives the CDI/glideslope needle.",
+   "whyOthersAreWrong": {
+    "A": "The tones arrive together; displacement is in their relative modulation depth.",
+    "B": "Both lobes share the same carrier frequency.",
+    "D": "ILS is a continuous-wave system, not a pulse-counting one."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the ILS marker beacons, and on what frequency do they operate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They transmit on 121.5 MHz to mark the missed approach point."
+   },
+   {
+    "id": "B",
+    "text": "They provide continuous distance readout in the cockpit."
+   },
+   {
+    "id": "C",
+    "text": "They guide the aircraft laterally onto the localizer."
+   },
+   {
+    "id": "D",
+    "text": "They transmit a vertical fan-shaped signal on 75 MHz that the aircraft crosses at fixed distances from the threshold, giving position checks along the approach (outer, middle, inner markers)."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Marker receivers light the blue (outer), amber (middle) and white (inner) lamps with characteristic tone patterns as each 75 MHz fan is crossed.",
+   "whyOthersAreWrong": {
+    "A": "121.5 MHz is the emergency frequency, not the marker frequency.",
+    "B": "Markers give discrete position fixes, not continuous distance — that is DME.",
+    "C": "Lateral guidance belongs to the localizer."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is a back-course localizer approach flown with reverse sensing on a standard CDI?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On the back course the aircraft flies toward the localizer lobes from the opposite side, so the 90 Hz and 150 Hz lobes are reversed relative to the pilot, and needle deflection appears opposite to the required correction."
+   },
+   {
+    "id": "B",
+    "text": "Because the localizer frequency doubles on the back course."
+   },
+   {
+    "id": "C",
+    "text": "Because the receiver inverts its audio on back courses."
+   },
+   {
+    "id": "D",
+    "text": "Because the glideslope also reverses and cancels it."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The radiated lobe pattern is fixed in space; approaching from behind swaps left and right, so an uncorrected indicator commands turns the wrong way.",
+   "whyOthersAreWrong": {
+    "B": "The frequency is the same on both courses.",
+    "C": "Audio inversion is not part of back-course operation.",
+    "D": "There is normally no usable glideslope on a back course."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a DME display actually measure, and what error appears when flying directly over the station at high altitude?",
+  "options": [
+   {
+    "id": "A",
+    "text": "DME measures ground distance; overhead it reads zero."
+   },
+   {
+    "id": "B",
+    "text": "DME measures slant-range distance to the station; overhead, it cannot read less than the aircraft's height above the station, so the readout equals the altitude in nautical miles rather than zero."
+   },
+   {
+    "id": "C",
+    "text": "DME measures bearing; overhead it spins."
+   },
+   {
+    "id": "D",
+    "text": "DME measures closure rate; overhead it reads the groundspeed."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The pulse-timing path is the straight line from aircraft to antenna — the hypotenuse — so minimum range overhead equals height above the station.",
+   "whyOthersAreWrong": {
+    "A": "Ground (map) distance is derived, not measured; overhead it would be zero but slant range is not.",
+    "C": "Bearing is VOR/ADF information, not DME.",
+    "D": "Closure rate can be derived from range change but is not what the basic DME measures."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a DME ground transponder distinguish an aircraft's interrogation from random noise, and how does the airborne set find its own replies among answers to many aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each aircraft is assigned a colour of light pulse."
+   },
+   {
+    "id": "B",
+    "text": "The ground station replies only to one aircraft per minute."
+   },
+   {
+    "id": "C",
+    "text": "Interrogations and replies use coded pulse pairs with set spacing; the airborne receiver searches, then tracks only replies that stay at a constant delay consistent with its own interrogation timing (with jittered pulse timing to decorrelate other users)."
+   },
+   {
+    "id": "D",
+    "text": "The airborne set listens for its callsign in Morse code."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pulse-pair coding plus the search/track logic — aided by random jitter in the interrogation rate — lets each DME extract its own replies from a busy channel.",
+   "whyOthersAreWrong": {
+    "A": "DME uses radio pulses, not light.",
+    "B": "A busy transponder answers many aircraft continuously.",
+    "D": "Callsign idents are an audio feature of nav stations, not the DME ranging mechanism."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-014",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an ADF receiver indicate when tuned to an NDB?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The magnetic radial from the station."
+   },
+   {
+    "id": "B",
+    "text": "The distance to the station in miles."
+   },
+   {
+    "id": "C",
+    "text": "The altitude of the station."
+   },
+   {
+    "id": "D",
+    "text": "The direction of the station relative to the aircraft's nose (relative bearing), shown by a needle pointing toward the station on the ADF indicator or RMI."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ADF is a pointing system: relative bearing plus the aircraft's heading gives the magnetic bearing to the station, which the crew uses for homing and tracking.",
+   "whyOthersAreWrong": {
+    "A": "Radials are VOR information measured from the station.",
+    "B": "ADF gives no distance information.",
+    "C": "Station altitude is chart data, not an ADF output."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In which band do non-directional beacons (NDB) operate, and what is one practical consequence for ADF reception?",
+  "options": [
+   {
+    "id": "A",
+    "text": "NDBs operate in the LF/MF band (about 190–535 kHz); signals there are easily disturbed by thunderstorms and ionospheric changes, causing ADF needle wander and 'night effect' errors."
+   },
+   {
+    "id": "B",
+    "text": "NDBs operate in VHF; the consequence is line-of-sight range only."
+   },
+   {
+    "id": "C",
+    "text": "NDBs operate in UHF; the consequence is rain attenuation."
+   },
+   {
+    "id": "D",
+    "text": "NDBs operate in SHF; the consequence is antenna size."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Low-frequency ground-wave signals give NDBs good range, but static from storms is strong in this band and sky-wave contamination at dawn/dusk swings the bearing.",
+   "whyOthersAreWrong": {
+    "B": "VHF describes VOR/localizer, not NDB.",
+    "C": "UHF describes DME/glideslope, not NDB.",
+    "D": "SHF is used by radar systems, not beacons."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-016",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the ADF needle dip toward the lower wing during a turn ('dip error')?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the compass card spins during turns."
+   },
+   {
+    "id": "B",
+    "text": "The loop antenna's plane tilts with the aircraft in a bank, so it senses a component of the signal as if the station were displaced; bearings are therefore read accurately only in wings-level flight."
+   },
+   {
+    "id": "C",
+    "text": "Because the NDB changes frequency in turns."
+   },
+   {
+    "id": "D",
+    "text": "Because engine power changes in a turn."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dip error is an antenna-geometry effect of banking: the loop is no longer vertical, so the null shifts and the indicated bearing is wrong until the wings are level.",
+   "whyOthersAreWrong": {
+    "A": "The compass card is not the cause; the error is in the loop sensing.",
+    "C": "The station frequency is constant.",
+    "D": "Power changes do not create the characteristic bank-dependent ADF error."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-017",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many GPS satellites must be received for a three-dimensional position fix, and why is one more needed than the three position coordinates suggest?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Three, because there are three coordinates."
+   },
+   {
+    "id": "B",
+    "text": "Two, if the altitude is already known from the altimeter."
+   },
+   {
+    "id": "C",
+    "text": "Four: three to solve latitude, longitude and altitude, and a fourth to solve the receiver clock error, which would otherwise corrupt the range measurements."
+   },
+   {
+    "id": "D",
+    "text": "Twenty-four, the full constellation size."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pseudoranges are measured against an imperfect receiver clock; the fourth satellite provides the extra equation that removes clock bias from the solution.",
+   "whyOthersAreWrong": {
+    "A": "Three satellites leave the clock error unsolved, so the fix is unreliable.",
+    "B": "Two satellites cannot fix even a two-dimensional position with clock error present.",
+    "D": "24 is the constellation size, not the number needed for a fix."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-018",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On which frequency does the GPS L1 signal used by civil aviation receivers operate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "121.5 MHz, shared with emergency beacons."
+   },
+   {
+    "id": "B",
+    "text": "108.10 MHz, shared with localizers."
+   },
+   {
+    "id": "C",
+    "text": "978 MHz, shared with UAT data link."
+   },
+   {
+    "id": "D",
+    "text": "1575.42 MHz, in the L-band."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Civil GPS uses the L1 carrier at 1575.42 MHz; GNSS antennas and receivers are built for this protected radionavigation band.",
+   "whyOthersAreWrong": {
+    "A": "121.5 MHz is the VHF emergency frequency.",
+    "B": "108.10 MHz is in the VOR/localizer band.",
+    "C": "978 MHz is the UAT ADS-B link in some airspace, not GPS."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-019",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is RAIM in a GPS navigation installation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Receiver Autonomous Integrity Monitoring: the receiver uses redundant satellite measurements to detect a faulty satellite signal and alert the crew if the navigation solution cannot be trusted."
+   },
+   {
+    "id": "B",
+    "text": "A ground radar that watches GPS satellites."
+   },
+   {
+    "id": "C",
+    "text": "A method of recharging the receiver battery."
+   },
+   {
+    "id": "D",
+    "text": "A radio altimeter calibration mode."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With more satellites than the minimum, the receiver can cross-check the solution; disagreement beyond limits means integrity is lost and the approach/navigation must not continue on GPS alone.",
+   "whyOthersAreWrong": {
+    "B": "RAIM is computed inside the receiver, not by ground radar.",
+    "C": "It is a software integrity function, not a power function.",
+    "D": "It belongs to GNSS, not to the radio altimeter."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-020",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a satellite-based augmentation system (SBAS, such as WAAS) add to basic GPS?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Extra navigation satellites in low orbit."
+   },
+   {
+    "id": "B",
+    "text": "Corrections and integrity messages broadcast from geostationary satellites, improving accuracy to a few metres and allowing precision-like approaches (LPV) without ground ILS equipment."
+   },
+   {
+    "id": "C",
+    "text": "A louder audio ident for GPS waypoints."
+   },
+   {
+    "id": "D",
+    "text": "Interference that blocks military signals."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "SBAS ground stations measure GPS errors and upload corrections; the airborne receiver applies them and gains both accuracy and certified integrity.",
+   "whyOthersAreWrong": {
+    "A": "SBAS satellites are geostationary relays, not additional ranging constellations in low orbit.",
+    "C": "Audio idents are not part of satellite navigation.",
+    "D": "SBAS improves the civil signal; it does not jam anything."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-021",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A GPS receiver works normally on the ground but repeatedly loses satellites in flight during turns. Which installation fault best fits this symptom?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The satellites switch off during turns."
+   },
+   {
+    "id": "B",
+    "text": "The receiver needs a new database card."
+   },
+   {
+    "id": "C",
+    "text": "The GNSS antenna is mounted where the fuselage or tail shadows it in a bank, or its coax/connector degrades with vibration and flexing, so signals drop when the aircraft manoeuvres."
+   },
+   {
+    "id": "D",
+    "text": "The VOR antenna is interfering with the GPS."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Manoeuvre-dependent loss points at antenna siting or the feed path: banking masks a poorly placed antenna, and vibration opens marginal connectors — both classic installation defects.",
+   "whyOthersAreWrong": {
+    "A": "Satellites transmit continuously regardless of aircraft attitude.",
+    "B": "An out-of-date database does not cause signal loss in turns.",
+    "D": "A VOR antenna does not jam the protected GNSS band in normal installations."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-022",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the essential difference between a VOR-based airway fix and an RNAV waypoint?",
+  "options": [
+   {
+    "id": "A",
+    "text": "RNAV waypoints exist only inside airport fences."
+   },
+   {
+    "id": "B",
+    "text": "VOR fixes are defined by satellite coordinates."
+   },
+   {
+    "id": "C",
+    "text": "RNAV requires a ground transmitter at each waypoint."
+   },
+   {
+    "id": "D",
+    "text": "A VOR fix is defined by radials/distances from ground stations, while an RNAV waypoint is defined by geographic coordinates in the navigation database and can be placed anywhere, independent of ground aids."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Area navigation frees route structure from the location of ground beacons: the FMS/GNSS computes position continuously and steers between stored coordinates.",
+   "whyOthersAreWrong": {
+    "A": "RNAV waypoints are used en route and in terminal airspace everywhere.",
+    "B": "VOR fixes are tied to the physical station, not satellites.",
+    "C": "No ground transmitter is needed at an RNAV waypoint — that is its main advantage."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-2410-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.10",
+  "tcTopicTitle": "TCAS – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.10",
+    "title": "TCAS – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between a Mode A and a Mode C transponder reply?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mode A replies with the pilot-selected four-digit identity code; Mode C replies with the aircraft's pressure altitude, encoded from the altitude encoder or air data system, in 100-foot increments."
+   },
+   {
+    "id": "B",
+    "text": "Mode A reports altitude; Mode C reports the callsign."
+   },
+   {
+    "id": "C",
+    "text": "Mode A works on the ground; Mode C only in flight."
+   },
+   {
+    "id": "D",
+    "text": "Mode C replies with GPS position."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "TP 14038E AV 24.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ATC uses the Mode A code to identify the target and Mode C to display its flight level; a faulty encoder shows up as wrong altitudes on the controller's screen while the code stays correct.",
+   "whyOthersAreWrong": {
+    "B": "The functions of the two modes are swapped in that option.",
+    "C": "Both modes are used in flight; Mode C is not flight-only by design.",
+    "D": "GPS position is ADS-B information, not a Mode C reply."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-2410-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.10",
+  "tcTopicTitle": "TCAS – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.10",
+    "title": "TCAS – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does pressing the IDENT button on a transponder control panel do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It changes the squawk code to 7700."
+   },
+   {
+    "id": "B",
+    "text": "It adds a special position identification (SPI) pulse to the replies for a short period, making the aircraft's target bloom/identify distinctly on the controller's display."
+   },
+   {
+    "id": "C",
+    "text": "It switches the transponder off for 20 seconds."
+   },
+   {
+    "id": "D",
+    "text": "It erases the Mode S address."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "TP 14038E AV 24.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "IDENT is used when ATC asks the aircraft to 'squawk ident' so the controller can positively match the target with the flight.",
+   "whyOthersAreWrong": {
+    "A": "Emergency codes are selected manually on the code selectors.",
+    "C": "IDENT adds to replies; it does not silence the transponder.",
+    "D": "The Mode S address is a fixed, assigned 24-bit code and is not erasable from the panel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-2410-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.10",
+  "tcTopicTitle": "TCAS – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.10",
+    "title": "TCAS – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pilot is told of a radio failure and must set the transponder without further radio contact. Which code is selected, and what do 7500 and 7700 mean?",
+  "options": [
+   {
+    "id": "A",
+    "text": "7500 for radio failure; 7600 hijack; 7700 routine flight."
+   },
+   {
+    "id": "B",
+    "text": "7700 for radio failure; 7500 weather avoidance; 7600 training flights."
+   },
+   {
+    "id": "C",
+    "text": "7600 for radio communication failure; 7500 means unlawful interference (hijack) and 7700 is the general emergency code."
+   },
+   {
+    "id": "D",
+    "text": "All three codes mean the same thing."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "TP 14038E AV 24.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The three special codes are standardized worldwide: 7500 hijack, 7600 radio failure, 7700 emergency — selecting the wrong one creates a serious false alarm.",
+   "whyOthersAreWrong": {
+    "A": "That option permutes the meanings of all three codes.",
+    "B": "Weather and training have no special transponder codes.",
+    "D": "Each code has a distinct, specific meaning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-2410-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.10",
+  "tcTopicTitle": "TCAS – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.10",
+    "title": "TCAS – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What improvement does a Mode S transponder bring over a basic Mode A/C transponder?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mode S transmits on VHF voice frequencies."
+   },
+   {
+    "id": "B",
+    "text": "Mode S removes the need for an altitude encoder."
+   },
+   {
+    "id": "C",
+    "text": "Mode S replies only once per flight."
+   },
+   {
+    "id": "D",
+    "text": "Each Mode S transponder has a unique 24-bit address, so ground stations and TCAS can interrogate one aircraft selectively, reducing garble and enabling data exchange such as TCAS coordination."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "TP 14038E AV 24.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Selective addressing is the foundation of Mode S: it cuts synchronous garble, supports discrete surveillance and provides the link TCAS uses to coordinate resolution advisories.",
+   "whyOthersAreWrong": {
+    "A": "Mode S stays on the 1030/1090 MHz surveillance frequencies.",
+    "B": "Mode S altitude reporting still depends on an altitude source.",
+    "C": "Mode S replies whenever interrogated, like earlier modes."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the main advantage of a 406 MHz ELT over an older 121.5 MHz-only ELT?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The 406 MHz beacon transmits a digital message with the beacon's unique identification (linked to registration data) to the Cospas-Sarsat satellite system, giving fast detection and identification; 121.5 MHz satellite processing has ended and it now serves only as a homing frequency."
+   },
+   {
+    "id": "B",
+    "text": "406 MHz beacons need no battery."
+   },
+   {
+    "id": "C",
+    "text": "406 MHz signals are heard only by nearby aircraft."
+   },
+   {
+    "id": "D",
+    "text": "121.5 MHz beacons also transmit a digital ID."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Digital 406 MHz beacons are detected by satellite with the aircraft's identity attached, dramatically improving search-and-rescue response; analogue 121.5 alerts are no longer satellite-monitored.",
+   "whyOthersAreWrong": {
+    "B": "All ELTs depend on a self-contained battery.",
+    "C": "406 MHz is a satellite-uplink frequency, the opposite of local-only.",
+    "D": "The digital identification is unique to the 406 MHz design."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is a fixed ELT normally triggered automatically in a crash?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By loss of electrical power from the aircraft bus."
+   },
+   {
+    "id": "B",
+    "text": "By an inertia (G) switch that senses a sudden deceleration along the aircraft's longitudinal axis of the magnitude and direction typical of a crash impact."
+   },
+   {
+    "id": "C",
+    "text": "By a drop in cabin pressure."
+   },
+   {
+    "id": "D",
+    "text": "By the crew's voice on the cockpit microphone."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The crash sensor must work when the aircraft's own systems are destroyed, so the ELT is self-powered and triggered mechanically by impact forces.",
+   "whyOthersAreWrong": {
+    "A": "Loss of bus power happens in many non-crash situations and would cause false alarms.",
+    "C": "Cabin pressure changes occur in normal flight.",
+    "D": "Voice activation is not an ELT function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When and how may an ELT be tested without causing a false alert?",
+  "options": [
+   {
+    "id": "A",
+    "text": "At any time, for up to 30 minutes."
+   },
+   {
+    "id": "B",
+    "text": "Only in flight, above 10,000 feet."
+   },
+   {
+    "id": "C",
+    "text": "Only briefly, during the first five minutes of any hour, for a few audio sweeps, monitoring 121.5 MHz — and 406 MHz beacons only per the manufacturer's test procedure, which uses a self-test mode that does not radiate a live distress message."
+   },
+   {
+    "id": "D",
+    "text": "Testing is never permitted; ELTs are sealed for life."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The time window and short duration keep test signals from being treated as real distress; 406 self-tests are coded so satellites do not raise an alert.",
+   "whyOthersAreWrong": {
+    "A": "Long or unscheduled transmissions can trigger a rescue response.",
+    "B": "Testing is a ground maintenance activity, not an in-flight one.",
+    "D": "ELT testing is a required, regulated maintenance task."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must an ELT battery be replaced at its stated expiry (or after more than one cumulative hour of operation)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the battery also powers the aircraft radios."
+   },
+   {
+    "id": "B",
+    "text": "Because an old battery changes the ELT's frequency."
+   },
+   {
+    "id": "C",
+    "text": "Because the battery is needed for engine starting."
+   },
+   {
+    "id": "D",
+    "text": "The ELT must still transmit at full power for the required endurance (at least 24–48 hours depending on type) at the end of its battery's life; a depleted or expired battery cannot guarantee that performance in a real accident."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rescue value depends on a beacon that keeps transmitting until found; battery life limits are set so the required transmission endurance is always available.",
+   "whyOthersAreWrong": {
+    "A": "The ELT battery is dedicated to the ELT alone.",
+    "B": "Frequency is set by the electronics, not battery age.",
+    "C": "Engine starting uses the aircraft battery, not the ELT's."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]
