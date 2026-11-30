@@ -146,6 +146,35 @@ export default async function AppHomePage() {
           </Link>
         </div>
 
+        {/* Biblioteca de Referências — abaixo do History, no MESMO
+            layout das linhas editoriais (Charles, 2026-11-29: "coloca
+            o Library & Support abaixo do History com o mesmo layout").
+            Saiu da grade de portas: na ante-sala ela aparece UMA vez,
+            aqui. Documentos públicos hospedados pra download. */}
+        <Link href={ROUTES.library} className="block transition hover:-translate-y-0.5">
+          <div className="h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2.5">
+              <Image
+                src="/emblems/library.png"
+                alt="Library & Support"
+                width={48}
+                height={48}
+                className="h-12 w-12 shrink-0"
+                aria-hidden
+              />
+              <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+                <T k="chLibName" />
+              </div>
+            </div>
+            <p className="mt-3 text-sm leading-relaxed text-[#64748b]">
+              <T k="chLibDesc" />
+            </p>
+            <p className="mt-2 text-sm font-semibold text-[#0d213f]">
+              <T k="chLibState" />
+            </p>
+          </div>
+        </Link>
+
         {/* Utilidades — os mesmos destinos que a home antiga oferecia. */}
         <div className="flex flex-wrap gap-x-4 gap-y-1 border-t border-[#d7dee8] pt-4 text-[13px] text-[#64748b]">
           {utilityLinks.map((l) => (

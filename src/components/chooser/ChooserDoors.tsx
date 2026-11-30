@@ -188,16 +188,6 @@ export default function ChooserDoors({
         </DoorShell>
       </Link>
 
-      {/* Biblioteca de Referências — porta própria, no ar. Documentos
-          públicos hospedados pra download (ver /app/library). */}
-      <Link href={ROUTES.library} className="block transition hover:-translate-y-0.5">
-        <DoorShell>
-          <DoorHead emblem={<Medallion src="/emblems/library.png" alt="Library & Support" />} name={t('chLibName')} />
-          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chLibDesc')}</p>
-          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{t('chLibState')}</p>
-        </DoorShell>
-      </Link>
-
       {/* FAA One — em breve (porta visível, sem clique) */}
       <div aria-disabled="true">
         <DoorShell muted>
