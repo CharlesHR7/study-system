@@ -12,6 +12,7 @@ import { HUB_AIRCRAFT, HUB_SPECIALIST_THRESHOLD, hubAircraftShortLabel, type Hub
 import { loadLogbookEntries } from '@/lib/logbookStorage';
 import { LevelPins } from '@/components/hub/LevelPin';
 import PlansSection from '@/components/student/PlansSection';
+import MeritCard from '@/components/merit/MeritCard';
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -568,6 +569,12 @@ export default function MyAccountPage() {
               </div>
             </CardContent>
           </Card>
+
+          {/* ── MERIT BADGES (caixa de medalhas) ──────────────────
+              Badges de mérito por licença (ranking Top 10) + o
+              opt-out dos quadros públicos. Componente próprio: os
+              dados são de servidor (/api/merit/me). */}
+          <MeritCard />
 
           {/* ── STUDY PROGRESS (this device) ────────────────────── */}
           <Card className="rounded-[30px] border-[#d7dee8] bg-white">

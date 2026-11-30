@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { User, Bell, ChevronDown, LayoutGrid } from 'lucide-react';
+import { User, Bell, ChevronDown, LayoutGrid, Trophy } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 
@@ -151,6 +151,7 @@ export default function AppLayout({
           pathname?.startsWith('/app/notifications') ||
           pathname?.startsWith('/app/news') ||
           pathname?.startsWith('/app/history') ||
+          pathname?.startsWith('/app/ranking') ||
           pathname?.startsWith('/app/library')
         ? 'hangar'
         : 'ame';
@@ -229,6 +230,19 @@ export default function AppLayout({
           {/* Right: Actions */}
           <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 min-w-0">
             <NotificationBell />
+
+            {/* Ranking por licença (Charles, 30/nov/2026): UM ícone de
+                troféu, UM destino — a placa Top 10 de mérito. */}
+            <Button
+              variant="ghost"
+              size="sm"
+              asChild
+              className="text-white/80 hover:text-white hover:bg-white/10"
+            >
+              <Link href={ROUTES.ranking} aria-label={t('rkTitle')}>
+                <Trophy className="h-4 w-4" />
+              </Link>
+            </Button>
 
             <WorldsMenu area={area} />
 

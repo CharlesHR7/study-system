@@ -26,8 +26,14 @@ export default async function NotificationsPage() {
 
   const rows: NotificationRow[] = items.map((n) => ({
     id: n.id,
+    kind: n.kind,
     title: n.title,
-    aircraftLabel: n.aircraft ? (labels[n.aircraft] ?? n.aircraft) : 'Hub One',
+    aircraftLabel:
+      n.kind === 'merit_badge'
+        ? 'Hangar 101'
+        : n.aircraft
+          ? (labels[n.aircraft] ?? n.aircraft)
+          : 'Hub One',
     dateLabel: n.createdAt.toLocaleDateString('en-CA'),
     read: !!n.readAt,
   }));

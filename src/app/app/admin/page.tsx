@@ -35,6 +35,11 @@ export default async function AdminPanelPage() {
       body: 'Grant premium access per product (licences, FAM courses, logbook) or full reviewer access, with the duration you set. See who has what, when it expires and who has gone inactive — and revoke per person.',
     },
     {
+      href: '/app/admin/merit',
+      title: 'Merit grants',
+      body: 'Record licence-ranking merit for the two manual paths: a contributed question accepted into the bank, or a real exam result shared and accepted. The member is notified in-app, with his ranking position when he makes the board. Exam merit (above 90% in the app) is automatic and never granted here.',
+    },
+    {
       href: '/app/admin/specialists',
       title: 'Hub Specialists',
       body: 'Designate Aircraft Specialists per aircraft (the founding designations). A designated Specialist validates and marks winning replies in that aircraft, exactly like an earned one.',

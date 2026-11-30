@@ -52,8 +52,14 @@ export async function listNotifications(userId: string): Promise<NotificationIte
   }
 }
 
-/** Pra onde o toque na notificação leva: direto ao tópico. */
-export function notificationTarget(n: { postId: string | null; aircraft: string | null }): string {
+/** Pra onde o toque na notificação leva: direto ao tópico (Hub) ou
+ *  à placa do ranking (badge de mérito). */
+export function notificationTarget(n: {
+  kind?: string | null;
+  postId: string | null;
+  aircraft: string | null;
+}): string {
+  if (n.kind === 'merit_badge') return '/app/ranking';
   if (n.postId && n.aircraft) return `/app/hub-one/${n.aircraft}/${n.postId}`;
   return '/app/hub-one/queue';
 }

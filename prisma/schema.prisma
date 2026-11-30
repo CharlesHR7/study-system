@@ -39,6 +39,8 @@ model User {
   adminGrants AdminGrant[]
   hubQueueDismissals HubQueueDismissal[]
   notifications AppNotification[]
+  meritEvents MeritEvent[]
+  meritVisibility MeritVisibility?
   purchases Purchase[]
   billingProfile BillingProfile?
 }
@@ -211,6 +213,42 @@ model LoginThrottle {
   windowStart DateTime
   lockedUntil DateTime?
   updatedAt   DateTime  @updatedAt
+}
+
+// Ranking por licença (Charles, 29/nov/2026; construído 30/nov/2026):
+// evento de MÉRITO de um usuário num mundo/licença. kind:
+// 'exam' (nota >90% num exame do app; refKey = o exame/módulo — o
+// índice único faz cada exame contar UMA vez), 'question' (questão
+// contribuída aceita no banco) e 'exam_result' (resultado real de
+// prova compartilhado e aceito) — os dois últimos nascem de concessão
+// do admin (refKey único por concessão). O acesso em código é RAW SQL
+// (lib/meritServer.ts, padrão LoginThrottle) e as tabelas são criadas
+// por ~/workspace/hangar101/merit-prod.sql; este model é a declaração
+// pra regeneração futura do client.
+model MeritEvent {
+  id        String   @id @default(cuid())
+  userId    String
+  world     String // chave do mundo: 'm' | 'e' | 's' | 'balloons' | 'regs' | (futuro) faa/anac/easa
+  kind      String // 'exam' | 'question' | 'exam_result'
+  refKey    String // exame/módulo (exam) ou referência única da concessão
+  score     Int? // percentual do exame (kind 'exam')
+  note      String?
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, world, kind, refKey])
+  @@index([world, userId])
+}
+
+// Opt-out do ranking: hidden = true tira o usuário dos quadros
+// públicos (o mérito continua valendo na caixa de medalhas dele).
+model MeritVisibility {
+  userId    String   @id
+  hidden    Boolean  @default(false)
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 
 model Logbook {

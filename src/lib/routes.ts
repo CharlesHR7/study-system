@@ -108,6 +108,9 @@ export const ROUTES = {
   appHub: '/app/hub',
   student: '/app/student',
   account: '/app/account',
+  // Ranking por licença (Top 10 de mérito por mundo) — o troféu da
+  // barra superior do app leva pra cá.
+  ranking: '/app/ranking',
   // "Meus Planos" mora DENTRO de Minha Conta (a seção PlansSection tem
   // id="plans" na página da conta). Links antigos pra /app/hub#plans são
   // redirecionados pela própria página do hub.

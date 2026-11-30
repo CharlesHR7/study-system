@@ -1,0 +1,92 @@
+// src/lib/merit.ts
+//
+// Ranking por licença — registro dos MUNDOS e tipos compartilhados
+// (client-safe: nenhum acesso a banco aqui; a camada de servidor é
+// lib/meritServer.ts).
+//
+// Desenho (Charles, 29/nov/2026 — portaria/DESIGN.md §"RANKING POR
+// LICENÇA" + emenda das badges de mérito): cada licença/mundo tem seu
+// Top 10 contando SÓ eventos de mérito — os mesmos que concedem a
+// badge de mérito daquele mundo:
+//   1) 'exam'        — nota ACIMA de 90% num exame do app daquela
+//                      licença (automático; cada exame conta UMA vez);
+//   2) 'question'    — questão contribuída e ACEITA no banco;
+//   3) 'exam_result' — resultado real de prova compartilhado
+//                      voluntariamente e aceito.
+// Volume bruto de estudo NUNCA conta (nada de grinding). Exibição por
+// nome de usuário, com opt-out.
+//
+// Mundos de hoje: as 5 licenças do AME One. FAA/ANAC/EASA entram
+// depois como novas linhas deste registro (chave = o licenseId que o
+// motor de estudo já usa) — sem retrabalho no ranking.
+
+export type MeritKind = 'exam' | 'question' | 'exam_result';
+
+export type MeritWorld = {
+  /** Chave do mundo = licenseId do motor de estudo / entitlements. */
+  key: string;
+  /** Família reguladora (define o medalhão nacional da badge). */
+  one: 'ame' | 'faa' | 'anac' | 'easa';
+  /** Medalhão nacional exibido ao lado de quem tem mérito no mundo. */
+  emblem: string;
+};
+
+export const MERIT_WORLDS: MeritWorld[] = [
+  { key: 'm', one: 'ame', emblem: '/emblems/ame.png' },
+  { key: 'e', one: 'ame', emblem: '/emblems/ame.png' },
+  { key: 's', one: 'ame', emblem: '/emblems/ame.png' },
+  { key: 'balloons', one: 'ame', emblem: '/emblems/ame.png' },
+  { key: 'regs', one: 'ame', emblem: '/emblems/ame.png' },
+  // Futuro (quando os irmãos lançarem — o motor passa a reportar com
+  // licenseId próprio e a linha entra aqui):
+  // { key: 'faa-general', one: 'faa', emblem: '/emblems/faa.png' },
+  // { key: 'anac-...', one: 'anac', emblem: '/emblems/anac.png' },
+  // { key: 'easa-...', one: 'easa', emblem: '/emblems/easa.png' },
+];
+
+export const MERIT_WORLD_KEYS = MERIT_WORLDS.map((w) => w.key);
+
+// Chave do dicionário i18n com o nome de exibição de cada mundo.
+import type { DictKey } from '@/lib/i18n';
+
+export const MERIT_WORLD_NAME_KEYS: Record<string, DictKey> = {
+  m: 'rkWorldM',
+  e: 'rkWorldE',
+  s: 'rkWorldS',
+  balloons: 'rkWorldBalloons',
+  regs: 'rkWorldRegs',
+};
+
+export function meritWorld(key: string | null | undefined): MeritWorld | null {
+  if (!key) return null;
+  return MERIT_WORLDS.find((w) => w.key === key) ?? null;
+}
+
+export const MERIT_KINDS: MeritKind[] = ['exam', 'question', 'exam_result'];
+
+export function isMeritKind(v: unknown): v is MeritKind {
+  return v === 'exam' || v === 'question' || v === 'exam_result';
+}
+
+/** Linha do quadro público (Top 10) de um mundo. */
+export type MeritBoardRow = {
+  username: string;
+  events: number;
+  byKind: Record<MeritKind, number>;
+  isMe: boolean;
+};
+
+/** Medalha do próprio usuário num mundo (caixa de medalhas). */
+export type MeritMedal = {
+  world: string;
+  events: number;
+  byKind: Record<MeritKind, number>;
+};
+
+/** Posição do usuário num mundo (null = fora do quadro público). */
+export type MeritStanding = {
+  world: string;
+  events: number;
+  position: number | null; // 1-based, só se estiver no Top 10 público
+  hidden: boolean;
+};

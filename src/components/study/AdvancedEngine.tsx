@@ -7,6 +7,7 @@ import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
+import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -618,6 +619,11 @@ function AdvancedEngine({
   // ✅ para evitar auto-finalize rodar 2x
   const autoFinishRef = useRef(false);
 
+  // Ranking de mérito (30/nov/2026): reportar o >90% ao servidor 1x
+  // por resultado e guardar a resposta pro aviso na tela de resultado.
+  const meritReportedRef = useRef(false);
+  const [meritNotice, setMeritNotice] = useState<MeritNoticeData | null>(null);
+
   // ----------------------------------------------------
   // Helpers sections
   // ----------------------------------------------------
@@ -898,6 +904,8 @@ function AdvancedEngine({
     // reset guards
     savedResultRef.current = false;
     autoFinishRef.current = false;
+    meritReportedRef.current = false;
+    setMeritNotice(null);
 
     // ----------------------------------------------------
     // Experience gating (MVP) — based on license plan
@@ -990,6 +998,8 @@ function AdvancedEngine({
     // reset guards (pra não carregar “state velho” num novo test)
     savedResultRef.current = false;
     autoFinishRef.current = false;
+    meritReportedRef.current = false;
+    setMeritNotice(null);
   };
 
   const handleAnswerSelect = (value: string) => {
@@ -1081,6 +1091,8 @@ function AdvancedEngine({
 
     savedResultRef.current = false;
     autoFinishRef.current = false;
+    meritReportedRef.current = false;
+    setMeritNotice(null);
 
     if (studyMode === 'test') {
       if (enableCredits && credits < examCost) {
@@ -1276,6 +1288,39 @@ function AdvancedEngine({
     const prev = loadTestHistory(moduleId);
     const next = [entry, ...prev].slice(0, 30);
     saveTestHistory(moduleId, next);
+
+    // Ranking de mérito (30/nov/2026): teste de LICENÇA acima de 90%
+    // vira evento de mérito no servidor, deduplicado por exame (cada
+    // exame conta uma vez). O aviso na tela só monta se o evento for
+    // NOVO — repetir o mesmo exame acima de 90% não anuncia de novo.
+    // FAM não tem licenseId → não reporta (FAM tem as próprias asas).
+    if (licenseId && percentage > 90 && !meritReportedRef.current) {
+      meritReportedRef.current = true;
+      (async () => {
+        try {
+          const res = await fetch('/api/merit/report', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({
+              world: licenseId,
+              examKey: moduleId,
+              score: percentage,
+            }),
+          });
+          const j = await res.json().catch(() => null);
+          if (j?.ok && j.recorded) {
+            setMeritNotice({
+              world: licenseId,
+              firstInWorld: !!j.firstInWorld,
+              position: typeof j.position === 'number' ? j.position : null,
+            });
+          }
+        } catch {
+          // fail-soft: sem rede ou sem a tabela em produção, nenhum
+          // aviso — o estudo nunca depende do ranking
+        }
+      })();
+    }
 
     savedResultRef.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -2185,6 +2230,10 @@ function AdvancedEngine({
                   </div>
                 </div>
               </div>
+
+              {/* 🏆 Mérito: aviso da badge/posição quando este teste
+                  gravou um evento NOVO no ranking (ver efeito acima). */}
+              {meritNotice && <MeritNotice notice={meritNotice} />}
 
               {/* ✅ Focus topics (copy) */}
               {hasTopicBreakdown && (
