@@ -282,7 +282,12 @@ function WhyOthersIncorrect({ question }: { question: Question }) {
 
           return (
             <p key={k} className="whitespace-pre-wrap">
-              <span className="font-semibold text-[#0d213f]">{k}:</span>{' '}
+              <span
+                translate="no"
+                className="notranslate font-semibold text-[#0d213f]"
+              >
+                {k}:
+              </span>{' '}
               {txt && txt.trim().length > 0 ? txt : '—'}
             </p>
           );
@@ -363,7 +368,10 @@ function QuestionScoreIndicator({ score }: { score: number }) {
   const levels = Array.from({ length: max + 1 }, (_, i) => i);
 
   return (
-    <div className="flex flex-col items-end gap-1 text-xs text-[#64748b]">
+    <div
+      translate="no"
+      className="notranslate flex flex-col items-end gap-1 text-xs text-[#64748b]"
+    >
       <span className="font-medium text-[#334155]">Level {score}/5</span>
       <div className="flex gap-1">
         {levels.map((lvl) => (
@@ -992,11 +1000,13 @@ function AdvancedEngine({
       }
       setSelectedAnswer('');
       setShowFeedback(false);
+      setIsCorrect(false);
       return;
     }
 
     setCurrentQuestionIndex((prev) => prev + 1);
     setSelectedAnswer('');
+    setIsCorrect(false);
     if (studyMode === 'practice') {
       setShowFeedback(false);
     }
@@ -1006,6 +1016,7 @@ function AdvancedEngine({
     if (currentQuestionIndex === 0) return;
     setCurrentQuestionIndex((prev) => prev - 1);
     setSelectedAnswer('');
+    setIsCorrect(false);
     if (studyMode === 'practice') {
       setShowFeedback(false);
     }
@@ -1586,7 +1597,10 @@ function AdvancedEngine({
 
             <div className="flex flex-col items-end space-y-2">
               {isTest && timeLeft !== null && (
-                <span className="font-mono text-sm px-2 py-1 rounded border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]">
+                <span
+                  translate="no"
+                  className="notranslate font-mono text-sm px-2 py-1 rounded border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]"
+                >
                   Time left: {formatTime(timeLeft)}
                 </span>
               )}
@@ -1604,7 +1618,10 @@ function AdvancedEngine({
           </div>
 
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-sm text-[#64748b]">
+            <div
+              translate="no"
+              className="notranslate flex items-center justify-between text-sm text-[#64748b]"
+            >
               <span>
                 Question {currentQuestionIndex + 1} of {questions.length}
               </span>
@@ -1618,7 +1635,20 @@ function AdvancedEngine({
             </div>
           </div>
 
-          <GlassCard className="border-[#d7dee8]">
+          {/*
+            BUG FIX (2026-11-30, first beta user): browser page translation
+            (Chrome Translate) mutates text nodes in place; this card used to
+            re-render in place on advance, so React's text updates landed on
+            translator-detached nodes and the ANSWER stayed stuck on the
+            previous question. The key forces a full remount per question:
+            advancing discards the whole (possibly mutated) subtree and
+            renders fresh nodes. Question text stays translatable — the app
+            works WITH browser translation instead of forbidding it.
+          */}
+          <GlassCard
+            key={`${studyMode}:${currentQuestionIndex}:${currentQuestion.id}`}
+            className="border-[#d7dee8]"
+          >
             <CardHeader className="space-y-2">
               <div className="flex items-start justify-between gap-4">
                 <CardTitle className="text-lg md:text-xl text-[#0d213f]">
@@ -1636,7 +1666,9 @@ function AdvancedEngine({
                       Correct answer
                     </p>
                     <p className="text-[#0d213f]">
-                      {currentQuestion.correctAnswer}.{' '}
+                      <span translate="no" className="notranslate">
+                        {currentQuestion.correctAnswer}.{' '}
+                      </span>
                       {currentQuestion.options[currentQuestion.correctAnswer]}
                     </p>
                   </div>
@@ -1685,6 +1717,7 @@ function AdvancedEngine({
               ) : (
                 <>
                   <RadioGroup
+                    key={`rg:${currentQuestionIndex}:${currentQuestion.id}`}
                     value={selectedAnswer}
                     onValueChange={handleAnswerSelect}
                     className="grid gap-3"
@@ -1705,7 +1738,10 @@ function AdvancedEngine({
                         />
                         <div className="flex flex-col">
                           <span className="font-semibold text-sm text-[#0d213f]">
-                            {optionKey}. {currentQuestion.options[optionKey]}
+                            <span translate="no" className="notranslate">
+                              {optionKey}.{' '}
+                            </span>
+                            {currentQuestion.options[optionKey]}
                           </span>
                         </div>
                       </Label>
@@ -1737,7 +1773,9 @@ function AdvancedEngine({
                         <p className="mt-1">
                           {t('stCorrectAnswer')}{' '}
                           <span className="font-semibold">
-                            {currentQuestion.correctAnswer}.{' '}
+                            <span translate="no" className="notranslate">
+                              {currentQuestion.correctAnswer}.{' '}
+                            </span>
                             {
                               currentQuestion.options[
                                 currentQuestion.correctAnswer
