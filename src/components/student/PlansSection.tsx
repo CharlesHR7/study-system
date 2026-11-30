@@ -10,6 +10,8 @@ import {
   type StudentState,
 } from '@/lib/entitlementsClient';
 
+import { Check } from 'lucide-react';
+
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -78,13 +80,76 @@ function PlanPill({ tier }: { tier: PlanTier }) {
  * painel NUNCA renderizava e não havia caminho de compra no app.
  * A condição certa é o tier: quem não é premium vê a compra.
  */
+/**
+ * Uma opção de plano selecionável: a LINHA INTEIRA é o alvo do toque
+ * (nada de botãozinho h-8), com estado de seleção visível (fundo navy +
+ * bolinha marcada). Tocar só seleciona — nunca dispara rede.
+ */
+function PlanOption({
+  active,
+  onSelect,
+  title,
+  subtitle,
+}: {
+  active: boolean;
+  onSelect: () => void;
+  title: string;
+  subtitle: string;
+}) {
+  return (
+    <button
+      type="button"
+      role="radio"
+      aria-checked={active}
+      onClick={onSelect}
+      className={[
+        'flex min-h-[56px] w-full items-center gap-3 rounded-xl border px-3 py-3 text-left transition-colors',
+        active
+          ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+          : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]',
+      ].join(' ')}
+    >
+      <span
+        className={[
+          'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border',
+          active
+            ? 'border-white bg-white text-[#0b1e3a]'
+            : 'border-[#94a3b8] text-transparent',
+        ].join(' ')}
+      >
+        <Check className="h-3 w-3" strokeWidth={3.5} />
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block text-sm font-semibold">{title}</span>
+        <span
+          className={`block text-xs ${active ? 'text-white/75' : 'text-[#64748b]'}`}
+        >
+          {subtitle}
+        </span>
+      </span>
+    </button>
+  );
+}
+
 function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
   const { t } = useLang();
-  const [loading, setLoading] = useState<'one-time' | 'monthly' | null>(null);
+  // Correção (30/nov/2026 — bug do Douglas, no tablet): antes eram dois
+  // botões de compra independentes, sem NENHUM estado de seleção. O
+  // botão do passe único é navy cheio (parece "o marcado" de fábrica) e
+  // o mensal é outline; tocar no mensal não selecionava coisa alguma —
+  // disparava o checkout na hora e o `disabled={loading !== null}`
+  // travava os DOIS botões enquanto a rede não respondia, com o único
+  // feedback sendo o texto trocar pra "Saving…". Em tablet/rede lenta,
+  // o toque parecia morto. Agora é selecionar-e-continuar: tocar numa
+  // opção só muda o estado local (instantâneo, alvo grande, nunca
+  // desabilitado) e UM botão de continuar cobra a opção selecionada.
+  const [plan, setPlan] = useState<'one-time' | 'monthly'>('one-time');
+  const [loading, setLoading] = useState(false);
   const [err, setErr] = useState<string | null>(null);
 
-  async function buy(monthly: boolean) {
-    setLoading(monthly ? 'monthly' : 'one-time');
+  async function buy() {
+    const monthly = plan === 'monthly';
+    setLoading(true);
     setErr(null);
     try {
       const res = await fetch('/api/checkout', {
@@ -102,7 +167,7 @@ function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
       window.location.href = data.url as string;
     } catch (e: any) {
       setErr(String(e?.message || e));
-      setLoading(null);
+      setLoading(false);
     }
   }
 
@@ -110,28 +175,34 @@ function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
     <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
       <div className="mb-2 text-xs text-[#64748b]">{t('plChoosePlan')}</div>
 
-      <div className="flex flex-wrap items-center gap-2">
-        <Button
-          size="sm"
-          className="border border-[#d7dee8] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
-          onClick={() => buy(false)}
-          disabled={loading !== null}
-        >
-          {loading === 'one-time' ? t('plSaving') : `${t('plFoundingPass')} — ${ONE_TIME_PRICE[licenseId]}`}
-        </Button>
-
-        <Button
-          size="sm"
-          variant="outline"
-          className="border-[#d97706] bg-white font-semibold text-[#b45309] hover:bg-[#fef3c7]"
-          onClick={() => buy(true)}
-          disabled={loading !== null}
-        >
-          {loading === 'monthly'
-            ? t('plSaving')
-            : `${t('stMonthly')} — ${MONTHLY_PRICE[licenseId]}${t('stPerMonth')}`}
-        </Button>
+      <div className="space-y-2" role="radiogroup" aria-label={t('plChoosePlan')}>
+        <PlanOption
+          active={plan === 'one-time'}
+          onSelect={() => setPlan('one-time')}
+          title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[licenseId]}`}
+          subtitle={t('prSub99')}
+        />
+        <PlanOption
+          active={plan === 'monthly'}
+          onSelect={() => setPlan('monthly')}
+          title={`${t('stMonthly')} — ${MONTHLY_PRICE[licenseId]}${t('stPerMonth')}`}
+          subtitle={t('acnPlanMonthly')}
+        />
       </div>
+
+      <Button
+        className="mt-3 w-full border border-[#d97706] bg-[#d97706] font-semibold text-white hover:bg-[#b45309]"
+        onClick={buy}
+        disabled={loading}
+      >
+        {loading
+          ? t('plSaving')
+          : `${t('plContinuePayment')} — ${
+              plan === 'monthly'
+                ? `${MONTHLY_PRICE[licenseId]}${t('stPerMonth')}`
+                : ONE_TIME_PRICE[licenseId]
+            }`}
+      </Button>
 
       <div className="mt-2 text-xs text-[#64748b]">{t('plBuyNote')}</div>
 
