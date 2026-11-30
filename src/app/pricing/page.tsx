@@ -437,8 +437,10 @@ export default function PricingPage() {
           {t('foundingEndsNote')}
         </p>
 
-        {/* FAA One (LIVE 30/nov/2026) — seção própria, mesmo molde de
-            preços do AME (espelho aprovado no lançamento). */}
+        {/* FAA One (LIVE 30/nov/2026) — seção própria. Preços aprovados
+            pelo Charles em 30/nov/2026 (âncora no mercado dos EUA, em
+            CAD): prova avulsa é COMPRA ÚNICA (sem mensal — o cartão não
+            mostra seletor de forma); o mensal mora só no pacote A&P. */}
         <div className="space-y-4 pt-2">
           <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
             {t('prFaaHeading')}
@@ -447,9 +449,8 @@ export default function PricingPage() {
             <BuyPlanCard
               kind="faa-licence"
               title={t('hmPlanFaaLicence')}
-              save={t('prSaveLicence')}
+              save={t('prSaveFaaLicence')}
               subtitle={t('prSub99')}
-              monthlyHint={t('prOrMonthly1199')}
               features={[
                 t('prFaaF1'),
                 t('prFaaF2'),
@@ -460,9 +461,9 @@ export default function PricingPage() {
             <BuyPlanCard
               kind="faa-bundle"
               title={t('hmPlanFaaBundle')}
-              save={t('prSaveBundle')}
+              save={t('prSaveFaaBundle')}
               subtitle={t('prSub199')}
-              monthlyHint={t('prOrMonthly2199')}
+              monthlyHint={t('prOrMonthlyFaaBundle')}
               highlight
               features={[
                 t('prFaaB1'),

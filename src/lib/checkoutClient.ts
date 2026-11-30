@@ -14,7 +14,11 @@ export type CheckoutProduct =
   | 'bundle'
   | 'logbook'
   // FAA One (LIVE 30/nov/2026): um passe por prova escrita + o pacote
-  // A&P. Preços ESPELHAM o AME One (decisão registrada no backlog).
+  // A&P. Preços APROVADOS pelo Charles em 30/nov/2026, ancorados no
+  // mercado dos EUA e cobrados em CAD (substituem o espelho do AME do
+  // lançamento): prova avulsa fundador C$36,40 / regular C$47,20;
+  // pacote fundador C$94,40 / regular C$122,40; mensal SÓ no pacote
+  // (fundador C$13,20 / regular C$17,20) — prova avulsa é compra única.
   | 'faa-general'
   | 'faa-airframe'
   | 'faa-powerplant'
@@ -45,10 +49,10 @@ export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
   regs: 'C$38.20',
   bundle: 'C$198.40',
   logbook: 'C$48.20',
-  'faa-general': 'C$98.40',
-  'faa-airframe': 'C$98.40',
-  'faa-powerplant': 'C$98.40',
-  'faa-bundle': 'C$198.40',
+  'faa-general': 'C$36.40',
+  'faa-airframe': 'C$36.40',
+  'faa-powerplant': 'C$36.40',
+  'faa-bundle': 'C$94.40',
 };
 
 // Preço regular do passe único (riscado ao lado do fundador). Logbook
@@ -60,15 +64,18 @@ export const REGULAR_PRICE: Partial<Record<CheckoutProduct, string>> = {
   balloons: 'C$48.40',
   regs: 'C$48.40',
   bundle: 'C$248.20',
-  'faa-general': 'C$128.20',
-  'faa-airframe': 'C$128.20',
-  'faa-powerplant': 'C$128.20',
-  'faa-bundle': 'C$248.20',
+  'faa-general': 'C$47.20',
+  'faa-airframe': 'C$47.20',
+  'faa-powerplant': 'C$47.20',
+  'faa-bundle': 'C$122.40',
 };
 
-// Mensal fundador — só licenças e bundle. FAM é compra única e o
+// Mensal fundador — licenças AME e os bundles. FAM é compra única e o
 // logbook já é assinatura anual: nenhum dos dois tem mensal (o
-// /api/checkout rejeita 'monthly' pra eles).
+// /api/checkout rejeita 'monthly' pra eles). FAA One: o mensal é SÓ o
+// pacote A&P (as 3 provas juntas, C$13,20) — as provas avulsas NÃO têm
+// mensal (decisão do Charles, 30/nov/2026), por isso não estão no mapa:
+// hasMonthly() falso esconde a opção na UI e o servidor rejeita.
 export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = {
   m: 'C$11.20',
   e: 'C$11.20',
@@ -76,10 +83,7 @@ export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = {
   balloons: 'C$4.40',
   regs: 'C$4.40',
   bundle: 'C$21.20',
-  'faa-general': 'C$11.20',
-  'faa-airframe': 'C$11.20',
-  'faa-powerplant': 'C$11.20',
-  'faa-bundle': 'C$21.20',
+  'faa-bundle': 'C$13.20',
 };
 
 export function hasMonthly(product: CheckoutProduct): boolean {

@@ -7,6 +7,7 @@ import { useLang } from '@/lib/i18n';
 import {
   MONTHLY_PRICE,
   ONE_TIME_PRICE,
+  hasMonthly,
   startCheckout,
 } from '@/lib/checkoutClient';
 import {
@@ -141,12 +142,17 @@ function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
   const [plan, setPlan] = useState<'one-time' | 'monthly'>('one-time');
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState<string | null>(null);
+  // Produtos sem mensal (provas avulsas do FAA One — decisão do Charles,
+  // 30/nov/2026: mensal só no pacote A&P) mostram SÓ o passe único; o
+  // mapa MONTHLY_PRICE é a fonte (hasMonthly), igual à revisão de compra.
+  const monthlyAvailable = hasMonthly(licenseId);
+  const effPlan = monthlyAvailable ? plan : 'one-time';
 
   async function buy() {
     setLoading(true);
     setErr(null);
     try {
-      const url = await startCheckout(licenseId, plan);
+      const url = await startCheckout(licenseId, effPlan);
       window.location.href = url;
     } catch (e: any) {
       setErr(String(e?.message || t('plCheckoutError')));
@@ -160,17 +166,19 @@ function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
 
       <div className="space-y-2" role="radiogroup" aria-label={t('plChoosePlan')}>
         <PlanOption
-          active={plan === 'one-time'}
+          active={effPlan === 'one-time'}
           onSelect={() => setPlan('one-time')}
           title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[licenseId]}`}
           subtitle={t('plOneTimeLabel')}
         />
-        <PlanOption
-          active={plan === 'monthly'}
-          onSelect={() => setPlan('monthly')}
-          title={`${t('stMonthly')} — ${MONTHLY_PRICE[licenseId]}${t('stPerMonth')}`}
-          subtitle={t('acnPlanMonthly')}
-        />
+        {monthlyAvailable && (
+          <PlanOption
+            active={effPlan === 'monthly'}
+            onSelect={() => setPlan('monthly')}
+            title={`${t('stMonthly')} — ${MONTHLY_PRICE[licenseId]}${t('stPerMonth')}`}
+            subtitle={t('acnPlanMonthly')}
+          />
+        )}
       </div>
 
       <Button
@@ -181,7 +189,7 @@ function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
         {loading
           ? t('plSaving')
           : `${t('plContinuePayment')} — ${
-              plan === 'monthly'
+              effPlan === 'monthly'
                 ? `${MONTHLY_PRICE[licenseId]}${t('stPerMonth')}`
                 : ONE_TIME_PRICE[licenseId]
             }`}

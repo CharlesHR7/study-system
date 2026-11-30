@@ -26,9 +26,10 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   'fam-b727': 'STRIPE_PRICE_FAM_B727',
   'fam-a350': 'STRIPE_PRICE_FAM_A350',
   // FAA One (LIVE 30/nov/2026): um passe por prova escrita + o pacote
-  // A&P (as três). Espelha os preços do AME One (fundador C$98,40 /
-  // regular C$128,20 por prova; pacote C$198,40 / C$248,20 — decisão de
-  // espelhar registrada no upgrade-backlog). Sem a env definida, o
+  // A&P (as três). Preços APROVADOS pelo Charles em 30/nov/2026,
+  // ancorados no mercado dos EUA e cobrados em CAD (substituem o
+  // espelho do AME do lançamento): fundador C$36,40 / regular C$47,20
+  // por prova; pacote C$94,40 / C$122,40. Sem a env definida, o
   // checkout responde "price not configured" (degrada bem, padrão FAM).
   'faa-general': 'STRIPE_PRICE_FAA_GENERAL',
   'faa-airframe': 'STRIPE_PRICE_FAA_AIRFRAME',
@@ -52,11 +53,10 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   balloons: 'STRIPE_PRICE_BALLOONS_MONTHLY',
   regs: 'STRIPE_PRICE_REGS_MONTHLY',
   bundle: 'STRIPE_PRICE_BUNDLE_MONTHLY',
-  // FAA One mensal fundador (espelho do AME: C$11,20 por prova,
-  // C$21,20 o pacote A&P).
-  'faa-general': 'STRIPE_PRICE_FAA_GENERAL_MONTHLY',
-  'faa-airframe': 'STRIPE_PRICE_FAA_AIRFRAME_MONTHLY',
-  'faa-powerplant': 'STRIPE_PRICE_FAA_POWERPLANT_MONTHLY',
+  // FAA One: mensal SÓ no pacote A&P (fundador C$13,20 / regular
+  // C$17,20) — as provas avulsas são compra única, sem env mensal
+  // (decisão do Charles, 30/nov/2026). Pedido 'monthly' pra prova
+  // avulsa cai no "Monthly plan is not available for this product".
   'faa-bundle': 'STRIPE_PRICE_FAA_BUNDLE_MONTHLY',
 };
 
