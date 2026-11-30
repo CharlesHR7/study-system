@@ -6,6 +6,7 @@ import { Hammer, FileText, BookOpen, ClipboardList, ShieldCheck } from 'lucide-r
 
 import { ROUTES } from '@/lib/routes';
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import CompassEntryCard from '@/components/compass/CompassEntryCard';
 
 import {
   Card,
@@ -103,6 +104,12 @@ export default function SMenuPage() {
           icon={<ShieldCheck className="h-4 w-4 text-[#0d213f]" />}
         />
       </section>
+
+      {/* Bússola / Compass — entrada única deste mundo */}
+      <CompassEntryCard
+        world="s"
+        blurb="Illustrated guides for the S subjects — Standard Practices and the Structures Rating, included in the S pass."
+      />
 
       {/* Study note */}
       <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">

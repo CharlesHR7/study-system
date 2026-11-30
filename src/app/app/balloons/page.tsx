@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Wind, FileText, BookOpen, ClipboardList } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import CompassEntryCard from '@/components/compass/CompassEntryCard';
 
 import {
   Card,
@@ -125,6 +126,12 @@ export default function BalloonsMenuPage() {
           </Card>
         </Link>
       </div>
+
+      {/* Bússola / Compass — entrada única deste mundo */}
+      <CompassEntryCard
+        world="balloons"
+        blurb="The illustrated guide for BREGS — included in the Balloons pass."
+      />
 
       {/* Study note */}
       <Card className="relative overflow-hidden rounded-[30px] border-[#d7dee8] bg-[#f7f8fa] backdrop-blur-md">

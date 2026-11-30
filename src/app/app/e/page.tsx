@@ -6,6 +6,7 @@ import { Radio, BookOpen, ClipboardList, FileText, ShieldCheck } from 'lucide-re
 
 import { ROUTES } from '@/lib/routes';
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import CompassEntryCard from '@/components/compass/CompassEntryCard';
 
 import {
   Card,
@@ -108,6 +109,12 @@ export default function EMenuPage() {
           icon={<ShieldCheck className="h-4 w-4 text-[#0d213f]" />}
         />
       </section>
+
+      {/* Bússola / Compass — entrada única deste mundo */}
+      <CompassEntryCard
+        world="e"
+        blurb="Illustrated guides for the E subjects — Standard Practices and the Avionics Rating, included in the E pass."
+      />
 
       {/* Study note */}
       <Card className={glassCard}>

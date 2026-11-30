@@ -111,6 +111,12 @@ export const ROUTES = {
   // Ranking por licença (Top 10 de mérito por mundo) — o troféu da
   // barra superior do app leva pra cá.
   ranking: '/app/ranking',
+  // Bússola / Compass: guias ilustrados por assunto (agência → licença →
+  // assunto). Incluída no passe da licença; piloto de Standard Practices
+  // da Licença M é amostra aberta. Ver lib/compass.ts.
+  compassWorld: (world: string) => `/app/compass/${world}` as const,
+  compassSubject: (world: string, subject: string) =>
+    `/app/compass/${world}/${subject}` as const,
   // "Meus Planos" mora DENTRO de Minha Conta (a seção PlansSection tem
   // id="plans" na página da conta). Links antigos pra /app/hub#plans são
   // redirecionados pela própria página do hub.

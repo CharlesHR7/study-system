@@ -16,6 +16,7 @@ import {
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import CompassEntryCard from '@/components/compass/CompassEntryCard';
 import { ROUTES } from '@/lib/routes';
 
 export default function MMenuPage() {
@@ -130,6 +131,12 @@ export default function MMenuPage() {
           />
         </div>
       </section>
+
+      {/* Bússola / Compass — entrada única deste mundo */}
+      <CompassEntryCard
+        world="m"
+        blurb="Start with the free Standard Practices sample — Airframe and Powerplant guides are included in the M pass."
+      />
 
       {/* Small note */}
       <section>
