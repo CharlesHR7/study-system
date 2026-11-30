@@ -14,6 +14,8 @@ import {
   type StudentState,
 } from '@/lib/entitlementsClient';
 import SafetyWireDiagram from '@/components/compass/SafetyWireDiagram';
+import FlightControlsDiagram from '@/components/compass/FlightControlsDiagram';
+import FourStrokeDiagram from '@/components/compass/FourStrokeDiagram';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -197,9 +199,17 @@ export default function CompassSubjectClient({
           {content.howWorks.map((p, i) => (
             <p key={i}>{p}</p>
           ))}
-          {content.illustration === 'safety-wire' && (
+          {content.illustration && (
             <figure className="pt-2">
-              <SafetyWireDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
+              {content.illustration === 'safety-wire' && (
+                <SafetyWireDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
+              )}
+              {content.illustration === 'flight-controls' && (
+                <FlightControlsDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
+              )}
+              {content.illustration === 'four-stroke' && (
+                <FourStrokeDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
+              )}
               {content.illustrationCaption && (
                 <figcaption className="mt-2 text-xs text-[#64748b]">
                   {content.illustrationCaption}
