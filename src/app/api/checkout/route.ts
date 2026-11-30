@@ -57,6 +57,10 @@ export async function POST(req: NextRequest) {
   const checkout = await stripe.checkout.sessions.create({
     mode,
     line_items: [{ price, quantity: 1 }],
+    // Campo de código promocional no Stripe: é onde os cupons do Hub
+    // One (emitidos pelo admin contra o saldo de pontos do usuário)
+    // são aplicados na compra (30/nov/2026).
+    allow_promotion_codes: true,
     success_url: `${appUrl}/app/hub?checkout=success`,
     cancel_url: `${appUrl}/pricing?checkout=cancelled`,
     metadata: { userId: session.userId, licence, planType },

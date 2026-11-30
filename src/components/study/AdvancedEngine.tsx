@@ -871,6 +871,16 @@ function AdvancedEngine({
     setIsTimerRunning(false);
   }, []);
 
+  // Aviso de limite com CAMINHO de compra (30/nov/2026): antes era um
+  // alert() seco — o aluno batia no teto e não tinha pra onde ir.
+  // Agora o aviso oferece a ida pra Minha Conta → Meus planos, onde o
+  // BuyPlan (selecionar-e-continuar) vende o passe daquela licença.
+  const offerUpgrade = (message: string) => {
+    if (window.confirm(`${message}\n\nSee plans?`)) {
+      window.location.href = ROUTES.plans;
+    }
+  };
+
   const handleStartQuiz = (modeToUse: 'flashcard' | 'practice' | 'test') => {
     if (sections.length === 0) {
       alert('This module has no sections configured yet.');
@@ -897,7 +907,7 @@ function AdvancedEngine({
         const used = readUsage('flashcards');
         const remaining = caps.flashcardsPerDay - used;
         if (Number.isFinite(remaining) && remaining <= 0) {
-          alert('Flashcards limit reached for today. Upgrade your plan to study unlimited.');
+          offerUpgrade('Flashcards limit reached for today. Upgrade your plan to study unlimited.');
           return;
         }
         // Consume by deck size (perceived experience)
@@ -907,7 +917,7 @@ function AdvancedEngine({
       if (modeToUse === 'practice') {
         const used = readUsage('practice');
         if (used >= caps.practicePerDay) {
-          alert('Practice limit reached for today. Upgrade your plan for unlimited practice.');
+          offerUpgrade('Practice limit reached for today. Upgrade your plan for unlimited practice.');
           return;
         }
         writeUsage('practice', used + 1);
@@ -915,7 +925,7 @@ function AdvancedEngine({
       if (modeToUse === 'test') {
         const used = readUsage('test');
         if (used >= caps.testsPerWeek) {
-          alert('Test limit reached for this week. Upgrade your plan for more tests.');
+          offerUpgrade('Test limit reached for this week. Upgrade your plan for more tests.');
           return;
         }
         writeUsage('test', used + 1);
