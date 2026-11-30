@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -14,6 +15,16 @@ import {
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
+import {
+  MONTHLY_PRICE,
+  ONE_TIME_PRICE,
+  REGULAR_PRICE,
+  checkoutReviewHref,
+  hasMonthly,
+  type CheckoutPlan,
+  type CheckoutProduct,
+} from '@/lib/checkoutClient';
+import { PlanOption } from '@/components/student/PlansSection';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
@@ -38,6 +49,7 @@ function Plan({
   monthly,
   features,
   highlight,
+  footer,
 }: {
   title: string;
   price: string;
@@ -47,6 +59,7 @@ function Plan({
   monthly?: string;
   features: string[];
   highlight?: boolean;
+  footer?: React.ReactNode;
 }) {
   return (
     <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
@@ -76,6 +89,141 @@ function Plan({
             <Feature key={f}>{f}</Feature>
           ))}
         </div>
+        {footer}
+      </div>
+    </GlassCard>
+  );
+}
+
+/**
+ * Cartão COMPRÁVEL (30/nov/2026): a escolha acontece AQUI, na página —
+ * no cartão da licença, QUAL licença (M/E/S); onde existe mensal, a
+ * forma (único × mensal) — e o preço exibido acompanha a seleção. O
+ * botão Buy carrega EXATAMENTE essa seleção (produto + forma) pra
+ * revisão de compra (/app/checkout), passando por registro/login se
+ * precisar. Antes os cartões eram vitrine pura: preço e features sem
+ * NENHUM botão — não havia o que "selecionar" (a raiz do relato do
+ * Douglas). Rótulos explícitos por regra do dono: único = "One-time ·
+ * 12 months access" (não é vitalício); mensal = assinatura que renova.
+ */
+function BuyPlanCard({
+  kind,
+  title,
+  save,
+  subtitle,
+  monthlyHint,
+  features,
+  highlight,
+}: {
+  kind: 'licence' | 'bundle' | 'regs' | 'balloons' | 'logbook';
+  title: string;
+  save?: string;
+  subtitle: string;
+  monthlyHint?: string;
+  features: string[];
+  highlight?: boolean;
+}) {
+  const { t } = useLang();
+  const [licence, setLicence] = useState<CheckoutProduct>('m');
+  const [plan, setPlan] = useState<CheckoutPlan>('one-time');
+
+  const product: CheckoutProduct = kind === 'licence' ? licence : kind;
+  const monthlyAvailable = hasMonthly(product);
+  const effPlan: CheckoutPlan = monthlyAvailable ? plan : 'one-time';
+  const price =
+    effPlan === 'monthly'
+      ? `${MONTHLY_PRICE[product]}${t('stPerMonth')}`
+      : kind === 'logbook'
+        ? `${ONE_TIME_PRICE[product]} ${t('prPerYear')}`
+        : ONE_TIME_PRICE[product];
+  const regular = effPlan === 'one-time' ? REGULAR_PRICE[product] : undefined;
+
+  return (
+    <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
+      <div className="p-7 space-y-3">
+        <div className="flex items-start justify-between gap-3">
+          <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
+          {save ? (
+            <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
+              {save}
+            </span>
+          ) : null}
+        </div>
+
+        {kind === 'licence' && (
+          <div className="flex gap-2" role="radiogroup" aria-label={t('coChooseProduct')}>
+            {(['m', 'e', 's'] as const).map((k) => (
+              <button
+                key={k}
+                type="button"
+                role="radio"
+                aria-checked={licence === k}
+                onClick={() => setLicence(k)}
+                className={[
+                  'h-10 flex-1 rounded-xl border text-sm font-bold transition-colors',
+                  licence === k
+                    ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+                    : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]',
+                ].join(' ')}
+              >
+                {k.toUpperCase()}
+              </button>
+            ))}
+          </div>
+        )}
+
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+          <span className="font-mono text-3xl font-bold text-[#0d213f]">{price}</span>
+          {regular ? (
+            <s className="text-base font-medium text-[#94a3b8]">{regular}</s>
+          ) : null}
+        </div>
+
+        <div>
+          {effPlan === 'monthly' ? (
+            <div className="text-sm font-semibold text-[#b45309]">
+              {t('acnPlanMonthly')}
+            </div>
+          ) : (
+            <>
+              <div className="text-[#64748b] text-sm">{subtitle}</div>
+              {monthlyHint ? (
+                <div className="text-sm font-semibold text-[#b45309] mt-0.5">
+                  {monthlyHint}
+                </div>
+              ) : null}
+            </>
+          )}
+        </div>
+
+        {monthlyAvailable && (
+          <div className="space-y-2" role="radiogroup" aria-label={t('plChoosePlan')}>
+            <PlanOption
+              active={effPlan === 'one-time'}
+              onSelect={() => setPlan('one-time')}
+              title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[product]}`}
+              subtitle={t('plOneTimeLabel')}
+            />
+            <PlanOption
+              active={effPlan === 'monthly'}
+              onSelect={() => setPlan('monthly')}
+              title={`${t('stMonthly')} — ${MONTHLY_PRICE[product]}${t('stPerMonth')}`}
+              subtitle={t('acnPlanMonthly')}
+            />
+          </div>
+        )}
+
+        <div className="space-y-2.5">
+          {features.map((f) => (
+            <Feature key={f}>{f}</Feature>
+          ))}
+        </div>
+
+        <Button asChild className="btn-amber w-full">
+          <Link href={checkoutReviewHref(product, effPlan)}>
+            {t('prBuy')} — {price}
+          </Link>
+        </Button>
       </div>
     </GlassCard>
   );
@@ -174,15 +322,15 @@ export default function PricingPage() {
           </GlassCard>
         </div>
 
-        {/* Plans */}
+        {/* Plans — cartões compráveis: seleção NA página + botão Buy
+            que carrega a seleção pra revisão de compra. */}
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
-          <Plan
+          <BuyPlanCard
+            kind="licence"
             title={t('hmPlanLicence')}
-            price="C$98.40"
-            regularPrice="C$128.20"
             save={t('prSaveLicence')}
             subtitle={t('prSub99')}
-            monthly={t('prOrMonthly1199')}
+            monthlyHint={t('prOrMonthly1199')}
             features={[
               t('prF1'),
               t('prF2'),
@@ -190,13 +338,12 @@ export default function PricingPage() {
               t('prF4'),
             ]}
           />
-          <Plan
+          <BuyPlanCard
+            kind="bundle"
             title={t('hmPlanBundle')}
-            price="C$198.40"
-            regularPrice="C$248.20"
             save={t('prSaveBundle')}
             subtitle={t('prSub199')}
-            monthly={t('prOrMonthly2199')}
+            monthlyHint={t('prOrMonthly2199')}
             highlight
             features={[
               t('prF5'),
@@ -205,35 +352,33 @@ export default function PricingPage() {
               t('prF8'),
             ]}
           />
-          <Plan
+          <BuyPlanCard
+            kind="regs"
             title={t('hmPlanRegs')}
-            price="C$38.20"
-            regularPrice="C$48.40"
             save={t('prSaveSmall')}
             subtitle={t('prSub39')}
-            monthly={t('prOrMonthly499')}
+            monthlyHint={t('prOrMonthly499')}
             features={[
               t('prF9'),
               t('prF10'),
               t('prF11'),
             ]}
           />
-          <Plan
+          <BuyPlanCard
+            kind="balloons"
             title={t('hmPlanBalloons')}
-            price="C$38.20"
-            regularPrice="C$48.40"
             save={t('prSaveSmall')}
             subtitle={t('prSub39')}
-            monthly={t('prOrMonthly499')}
+            monthlyHint={t('prOrMonthly499')}
             features={[
               t('prF12'),
               t('prF2'),
               t('prF11'),
             ]}
           />
-          <Plan
+          <BuyPlanCard
+            kind="logbook"
             title={t('hmPlanLogbook')}
-            price={`C$48.20 ${t('prPerYear')}`}
             subtitle={t('prSubLogbook')}
             features={[
               t('prF13'),
@@ -250,6 +395,11 @@ export default function PricingPage() {
               t('prF17'),
               t('prF18'),
             ]}
+            footer={
+              <Button asChild variant="outline" className="btn-outline-light w-full">
+                <Link href={ROUTES.register}>{t('prCreate')}</Link>
+              </Button>
+            }
           />
         </div>
 

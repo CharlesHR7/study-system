@@ -68,7 +68,14 @@ export async function GET(req: NextRequest) {
   // mais direto dentro do AME One (Charles, 2026-11-29).
   const expiresAt = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30);
   const session = await prisma.session.create({ data: { userId: user.id, expiresAt } });
-  const res = NextResponse.redirect(`${appUrl}/app`);
+  // Destino pós-login guardado no início do fluxo (ex.: a revisão de
+  // compra de um botão Buy) — sem ele, o destino é a ante-sala.
+  const nextCookie = req.cookies.get('google_oauth_next')?.value;
+  const next =
+    nextCookie && nextCookie.startsWith('/') && !nextCookie.startsWith('//')
+      ? nextCookie
+      : null;
+  const res = NextResponse.redirect(next ? `${appUrl}${next}` : `${appUrl}/app`);
   res.cookies.set('ameone_session', signSessionId(session.id), {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
@@ -77,5 +84,6 @@ export async function GET(req: NextRequest) {
     expires: expiresAt,
   });
   res.cookies.delete('google_oauth_state');
+  res.cookies.delete('google_oauth_next');
   return res;
 }

@@ -1,9 +1,9 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { Suspense, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { useRouter } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -18,9 +18,20 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 
-export default function RegisterPage() {
+function RegisterPageForm() {
   const { t } = useLang();
   const router = useRouter();
+  const searchParams = useSearchParams();
+
+  // Destino pós-conta (30/nov/2026): quem veio de um botão Buy cai de
+  // volta na revisão de compra (/app/checkout?product=…&plan=…) depois
+  // de criar a conta — o `next` que o middleware pôs no login atravessa
+  // o registro. Só caminhos internos (começa com '/', sem '//').
+  const nextParam = searchParams?.get('next');
+  const next =
+    nextParam && nextParam.startsWith('/') && !nextParam.startsWith('//')
+      ? nextParam
+      : null;
 
   const [email, setEmail] = useState('');
   const [username, setUsername] = useState('');
@@ -61,7 +72,7 @@ export default function RegisterPage() {
     }
 
     // ✅ user is logged in automatically after register
-    router.push(ROUTES.appHome);
+    router.push(next || ROUTES.appHome);
   }
 
   return (
@@ -129,7 +140,7 @@ export default function RegisterPage() {
             <div className="flex items-center justify-between text-sm pt-2">
               <Link
                 className="text-[#1d4ed8] hover:underline underline-offset-4"
-                href={ROUTES.login}
+                href={next ? `${ROUTES.login}?next=${encodeURIComponent(next)}` : ROUTES.login}
               >
                 {t('auHaveAccount')}
               </Link>
@@ -145,5 +156,13 @@ export default function RegisterPage() {
         </CardContent>
       </Card>
     </div>
+  );
+}
+
+export default function RegisterPage() {
+  return (
+    <Suspense fallback={null}>
+      <RegisterPageForm />
+    </Suspense>
   );
 }

@@ -5,6 +5,11 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import {
+  MONTHLY_PRICE,
+  ONE_TIME_PRICE,
+  startCheckout,
+} from '@/lib/checkoutClient';
+import {
   getLicenseExperience,
   getStudentState,
   type StudentState,
@@ -23,25 +28,10 @@ type LicenseId = 'regs' | 'm' | 'e' | 's' | 'balloons';
 type BuyTarget = LicenseId | 'bundle';
 type PlanTier = 'basic' | 'standard' | 'premium';
 
-// Preços FUNDADOR exibidos nos botões (espelham os price IDs configurados
-// no servidor/Vercel — o valor cobrado é sempre o do Stripe).
-const ONE_TIME_PRICE: Record<BuyTarget, string> = {
-  m: 'C$98.40',
-  e: 'C$98.40',
-  s: 'C$98.40',
-  balloons: 'C$38.20',
-  regs: 'C$38.20',
-  bundle: 'C$198.40',
-};
-
-const MONTHLY_PRICE: Record<BuyTarget, string> = {
-  m: 'C$11.20',
-  e: 'C$11.20',
-  s: 'C$11.20',
-  balloons: 'C$4.40',
-  regs: 'C$4.40',
-  bundle: 'C$21.20',
-};
+// Preços FUNDADOR exibidos e a chamada ao /api/checkout moram em
+// @/lib/checkoutClient (fonte única, compartilhada com /pricing e com
+// a revisão de compra /app/checkout) — o valor cobrado é sempre o do
+// Stripe.
 
 // Licence homes (kept in the data model; navigation to them lives on
 // the Study Hub cards — the plans cards below carry no nav buttons, one
@@ -85,7 +75,7 @@ function PlanPill({ tier }: { tier: PlanTier }) {
  * (nada de botãozinho h-8), com estado de seleção visível (fundo navy +
  * bolinha marcada). Tocar só seleciona — nunca dispara rede.
  */
-function PlanOption({
+export function PlanOption({
   active,
   onSelect,
   title,
@@ -148,25 +138,13 @@ function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
   const [err, setErr] = useState<string | null>(null);
 
   async function buy() {
-    const monthly = plan === 'monthly';
     setLoading(true);
     setErr(null);
     try {
-      const res = await fetch('/api/checkout', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({
-          licence: licenseId,
-          plan: monthly ? 'monthly' : 'one-time',
-        }),
-      });
-      const data = await res.json().catch(() => null);
-      if (!res.ok || !data?.url) {
-        throw new Error(data?.error || t('plCheckoutError'));
-      }
-      window.location.href = data.url as string;
+      const url = await startCheckout(licenseId, plan);
+      window.location.href = url;
     } catch (e: any) {
-      setErr(String(e?.message || e));
+      setErr(String(e?.message || t('plCheckoutError')));
       setLoading(false);
     }
   }
@@ -180,7 +158,7 @@ function BuyPlan({ licenseId }: { licenseId: BuyTarget }) {
           active={plan === 'one-time'}
           onSelect={() => setPlan('one-time')}
           title={`${t('plFoundingPass')} — ${ONE_TIME_PRICE[licenseId]}`}
-          subtitle={t('prSub99')}
+          subtitle={t('plOneTimeLabel')}
         />
         <PlanOption
           active={plan === 'monthly'}

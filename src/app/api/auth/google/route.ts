@@ -9,6 +9,15 @@ export async function GET(req: Request) {
     return NextResponse.redirect(`${appUrl}/auth/login?error=google_not_configured`);
   }
   const state = crypto.randomBytes(16).toString('hex');
+  // Destino pós-login opcional (?next=/app/checkout?product=…): vai num
+  // cookie e o callback devolve o usuário pra lá — é o que faz a
+  // intenção de compra sobreviver ao login com Google (30/nov/2026).
+  // Só caminhos internos.
+  const nextParam = new URL(req.url).searchParams.get('next');
+  const next =
+    nextParam && nextParam.startsWith('/') && !nextParam.startsWith('//')
+      ? nextParam
+      : null;
   const url = new URL('https://accounts.google.com/o/oauth2/v2/auth');
   url.searchParams.set('client_id', clientId);
   url.searchParams.set('redirect_uri', `${appUrl}/api/auth/google/callback`);
@@ -20,5 +29,10 @@ export async function GET(req: Request) {
   res.cookies.set('google_oauth_state', state, {
     httpOnly: true, sameSite: 'lax', path: '/', maxAge: 600,
   });
+  if (next) {
+    res.cookies.set('google_oauth_next', next, {
+      httpOnly: true, sameSite: 'lax', path: '/', maxAge: 600,
+    });
+  }
   return res;
 }

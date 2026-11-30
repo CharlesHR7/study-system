@@ -127,7 +127,11 @@ function LoginPageForm() {
               </Link>
               <Link
                 className="text-[#1d4ed8] hover:underline underline-offset-4"
-                href={ROUTES.register}
+                href={
+                  searchParams?.get('next')
+                    ? `${ROUTES.register}?next=${encodeURIComponent(searchParams.get('next') as string)}`
+                    : ROUTES.register
+                }
               >
                 {t('prCreate')}
               </Link>
@@ -141,7 +145,11 @@ function LoginPageForm() {
           </div>
 
           <a
-            href="/api/auth/google"
+            href={
+              searchParams?.get('next')
+                ? `/api/auth/google?next=${encodeURIComponent(searchParams.get('next') as string)}`
+                : '/api/auth/google'
+            }
             className="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-[#d7dee8] bg-white px-4 py-2 text-sm font-medium text-[#0d213f] hover:bg-[#f7f8fa]"
           >
             {t('auGoogle')}
