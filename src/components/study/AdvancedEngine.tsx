@@ -687,6 +687,44 @@ function AdvancedEngine({
     return result;
   };
 
+  // ----------------------------------------------------
+  // Practice inteligente (30/nov/2026 — pedido do dono a partir da
+  // dúvida do Douglas): antes, TODA sessão de prática remontava o deck
+  // na ordem do banco, então o aluno refazia sempre as MESMAS primeiras
+  // questões. Agora a prática ordena por prioridade de estudo, usando
+  // o histórico local por questão (questionScores, neste aparelho):
+  //   1) nunca respondidas (sem entrada no mapa),
+  //   2) já respondidas com saldo de erro (score < 3: cada erro baixa
+  //      1 do padrão 3, cada acerto sobe 1 — < 3 = mais erros que
+  //      acertos naquela questão),
+  //   3) o resto.
+  // Dentro de cada faixa, embaralha (não decorar sequência); as
+  // alternativas já embaralham por questão. SÓ a prática muda:
+  // flashcards seguem o deck na ordem do banco e o TEST mantém o
+  // sorteio balanceado de sempre.
+  // ----------------------------------------------------
+  const orderPracticeDeck = (
+    deck: Question[],
+    scores: QuestionScoreMap,
+  ): Question[] => {
+    const unseen: Question[] = [];
+    const wrongBefore: Question[] = [];
+    const rest: Question[] = [];
+
+    deck.forEach((q) => {
+      const s = scores[q.id];
+      if (s === undefined) unseen.push(q);
+      else if (s < 3) wrongBefore.push(q);
+      else rest.push(q);
+    });
+
+    return [
+      ...shuffleArray(unseen),
+      ...shuffleArray(wrongBefore),
+      ...shuffleArray(rest),
+    ];
+  };
+
   // ✅ TEST builder TC-like: balanceia por section weight,
   // mas dentro de cada section faz mix por tcTopicCode (round-robin)
   const buildTestExamQuestions = (
@@ -907,7 +945,13 @@ function AdvancedEngine({
       setTimeLeft(testQuestions.length * 60);
       setIsTimerRunning(true);
     } else {
-      setQuestions(deck);
+      // Practice entra na ordem inteligente (não vistas → já erradas →
+      // resto); flashcards seguem o deck na ordem do banco.
+      setQuestions(
+        modeToUse === 'practice'
+          ? orderPracticeDeck(deck, questionScores)
+          : deck,
+      );
       setTimeLeft(null);
       setIsTimerRunning(false);
     }
@@ -1050,7 +1094,13 @@ function AdvancedEngine({
       setIsTimerRunning(true);
     } else {
       const deck = buildDeckForSections(selectedSections);
-      setQuestions(deck);
+      // "Repeat practice" também usa a ordem inteligente, já com os
+      // scores atualizados pela sessão que acabou de terminar.
+      setQuestions(
+        studyMode === 'practice'
+          ? orderPracticeDeck(deck, questionScores)
+          : deck,
+      );
       setTimeLeft(null);
       setIsTimerRunning(false);
     }
