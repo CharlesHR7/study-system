@@ -21,6 +21,8 @@ import {
 
 import { ROUTES } from '@/lib/routes';
 import { useLang, LanguageSwitcher } from '@/lib/i18n';
+import { ONE_TIME_PRICE, REGULAR_PRICE } from '@/lib/checkoutClient';
+import { getFamily } from '@/lib/families';
 
 import { Button } from '@/components/ui/button';
 import { CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -109,6 +111,10 @@ function SectionTitle({
 
 export default function HomePage() {
   const { t } = useLang();
+  // Preços da vitrine saem do registro único (lib/families via
+  // checkoutClient) — estágio 0 do Esqueleto da Vitrine: corrigir um
+  // preço é corrigir num lugar só, a landing acompanha sozinha.
+  const famSample = getFamily('fam').products[0];
   return (
     <div className="min-h-screen">
       {/* Header */}
@@ -352,8 +358,8 @@ export default function HomePage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
             <PlanCard
               title={t('hmPlanLicence')}
-              price="C$98.40"
-              regularPrice="C$128.20"
+              price={ONE_TIME_PRICE.m}
+              regularPrice={REGULAR_PRICE.m}
               save={t('prSaveLicence')}
               subtitle={t('prSub99')}
               monthly={t('prOrMonthly1199')}
@@ -361,8 +367,8 @@ export default function HomePage() {
             />
             <PlanCard
               title={t('hmPlanBundle')}
-              price="C$198.40"
-              regularPrice="C$248.20"
+              price={ONE_TIME_PRICE.bundle}
+              regularPrice={REGULAR_PRICE.bundle}
               save={t('prSaveBundle')}
               subtitle={t('prSub199')}
               monthly={t('prOrMonthly2199')}
@@ -371,8 +377,8 @@ export default function HomePage() {
             />
             <PlanCard
               title={t('hmPlanRegs')}
-              price="C$38.20"
-              regularPrice="C$48.40"
+              price={ONE_TIME_PRICE.regs}
+              regularPrice={REGULAR_PRICE.regs}
               save={t('prSaveSmall')}
               subtitle={t('prSub39')}
               monthly={t('prOrMonthly499')}
@@ -380,8 +386,8 @@ export default function HomePage() {
             />
             <PlanCard
               title={t('hmPlanBalloons')}
-              price="C$38.20"
-              regularPrice="C$48.40"
+              price={ONE_TIME_PRICE.balloons}
+              regularPrice={REGULAR_PRICE.balloons}
               save={t('prSaveSmall')}
               subtitle={t('prSub39')}
               monthly={t('prOrMonthly499')}
@@ -389,7 +395,7 @@ export default function HomePage() {
             />
             <PlanCard
               title={t('hmPlanLogbook')}
-              price={`C$48.20 ${t('prPerYear')}`}
+              price={`${ONE_TIME_PRICE.logbook} ${t('prPerYear')}`}
               subtitle={t('prSubLogbook')}
               features={[t('prF13'), t('prF14'), t('prF15')]}
             />
@@ -454,7 +460,7 @@ export default function HomePage() {
           </div>
           <div className="text-center md:text-right space-y-2">
             <div className="font-mono text-3xl font-bold text-[#0d213f]">
-              C$48.20<span className="text-base text-[#64748b]">{t('prPerYear')}</span>
+              {ONE_TIME_PRICE.logbook}<span className="text-base text-[#64748b]">{t('prPerYear')}</span>
             </div>
             <div className="text-xs text-[#64748b]">{t('hmLogIncluded')}</div>
             <Button asChild className="rounded-full bg-[#0b1e3a] text-white hover:bg-[#122e56]">
@@ -510,8 +516,8 @@ export default function HomePage() {
             <div className="w-full md:w-[380px]">
               <PlanCard
                 title={t('hmFamCardTitle')}
-                price="C$28.20"
-                regularPrice="C$38.40"
+                price={famSample.oneTime!.founding}
+                regularPrice={famSample.oneTime!.regular}
                 save={t('prSaveSmall')}
                 subtitle={t('hmFamCardSub')}
                 highlight

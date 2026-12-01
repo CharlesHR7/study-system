@@ -1,9 +1,16 @@
-// Checkout do lado do cliente (30/nov/2026): UMA fonte da verdade pros
-// preços exibidos e UMA chamada ao /api/checkout, compartilhada pela
-// página pública /pricing, pela revisão de compra (/app/checkout) e
-// pelo painel de planos da conta (PlansSection). O valor COBRADO é
-// sempre o do Stripe (price IDs no servidor) — estas strings são só a
-// vitrine, espelhando os IDs configurados.
+// Checkout do lado do cliente (30/nov/2026): os preços exibidos e a
+// chamada ao /api/checkout, compartilhados pela página pública
+// /pricing, pela revisão de compra (/app/checkout) e pelo painel de
+// planos da conta (PlansSection). O valor COBRADO é sempre o do Stripe
+// (price IDs no servidor) — estas strings são só a vitrine.
+//
+// Esqueleto da Vitrine, estágio 0 (30/nov/2026): os mapas abaixo NÃO são
+// mais digitados aqui — derivam do REGISTRO ÚNICO de famílias/produtos
+// (lib/families.ts), a fonte de verdade da vitrine inteira. A ordem de
+// CHECKOUT_PRODUCTS é a ordem da lista da revisão de compra (apresentação
+// do funil); os DADOS de cada produto vêm do registro.
+
+import { getProduct } from './families';
 
 export type CheckoutProduct =
   | 'm'
@@ -15,10 +22,10 @@ export type CheckoutProduct =
   | 'logbook'
   // FAA One (LIVE 30/nov/2026): um passe por prova escrita + o pacote
   // A&P. Preços APROVADOS pelo Charles em 30/nov/2026, ancorados no
-  // mercado dos EUA e cobrados em CAD (substituem o espelho do AME do
-  // lançamento): prova avulsa fundador C$36,40 / regular C$47,20;
-  // pacote fundador C$94,40 / regular C$122,40; mensal SÓ no pacote
-  // (fundador C$13,20 / regular C$17,20) — prova avulsa é compra única.
+  // mercado dos EUA e cobrados em CAD: prova avulsa fundador C$36,40 /
+  // regular C$47,20; pacote fundador C$94,40 / regular C$122,40; mensal
+  // SÓ no pacote (fundador C$13,20 / regular C$17,20) — prova avulsa é
+  // compra única.
   | 'faa-general'
   | 'faa-airframe'
   | 'faa-powerplant'
@@ -40,51 +47,41 @@ export const CHECKOUT_PRODUCTS: CheckoutProduct[] = [
   'faa-bundle',
 ];
 
+function registryOneTime(
+  pick: (p: { founding: string; regular?: string }) => string | undefined,
+): Record<CheckoutProduct, string> {
+  const out = {} as Record<CheckoutProduct, string>;
+  for (const id of CHECKOUT_PRODUCTS) {
+    const oneTime = getProduct(id)?.product.oneTime;
+    const v = oneTime ? pick(oneTime) : undefined;
+    if (v) out[id] = v;
+  }
+  return out;
+}
+
 // Preço fundador do passe único (logbook = assinatura anual avulsa).
-export const ONE_TIME_PRICE: Record<CheckoutProduct, string> = {
-  m: 'C$98.40',
-  e: 'C$98.40',
-  s: 'C$98.40',
-  balloons: 'C$38.20',
-  regs: 'C$38.20',
-  bundle: 'C$198.40',
-  logbook: 'C$48.20',
-  'faa-general': 'C$36.40',
-  'faa-airframe': 'C$36.40',
-  'faa-powerplant': 'C$36.40',
-  'faa-bundle': 'C$94.40',
-};
+export const ONE_TIME_PRICE: Record<CheckoutProduct, string> =
+  registryOneTime((o) => o.founding);
 
 // Preço regular do passe único (riscado ao lado do fundador). Logbook
 // tem preço único — sem par fundador/regular.
-export const REGULAR_PRICE: Partial<Record<CheckoutProduct, string>> = {
-  m: 'C$128.20',
-  e: 'C$128.20',
-  s: 'C$128.20',
-  balloons: 'C$48.40',
-  regs: 'C$48.40',
-  bundle: 'C$248.20',
-  'faa-general': 'C$47.20',
-  'faa-airframe': 'C$47.20',
-  'faa-powerplant': 'C$47.20',
-  'faa-bundle': 'C$122.40',
-};
+export const REGULAR_PRICE: Partial<Record<CheckoutProduct, string>> =
+  registryOneTime((o) => o.regular);
 
-// Mensal fundador — licenças AME e os bundles. FAM é compra única e o
-// logbook já é assinatura anual: nenhum dos dois tem mensal (o
-// /api/checkout rejeita 'monthly' pra eles). FAA One: o mensal é SÓ o
-// pacote A&P (as 3 provas juntas, C$13,20) — as provas avulsas NÃO têm
-// mensal (decisão do Charles, 30/nov/2026), por isso não estão no mapa:
-// hasMonthly() falso esconde a opção na UI e o servidor rejeita.
-export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = {
-  m: 'C$11.20',
-  e: 'C$11.20',
-  s: 'C$11.20',
-  balloons: 'C$4.40',
-  regs: 'C$4.40',
-  bundle: 'C$21.20',
-  'faa-bundle': 'C$13.20',
-};
+// Mensal fundador — licenças AME, os bundles e o pacote A&P. FAM é
+// compra única e o logbook já é assinatura anual: nenhum dos dois tem
+// mensal (o /api/checkout rejeita 'monthly' pra eles). FAA One: o
+// mensal é SÓ o pacote A&P — as provas avulsas NÃO têm mensal (decisão
+// do Charles, 30/nov/2026): sem entrada no mapa, hasMonthly() falso
+// esconde a opção na UI e o servidor rejeita.
+export const MONTHLY_PRICE: Partial<Record<CheckoutProduct, string>> = (() => {
+  const out: Partial<Record<CheckoutProduct, string>> = {};
+  for (const id of CHECKOUT_PRODUCTS) {
+    const monthly = getProduct(id)?.product.monthly;
+    if (monthly) out[id] = monthly.founding;
+  }
+  return out;
+})();
 
 export function hasMonthly(product: CheckoutProduct): boolean {
   return !!MONTHLY_PRICE[product];

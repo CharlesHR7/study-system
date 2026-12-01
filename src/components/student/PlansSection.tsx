@@ -15,6 +15,7 @@ import {
   getStudentState,
   type StudentState,
 } from '@/lib/entitlementsClient';
+import { getFamily, licenceProducts } from '@/lib/families';
 
 import { Check } from 'lucide-react';
 
@@ -31,7 +32,11 @@ type FaaLicenseId = 'faa-general' | 'faa-airframe' | 'faa-powerplant';
 // 3 provas ou o pacote A&P ('faa-bundle' → as 3 provas).
 type BuyTarget = LicenseId | 'bundle' | FaaLicenseId | 'faa-bundle';
 
-const FAA_LICENSE_IDS: FaaLicenseId[] = ['faa-general', 'faa-airframe', 'faa-powerplant'];
+// As provas do FAA One são os produtos de licença da família no
+// registro único (lib/families) — estágio 0 do Esqueleto da Vitrine.
+const FAA_LICENSE_IDS: FaaLicenseId[] = licenceProducts(getFamily('faa')).map(
+  (p) => p.id as FaaLicenseId,
+);
 type PlanTier = 'basic' | 'standard' | 'premium';
 
 // Preços FUNDADOR exibidos e a chamada ao /api/checkout moram em
@@ -50,7 +55,12 @@ const LICENSE_HREF: Record<LicenseId, string> = {
   balloons: ROUTES.balloons,
 };
 
-const LICENSE_IDS: LicenseId[] = ['m', 'e', 's', 'balloons', 'regs'];
+// Ordem de exibição dos cartões é apresentação; QUEM existe (e os
+// preços, via checkoutClient) vem do registro único (lib/families).
+const AME_DISPLAY_ORDER: LicenseId[] = ['m', 'e', 's', 'balloons', 'regs'];
+const LICENSE_IDS: LicenseId[] = AME_DISPLAY_ORDER.filter((id) =>
+  licenceProducts(getFamily('ame')).some((p) => p.id === id),
+);
 
 function PlanPill({ tier }: { tier: PlanTier }) {
   const label = tier.toUpperCase();

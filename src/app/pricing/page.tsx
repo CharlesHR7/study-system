@@ -1,7 +1,8 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import {
   ArrowRight,
   ShieldCheck,
@@ -14,7 +15,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
-import { useLang } from '@/lib/i18n';
+import { useLang, type DictKey } from '@/lib/i18n';
 import {
   MONTHLY_PRICE,
   ONE_TIME_PRICE,
@@ -24,12 +25,61 @@ import {
   type CheckoutPlan,
   type CheckoutProduct,
 } from '@/lib/checkoutClient';
+import {
+  FAMILIES,
+  getFamily,
+  getProduct,
+  licenceProducts,
+  bundleProduct,
+  familyQuestions,
+  minOneTimeFounding,
+  oneTimeCut,
+  bundleSaveVsSeparately,
+  type Family,
+  type FamilyId,
+} from '@/lib/families';
+import { FAM_COURSES } from '@/lib/fam/courses';
+import { FamBuyButton } from '@/components/fam/FamGate';
 import { PlanOption } from '@/components/student/PlansSection';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { GlassCard, GlassPanel } from '@/components/ui/glass';
+
+/**
+ * /pricing — Esqueleto da Vitrine, estágio 1 (30/nov/2026, design
+ * aprovado pelo Charles): alternador de famílias + um painel visível
+ * por vez. Overview compara (cartões-família gerados do registro
+ * único, lib/families); o painel de cada família vende com o cartão
+ * canônico (seletor de irmãos, fundador grande + regular riscado +
+ * selo do corte EXATO, forma dentro do cartão, bundle por último e
+ * destacado, Buy com o preço no rótulo carregando a seleção EXATA pra
+ * revisão de compra). ANAC/EASA têm painel informativo que não vende
+ * nada; FAM é grade de cursos; Logbook é faixa transversal (sem aba).
+ * Âncora profunda: /pricing#faa abre direto no painel do FAA.
+ */
+
+type PanelId = 'overview' | FamilyId;
+
+const PANEL_IDS: PanelId[] = ['overview', 'ame', 'faa', 'anac', 'easa', 'fam'];
+
+function isPanelId(v: string): v is PanelId {
+  return (PANEL_IDS as string[]).includes(v);
+}
+
+function fill(template: string, vars: Record<string, string | number>): string {
+  let s = template;
+  for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
+  return s;
+}
+
+const REG_KEY: Partial<Record<FamilyId, DictKey>> = {
+  ame: 'pvRegAme',
+  faa: 'pvRegFaa',
+  anac: 'pvRegAnac',
+  easa: 'pvRegEasa',
+};
 
 function Feature({ children }: { children: React.ReactNode }) {
   return (
@@ -40,50 +90,28 @@ function Feature({ children }: { children: React.ReactNode }) {
   );
 }
 
+/** Cartão informativo sem compra (o tier gratuito das famílias). */
 function Plan({
   title,
   price,
-  regularPrice,
-  save,
   subtitle,
-  monthly,
   features,
-  highlight,
   footer,
 }: {
   title: string;
   price: string;
-  regularPrice?: string;
-  save?: string;
   subtitle: string;
-  monthly?: string;
   features: string[];
-  highlight?: boolean;
   footer?: React.ReactNode;
 }) {
   return (
-    <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
+    <GlassCard>
       <div className="p-7 space-y-3">
-        <div className="flex items-start justify-between gap-3">
-          <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
-          {save ? (
-            <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
-              {save}
-            </span>
-          ) : null}
-        </div>
+        <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
         <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
           <span className="font-mono text-3xl font-bold text-[#0d213f]">{price}</span>
-          {regularPrice ? (
-            <s className="text-base font-medium text-[#94a3b8]">{regularPrice}</s>
-          ) : null}
         </div>
-        <div>
-          <div className="text-[#64748b] text-sm">{subtitle}</div>
-          {monthly ? (
-            <div className="text-sm font-semibold text-[#b45309] mt-0.5">{monthly}</div>
-          ) : null}
-        </div>
+        <div className="text-[#64748b] text-sm">{subtitle}</div>
         <div className="space-y-2.5">
           {features.map((f) => (
             <Feature key={f}>{f}</Feature>
@@ -96,107 +124,86 @@ function Plan({
 }
 
 /**
- * Cartão COMPRÁVEL (30/nov/2026): a escolha acontece AQUI, na página —
- * no cartão da licença, QUAL licença (M/E/S); onde existe mensal, a
- * forma (único × mensal) — e o preço exibido acompanha a seleção. O
+ * Cartão COMPRÁVEL canônico (design, seção 5.4): a escolha acontece
+ * AQUI — QUAL produto (seletor de irmãos, quando o cartão cobre mais
+ * de um do mesmo preço/formato) e a FORMA (único × mensal, só quando
+ * o produto tem mensal) — e o preço exibido acompanha a seleção. O
+ * selo é o corte EXATO fundador × regular, computado do registro. O
  * botão Buy carrega EXATAMENTE essa seleção (produto + forma) pra
  * revisão de compra (/app/checkout), passando por registro/login se
- * precisar. Antes os cartões eram vitrine pura: preço e features sem
- * NENHUM botão — não havia o que "selecionar" (a raiz do relato do
- * Douglas). Rótulos explícitos por regra do dono: único = "One-time ·
- * 12 months access" (não é vitalício); mensal = assinatura que renova.
+ * precisar. Sem mensal = sem seletor de forma, sem linha de mensal.
  */
 function BuyPlanCard({
-  kind,
+  products,
+  selectorLabels,
+  selectorTextClass = 'text-sm',
   title,
-  save,
   subtitle,
   monthlyHint,
   features,
   highlight,
 }: {
-  kind: 'licence' | 'bundle' | 'regs' | 'balloons' | 'logbook' | 'faa-licence' | 'faa-bundle';
+  products: CheckoutProduct[];
+  selectorLabels?: string[];
+  selectorTextClass?: string;
   title: string;
-  save?: string;
   subtitle: string;
   monthlyHint?: string;
   features: string[];
   highlight?: boolean;
 }) {
-  const { t } = useLang();
-  const [licence, setLicence] = useState<CheckoutProduct>('m');
-  const [faaExam, setFaaExam] = useState<CheckoutProduct>('faa-general');
+  const { t, lang } = useLang();
+  const [selected, setSelected] = useState<CheckoutProduct>(products[0]);
   const [plan, setPlan] = useState<CheckoutPlan>('one-time');
 
-  const product: CheckoutProduct =
-    kind === 'licence' ? licence : kind === 'faa-licence' ? faaExam : kind;
+  const product = products.includes(selected) ? selected : products[0];
   const monthlyAvailable = hasMonthly(product);
   const effPlan: CheckoutPlan = monthlyAvailable ? plan : 'one-time';
   const price =
     effPlan === 'monthly'
       ? `${MONTHLY_PRICE[product]}${t('stPerMonth')}`
-      : kind === 'logbook'
-        ? `${ONE_TIME_PRICE[product]} ${t('prPerYear')}`
-        : ONE_TIME_PRICE[product];
+      : ONE_TIME_PRICE[product];
   const regular = effPlan === 'one-time' ? REGULAR_PRICE[product] : undefined;
+
+  const registryProduct = getProduct(product)?.product;
+  const cut =
+    effPlan === 'one-time' && registryProduct
+      ? oneTimeCut(registryProduct, lang)
+      : null;
+  const bundleSave =
+    effPlan === 'one-time' && registryProduct?.bundleOf
+      ? bundleSaveVsSeparately(registryProduct, lang)
+      : null;
 
   return (
     <GlassCard className={highlight ? 'ring-2 ring-[#f59e0b]' : ''}>
       <div className="p-7 space-y-3">
         <div className="flex items-start justify-between gap-3">
           <div className="text-[#0d213f] font-semibold text-lg">{title}</div>
-          {save ? (
+          {cut ? (
             <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
-              {save}
+              −{cut}
             </span>
           ) : null}
         </div>
 
-        {kind === 'licence' && (
+        {products.length > 1 && (
           <div className="flex gap-2" role="radiogroup" aria-label={t('coChooseProduct')}>
-            {(['m', 'e', 's'] as const).map((k) => (
+            {products.map((k, i) => (
               <button
                 key={k}
                 type="button"
                 role="radio"
-                aria-checked={licence === k}
-                onClick={() => setLicence(k)}
+                aria-checked={product === k}
+                onClick={() => setSelected(k)}
                 className={[
-                  'h-10 flex-1 rounded-xl border text-sm font-bold transition-colors',
-                  licence === k
+                  `h-10 flex-1 rounded-xl border ${selectorTextClass} font-bold transition-colors`,
+                  product === k
                     ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
                     : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]',
                 ].join(' ')}
               >
-                {k.toUpperCase()}
-              </button>
-            ))}
-          </div>
-        )}
-
-        {kind === 'faa-licence' && (
-          <div className="flex gap-2" role="radiogroup" aria-label={t('coChooseProduct')}>
-            {(
-              [
-                ['faa-general', 'General'],
-                ['faa-airframe', 'Airframe'],
-                ['faa-powerplant', 'Powerplant'],
-              ] as const
-            ).map(([k, label]) => (
-              <button
-                key={k}
-                type="button"
-                role="radio"
-                aria-checked={faaExam === k}
-                onClick={() => setFaaExam(k)}
-                className={[
-                  'h-10 flex-1 rounded-xl border text-[13px] font-bold transition-colors',
-                  faaExam === k
-                    ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
-                    : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]',
-                ].join(' ')}
-              >
-                {label}
+                {selectorLabels?.[i] ?? k.toUpperCase()}
               </button>
             ))}
           </div>
@@ -224,6 +231,14 @@ function BuyPlanCard({
               ) : null}
             </>
           )}
+          {bundleSave && registryProduct?.bundleOf ? (
+            <div className="text-sm font-semibold text-[#b45309] mt-0.5">
+              {fill(t('pvSaveVs'), {
+                save: bundleSave,
+                count: registryProduct.bundleOf.length,
+              })}
+            </div>
+          ) : null}
         </div>
 
         {monthlyAvailable && (
@@ -259,6 +274,484 @@ function BuyPlanCard({
   );
 }
 
+/** Cartão do tier gratuito de uma família (design 5.4: depois do bundle). */
+function FreeCard() {
+  const { t } = useLang();
+  return (
+    <Plan
+      title={t('prFreeTitle')}
+      price="C$0"
+      subtitle={t('prSubFree')}
+      features={[t('prF16'), t('prF17'), t('prF18')]}
+      footer={
+        <Button asChild variant="outline" className="btn-outline-light w-full">
+          <Link href={ROUTES.register}>{t('prCreate')}</Link>
+        </Button>
+      }
+    />
+  );
+}
+
+/**
+ * Linha do Logbook (design 5.4/5.3): produto transversal, sem painel
+ * próprio — uma linha com o Buy avulso. Mora no fim dos painéis de
+ * licença e, com o texto completo, na faixa transversal do Overview
+ * (um painel visível por vez: nunca dois controles na mesma tela).
+ */
+function LogbookBuy() {
+  const { t } = useLang();
+  return (
+    <Button asChild className="btn-amber shrink-0">
+      <Link href={checkoutReviewHref('logbook', 'one-time')}>
+        {t('prBuy')} — {ONE_TIME_PRICE.logbook} {t('prPerYear')}
+      </Link>
+    </Button>
+  );
+}
+
+function LogbookLine() {
+  const { t } = useLang();
+  return (
+    <div className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
+      <p className="flex-1 text-sm font-medium text-[#0d213f]">
+        {fill(t('pvLogbookLine'), { price: ONE_TIME_PRICE.logbook })}
+      </p>
+      <LogbookBuy />
+    </div>
+  );
+}
+
+/** Alternador de famílias: pills com medalhão; família 'coming' é
+ *  pill morta (medalhão dessaturado + Soon) — o painel informativo
+ *  dela se alcança pelo cartão do Overview ou por link direto
+ *  (decisão 5 do design, default recomendado). */
+function Switcher({
+  active,
+  onSelect,
+}: {
+  active: PanelId;
+  onSelect: (p: PanelId) => void;
+}) {
+  const { t } = useLang();
+  const pillBase =
+    'inline-flex items-center gap-2 rounded-full border px-3.5 py-2 text-sm font-bold transition-colors';
+  return (
+    <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Families">
+      <button
+        type="button"
+        role="tab"
+        aria-selected={active === 'overview'}
+        onClick={() => onSelect('overview')}
+        className={`${pillBase} ${
+          active === 'overview'
+            ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+            : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]'
+        }`}
+      >
+        {t('pvOverview')}
+      </button>
+      {FAMILIES.map((f) => {
+        if (f.status === 'coming') {
+          return (
+            <span
+              key={f.id}
+              aria-disabled="true"
+              className={`${pillBase} cursor-not-allowed border-dashed border-[#d7dee8] bg-[#f7f8fa] text-[#94a3b8]`}
+            >
+              <Image
+                src={f.emblem}
+                alt=""
+                width={20}
+                height={20}
+                className="h-5 w-5 opacity-75 saturate-[.55]"
+                aria-hidden
+              />
+              {f.name}
+              <span className="rounded-full border border-dashed border-[#cbd5e1] px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
+                {t('pvSoon')}
+              </span>
+            </span>
+          );
+        }
+        const isActive = active === f.id;
+        return (
+          <button
+            key={f.id}
+            type="button"
+            role="tab"
+            aria-selected={isActive}
+            onClick={() => onSelect(f.id)}
+            className={`${pillBase} ${
+              isActive
+                ? 'border-[#0b1e3a] bg-[#0b1e3a] text-white'
+                : 'border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]'
+            }`}
+          >
+            <Image src={f.emblem} alt="" width={20} height={20} className="h-5 w-5" aria-hidden />
+            {f.name}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+/** Cartão-família do Overview (design 5.3), gerado do registro. */
+function OverviewFamilyCard({
+  family,
+  onOpen,
+}: {
+  family: Family;
+  onOpen: (p: PanelId) => void;
+}) {
+  const { t, lang } = useLang();
+  const fmtNum = (n: number) =>
+    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA').format(n);
+  const regKey = REG_KEY[family.id];
+
+  if (family.status === 'coming') {
+    return (
+      <GlassCard className="border-dashed">
+        <div className="space-y-3 p-6">
+          <div className="flex items-start justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <Image
+                src={family.emblem}
+                alt={family.name}
+                width={48}
+                height={48}
+                className="h-12 w-12 opacity-75 saturate-[.55]"
+              />
+              <div className="text-lg font-semibold text-[#0d213f]">{family.name}</div>
+            </div>
+            <span className="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]">
+              {t('hmComingSoon')}
+            </span>
+          </div>
+          {regKey ? <div className="text-sm text-[#64748b]">{t(regKey)}</div> : null}
+          <div className="text-sm font-medium text-[#0d213f]">
+            {t(family.id === 'anac' ? 'pvAnacMeta' : 'pvEasaMeta')}
+          </div>
+          <Button asChild variant="outline" className="btn-outline-light w-full">
+            <button type="button" onClick={() => onOpen(family.id)}>
+              {fill(t('pvHowWorks'), { family: family.name })}
+            </button>
+          </Button>
+        </div>
+      </GlassCard>
+    );
+  }
+
+  const licences = licenceProducts(family);
+  const bundle = bundleProduct(family);
+  const from = minOneTimeFounding(family);
+  const save = bundle ? bundleSaveVsSeparately(bundle, lang) : null;
+  const counts =
+    family.id === 'faa'
+      ? `${licences.length} ${t('pvExams')} · ${fmtNum(familyQuestions(family))} ${t('pvQuestions')}`
+      : `${licences.length} ${t('pvLicences')} · ${fmtNum(familyQuestions(family))} ${t('pvQuestions')}`;
+
+  return (
+    <GlassCard>
+      <div className="space-y-3 p-6">
+        <div className="flex items-start justify-between gap-3">
+          <div className="flex items-center gap-3">
+            <Image src={family.emblem} alt={family.name} width={48} height={48} className="h-12 w-12" />
+            <div className="text-lg font-semibold text-[#0d213f]">{family.name}</div>
+          </div>
+          <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-800">
+            {t('pvLive')}
+          </span>
+        </div>
+        {regKey ? <div className="text-sm text-[#64748b]">{t(regKey)}</div> : null}
+        <div className="text-sm text-[#334155]">{counts}</div>
+        {from ? (
+          <div className="font-mono text-base font-bold text-[#0d213f]">
+            {fill(t('pvPassesFrom'), { price: from })}
+          </div>
+        ) : null}
+        {bundle?.oneTime ? (
+          <div className="text-sm text-[#334155]">
+            {fill(t('pvBundleLine'), { price: bundle.oneTime.founding })}
+            {save ? (
+              <span className="font-semibold text-[#b45309]">
+                {' '}
+                · {fill(t('pvSaveVs'), { save, count: bundle.bundleOf?.length ?? 0 })}
+              </span>
+            ) : null}
+          </div>
+        ) : null}
+        <Button asChild className="btn-amber w-full">
+          <button type="button" onClick={() => onOpen(family.id)}>
+            {fill(t('pvSeePlans'), { family: family.name })}
+          </button>
+        </Button>
+      </div>
+    </GlassCard>
+  );
+}
+
+function OverviewPanel({ onOpen }: { onOpen: (p: PanelId) => void }) {
+  const { t } = useLang();
+  const fam = getFamily('fam');
+  const famFrom = minOneTimeFounding(fam);
+  return (
+    <div className="space-y-4">
+      <div className="grid gap-4 sm:grid-cols-2">
+        {FAMILIES.filter((f) => f.id !== 'fam').map((f) => (
+          <OverviewFamilyCard key={f.id} family={f} onOpen={onOpen} />
+        ))}
+      </div>
+      {/* Faixa transversal: Logbook e FAM sem aba própria de planos. */}
+      <div className="space-y-3">
+        <div className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
+          <p className="flex-1 text-sm font-medium text-[#0d213f]">
+            {fill(t('pvLogbookStrip'), { price: ONE_TIME_PRICE.logbook })}
+          </p>
+          <LogbookBuy />
+        </div>
+        <div className="flex flex-col gap-3 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
+          <div className="flex flex-1 items-center gap-3">
+            <Image src={fam.emblem} alt={fam.name} width={32} height={32} className="h-8 w-8 shrink-0" />
+            <p className="text-sm font-medium text-[#0d213f]">
+              {famFrom ? fill(t('pvFamStrip'), { price: famFrom }) : fam.name}
+            </p>
+          </div>
+          <Button asChild variant="outline" className="btn-outline-light shrink-0">
+            <button type="button" onClick={() => onOpen('fam')}>
+              {t('pvSeeCourses')}
+            </button>
+          </Button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function AmePanel() {
+  const { t } = useLang();
+  return (
+    <div className="space-y-4">
+      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+        {t('pvAmeHeading')}
+      </h2>
+
+      {/* Licence tiles */}
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 items-start">
+        <GlassCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0d213f]">
+            <ShieldCheck className="h-4 w-4" />
+            <span className="font-semibold">REGS</span>
+            <Badge className="ml-auto border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
+              {t('prGlobal')}
+            </Badge>
+          </div>
+          <p className="text-sm text-[#64748b] mt-2">{t('prRegsTile')}</p>
+        </GlassCard>
+        <GlassCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0d213f]"><Plane className="h-4 w-4" /><span className="font-semibold">M</span></div>
+          <p className="text-sm text-[#64748b] mt-2">{t('prMTile')}</p>
+        </GlassCard>
+        <GlassCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0d213f]"><Radio className="h-4 w-4" /><span className="font-semibold">E</span></div>
+          <p className="text-sm text-[#64748b] mt-2">{t('prETile')}</p>
+        </GlassCard>
+        <GlassCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0d213f]"><Wrench className="h-4 w-4" /><span className="font-semibold">S</span></div>
+          <p className="text-sm text-[#64748b] mt-2">{t('prSTile')}</p>
+        </GlassCard>
+        <GlassCard className="p-6">
+          <div className="flex items-center gap-2 text-[#0d213f]"><Wind className="h-4 w-4" /><span className="font-semibold">{t('hmBalloons')}</span></div>
+          <p className="text-sm text-[#64748b] mt-2">{t('prBTile')}</p>
+        </GlassCard>
+      </div>
+
+      {/* Cartões compráveis: avulsos → bundle por último e destacado →
+          tier gratuito → linha do Logbook (design 5.4). */}
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
+        <BuyPlanCard
+          products={['m', 'e', 's']}
+          selectorLabels={['M', 'E', 'S']}
+          title={t('hmPlanLicence')}
+          subtitle={t('prSub99')}
+          monthlyHint={t('prOrMonthly1199')}
+          features={[t('prF1'), t('prF2'), t('prF3'), t('prF4')]}
+        />
+        <BuyPlanCard
+          products={['regs']}
+          title={t('hmPlanRegs')}
+          subtitle={t('prSub39')}
+          monthlyHint={t('prOrMonthly499')}
+          features={[t('prF9'), t('prF10'), t('prF11')]}
+        />
+        <BuyPlanCard
+          products={['balloons']}
+          title={t('hmPlanBalloons')}
+          subtitle={t('prSub39')}
+          monthlyHint={t('prOrMonthly499')}
+          features={[t('prF12'), t('prF2'), t('prF11')]}
+        />
+        <BuyPlanCard
+          products={['bundle']}
+          title={t('hmPlanBundle')}
+          subtitle={t('prSub199')}
+          monthlyHint={t('prOrMonthly2199')}
+          highlight
+          features={[t('prF5'), t('prF6'), t('prF7'), t('prF8')]}
+        />
+        <FreeCard />
+      </div>
+
+      <LogbookLine />
+    </div>
+  );
+}
+
+function FaaPanel() {
+  const { t } = useLang();
+  return (
+    <div className="space-y-4">
+      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+        {t('prFaaHeading')}
+      </h2>
+      {/* Prova avulsa é COMPRA ÚNICA (sem mensal — o cartão não mostra
+          seletor de forma); o mensal mora só no pacote A&P. */}
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
+        <BuyPlanCard
+          products={['faa-general', 'faa-airframe', 'faa-powerplant']}
+          selectorLabels={['General', 'Airframe', 'Powerplant']}
+          selectorTextClass="text-[13px]"
+          title={t('hmPlanFaaLicence')}
+          subtitle={t('prSub99')}
+          features={[t('prFaaF1'), t('prFaaF2'), t('prFaaF3'), t('prFaaF4')]}
+        />
+        <BuyPlanCard
+          products={['faa-bundle']}
+          title={t('hmPlanFaaBundle')}
+          subtitle={t('prSub199')}
+          monthlyHint={t('prOrMonthlyFaaBundle')}
+          highlight
+          features={[t('prFaaB1'), t('prFaaF1'), t('prFaaF2'), t('prFaaF4')]}
+        />
+        <FreeCard />
+      </div>
+
+      <LogbookLine />
+    </div>
+  );
+}
+
+function FamPanel() {
+  const { t, lang } = useLang();
+  return (
+    <div className="space-y-4">
+      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+        {t('pvFamHeading')}
+      </h2>
+      <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
+        {FAM_COURSES.map((course) => {
+          const rp = getProduct(course.product)?.product;
+          const cut = rp ? oneTimeCut(rp, lang) : null;
+          return (
+            <GlassCard key={course.slug}>
+              <div className="space-y-3 p-6">
+                <div className="flex items-start justify-between gap-3">
+                  <div className="font-display text-xl font-extrabold tracking-tight text-[#0d213f]">
+                    {course.aircraft}
+                  </div>
+                  {cut ? (
+                    <span className="shrink-0 rounded-full bg-[#f59e0b] px-2.5 py-1 text-xs font-bold text-[#111827]">
+                      −{cut}
+                    </span>
+                  ) : null}
+                </div>
+                <div className="text-sm font-semibold text-[#0d213f]">{course.title}</div>
+                <div className="text-sm text-[#64748b]">
+                  {course.moduleCount} {t('fmModules')} · {course.lessonCount} {t('fmLessons')} ·{' '}
+                  {course.questionCount} {t('fmQuestions')}
+                </div>
+                <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                  <span className="font-mono text-3xl font-bold text-[#0d213f]">
+                    {course.foundingPrice}
+                  </span>
+                  <s className="text-base font-medium text-[#94a3b8]">{course.price}</s>
+                </div>
+                <div className="text-sm text-[#64748b]">
+                  {t('fmOneTime')} · {t('fmSixMonths')}
+                </div>
+                {/* A implementação ÚNICA de compra do FAM (FamGate):
+                    nunca duplicar — o botão carrega o curso exato pro
+                    checkout do Stripe e degrada sem quebrar. */}
+                <FamBuyButton course={course} />
+              </div>
+            </GlassCard>
+          );
+        })}
+      </div>
+      <div className="text-center">
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.fam}>{t('pvSeeAllCourses')}</Link>
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+/** Painel informativo de família 'coming' (design 5.6): existe desde
+ *  já, não vende NADA — nenhum preço exibido. Um CTA só: a conta
+ *  gratuita, que deixa a pessoa pronta pro dia do lançamento. */
+function ComingPanel({ family }: { family: Family }) {
+  const { t } = useLang();
+  const isAnac = family.id === 'anac';
+  return (
+    <GlassPanel className="p-8">
+      <div className="space-y-4">
+        <div className="flex items-center gap-4">
+          <Image
+            src={family.emblem}
+            alt={family.name}
+            width={64}
+            height={64}
+            className="h-16 w-16 opacity-75 saturate-[.55]"
+          />
+          <div>
+            <h2 className="text-2xl font-extrabold tracking-tight text-[#0d213f]">
+              {family.name}
+            </h2>
+            <div className="text-sm text-[#64748b]">
+              {t(REG_KEY[family.id] ?? 'pvRegAnac')}
+            </div>
+          </div>
+          <span className="ml-auto rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]">
+            {t('hmComingSoon')}
+          </span>
+        </div>
+
+        {isAnac ? (
+          <p className="font-semibold text-[#0d213f]">{t('pvAnacL1')}</p>
+        ) : null}
+
+        <div className="space-y-2">
+          <div className="text-[#0d213f] font-semibold">
+            {t(isAnac ? 'pvAnacHowTitle' : 'pvEasaHowTitle')}
+          </div>
+          <p className="text-sm text-[#334155] max-w-2xl">
+            {t(isAnac ? 'pvAnacHow' : 'pvEasaHow')}
+          </p>
+          <p className="text-sm text-[#64748b] max-w-2xl">{t('pvNoPriceNote')}</p>
+        </div>
+
+        <Button asChild className="btn-amber">
+          <Link href={ROUTES.register}>
+            {t('prCreate')} <ArrowRight className="h-4 w-4 ml-2" />
+          </Link>
+        </Button>
+      </div>
+    </GlassPanel>
+  );
+}
+
 const SUPPORT_URL = process.env.NEXT_PUBLIC_SUPPORT_URL;
 
 /**
@@ -288,8 +781,33 @@ function SupportBlock() {
   );
 }
 
+function readHashPanel(): PanelId {
+  if (typeof window === 'undefined') return 'overview';
+  const h = window.location.hash.replace('#', '');
+  return isPanelId(h) ? h : 'overview';
+}
+
 export default function PricingPage() {
   const { t } = useLang();
+  const [panel, setPanel] = useState<PanelId>('overview');
+
+  useEffect(() => {
+    // Âncora profunda (/pricing#faa) aplicada após a hidratação.
+    setPanel(readHashPanel());
+    const onHash = () => setPanel(readHashPanel());
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
+
+  const select = (p: PanelId) => {
+    setPanel(p);
+    window.history.replaceState(
+      null,
+      '',
+      p === 'overview' ? ROUTES.pricing : `${ROUTES.pricing}#${p}`,
+    );
+  };
+
   return (
     <div className="min-h-screen flex flex-col">
       <SiteHeader />
@@ -322,158 +840,19 @@ export default function PricingPage() {
           </div>
         </GlassPanel>
 
-        {/* Licence tiles */}
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 items-start">
-          <GlassCard className="p-6">
-            <div className="flex items-center gap-2 text-[#0d213f]">
-              <ShieldCheck className="h-4 w-4" />
-              <span className="font-semibold">REGS</span>
-              <Badge className="ml-auto border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]" variant="outline">
-                {t('prGlobal')}
-              </Badge>
-            </div>
-            <p className="text-sm text-[#64748b] mt-2">{t('prRegsTile')}</p>
-          </GlassCard>
-          <GlassCard className="p-6">
-            <div className="flex items-center gap-2 text-[#0d213f]"><Plane className="h-4 w-4" /><span className="font-semibold">M</span></div>
-            <p className="text-sm text-[#64748b] mt-2">{t('prMTile')}</p>
-          </GlassCard>
-          <GlassCard className="p-6">
-            <div className="flex items-center gap-2 text-[#0d213f]"><Radio className="h-4 w-4" /><span className="font-semibold">E</span></div>
-            <p className="text-sm text-[#64748b] mt-2">{t('prETile')}</p>
-          </GlassCard>
-          <GlassCard className="p-6">
-            <div className="flex items-center gap-2 text-[#0d213f]"><Wrench className="h-4 w-4" /><span className="font-semibold">S</span></div>
-            <p className="text-sm text-[#64748b] mt-2">{t('prSTile')}</p>
-          </GlassCard>
-          <GlassCard className="p-6">
-            <div className="flex items-center gap-2 text-[#0d213f]"><Wind className="h-4 w-4" /><span className="font-semibold">{t('hmBalloons')}</span></div>
-            <p className="text-sm text-[#64748b] mt-2">{t('prBTile')}</p>
-          </GlassCard>
-        </div>
-
-        {/* Plans — cartões compráveis: seleção NA página + botão Buy
-            que carrega a seleção pra revisão de compra. */}
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
-          <BuyPlanCard
-            kind="licence"
-            title={t('hmPlanLicence')}
-            save={t('prSaveLicence')}
-            subtitle={t('prSub99')}
-            monthlyHint={t('prOrMonthly1199')}
-            features={[
-              t('prF1'),
-              t('prF2'),
-              t('prF3'),
-              t('prF4'),
-            ]}
-          />
-          <BuyPlanCard
-            kind="bundle"
-            title={t('hmPlanBundle')}
-            save={t('prSaveBundle')}
-            subtitle={t('prSub199')}
-            monthlyHint={t('prOrMonthly2199')}
-            highlight
-            features={[
-              t('prF5'),
-              t('prF6'),
-              t('prF7'),
-              t('prF8'),
-            ]}
-          />
-          <BuyPlanCard
-            kind="regs"
-            title={t('hmPlanRegs')}
-            save={t('prSaveSmall')}
-            subtitle={t('prSub39')}
-            monthlyHint={t('prOrMonthly499')}
-            features={[
-              t('prF9'),
-              t('prF10'),
-              t('prF11'),
-            ]}
-          />
-          <BuyPlanCard
-            kind="balloons"
-            title={t('hmPlanBalloons')}
-            save={t('prSaveSmall')}
-            subtitle={t('prSub39')}
-            monthlyHint={t('prOrMonthly499')}
-            features={[
-              t('prF12'),
-              t('prF2'),
-              t('prF11'),
-            ]}
-          />
-          <BuyPlanCard
-            kind="logbook"
-            title={t('hmPlanLogbook')}
-            subtitle={t('prSubLogbook')}
-            features={[
-              t('prF13'),
-              t('prF14'),
-              t('prF15'),
-            ]}
-          />
-          <Plan
-            title={t('prFreeTitle')}
-            price="C$0"
-            subtitle={t('prSubFree')}
-            features={[
-              t('prF16'),
-              t('prF17'),
-              t('prF18'),
-            ]}
-            footer={
-              <Button asChild variant="outline" className="btn-outline-light w-full">
-                <Link href={ROUTES.register}>{t('prCreate')}</Link>
-              </Button>
-            }
-          />
-        </div>
-
+        {/* Faixa fundador ÚNICA, vale pra página inteira (design 5.2). */}
         <p className="text-center text-sm font-medium text-[#b45309]">
           {t('foundingEndsNote')}
         </p>
 
-        {/* FAA One (LIVE 30/nov/2026) — seção própria. Preços aprovados
-            pelo Charles em 30/nov/2026 (âncora no mercado dos EUA, em
-            CAD): prova avulsa é COMPRA ÚNICA (sem mensal — o cartão não
-            mostra seletor de forma); o mensal mora só no pacote A&P. */}
-        <div className="space-y-4 pt-2">
-          <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
-            {t('prFaaHeading')}
-          </h2>
-          <div className="grid gap-6 md:grid-cols-2 items-start">
-            <BuyPlanCard
-              kind="faa-licence"
-              title={t('hmPlanFaaLicence')}
-              save={t('prSaveFaaLicence')}
-              subtitle={t('prSub99')}
-              features={[
-                t('prFaaF1'),
-                t('prFaaF2'),
-                t('prFaaF3'),
-                t('prFaaF4'),
-              ]}
-            />
-            <BuyPlanCard
-              kind="faa-bundle"
-              title={t('hmPlanFaaBundle')}
-              save={t('prSaveFaaBundle')}
-              subtitle={t('prSub199')}
-              monthlyHint={t('prOrMonthlyFaaBundle')}
-              highlight
-              features={[
-                t('prFaaB1'),
-                t('prFaaF1'),
-                t('prFaaF2'),
-                t('prFaaF4'),
-              ]}
-            />
-          </div>
-        </div>
+        <Switcher active={panel} onSelect={select} />
+
+        {panel === 'overview' && <OverviewPanel onOpen={select} />}
+        {panel === 'ame' && <AmePanel />}
+        {panel === 'faa' && <FaaPanel />}
+        {panel === 'anac' && <ComingPanel family={getFamily('anac')} />}
+        {panel === 'easa' && <ComingPanel family={getFamily('easa')} />}
+        {panel === 'fam' && <FamPanel />}
 
         <GlassPanel className="p-6">
           <div className="grid gap-4 md:grid-cols-2">

@@ -1,0 +1,236 @@
+// src/lib/families.ts
+//
+// REGISTRO ÚNICO DE FAMÍLIAS E PRODUTOS (Esqueleto da Vitrine, estágio 0 —
+// 30/nov/2026, design aprovado pelo Charles em
+// ~/workspace/hangar101/esqueleto-vitrine/DESIGN.md, seção 2).
+//
+// TODAS as superfícies de apresentação e venda leem daqui: a landing, o
+// saguão (ChooserDoors), o /pricing, a revisão de compra e Meus Planos
+// (os dois últimos via checkoutClient, que deriva os mapas DESTE
+// registro). Preço, contagem de questões, estado (live/coming) e ordem
+// das famílias mudam NUM LUGAR SÓ — lançamento e correção de preço viram
+// dados, não layout.
+//
+// O que este registro NÃO é: fonte do valor COBRADO. Quem cobra é o
+// Stripe (price IDs nas envs STRIPE_PRICE_*, ver lib/stripe.ts); as
+// strings aqui são a vitrine e precisam espelhar os IDs configurados —
+// divergência entre os dois é bug de lançamento, não estado normal.
+//
+// Nomes e descrições exibidos continuam saindo do dicionário i18n (as
+// superfícies mapeiam produto → chave, como sempre); o registro guarda
+// os FATOS: id, família, preços, contagens, validade, estado.
+
+import { FAM_COURSES } from './fam/courses';
+
+export type FamilyId = 'ame' | 'faa' | 'anac' | 'easa' | 'fam';
+export type FamilyStatus = 'live' | 'coming';
+
+export interface RegistryProduct {
+  /** Id de checkout: CheckoutProduct das licenças, 'fam-<aeronave>' no FAM. */
+  id: string;
+  /** Questões reais do banco deste produto (verdade da vitrine). */
+  questions?: number;
+  /** Passe único: fundador exibido + regular riscado (ausente = sem par). */
+  oneTime?: { founding: string; regular?: string };
+  /** Mensal, quando existe. Ausente = produto SEM mensal, sem exceção na UI.
+   *  `regular` só onde o Charles já definiu (FAA bundle); nos demais o
+   *  mensal regular nasce na virada de 1/jun/2027 (ver stripe-precos.md). */
+  monthly?: { founding: string; regular?: string };
+  /** Meses de acesso do passe único (licenças 12; FAM 6 nas compras novas). */
+  validityMonths: number;
+  /** Passes de licença incluem o logbook profissional. */
+  includesLogbook?: boolean;
+  /** Bundle: ids dos produtos-membro (a economia é COMPUTADA daqui). */
+  bundleOf?: string[];
+}
+
+export interface Family {
+  id: FamilyId;
+  name: string;
+  /** Medalhão nacional (aro dourado) da porta/pill/cartão. */
+  emblem: string;
+  /** A ÚNICA chave do lançamento: 'coming' → 'live' acende a família. */
+  status: FamilyStatus;
+  /** ANAC força PT-BR dentro da área dela; o resto segue o site. */
+  locale: 'site' | 'pt-BR';
+  /** Home da família no app (ausente enquanto não existe área). */
+  homeRoute?: string;
+  products: RegistryProduct[];
+}
+
+const LICENCE_98 = { founding: 'C$98.40', regular: 'C$128.20' };
+const LICENCE_98_MONTHLY = { founding: 'C$11.20' };
+const SMALL_38 = { founding: 'C$38.20', regular: 'C$48.40' };
+const SMALL_38_MONTHLY = { founding: 'C$4.40' };
+const FAA_EXAM = { founding: 'C$36.40', regular: 'C$47.20' };
+
+export const FAMILIES: Family[] = [
+  {
+    id: 'ame',
+    name: 'AME One',
+    emblem: '/emblems/ame.png',
+    status: 'live',
+    locale: 'site',
+    homeRoute: '/app/hub',
+    products: [
+      { id: 'm', questions: 777, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'e', questions: 184, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 's', questions: 264, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
+      {
+        id: 'bundle',
+        oneTime: { founding: 'C$198.40', regular: 'C$248.20' },
+        monthly: { founding: 'C$21.20' },
+        validityMonths: 12,
+        includesLogbook: true,
+        bundleOf: ['m', 'e', 's', 'regs', 'balloons'],
+      },
+      // Logbook avulso: assinatura anual, preço único (sem par fundador/
+      // regular e sem mensal — o "oneTime" aqui é o valor anual exibido).
+      { id: 'logbook', oneTime: { founding: 'C$48.20' }, validityMonths: 12 },
+    ],
+  },
+  {
+    id: 'faa',
+    name: 'FAA One',
+    emblem: '/emblems/faa.png',
+    status: 'live',
+    locale: 'site',
+    homeRoute: '/app/faa',
+    products: [
+      { id: 'faa-general', questions: 400, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
+      { id: 'faa-airframe', questions: 600, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
+      { id: 'faa-powerplant', questions: 500, oneTime: FAA_EXAM, validityMonths: 12, includesLogbook: true },
+      {
+        id: 'faa-bundle',
+        oneTime: { founding: 'C$94.40', regular: 'C$122.40' },
+        monthly: { founding: 'C$13.20', regular: 'C$17.20' },
+        validityMonths: 12,
+        includesLogbook: true,
+        bundleOf: ['faa-general', 'faa-airframe', 'faa-powerplant'],
+      },
+    ],
+  },
+  {
+    // ANAC One: anunciada, ainda sem produtos — preço nasce no
+    // lançamento, ancorado no mercado brasileiro, em CAD via Stripe
+    // (mensal ou anual, como toda a família; a ideia de Hotmart/BRL foi
+    // SUPERADA pela decisão dele de 30/nov/2026).
+    id: 'anac',
+    name: 'ANAC One',
+    emblem: '/emblems/anac.png',
+    status: 'coming',
+    locale: 'pt-BR',
+    products: [],
+  },
+  {
+    // EASA One: idem — os 17 módulos são matriz de estudo, não produtos;
+    // os produtos (passes por categoria + completo) nascem no DESIGN
+    // próprio da família, no lançamento.
+    id: 'easa',
+    name: 'EASA One',
+    emblem: '/emblems/easa.png',
+    status: 'coming',
+    locale: 'site',
+    products: [],
+  },
+  {
+    id: 'fam',
+    name: 'FAM One',
+    emblem: '/emblems/fam.png',
+    status: 'live',
+    locale: 'site',
+    homeRoute: '/app/fam',
+    // Os cursos são a fonte (lib/fam/courses, dos metadata.json reais);
+    // o registro só os enquadra como produtos da família.
+    products: FAM_COURSES.map((c) => ({
+      id: c.product,
+      questions: c.questionCount,
+      oneTime: { founding: c.foundingPrice, regular: c.price },
+      validityMonths: 6,
+    })),
+  },
+];
+
+/** Ordem do registro = ordem em toda parte (portas, pills, painéis). */
+export const FAMILY_ORDER: FamilyId[] = FAMILIES.map((f) => f.id);
+
+export function getFamily(id: FamilyId): Family {
+  return FAMILIES.find((f) => f.id === id)!;
+}
+
+export function getProduct(
+  id: string,
+): { family: Family; product: RegistryProduct } | undefined {
+  for (const family of FAMILIES) {
+    const product = family.products.find((p) => p.id === id);
+    if (product) return { family, product };
+  }
+  return undefined;
+}
+
+/** Produtos "de licença/prova" da família: sem bundle e sem logbook. */
+export function licenceProducts(family: Family): RegistryProduct[] {
+  return family.products.filter((p) => !p.bundleOf && p.id !== 'logbook');
+}
+
+export function bundleProduct(family: Family): RegistryProduct | undefined {
+  return family.products.find((p) => p.bundleOf);
+}
+
+/** Questões reais da família (soma dos produtos avulsos, sem o bundle). */
+export function familyQuestions(family: Family): number {
+  return licenceProducts(family).reduce((sum, p) => sum + (p.questions ?? 0), 0);
+}
+
+/** Menor passe único fundador da família ("Passes from …"). */
+export function minOneTimeFounding(family: Family): string | undefined {
+  const values = family.products
+    .filter((p) => p.oneTime)
+    .map((p) => parsePrice(p.oneTime!.founding));
+  if (!values.length) return undefined;
+  return fmtPrice(Math.min(...values));
+}
+
+/** 'C$98.40' → 98.40 */
+export function parsePrice(s: string): number {
+  return Number(String(s).replace(/[^0-9.]/g, ''));
+}
+
+/** 173.2 → 'C$173.20' (en) ou 'C$173,20' (pt/es, como os selos atuais). */
+export function fmtPrice(v: number, lang: 'en' | 'pt' | 'es' = 'en'): string {
+  const fixed = v.toFixed(2);
+  return `C$${lang === 'en' ? fixed : fixed.replace('.', ',')}`;
+}
+
+/** Corte EXATO fundador × regular do passe único ('C$29.80'), ou null. */
+export function oneTimeCut(
+  product: RegistryProduct,
+  lang: 'en' | 'pt' | 'es' = 'en',
+): string | null {
+  if (!product.oneTime?.regular) return null;
+  return fmtPrice(
+    parsePrice(product.oneTime.regular) - parsePrice(product.oneTime.founding),
+    lang,
+  );
+}
+
+/**
+ * Economia COMPUTADA do bundle contra os membros comprados avulsos, ao
+ * preço fundador ('C$173.20' no AME; 'C$14.80' no FAA) — a conta sai do
+ * registro, nunca é digitada (régua da seção 5.4 do design).
+ */
+export function bundleSaveVsSeparately(
+  bundle: RegistryProduct,
+  lang: 'en' | 'pt' | 'es' = 'en',
+): string | null {
+  if (!bundle.bundleOf || !bundle.oneTime) return null;
+  let sum = 0;
+  for (const id of bundle.bundleOf) {
+    const member = getProduct(id)?.product;
+    if (!member?.oneTime) return null;
+    sum += parsePrice(member.oneTime.founding);
+  }
+  return fmtPrice(sum - parsePrice(bundle.oneTime.founding), lang);
+}

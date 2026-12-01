@@ -9,6 +9,19 @@ import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { FAM_COURSES } from '@/lib/fam/courses';
+import { getFamily, licenceProducts } from '@/lib/families';
+
+// Famílias do registro único (lib/families) — estágio 0 do Esqueleto
+// da Vitrine: nome, medalhão, rota e o estado live/coming das portas
+// saem daqui. Lançar uma família é virar o `status` no registro; a
+// porta acende na mesma posição.
+const AME = getFamily('ame');
+const FAA = getFamily('faa');
+const ANAC = getFamily('anac');
+const EASA = getFamily('easa');
+const FAM = getFamily('fam');
+const AME_PRODUCT_IDS = licenceProducts(AME).map((p) => p.id);
+const FAA_PRODUCT_IDS = licenceProducts(FAA).map((p) => p.id);
 import type { HubPinDescriptor } from '@/lib/hub/constants';
 import { LevelPins } from '@/components/hub/LevelPin';
 /**
@@ -125,7 +138,7 @@ export default function ChooserDoors({
   // Estado real da porta AME: licenças com plano pago (premium/standard
   // gravado no entitlement) — a MESMA fonte que /api/me/student serve.
   const premiumLicences = state
-    ? Object.keys(LICENCE_LABEL).filter((id) => {
+    ? AME_PRODUCT_IDS.filter((id) => {
         const plan = state.licenseEntitlements?.[id]?.plan;
         return plan && plan !== 'basic';
       })
@@ -138,7 +151,7 @@ export default function ChooserDoors({
 
   // Estado real da porta FAA: provas com plano pago, mesma fonte.
   const faaPremium = state
-    ? Object.keys(FAA_LICENCE_LABEL).filter((id) => {
+    ? FAA_PRODUCT_IDS.filter((id) => {
         const plan = state.licenseEntitlements?.[id]?.plan;
         return plan && plan !== 'basic';
       })
@@ -169,18 +182,18 @@ export default function ChooserDoors({
   return (
     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {/* AME One — no ar */}
-      <Link href={ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+      <Link href={AME.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
         <DoorShell>
-          <DoorHead emblem={<Medallion src="/emblems/ame.png" alt="AME One" />} name="AME One" />
+          <DoorHead emblem={<Medallion src={AME.emblem} alt={AME.name} />} name={AME.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAmeDesc')}</p>
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">{ameState}</p>
         </DoorShell>
       </Link>
 
       {/* FAM One — no ar */}
-      <Link href={ROUTES.fam} className="block transition hover:-translate-y-0.5">
+      <Link href={FAM.homeRoute ?? ROUTES.fam} className="block transition hover:-translate-y-0.5">
         <DoorShell>
-          <DoorHead emblem={<Medallion src="/emblems/fam.png" alt="FAM One" />} name="FAM One" />
+          <DoorHead emblem={<Medallion src={FAM.emblem} alt={FAM.name} />} name={FAM.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFamDesc')}</p>
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">{famState}</p>
         </DoorShell>
@@ -210,29 +223,49 @@ export default function ChooserDoors({
       </Link>
 
       {/* FAA One — no ar (30/nov/2026) */}
-      <Link href={ROUTES.faa} className="block transition hover:-translate-y-0.5">
+      <Link href={FAA.homeRoute ?? ROUTES.faa} className="block transition hover:-translate-y-0.5">
         <DoorShell>
-          <DoorHead emblem={<Medallion src="/emblems/faa.png" alt="FAA One" />} name="FAA One" />
+          <DoorHead emblem={<Medallion src={FAA.emblem} alt={FAA.name} />} name={FAA.name} />
           <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chFaaDesc')}</p>
           <p className="mt-3 text-sm font-semibold text-[#0d213f]">{faaState}</p>
         </DoorShell>
       </Link>
 
-      {/* ANAC One — em breve */}
-      <div aria-disabled="true">
-        <DoorShell muted>
-          <DoorHead emblem={<Medallion src="/emblems/anac.png" alt="ANAC One" />} name="ANAC One" badge={t('fmComingSoon')} />
-          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
-        </DoorShell>
-      </div>
+      {/* ANAC One — o estado vem do registro: 'coming' = cartão
+          tracejado sem link; no lançamento (status 'live' + homeRoute
+          no registro) a porta acende nesta mesma posição. */}
+      {ANAC.status === 'coming' ? (
+        <div aria-disabled="true">
+          <DoorShell muted>
+            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} badge={t('fmComingSoon')} />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
+          </DoorShell>
+        </div>
+      ) : (
+        <Link href={ANAC.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+          <DoorShell>
+            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
+          </DoorShell>
+        </Link>
+      )}
 
-      {/* EASA One — em breve, o último da fila */}
-      <div aria-disabled="true">
-        <DoorShell muted>
-          <DoorHead emblem={<Medallion src="/emblems/easa.png" alt="EASA One" />} name="EASA One" badge={t('fmComingSoon')} />
-          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
-        </DoorShell>
-      </div>
+      {/* EASA One — idem, o último da fila */}
+      {EASA.status === 'coming' ? (
+        <div aria-disabled="true">
+          <DoorShell muted>
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} badge={t('fmComingSoon')} />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+          </DoorShell>
+        </div>
+      ) : (
+        <Link href={EASA.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+          <DoorShell>
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} />
+            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
+          </DoorShell>
+        </Link>
+      )}
     </div>
   );
 }
