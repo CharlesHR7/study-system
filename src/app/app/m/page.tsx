@@ -140,7 +140,7 @@ export default function MMenuPage() {
       {/* Bússola / Compass — entrada única deste mundo */}
       <CompassEntryCard
         world="m"
-        blurb="Start with the free Standard Practices sample — Airframe and Powerplant guides are included in the M pass."
+        blurb="Start with Standard Practices — the Airframe and Powerplant guides are free for every account too."
       />
 
       {/* Small note */}

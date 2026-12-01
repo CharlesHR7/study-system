@@ -1,8 +1,8 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import Link from 'next/link';
-import { Compass, Lock, BookOpen } from 'lucide-react';
+import { Compass, BookOpen } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import {
@@ -12,11 +12,6 @@ import {
   type CompassSubject,
 } from '@/lib/compass';
 import { ROUTES } from '@/lib/routes';
-import {
-  getStudentState,
-  hasAnyLicencePass,
-  type StudentState,
-} from '@/lib/entitlementsClient';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -25,33 +20,18 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 // então a casa apresenta as QUATRO ÁREAS UNIVERSAIS e aponta pro
 // conteúdo canônico que já existe nos mundos (nada duplicado, nada
 // removido; os cartões por licença seguem onde estão). Regulamentação
-// NÃO entra: cada agência tem suas regras, e os guias de REGS ficam
-// dentro da licença AME.
+// NÃO entra nas áreas universais: cada agência tem suas regras, e os
+// guias de REGS ficam dentro da licença AME.
+// ACESSO (decisão final do Charles, 30/nov/2026 ~21:35): a Bússola
+// inteira é GRÁTIS pra qualquer conta logada — as linhas NÃO carregam
+// selo de acesso nenhum (nem "amostra", nem "disponível"). O único
+// selo possível é o de CONTEÚDO: "em produção" quando o guia ainda
+// não existe, e "Deep dive" no aprofundamento de estruturas (descreve
+// profundidade, não acesso).
 export default function CompassHouseClient() {
   const { t } = useLang();
-  const [student, setStudent] = useState<StudentState | null>(null);
 
-  useEffect(() => {
-    let alive = true;
-    (async () => {
-      const s = await getStudentState();
-      if (alive) setStudent(s);
-    })();
-    return () => {
-      alive = false;
-    };
-  }, []);
-
-  // O MESMO selo de estado das páginas de mundo: amostra aberta /
-  // disponível no passe / incluído no passe / em produção.
   const chip = (s: CompassSubject) => {
-    if (s.sample) {
-      return (
-        <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-800">
-          {t('cpFreeSample')}
-        </span>
-      );
-    }
     if (!s.content) {
       return (
         <span className="rounded-full bg-[#f7f8fa] border border-[#d7dee8] px-2.5 py-0.5 text-[11px] font-semibold text-[#64748b]">
@@ -59,19 +39,7 @@ export default function CompassHouseClient() {
         </span>
       );
     }
-    if (hasAnyLicencePass(student)) {
-      return (
-        <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700">
-          {t('cpGuideAvailable')}
-        </span>
-      );
-    }
-    return (
-      <span className="inline-flex items-center gap-1 rounded-full bg-[#f7f8fa] border border-[#d7dee8] px-2.5 py-0.5 text-[11px] font-semibold text-[#64748b]">
-        <Lock className="h-3 w-3" />
-        {t('cpInPass')}
-      </span>
-    );
+    return null;
   };
 
   return (

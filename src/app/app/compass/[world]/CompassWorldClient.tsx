@@ -1,41 +1,26 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import Link from 'next/link';
-import { Compass, Lock, BookOpen } from 'lucide-react';
+import { Compass, BookOpen } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import { compassWorld, type CompassSubject } from '@/lib/compass';
 import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
 import { ROUTES } from '@/lib/routes';
-import {
-  getStudentState,
-  hasAnyLicencePass,
-  type StudentState,
-} from '@/lib/entitlementsClient';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 // Bússola do mundo (Charles, 30/nov/2026): PRIMEIRO a proposta (o que é
 // a Bússola + o princípio de que ela não substitui o original), DEPOIS o
-// material (a lista de assuntos). Proposta e lista são visíveis a
-// qualquer logado; o conteúdo de cada assunto segue o modelo de acesso
-// (amostra aberta / qualquer passe de licença da casa / em produção).
+// material (a lista de assuntos). Proposta, lista e conteúdo são
+// visíveis a qualquer logado: a Bússola inteira é GRÁTIS pra qualquer
+// conta (decisão final do Charles, 30/nov/2026 ~21:35). O único selo
+// nas linhas é o de CONTEÚDO — "em produção" quando o guia ainda não
+// existe; selo de acesso não existe mais.
 export default function CompassWorldClient({ worldKey }: { worldKey: string }) {
   const { t } = useLang();
   const world = compassWorld(worldKey);
-  const [student, setStudent] = useState<StudentState | null>(null);
-
-  useEffect(() => {
-    let alive = true;
-    (async () => {
-      const s = await getStudentState();
-      if (alive) setStudent(s);
-    })();
-    return () => {
-      alive = false;
-    };
-  }, []);
 
   if (!world) return null;
 
@@ -43,13 +28,6 @@ export default function CompassWorldClient({ worldKey }: { worldKey: string }) {
   const worldName = nameKey ? t(nameKey) : world.key;
 
   const chip = (s: CompassSubject) => {
-    if (s.sample) {
-      return (
-        <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-800">
-          {t('cpFreeSample')}
-        </span>
-      );
-    }
     if (!s.content) {
       return (
         <span className="rounded-full bg-[#f7f8fa] border border-[#d7dee8] px-2.5 py-0.5 text-[11px] font-semibold text-[#64748b]">
@@ -57,19 +35,7 @@ export default function CompassWorldClient({ worldKey }: { worldKey: string }) {
         </span>
       );
     }
-    if (hasAnyLicencePass(student)) {
-      return (
-        <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700">
-          {t('cpGuideAvailable')}
-        </span>
-      );
-    }
-    return (
-      <span className="inline-flex items-center gap-1 rounded-full bg-[#f7f8fa] border border-[#d7dee8] px-2.5 py-0.5 text-[11px] font-semibold text-[#64748b]">
-        <Lock className="h-3 w-3" />
-        {t('cpInPass')}
-      </span>
-    );
+    return null;
   };
 
   return (

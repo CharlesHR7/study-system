@@ -117,7 +117,7 @@ export default function EMenuPage() {
       {/* Bússola / Compass — entrada única deste mundo */}
       <CompassEntryCard
         world="e"
-        blurb="Illustrated guides for the E subjects — Standard Practices and the Avionics Rating, included in the E pass."
+        blurb="Illustrated guides for the E subjects — Standard Practices and the Avionics Rating, free for every account."
       />
 
       {/* Study note */}

@@ -112,8 +112,8 @@ export const ROUTES = {
   // barra superior do app leva pra cá.
   ranking: '/app/ranking',
   // Bússola / Compass: guias ilustrados por assunto (agência → licença →
-  // assunto). Incluída no passe da licença; piloto de Standard Practices
-  // da Licença M é amostra aberta. Ver lib/compass.ts.
+  // assunto). GRÁTIS pra qualquer conta logada (decisão final do
+  // Charles, 30/nov/2026). Ver lib/compass.ts.
   // Índice da CASA (30/nov/2026): o resumão das 4 áreas universais —
   // camada por cima dos mundos, sem substituir nenhum.
   compass: '/app/compass',

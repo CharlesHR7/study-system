@@ -1,20 +1,13 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import Link from 'next/link';
-import { Compass, Lock, BookOpen, Check, ArrowLeft, ArrowRight } from 'lucide-react';
+import { Compass, BookOpen, Check, ArrowLeft, ArrowRight } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import { compassSubject, compassWorld } from '@/lib/compass';
 import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
 import { ROUTES } from '@/lib/routes';
-import type { CheckoutProduct } from '@/lib/checkoutClient';
-import UnlockCard from '@/components/student/UnlockCard';
-import {
-  getStudentState,
-  compassSubjectUnlocked,
-  type StudentState,
-} from '@/lib/entitlementsClient';
 import SafetyWireDiagram from '@/components/compass/SafetyWireDiagram';
 import FlightControlsDiagram from '@/components/compass/FlightControlsDiagram';
 import FourStrokeDiagram from '@/components/compass/FourStrokeDiagram';
@@ -39,16 +32,17 @@ const TEST_FAMILIES = FAMILIES.filter(
 );
 
 // Página de um assunto da Bússola (Charles, 30/nov/2026).
-// Modelo de acesso (decisão dele, 30/nov, revista na mesma noite):
-//   - sem conteúdo ainda → estado honesto "em produção" (visível a
-//     qualquer logado; não há conteúdo pra travar);
-//   - amostra (sample) → conteúdo aberto a qualquer logado;
-//   - demais conteúdos → a Bússola é UM produto da casa: destrava com
-//     QUALQUER passe de licença ativo de QUALQUER família
-//     (compassSubjectUnlocked / hasAnyLicencePass). O gateKey do
-//     assunto só nomeia a licença de origem do guia — é o passe DELA
-//     que a oferta do gate vende, como caminho mais rápido.
-//     Travado mostra o gate (o que é + a oferta) — NUNCA o conteúdo.
+// Modelo de acesso (decisão FINAL dele, 30/nov/2026 ~21:35 —
+// "Compass todo livre pra qualquer conta"): a Bússola INTEIRA é
+// GRÁTIS para qualquer conta logada, em todos os mundos — REGS e
+// Balloons incluídos. O conhecimento é global e livre; os passes
+// vendem os bancos de questões e as provas. Isto SUPERSEDE os dois
+// modelos anteriores (gate por licença de origem; depois "qualquer
+// passe libera tudo") — não há gate, selo de acesso nem oferta nesta
+// página. O funil é o cartão de fechamento do guia ("Quer testar
+// seus conhecimentos?"), que fica como está.
+//   - sem conteúdo ainda → estado honesto "em produção" (não há
+//     conteúdo pra mostrar; é estado de conteúdo, não trava).
 export default function CompassSubjectClient({
   worldKey,
   subjectKey,
@@ -59,29 +53,6 @@ export default function CompassSubjectClient({
   const { t, lang } = useLang();
   const world = compassWorld(worldKey);
   const subject = compassSubject(worldKey, subjectKey);
-  const [ready, setReady] = useState(false);
-  const [student, setStudent] = useState<StudentState | null>(null);
-
-  const needsGate = !!subject?.content && !subject.sample;
-
-  useEffect(() => {
-    if (!needsGate) {
-      setReady(true);
-      return;
-    }
-    let alive = true;
-    (async () => {
-      try {
-        const s = await getStudentState({ force: true });
-        if (alive) setStudent(s);
-      } finally {
-        if (alive) setReady(true);
-      }
-    })();
-    return () => {
-      alive = false;
-    };
-  }, [needsGate]);
 
   if (!world || !subject) return null;
 
@@ -134,81 +105,12 @@ export default function CompassSubjectClient({
   }
 
   const content = subject.content[lang] ?? subject.content.en;
-  const unlocked = compassSubjectUnlocked(student, subject);
 
-  if (needsGate && !ready) {
-    return (
-      <div className="mx-auto max-w-3xl space-y-6">
-        {header}
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
-          <CardContent className="py-6 text-sm text-[#64748b]">{t('cpLoading')}</CardContent>
-        </Card>
-      </div>
-    );
-  }
-
-  // Travado pelo passe: mostra o gate (o que é + a OFERTA de compra),
-  // no mesmo padrão do EntitlementGuard — o conteúdo NÃO é renderizado.
-  // A oferta é o próprio UnlockCard da licença (mesmo componente, mesmo
-  // registro de preços, mesmo caminho de checkout das páginas de
-  // licença): passe nomeado, preço fundador, UM botão de compra e o
-  // bundle só como linha de texto. Isto SUPERSEDE, SÓ pro gate da
-  // Bússola, a apresentação "linha com cadeado + link de texto" do
-  // estágio 2 do Esqueleto — o Charles testou o fluxo em 30/nov/2026 e
-  // a oferta não ficou clara ("daí ele oferece para o cara comprar —
-  // não ficou claro").
-  if (!unlocked) {
-    const licenceId = subject.gateKey.split('.')[0] as CheckoutProduct;
-    return (
-      <div className="mx-auto max-w-3xl space-y-6">
-        {header}
-        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
-          <CardHeader className="pb-2">
-            <CardTitle className="flex items-center gap-2 text-base text-[#0d213f]">
-              <Lock className="h-4 w-4 text-[#64748b]" />
-              {t('cpGateTitle').replace('{world}', worldName)}
-            </CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-4 text-sm text-[#334155]">
-            <p>{t('cpGateBody').replaceAll('{world}', worldName)}</p>
-          </CardContent>
-        </Card>
-        <UnlockCard productId={licenceId} />
-        {/* Linha de texto sob a oferta (NUNCA um segundo botão): a
-            Bússola inteira abre com QUALQUER passe de licença — o
-            cartão acima vende o passe da licença de origem do guia,
-            que é o caminho mais rápido. */}
-        <p className="px-1 text-sm text-[#64748b]">
-          <Link
-            href={ROUTES.pricing}
-            className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
-          >
-            {t('cpGateAnyPass')}
-          </Link>
-        </p>
-        <div className="flex flex-col gap-2 sm:flex-row">
-          <Button
-            asChild
-            variant="outline"
-            className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
-          >
-            <Link href={backHref}>{t('cpBackToCompass')}</Link>
-          </Button>
-        </div>
-      </div>
-    );
-  }
-
-  // Conteúdo do guia — formato fixo da Bússola.
+  // Conteúdo do guia — formato fixo da Bússola. Aberto a qualquer
+  // conta logada (modelo livre, decisão final de 30/nov/2026).
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       {header}
-
-      {subject.sample && (
-        <span className="inline-block rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">
-          {t('cpSampleNote')}
-        </span>
-      )}
 
       <Card className="rounded-[30px] border-[#d7dee8] bg-white">
         <CardHeader className="pb-2">
@@ -317,8 +219,9 @@ export default function CompassSubjectClient({
           família: quem tem o passe vai direto estudar; quem não tem
           encontra lá o cartão de desbloqueio da família. NENHUM
           checkout aqui, e nenhum destino único de licença de origem.
-          Aparece pra todo leitor do guia aberto, amostra incluída —
-          na amostra, este bloco é o passo do funil. */}
+          Como a Bússola é livre pra qualquer conta (decisão final de
+          30/nov/2026), este bloco é O funil de todo guia: o
+          conhecimento é grátis, a prova é o produto. */}
       <Card className="rounded-[30px] border-[#d7dee8] bg-white">
         <CardHeader className="pb-2">
           <CardTitle className="text-base text-[#0d213f]">{t('cpTestTitle')}</CardTitle>

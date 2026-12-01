@@ -148,12 +148,17 @@ export const LICENCE_PASS_IDS = [
 ] as const;
 
 /**
- * A Bússola é UM produto da casa (decisão do Charles, 30/nov/2026 —
- * "comprou qualquer agência fica tudo liberado"): quem tem QUALQUER
- * passe de licença ativo, de QUALQUER família, destrava a Bússola
- * inteira, em todos os mundos. O payload do servidor já dobra a
- * vigência no plano (passe vencido chega como 'basic'), então
- * plan === 'premium' significa passe ativo — compra única ou mensal.
+ * NOTA (30/nov/2026, decisão final do Charles — "Compass todo livre
+ * pra qualquer conta"): a Bússola ficou GRÁTIS pra qualquer conta
+ * logada, então NENHUM componente da Bússola usa mais este helper —
+ * ele fica no código (sem chamadores) porque "tem qualquer passe de
+ * licença ativo" continua uma pergunta legítima pra outras telas.
+ * Histórico: no modelo intermediário da mesma noite ("comprou
+ * qualquer agência fica tudo liberado"), quem tinha QUALQUER passe
+ * de licença ativo, de QUALQUER família, destravava a Bússola
+ * inteira. O payload do servidor já dobra a vigência no plano
+ * (passe vencido chega como 'basic'), então plan === 'premium'
+ * significa passe ativo — compra única ou mensal.
  */
 export function hasAnyLicencePass(state: StudentState | null): boolean {
   if (!state) return false;
@@ -163,10 +168,12 @@ export function hasAnyLicencePass(state: StudentState | null): boolean {
 }
 
 /**
- * Desbloqueio de um assunto da Bússola: amostra aberta a qualquer
- * logado, ou qualquer passe de licença ativo (hasAnyLicencePass).
- * O gateKey do assunto continua nomeando a licença de origem do guia
- * (é ela que a oferta do gate vende) — o ACESSO não depende mais dele.
+ * SEM CHAMADORES desde 30/nov/2026: a Bússola é livre pra qualquer
+ * conta logada (decisão final do Charles) e a página do assunto não
+ * checa acesso nenhum. Mantido pelo mesmo motivo de hasAnyLicencePass.
+ * Histórico: desbloqueio de um assunto da Bússola no modelo
+ * intermediário — amostra aberta a qualquer logado, ou qualquer
+ * passe de licença ativo (hasAnyLicencePass).
  */
 export function compassSubjectUnlocked(
   state: StudentState | null,

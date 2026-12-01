@@ -134,7 +134,7 @@ export default function BalloonsMenuPage() {
       {/* Bússola / Compass — entrada única deste mundo */}
       <CompassEntryCard
         world="balloons"
-        blurb="The illustrated guide for BREGS — included in the Balloons pass."
+        blurb="The illustrated guide for BREGS — free for every account."
       />
 
       {/* Study note */}

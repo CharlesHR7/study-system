@@ -47,7 +47,7 @@ export default function CompassEntryCard({
               <ul className="list-disc pl-4 space-y-1">
                 <li>What it is, what it is for, and how it works — illustrated</li>
                 <li>The key points that matter most, subject by subject</li>
-                <li>Included in the licence pass — no separate charge</li>
+                <li>Free for every account — no pass needed</li>
               </ul>
             </CardContent>
             <CardFooter>

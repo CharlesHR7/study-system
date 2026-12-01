@@ -112,7 +112,7 @@ export default function SMenuPage() {
       {/* Bússola / Compass — entrada única deste mundo */}
       <CompassEntryCard
         world="s"
-        blurb="Illustrated guides for the S subjects — Standard Practices and the Structures Rating, included in the S pass."
+        blurb="Illustrated guides for the S subjects — Standard Practices and the Structures Rating, free for every account."
       />
 
       {/* Study note */}

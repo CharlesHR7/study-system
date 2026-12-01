@@ -11,17 +11,18 @@
 // do material oficial). Texto 100% nosso, com nossas palavras; imagens
 // só domínio público ou próprias.
 //
-// MODELO DE ACESSO (Charles, 30/nov/2026): a Bússola está INCLUÍDA no
-// passe da licença — sem cobrança separada.
-//   - a proposta e a lista de assuntos: visíveis a qualquer logado;
-//   - o piloto (Standard Practices da Licença M): ABERTO a qualquer
-//     logado, como amostra grátis (subject.sample = true);
-//   - o conteúdo dos demais assuntos: liberado só pra quem tem o passe
-//     daquela licença (ou grant do admin), checado pela MESMA lógica dos
-//     módulos de estudo (canAccessModuleFromState com o gateKey do
-//     assunto). Assunto travado mostra o gate — nunca o conteúdo.
+// MODELO DE ACESSO (decisão FINAL do Charles, 30/nov/2026 ~21:35 —
+// "Compass todo livre pra qualquer conta"): a Bússola INTEIRA é
+// GRÁTIS pra qualquer conta logada, em todos os mundos. Supersede os
+// modelos anteriores da mesma noite (incluída no passe da licença;
+// depois "qualquer passe libera tudo").
+//   - proposta, lista de assuntos e conteúdo: abertos a qualquer
+//     logado — sem gate, sem selo de acesso;
+//   - o flag subject.sample fica no modelo de dados, mas NÃO dirige
+//     mais UI nem acesso (era a "amostra grátis" do modelo antigo);
+//   - o gateKey do assunto também fica nos dados, sem efeito;
 //   - assunto sem conteúdo ainda: estado honesto "em produção" pra
-//     todos (não há conteúdo pra travar).
+//     todos (é estado de conteúdo, não trava).
 //
 // Mundos de hoje: as 5 licenças do AME One. FAA/ANAC/EASA entram depois
 // como novas linhas deste registro — sem retrabalho nas páginas.
@@ -80,7 +81,7 @@ export type CompassWorld = {
 };
 
 // ---------------------------------------------------------------------
-// Piloto — Standard Practices, Licença M (amostra aberta)
+// Piloto — Standard Practices, Licença M (o primeiro guia publicado)
 // Texto original nosso, inglês simples (padrão do site) + PT/ES.
 // Fontes nomeadas no bloco "Leia o original": TP 14038E (TC) e o
 // handbook FAA-H-8083-30B (domínio público, já na Biblioteca).
@@ -1080,7 +1081,7 @@ export const COMPASS_HOUSE_AREAS: CompassHouseArea[] = [
     key: 'general',
     aliases: 'General / Standard Practices / Básico',
     introKey: 'cpAreaGeneralIntro',
-    // Canônico: o Standard Practices da Licença M (o piloto, amostra aberta).
+    // Canônico: o Standard Practices da Licença M (o piloto).
     links: [{ world: 'm', subject: 'standard-practices' }],
   },
   {
