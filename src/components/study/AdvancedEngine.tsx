@@ -645,6 +645,14 @@ function AdvancedEngine({
     Record<QuestionId, boolean>
   >({});
 
+  // Modo TESTE (decisão do dono, 30/nov/2026): a resposta NÃO trava —
+  // o aluno pode voltar e TROCAR até finalizar, como nas provas reais
+  // (TC/FAA/ANAC permitem revisar antes de entregar). Pra maestria
+  // (questionScores) não contar dobrado numa troca, guardamos o score
+  // de cada questão ANTES da primeira resposta desta sessão de teste;
+  // numa troca, o score é recalculado dessa base com a resposta FINAL.
+  const testAnswerBaseRef = useRef<Record<QuestionId, number>>({});
+
   // ✅ para evitar salvar histórico 2x ao entrar em results
   const savedResultRef = useRef(false);
 
@@ -1069,6 +1077,7 @@ function AdvancedEngine({
     setShowFeedback(false);
     setIsCorrect(false);
     setLockedQuestions({});
+    testAnswerBaseRef.current = {};
   };
 
   const handleGoHome = () => {
@@ -1078,6 +1087,7 @@ function AdvancedEngine({
     setShowFeedback(false);
     setUserAnswers([]);
     setLockedQuestions({});
+    testAnswerBaseRef.current = {};
     setTimeLeft(null);
     setIsTimerRunning(false);
 
@@ -1093,10 +1103,11 @@ function AdvancedEngine({
     const currentQuestion = questions[currentQuestionIndex];
     if (!currentQuestion) return;
 
-    if (
-      (studyMode === 'practice' || studyMode === 'test') &&
-      lockedQuestions[currentQuestion.id]
-    ) {
+    // PRÁTICA trava na resposta (o feedback é imediato — travar é o
+    // desenho certo lá). TESTE não trava mais (decisão do dono,
+    // 30/nov/2026): selecionar de novo SUBSTITUI a resposta registrada
+    // (o upsert em userAnswers, abaixo, já é por questionId).
+    if (studyMode === 'practice' && lockedQuestions[currentQuestion.id]) {
       return;
     }
 
@@ -1108,9 +1119,26 @@ function AdvancedEngine({
     setIsCorrect(correct);
     setShowFeedback(studyMode === 'practice');
 
-    setQuestionScores((prev) =>
-      applyAnswerToScore(prev, currentQuestion.id, correct),
-    );
+    if (studyMode === 'test') {
+      // Maestria sem contagem dobrada: na 1ª resposta da sessão,
+      // fixa a base; numa troca, volta à base e aplica SÓ a final.
+      if (testAnswerBaseRef.current[currentQuestion.id] === undefined) {
+        testAnswerBaseRef.current[currentQuestion.id] =
+          questionScores[currentQuestion.id] ?? 3;
+      }
+      const base = testAnswerBaseRef.current[currentQuestion.id];
+      setQuestionScores((prev) =>
+        applyAnswerToScore(
+          { ...prev, [currentQuestion.id]: base },
+          currentQuestion.id,
+          correct,
+        ),
+      );
+    } else {
+      setQuestionScores((prev) =>
+        applyAnswerToScore(prev, currentQuestion.id, correct),
+      );
+    }
 
     setUserAnswers((prev) => {
       const existingIndex = prev.findIndex(
@@ -1132,12 +1160,22 @@ function AdvancedEngine({
       return [...prev, answer];
     });
 
-    if (studyMode === 'practice' || studyMode === 'test') {
+    if (studyMode === 'practice') {
       setLockedQuestions((prev) => ({ ...prev, [currentQuestion.id]: true }));
     }
 
     // ✅ REMOVIDO: auto-finalize antigo (stale state)
     // Agora é garantido via useEffect (abaixo).
+  };
+
+  // Navegação no modo TESTE: a questão já respondida reabre com a
+  // resposta registrada marcada (é ela que vale até o aluno trocar).
+  // Prática e flashcards seguem como sempre: seleção limpa ao navegar
+  // (na prática a questão reabre travada, com o feedback já dado).
+  const recordedSelectionFor = (q: Question | undefined) => {
+    if (studyMode !== 'test' || !q) return { value: '', correct: false };
+    const rec = userAnswers.find((a) => a.questionId === q.id);
+    return { value: rec?.selectedAnswer ?? '', correct: rec?.isCorrect ?? false };
   };
 
   const handleNextQuestion = () => {
@@ -1155,9 +1193,11 @@ function AdvancedEngine({
       return;
     }
 
-    setCurrentQuestionIndex((prev) => prev + 1);
-    setSelectedAnswer('');
-    setIsCorrect(false);
+    const nextIndex = currentQuestionIndex + 1;
+    setCurrentQuestionIndex(nextIndex);
+    const rec = recordedSelectionFor(questions[nextIndex]);
+    setSelectedAnswer(rec.value);
+    setIsCorrect(rec.correct);
     if (studyMode === 'practice') {
       setShowFeedback(false);
     }
@@ -1165,9 +1205,11 @@ function AdvancedEngine({
 
   const handlePreviousQuestion = () => {
     if (currentQuestionIndex === 0) return;
-    setCurrentQuestionIndex((prev) => prev - 1);
-    setSelectedAnswer('');
-    setIsCorrect(false);
+    const prevIndex = currentQuestionIndex - 1;
+    setCurrentQuestionIndex(prevIndex);
+    const rec = recordedSelectionFor(questions[prevIndex]);
+    setSelectedAnswer(rec.value);
+    setIsCorrect(rec.correct);
     if (studyMode === 'practice') {
       setShowFeedback(false);
     }
@@ -1220,6 +1262,7 @@ function AdvancedEngine({
     setShowFeedback(false);
     setUserAnswers([]);
     setLockedQuestions({});
+    testAnswerBaseRef.current = {};
     setScreenMode('quiz');
   };
 
@@ -1243,6 +1286,7 @@ function AdvancedEngine({
     setShowFeedback(false);
     setUserAnswers([]);
     setLockedQuestions({});
+    testAnswerBaseRef.current = {};
     practiceReportedRef.current = false;
     setScreenMode('quiz');
   };
