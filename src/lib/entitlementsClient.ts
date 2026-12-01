@@ -14,6 +14,12 @@ export type StudentState = {
   licenseEntitlements: Record<string, LicenseExperience>;
   /** Product-line tiers for non-licence products (ex.: "fam-a220"). */
   products: Record<string, 'basic' | 'premium'>;
+  /**
+   * Pacotes com compra ATIVA gravada ('bundle' | 'faa-bundle') — é o
+   * que permite a Meus Planos marcar as licenças-membro como
+   * "via Bundle" em vez de duplicar a compra (Esqueleto, estágio 3).
+   */
+  bundlesOwned: string[];
 };
 
 let _cache: StudentState | null = null;
@@ -33,7 +39,7 @@ export function normalizeModuleKey(moduleKey: string): string {
 }
 
 function emptyState(): StudentState {
-  return { entitlements: [], licenseEntitlements: {}, products: {} };
+  return { entitlements: [], licenseEntitlements: {}, products: {}, bundlesOwned: [] };
 }
 
 export async function getStudentState(opts?: { force?: boolean }): Promise<StudentState | null> {
@@ -71,10 +77,16 @@ export async function getStudentState(opts?: { force?: boolean }): Promise<Stude
       const products: Record<string, 'basic' | 'premium'> =
         productsRaw && typeof productsRaw === 'object' ? productsRaw : {};
 
+      const bundlesRaw = data?.bundlesOwned;
+      const bundlesOwned: string[] = Array.isArray(bundlesRaw)
+        ? bundlesRaw.filter((b: unknown): b is string => typeof b === 'string')
+        : [];
+
       const next: StudentState = {
         entitlements,
         licenseEntitlements,
         products,
+        bundlesOwned,
       };
 
       // Only the most recent request may populate the cache, and a failed

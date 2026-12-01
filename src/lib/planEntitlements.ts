@@ -36,6 +36,8 @@ export type LicenseExperience = {
   expiresAt?: string | null;
   amountCents?: number | null;
   currency?: string | null;
+  /** Relógio próprio do logbook avulso (assinatura anual), quando há. */
+  logbookExpiresAt?: string | null;
 };
 
 export type EntitlementClock = {

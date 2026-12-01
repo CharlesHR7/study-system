@@ -80,6 +80,7 @@ export async function GET() {
       expiresAt: string | null;
       amountCents: number | null;
       currency: string | null;
+      logbookExpiresAt: string | null;
     }
   > = {};
 
@@ -92,6 +93,7 @@ export async function GET() {
       expiresAt: r.expiresAt ? r.expiresAt.toISOString() : null,
       amountCents: r.amountCents ?? null,
       currency: r.currency ?? null,
+      logbookExpiresAt: r.logbookExpiresAt ? r.logbookExpiresAt.toISOString() : null,
     };
     if (LICENCE_IDS.includes(key)) {
       // Vigência do passe: vencido → a experiência emitida é a basic
@@ -187,6 +189,7 @@ export async function GET() {
     expiresAt: null,
     amountCents: null,
     currency: null,
+    logbookExpiresAt: null,
   });
 
   // Chaves planas de módulo por licença (a lista legada que os hubs leem).
@@ -254,11 +257,31 @@ export async function GET() {
         : 'basic';
   }
 
+  // Pacotes com compra ATIVA no histórico (WS2): é a fonte que distingue
+  // "licença veio do pacote" de "licença comprada avulsa" — as linhas de
+  // entitlement dos membros são idênticas nos dois casos. Meus Planos
+  // (Esqueleto, estágio 3) usa isto pra marcar "via Bundle" em vez de
+  // duplicar linhas. Defensivo: sem a tabela, a lista vai vazia e o
+  // comportamento é o de hoje.
+  let bundlesOwned: string[] = [];
+  try {
+    const rows = await prisma.purchase.findMany({
+      where: {
+        userId,
+        status: 'active',
+        productKey: { in: ['bundle', 'faa-bundle'] },
+      },
+      select: { productKey: true },
+    });
+    bundlesOwned = [...new Set(rows.map((r) => r.productKey))];
+  } catch { /* tabela ausente = comportamento de hoje */ }
+
   return NextResponse.json({
     ok: true,
     entitlements,
     licenseEntitlements,
     products,
     reviewer,
+    bundlesOwned,
   });
 }
