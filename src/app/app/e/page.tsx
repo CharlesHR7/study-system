@@ -6,6 +6,7 @@ import { Radio, BookOpen, ClipboardList, FileText, ShieldCheck } from 'lucide-re
 
 import { ROUTES } from '@/lib/routes';
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
 
 import {
@@ -45,6 +46,9 @@ export default function EMenuPage() {
           </p>
         </div>
       </div>
+
+      {/* Cartão de desbloqueio (Esqueleto, estágio 2) */}
+      <UnlockCard productId="e" />
 
       {/* Top cards */}
       <div className="grid gap-4 md:grid-cols-2">

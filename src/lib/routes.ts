@@ -215,3 +215,27 @@ export const ROUTES = {
 
   famCourse: (slug: string) => `/app/fam/${slug}` as const,
 } as const;
+
+/**
+ * Esqueleto da Vitrine, estágio 2 (30/nov/2026, design seção 6): a
+ * compra principal mora no CARTÃO DE DESBLOQUEIO no topo da página de
+ * cada licença/prova (âncora #unlock). Todo cadeado e todo limite do
+ * tier gratuito aponta pra ESSA âncora com um link de texto — nunca um
+ * segundo botão de compra, nunca um modal de venda. Licença sem página
+ * própria de desbloqueio cai pra Meus Planos (o caminho de gestão).
+ */
+const LICENCE_HOME: Partial<Record<string, string>> = {
+  m: ROUTES.m,
+  e: ROUTES.e,
+  s: ROUTES.s,
+  balloons: ROUTES.balloons,
+  regs: ROUTES.regs,
+  'faa-general': ROUTES.faaGeneral,
+  'faa-airframe': ROUTES.faaAirframe,
+  'faa-powerplant': ROUTES.faaPowerplant,
+};
+
+export function licenceUnlockHref(licenceId?: string | null): string {
+  const home = licenceId ? LICENCE_HOME[licenceId] : undefined;
+  return home ? `${home}#unlock` : ROUTES.plans;
+}

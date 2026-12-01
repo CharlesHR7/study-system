@@ -12,6 +12,7 @@ import {
 } from '@/components/ui/card';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import UnlockCard from '@/components/student/UnlockCard';
 import { ROUTES } from '@/lib/routes';
 
 export default function FaaLicenceHomePage() {
@@ -31,6 +32,9 @@ export default function FaaLicenceHomePage() {
           Prepare for the FAA Mechanic Airframe written exam: metallic and non-metallic structures and repairs, flight controls, inspection, landing gear, hydraulic and pneumatic systems, environmental systems, instruments, communication and navigation, fuel, electrical, ice and rain protection, fire protection, rotorcraft fundamentals and water & waste — 600 questions across the 15 ACS areas, each explained with its official source.
         </p>
       </div>
+
+      {/* Cartão de desbloqueio (Esqueleto, estágio 2) */}
+      <UnlockCard productId="faa-airframe" />
 
       {/* O módulo da prova */}
       <section className="space-y-2">

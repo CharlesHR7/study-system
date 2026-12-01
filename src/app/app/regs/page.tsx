@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import EntitlementGuard from '@/components/EntitlementGuard';
+import UnlockCard from '@/components/student/UnlockCard';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 
@@ -33,6 +34,13 @@ export default function RegsPage() {
   const title = deck?.title ?? 'Regulatory Requirements – M';
 
   return (
+    <>
+      {/* Cartão de desbloqueio (Esqueleto, estágio 2): no REGS a
+          página da licença É a página de estudo — o cartão mora no
+          topo dela, acima do motor. */}
+      <div className="mx-auto max-w-3xl px-4 pt-6">
+        <UnlockCard productId="regs" />
+      </div>
     <EntitlementGuard moduleKey="regs.core" title={title}>
       {deck ? (
         <AdvancedEngine
@@ -63,5 +71,6 @@ export default function RegsPage() {
         <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
       )}
     </EntitlementGuard>
+    </>
   );
 }

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Wind, FileText, BookOpen, ClipboardList } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
 
 import {
@@ -37,6 +38,9 @@ export default function BalloonsMenuPage() {
           </p>
         </div>
       </div>
+
+      {/* Cartão de desbloqueio (Esqueleto, estágio 2) */}
+      <UnlockCard productId="balloons" />
 
       {/* Primary actions */}
       <div className="grid gap-4 md:grid-cols-2">

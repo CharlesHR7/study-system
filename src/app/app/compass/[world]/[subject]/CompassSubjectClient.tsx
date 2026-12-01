@@ -7,7 +7,7 @@ import { Compass, Lock, BookOpen, Check, ArrowLeft } from 'lucide-react';
 import { useLang } from '@/lib/i18n';
 import { compassSubject, compassWorld } from '@/lib/compass';
 import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
-import { ROUTES } from '@/lib/routes';
+import { ROUTES, licenceUnlockHref } from '@/lib/routes';
 import {
   getStudentState,
   canAccessModuleFromState,
@@ -147,13 +147,18 @@ export default function CompassSubjectClient({
           </CardHeader>
           <CardContent className="space-y-4 text-sm text-[#334155]">
             <p>{t('cpGateBody').replaceAll('{world}', worldName)}</p>
-            <div className="flex flex-col gap-2 sm:flex-row">
-              <Button
-                asChild
-                className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+            {/* Esqueleto, estágio 2 (design 6.3): recurso premium-only
+                se apresenta como linha com cadeado + LINK DE TEXTO pro
+                cartão de desbloqueio da licença — sem botão de venda. */}
+            <p>
+              <Link
+                href={licenceUnlockHref(subject.gateKey.split('.')[0])}
+                className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
               >
-                <Link href={ROUTES.plans}>{t('cpGateButton')}</Link>
-              </Button>
+                {t('ucGateUnlock').replace('{name}', worldName)}
+              </Link>
+            </p>
+            <div className="flex flex-col gap-2 sm:flex-row">
               <Button
                 asChild
                 variant="outline"

@@ -12,6 +12,7 @@ import {
 } from '@/components/ui/card';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import UnlockCard from '@/components/student/UnlockCard';
 import { ROUTES } from '@/lib/routes';
 
 export default function FaaLicenceHomePage() {
@@ -31,6 +32,9 @@ export default function FaaLicenceHomePage() {
           Prepare for the FAA Mechanic Powerplant written exam: reciprocating and turbine engine theory and construction, engine inspection, fuel and fuel metering, induction and exhaust, ignition and starting, cooling, lubrication, propellers, powerplant electrical, auxiliary power units and fire protection — 500 questions across the 12 ACS areas, each explained with its official source.
         </p>
       </div>
+
+      {/* Cartão de desbloqueio (Esqueleto, estágio 2) */}
+      <UnlockCard productId="faa-powerplant" />
 
       {/* O módulo da prova */}
       <section className="space-y-2">

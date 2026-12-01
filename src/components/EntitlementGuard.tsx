@@ -3,7 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 
-import { ROUTES } from '@/lib/routes';
+import { ROUTES, licenceUnlockHref } from '@/lib/routes';
 import {
   getStudentState,
   canAccessModuleFromState,
@@ -221,13 +221,22 @@ export default function EntitlementGuard({
               </div>
             )}
 
-            <div className="flex flex-col gap-2 sm:flex-row">
-              <Button
-                asChild
-                className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
+            {/* Esqueleto, estágio 2 (design 6.3): módulo travado pelo
+                plano aponta com LINK DE TEXTO pro cartão de
+                desbloqueio da licença — esta tela não é tela de venda
+                e não ganha botão de compra. */}
+            <p>
+              <Link
+                href={licenceUnlockHref(
+                  keys.length ? parseModuleKey(keys[0]).licenseId : undefined,
+                )}
+                className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
               >
-                <Link href={ROUTES.plans}>Open My Plans</Link>
-              </Button>
+                See the pass that unlocks this module
+              </Link>
+            </p>
+
+            <div className="flex flex-col gap-2 sm:flex-row">
 
               <Button
                 asChild

@@ -16,6 +16,7 @@ import {
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import UnlockCard from '@/components/student/UnlockCard';
 import CompassEntryCard from '@/components/compass/CompassEntryCard';
 import { ROUTES } from '@/lib/routes';
 
@@ -40,6 +41,10 @@ export default function MMenuPage() {
           </p>
         </div>
       </div>
+
+      {/* Cartão de desbloqueio (Esqueleto, estágio 2): a venda mora
+          aqui; quem já tem o passe vê só a linha de estado. */}
+      <UnlockCard productId="m" />
 
       {/* Primary actions */}
       <div className="grid gap-4 md:grid-cols-2">

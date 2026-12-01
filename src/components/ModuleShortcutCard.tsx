@@ -15,7 +15,7 @@ import {
 import { Badge } from '@/components/ui/badge';
 
 import * as Ent from '@/lib/entitlementsClient';
-import { ROUTES } from '@/lib/routes';
+import { licenceUnlockHref } from '@/lib/routes';
 
 type Props = {
   title: string;
@@ -85,8 +85,13 @@ export default function ModuleShortcutCard({
 
   const canOpen = !!unlocked && !disabled;
 
-  // Decide CTA target + label
-  const ctaHref = canOpen ? href : ROUTES.plans;
+  // Decide CTA target + label. Travado: o destino é o cartão de
+  // desbloqueio no topo da página da licença (Esqueleto, estágio 2 —
+  // design 6.3/6.4), não mais Meus Planos; licença sem página de
+  // desbloqueio cai pra Meus Planos pelo próprio helper.
+  const ctaHref = canOpen
+    ? href
+    : licenceUnlockHref(moduleKey.split('.')[0]);
   const ctaLabel = !ready
     ? 'Loading…'
     : canOpen

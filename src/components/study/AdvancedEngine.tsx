@@ -3,7 +3,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 
-import { ROUTES } from '@/lib/routes';
+import { ROUTES, licenceUnlockHref } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
@@ -35,6 +35,7 @@ import {
   Brain,
   Check,
   Coins,
+  Lock,
   RefreshCw,
   Trophy,
   User,
@@ -551,6 +552,13 @@ function AdvancedEngine({
     'home' | 'quiz' | 'results' | 'practiceResults' | 'account'
   >('home');
 
+  // Limite do tier gratuito batido (Esqueleto, estágio 2 — design
+  // 6.3): vira uma LINHA com link de texto pro cartão de desbloqueio
+  // no topo da página da licença. Nunca modal, nunca segundo botão.
+  const [limitNotice, setLimitNotice] = useState<
+    'flashcards' | 'practice' | 'test' | null
+  >(null);
+
   const [studyMode, setStudyMode] = useState<'flashcard' | 'practice' | 'test'>(
     'flashcard',
   );
@@ -948,15 +956,12 @@ function AdvancedEngine({
     setIsTimerRunning(false);
   }, []);
 
-  // Aviso de limite com CAMINHO de compra (30/nov/2026): antes era um
-  // alert() seco — o aluno batia no teto e não tinha pra onde ir.
-  // Agora o aviso oferece a ida pra Minha Conta → Meus planos, onde o
-  // BuyPlan (selecionar-e-continuar) vende o passe daquela licença.
-  const offerUpgrade = (message: string) => {
-    if (window.confirm(`${message}\n\nSee plans?`)) {
-      window.location.href = ROUTES.plans;
-    }
-  };
+  // Limite do tier gratuito (Esqueleto, estágio 2 — design 6.3):
+  // até 30/nov/2026 isto era um confirm() que jogava o aluno pra
+  // Meus Planos. Agora o aviso é uma linha na própria tela inicial do
+  // motor, com LINK DE TEXTO pro cartão de desbloqueio no topo da
+  // página da licença (renderizada no screenMode 'home', abaixo) —
+  // nunca um modal de venda, nunca um segundo botão de compra.
 
   const handleStartQuiz = (modeToUse: 'flashcard' | 'practice' | 'test') => {
     if (sections.length === 0) {
@@ -987,7 +992,7 @@ function AdvancedEngine({
         const used = readUsage('flashcards');
         const remaining = caps.flashcardsPerDay - used;
         if (Number.isFinite(remaining) && remaining <= 0) {
-          offerUpgrade('Flashcards limit reached for today. Upgrade your plan to study unlimited.');
+          setLimitNotice('flashcards');
           return;
         }
         // Consume by deck size (perceived experience)
@@ -997,7 +1002,7 @@ function AdvancedEngine({
       if (modeToUse === 'practice') {
         const used = readUsage('practice');
         if (used >= caps.practicePerDay) {
-          offerUpgrade('Practice limit reached for today. Upgrade your plan for unlimited practice.');
+          setLimitNotice('practice');
           return;
         }
         writeUsage('practice', used + 1);
@@ -1005,12 +1010,15 @@ function AdvancedEngine({
       if (modeToUse === 'test') {
         const used = readUsage('test');
         if (used >= caps.testsPerWeek) {
-          offerUpgrade('Test limit reached for this week. Upgrade your plan for more tests.');
+          setLimitNotice('test');
           return;
         }
         writeUsage('test', used + 1);
       }
     }
+
+    // Passou pelo teto: a sessão vai começar — o aviso de limite sai.
+    setLimitNotice(null);
 
     if (modeToUse === 'test') {
       if (enableCredits && credits < examCost) {
@@ -1545,6 +1553,27 @@ function AdvancedEngine({
               </div>
             )}
           </div>
+
+          {limitNotice ? (
+            <div className="flex items-start gap-2 rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+              <Lock className="mt-0.5 h-4 w-4 shrink-0" />
+              <p>
+                {t(
+                  limitNotice === 'flashcards'
+                    ? 'ucLimitFlashcards'
+                    : limitNotice === 'practice'
+                      ? 'ucLimitPractice'
+                      : 'ucLimitTest',
+                )}{' '}
+                <Link
+                  href={licenceUnlockHref(licenseId)}
+                  className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
+                >
+                  {t('ucLimitUnlock')}
+                </Link>
+              </p>
+            </div>
+          ) : null}
 
           <GlassCard>
             <CardHeader>

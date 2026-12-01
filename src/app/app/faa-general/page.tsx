@@ -12,6 +12,7 @@ import {
 } from '@/components/ui/card';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
+import UnlockCard from '@/components/student/UnlockCard';
 import { ROUTES } from '@/lib/routes';
 
 export default function FaaLicenceHomePage() {
@@ -31,6 +32,9 @@ export default function FaaLicenceHomePage() {
           Prepare for the FAA Mechanic General written exam: regulations and mechanic privileges, applied physics and mathematics, drawings, weight & balance, materials and hardware, fluid lines, cleaning and corrosion control, ground operations, inspection concepts and basic electricity — 400 questions across the 10 ACS areas, each explained with its official source.
         </p>
       </div>
+
+      {/* Cartão de desbloqueio (Esqueleto, estágio 2) */}
+      <UnlockCard productId="faa-general" />
 
       {/* O módulo da prova */}
       <section className="space-y-2">
