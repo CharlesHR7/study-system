@@ -1,9 +1,7 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
-import { ChevronRight } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
@@ -24,24 +22,10 @@ const AME_PRODUCT_IDS = licenceProducts(AME).map((p) => p.id);
 const FAA_PRODUCT_IDS = licenceProducts(FAA).map((p) => p.id);
 import type { HubPinDescriptor } from '@/lib/hub/constants';
 import { LevelPins } from '@/components/hub/LevelPin';
-/**
- * Medalhões das portas (Charles, 2026-11-29): moedas em cores
- * nacionais com aro dourado, extraídas da arte de referência dele —
- * substituem os emblemas de linha SVG, que ele reprovou como
- * amadores. Um medalhão por mundo, no slot de 48px do cartão.
- */
-function Medallion({ src, alt }: { src: string; alt: string }) {
-  return (
-    <Image
-      src={src}
-      alt={alt}
-      width={48}
-      height={48}
-      className="h-12 w-12 shrink-0"
-      aria-hidden
-    />
-  );
-}
+// As peças da porta (Medallion/DoorShell/DoorHead) moram em
+// ./DoorCard desde o estágio 4 do Esqueleto da Vitrine — o MESMO
+// componente alimenta o saguão e a faixa de portas da landing.
+import { Medallion, DoorShell, DoorHead } from './DoorCard';
 
 const LICENCE_LABEL: Record<string, string> = {
   m: 'M',
@@ -63,52 +47,6 @@ function fill(template: string, vars: Record<string, string | number>): string {
   let s = template;
   for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
   return s;
-}
-
-function DoorShell({
-  children,
-  muted,
-}: {
-  children: React.ReactNode;
-  muted?: boolean;
-}) {
-  return (
-    <div
-      className={`h-full rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm ${
-        muted ? 'opacity-75' : ''
-      }`}
-    >
-      {children}
-    </div>
-  );
-}
-
-function DoorHead({
-  emblem,
-  name,
-  badge,
-}: {
-  emblem: React.ReactNode;
-  name: string;
-  badge?: string;
-}) {
-  return (
-    <div className="flex items-start justify-between gap-3">
-      <div className="flex items-center gap-3">
-        {emblem}
-        <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
-          {name}
-        </div>
-      </div>
-      {badge ? (
-        <span className="rounded-full bg-[#eef1f5] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#64748b]">
-          {badge}
-        </span>
-      ) : (
-        <ChevronRight className="mt-1 h-5 w-5 shrink-0 text-[#94a3b8]" />
-      )}
-    </div>
-  );
 }
 
 export default function ChooserDoors({

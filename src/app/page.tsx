@@ -11,18 +11,22 @@ import {
   BookOpen,
   PenLine,
   FileCheck2,
-  Users,
-  Newspaper,
-  Landmark,
-  Wrench,
-  GraduationCap,
-  Plane,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
-import { useLang, LanguageSwitcher } from '@/lib/i18n';
-import { ONE_TIME_PRICE, REGULAR_PRICE } from '@/lib/checkoutClient';
-import { getFamily } from '@/lib/families';
+import { useLang, LanguageSwitcher, type DictKey } from '@/lib/i18n';
+import { ONE_TIME_PRICE } from '@/lib/checkoutClient';
+import {
+  FAMILIES,
+  getFamily,
+  licenceProducts,
+  familyQuestions,
+  parsePrice,
+  fmtPrice,
+  type Family,
+  type FamilyId,
+} from '@/lib/families';
+import { DoorCard } from '@/components/chooser/DoorCard';
 
 import { Button } from '@/components/ui/button';
 import { CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -109,12 +113,128 @@ function SectionTitle({
   );
 }
 
+function fill(template: string, vars: Record<string, string | number>): string {
+  let s = template;
+  for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
+  return s;
+}
+
+/** Fim do período fundador (31/mai/2027): até lá a vitrine lê os
+ *  preços `founding` do registro; depois, os `regular` — a
+ *  linha-âncora e as faixas de família se corrigem sozinhas na
+ *  virada (design 3.5), sem ninguém editar a landing. */
+const FOUNDING_END = new Date('2027-05-31T23:59:59');
+
+function foundingActive(): boolean {
+  return new Date() <= FOUNDING_END;
+}
+
+/** Menor passe avulso da família (só produtos-licença: sem bundle,
+ *  sem logbook), ao preço vigente (fundador ou regular). */
+function familyFromPrice(family: Family, lang: 'en' | 'pt' | 'es'): string {
+  const active = foundingActive();
+  const values = licenceProducts(family)
+    .filter((p) => p.oneTime)
+    .map((p) =>
+      parsePrice(active ? p.oneTime!.founding : (p.oneTime!.regular ?? p.oneTime!.founding)),
+    );
+  return fmtPrice(Math.min(...values), lang);
+}
+
+const REG_KEY: Partial<Record<FamilyId, DictKey>> = {
+  ame: 'pvRegAme',
+  faa: 'pvRegFaa',
+  anac: 'pvRegAnac',
+  easa: 'pvRegEasa',
+};
+
+const DOOR_SUB_KEY: Partial<Record<FamilyId, DictKey>> = {
+  ame: 'hmDoorAmeSub',
+  faa: 'hmDoorFaaSub',
+  anac: 'hmDoorAnacSub',
+  easa: 'hmDoorEasaSub',
+};
+
+/**
+ * Faixa de família da landing (design 3.4): a mesma verdade do
+ * cartão-família do Overview do /pricing, em densidade menor —
+ * medalhão, linha da agência, contagens reais do registro, "a
+ * partir de" computado e UM link pro painel da família no
+ * /pricing. Família 'coming' NÃO ganha faixa de venda.
+ */
+function FamilyStrip({ family }: { family: Family }) {
+  const { t, lang } = useLang();
+  const fmtNum = (n: number) =>
+    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA').format(n);
+  const licences = licenceProducts(family);
+  const counts = `${licences.length} ${t(family.id === 'faa' ? 'pvExams' : 'pvLicences')} · ${fmtNum(familyQuestions(family))} ${t('pvQuestions')}`;
+  const regKey = REG_KEY[family.id];
+  return (
+    <div className="flex flex-col gap-4 rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
+      <div className="flex items-center gap-3">
+        <Image
+          src={family.emblem}
+          alt={family.name}
+          width={48}
+          height={48}
+          className="h-12 w-12 shrink-0"
+        />
+        <div>
+          <div className="font-display text-lg font-extrabold tracking-tight text-[#0d213f]">
+            {family.name}
+          </div>
+          {regKey ? <div className="text-sm text-[#64748b]">{t(regKey)}</div> : null}
+        </div>
+      </div>
+      <div className="text-sm font-medium text-[#334155] sm:ml-auto sm:text-right">
+        {counts}
+        <span className="mt-0.5 block font-mono text-base font-bold text-[#0d213f]">
+          {fill(t('pvPassesFrom'), { price: familyFromPrice(family, lang) })}
+        </span>
+      </div>
+      <Button asChild className="shrink-0 rounded-full bg-[#f59e0b] text-[#111827] hover:bg-[#fbbf24]">
+        <Link href={`${ROUTES.pricing}#${family.id}`} className="flex items-center gap-2">
+          {fill(t('pvSeePlans'), { family: family.name })} <ArrowRight className="h-4 w-4" />
+        </Link>
+      </Button>
+    </div>
+  );
+}
+
 export default function HomePage() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   // Preços da vitrine saem do registro único (lib/families via
   // checkoutClient) — estágio 0 do Esqueleto da Vitrine: corrigir um
   // preço é corrigir num lugar só, a landing acompanha sozinha.
   const famSample = getFamily('fam').products[0];
+
+  // Estágio 4: a landing inteira lê o registro. Famílias de licença
+  // (o FAM é linha de cursos, não de licença) e os números que a
+  // página mostra são COMPUTADOS — nenhum número digitado à mão.
+  const licenceFamilies = FAMILIES.filter((f) => f.status === 'live' && f.id !== 'fam');
+  const licenceDoors = FAMILIES.filter((f) => f.id !== 'fam');
+  const examQuestions = licenceFamilies.reduce((s, f) => s + familyQuestions(f), 0);
+  const licenceCount = licenceFamilies.reduce((s, f) => s + licenceProducts(f).length, 0);
+  const famQuestions = familyQuestions(getFamily('fam'));
+  const fmtNum = (n: number) =>
+    new Intl.NumberFormat(lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA').format(n);
+
+  // Linha-âncora de preço (design 3.5): o menor passe avulso das
+  // famílias no ar, computado do registro ao preço vigente. Mora
+  // sob os CTAs, em mono âmbar — e NÃO é clicável (um controle por
+  // destino: quem clica é o CTA).
+  const anchorValues = licenceFamilies.flatMap((f) =>
+    licenceProducts(f)
+      .filter((p) => p.oneTime)
+      .map((p) =>
+        parsePrice(foundingActive() ? p.oneTime!.founding : (p.oneTime!.regular ?? p.oneTime!.founding)),
+      ),
+  );
+  const anchorLine = [
+    fill(t('hmAnchorFrom'), { price: fmtPrice(Math.min(...anchorValues), lang) }),
+    ...(foundingActive() ? [t('hmAnchorFounding')] : []),
+    t('hmAnchorFree'),
+  ].join(' · ');
   return (
     <div className="min-h-screen">
       {/* Header */}
@@ -201,6 +321,12 @@ export default function HomePage() {
                   <Link href={ROUTES.pricing}>{t('hmSeePricing')}</Link>
                 </Button>
               </div>
+
+              {/* Linha-âncora de preço — computada do registro
+                  (design 3.5); texto, nunca botão. */}
+              <p className="font-mono text-xs font-semibold leading-relaxed text-[#fbbf24] md:text-sm">
+                {anchorLine}
+              </p>
             </div>
 
             {/* Mascot */}
@@ -221,85 +347,102 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* The house — every door, live and coming */}
+          {/* The doors — the SAME DoorCard as the lobby (design
+              3.2): licence doors in registry order, with the
+              live/coming state read from the registry. Flipping a
+              family's status in lib/families lights its door here —
+              no redesign, no second "coming" row. */}
           <div className="mt-12 space-y-4">
             <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#fbbf24]">
               {t('hmDoorsLabel')}
             </div>
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {[
-                { icon: GraduationCap, name: 'AME One', sub: t('hmDoorAmeSub') },
-                { icon: Plane, name: 'FAA One', sub: t('hmDoorFaaSub') },
-                { icon: Wrench, name: 'FAM One', sub: t('hmDoorFamSub') },
-                { icon: Users, name: 'Hub One', sub: t('hmDoorHubSub') },
-                { icon: Newspaper, name: 'Aviation News', sub: t('hmDoorNewsSub') },
-                { icon: Landmark, name: 'History of Aviation', sub: t('hmDoorHistSub') },
-                { icon: BookOpen, name: 'Reference Library', sub: t('hmDoorLibSub') },
-              ].map((d) => (
-                <div
-                  key={d.name}
-                  className="flex items-start gap-3 rounded-2xl border border-white/12 bg-white/5 p-4"
-                >
-                  <div className="h-10 w-10 rounded-2xl border border-white/12 bg-white/10 flex items-center justify-center shrink-0">
-                    <d.icon className="h-5 w-5 text-[#fbbf24]" />
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold text-white">{d.name}</div>
-                    <div className="text-sm text-white/70">{d.sub}</div>
-                  </div>
-                </div>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {licenceDoors.map((f) => (
+                <DoorCard
+                  key={f.id}
+                  emblem={f.emblem}
+                  name={f.name}
+                  line={t(DOOR_SUB_KEY[f.id] ?? 'hmDoorAmeSub')}
+                  status={f.status}
+                />
               ))}
             </div>
           </div>
 
-          {/* What's coming — future doors, shown but not open */}
-          <div className="mt-10 space-y-4">
-            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/50">
-              {t('hmComingLabel')}
+          {/* Beyond the licence — the house lines (FAM, Hub) */}
+          <div className="mt-8 space-y-4">
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#fbbf24]">
+              {t('hmBeyondLabel')}
             </div>
             <div className="grid gap-3 sm:grid-cols-2">
-              {[
-                { emblem: '/emblems/anac.png', name: 'ANAC One', sub: t('hmDoorAnacSub') },
-                { emblem: '/emblems/easa.png', name: 'EASA One', sub: t('hmDoorEasaSub') },
-              ].map((d) => (
-                <div
-                  key={d.name}
-                  className="flex items-start gap-3 rounded-2xl border border-dashed border-white/25 bg-white/[0.03] p-4"
-                >
-                  <Image
-                    src={d.emblem}
-                    alt={d.name}
-                    width={48}
-                    height={48}
-                    className="h-12 w-12 shrink-0 opacity-75 saturate-[.55]"
-                  />
-                  <div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="text-sm font-semibold text-white/85">{d.name}</span>
-                      <span className="rounded-full border border-dashed border-white/30 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white/55">
-                        {t('hmComingSoon')}
-                      </span>
-                    </div>
-                    <div className="mt-1 text-sm text-white/55">{d.sub}</div>
-                  </div>
-                </div>
-              ))}
+              <DoorCard
+                emblem={getFamily('fam').emblem}
+                name={getFamily('fam').name}
+                line={t('hmDoorFamSub')}
+                status="live"
+              />
+              <DoorCard
+                emblem="/emblems/hub.png"
+                name="Hub One"
+                line={t('hmDoorHubSub')}
+                status="live"
+              />
             </div>
           </div>
 
-          {/* Stats strip */}
+          {/* Editorial row — News, History, Library & Support, in
+              the lobby's own layout (they are not licence doors and
+              do not compete with the grid above). */}
+          <div className="mt-8 space-y-4">
+            <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/50">
+              {t('hmEditorialLabel')}
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <DoorCard
+                emblem="/emblems/news.png"
+                name="Aviation News"
+                line={t('hmDoorNewsSub')}
+                status="none"
+              />
+              <DoorCard
+                emblem="/emblems/history.png"
+                name="History of Aviation"
+                line={t('hmDoorHistSub')}
+                status="none"
+              />
+              <DoorCard
+                emblem="/emblems/library.png"
+                name="Reference Library"
+                line={t('hmDoorLibSub')}
+                status="none"
+              />
+            </div>
+          </div>
+
+          {/* Stats strip — COMPUTED from the registry + banks
+              (design 3.3): the numbers correct themselves as banks
+              grow and families launch. The 4th cell is not a
+              number: the logbook becomes the seal "included in
+              every pass" instead of the old fake "100%" metric. */}
           <div className="mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 md:grid-cols-4">
             {[
-              ['2,941', t('hmStatQuestions')],
-              ['8', t('hmStatLicences')],
-              ['1,166', t('hmStatFam')],
-              ['100%', t('hmStatLogbook')],
+              [fmtNum(examQuestions), t('hmStatQuestions')],
+              [String(licenceCount), t('hmStatLicences')],
+              [fmtNum(famQuestions), t('hmStatFam')],
             ].map(([num, label]) => (
               <div key={label} className="text-center md:text-left">
                 <div className="font-mono text-xl font-bold text-[#fbbf24] md:text-2xl">{num}</div>
                 <div className="text-xs text-white/65">{label}</div>
               </div>
             ))}
+            <div className="text-center md:text-left">
+              <div className="flex justify-center md:justify-start">
+                <Check className="h-6 w-6 text-[#fbbf24] md:h-7 md:w-7" />
+              </div>
+              <div className="mt-0.5 text-xs font-semibold text-white/85">
+                {t('hmStatLogbookSeal')}
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -345,7 +488,13 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Pricing */}
+        {/* Families — one strip per LIVE licence family, generated
+            from the registry (design 3.4). This replaces the
+            hand-written AME plan cards that used to live here (and
+            ignored the FAA): each strip carries the family's real
+            counts and "from" price, and ONE link into its /pricing
+            panel. Coming families get no sales strip — they are
+            already in the hero's door row as "coming soon". */}
         <section className="space-y-6">
           <SectionTitle
             eyebrow={t('hmPlanExamples')}
@@ -355,50 +504,10 @@ export default function HomePage() {
               </>
             }
           />
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-start">
-            <PlanCard
-              title={t('hmPlanLicence')}
-              price={ONE_TIME_PRICE.m}
-              regularPrice={REGULAR_PRICE.m}
-              save={t('prSaveLicence')}
-              subtitle={t('prSub99')}
-              monthly={t('prOrMonthly1199')}
-              features={[t('prF1'), t('prF2'), t('prF3'), t('prF4')]}
-            />
-            <PlanCard
-              title={t('hmPlanBundle')}
-              price={ONE_TIME_PRICE.bundle}
-              regularPrice={REGULAR_PRICE.bundle}
-              save={t('prSaveBundle')}
-              subtitle={t('prSub199')}
-              monthly={t('prOrMonthly2199')}
-              highlight
-              features={[t('prF5'), t('prF6'), t('prF7'), t('prF8')]}
-            />
-            <PlanCard
-              title={t('hmPlanRegs')}
-              price={ONE_TIME_PRICE.regs}
-              regularPrice={REGULAR_PRICE.regs}
-              save={t('prSaveSmall')}
-              subtitle={t('prSub39')}
-              monthly={t('prOrMonthly499')}
-              features={[t('prF9'), t('prF10'), t('prF11')]}
-            />
-            <PlanCard
-              title={t('hmPlanBalloons')}
-              price={ONE_TIME_PRICE.balloons}
-              regularPrice={REGULAR_PRICE.balloons}
-              save={t('prSaveSmall')}
-              subtitle={t('prSub39')}
-              monthly={t('prOrMonthly499')}
-              features={[t('prF12'), t('prF2'), t('prF11')]}
-            />
-            <PlanCard
-              title={t('hmPlanLogbook')}
-              price={`${ONE_TIME_PRICE.logbook} ${t('prPerYear')}`}
-              subtitle={t('prSubLogbook')}
-              features={[t('prF13'), t('prF14'), t('prF15')]}
-            />
+          <div className="space-y-4">
+            {licenceFamilies.map((f) => (
+              <FamilyStrip key={f.id} family={f} />
+            ))}
           </div>
           <p className="text-sm font-medium text-[#b45309]">
             {t('foundingEndsNote')}
