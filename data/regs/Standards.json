@@ -1364,8 +1364,8 @@
     "doc": "CARs",
     "area": "Regulations",
     "topic": "16.0",
-    "locator": "CARs Standard 571, Appendix G — Maintenance of ELTs",
-    "note": "Card: 'Except where equipped with water activated batteries, ELT's must be checked in accordance with Appendix G, AWM 571? -> Every 12 months'."
+    "locator": "CARs Standard 625, Appendix C, item 12; Standard 571, Appendix G — Maintenance of ELTs",
+    "note": "Standard 625, Appendix C, item 12 (in force 2019/08/01): 406/121.5 MHz ELT, non-water-activated battery — operational test every 12 months, performance test every 24 months (Appendix G to Standard 571)."
    }
   ],
   "difficulty": 1,
@@ -1373,7 +1373,7 @@
   "status": "draft",
   "version": 1,
   "id": "REGS-1610-302",
-  "stem": "Except where equipped with water-activated batteries, an emergency locator transmitter (ELT) must be inspected and tested in accordance with Appendix G to Standard 571 at intervals not exceeding",
+  "stem": "Except where equipped with water-activated batteries, a 406 MHz ELT (with 121.5 MHz homing capability) must undergo a performance test in accordance with Appendix G to Standard 571 at intervals not exceeding",
   "options": [
    {
     "id": "A",
@@ -1392,11 +1392,11 @@
     "text": "the battery replacement date only."
    }
   ],
-  "correctOptionId": "A",
+  "correctOptionId": "B",
   "explanation": {
-   "correct": "ELT inspection and performance testing under Standard 571, Appendix G is a 12-month item for most installations; the water-activated battery exception reflects the different servicing logic of those units.",
+   "correct": "Since the 2019 amendment (Standard 625, Appendix C, item 12), a 406/121.5 MHz ELT with a non-water-activated battery requires an operational test every 12 months and a performance test every 24 months. A 121.5 MHz-only ELT remains on a 12-month maintenance interval, and water-activated battery ELTs run to 5 years.",
    "whyOthersAreWrong": {
-    "B": "Twenty-four months is the altimeter/transponder test cycle, not the ELT cycle.",
+    "A": "12 months is the operational-test interval for this ELT (and the full maintenance interval for 121.5 MHz-only ELTs) — not the performance-test interval asked for here.",
     "C": "Thirty-six months exceeds the Appendix G interval.",
     "D": "Battery replacement is only one element; the ELT also requires periodic inspection and performance testing."
    }

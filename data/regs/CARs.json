@@ -84,7 +84,7 @@
     "area": "Regulations",
     "topic": "1.0",
     "locator": "CARs – General Provisions – Interpretation",
-    "note": "CARs For The AME Page 15, Definitions | Excerpt: large aircraft - means... weight of more than 5 700 kg (12,566 pounds);"
+    "note": "CAR 101.01: 'large aeroplane' means an aeroplane having a maximum permissible take-off weight of more than 5 700 kg (12,566 lb). The rotorcraft threshold in the same section is 2 730 kg (6,018 lb)."
    }
   ],
   "difficulty": 2,
@@ -92,7 +92,7 @@
   "status": "draft",
   "version": 1,
   "id": "REGS-110-002",
-  "stem": "A \"large aircraft\" is defined as an aeroplane or helicopter with a maximum take-off weight of more than:",
+  "stem": "A \"large aeroplane\" is defined as an aeroplane with a maximum permissible take-off weight of more than:",
   "options": [
    {
     "id": "A",
@@ -113,11 +113,11 @@
   ],
   "correctOptionId": "B",
   "explanation": {
-   "correct": "The CARs definition of a large aircraft uses the threshold of 5 700 kg.",
+   "correct": "CAR 101.01 defines a large aeroplane by the 5 700 kg (12,566 lb) threshold. The corresponding threshold for helicopters/rotorcraft is 2 730 kg (6,018 lb) — the two limits are not the same.",
    "whyOthersAreWrong": {
     "A": "The CAR 101.01 threshold is 5 700 kg, not 12 500 kg.",
     "C": "8 618 kg (19,000 lb) is not the value used in the CAR 101.01 definition.",
-    "D": "2 722 kg is below the threshold; a large aircraft has a take-off weight of more than 5 700 kg."
+    "D": "2 722 kg (6,000 lb) is not the CAR 101.01 aeroplane threshold (and is a rounded legacy figure, not a CARs limit)."
    }
   }
  },
@@ -572,7 +572,7 @@
     "area": "Regulations",
     "topic": "1.0",
     "locator": "CARs – General Provisions – Interpretation",
-    "note": "CARs For The AME / Page 15, Definitions | Excerpt: small aircraft - means an aeroplane or helicopter having a maximum permissible take-off weight of 5 700 kg..."
+    "note": "CAR 101.01: 'small aircraft' means an aeroplane having a maximum permissible take-off weight of 5 700 kg (12,566 lb) or less, or a helicopter having a maximum permissible take-off weight of 2 730 kg (6,018 lb) or less."
    }
   ],
   "difficulty": 2,
@@ -592,7 +592,7 @@
    },
    {
     "id": "C",
-    "text": "An aeroplane or helicopter with a maximum take-off weight of 5 700 kg or less."
+    "text": "An aeroplane with a maximum permissible take-off weight of 5 700 kg or less, or a helicopter with a maximum permissible take-off weight of 2 730 kg or less."
    },
    {
     "id": "D",
@@ -601,9 +601,9 @@
   ],
   "correctOptionId": "C",
   "explanation": {
-   "correct": "The exact limit for a small aircraft is 5 700 kg (12,566 lb) or less.",
+   "correct": "CAR 101.01 sets two limits: 5 700 kg (12,566 lb) for aeroplanes and 2 730 kg (6,018 lb) for helicopters.",
    "whyOthersAreWrong": {
-    "A": "2 722 kg is not the limit in the definition; a small aircraft can have a take-off weight of up to 5 700 kg.",
+    "A": "2 722 kg is not a limit in the definition; the limits are 5 700 kg (aeroplanes) and 2 730 kg (helicopters).",
     "B": "CAR 101.01 defines small aircraft directly, by type and weight, not simply as any aircraft that is not large.",
     "D": "Private or commercial use does not define a small aircraft; the definition is based on type and take-off weight."
    }
@@ -4561,16 +4561,16 @@
    },
    {
     "id": "D",
-    "text": "Heat treatment of an aeronautical product."
+    "text": "Overhaul of a turbine engine module."
    }
   ],
   "correctOptionId": "C",
   "explanation": {
-   "correct": "Swaging a control cable terminal is ordinary maintenance within normal AME privileges. Welding, non-destructive testing and heat treatment are all on the specialized maintenance list and require an appropriately rated AMO.",
+   "correct": "Swaging a control cable terminal is expressly excluded from specialized maintenance (Schedule II to Subpart 571, §1(2)(c)(i)). Welding (§7), non-destructive testing (§8) and turbine engine module overhaul (§2) are all on the specialized maintenance list and require an appropriately rated AMO.",
    "whyOthersAreWrong": {
     "A": "Welding is specialized maintenance.",
     "B": "NDT is specialized maintenance.",
-    "D": "Heat treatment is specialized maintenance."
+    "D": "Turbine engine module overhaul is listed as specialized maintenance in Schedule II to Subpart 571 (Engine category)."
    }
   }
  },
@@ -5146,8 +5146,8 @@
     "doc": "CARs",
     "area": "Regulations",
     "topic": "3.0",
-    "locator": "CARs Part IV, Subpart 403 — AME Licences and Ratings",
-    "note": "M2 privileges extend to all aircraft not included in M1, including balloons."
+    "locator": "Airworthiness Manual Chapter 566, Standard 566.03(8)(a) — AME licence ratings",
+    "note": "Standard 566.03(8)(a)(ii): M2 — all aircraft not included in M1, excluding balloons. Balloons are a separate rating: 566.03(8)(a)(v)."
    }
   ],
   "difficulty": 2,
@@ -5167,20 +5167,20 @@
    },
    {
     "id": "C",
-    "text": "all aircraft except balloons."
+    "text": "all aircraft except balloons, including aeroplanes in the M1 category."
    },
    {
     "id": "D",
-    "text": "all aircraft not included in the M1 category, including balloons."
+    "text": "all aircraft not included in the M1 category, excluding balloons."
    }
   ],
   "correctOptionId": "D",
   "explanation": {
-   "correct": "The M2 rating covers every aircraft outside the M1 category — which includes balloons.",
+   "correct": "Standard 566.03(8)(a)(ii) defines M2 as all aircraft not included in M1, excluding balloons; balloons are a separate rating (566.03(8)(a)(v)).",
    "whyOthersAreWrong": {
     "A": "M2 is not limited to turbine aeroplanes; it covers all non-M1 aircraft, piston and turbine alike.",
-    "B": "Aircraft in the M1 category are reserved to M1 (or M2 holders acting within M1 scope only where permitted) — M2 is defined by exclusion of M1, so 'without exception' overstates it.",
-    "C": "Balloons fall within M2 privileges, not outside them."
+    "B": "M2 privileges are defined by exclusion: they cover every aircraft not in the M1 category, and exclude balloons. Aircraft in the M1 category require M1 privileges, so 'without exception' is too broad.",
+    "C": "C is the trap in reverse: it is right that balloons are outside M2, but it wrongly includes aeroplanes in the M1 category — M2 does not cover M1 aircraft either."
    }
   }
  },
@@ -7037,8 +7037,8 @@
     "doc": "CARs",
     "area": "Regulations",
     "topic": "22.0",
-    "locator": "CARs Part V — Conformity Certificate (form 24-0045)",
-    "note": "A 24-0045 Conformity Certificate is completed for every major modification and major repair."
+    "locator": "CAR 571.12 — Report of Major Repair or Major Modification; Standard 571, Appendix L",
+    "note": "Transport Canada (Aviation Safety Letter, 'Reporting Major Modifications and Major Repairs'): 'There is no longer an official TCCA form to use, like there was in the past.' The report follows Standard 571 Appendix L and is due within 30 days after the aircraft returns to service."
    }
   ],
   "difficulty": 1,
@@ -7046,32 +7046,32 @@
   "status": "draft",
   "version": 1,
   "id": "REGS-2210-202",
-  "stem": "Form 24-0045, the Conformity Certificate, must be completed for",
+  "stem": "After a major repair or major modification is performed, CAR 571.12 requires that the person who performed it",
   "options": [
    {
     "id": "A",
-    "text": "every major modification and every major repair."
+    "text": "submit a Major Repair or Major Modification Report, in the format of Standard 571 Appendix L, to Transport Canada within 30 days after the aircraft returns to service."
    },
    {
     "id": "B",
-    "text": "every annual inspection."
+    "text": "complete form 24-0045, the Conformity Certificate, before the aircraft returns to service."
    },
    {
     "id": "C",
-    "text": "every elementary work task."
+    "text": "sign the maintenance release only, with no report to Transport Canada."
    },
    {
     "id": "D",
-    "text": "every importation of an aircraft part."
+    "text": "submit the report only when the aircraft is next imported or exported."
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "correct": "The Conformity Certificate (form 24-0045) records conformity of completed major work — it is required for every major modification and every major repair.",
+   "correct": "CAR 571.12 requires the person who performs a major repair or major modification to report it to the Minister in accordance with Standard 571.12. The report follows the format of Standard 571, Appendix L and must be submitted to Transport Canada within 30 days after the aircraft returns to service. There is no longer an official TCCA form for this report.",
    "whyOthersAreWrong": {
-    "B": "Annual inspections are certified by a maintenance release, not by a conformity certificate.",
-    "C": "Elementary work does not require a maintenance release, let alone a conformity certificate.",
-    "D": "Imported parts are released with an authorized release certificate (form 24-0078), not form 24-0045."
+    "B": "Form 24-0045 is not the document of the current requirement: Transport Canada states there is no longer an official TCCA form for the CAR 571.12 report.",
+    "C": "A maintenance release certifies the work, but CAR 571.12 adds a separate duty: reporting the major repair or modification to Transport Canada.",
+    "D": "The report is due within 30 days after the aircraft returns to service; it is not tied to importation or exportation of the aircraft."
    }
   }
  },
@@ -7220,8 +7220,8 @@
     "doc": "CARs",
     "area": "Regulations",
     "topic": "29.0",
-    "locator": "CARs 571 — Aircraft Maintenance Requirements (specialized maintenance)",
-    "note": "Specialized maintenance must be carried out by an appropriately rated AMO; major work to a truss or semi-monocoque structure is specialized maintenance; avionics SM in an AMO may be certified by an AME E or M holding ACA."
+    "locator": "CARs Subpart 571, Schedule II — Specialized Maintenance; CAR 571.04",
+    "note": "Schedule II lists specialized maintenance by category and part: §1(1)(e) member of a truss-type beam; §1(1)(m) member of a side truss, horizontal truss or bulkhead; §4 Avionics; §7 Welding. CAR 571.04: specialized maintenance only under an appropriately rated AMO."
    }
   ],
   "difficulty": 3,
@@ -7237,24 +7237,24 @@
    },
    {
     "id": "B",
-    "text": "Major work to a truss or semi-monocoque structure is considered specialized maintenance."
+    "text": "Work on a member of a truss-type beam, or on a member of a side truss, horizontal truss or bulkhead, is specialized maintenance."
    },
    {
     "id": "C",
-    "text": "Specialized maintenance on avionics systems may be certified only by an AME rated E."
+    "text": "Avionics is not one of the specialized maintenance categories listed in Schedule II to Subpart 571."
    },
    {
     "id": "D",
-    "text": "Welding on a non-structural bracket is specialized maintenance."
+    "text": "Welding of an aeronautical product may be certified by any AME outside an AMO."
    }
   ],
   "correctOptionId": "B",
   "explanation": {
-   "correct": "Major work to primary structure — including truss and semi-monocoque structures — is expressly within the specialized maintenance list.",
+   "correct": "Schedule II to Subpart 571, §1(1) lists airframe specialized maintenance by part: it includes a member of a truss-type beam (para. (e)) and a member of a side truss, horizontal truss or bulkhead (para. (m)). Work on those parts is specialized maintenance, carried out under an appropriately rated AMO (CAR 571.04).",
    "whyOthersAreWrong": {
     "A": "Specialized maintenance must be carried out under an appropriately rated AMO (with narrow exceptions); any AME acting alone cannot certify it.",
-    "C": "Within an appropriately rated AMO, avionics specialized maintenance may be certified by an appropriately rated AME E or M holding ACA — it is not restricted to E alone.",
-    "D": "Specialized welding applies to aeronautical products as specified in the standards; a non-structural bracket is not the example that qualifies — the structural statement in B is the true one."
+    "C": "Avionics is expressly one of the specialized maintenance categories in Schedule II to Subpart 571 (§4) — avionics specialized maintenance exists as a category, and like every category it is governed by CAR 571.04.",
+    "D": "Welding is a specialized maintenance category (Schedule II, §7). Under CAR 571.04, specialized maintenance may be performed only in accordance with the MPM of an AMO rated for the category — no AME may certify it acting outside an AMO."
    }
   }
  },

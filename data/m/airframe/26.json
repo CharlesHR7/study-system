@@ -336,7 +336,7 @@
   ],
   "difficulty": 3,
   "id": "AF-260-006",
-  "stem": "In a pneumatic continuous-loop detection system, an integrity (average temperature) tube and a responder tube are used so the system can",
+  "stem": "In a pneumatic continuous-loop (Systron-Donner/Meggitt) detection system, a single helium-filled sensor tube with a hydrogen-charged core, connected to a responder unit, is used so the system can",
   "options": [
    {
     "id": "A",
@@ -344,7 +344,7 @@
    },
    {
     "id": "B",
-    "text": "distinguish a general overheat from a local fire, and still warn if one part is damaged"
+    "text": "respond both to a general overheat (average temperature) and to a local fire (discrete temperature), while a loss of sensor-tube pressure signals a fault rather than a fire warning"
    },
    {
     "id": "C",
@@ -357,7 +357,7 @@
   ],
   "correctOptionId": "B",
   "explanation": {
-   "correct": "The pneumatic loop combines an averaging/integrity element (responds to overall temperature) with a responder element (responds to local high temperature), so a local flame gives a fire warning while a general rise gives an overheat warning.",
+   "correct": "One sensor tube does both jobs: the helium fill answers the average temperature (overheat) through the responder's pressure diaphragm, and the hydrogen-charged core answers a local flame (discrete temperature). If the tube is cut or chafed, helium escapes, the integrity switch opens and the system signals a fault — it does not produce a fire warning (FAA-H-8083-31B, Ch. 17).",
    "whyOthersAreWrong": {
     "A": "One loop covers one zone; separate zones have separate loops.",
     "C": "The loop's pressure switches work electrically with the warning circuits; it is not power-free.",
