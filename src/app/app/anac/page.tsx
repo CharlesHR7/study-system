@@ -2,7 +2,8 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { BookOpen, FileText, Plane, Radio, Wrench } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowLeft, BookOpen, FileText, Plane, Radio, Wrench } from 'lucide-react';
 
 import {
   Card,
@@ -27,6 +28,15 @@ export default function AnacHomePage() {
   return (
     <div className="space-y-6">
       <ForcePtBr />
+
+      {/* Voltar ao saguão — o MESMO padrão das páginas editoriais
+          (News/History/Library): um link só, acima do cabeçalho.
+          Rótulo PT = o valor de libBack (a área ANAC é PT-BR fixa). */}
+      <div>
+        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
+          <ArrowLeft className="h-4 w-4" /> Voltar ao saguão
+        </Link>
+      </div>
 
       {/* Header */}
       <div className="flex items-start gap-4">

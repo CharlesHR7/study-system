@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine } from 'lucide-react';
+import { Users, Plane, BadgeCheck, Coins, ShieldCheck, PenLine, ArrowLeft } from 'lucide-react';
 
 import { prisma } from '@/lib/prisma';
 import { getHubProfile, getHubUser, hubDisplayName, hubPinDescriptors } from '@/lib/hub/server';
@@ -176,6 +176,14 @@ export default async function HubOneIndexPage() {
 
   return (
     <div className="space-y-6">
+      {/* Voltar ao saguão — o MESMO padrão das páginas editoriais
+          (News/History/Library): um link só, acima do cabeçalho. */}
+      <div>
+        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
+          <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
+        </Link>
+      </div>
+
       {/* Header */}
       <div className="space-y-2">
         <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f]">

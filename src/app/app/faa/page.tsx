@@ -2,7 +2,8 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { BookOpen, FileText, Plane, Wrench } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowLeft, BookOpen, FileText, Plane, Wrench } from 'lucide-react';
 
 import {
   Card,
@@ -24,6 +25,14 @@ import { ROUTES } from '@/lib/routes';
 export default function FaaHomePage() {
   return (
     <div className="space-y-6">
+      {/* Voltar ao saguão — o MESMO padrão das páginas editoriais
+          (News/History/Library): um link só, acima do cabeçalho. */}
+      <div>
+        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
+          <ArrowLeft className="h-4 w-4" /> Back to the lobby
+        </Link>
+      </div>
+
       {/* Header */}
       <div className="flex items-start gap-4">
         <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] border border-[#d7dee8] bg-white shadow-sm">
