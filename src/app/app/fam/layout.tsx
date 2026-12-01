@@ -10,8 +10,8 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
     <AppShell
       title="FAM One"
       subtitle={t('fmShellSubtitle')}
-      backHref={ROUTES.appHub}
-      backLabel={t('fmBackToStudy')}
+      backHref={ROUTES.appHome}
+      backLabel={t('libBack')}
       maxWidthClass="max-w-6xl"
     >
       <p className="text-xs font-medium text-[#92400e]">{t('fmNotCertShort')}</p>
