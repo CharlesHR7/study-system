@@ -35,6 +35,18 @@ export const LICENCE_PRICE_ENV: Record<string, string> = {
   'faa-airframe': 'STRIPE_PRICE_FAA_AIRFRAME',
   'faa-powerplant': 'STRIPE_PRICE_FAA_POWERPLANT',
   'faa-bundle': 'STRIPE_PRICE_FAA_BUNDLE',
+  // ANAC One (LIVE 30/nov/2026): um passe por módulo + o pacote MMA
+  // completo. Preços APROVADOS pelo Charles em 30/nov/2026, ancorados
+  // no mercado brasileiro e cobrados em CAD: módulo avulso fundador
+  // C$13,20 / regular C$17,20; pacote C$36,40 / C$47,20. Sem a env
+  // definida, o checkout responde "price not configured" (degrada
+  // bem, padrão FAM/FAA) — os produtos/preços LIVE no Stripe são
+  // criados pelo dono, como no FAA.
+  'anac-basico': 'STRIPE_PRICE_ANAC_BASICO',
+  'anac-cel': 'STRIPE_PRICE_ANAC_CELULA',
+  'anac-gmp': 'STRIPE_PRICE_ANAC_GMP',
+  'anac-avi': 'STRIPE_PRICE_ANAC_AVIONICOS',
+  'anac-bundle': 'STRIPE_PRICE_ANAC_BUNDLE',
 };
 
 // Produtos vendidos como assinatura (o resto é pagamento único).
@@ -58,6 +70,10 @@ export const LICENCE_MONTHLY_PRICE_ENV: Record<string, string> = {
   // (decisão do Charles, 30/nov/2026). Pedido 'monthly' pra prova
   // avulsa cai no "Monthly plan is not available for this product".
   'faa-bundle': 'STRIPE_PRICE_FAA_BUNDLE_MONTHLY',
+  // ANAC One: mensal SÓ no pacote MMA completo (fundador C$5,40 /
+  // regular C$7,20) — os módulos avulsos são compra única, sem env
+  // mensal (decisão do Charles, 30/nov/2026, mesmo padrão do FAA).
+  'anac-bundle': 'STRIPE_PRICE_ANAC_BUNDLE_MONTHLY',
 };
 
 // As 5 licenças: o bundle libera todas (decisão do Charles, 28/nov/2026:
@@ -73,15 +89,12 @@ export const ALL_LICENCES = ['m', 'e', 's', 'balloons', 'regs'];
 // preços existirem.
 export const ALL_FAA_LICENCES = ['faa-general', 'faa-airframe', 'faa-powerplant'];
 
-// ANAC One (hidden skeleton): the four ANAC tracks — the Básico common
-// core plus the CEL/GMP/AVI habilitações. Lib-level constant ONLY —
-// deliberately ABSENT from LICENCE_PRICE_ENV and
-// LICENCE_MONTHLY_PRICE_ENV above, so checkout rejects these ids
-// ("Invalid licence or price not configured" / "Monthly plan is not
-// available for this product"), so no checkout session carrying an ANAC
-// licence in its metadata can ever be created for the webhook to grant;
-// the bundle/logbook webhook paths iterate ALL_LICENCES only. No Stripe
-// products exist yet (pricing is Charles's later call: CAD, value
-// anchored to the Brazilian market; Hotmart is the design's launch
-// gateway, not now).
+// ANAC One (LIVE 30/nov/2026): the four ANAC tracks — the Básico
+// common core plus the CEL/GMP/AVI habilitações. The "MMA Bundle"
+// (licence 'anac-bundle' no checkout) concede os quatro módulos — o
+// webhook usa esta lista como alvo do pacote. Os produtos/preços LIVE
+// no Stripe são criados pelo dono (a chave live mora só na Vercel) —
+// sem as envs STRIPE_PRICE_ANAC_*, o checkout degrada pra "price not
+// configured", como o FAA antes dos preços existirem. Gateway é o
+// Stripe em CAD (decisão dele de 30/nov/2026 — Hotmart superada).
 export const ALL_ANAC_LICENCES = ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'];

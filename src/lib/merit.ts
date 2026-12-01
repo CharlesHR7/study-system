@@ -42,8 +42,13 @@ export const MERIT_WORLDS: MeritWorld[] = [
   { key: 'faa-general', one: 'faa', emblem: '/emblems/faa.png' },
   { key: 'faa-airframe', one: 'faa', emblem: '/emblems/faa.png' },
   { key: 'faa-powerplant', one: 'faa', emblem: '/emblems/faa.png' },
-  // Futuro (quando os irmãos lançarem):
-  // { key: 'anac-...', one: 'anac', emblem: '/emblems/anac.png' },
+  // ANAC One (lançado 30/nov/2026): cada módulo do MMA é um mundo com
+  // seu Top 10 e o medalhão da harpia.
+  { key: 'anac-basico', one: 'anac', emblem: '/emblems/anac.png' },
+  { key: 'anac-cel', one: 'anac', emblem: '/emblems/anac.png' },
+  { key: 'anac-gmp', one: 'anac', emblem: '/emblems/anac.png' },
+  { key: 'anac-avi', one: 'anac', emblem: '/emblems/anac.png' },
+  // Futuro (quando o irmão lançar):
   // { key: 'easa-...', one: 'easa', emblem: '/emblems/easa.png' },
 ];
 
@@ -61,6 +66,10 @@ export const MERIT_WORLD_NAME_KEYS: Record<string, DictKey> = {
   'faa-general': 'rkWorldFaaGeneral',
   'faa-airframe': 'rkWorldFaaAirframe',
   'faa-powerplant': 'rkWorldFaaPowerplant',
+  'anac-basico': 'rkWorldAnacBasico',
+  'anac-cel': 'rkWorldAnacCel',
+  'anac-gmp': 'rkWorldAnacGmp',
+  'anac-avi': 'rkWorldAnacAvi',
 };
 
 export function meritWorld(key: string | null | undefined): MeritWorld | null {

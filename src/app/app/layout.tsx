@@ -69,17 +69,18 @@ function NotificationBell() {
 // da barra como botão solto e "Meus Planos" foi pra dentro de Minha
 // Conta — trocar de mundo é ESTE dropdown, o único controle pra isso
 // (a ante-sala /app continua sendo a casa/porteiro). Ordem dele: Hub,
-// FAM, AME no ar; FAA One entrou no ar em 30/nov/2026; ANAC e EASA
-// visíveis como "em breve", sem entrar (espelha a ante-sala).
-function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' }) {
+// FAM, AME no ar; FAA One e ANAC One entraram no ar em 30/nov/2026;
+// EASA visível como "em breve", sem entrar (espelha a ante-sala).
+function WorldsMenu({ area }: { area: 'hub' | 'fam' | 'hangar' | 'ame' | 'faa' | 'anac' }) {
   const { t } = useLang();
   const live: { name: string; href: string; active: boolean }[] = [
     { name: 'Hub One', href: ROUTES.hubOne, active: area === 'hub' },
     { name: 'FAM One', href: ROUTES.fam, active: area === 'fam' },
     { name: 'AME One', href: ROUTES.appHub, active: area === 'ame' },
     { name: 'FAA One', href: ROUTES.faa, active: area === 'faa' },
+    { name: 'ANAC One', href: ROUTES.anac, active: area === 'anac' },
   ];
-  const soon = ['ANAC One', 'EASA One'];
+  const soon = ['EASA One'];
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
@@ -140,6 +141,8 @@ export default function AppLayout({
   //   /app/fam/*     → FAM ONE (porta: a vitrine FAM)
   //   /app/faa*      → FAA ONE (porta: a home da família FAA; no ar
   //                    desde 30/nov/2026 — casca própria, como as irmãs)
+  //   /app/anac*     → ANAC ONE (porta: a home da família ANAC; no ar
+  //                    desde 30/nov/2026 — casca própria, área em PT-BR)
   //   /app (a ante-sala), /app/admin, /app/account, /app/news e
   //   /app/history (vida editorial) → HANGAR 101 (a casa e os serviços
   //   da família inteira)
@@ -150,7 +153,9 @@ export default function AppLayout({
       ? 'fam'
       : pathname?.startsWith('/app/faa')
         ? 'faa'
-        : pathname === '/app' ||
+        : pathname?.startsWith('/app/anac')
+          ? 'anac'
+          : pathname === '/app' ||
           pathname?.startsWith('/app/admin') ||
           pathname?.startsWith('/app/account') ||
           pathname?.startsWith('/app/notifications') ||
@@ -167,7 +172,9 @@ export default function AppLayout({
         ? { wordmark: 'FAM ONE', alt: 'FAM One', href: ROUTES.fam, sub: 'Hangar 101' }
         : area === 'faa'
           ? { wordmark: 'FAA ONE', alt: 'FAA One', href: ROUTES.faa, sub: 'Hangar 101' }
-          : area === 'hangar'
+          : area === 'anac'
+            ? { wordmark: 'ANAC ONE', alt: 'ANAC One', href: ROUTES.anac, sub: 'Hangar 101' }
+            : area === 'hangar'
           ? { wordmark: 'HANGAR 101', alt: 'Hangar 101', href: ROUTES.appHome, sub: '' }
           : { wordmark: 'AME ONE', alt: 'AME ONE', href: ROUTES.appHome, sub: t('platformTagline') };
 

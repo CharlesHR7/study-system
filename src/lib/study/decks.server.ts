@@ -471,16 +471,18 @@ async function buildFaaPowerplant(): Promise<DeckPayload> {
 }
 
 // --- ANAC One · Básico / Célula / GMP / Aviônicos (data/anac-*) -------------
-// Hidden skeleton (anac-one/DESIGN.md): one deck per track, blueprint
-// subjects as sections via metadata.json (mirrors the data/faa-* shape).
-// The ANAC area is PT-BR by design — fallback titles/descriptions are in
-// Portuguese. No set files are published yet — draft banks live under
-// each folder's drafts/. The /api/study/deck entitlement guard runs
-// BEFORE these builders and the guard keys ('anac.basico' etc.) resolve
-// to a licence prefix nobody can hold, so these builders are unreachable
-// in production today; they still tolerate missing metadata/set files by
-// returning empty sections instead of throwing, so a future partial bank
-// can never crash the route.
+// LIVE (30/nov/2026): one deck per track, blueprint subjects as sections
+// via metadata.json (mirrors the data/faa-* shape). The phase-1 bank
+// (1,800 questions: Básico 400, Célula 500, GMP 500, Aviônicos 400) is
+// published as set files in each folder — imported from the production
+// drafts (~/workspace/hangar101/anac-one/drafts), grouped by
+// anacSectionCode. The ANAC area is PT-BR by design — fallback
+// titles/descriptions are in Portuguese. The /api/study/deck
+// entitlement guard runs BEFORE these builders with guard keys in the
+// standard licence-first shape ('anac-basico.basico' etc.), resolving
+// to the ANAC licence entitlements. The builders still tolerate
+// missing metadata/set files by returning empty sections instead of
+// throwing, so a partial bank can never crash the route.
 async function buildAnacDeck(
   dir: string,
   fallbackTitle: string,
@@ -571,13 +573,15 @@ const BUILDERS: Record<string, { guardModuleKey: string; build: () => Promise<De
   'faa-general/general': { guardModuleKey: 'faa-general.general', build: buildFaaGeneral },
   'faa-airframe/airframe': { guardModuleKey: 'faa-airframe.airframe', build: buildFaaAirframe },
   'faa-powerplant/powerplant': { guardModuleKey: 'faa-powerplant.powerplant', build: buildFaaPowerplant },
-  // ANAC One (hidden): the ANAC theoretical-exam cut is nota ≥ 7 (70%),
+  // ANAC One (live): the ANAC theoretical-exam cut is nota ≥ 7 (70%),
   // which the engine-wide 70% pass mark (AdvancedEngine) already matches
-  // — no per-licence cut config exists or is needed.
-  'anac-basico/basico': { guardModuleKey: 'anac.basico', build: buildAnacBasico },
-  'anac-cel/cel': { guardModuleKey: 'anac.cel', build: buildAnacCel },
-  'anac-gmp/gmp': { guardModuleKey: 'anac.gmp', build: buildAnacGmp },
-  'anac-avi/avi': { guardModuleKey: 'anac.avi', build: buildAnacAvi },
+  // — no per-licence cut config exists or is needed. Guard keys in the
+  // standard licence-first shape, like the FAA's (the skeleton's
+  // 'anac.basico' shape resolved to a licence prefix nobody can hold).
+  'anac-basico/basico': { guardModuleKey: 'anac-basico.basico', build: buildAnacBasico },
+  'anac-cel/cel': { guardModuleKey: 'anac-cel.cel', build: buildAnacCel },
+  'anac-gmp/gmp': { guardModuleKey: 'anac-gmp.gmp', build: buildAnacGmp },
+  'anac-avi/avi': { guardModuleKey: 'anac-avi.avi', build: buildAnacAvi },
 };
 
 export function getDeckBuilder(license: string, module: string) {

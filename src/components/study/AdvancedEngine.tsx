@@ -153,7 +153,13 @@ interface AdvancedEngineProps {
     // progresso e mérito chaveiam pelo licenseId, como nas licenças AME.
     | 'faa-general'
     | 'faa-airframe'
-    | 'faa-powerplant';
+    | 'faa-powerplant'
+    // ANAC One (30/nov/2026): idem — cada módulo do MMA é uma licença
+    // de um deck só, chaveada pelo licenseId.
+    | 'anac-basico'
+    | 'anac-cel'
+    | 'anac-gmp'
+    | 'anac-avi';
   backHref?: string;
 
   // Legacy (kept for compatibility; should remain false in AME ONE pages)

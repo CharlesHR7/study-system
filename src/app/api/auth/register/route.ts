@@ -71,6 +71,12 @@ export async function POST(req: Request) {
             { licenseId: 'faa-general', plan: 'basic' },
             { licenseId: 'faa-airframe', plan: 'basic' },
             { licenseId: 'faa-powerplant', plan: 'basic' },
+            // ANAC One (30/nov/2026): idem — tier gratuito dos quatro
+            // módulos do MMA desde o nascimento da conta.
+            { licenseId: 'anac-basico', plan: 'basic' },
+            { licenseId: 'anac-cel', plan: 'basic' },
+            { licenseId: 'anac-gmp', plan: 'basic' },
+            { licenseId: 'anac-avi', plan: 'basic' },
           ],
         },
       },

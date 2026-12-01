@@ -1,0 +1,3402 @@
+[
+ {
+  "id": "ANAC-GMP-05-001",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O magneto de um motor alternativo gera a corrente de ignição de forma:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Autônoma, por indução eletromagnética, sem depender da bateria da aeronave"
+   },
+   {
+    "id": "B",
+    "text": "Dependendo sempre da bateria e do alternador"
+   },
+   {
+    "id": "C",
+    "text": "Apenas quando o motor está desligado"
+   },
+   {
+    "id": "D",
+    "text": "Somente com alimentação externa de solo"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O magneto tem ímã permanente giratório e gera a própria energia; por isso o motor pode funcionar mesmo com falha total do sistema elétrico da aeronave.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Dependendo sempre da bateria e do alternador”, o que não atende ao enunciado: O magneto tem ímã permanente giratório e gera a própria energia; por isso o motor pode funcionar mesmo com falha total do sistema elétrico da aeronave.",
+    "C": "Essa alternativa descreve “Apenas quando o motor está desligado”, o que não atende ao enunciado: O magneto tem ímã permanente giratório e gera a própria energia; por isso o motor pode funcionar mesmo com falha total do sistema elétrico da aeronave.",
+    "D": "Essa alternativa descreve “Somente com alimentação externa de solo”, o que não atende ao enunciado: O magneto tem ímã permanente giratório e gera a própria energia; por isso o motor pode funcionar mesmo com falha total do sistema elétrico da aeronave."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-002",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No magneto, o platinado (conjunto de contatos do primário) tem a função de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Distribuir a alta tensão entre as velas"
+   },
+   {
+    "id": "B",
+    "text": "Interromper bruscamente a corrente do primário no instante correto, induzindo a alta tensão no secundário"
+   },
+   {
+    "id": "C",
+    "text": "Avançar automaticamente a centelha em alta rotação"
+   },
+   {
+    "id": "D",
+    "text": "Carregar a bateria do sistema de partida"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A abertura rápida dos contatos colapsa o campo do primário; essa variação brusca induz no secundário a alta tensão que salta na vela.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Distribuir a alta tensão entre as velas”, o que não atende ao enunciado: A abertura rápida dos contatos colapsa o campo do primário; essa variação brusca induz no secundário a alta tensão que salta na vela.",
+    "C": "Essa alternativa descreve “Avançar automaticamente a centelha em alta rotação”, o que não atende ao enunciado: A abertura rápida dos contatos colapsa o campo do primário; essa variação brusca induz no secundário a alta tensão que salta na vela.",
+    "D": "Essa alternativa descreve “Carregar a bateria do sistema de partida”, o que não atende ao enunciado: A abertura rápida dos contatos colapsa o campo do primário; essa variação brusca induz no secundário a alta tensão que salta na vela."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-003",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O capacitor (condensador) ligado ao platinado serve para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumentar a capacidade da bateria"
+   },
+   {
+    "id": "B",
+    "text": "Filtrar o combustível"
+   },
+   {
+    "id": "C",
+    "text": "Absorver a corrente no momento da abertura, reduzindo o arco nos contatos e acelerando o colapso do campo"
+   },
+   {
+    "id": "D",
+    "text": "Atrasar a faísca em marcha lenta"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Sem o capacitor, a corrente do primário formaria arco entre os contatos, queimando-os e retardando o colapso do campo — faísca fraca e contatos destruídos.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Aumentar a capacidade da bateria”, o que não atende ao enunciado: Sem o capacitor, a corrente do primário formaria arco entre os contatos, queimando-os e retardando o colapso do campo — faísca fraca e contatos destruídos.",
+    "B": "Essa alternativa descreve “Filtrar o combustível”, o que não atende ao enunciado: Sem o capacitor, a corrente do primário formaria arco entre os contatos, queimando-os e retardando o colapso do campo — faísca fraca e contatos destruídos.",
+    "D": "Essa alternativa descreve “Atrasar a faísca em marcha lenta”, o que não atende ao enunciado: Sem o capacitor, a corrente do primário formaria arco entre os contatos, queimando-os e retardando o colapso do campo — faísca fraca e contatos destruídos."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-004",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O distribuidor do magneto tem a função de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Gerar a alta tensão"
+   },
+   {
+    "id": "B",
+    "text": "Interromper a corrente do primário"
+   },
+   {
+    "id": "C",
+    "text": "Regular a rotação do motor"
+   },
+   {
+    "id": "D",
+    "text": "Encaminhar a alta tensão, na ordem de ignição, para o cabo e a vela de cada cilindro"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Gerar é papel do conjunto ímã/bobina; o distribuidor, com rotor e segmentos, apenas sequencia a entrega da alta tensão conforme a ordem de ignição.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Gerar a alta tensão”, o que não atende ao enunciado: Gerar é papel do conjunto ímã/bobina; o distribuidor, com rotor e segmentos, apenas sequencia a entrega da alta tensão conforme a ordem de ignição.",
+    "B": "Essa alternativa descreve “Interromper a corrente do primário”, o que não atende ao enunciado: Gerar é papel do conjunto ímã/bobina; o distribuidor, com rotor e segmentos, apenas sequencia a entrega da alta tensão conforme a ordem de ignição.",
+    "C": "Essa alternativa descreve “Regular a rotação do motor”, o que não atende ao enunciado: Gerar é papel do conjunto ímã/bobina; o distribuidor, com rotor e segmentos, apenas sequencia a entrega da alta tensão conforme a ordem de ignição."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-005",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A posição 'E-gap' (ponto de eficiência) do magneto refere-se a:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Posição angular do ímã em que a abertura dos contatos produz a faísca mais intensa"
+   },
+   {
+    "id": "B",
+    "text": "Folga entre os eletrodos da vela"
+   },
+   {
+    "id": "C",
+    "text": "Distância entre o magneto e o motor"
+   },
+   {
+    "id": "D",
+    "text": "Espaço livre no chicote de ignição"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O E-gap é a posição do ímã giratório, alguns graus após o neutro magnético, em que o fluxo varia mais rápido ao abrir os contatos — ponto de máxima energia.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Folga entre os eletrodos da vela”, o que não atende ao enunciado: O E-gap é a posição do ímã giratório, alguns graus após o neutro magnético, em que o fluxo varia mais rápido ao abrir os contatos — ponto de máxima energia.",
+    "C": "Essa alternativa descreve “Distância entre o magneto e o motor”, o que não atende ao enunciado: O E-gap é a posição do ímã giratório, alguns graus após o neutro magnético, em que o fluxo varia mais rápido ao abrir os contatos — ponto de máxima energia.",
+    "D": "Essa alternativa descreve “Espaço livre no chicote de ignição”, o que não atende ao enunciado: O E-gap é a posição do ímã giratório, alguns graus após o neutro magnético, em que o fluxo varia mais rápido ao abrir os contatos — ponto de máxima energia."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-006",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O acoplamento de impulso (impulse coupling) de um magneto atua para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Avançar a faísca em cruzeiro"
+   },
+   {
+    "id": "B",
+    "text": "Retardar e intensificar a faísca durante a partida, em baixa rotação de acionamento"
+   },
+   {
+    "id": "C",
+    "text": "Desligar o magneto em voo"
+   },
+   {
+    "id": "D",
+    "text": "Carregar o condensador com a bateria"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O acoplamento acumula e libera energia por mola, girando o ímã bruscamente: produz faísca forte e atrasada, ideal para a partida sem risco de contragolpe.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Avançar a faísca em cruzeiro”, o que não atende ao enunciado: O acoplamento acumula e libera energia por mola, girando o ímã bruscamente: produz faísca forte e atrasada, ideal para a partida sem risco de contragolpe.",
+    "C": "Essa alternativa descreve “Desligar o magneto em voo”, o que não atende ao enunciado: O acoplamento acumula e libera energia por mola, girando o ímã bruscamente: produz faísca forte e atrasada, ideal para a partida sem risco de contragolpe.",
+    "D": "Essa alternativa descreve “Carregar o condensador com a bateria”, o que não atende ao enunciado: O acoplamento acumula e libera energia por mola, girando o ímã bruscamente: produz faísca forte e atrasada, ideal para a partida sem risco de contragolpe."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-007",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Se o fio 'P-lead' de um magneto se romper (circuito aberto), a consequência é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "O motor para imediatamente"
+   },
+   {
+    "id": "B",
+    "text": "A faísca fica mais forte em cruzeiro"
+   },
+   {
+    "id": "C",
+    "text": "O magneto fica permanentemente 'quente', sem poder ser desligado pela chave de ignição"
+   },
+   {
+    "id": "D",
+    "text": "A bateria descarrega em minutos"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O P-lead aterra o primário para desligar o magneto; rompido, o aterramento não ocorre e o magneto permanece ativo — hélice potencialmente 'viva'.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “O motor para imediatamente”, o que não atende ao enunciado: O P-lead aterra o primário para desligar o magneto; rompido, o aterramento não ocorre e o magneto permanece ativo — hélice potencialmente 'viva'.",
+    "B": "Essa alternativa descreve “A faísca fica mais forte em cruzeiro”, o que não atende ao enunciado: O P-lead aterra o primário para desligar o magneto; rompido, o aterramento não ocorre e o magneto permanece ativo — hélice potencialmente 'viva'.",
+    "D": "Essa alternativa descreve “A bateria descarrega em minutos”, o que não atende ao enunciado: O P-lead aterra o primário para desligar o magneto; rompido, o aterramento não ocorre e o magneto permanece ativo — hélice potencialmente 'viva'."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-008",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A chave de ignição na posição OFF deve provocar:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A abertura do circuito da bateria apenas"
+   },
+   {
+    "id": "B",
+    "text": "O fechamento da válvula de combustível"
+   },
+   {
+    "id": "C",
+    "text": "A desconexão do alternador"
+   },
+   {
+    "id": "D",
+    "text": "O aterramento do circuito primário dos dois magnetos, impedindo a faísca"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Desligar o magneto é curto-circuitar seu primário à massa; na posição OFF ambos os P-leads são aterrados e nenhuma faísca é gerada.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “A abertura do circuito da bateria apenas”, o que não atende ao enunciado: Desligar o magneto é curto-circuitar seu primário à massa; na posição OFF ambos os P-leads são aterrados e nenhuma faísca é gerada.",
+    "B": "Essa alternativa descreve “O fechamento da válvula de combustível”, o que não atende ao enunciado: Desligar o magneto é curto-circuitar seu primário à massa; na posição OFF ambos os P-leads são aterrados e nenhuma faísca é gerada.",
+    "C": "Essa alternativa descreve “A desconexão do alternador”, o que não atende ao enunciado: Desligar o magneto é curto-circuitar seu primário à massa; na posição OFF ambos os P-leads são aterrados e nenhuma faísca é gerada."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-009",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O avanço de ignição nos magnetos de avanço fixo é obtido por:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Posicionamento (timing) do magneto em relação ao eixo de manivelas, definido na instalação e na sincronização interna"
+   },
+   {
+    "id": "B",
+    "text": "Um contrapeso centrífugo presente em todos os modelos básicos"
+   },
+   {
+    "id": "C",
+    "text": "A tensão da bateria"
+   },
+   {
+    "id": "D",
+    "text": "A pressão do coletor de admissão"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Nos magnetos comuns o avanço é fixo e resulta da sincronização interna (contatos no E-gap) e do calço angular do magneto no motor durante a instalação.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Um contrapeso centrífugo presente em todos os modelos básicos”, o que não atende ao enunciado: Nos magnetos comuns o avanço é fixo e resulta da sincronização interna (contatos no E-gap) e do calço angular do magneto no motor durante a instalação.",
+    "C": "Essa alternativa descreve “A tensão da bateria”, o que não atende ao enunciado: Nos magnetos comuns o avanço é fixo e resulta da sincronização interna (contatos no E-gap) e do calço angular do magneto no motor durante a instalação.",
+    "D": "Essa alternativa descreve “A pressão do coletor de admissão”, o que não atende ao enunciado: Nos magnetos comuns o avanço é fixo e resulta da sincronização interna (contatos no E-gap) e do calço angular do magneto no motor durante a instalação."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-010",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.A",
+  "anacTopicTitle": "Magnetos (funcionamento e componentes)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.A",
+    "title": "Magnetos (funcionamento e componentes)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Desgaste excessivo do bloco de fricção (cam follower) do platinado tende a:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumentar a folga das velas"
+   },
+   {
+    "id": "B",
+    "text": "Alterar a abertura dos contatos e deslocar o ponto de ignição do magneto"
+   },
+   {
+    "id": "C",
+    "text": "Reduzir a compressão dos cilindros"
+   },
+   {
+    "id": "D",
+    "text": "Elevar a pressão de combustível"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Magnetos (funcionamento e componentes)",
+    "locator": "Seção GMP.05, tópico GMP.05.A — Magnetos (funcionamento e componentes)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Magnetos (funcionamento e componentes)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Magnetos (funcionamento e componentes)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O bloco gasto muda o instante e a abertura dos contatos, deslocando a sincronização interna e reduzindo a energia da faísca.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Aumentar a folga das velas”, o que não atende ao enunciado: O bloco gasto muda o instante e a abertura dos contatos, deslocando a sincronização interna e reduzindo a energia da faísca.",
+    "C": "Essa alternativa descreve “Reduzir a compressão dos cilindros”, o que não atende ao enunciado: O bloco gasto muda o instante e a abertura dos contatos, deslocando a sincronização interna e reduzindo a energia da faísca.",
+    "D": "Essa alternativa descreve “Elevar a pressão de combustível”, o que não atende ao enunciado: O bloco gasto muda o instante e a abertura dos contatos, deslocando a sincronização interna e reduzindo a energia da faísca."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-011",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A faixa térmica (heat range) de uma vela de ignição indica:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A tensão que a vela suporta"
+   },
+   {
+    "id": "B",
+    "text": "O torque de instalação da vela"
+   },
+   {
+    "id": "C",
+    "text": "A capacidade da vela de dissipar calor da ponta isolante para o cabeçote"
+   },
+   {
+    "id": "D",
+    "text": "A ordem de ignição do cilindro"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Vela 'fria' dissipa mais calor (ponta curta); vela 'quente' retém calor (ponta longa). A faixa correta evita tanto a fuligem quanto o superaquecimento e a pré-ignição.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “A tensão que a vela suporta”, o que não atende ao enunciado: Vela 'fria' dissipa mais calor (ponta curta); vela 'quente' retém calor (ponta longa). A faixa correta evita tanto a fuligem quanto o superaquecimento e a pré-ignição.",
+    "B": "Essa alternativa descreve “O torque de instalação da vela”, o que não atende ao enunciado: Vela 'fria' dissipa mais calor (ponta curta); vela 'quente' retém calor (ponta longa). A faixa correta evita tanto a fuligem quanto o superaquecimento e a pré-ignição.",
+    "D": "Essa alternativa descreve “A ordem de ignição do cilindro”, o que não atende ao enunciado: Vela 'fria' dissipa mais calor (ponta curta); vela 'quente' retém calor (ponta longa). A faixa correta evita tanto a fuligem quanto o superaquecimento e a pré-ignição."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-012",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Vela com eletrodos encharcados de óleo sugere investigar:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mistura pobre demais"
+   },
+   {
+    "id": "B",
+    "text": "Avanço de ignição excessivo"
+   },
+   {
+    "id": "C",
+    "text": "Combustível com octanagem alta demais"
+   },
+   {
+    "id": "D",
+    "text": "Desgaste de anéis/guias de válvula ou excesso de óleo passando para a câmara de combustão"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Óleo na vela vem de dentro do cilindro: anéis, guias ou ventilação do cárter defeituosos permitem sua passagem e ele carboniza nos eletrodos.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Mistura pobre demais”, o que não atende ao enunciado: Óleo na vela vem de dentro do cilindro: anéis, guias ou ventilação do cárter defeituosos permitem sua passagem e ele carboniza nos eletrodos.",
+    "B": "Essa alternativa descreve “Avanço de ignição excessivo”, o que não atende ao enunciado: Óleo na vela vem de dentro do cilindro: anéis, guias ou ventilação do cárter defeituosos permitem sua passagem e ele carboniza nos eletrodos.",
+    "C": "Essa alternativa descreve “Combustível com octanagem alta demais”, o que não atende ao enunciado: Óleo na vela vem de dentro do cilindro: anéis, guias ou ventilação do cárter defeituosos permitem sua passagem e ele carboniza nos eletrodos."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-013",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A folga dos eletrodos da vela aumenta com o uso devido a:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Erosão dos eletrodos a cada faísca, exigindo verificação e ajuste/troca periódica"
+   },
+   {
+    "id": "B",
+    "text": "Expansão térmica permanente do isolante"
+   },
+   {
+    "id": "C",
+    "text": "Aumento da pressão do coletor"
+   },
+   {
+    "id": "D",
+    "text": "Oxidação do cabo de ignição"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Cada descarga corrói levemente os eletrodos; a folga cresce, a tensão necessária sobe e a faísca enfraquece — daí a inspeção programada das velas.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Expansão térmica permanente do isolante”, o que não atende ao enunciado: Cada descarga corrói levemente os eletrodos; a folga cresce, a tensão necessária sobe e a faísca enfraquece — daí a inspeção programada das velas.",
+    "C": "Essa alternativa descreve “Aumento da pressão do coletor”, o que não atende ao enunciado: Cada descarga corrói levemente os eletrodos; a folga cresce, a tensão necessária sobe e a faísca enfraquece — daí a inspeção programada das velas.",
+    "D": "Essa alternativa descreve “Oxidação do cabo de ignição”, o que não atende ao enunciado: Cada descarga corrói levemente os eletrodos; a folga cresce, a tensão necessária sobe e a faísca enfraquece — daí a inspeção programada das velas."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-014",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fio de ignição (cabo de alta tensão) com isolamento trincado pode causar:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumento da compressão do cilindro"
+   },
+   {
+    "id": "B",
+    "text": "Fuga da alta tensão para a massa, com falha de ignição naquele cilindro, pior em ambiente úmido"
+   },
+   {
+    "id": "C",
+    "text": "Redução do consumo de combustível"
+   },
+   {
+    "id": "D",
+    "text": "Melhora da faísca por menor resistência"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A alta tensão procura o caminho mais fácil: isolamento danificado permite o salto para a estrutura, roubando a faísca da vela, sobretudo com umidade.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Aumento da compressão do cilindro”, o que não atende ao enunciado: A alta tensão procura o caminho mais fácil: isolamento danificado permite o salto para a estrutura, roubando a faísca da vela, sobretudo com umidade.",
+    "C": "Essa alternativa descreve “Redução do consumo de combustível”, o que não atende ao enunciado: A alta tensão procura o caminho mais fácil: isolamento danificado permite o salto para a estrutura, roubando a faísca da vela, sobretudo com umidade.",
+    "D": "Essa alternativa descreve “Melhora da faísca por menor resistência”, o que não atende ao enunciado: A alta tensão procura o caminho mais fácil: isolamento danificado permite o salto para a estrutura, roubando a faísca da vela, sobretudo com umidade."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-015",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A rotação (rodízio) das velas entre cilindros e posições é praticada porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Serve apenas para identificar as velas"
+   },
+   {
+    "id": "B",
+    "text": "Substitui a limpeza das velas"
+   },
+   {
+    "id": "C",
+    "text": "Os desgastes diferem entre vela superior/inferior e entre cilindros, e o rodízio equaliza a vida útil"
+   },
+   {
+    "id": "D",
+    "text": "Elimina a necessidade de torquear as velas"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Polaridade e posição térmica desgastam eletrodos de forma desigual; o rodízio programado distribui esse desgaste e mantém o conjunto equilibrado.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Serve apenas para identificar as velas”, o que não atende ao enunciado: Polaridade e posição térmica desgastam eletrodos de forma desigual; o rodízio programado distribui esse desgaste e mantém o conjunto equilibrado.",
+    "B": "Essa alternativa descreve “Substitui a limpeza das velas”, o que não atende ao enunciado: Polaridade e posição térmica desgastam eletrodos de forma desigual; o rodízio programado distribui esse desgaste e mantém o conjunto equilibrado.",
+    "D": "Essa alternativa descreve “Elimina a necessidade de torquear as velas”, o que não atende ao enunciado: Polaridade e posição térmica desgastam eletrodos de forma desigual; o rodízio programado distribui esse desgaste e mantém o conjunto equilibrado."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-016",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pré-ignição provocada por vela superaquecida (faixa térmica errada, muito quente) pode resultar em:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Partida mais fácil sem efeitos colaterais"
+   },
+   {
+    "id": "B",
+    "text": "Economia de combustível"
+   },
+   {
+    "id": "C",
+    "text": "Marcha lenta mais baixa"
+   },
+   {
+    "id": "D",
+    "text": "Acendimento da mistura antes da faísca, com dano severo a pistão e cilindro"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A ponta incandescente vira fonte de ignição descontrolada; a combustão antecipada gera pressões e temperaturas destrutivas dentro do cilindro.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Partida mais fácil sem efeitos colaterais”, o que não atende ao enunciado: A ponta incandescente vira fonte de ignição descontrolada; a combustão antecipada gera pressões e temperaturas destrutivas dentro do cilindro.",
+    "B": "Essa alternativa descreve “Economia de combustível”, o que não atende ao enunciado: A ponta incandescente vira fonte de ignição descontrolada; a combustão antecipada gera pressões e temperaturas destrutivas dentro do cilindro.",
+    "C": "Essa alternativa descreve “Marcha lenta mais baixa”, o que não atende ao enunciado: A ponta incandescente vira fonte de ignição descontrolada; a combustão antecipada gera pressões e temperaturas destrutivas dentro do cilindro."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-017",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O torque correto na instalação da vela é crítico porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Garante o contato térmico com o cabeçote e a vedação, sem danificar roscas nem o isolante"
+   },
+   {
+    "id": "B",
+    "text": "Determina a folga dos eletrodos"
+   },
+   {
+    "id": "C",
+    "text": "Regula a ordem de ignição"
+   },
+   {
+    "id": "D",
+    "text": "Substitui a junta (gaxeta) da vela"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Torque baixo prejudica a transferência de calor e a vedação; torque excessivo danifica rosca e cerâmica. Usa-se torquímetro e junta nova, conforme o manual.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Determina a folga dos eletrodos”, o que não atende ao enunciado: Torque baixo prejudica a transferência de calor e a vedação; torque excessivo danifica rosca e cerâmica. Usa-se torquímetro e junta nova, conforme o manual.",
+    "C": "Essa alternativa descreve “Regula a ordem de ignição”, o que não atende ao enunciado: Torque baixo prejudica a transferência de calor e a vedação; torque excessivo danifica rosca e cerâmica. Usa-se torquímetro e junta nova, conforme o manual.",
+    "D": "Essa alternativa descreve “Substitui a junta (gaxeta) da vela”, o que não atende ao enunciado: Torque baixo prejudica a transferência de calor e a vedação; torque excessivo danifica rosca e cerâmica. Usa-se torquímetro e junta nova, conforme o manual."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-018",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Depósitos de chumbo nas velas em motores que usam Avgas tendem a aparecer mais em:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Plena potência contínua"
+   },
+   {
+    "id": "B",
+    "text": "Operação prolongada em baixa potência e marcha lenta, com temperaturas baixas de vela"
+   },
+   {
+    "id": "C",
+    "text": "Voo em grande altitude apenas"
+   },
+   {
+    "id": "D",
+    "text": "Motores abastecidos com querosene"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Em baixa temperatura os compostos de chumbo não são expelidos e se depositam; táxi prolongado e marcha lenta favorecem o acúmulo que depois causa falhas.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Plena potência contínua”, o que não atende ao enunciado: Em baixa temperatura os compostos de chumbo não são expelidos e se depositam; táxi prolongado e marcha lenta favorecem o acúmulo que depois causa falhas.",
+    "C": "Essa alternativa descreve “Voo em grande altitude apenas”, o que não atende ao enunciado: Em baixa temperatura os compostos de chumbo não são expelidos e se depositam; táxi prolongado e marcha lenta favorecem o acúmulo que depois causa falhas.",
+    "D": "Essa alternativa descreve “Motores abastecidos com querosene”, o que não atende ao enunciado: Em baixa temperatura os compostos de chumbo não são expelidos e se depositam; táxi prolongado e marcha lenta favorecem o acúmulo que depois causa falhas."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-019",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No teste de bancada sob pressão (bomb tester) de uma vela, observa-se:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A resistência do cabo de ignição"
+   },
+   {
+    "id": "B",
+    "text": "O torque residual da vela"
+   },
+   {
+    "id": "C",
+    "text": "Se a faísca salta de forma regular entre os eletrodos sob pressão simulada de compressão"
+   },
+   {
+    "id": "D",
+    "text": "A cor da pintura do isolante"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Sob pressão, uma vela defeituosa falha antes; o teste reproduz a condição real da câmara e revela velas que falhariam em voo.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “A resistência do cabo de ignição”, o que não atende ao enunciado: Sob pressão, uma vela defeituosa falha antes; o teste reproduz a condição real da câmara e revela velas que falhariam em voo.",
+    "B": "Essa alternativa descreve “O torque residual da vela”, o que não atende ao enunciado: Sob pressão, uma vela defeituosa falha antes; o teste reproduz a condição real da câmara e revela velas que falhariam em voo.",
+    "D": "Essa alternativa descreve “A cor da pintura do isolante”, o que não atende ao enunciado: Sob pressão, uma vela defeituosa falha antes; o teste reproduz a condição real da câmara e revela velas que falhariam em voo."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-020",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.B",
+  "anacTopicTitle": "Velas e cabos de ignição",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.B",
+    "title": "Velas e cabos de ignição"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Uma vela com isolante trincado deve ser:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reinstalada se a faísca parecer normal"
+   },
+   {
+    "id": "B",
+    "text": "Lixada na ponta e reutilizada"
+   },
+   {
+    "id": "C",
+    "text": "Instalada apenas no cilindro traseiro"
+   },
+   {
+    "id": "D",
+    "text": "Rejeitada e substituída, pois a trinca permite fuga de tensão e entrada de contaminantes"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Velas e cabos de ignição",
+    "locator": "Seção GMP.05, tópico GMP.05.B — Velas e cabos de ignição",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Velas e cabos de ignição."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Velas e cabos de ignição",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Isolante trincado compromete o isolamento elétrico e a integridade da vela; não há reparo aprovado — a vela é descartada.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Reinstalada se a faísca parecer normal”, o que não atende ao enunciado: Isolante trincado compromete o isolamento elétrico e a integridade da vela; não há reparo aprovado — a vela é descartada.",
+    "B": "Essa alternativa descreve “Lixada na ponta e reutilizada”, o que não atende ao enunciado: Isolante trincado compromete o isolamento elétrico e a integridade da vela; não há reparo aprovado — a vela é descartada.",
+    "C": "Essa alternativa descreve “Instalada apenas no cilindro traseiro”, o que não atende ao enunciado: Isolante trincado compromete o isolamento elétrico e a integridade da vela; não há reparo aprovado — a vela é descartada."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-021",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Nos motores a reação, o sistema de ignição é usado, normalmente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Somente na partida e em condições especiais (chuva intensa, risco de apagamento), não de forma contínua"
+   },
+   {
+    "id": "B",
+    "text": "Continuamente durante todo o voo, como no motor a pistão"
+   },
+   {
+    "id": "C",
+    "text": "Apenas em solo, nunca em voo"
+   },
+   {
+    "id": "D",
+    "text": "Somente acima do teto de serviço"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Estabelecida a combustão contínua na câmara, a chama se autossustenta; os ignitores atuam na partida e como proteção em condições adversas selecionadas.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Continuamente durante todo o voo, como no motor a pistão”, o que não atende ao enunciado: Estabelecida a combustão contínua na câmara, a chama se autossustenta; os ignitores atuam na partida e como proteção em condições adversas selecionadas.",
+    "C": "Essa alternativa descreve “Apenas em solo, nunca em voo”, o que não atende ao enunciado: Estabelecida a combustão contínua na câmara, a chama se autossustenta; os ignitores atuam na partida e como proteção em condições adversas selecionadas.",
+    "D": "Essa alternativa descreve “Somente acima do teto de serviço”, o que não atende ao enunciado: Estabelecida a combustão contínua na câmara, a chama se autossustenta; os ignitores atuam na partida e como proteção em condições adversas selecionadas."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-022",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Os ignitores (igniter plugs) de uma turbina diferem das velas de um motor a pistão porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Geram faísca contínua sincronizada com o eixo"
+   },
+   {
+    "id": "B",
+    "text": "Trabalham com descargas de alta energia fornecidas por uma unidade excitadora, projetadas para a câmara de combustão"
+   },
+   {
+    "id": "C",
+    "text": "São idênticos e intercambiáveis com velas de pistão"
+   },
+   {
+    "id": "D",
+    "text": "Funcionam sem unidade excitadora"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O ignitor de turbina recebe pulsos de alta energia da unidade excitadora e produz faíscas intensas capazes de acender a mistura ar/querosene pulverizada.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Geram faísca contínua sincronizada com o eixo”, o que não atende ao enunciado: O ignitor de turbina recebe pulsos de alta energia da unidade excitadora e produz faíscas intensas capazes de acender a mistura ar/querosene pulverizada.",
+    "C": "Essa alternativa descreve “São idênticos e intercambiáveis com velas de pistão”, o que não atende ao enunciado: O ignitor de turbina recebe pulsos de alta energia da unidade excitadora e produz faíscas intensas capazes de acender a mistura ar/querosene pulverizada.",
+    "D": "Essa alternativa descreve “Funcionam sem unidade excitadora”, o que não atende ao enunciado: O ignitor de turbina recebe pulsos de alta energia da unidade excitadora e produz faíscas intensas capazes de acender a mistura ar/querosene pulverizada."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-023",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A unidade excitadora (exciter box) do sistema de ignição da turbina tem a função de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dosar o combustível de partida"
+   },
+   {
+    "id": "B",
+    "text": "Girar o motor de partida"
+   },
+   {
+    "id": "C",
+    "text": "Elevar a energia elétrica e descarregá-la em pulsos de alta intensidade nos ignitores"
+   },
+   {
+    "id": "D",
+    "text": "Controlar a válvula de sangria"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O excitador acumula carga em capacitores e a descarrega de forma controlada, gerando os pulsos de alta energia que o ignitor transforma em faísca.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Dosar o combustível de partida”, o que não atende ao enunciado: O excitador acumula carga em capacitores e a descarrega de forma controlada, gerando os pulsos de alta energia que o ignitor transforma em faísca.",
+    "B": "Essa alternativa descreve “Girar o motor de partida”, o que não atende ao enunciado: O excitador acumula carga em capacitores e a descarrega de forma controlada, gerando os pulsos de alta energia que o ignitor transforma em faísca.",
+    "D": "Essa alternativa descreve “Controlar a válvula de sangria”, o que não atende ao enunciado: O excitador acumula carga em capacitores e a descarrega de forma controlada, gerando os pulsos de alta energia que o ignitor transforma em faísca."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-024",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Sistemas de ignição de turbina costumam ter dois canais (A e B) principalmente para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dobrar a potência do motor"
+   },
+   {
+    "id": "B",
+    "text": "Alimentar os dois tanques de combustível"
+   },
+   {
+    "id": "C",
+    "text": "Substituir o sistema de partida"
+   },
+   {
+    "id": "D",
+    "text": "Redundância e alternância de uso, garantindo ignição disponível na partida e em religamento"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Dois excitadores/ignitores independentes permitem selecionar um, outro ou ambos, assegurando capacidade de partida e de reacendimento em voo.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Dobrar a potência do motor”, o que não atende ao enunciado: Dois excitadores/ignitores independentes permitem selecionar um, outro ou ambos, assegurando capacidade de partida e de reacendimento em voo.",
+    "B": "Essa alternativa descreve “Alimentar os dois tanques de combustível”, o que não atende ao enunciado: Dois excitadores/ignitores independentes permitem selecionar um, outro ou ambos, assegurando capacidade de partida e de reacendimento em voo.",
+    "C": "Essa alternativa descreve “Substituir o sistema de partida”, o que não atende ao enunciado: Dois excitadores/ignitores independentes permitem selecionar um, outro ou ambos, assegurando capacidade de partida e de reacendimento em voo."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-025",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Durante uma partida normal de turbina, a ignição é desligada automaticamente quando:",
+  "options": [
+   {
+    "id": "A",
+    "text": "O motor acelera e sustenta a combustão, tipicamente ao atingir a faixa de rotação programada"
+   },
+   {
+    "id": "B",
+    "text": "O motor de partida é acionado"
+   },
+   {
+    "id": "C",
+    "text": "A manete é levada a corte"
+   },
+   {
+    "id": "D",
+    "text": "A EGT começa a subir levemente"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Com a combustão estabelecida e o motor acelerando por si, manter os ignitores ligados só desgastaria as pontas; o sistema os desliga na sequência programada.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “O motor de partida é acionado”, o que não atende ao enunciado: Com a combustão estabelecida e o motor acelerando por si, manter os ignitores ligados só desgastaria as pontas; o sistema os desliga na sequência programada.",
+    "C": "Essa alternativa descreve “A manete é levada a corte”, o que não atende ao enunciado: Com a combustão estabelecida e o motor acelerando por si, manter os ignitores ligados só desgastaria as pontas; o sistema os desliga na sequência programada.",
+    "D": "Essa alternativa descreve “A EGT começa a subir levemente”, o que não atende ao enunciado: Com a combustão estabelecida e o motor acelerando por si, manter os ignitores ligados só desgastaria as pontas; o sistema os desliga na sequência programada."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-026",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ignitor com ponta erodida além do limite tende a causar:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumento de empuxo em decolagem"
+   },
+   {
+    "id": "B",
+    "text": "Partidas difíceis ou falha de acendimento (no light-off), especialmente a frio"
+   },
+   {
+    "id": "C",
+    "text": "Redução do consumo específico"
+   },
+   {
+    "id": "D",
+    "text": "Elevação da pressão de óleo"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A erosão altera a posição e a energia efetiva da descarga; a mistura pode não acender dentro do tempo da sequência de partida.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Aumento de empuxo em decolagem”, o que não atende ao enunciado: A erosão altera a posição e a energia efetiva da descarga; a mistura pode não acender dentro do tempo da sequência de partida.",
+    "C": "Essa alternativa descreve “Redução do consumo específico”, o que não atende ao enunciado: A erosão altera a posição e a energia efetiva da descarga; a mistura pode não acender dentro do tempo da sequência de partida.",
+    "D": "Essa alternativa descreve “Elevação da pressão de óleo”, o que não atende ao enunciado: A erosão altera a posição e a energia efetiva da descarga; a mistura pode não acender dentro do tempo da sequência de partida."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-027",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A seleção de ignição contínua (continuous ignition) é recomendada em situações como:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cruzeiro normal em ar calmo e seco"
+   },
+   {
+    "id": "B",
+    "text": "Táxi prolongado em dia seco"
+   },
+   {
+    "id": "C",
+    "text": "Decolagem com chuva forte, turbulência severa ou pista contaminada, para evitar apagamento"
+   },
+   {
+    "id": "D",
+    "text": "Estacionamento com motor desligado"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Água ingerida e perturbações do fluxo podem apagar a chama; a ignição contínua mantém a fonte de reacendimento pronta nessas condições.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Cruzeiro normal em ar calmo e seco”, o que não atende ao enunciado: Água ingerida e perturbações do fluxo podem apagar a chama; a ignição contínua mantém a fonte de reacendimento pronta nessas condições.",
+    "B": "Essa alternativa descreve “Táxi prolongado em dia seco”, o que não atende ao enunciado: Água ingerida e perturbações do fluxo podem apagar a chama; a ignição contínua mantém a fonte de reacendimento pronta nessas condições.",
+    "D": "Essa alternativa descreve “Estacionamento com motor desligado”, o que não atende ao enunciado: Água ingerida e perturbações do fluxo podem apagar a chama; a ignição contínua mantém a fonte de reacendimento pronta nessas condições."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-028",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um excitador que dispara audivelmente, mas sem faísca no ignitor, orienta a investigação para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A bomba de combustível de alta pressão"
+   },
+   {
+    "id": "B",
+    "text": "O sensor de rotação N1 apenas"
+   },
+   {
+    "id": "C",
+    "text": "A válvula de corte de combustível"
+   },
+   {
+    "id": "D",
+    "text": "Cabo de alta energia aberto/danificado ou o próprio ignitor defeituoso"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Se o excitador descarrega, a energia está sendo gerada; a perda está no caminho — cabo ou ignitor — que deve ser testado conforme o manual.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “A bomba de combustível de alta pressão”, o que não atende ao enunciado: Se o excitador descarrega, a energia está sendo gerada; a perda está no caminho — cabo ou ignitor — que deve ser testado conforme o manual.",
+    "B": "Essa alternativa descreve “O sensor de rotação N1 apenas”, o que não atende ao enunciado: Se o excitador descarrega, a energia está sendo gerada; a perda está no caminho — cabo ou ignitor — que deve ser testado conforme o manual.",
+    "C": "Essa alternativa descreve “A válvula de corte de combustível”, o que não atende ao enunciado: Se o excitador descarrega, a energia está sendo gerada; a perda está no caminho — cabo ou ignitor — que deve ser testado conforme o manual."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-029",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O ciclo de trabalho dos ignitores e excitadores é relevante porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "São componentes de serviço intermitente; operação contínua fora do previsto superaquece e reduz sua vida"
+   },
+   {
+    "id": "B",
+    "text": "Eles funcionam melhor congelados"
+   },
+   {
+    "id": "C",
+    "text": "O calor aumenta a energia da faísca indefinidamente"
+   },
+   {
+    "id": "D",
+    "text": "Não há qualquer limite térmico nesses componentes"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Excitadores e ignitores têm ciclo de trabalho limitado; excedê-lo por falha de desligamento automático acelera o desgaste e pode destruí-los.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Eles funcionam melhor congelados”, o que não atende ao enunciado: Excitadores e ignitores têm ciclo de trabalho limitado; excedê-lo por falha de desligamento automático acelera o desgaste e pode destruí-los.",
+    "C": "Essa alternativa descreve “O calor aumenta a energia da faísca indefinidamente”, o que não atende ao enunciado: Excitadores e ignitores têm ciclo de trabalho limitado; excedê-lo por falha de desligamento automático acelera o desgaste e pode destruí-los.",
+    "D": "Essa alternativa descreve “Não há qualquer limite térmico nesses componentes”, o que não atende ao enunciado: Excitadores e ignitores têm ciclo de trabalho limitado; excedê-lo por falha de desligamento automático acelera o desgaste e pode destruí-los."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-030",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.C",
+  "anacTopicTitle": "Ignição em motores a reação",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.C",
+    "title": "Ignição em motores a reação"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No religamento em voo, o papel da ignição é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Substituir a necessidade de combustível"
+   },
+   {
+    "id": "B",
+    "text": "Fornecer faísca enquanto o fluxo de ar (ou o motor de partida) gira o motor dentro do envelope de reacendimento"
+   },
+   {
+    "id": "C",
+    "text": "Girar o motor por si só"
+   },
+   {
+    "id": "D",
+    "text": "Fechar a válvula de sangria do compressor"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Ignição em motores a reação",
+    "locator": "Seção GMP.05, tópico GMP.05.C — Ignição em motores a reação",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Ignição em motores a reação."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Ignição em motores a reação",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O reacendimento exige rotação dentro de uma faixa, combustível dosado e faísca presente; a ignição selecionada garante o terceiro elemento.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Substituir a necessidade de combustível”, o que não atende ao enunciado: O reacendimento exige rotação dentro de uma faixa, combustível dosado e faísca presente; a ignição selecionada garante o terceiro elemento.",
+    "C": "Essa alternativa descreve “Girar o motor por si só”, o que não atende ao enunciado: O reacendimento exige rotação dentro de uma faixa, combustível dosado e faísca presente; a ignição selecionada garante o terceiro elemento.",
+    "D": "Essa alternativa descreve “Fechar a válvula de sangria do compressor”, o que não atende ao enunciado: O reacendimento exige rotação dentro de uma faixa, combustível dosado e faísca presente; a ignição selecionada garante o terceiro elemento."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-031",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A sincronização interna (internal timing) de um magneto consiste em ajustar:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A folga das velas do cilindro nº 1"
+   },
+   {
+    "id": "B",
+    "text": "O batente de marcha lenta do carburador"
+   },
+   {
+    "id": "C",
+    "text": "A abertura dos contatos exatamente no E-gap, com o rotor do distribuidor apontando para o terminal nº 1"
+   },
+   {
+    "id": "D",
+    "text": "A pressão da bomba de combustível"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Internamente, contatos, ímã e rotor devem coincidir: contatos abrindo no ponto de maior energia e o rotor alinhado ao terminal do cilindro de referência.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “A folga das velas do cilindro nº 1”, o que não atende ao enunciado: Internamente, contatos, ímã e rotor devem coincidir: contatos abrindo no ponto de maior energia e o rotor alinhado ao terminal do cilindro de referência.",
+    "B": "Essa alternativa descreve “O batente de marcha lenta do carburador”, o que não atende ao enunciado: Internamente, contatos, ímã e rotor devem coincidir: contatos abrindo no ponto de maior energia e o rotor alinhado ao terminal do cilindro de referência.",
+    "D": "Essa alternativa descreve “A pressão da bomba de combustível”, o que não atende ao enunciado: Internamente, contatos, ímã e rotor devem coincidir: contatos abrindo no ponto de maior energia e o rotor alinhado ao terminal do cilindro de referência."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-032",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Para sincronizar o magneto ao motor (engine timing), o pistão do cilindro nº 1 deve estar:",
+  "options": [
+   {
+    "id": "A",
+    "text": "No PMS do curso de escape"
+   },
+   {
+    "id": "B",
+    "text": "No PMI do curso de admissão"
+   },
+   {
+    "id": "C",
+    "text": "Em qualquer posição, pois o magneto se ajusta sozinho"
+   },
+   {
+    "id": "D",
+    "text": "No curso de compressão, no ângulo de avanço especificado antes do PMS"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A faísca deve ocorrer graus antes do PMS de compressão; posiciona-se o motor nesse ângulo e gira-se o magneto até o instante da abertura dos contatos.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “No PMS do curso de escape”, o que não atende ao enunciado: A faísca deve ocorrer graus antes do PMS de compressão; posiciona-se o motor nesse ângulo e gira-se o magneto até o instante da abertura dos contatos.",
+    "B": "Essa alternativa descreve “No PMI do curso de admissão”, o que não atende ao enunciado: A faísca deve ocorrer graus antes do PMS de compressão; posiciona-se o motor nesse ângulo e gira-se o magneto até o instante da abertura dos contatos.",
+    "C": "Essa alternativa descreve “Em qualquer posição, pois o magneto se ajusta sozinho”, o que não atende ao enunciado: A faísca deve ocorrer graus antes do PMS de compressão; posiciona-se o motor nesse ângulo e gira-se o magneto até o instante da abertura dos contatos."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-033",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O instrumento usado para detectar o instante de abertura dos contatos durante a sincronização é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A caixa de sincronização (timing light/buzz box) ligada ao terminal P do magneto"
+   },
+   {
+    "id": "B",
+    "text": "O torquímetro"
+   },
+   {
+    "id": "C",
+    "text": "O manômetro de compressão"
+   },
+   {
+    "id": "D",
+    "text": "O tacômetro de hélice apenas"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A buzz box indica eletricamente a abertura/fechamento dos contatos, permitindo posicionar o magneto no instante exato sem desmontá-lo.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “O torquímetro”, o que não atende ao enunciado: A buzz box indica eletricamente a abertura/fechamento dos contatos, permitindo posicionar o magneto no instante exato sem desmontá-lo.",
+    "C": "Essa alternativa descreve “O manômetro de compressão”, o que não atende ao enunciado: A buzz box indica eletricamente a abertura/fechamento dos contatos, permitindo posicionar o magneto no instante exato sem desmontá-lo.",
+    "D": "Essa alternativa descreve “O tacômetro de hélice apenas”, o que não atende ao enunciado: A buzz box indica eletricamente a abertura/fechamento dos contatos, permitindo posicionar o magneto no instante exato sem desmontá-lo."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-034",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Na checagem de magnetos em solo (mag check), uma queda excessiva de RPM em um magneto indica:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Funcionamento perfeitamente normal em qualquer valor"
+   },
+   {
+    "id": "B",
+    "text": "Problema naquele sistema de ignição (velas, cabos ou o próprio magneto) a ser investigado antes do voo"
+   },
+   {
+    "id": "C",
+    "text": "Necessidade de ajustar a mistura de cruzeiro"
+   },
+   {
+    "id": "D",
+    "text": "Falha do sistema de combustível, com certeza"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Cada magneto alimenta um jogo de velas; queda além do limite ou aspereza em um deles localiza a falha naquele lado do sistema de ignição.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Funcionamento perfeitamente normal em qualquer valor”, o que não atende ao enunciado: Cada magneto alimenta um jogo de velas; queda além do limite ou aspereza em um deles localiza a falha naquele lado do sistema de ignição.",
+    "C": "Essa alternativa descreve “Necessidade de ajustar a mistura de cruzeiro”, o que não atende ao enunciado: Cada magneto alimenta um jogo de velas; queda além do limite ou aspereza em um deles localiza a falha naquele lado do sistema de ignição.",
+    "D": "Essa alternativa descreve “Falha do sistema de combustível, com certeza”, o que não atende ao enunciado: Cada magneto alimenta um jogo de velas; queda além do limite ou aspereza em um deles localiza a falha naquele lado do sistema de ignição."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-035",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Queda de RPM igual a zero ao selecionar um magneto no mag check sugere:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Que ambos os magnetos estão perfeitos"
+   },
+   {
+    "id": "B",
+    "text": "Que o motor tem compressão excessiva"
+   },
+   {
+    "id": "C",
+    "text": "Que o motor já funcionava com um só magneto (o outro inoperante) ou falha de aterramento/chave"
+   },
+   {
+    "id": "D",
+    "text": "Que a mistura está rica demais"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Se ao isolar um magneto nada muda, é sinal de que o motor já funcionava apenas com ele — o outro lado estava inoperante ou a chave não aterra corretamente.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Que ambos os magnetos estão perfeitos”, o que não atende ao enunciado: Se ao isolar um magneto nada muda, é sinal de que o motor já funcionava apenas com ele — o outro lado estava inoperante ou a chave não aterra corretamente.",
+    "B": "Essa alternativa descreve “Que o motor tem compressão excessiva”, o que não atende ao enunciado: Se ao isolar um magneto nada muda, é sinal de que o motor já funcionava apenas com ele — o outro lado estava inoperante ou a chave não aterra corretamente.",
+    "D": "Essa alternativa descreve “Que a mistura está rica demais”, o que não atende ao enunciado: Se ao isolar um magneto nada muda, é sinal de que o motor já funcionava apenas com ele — o outro lado estava inoperante ou a chave não aterra corretamente."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-036",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Após a sincronização, a verificação de segurança do P-lead confirma que:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A bateria está carregada"
+   },
+   {
+    "id": "B",
+    "text": "A hélice está no passo mínimo"
+   },
+   {
+    "id": "C",
+    "text": "O alternador gera tensão nominal"
+   },
+   {
+    "id": "D",
+    "text": "Com a chave em OFF, o magneto está realmente aterrado e o motor não pode funcionar"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Magnetos 'quentes' por P-lead solto já causaram acidentes ao girar a hélice; a checagem confirma o aterramento efetivo com a chave desligada.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “A bateria está carregada”, o que não atende ao enunciado: Magnetos 'quentes' por P-lead solto já causaram acidentes ao girar a hélice; a checagem confirma o aterramento efetivo com a chave desligada.",
+    "B": "Essa alternativa descreve “A hélice está no passo mínimo”, o que não atende ao enunciado: Magnetos 'quentes' por P-lead solto já causaram acidentes ao girar a hélice; a checagem confirma o aterramento efetivo com a chave desligada.",
+    "C": "Essa alternativa descreve “O alternador gera tensão nominal”, o que não atende ao enunciado: Magnetos 'quentes' por P-lead solto já causaram acidentes ao girar a hélice; a checagem confirma o aterramento efetivo com a chave desligada."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-037",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Diferença de sincronização entre os dois magnetos acima do permitido provoca:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Combustão irregular entre os jogos de velas, com aspereza e perda de potência"
+   },
+   {
+    "id": "B",
+    "text": "Melhora do consumo específico"
+   },
+   {
+    "id": "C",
+    "text": "Aumento da vida das velas"
+   },
+   {
+    "id": "D",
+    "text": "Redução da temperatura de cabeça de cilindro"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Os dois jogos de velas devem inflamar a mistura em instantes próximos; magnetos dessincronizados geram queimas desiguais e funcionamento áspero.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Melhora do consumo específico”, o que não atende ao enunciado: Os dois jogos de velas devem inflamar a mistura em instantes próximos; magnetos dessincronizados geram queimas desiguais e funcionamento áspero.",
+    "C": "Essa alternativa descreve “Aumento da vida das velas”, o que não atende ao enunciado: Os dois jogos de velas devem inflamar a mistura em instantes próximos; magnetos dessincronizados geram queimas desiguais e funcionamento áspero.",
+    "D": "Essa alternativa descreve “Redução da temperatura de cabeça de cilindro”, o que não atende ao enunciado: Os dois jogos de velas devem inflamar a mistura em instantes próximos; magnetos dessincronizados geram queimas desiguais e funcionamento áspero."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-038",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No teste de bancada de um magneto, além da faísca, verifica-se tipicamente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A pressão de saída de combustível"
+   },
+   {
+    "id": "B",
+    "text": "A regularidade da faísca em faixa de rotações e o salto mínimo em eletrodo de teste especificado"
+   },
+   {
+    "id": "C",
+    "text": "A folga das válvulas do motor"
+   },
+   {
+    "id": "D",
+    "text": "A tensão da bateria da aeronave"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A bancada gira o magneto em rotações controladas e exige faísca consistente através de um entreferro calibrado, simulando a demanda real.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “A pressão de saída de combustível”, o que não atende ao enunciado: A bancada gira o magneto em rotações controladas e exige faísca consistente através de um entreferro calibrado, simulando a demanda real.",
+    "C": "Essa alternativa descreve “A folga das válvulas do motor”, o que não atende ao enunciado: A bancada gira o magneto em rotações controladas e exige faísca consistente através de um entreferro calibrado, simulando a demanda real.",
+    "D": "Essa alternativa descreve “A tensão da bateria da aeronave”, o que não atende ao enunciado: A bancada gira o magneto em rotações controladas e exige faísca consistente através de um entreferro calibrado, simulando a demanda real."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-039",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um magneto apresenta faísca fraca apenas em alta rotação. Causa provável:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Boia do carburador desregulada"
+   },
+   {
+    "id": "B",
+    "text": "Filtro de ar obstruído"
+   },
+   {
+    "id": "C",
+    "text": "Condensador defeituoso ou contatos desgastados/picados, que prejudicam o colapso do campo"
+   },
+   {
+    "id": "D",
+    "text": "Excesso de óleo no cárter"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Em alta rotação o tempo de fechamento dos contatos é curto; contatos ruins ou condensador fraco reduzem a energia acumulada e a faísca perde intensidade.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Boia do carburador desregulada”, o que não atende ao enunciado: Em alta rotação o tempo de fechamento dos contatos é curto; contatos ruins ou condensador fraco reduzem a energia acumulada e a faísca perde intensidade.",
+    "B": "Essa alternativa descreve “Filtro de ar obstruído”, o que não atende ao enunciado: Em alta rotação o tempo de fechamento dos contatos é curto; contatos ruins ou condensador fraco reduzem a energia acumulada e a faísca perde intensidade.",
+    "D": "Essa alternativa descreve “Excesso de óleo no cárter”, o que não atende ao enunciado: Em alta rotação o tempo de fechamento dos contatos é curto; contatos ruins ou condensador fraco reduzem a energia acumulada e a faísca perde intensidade."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-040",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.D",
+  "anacTopicTitle": "Sincronização/ponto de ignição e testes",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.D",
+    "title": "Sincronização/ponto de ignição e testes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O avanço de ignição excessivo (magneto adiantado demais) pode causar:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Apenas economia de combustível"
+   },
+   {
+    "id": "B",
+    "text": "Marcha lenta mais suave em qualquer condição"
+   },
+   {
+    "id": "C",
+    "text": "Redução da temperatura dos cilindros"
+   },
+   {
+    "id": "D",
+    "text": "Detonação, superaquecimento e dificuldade de partida com contragolpe (kickback)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Sincronização/ponto de ignição e testes",
+    "locator": "Seção GMP.05, tópico GMP.05.D — Sincronização/ponto de ignição e testes",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Sincronização/ponto de ignição e testes."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Sincronização/ponto de ignição e testes",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Faísca cedo demais eleva a pressão antes do PMS: o motor trabalha contra a própria combustão, detona, aquece e pode dar contragolpe na partida.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Apenas economia de combustível”, o que não atende ao enunciado: Faísca cedo demais eleva a pressão antes do PMS: o motor trabalha contra a própria combustão, detona, aquece e pode dar contragolpe na partida.",
+    "B": "Essa alternativa descreve “Marcha lenta mais suave em qualquer condição”, o que não atende ao enunciado: Faísca cedo demais eleva a pressão antes do PMS: o motor trabalha contra a própria combustão, detona, aquece e pode dar contragolpe na partida.",
+    "C": "Essa alternativa descreve “Redução da temperatura dos cilindros”, o que não atende ao enunciado: Faísca cedo demais eleva a pressão antes do PMS: o motor trabalha contra a própria combustão, detona, aquece e pode dar contragolpe na partida."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-041",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O alternador acionado pelo motor difere do gerador (dínamo) clássico porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Produz corrente alternada retificada por diodos, gerando bem já em baixas rotações"
+   },
+   {
+    "id": "B",
+    "text": "Não precisa de regulador de tensão"
+   },
+   {
+    "id": "C",
+    "text": "Funciona sem qualquer ligação ao motor"
+   },
+   {
+    "id": "D",
+    "text": "Gera somente com o motor desligado"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O alternador retifica a CA gerada e entrega carga útil desde rotações baixas, vantagem sobre o dínamo; ainda assim depende de regulagem de tensão.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Não precisa de regulador de tensão”, o que não atende ao enunciado: O alternador retifica a CA gerada e entrega carga útil desde rotações baixas, vantagem sobre o dínamo; ainda assim depende de regulagem de tensão.",
+    "C": "Essa alternativa descreve “Funciona sem qualquer ligação ao motor”, o que não atende ao enunciado: O alternador retifica a CA gerada e entrega carga útil desde rotações baixas, vantagem sobre o dínamo; ainda assim depende de regulagem de tensão.",
+    "D": "Essa alternativa descreve “Gera somente com o motor desligado”, o que não atende ao enunciado: O alternador retifica a CA gerada e entrega carga útil desde rotações baixas, vantagem sobre o dínamo; ainda assim depende de regulagem de tensão."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-042",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O sensor de temperatura de cabeça de cilindro (CHT) mais comum é do tipo:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pressostato de óleo"
+   },
+   {
+    "id": "B",
+    "text": "Termopar, que gera milivoltagem proporcional à diferença de temperatura"
+   },
+   {
+    "id": "C",
+    "text": "Resistor variável de combustível"
+   },
+   {
+    "id": "D",
+    "text": "Célula fotoelétrica"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Termopares produzem tensão proporcional à temperatura na junção; o instrumento converte esse sinal em leitura de CHT ou EGT.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Pressostato de óleo”, o que não atende ao enunciado: Termopares produzem tensão proporcional à temperatura na junção; o instrumento converte esse sinal em leitura de CHT ou EGT.",
+    "C": "Essa alternativa descreve “Resistor variável de combustível”, o que não atende ao enunciado: Termopares produzem tensão proporcional à temperatura na junção; o instrumento converte esse sinal em leitura de CHT ou EGT.",
+    "D": "Essa alternativa descreve “Célula fotoelétrica”, o que não atende ao enunciado: Termopares produzem tensão proporcional à temperatura na junção; o instrumento converte esse sinal em leitura de CHT ou EGT."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-043",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O tacômetro elétrico de um motor alternativo pode ser acionado por:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pressão do coletor de admissão"
+   },
+   {
+    "id": "B",
+    "text": "Nível do tanque de combustível"
+   },
+   {
+    "id": "C",
+    "text": "Sinal de frequência do alternador/magneto ou gerador tacômetro dedicado, proporcional à rotação"
+   },
+   {
+    "id": "D",
+    "text": "Temperatura do ar externo"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A indicação de RPM deriva de um sinal cuja frequência acompanha a rotação do eixo — seja do sistema de ignição, do alternador ou de um gerador específico.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Pressão do coletor de admissão”, o que não atende ao enunciado: A indicação de RPM deriva de um sinal cuja frequência acompanha a rotação do eixo — seja do sistema de ignição, do alternador ou de um gerador específico.",
+    "B": "Essa alternativa descreve “Nível do tanque de combustível”, o que não atende ao enunciado: A indicação de RPM deriva de um sinal cuja frequência acompanha a rotação do eixo — seja do sistema de ignição, do alternador ou de um gerador específico.",
+    "D": "Essa alternativa descreve “Temperatura do ar externo”, o que não atende ao enunciado: A indicação de RPM deriva de um sinal cuja frequência acompanha a rotação do eixo — seja do sistema de ignição, do alternador ou de um gerador específico."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-044",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Sensor de rotação N1/N2 de uma turbina é, tipicamente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Um tubo de Pitot interno"
+   },
+   {
+    "id": "B",
+    "text": "Um termopar de alta temperatura"
+   },
+   {
+    "id": "C",
+    "text": "Uma boia no tanque de óleo"
+   },
+   {
+    "id": "D",
+    "text": "Uma sonda magnética que conta passagens de dentes/pás, gerando pulsos proporcionais à rotação"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "A sonda indutiva gera um pulso a cada dente que passa; a frequência dos pulsos é a medida eletrônica da rotação do eixo correspondente.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Um tubo de Pitot interno”, o que não atende ao enunciado: A sonda indutiva gera um pulso a cada dente que passa; a frequência dos pulsos é a medida eletrônica da rotação do eixo correspondente.",
+    "B": "Essa alternativa descreve “Um termopar de alta temperatura”, o que não atende ao enunciado: A sonda indutiva gera um pulso a cada dente que passa; a frequência dos pulsos é a medida eletrônica da rotação do eixo correspondente.",
+    "C": "Essa alternativa descreve “Uma boia no tanque de óleo”, o que não atende ao enunciado: A sonda indutiva gera um pulso a cada dente que passa; a frequência dos pulsos é a medida eletrônica da rotação do eixo correspondente."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-045",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Uma leitura de EGT anormalmente alta em um único cilindro de motor alternativo orienta investigar:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mistura pobre naquele cilindro (bico/vazamento de admissão) ou ignição defeituosa local"
+   },
+   {
+    "id": "B",
+    "text": "O alternador da aeronave"
+   },
+   {
+    "id": "C",
+    "text": "A pressão dos pneus"
+   },
+   {
+    "id": "D",
+    "text": "O sistema de degelo das asas"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "EGT por cilindro localiza o problema: pico isolado indica queima pobre ou falha local, diferente de elevação uniforme, que aponta causa comum.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “O alternador da aeronave”, o que não atende ao enunciado: EGT por cilindro localiza o problema: pico isolado indica queima pobre ou falha local, diferente de elevação uniforme, que aponta causa comum.",
+    "C": "Essa alternativa descreve “A pressão dos pneus”, o que não atende ao enunciado: EGT por cilindro localiza o problema: pico isolado indica queima pobre ou falha local, diferente de elevação uniforme, que aponta causa comum.",
+    "D": "Essa alternativa descreve “O sistema de degelo das asas”, o que não atende ao enunciado: EGT por cilindro localiza o problema: pico isolado indica queima pobre ou falha local, diferente de elevação uniforme, que aponta causa comum."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-046",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O regulador de tensão do alternador tem a função de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumentar a rotação do motor"
+   },
+   {
+    "id": "B",
+    "text": "Manter a tensão do barramento dentro da faixa, controlando a corrente de campo do alternador"
+   },
+   {
+    "id": "C",
+    "text": "Dosar o combustível em cruzeiro"
+   },
+   {
+    "id": "D",
+    "text": "Aterrar os magnetos na parada"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Variando a excitação (campo), o regulador estabiliza a tensão gerada apesar das mudanças de rotação e de carga elétrica da aeronave.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Aumentar a rotação do motor”, o que não atende ao enunciado: Variando a excitação (campo), o regulador estabiliza a tensão gerada apesar das mudanças de rotação e de carga elétrica da aeronave.",
+    "C": "Essa alternativa descreve “Dosar o combustível em cruzeiro”, o que não atende ao enunciado: Variando a excitação (campo), o regulador estabiliza a tensão gerada apesar das mudanças de rotação e de carga elétrica da aeronave.",
+    "D": "Essa alternativa descreve “Aterrar os magnetos na parada”, o que não atende ao enunciado: Variando a excitação (campo), o regulador estabiliza a tensão gerada apesar das mudanças de rotação e de carga elétrica da aeronave."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-047",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Falha do alternador em voo, com o motor funcionando normalmente, é coerente com o fato de que:",
+  "options": [
+   {
+    "id": "A",
+    "text": "O motor a pistão depende da bateria para faísca"
+   },
+   {
+    "id": "B",
+    "text": "O alternador também aciona a bomba de óleo"
+   },
+   {
+    "id": "C",
+    "text": "A ignição por magnetos é independente do sistema elétrico da aeronave"
+   },
+   {
+    "id": "D",
+    "text": "Sem alternador o combustível para de fluir sempre"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Magnetos autônomos mantêm a ignição; a falha elétrica afeta cargas e bateria, mas não apaga o motor — característica de segurança do projeto.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “O motor a pistão depende da bateria para faísca”, o que não atende ao enunciado: Magnetos autônomos mantêm a ignição; a falha elétrica afeta cargas e bateria, mas não apaga o motor — característica de segurança do projeto.",
+    "B": "Essa alternativa descreve “O alternador também aciona a bomba de óleo”, o que não atende ao enunciado: Magnetos autônomos mantêm a ignição; a falha elétrica afeta cargas e bateria, mas não apaga o motor — característica de segurança do projeto.",
+    "D": "Essa alternativa descreve “Sem alternador o combustível para de fluir sempre”, o que não atende ao enunciado: Magnetos autônomos mantêm a ignição; a falha elétrica afeta cargas e bateria, mas não apaga o motor — característica de segurança do projeto."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-048",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O sensor de pressão de admissão (MAP) defeituoso, indicando valor fixo, prejudica principalmente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A leitura do nível de óleo"
+   },
+   {
+    "id": "B",
+    "text": "O torque das velas"
+   },
+   {
+    "id": "C",
+    "text": "A frenagem das conexões"
+   },
+   {
+    "id": "D",
+    "text": "A avaliação de potência e, em sistemas controlados, a dosagem/proteções baseadas em pressão"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O MAP é referência de potência do motor a pistão e insumo de controles; sinal travado mascara a condição real de operação.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “A leitura do nível de óleo”, o que não atende ao enunciado: O MAP é referência de potência do motor a pistão e insumo de controles; sinal travado mascara a condição real de operação.",
+    "B": "Essa alternativa descreve “O torque das velas”, o que não atende ao enunciado: O MAP é referência de potência do motor a pistão e insumo de controles; sinal travado mascara a condição real de operação.",
+    "C": "Essa alternativa descreve “A frenagem das conexões”, o que não atende ao enunciado: O MAP é referência de potência do motor a pistão e insumo de controles; sinal travado mascara a condição real de operação."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-049",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O conjunto de termopares de EGT de turbina usa vários pontos de medição porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A média dos termopares representa melhor a temperatura dos gases na descarga da turbina"
+   },
+   {
+    "id": "B",
+    "text": "Um único termopar seria caro demais"
+   },
+   {
+    "id": "C",
+    "text": "Serve para medir também a pressão de óleo"
+   },
+   {
+    "id": "D",
+    "text": "Cada termopar mede um tanque diferente"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "O perfil de temperatura na descarga não é uniforme; múltiplas junções ligadas em conjunto entregam uma média representativa para indicação e limite.",
+   "whyOthersAreWrong": {
+    "B": "Essa alternativa descreve “Um único termopar seria caro demais”, o que não atende ao enunciado: O perfil de temperatura na descarga não é uniforme; múltiplas junções ligadas em conjunto entregam uma média representativa para indicação e limite.",
+    "C": "Essa alternativa descreve “Serve para medir também a pressão de óleo”, o que não atende ao enunciado: O perfil de temperatura na descarga não é uniforme; múltiplas junções ligadas em conjunto entregam uma média representativa para indicação e limite.",
+    "D": "Essa alternativa descreve “Cada termopar mede um tanque diferente”, o que não atende ao enunciado: O perfil de temperatura na descarga não é uniforme; múltiplas junções ligadas em conjunto entregam uma média representativa para indicação e limite."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-GMP-05-050",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-GMP",
+  "anacSectionCode": "GMP.05",
+  "anacSectionTitle": "Sistema de Ignição e Elétrico de Motores",
+  "anacTopicCode": "GMP.05.E",
+  "anacTopicTitle": "Componentes elétricos associados (alternadores de motor, sensores)",
+  "topicPath": [
+   {
+    "code": "GMP.05",
+    "title": "Sistema de Ignição e Elétrico de Motores"
+   },
+   {
+    "code": "GMP.05.E",
+    "title": "Componentes elétricos associados (alternadores de motor, sensores)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ao substituir um sensor do motor, a conduta correta inclui:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Instalar qualquer sensor fisicamente semelhante"
+   },
+   {
+    "id": "B",
+    "text": "Conferir número de peça e calibração aplicáveis, instalar ao torque e testar a indicação em funcionamento"
+   },
+   {
+    "id": "C",
+    "text": "Dispensar o teste se o conector encaixar"
+   },
+   {
+    "id": "D",
+    "text": "Registrar apenas verbalmente a troca"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.05",
+    "topic": "Componentes elétricos associados (alternadores de motor, sensores)",
+    "locator": "Seção GMP.05, tópico GMP.05.E — Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Conteúdo programático da disciplina GMP exigido para o tópico Componentes elétricos associados (alternadores de motor, sensores)."
+   },
+   {
+    "doc": "RBAC nº 33",
+    "area": "Requisitos de aeronavegabilidade — motores aeronáuticos",
+    "topic": "Ignição e sistema elétrico do motor",
+    "locator": "Disposições aplicáveis a Componentes elétricos associados (alternadores de motor, sensores)",
+    "note": "Requisitos de projeto e ensaio dos sistemas de ignição do motor."
+   }
+  ],
+  "explanation": {
+   "correct": "Sensores têm faixas e calibrações específicas; peça errada gera indicação falsa. Instalação conforme o manual e teste funcional fecham a tarefa.",
+   "whyOthersAreWrong": {
+    "A": "Essa alternativa descreve “Instalar qualquer sensor fisicamente semelhante”, o que não atende ao enunciado: Sensores têm faixas e calibrações específicas; peça errada gera indicação falsa. Instalação conforme o manual e teste funcional fecham a tarefa.",
+    "C": "Essa alternativa descreve “Dispensar o teste se o conector encaixar”, o que não atende ao enunciado: Sensores têm faixas e calibrações específicas; peça errada gera indicação falsa. Instalação conforme o manual e teste funcional fecham a tarefa.",
+    "D": "Essa alternativa descreve “Registrar apenas verbalmente a troca”, o que não atende ao enunciado: Sensores têm faixas e calibrações específicas; peça errada gera indicação falsa. Instalação conforme o manual e teste funcional fecham a tarefa."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -35,12 +35,12 @@ export const licenseFlags: Record<LicenseId, Flag> = {
   'faa-general': { status: 'active' },
   'faa-airframe': { status: 'active' },
   'faa-powerplant': { status: 'active' },
-  // ANAC One (hidden skeleton): flagged coming_soon so any gate that ever
-  // resolves these ids renders "Coming soon", never the content.
-  'anac-basico': { status: 'coming_soon', message: 'Coming soon.' },
-  'anac-cel': { status: 'coming_soon', message: 'Coming soon.' },
-  'anac-gmp': { status: 'coming_soon', message: 'Coming soon.' },
-  'anac-avi': { status: 'coming_soon', message: 'Coming soon.' },
+  // ANAC One — LIVE (lançado 30/nov/2026, depois do FAA One, na ordem
+  // do Charles). Os quatro módulos do MMA ativos.
+  'anac-basico': { status: 'active' },
+  'anac-cel': { status: 'active' },
+  'anac-gmp': { status: 'active' },
+  'anac-avi': { status: 'active' },
 };
 
 export const moduleFlags: {
@@ -103,19 +103,18 @@ export const moduleFlags: {
     powerplant: { status: 'active' },
   },
 
-  // ANAC One (hidden skeleton): modules exist only so the flag maps stay
-  // exhaustive — status coming_soon keeps every gate closed.
+  // ANAC One — LIVE (30/nov/2026): um deck por módulo do MMA.
   'anac-basico': {
-    basico: { status: 'coming_soon', message: 'Coming soon.' },
+    basico: { status: 'active' },
   },
   'anac-cel': {
-    cel: { status: 'coming_soon', message: 'Coming soon.' },
+    cel: { status: 'active' },
   },
   'anac-gmp': {
-    gmp: { status: 'coming_soon', message: 'Coming soon.' },
+    gmp: { status: 'active' },
   },
   'anac-avi': {
-    avi: { status: 'coming_soon', message: 'Coming soon.' },
+    avi: { status: 'active' },
   },
 };
 

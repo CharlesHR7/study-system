@@ -641,6 +641,41 @@ function FaaPanel() {
   );
 }
 
+function AnacPanel() {
+  const { t } = useLang();
+  return (
+    <div className="space-y-4">
+      <h2 className="text-xl font-extrabold tracking-tight text-[#0d213f]">
+        {t('prAnacHeading')}
+      </h2>
+      {/* Módulo avulso é COMPRA ÚNICA (sem mensal — o cartão não mostra
+          seletor de forma); o mensal mora só no pacote MMA. O Básico é
+          o módulo comum: avulso E incluído em cada habilitação. */}
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-start">
+        <BuyPlanCard
+          products={['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi']}
+          selectorLabels={['Básico', 'Célula', 'GMP', 'Aviônicos']}
+          selectorTextClass="text-[13px]"
+          title={t('hmPlanAnacLicence')}
+          subtitle={t('prSub99')}
+          features={[t('prAnacF1'), t('prAnacF2'), t('prAnacF3'), t('prAnacF4')]}
+        />
+        <BuyPlanCard
+          products={['anac-bundle']}
+          title={t('hmPlanAnacBundle')}
+          subtitle={t('prSub199')}
+          monthlyHint={t('prOrMonthlyAnacBundle')}
+          highlight
+          features={[t('prAnacB1'), t('prAnacF1'), t('prAnacF2'), t('prAnacF4')]}
+        />
+        <FreeCard />
+      </div>
+
+      <LogbookLine />
+    </div>
+  );
+}
+
 function FamPanel() {
   const { t, lang } = useLang();
   return (
@@ -850,7 +885,7 @@ export default function PricingPage() {
         {panel === 'overview' && <OverviewPanel onOpen={select} />}
         {panel === 'ame' && <AmePanel />}
         {panel === 'faa' && <FaaPanel />}
-        {panel === 'anac' && <ComingPanel family={getFamily('anac')} />}
+        {panel === 'anac' && <AnacPanel />}
         {panel === 'easa' && <ComingPanel family={getFamily('easa')} />}
         {panel === 'fam' && <FamPanel />}
 

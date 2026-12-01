@@ -1,1 +1,82 @@
-{"module":"anac-gmp","moduleDescription":"Preparação para o exame teórico da habilitação Grupo Motopropulsor (GMP) do MMA (ANAC, RBAC 65), estruturada pelas matérias do blueprint da ANAC. Banco em rascunho apenas — nenhum conjunto publicado ainda; os arquivos de rascunho ficam em drafts/.","moduleTitle":"Grupo Motopropulsor (GMP) – MMA (ANAC)","exam":{"format":"per-module","regulator":"ANAC — RBAC 65","passMark":7.0,"passPercent":70,"questionsPerExam":null,"note":"Exame teórico da ANAC por módulo (um exame por trilha/habilitação, não uma prova final única), aprovação com nota ≥ 7,0. O número de questões por exame segue o blueprint oficial da ANAC, a extrair na fase de produção do banco."},"submodules":[{"folder":"anac-gmp","id":"gmp","name":"Grupo Motopropulsor (GMP)","sets":[{"file":"01_pistao.json","id":"01_pistao","name":"Motores a Pistão","shortTitle":"Pistão"},{"file":"02_turbina.json","id":"02_turbina","name":"Motores a Turbina","shortTitle":"Turbina"},{"file":"03_helices.json","id":"03_helices","name":"Hélices e Rotores","shortTitle":"Hélices"},{"file":"04_combustivel.json","id":"04_combustivel","name":"Sistema de Combustível (Motor)","shortTitle":"Combustível"},{"file":"05_ignicao.json","id":"05_ignicao","name":"Ignição e Partida","shortTitle":"Ignição"},{"file":"06_lubrificacao.json","id":"06_lubrificacao","name":"Lubrificação e Arrefecimento","shortTitle":"Lubrificação"},{"file":"07_admissao.json","id":"07_admissao","name":"Admissão, Escape e Proteção contra Fogo","shortTitle":"Admissão/Escape"}]}]}
+{
+ "module": "anac-gmp",
+ "moduleDescription": "Preparação para o exame teórico da habilitação Grupo Motopropulsor (GMP) do MMA (ANAC, RBAC 65), estruturada pelas matérias do blueprint da ANAC (IS nº 141-007). 500 questões comentadas, cada uma com a fonte oficial. O módulo Básico está incluído neste passe.",
+ "moduleTitle": "Grupo Motopropulsor (GMP) – MMA (ANAC)",
+ "exam": {
+  "format": "per-module",
+  "regulator": "ANAC — RBAC 65",
+  "passMark": 7.0,
+  "passPercent": 70,
+  "questionsPerExam": 20,
+  "note": "Exame teórico da ANAC por módulo: cadernos de 20 questões por matéria (IS nº 00-003), aprovação com nota ≥ 7,0 (70%) em cada caderno. Os simulados do app espelham o caderno: 20 questões, 70% para passar, 1 minuto por questão."
+ },
+ "submodules": [
+  {
+   "folder": "anac-gmp",
+   "id": "gmp",
+   "name": "Grupo Motopropulsor (GMP)",
+   "sets": [
+    {
+     "file": "01_ingles_gmp.json",
+     "id": "01_ingles_gmp",
+     "name": "Inglês Técnico – Grupo Motopropulsor",
+     "shortTitle": "Inglês Técnico – Grupo Motopropulsor"
+    },
+    {
+     "file": "02_teoria_construcao.json",
+     "id": "02_teoria_construcao",
+     "name": "Teoria e Construção de Motores de Aeronaves",
+     "shortTitle": "Teoria e Construção de Motores de Aeronaves"
+    },
+    {
+     "file": "03_admissao_escapamento.json",
+     "id": "03_admissao_escapamento",
+     "name": "Sistemas de Admissão e de Escapamento",
+     "shortTitle": "Sistemas de Admissão e de Escapamento"
+    },
+    {
+     "file": "04_combustivel_motores.json",
+     "id": "04_combustivel_motores",
+     "name": "Sistema de Combustível de Motores",
+     "shortTitle": "Sistema de Combustível de Motores"
+    },
+    {
+     "file": "05_ignicao_eletrico.json",
+     "id": "05_ignicao_eletrico",
+     "name": "Sistema de Ignição e Elétrico de Motores",
+     "shortTitle": "Sistema de Ignição e Elétrico de Motores"
+    },
+    {
+     "file": "06_partida.json",
+     "id": "06_partida",
+     "name": "Sistema de Partida de Motores",
+     "shortTitle": "Sistema de Partida de Motores"
+    },
+    {
+     "file": "07_lubrificacao_refrigeracao.json",
+     "id": "07_lubrificacao_refrigeracao",
+     "name": "Sistemas de Lubrificação e de Refrigeração de Motores",
+     "shortTitle": "Sistemas de Lubrificação e de Refrigeração de Motores"
+    },
+    {
+     "file": "08_helices.json",
+     "id": "08_helices",
+     "name": "Hélices",
+     "shortTitle": "Hélices"
+    },
+    {
+     "file": "09_remocao_instalacao.json",
+     "id": "09_remocao_instalacao",
+     "name": "Remoção e Instalação de Motores",
+     "shortTitle": "Remoção e Instalação de Motores"
+    },
+    {
+     "file": "10_inspecao_operacao.json",
+     "id": "10_inspecao_operacao",
+     "name": "Inspeção e Operação de Motores",
+     "shortTitle": "Inspeção e Operação de Motores"
+    }
+   ]
+  }
+ ]
+}

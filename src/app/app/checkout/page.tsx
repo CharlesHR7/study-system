@@ -67,6 +67,16 @@ function productName(t: TFn, p: CheckoutProduct): string {
       return t('apFaaPowerplantName');
     case 'faa-bundle':
       return t('apFaaBundleName');
+    case 'anac-basico':
+      return t('apAnacBasicoName');
+    case 'anac-cel':
+      return t('apAnacCelName');
+    case 'anac-gmp':
+      return t('apAnacGmpName');
+    case 'anac-avi':
+      return t('apAnacAviName');
+    case 'anac-bundle':
+      return t('apAnacBundleName');
   }
 }
 
@@ -80,6 +90,7 @@ function productRowSubtitle(t: TFn, p: CheckoutProduct): string {
 
 const ALL_LICENCE_KEYS: CheckoutProduct[] = ['m', 'e', 's', 'balloons', 'regs'];
 const ALL_FAA_KEYS: CheckoutProduct[] = ['faa-general', 'faa-airframe', 'faa-powerplant'];
+const ALL_ANAC_KEYS: CheckoutProduct[] = ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'];
 
 function isOwned(student: StudentState | null, p: CheckoutProduct): boolean {
   if (!student) return false;
@@ -90,6 +101,11 @@ function isOwned(student: StudentState | null, p: CheckoutProduct): boolean {
   }
   if (p === 'faa-bundle') {
     return ALL_FAA_KEYS.every(
+      (k) => getLicenseExperience(student, k)?.plan === 'premium',
+    );
+  }
+  if (p === 'anac-bundle') {
+    return ALL_ANAC_KEYS.every(
       (k) => getLicenseExperience(student, k)?.plan === 'premium',
     );
   }

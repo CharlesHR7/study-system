@@ -1,1 +1,70 @@
-{"module":"anac-avi","moduleDescription":"Preparação para o exame teórico da habilitação Aviônicos (AVI) do MMA (ANAC, RBAC 65), estruturada pelas matérias do blueprint da ANAC. Banco em rascunho apenas — nenhum conjunto publicado ainda; os arquivos de rascunho ficam em drafts/.","moduleTitle":"Aviônicos (AVI) – MMA (ANAC)","exam":{"format":"per-module","regulator":"ANAC — RBAC 65","passMark":7.0,"passPercent":70,"questionsPerExam":null,"note":"Exame teórico da ANAC por módulo (um exame por trilha/habilitação, não uma prova final única), aprovação com nota ≥ 7,0. O número de questões por exame segue o blueprint oficial da ANAC, a extrair na fase de produção do banco."},"submodules":[{"folder":"anac-avi","id":"avi","name":"Aviônicos (AVI)","sets":[{"file":"01_eletronica.json","id":"01_eletronica","name":"Eletricidade e Eletrônica Avançada","shortTitle":"Eletrônica"},{"file":"02_instrumentos.json","id":"02_instrumentos","name":"Instrumentos de Voo","shortTitle":"Instrumentos"},{"file":"03_comunicacao.json","id":"03_comunicacao","name":"Comunicação","shortTitle":"Comunicação"},{"file":"04_navegacao.json","id":"04_navegacao","name":"Navegação","shortTitle":"Navegação"},{"file":"05_digitais.json","id":"05_digitais","name":"Sistemas Digitais e Barramentos de Dados","shortTitle":"Digitais"},{"file":"06_pilotoAutomatico.json","id":"06_pilotoAutomatico","name":"Piloto Automático","shortTitle":"Piloto Automático"},{"file":"07_vigilancia.json","id":"07_vigilancia","name":"Vigilância, Radar e Transponder","shortTitle":"Vigilância"}]}]}
+{
+ "module": "anac-avi",
+ "moduleDescription": "Preparação para o exame teórico da habilitação Aviônicos (AVI) do MMA (ANAC, RBAC 65), estruturada pelas matérias do blueprint da ANAC (IS nº 141-007). 400 questões comentadas, cada uma com a fonte oficial. O módulo Básico está incluído neste passe.",
+ "moduleTitle": "Aviônicos (AVI) – MMA (ANAC)",
+ "exam": {
+  "format": "per-module",
+  "regulator": "ANAC — RBAC 65",
+  "passMark": 7.0,
+  "passPercent": 70,
+  "questionsPerExam": 20,
+  "note": "Exame teórico da ANAC por módulo: cadernos de 20 questões por matéria (IS nº 00-003), aprovação com nota ≥ 7,0 (70%) em cada caderno. Os simulados do app espelham o caderno: 20 questões, 70% para passar, 1 minuto por questão."
+ },
+ "submodules": [
+  {
+   "folder": "anac-avi",
+   "id": "avi",
+   "name": "Aviônicos (AVI)",
+   "sets": [
+    {
+     "file": "01_ingles_avionicos.json",
+     "id": "01_ingles_avionicos",
+     "name": "Inglês Técnico – Aviônicos",
+     "shortTitle": "Inglês Técnico – Aviônicos"
+    },
+    {
+     "file": "02_eletronica_basica.json",
+     "id": "02_eletronica_basica",
+     "name": "Eletrônica Básica",
+     "shortTitle": "Eletrônica Básica"
+    },
+    {
+     "file": "03_eletronica_digital.json",
+     "id": "03_eletronica_digital",
+     "name": "Eletrônica Digital",
+     "shortTitle": "Eletrônica Digital"
+    },
+    {
+     "file": "04_instrumentos.json",
+     "id": "04_instrumentos",
+     "name": "Instrumentos de Aeronaves",
+     "shortTitle": "Instrumentos de Aeronaves"
+    },
+    {
+     "file": "05_eletricos_aeronaves.json",
+     "id": "05_eletricos_aeronaves",
+     "name": "Sistemas Elétricos de Aeronaves",
+     "shortTitle": "Sistemas Elétricos de Aeronaves"
+    },
+    {
+     "file": "06_comunicacao_navegacao.json",
+     "id": "06_comunicacao_navegacao",
+     "name": "Sistemas de Comunicação e de Navegação",
+     "shortTitle": "Sistemas de Comunicação e de Navegação"
+    },
+    {
+     "file": "07_inspecao_avionicos.json",
+     "id": "07_inspecao_avionicos",
+     "name": "Inspeção de Aviônicos",
+     "shortTitle": "Inspeção de Aviônicos"
+    },
+    {
+     "file": "08_partida_protecao.json",
+     "id": "08_partida_protecao",
+     "name": "Sistemas Elétricos de Partida, Ignição e Proteção",
+     "shortTitle": "Sistemas Elétricos de Partida, Ignição e Proteção"
+    }
+   ]
+  }
+ ]
+}

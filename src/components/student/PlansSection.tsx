@@ -34,6 +34,7 @@ import { Badge } from '@/components/ui/badge';
 
 type LicenseId = 'regs' | 'm' | 'e' | 's' | 'balloons';
 type FaaLicenseId = 'faa-general' | 'faa-airframe' | 'faa-powerplant';
+type AnacLicenseId = 'anac-basico' | 'anac-cel' | 'anac-gmp' | 'anac-avi';
 
 // Ordem de exibição das licenças AME é apresentação; QUEM existe (e os
 // preços, via checkoutClient) vem do registro único (lib/families).
@@ -43,6 +44,9 @@ const AME_LICENSE_IDS: LicenseId[] = AME_DISPLAY_ORDER.filter((id) =>
 );
 const FAA_LICENSE_IDS: FaaLicenseId[] = licenceProducts(getFamily('faa')).map(
   (p) => p.id as FaaLicenseId,
+);
+const ANAC_LICENSE_IDS: AnacLicenseId[] = licenceProducts(getFamily('anac')).map(
+  (p) => p.id as AnacLicenseId,
 );
 
 function fill(template: string, vars: Record<string, string | number>): string {
@@ -338,6 +342,10 @@ const LICENCE_TITLE_KEY: Record<string, DictKey> = {
   'faa-general': 'apFaaGeneralName',
   'faa-airframe': 'apFaaAirframeName',
   'faa-powerplant': 'apFaaPowerplantName',
+  'anac-basico': 'apAnacBasicoName',
+  'anac-cel': 'apAnacCelName',
+  'anac-gmp': 'apAnacGmpName',
+  'anac-avi': 'apAnacAviName',
 };
 const LICENCE_DESC_KEY: Record<string, DictKey> = {
   m: 'apMDesc',
@@ -348,10 +356,15 @@ const LICENCE_DESC_KEY: Record<string, DictKey> = {
   'faa-general': 'apFaaGeneralDesc',
   'faa-airframe': 'apFaaAirframeDesc',
   'faa-powerplant': 'apFaaPowerplantDesc',
+  'anac-basico': 'apAnacBasicoDesc',
+  'anac-cel': 'apAnacCelDesc',
+  'anac-gmp': 'apAnacGmpDesc',
+  'anac-avi': 'apAnacAviDesc',
 };
 const BUNDLE_NAME_KEY: Record<string, DictKey> = {
   ame: 'hmPlanBundle',
   faa: 'apFaaBundleName',
+  anac: 'apAnacBundleName',
 };
 
 /**
@@ -496,7 +509,11 @@ export default function PlansSection() {
       const sharedExpiry = memberExps.find((e) => e?.expiresAt)?.expiresAt ?? null;
       const save = bundleSaveVsSeparately(bundle, lang);
       const subtitle =
-        family.id === 'ame' ? `${t('prF5')} • ${t('prF7')}` : t('apFaaBundleDesc');
+        family.id === 'ame'
+          ? `${t('prF5')} • ${t('prF7')}`
+          : family.id === 'anac'
+            ? t('apAnacBundleDesc')
+            : t('apFaaBundleDesc');
 
       return {
         key: bundle.id,
@@ -511,7 +528,9 @@ export default function PlansSection() {
             ? subtitle
             : family.id === 'ame'
               ? t('plBundleOwned')
-              : t('plFaaBundleOwned')
+              : family.id === 'anac'
+                ? t('plAnacBundleOwned')
+                : t('plFaaBundleOwned')
           : subtitle,
         detail:
           !allPremium && save
@@ -621,8 +640,9 @@ export default function PlansSection() {
     // sem nada, a compra é a do produto 'logbook' na revisão.
     const ame = getFamily('ame');
     const faa = getFamily('faa');
+    const anac = getFamily('anac');
     let includedIn: string | null = null;
-    for (const family of [ame, faa]) {
+    for (const family of [ame, faa, anac]) {
       const bundle = bundleProduct(family);
       for (const p of licenceProducts(family)) {
         const exp = getLicenseExperience(student, p.id);
@@ -702,6 +722,7 @@ export default function PlansSection() {
     return [
       licenceGroup(ame, AME_DISPLAY_ORDER as string[]),
       licenceGroup(faa, FAA_LICENSE_IDS as string[]),
+      licenceGroup(anac, ANAC_LICENSE_IDS as string[]),
       famGroup,
       toolsGroup,
     ];

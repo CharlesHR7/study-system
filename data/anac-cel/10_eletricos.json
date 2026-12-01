@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "ANAC-CEL-10-001",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Em uma aeronave leve, qual é a função principal da bateria durante a partida do motor?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Alimentar o motor de arranque (starter) até o motor entrar em funcionamento"
+   },
+   {
+    "id": "B",
+    "text": "Regular a tensão do alternador em voo de cruzeiro"
+   },
+   {
+    "id": "C",
+    "text": "Substituir o alternador durante todo o voo"
+   },
+   {
+    "id": "D",
+    "text": "Alimentar exclusivamente as luzes de navegação"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "Sem fonte externa, é a bateria que fornece a alta corrente exigida pelo motor de arranque na partida.",
+   "whyOthersAreWrong": {
+    "B": "A regulação de tensão é função do regulador do alternador, não da bateria.",
+    "C": "A bateria é fonte limitada, de partida e emergência; a fonte principal em voo é o gerador/alternador.",
+    "D": "A bateria alimenta o barramento como um todo, não um único consumidor."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-002",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Após a partida, qual componente passa a ser a fonte principal de energia elétrica da aeronave?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A bateria de bordo"
+   },
+   {
+    "id": "B",
+    "text": "O gerador ou alternador acionado pelo motor"
+   },
+   {
+    "id": "C",
+    "text": "O inversor estático"
+   },
+   {
+    "id": "D",
+    "text": "A GPU (fonte externa de solo)"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "Com o motor funcionando, o gerador/alternador supre as cargas e ainda recarrega a bateria.",
+   "whyOthersAreWrong": {
+    "A": "A bateria volta a ser carregada e fica como reserva.",
+    "C": "O inversor apenas converte corrente contínua em alternada; não gera energia.",
+    "D": "A GPU é desconectada antes da partida e só é usada no solo."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-003",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O que caracteriza o barramento essencial (essential bus) de uma aeronave?",
+  "options": [
+   {
+    "id": "A",
+    "text": "É o barramento que alimenta apenas cargas de conforto da cabine"
+   },
+   {
+    "id": "B",
+    "text": "É o barramento usado somente durante a manutenção no solo"
+   },
+   {
+    "id": "C",
+    "text": "É o barramento que mantém alimentados os equipamentos indispensáveis ao voo seguro mesmo com falha da geração principal"
+   },
+   {
+    "id": "D",
+    "text": "É o barramento que recebe energia apenas da GPU"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "Em emergência elétrica, as cargas não essenciais são desligadas e o essencial permanece alimentado, inclusive pela bateria.",
+   "whyOthersAreWrong": {
+    "A": "Cargas de conforto são as primeiras a serem desligadas (load shedding).",
+    "B": "O barramento essencial opera em voo; não é recurso exclusivo de solo.",
+    "D": "Ele pode ser alimentado pela bateria e pelos geradores, não só pela GPU."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-004",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Por que baterias de níquel-cádmio (Ni-Cd) exigem atenção especial quanto à ventilação do compartimento?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Porque produzem faíscas contínuas durante o voo"
+   },
+   {
+    "id": "B",
+    "text": "Porque precisam de refrigeração pelo ar condicionado da cabine"
+   },
+   {
+    "id": "C",
+    "text": "Porque seu eletrólito entra em combustão espontânea em contato com o ar"
+   },
+   {
+    "id": "D",
+    "text": "Porque durante a carga podem liberar gases que precisam ser ventilados para fora da aeronave"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "A gaseificação no processo de carga da Ni-Cd exige duto de ventilação que expulse os gases, evitando acúmulo no compartimento.",
+   "whyOthersAreWrong": {
+    "A": "Bateria íntegra não produz faíscas; faísca indicaria defeito grave.",
+    "B": "A ventilação é por duto próprio ao exterior, não pelo ar condicionado.",
+    "C": "O eletrólito é solução alcalina corrosiva; o risco tratado pela ventilação é o acúmulo de gases da carga."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-005",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual é a função do regulador de tensão em um sistema de geração de corrente contínua?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Manter a tensão de saída do gerador dentro dos limites especificados, variando a corrente de campo"
+   },
+   {
+    "id": "B",
+    "text": "Converter corrente contínua em corrente alternada"
+   },
+   {
+    "id": "C",
+    "text": "Limitar a corrente de partida do motor de arranque"
+   },
+   {
+    "id": "D",
+    "text": "Inverter a polaridade do barramento em caso de curto-circuito"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "O regulador atua sobre o campo do gerador para que a tensão do barramento permaneça estável apesar das variações de rotação e de carga.",
+   "whyOthersAreWrong": {
+    "B": "A conversão CC-CA é função do inversor.",
+    "C": "A corrente de partida é limitada pelas características do starter e da bateria, não pelo regulador.",
+    "D": "O regulador não inverte polaridade; proteção contra curto é de disjuntores e fusíveis."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-006",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Para que serve um inversor (inverter) no sistema elétrico de uma aeronave?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Converter corrente alternada em contínua para carregar a bateria"
+   },
+   {
+    "id": "B",
+    "text": "Converter corrente contínua do barramento em corrente alternada para alimentar instrumentos e equipamentos que exigem CA"
+   },
+   {
+    "id": "C",
+    "text": "Aumentar a capacidade em ampères-hora da bateria"
+   },
+   {
+    "id": "D",
+    "text": "Substituir o regulador de tensão do alternador"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "Instrumentos giroscópicos e alguns aviônicos operam em CA (tipicamente 115 V/400 Hz); o inversor faz a conversão CC-CA.",
+   "whyOthersAreWrong": {
+    "A": "A conversão CA-CC é feita por retificador/unidade TRU, não pelo inversor.",
+    "C": "A capacidade da bateria não é alterada por inversor.",
+    "D": "Inversor e regulador são funções distintas e podem coexistir."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-007",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O que faz uma unidade TRU (Transformer Rectifier Unit) em aeronaves de maior porte?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Converte corrente contínua em alternada de 400 Hz"
+   },
+   {
+    "id": "B",
+    "text": "Transforma 28 V CC em 14 V CC para alimentar os rádios"
+   },
+   {
+    "id": "C",
+    "text": "Converte a corrente alternada gerada pelos alternadores em corrente contínua para os barramentos CC"
+   },
+   {
+    "id": "D",
+    "text": "Funciona como bateria de emergência durante a partida"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "Em aviões maiores a geração primária é CA; as TRUs retificam e regulam essa energia para alimentar os barramentos de corrente contínua.",
+   "whyOthersAreWrong": {
+    "A": "Essa é a função do inversor, oposta à da TRU.",
+    "B": "A TRU entrega a tensão CC padrão do sistema, não uma redução específica para rádios.",
+    "D": "A TRU não armazena energia; sem geração CA, ela não alimenta o barramento."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-008",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Em um sistema de distribuição com barramentos divididos (split bus), qual é a vantagem operacional?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A bateria passa a durar o dobro do tempo em voo"
+   },
+   {
+    "id": "B",
+    "text": "Dispensa o uso de disjuntores em toda a aeronave"
+   },
+   {
+    "id": "C",
+    "text": "Permite operar a aeronave sem bateria instalada"
+   },
+   {
+    "id": "D",
+    "text": "Uma falha em um gerador ou barramento não derruba todo o sistema elétrico, pois as cargas são segregadas"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "A segregação de barramentos isola falhas e permite redistribuir cargas entre as fontes disponíveis.",
+   "whyOthersAreWrong": {
+    "A": "A autonomia da bateria depende de sua capacidade e da carga, não da topologia dos barramentos.",
+    "B": "A proteção de circuitos continua obrigatória em qualquer topologia.",
+    "C": "A bateria continua necessária como fonte de emergência e de partida."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-009",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.A",
+  "anacTopicTitle": "Fontes e distribuição (baterias, geradores, barramentos)",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.A",
+    "title": "Fontes e distribuição (baterias, geradores, barramentos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Uma bateria de 24 V e 40 Ah alimenta uma carga constante de 20 A. Desconsiderando perdas, por quanto tempo ela sustenta essa carga até a descarga completa?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aproximadamente 2 horas"
+   },
+   {
+    "id": "B",
+    "text": "Aproximadamente 30 minutos"
+   },
+   {
+    "id": "C",
+    "text": "Aproximadamente 8 horas"
+   },
+   {
+    "id": "D",
+    "text": "Aproximadamente 20 horas"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fontes e distribuição (baterias, geradores, barramentos)",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.A",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fontes e distribuição (baterias, geradores, barramentos)."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "Tempo = capacidade dividida pela corrente = 40 Ah / 20 A = 2 h, no modelo ideal sem perdas.",
+   "whyOthersAreWrong": {
+    "B": "30 minutos corresponderia a uma carga de 80 A (40 / 80 = 0,5 h).",
+    "C": "8 horas corresponderia a uma carga de 5 A (40 / 5 = 8 h).",
+    "D": "20 horas corresponderia a uma carga de 2 A (40 / 2 = 20 h)."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-010",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No padrão AWG de bitola de fios, o que significa um número AWG maior?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Um fio de maior seção (mais grosso)"
+   },
+   {
+    "id": "B",
+    "text": "Um fio de menor seção (mais fino)"
+   },
+   {
+    "id": "C",
+    "text": "Um fio com isolamento mais espesso"
+   },
+   {
+    "id": "D",
+    "text": "Um fio com maior número de filamentos"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "A escala AWG é inversa: quanto maior o número, menor o diâmetro e a seção do condutor.",
+   "whyOthersAreWrong": {
+    "A": "É o contrário: números AWG menores indicam fios mais grossos.",
+    "C": "AWG refere-se à seção do condutor, não à espessura do isolamento.",
+    "D": "O número de filamentos não define o AWG, que é dado pela seção total do condutor."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-011",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual é a função principal de um disjuntor (circuit breaker) em um circuito de aeronave?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Manter a tensão do circuito constante"
+   },
+   {
+    "id": "B",
+    "text": "Converter a corrente do circuito em corrente alternada"
+   },
+   {
+    "id": "C",
+    "text": "Abrir o circuito em caso de sobrecorrente, protegendo a fiação e o equipamento"
+   },
+   {
+    "id": "D",
+    "text": "Aumentar a corrente disponível para o equipamento"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "O disjuntor desarma por sobrecarga ou curto-circuito, interrompendo o fluxo antes que a fiação superaqueça.",
+   "whyOthersAreWrong": {
+    "A": "Estabilização de tensão é função de reguladores.",
+    "B": "O disjuntor não converte a forma da corrente.",
+    "D": "Ele limita e interrompe a corrente; não a aumenta."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-012",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual é a diferença prática entre um fusível e um disjuntor rearmável?",
+  "options": [
+   {
+    "id": "A",
+    "text": "O fusível pode ser rearmado várias vezes e o disjuntor, não"
+   },
+   {
+    "id": "B",
+    "text": "O fusível protege contra sobretensão e o disjuntor, contra subtensão"
+   },
+   {
+    "id": "C",
+    "text": "Não há diferença: ambos são componentes descartáveis"
+   },
+   {
+    "id": "D",
+    "text": "O fusível, após atuar, deve ser substituído; o disjuntor pode ser rearmado após a correção da falha"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "O fusível é elemento sacrificial de uso único; o circuit breaker foi projetado para rearme após sanada a causa da atuação.",
+   "whyOthersAreWrong": {
+    "A": "É exatamente o inverso do descrito.",
+    "B": "Ambos protegem contra sobrecorrente, não contra variações de tensão dessa forma.",
+    "C": "O disjuntor é reutilizável por projeto; só o fusível é descartável."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-013",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Por que conectores elétricos em áreas expostas da aeronave utilizam vedação ambiental (environmental sealing)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Para impedir a entrada de umidade e contaminantes que causariam corrosão e mau contato"
+   },
+   {
+    "id": "B",
+    "text": "Para aumentar a corrente máxima do conector"
+   },
+   {
+    "id": "C",
+    "text": "Para permitir a desconexão em voo pelo piloto"
+   },
+   {
+    "id": "D",
+    "text": "Para reduzir o peso total do conector"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "A vedação com grommets e selantes mantém os contatos protegidos do ambiente agressivo da aeronave.",
+   "whyOthersAreWrong": {
+    "B": "A capacidade de corrente é definida pelos contatos e pela fiação, não pela vedação.",
+    "C": "Conectores estruturais não são desconectados em voo.",
+    "D": "A vedação tende a adicionar material, não a reduzir peso."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-014",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ao executar uma emenda permanente (splice) em um fio de aeronave, qual cuidado é essencial?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Torcer os fios e cobrir com fita isolante comum"
+   },
+   {
+    "id": "B",
+    "text": "Usar terminal/emenda aprovada para a bitola e garantir crimpagem correta com ferramenta calibrada"
+   },
+   {
+    "id": "C",
+    "text": "Soldar sempre com solda de alta temperatura, sem terminal"
+   },
+   {
+    "id": "D",
+    "text": "Emendar apenas fios de cores iguais, sem verificar a bitola"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "Emendas aeronáuticas usam conectores de crimpagem especificados e ferramenta adequada, assegurando resistência mecânica e elétrica.",
+   "whyOthersAreWrong": {
+    "A": "Torção com fita comum não é prática aprovada em manutenção aeronáutica.",
+    "C": "A crimpagem é o método padrão; solda improvisada pode fragilizar o condutor.",
+    "D": "A cor não garante compatibilidade; bitola e especificação é que mandam."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-015",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um trecho de fiação apresenta resistência total de 0,5 ohm e é percorrido por uma corrente de 10 A. Qual é a queda de tensão nesse trecho?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0,05 V"
+   },
+   {
+    "id": "B",
+    "text": "20 V"
+   },
+   {
+    "id": "C",
+    "text": "5 V"
+   },
+   {
+    "id": "D",
+    "text": "50 V"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "Pela lei de Ohm: V = R x I = 0,5 x 10 = 5 V de queda no trecho.",
+   "whyOthersAreWrong": {
+    "A": "0,05 V resultaria de operação incorreta com os valores dados.",
+    "B": "20 V não decorre de R x I com 0,5 ohm e 10 A.",
+    "D": "50 V resultaria de multiplicar 0,5 por 100, sem base nos dados."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-016",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual é a finalidade da blindagem (shield) trançada em cabos de sinais sensíveis?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumentar a resistência mecânica do cabo contra tração"
+   },
+   {
+    "id": "B",
+    "text": "Substituir o fio de retorno (negativo) do circuito"
+   },
+   {
+    "id": "C",
+    "text": "Impermeabilizar o cabo contra vazamento de combustível"
+   },
+   {
+    "id": "D",
+    "text": "Reduzir interferência eletromagnética sobre o sinal, quando devidamente aterrada"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "A blindagem aterrada drena ruídos e protege sinais de baixa intensidade, comuns em sensores e aviônicos.",
+   "whyOthersAreWrong": {
+    "A": "A blindagem não é elemento estrutural de tração.",
+    "B": "O retorno do circuito é condutor próprio; a blindagem não o substitui.",
+    "C": "Proteção contra fluidos é função do isolamento e da rota do cabo, não da blindagem."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-017",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Como é feita, em geral, a identificação dos fios em uma aeronave?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Por código impresso ao longo do isolamento, que indica sistema, circuito e bitola conforme o manual de fiação"
+   },
+   {
+    "id": "B",
+    "text": "Apenas pela cor do isolamento, igual em todas as aeronaves"
+   },
+   {
+    "id": "C",
+    "text": "Por etiquetas de papel coladas nas extremidades"
+   },
+   {
+    "id": "D",
+    "text": "Pela posição física do fio no chicote, sem nenhuma marcação"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "O manual de fiação (WDM) define o código impresso no fio, permitindo rastrear função, circuito e especificação.",
+   "whyOthersAreWrong": {
+    "B": "Cores variam e não bastam como identificação única e rastreável.",
+    "C": "Etiquetas de papel não resistem ao ambiente e não são o método padrão.",
+    "D": "Sem marcação, a manutenção e a pesquisa de defeitos seriam inviáveis."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-018",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.B",
+  "anacTopicTitle": "Fiação, conectores e proteção de circuitos",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.B",
+    "title": "Fiação, conectores e proteção de circuitos"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Por que o torque de aperto dos terminais elétricos deve seguir o valor especificado no manual?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Porque o torque define a tensão de operação do circuito"
+   },
+   {
+    "id": "B",
+    "text": "Torque insuficiente causa mau contato e aquecimento; torque excessivo danifica o terminal e o condutor"
+   },
+   {
+    "id": "C",
+    "text": "Porque terminais muito apertados conduzem menos corrente por efeito magnético"
+   },
+   {
+    "id": "D",
+    "text": "Apenas por padronização visual da instalação"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Fiação, conectores e proteção de circuitos",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.B",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Fiação, conectores e proteção de circuitos."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "O aperto correto garante contato elétrico firme e íntegro; fora da faixa, há risco de aquecimento localizado ou de dano mecânico.",
+   "whyOthersAreWrong": {
+    "A": "Torque é grandeza mecânica; não define a tensão elétrica do circuito.",
+    "C": "Não existe esse efeito; o problema do excesso é dano físico ao terminal e ao fio.",
+    "D": "Não é questão estética: é requisito de segurança e de confiabilidade elétrica."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-019",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Por que motores de corrente contínua do tipo série são usados em motores de arranque (starters)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Porque consomem menos corrente que qualquer outro motor"
+   },
+   {
+    "id": "B",
+    "text": "Porque giram sempre em velocidade constante"
+   },
+   {
+    "id": "C",
+    "text": "Porque produzem torque elevado na partida, quando a rotação ainda é baixa"
+   },
+   {
+    "id": "D",
+    "text": "Porque não utilizam escovas nem comutador"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "O motor série entrega seu maior torque em baixa rotação, exatamente o que a partida de um motor de aeronave exige.",
+   "whyOthersAreWrong": {
+    "A": "Na partida, o motor série consome corrente elevada; sua vantagem é o torque, não a economia.",
+    "B": "Sua velocidade varia fortemente com a carga.",
+    "D": "O motor CC série clássico usa escovas e comutador."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-020",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual componente converte energia elétrica em movimento linear para acionar, por exemplo, flaps ou o trem de pouso em algumas aeronaves?",
+  "options": [
+   {
+    "id": "A",
+    "text": "O inversor estático"
+   },
+   {
+    "id": "B",
+    "text": "O regulador de tensão"
+   },
+   {
+    "id": "C",
+    "text": "O relé de sobrecorrente"
+   },
+   {
+    "id": "D",
+    "text": "O atuador eletromecânico (linear ou rotativo)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "Atuadores eletromecânicos usam motor elétrico e mecanismo (fuso ou engrenagens) para mover superfícies e trens.",
+   "whyOthersAreWrong": {
+    "A": "O inversor apenas converte a forma da energia elétrica.",
+    "B": "O regulador estabiliza a tensão; não produz movimento.",
+    "C": "O relé é dispositivo de comando/proteção, não de atuação mecânica."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-021",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Em um motor de indução de corrente alternada usado em aeronaves, o que determina sua velocidade de operação?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Principalmente a frequência da alimentação e o número de polos"
+   },
+   {
+    "id": "B",
+    "text": "A tensão da bateria de bordo"
+   },
+   {
+    "id": "C",
+    "text": "A resistência do barramento CC"
+   },
+   {
+    "id": "D",
+    "text": "A posição do disjuntor do circuito"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "Motores CA de indução têm velocidade síncrona ligada à frequência da rede (400 Hz em aeronaves) e ao número de polos.",
+   "whyOthersAreWrong": {
+    "B": "Ele é alimentado em CA; a bateria CC não define sua velocidade.",
+    "C": "A resistência do barramento causa queda de tensão, não define a velocidade síncrona.",
+    "D": "O disjuntor é proteção; fechado, não regula velocidade."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-022",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Durante uma inspeção, escovas de um motor CC com desgaste além do limite e comutador com sulcos profundos indicam:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Condição normal que dispensa qualquer ação"
+   },
+   {
+    "id": "B",
+    "text": "Necessidade de substituição das escovas e de reparo/revisão do motor conforme o manual"
+   },
+   {
+    "id": "C",
+    "text": "Que o motor deve operar sem escovas a partir de então"
+   },
+   {
+    "id": "D",
+    "text": "Apenas a necessidade de aumentar a tensão de alimentação"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "Escova curta perde pressão de contato e o comutador danificado gera faiscamento; o manual define limites e o reparo aplicável.",
+   "whyOthersAreWrong": {
+    "A": "Desgaste além do limite nunca é condição aceitável sem ação.",
+    "C": "Motor com comutador não funciona sem escovas.",
+    "D": "Aumentar a tensão agravaria o faiscamento e o desgaste."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-023",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O que caracteriza um servomotor em sistemas de piloto automático?",
+  "options": [
+   {
+    "id": "A",
+    "text": "É um motor que gira sempre na velocidade máxima"
+   },
+   {
+    "id": "B",
+    "text": "É um motor sem qualquer controle eletrônico"
+   },
+   {
+    "id": "C",
+    "text": "É um motor controlado por sinal de comando que posiciona uma superfície ou eixo com precisão e realimentação"
+   },
+   {
+    "id": "D",
+    "text": "É um motor usado apenas para partida do motor principal"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "O servo recebe comando do computador do piloto automático e devolve sinal de posição, fechando a malha de controle.",
+   "whyOthersAreWrong": {
+    "A": "Sua velocidade e posição são moduladas pelo comando, não fixas no máximo.",
+    "B": "O servo depende de controle eletrônico e de realimentação.",
+    "D": "Partida é função do starter, não do servo do piloto automático."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-024",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bomba de combustível elétrica de reforço (boost pump): qual é sua função típica?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Substituir permanentemente a bomba mecânica em todos os regimes"
+   },
+   {
+    "id": "B",
+    "text": "Pressurizar o sistema hidráulico da aeronave"
+   },
+   {
+    "id": "C",
+    "text": "Bombear óleo lubrificante para os mancais do motor"
+   },
+   {
+    "id": "D",
+    "text": "Garantir pressão positiva de combustível para a bomba acionada pelo motor, na partida e em fases críticas"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "A boost pump assegura alimentação sem cavitação na partida, decolagem e em caso de falha da bomba principal.",
+   "whyOthersAreWrong": {
+    "A": "A bomba principal continua sendo a acionada pelo motor em operação normal.",
+    "B": "Sistema hidráulico tem bomba própria, distinta da de combustível.",
+    "C": "Óleo tem circuito e bomba próprios, sem relação com a boost pump."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-025",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O que é um starter-generator encontrado em alguns motores a turbina?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Uma única unidade que funciona como motor de arranque na partida e como gerador após o motor entrar em operação"
+   },
+   {
+    "id": "B",
+    "text": "Um gerador reserva que nunca participa da partida"
+   },
+   {
+    "id": "C",
+    "text": "Um alternador exclusivo para as luzes de pouso"
+   },
+   {
+    "id": "D",
+    "text": "Uma bateria com gerador incorporado"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "A unidade combina as duas funções, economizando peso e espaço em turbinas menores.",
+   "whyOthersAreWrong": {
+    "B": "Ele participa diretamente da partida como motor elétrico.",
+    "C": "Ele alimenta o sistema elétrico geral, não um único consumidor.",
+    "D": "Não há bateria incorporada; são funções de máquina rotativa elétrica."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-026",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Como se inverte o sentido de rotação de um motor CC simples usado em um atuador?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumentando a tensão de alimentação"
+   },
+   {
+    "id": "B",
+    "text": "Invertendo a polaridade da alimentação (ou do campo, conforme o tipo de motor)"
+   },
+   {
+    "id": "C",
+    "text": "Trocando o disjuntor por um de maior capacidade"
+   },
+   {
+    "id": "D",
+    "text": "Reduzindo a carga mecânica do atuador"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "A inversão de polaridade muda o sentido do torque; atuadores reversíveis usam relés/contatores para isso.",
+   "whyOthersAreWrong": {
+    "A": "Mais tensão aumenta a velocidade, não inverte o sentido.",
+    "C": "O disjuntor é proteção e não comanda o sentido de rotação.",
+    "D": "Menos carga acelera o motor, sem inverter seu giro."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-027",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.C",
+  "anacTopicTitle": "Motores elétricos e atuadores",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.C",
+    "title": "Motores elétricos e atuadores"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um motor elétrico de 28 V consome 15 A em operação. Qual é sua potência elétrica de entrada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "43 W"
+   },
+   {
+    "id": "B",
+    "text": "280 W"
+   },
+   {
+    "id": "C",
+    "text": "420 W"
+   },
+   {
+    "id": "D",
+    "text": "1,87 W"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Motores elétricos e atuadores",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.C",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Motores elétricos e atuadores."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "P = V x I = 28 x 15 = 420 W de potência elétrica absorvida.",
+   "whyOthersAreWrong": {
+    "A": "43 W resultaria de somar 28 + 15, operação sem sentido físico aqui.",
+    "B": "280 W corresponderia a uma corrente de 10 A.",
+    "D": "1,87 é o resultado de 28 / 15, que não é a fórmula da potência."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-028",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Quais são as cores padrão das luzes de navegação (posição) de uma aeronave?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Verde na esquerda, vermelha na direita e azul na cauda"
+   },
+   {
+    "id": "B",
+    "text": "Branca nas duas pontas de asa e vermelha na cauda"
+   },
+   {
+    "id": "C",
+    "text": "Vermelha nas duas pontas de asa e verde na cauda"
+   },
+   {
+    "id": "D",
+    "text": "Vermelha na ponta da asa esquerda, verde na ponta da asa direita e branca na cauda"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "A convenção internacional fixa vermelho a bombordo (esquerda), verde a estibordo (direita) e branco atrás.",
+   "whyOthersAreWrong": {
+    "A": "A ordem está invertida e não existe luz azul de posição.",
+    "B": "A luz de cauda é branca, e as pontas de asa têm cores distintas.",
+    "C": "As pontas de asa não têm a mesma cor; esquerda e direita são diferentes."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-029",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual é a característica das luzes estroboscópicas (strobe lights) instaladas nas pontas das asas?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Emitem flashes intensos de luz branca para aumentar a visibilidade da aeronave"
+   },
+   {
+    "id": "B",
+    "text": "Emitem luz vermelha contínua para indicar a cauda"
+   },
+   {
+    "id": "C",
+    "text": "Servem para iluminar a pista durante o táxi"
+   },
+   {
+    "id": "D",
+    "text": "Substituem as luzes de navegação em voo noturno"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "Os strobes produzem lampejos brancos de alta intensidade, visíveis a grande distância, como recurso anticolisão.",
+   "whyOthersAreWrong": {
+    "B": "Luz vermelha intermitente é característica do beacon, não do strobe.",
+    "C": "Iluminação de pista é função das luzes de táxi e de pouso.",
+    "D": "Elas complementam, e não substituem, as luzes de posição."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-030",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Para que serve a luz de pouso (landing light)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Indicar a posição da aeronave para outras aeronaves"
+   },
+   {
+    "id": "B",
+    "text": "Iluminar a pista à frente da aeronave durante a aproximação, o pouso e, em alguns casos, a decolagem"
+   },
+   {
+    "id": "C",
+    "text": "Iluminar o interior da cabine de passageiros"
+   },
+   {
+    "id": "D",
+    "text": "Sinalizar a abertura das portas de carga"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "É um farol de alta intensidade voltado para a frente, que auxilia o piloto a enxergar a pista à noite.",
+   "whyOthersAreWrong": {
+    "A": "Indicação de posição é função das luzes de navegação e dos strobes.",
+    "C": "A cabine tem iluminação própria, de baixa intensidade.",
+    "D": "Portas têm indicações próprias no painel de advertência, sem relação com o farol de pouso."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-031",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O que indica o acendimento da luz 'MASTER CAUTION' (ou equivalente) no painel?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Que todos os sistemas estão normais"
+   },
+   {
+    "id": "B",
+    "text": "Que a aeronave entrou em modo de manutenção"
+   },
+   {
+    "id": "C",
+    "text": "Que um sistema monitorado entrou em condição anormal que exige a atenção da tripulação"
+   },
+   {
+    "id": "D",
+    "text": "Que o piloto automático foi desacoplado em definitivo"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "O master caution centraliza alertas: ao acender, a tripulação consulta o painel anunciador para identificar o sistema afetado.",
+   "whyOthersAreWrong": {
+    "A": "É exatamente o contrário: indica anormalidade.",
+    "B": "Não existe esse modo associado à luz de caution.",
+    "D": "O desacoplamento do piloto automático tem sua própria indicação, distinta."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-032",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual é a função do beacon (luz anticolisão vermelha rotativa ou pulsante)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Iluminar a área de embarque de passageiros"
+   },
+   {
+    "id": "B",
+    "text": "Indicar a direção do vento no aeródromo"
+   },
+   {
+    "id": "C",
+    "text": "Substituir o transponder em áreas controladas"
+   },
+   {
+    "id": "D",
+    "text": "Sinalizar que os motores estão funcionando ou prestes a funcionar, alertando o pessoal de solo"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "O beacon ligado é o aviso visual clássico de perigo: motores em operação ou partida iminente.",
+   "whyOthersAreWrong": {
+    "A": "Embarque é iluminado por luzes de serviço e da cabine, não pelo beacon.",
+    "B": "Direção do vento é indicada pela biruta do aeródromo.",
+    "C": "Beacon e transponder são sistemas sem relação entre si."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-033",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual é o requisito essencial do sistema de iluminação de emergência de uma aeronave de transporte?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Funcionar com fonte de energia independente da geração principal, para permitir a evacuação em caso de falha elétrica"
+   },
+   {
+    "id": "B",
+    "text": "Funcionar apenas com os dois geradores operando"
+   },
+   {
+    "id": "C",
+    "text": "Depender do ar condicionado da cabine ligado"
+   },
+   {
+    "id": "D",
+    "text": "Ser alimentado exclusivamente pela GPU no solo"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "A iluminação de emergência (incluindo sinalização de saídas e faixas de piso) possui bateria própria para operar sem a geração principal.",
+   "whyOthersAreWrong": {
+    "B": "Se dependesse dos geradores, falharia justamente no cenário de emergência elétrica.",
+    "C": "Não há relação com o ar condicionado.",
+    "D": "Em voo não há GPU; o sistema precisa ser autônomo."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-034",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Para que serve a função de teste das luzes anunciadoras (annunciator test / lamp test)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Testar a intensidade das luzes externas de navegação"
+   },
+   {
+    "id": "B",
+    "text": "Verificar se todas as lâmpadas/LEDs do painel de advertência estão operantes antes que um alerta real ocorra"
+   },
+   {
+    "id": "C",
+    "text": "Apagar todos os alertas ativos do sistema"
+   },
+   {
+    "id": "D",
+    "text": "Recarregar as baterias do sistema de emergência"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "O teste acende simultaneamente as luzes do painel, revelando lâmpadas queimadas que mascarariam um alerta futuro.",
+   "whyOthersAreWrong": {
+    "A": "O teste é do painel interno de advertência, não das luzes externas.",
+    "C": "Ele não apaga alertas; apenas verifica as lâmpadas.",
+    "D": "Não tem função de recarga de baterias."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-035",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Qual é a diferença prática entre a luz de táxi (taxi light) e a luz de pouso (landing light)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "São o mesmo farol com dois nomes diferentes em todas as aeronaves"
+   },
+   {
+    "id": "B",
+    "text": "A luz de táxi é vermelha e a de pouso é verde"
+   },
+   {
+    "id": "C",
+    "text": "A luz de táxi tem intensidade e facho adequados ao deslocamento no solo; a de pouso é mais intensa e de maior alcance para a aproximação"
+   },
+   {
+    "id": "D",
+    "text": "A luz de táxi só funciona com a aeronave em voo"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "Embora próximas, as funções diferem: visibilidade próxima no solo versus iluminação da pista na fase final de voo.",
+   "whyOthersAreWrong": {
+    "A": "Em muitas aeronaves são unidades distintas, com facho e intensidade diferentes.",
+    "B": "Ambas são brancas; cores de posição são das luzes de navegação.",
+    "D": "A luz de táxi é usada justamente no solo."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-036",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.D",
+  "anacTopicTitle": "Iluminação e sistemas de advertência",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.D",
+    "title": "Iluminação e sistemas de advertência"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Durante uma inspeção noturna de pré-voo, o mecânico observa a luz de navegação verde apagada com o sistema ligado e a lâmpada íntegra. Qual é a conduta técnica inicial mais adequada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Liberar a aeronave, pois luz de posição não é item de segurança"
+   },
+   {
+    "id": "B",
+    "text": "Trocar a lâmpada verde por uma vermelha para 'compensar' a falha"
+   },
+   {
+    "id": "C",
+    "text": "Desativar também a luz vermelha para manter a simetria"
+   },
+   {
+    "id": "D",
+    "text": "Pesquisar a causa no circuito (alimentação, massa e conector) seguindo o manual de fiação, antes de liberar a aeronave"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Iluminação e sistemas de advertência",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.D",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Iluminação e sistemas de advertência."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "Luz de navegação inoperante é discrepância que exige troubleshooting documentado e correção conforme o manual e a lista de equipamentos mínimos aplicável.",
+   "whyOthersAreWrong": {
+    "A": "Luzes de posição são exigidas para operação noturna e integram a segurança anticolisão.",
+    "B": "A cor de cada posição é normatizada; trocar as cores cria indicação errada e perigosa.",
+    "C": "Desativar a outra luz agrava a não conformidade em vez de corrigi-la."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-037",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Para que é utilizado o megômetro (megger) em manutenção elétrica de aeronaves?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Para medir a resistência de isolação de fios e enrolamentos, aplicando tensão de teste elevada"
+   },
+   {
+    "id": "B",
+    "text": "Para medir a corrente de partida da bateria"
+   },
+   {
+    "id": "C",
+    "text": "Para ajustar a tensão do regulador do alternador"
+   },
+   {
+    "id": "D",
+    "text": "Para testar a continuidade de lâmpadas do painel"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "O megômetro aplica tensão superior à de operação e revela fugas de isolação que um multímetro comum não detecta.",
+   "whyOthersAreWrong": {
+    "B": "Corrente de partida mede-se com alicate amperímetro/shunt apropriado.",
+    "C": "Ajuste de regulador é feito com voltímetro e procedimento próprio.",
+    "D": "Continuidade simples é teste de multímetro; o megômetro é para isolação."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-038",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Antes de medir continuidade em um circuito com multímetro, qual precaução é obrigatória?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ligar todas as cargas do circuito"
+   },
+   {
+    "id": "B",
+    "text": "Desenergizar o circuito, pois a medição de resistência/continuidade é feita sem alimentação"
+   },
+   {
+    "id": "C",
+    "text": "Aumentar a tensão do barramento"
+   },
+   {
+    "id": "D",
+    "text": "Desconectar o fio massa da aeronave inteira"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "O ohmímetro injeta sua própria corrente de teste; com o circuito energizado, a leitura é falsa e o instrumento pode ser danificado.",
+   "whyOthersAreWrong": {
+    "A": "Cargas ligadas e circuito energizado invalidam a medição.",
+    "C": "Elevar a tensão agrava o risco ao instrumento e à medição.",
+    "D": "Basta desenergizar o circuito sob teste; não é preciso isolar toda a aeronave."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-039",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Corrosão esverdeada/esbranquiçada nos terminais de uma bateria e cabos com resistência elevada indicam a necessidade de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumento da tensão de carga para 'queimar' a corrosão"
+   },
+   {
+    "id": "B",
+    "text": "Substituição imediata de toda a fiação da aeronave"
+   },
+   {
+    "id": "C",
+    "text": "Limpeza dos terminais com método aprovado, inspeção dos cabos e reaplicação de proteção, verificando o aperto"
+   },
+   {
+    "id": "D",
+    "text": "Apenas completar o eletrólito e liberar a aeronave"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "Corrosão em terminal eleva a resistência de contato, causa queda de tensão e aquecimento; trata-se na origem, com limpeza e proteção.",
+   "whyOthersAreWrong": {
+    "A": "Sobretensão danificaria bateria e equipamentos, sem remover a corrosão.",
+    "B": "A ação é localizada nos terminais e cabos afetados, não em toda a fiação.",
+    "D": "Eletrólito não corrige resistência de contato nos terminais."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-040",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O que se verifica em um teste de bonding (ligação equipotencial) entre um equipamento e a estrutura?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Se o equipamento está pintado na cor correta"
+   },
+   {
+    "id": "B",
+    "text": "Se a tensão da bateria está acima de 28 V"
+   },
+   {
+    "id": "C",
+    "text": "Se o equipamento possui etiqueta de calibração válida"
+   },
+   {
+    "id": "D",
+    "text": "Se a resistência elétrica do caminho de ligação está abaixo do limite especificado, garantindo retorno de corrente e descarga de estática"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "Bonding adequado (baixa resistência medida, tipicamente com miliohmímetro) é essencial para retorno de faltas, proteção contra raios e controle de estática.",
+   "whyOthersAreWrong": {
+    "A": "Pintura é acabamento; bonding mede-se eletricamente.",
+    "B": "O teste é de resistência do caminho, não da tensão da bateria.",
+    "C": "Etiqueta de calibração refere-se a instrumentos e ferramentas, não ao bonding."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-041",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Durante inspeção de um chicote elétrico, encontra-se um fio com isolamento roçado (chafing) encostando em uma aresta metálica. Qual é o risco principal e a ação correta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Risco de curto-circuito e arco elétrico; deve-se reparar/substituir o trecho e corrigir a causa do atrito (proteção e roteamento)"
+   },
+   {
+    "id": "B",
+    "text": "Risco apenas estético; basta registrar e acompanhar na próxima revisão anual"
+   },
+   {
+    "id": "C",
+    "text": "Risco de perda de pressão de cabine; deve-se vedar a fuselagem"
+   },
+   {
+    "id": "D",
+    "text": "Nenhum risco, pois o isolamento interno do fio continua íntegro por dentro"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "RBAC nº 25",
+    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
+    "topic": "Sistemas elétricos e proteção de circuitos",
+    "locator": "RBAC 25, subparte F — equipamentos e sistemas elétricos",
+    "note": "Define requisitos de projeto para geração, distribuição e proteção elétrica em aviões certificados."
+   }
+  ],
+  "explanation": {
+   "correct": "Isolamento rompido expõe o condutor à estrutura: o resultado pode ser curto, arco e princípio de incêndio. Corrige-se o dano e a causa.",
+   "whyOthersAreWrong": {
+    "B": "Chafing é defeito progressivo e de segurança; não é item cosmético.",
+    "C": "Não há relação com pressurização; o problema é elétrico.",
+    "D": "O isolamento é justamente a barreira danificada; o risco é real."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-042",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O teste de capacidade de uma bateria de aeronave tem por objetivo:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Medir apenas a tensão em circuito aberto"
+   },
+   {
+    "id": "B",
+    "text": "Verificar se ela entrega a capacidade mínima especificada em uma descarga controlada, definindo sua condição de uso"
+   },
+   {
+    "id": "C",
+    "text": "Determinar a cor correta dos cabos de ligação"
+   },
+   {
+    "id": "D",
+    "text": "Calibrar o voltímetro do painel"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Execução e registro de manutenção",
+    "locator": "RBAC 43, requisitos de execução de manutenção",
+    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
+   }
+  ],
+  "explanation": {
+   "correct": "Bateria aprovada em tensão pode falhar sob carga; o teste de capacidade (descarga controlada com cronômetro e carga conhecida) comprova sua autonomia real.",
+   "whyOthersAreWrong": {
+    "A": "Tensão em aberto não garante capacidade sob carga.",
+    "C": "Cor de cabo não é objeto de teste de capacidade.",
+    "D": "Calibração de instrumento de painel é procedimento distinto."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-043",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ondulação excessiva (ripple) na saída de um alternador retificado geralmente indica:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bateria com carga completa"
+   },
+   {
+    "id": "B",
+    "text": "Disjuntor do campo desarmado por manutenção"
+   },
+   {
+    "id": "C",
+    "text": "Falha em diodo(s) do retificador ou problema no enrolamento, exigindo teste e reparo da unidade"
+   },
+   {
+    "id": "D",
+    "text": "Operação normal em baixas rotações"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "ANAC IS nº 00-003",
+    "area": "Processos de certificação e aeronavegabilidade",
+    "topic": "Manutenção e aeronavegabilidade continuada",
+    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
+    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
+   }
+  ],
+  "explanation": {
+   "correct": "Ripple elevado é assinatura clássica de diodo aberto/em curto na ponte retificadora do alternador.",
+   "whyOthersAreWrong": {
+    "A": "Bateria carregada não gera ripple na saída do alternador.",
+    "B": "Campo desarmado derrubaria a geração, não criaria ripple característico.",
+    "D": "Ripple anormal persiste como defeito elétrico, não como condição normal de baixa rotação."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-044",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ao manusear placas e módulos eletrônicos (aviônicos) removidos da aeronave, por que se usam pulseira e bancada antiestáticas (ESD)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Porque a pulseira aumenta a velocidade do reparo"
+   },
+   {
+    "id": "B",
+    "text": "Porque é exigência apenas de vestimenta da organização"
+   },
+   {
+    "id": "C",
+    "text": "Porque os módulos são alimentados pela pulseira durante o teste"
+   },
+   {
+    "id": "D",
+    "text": "Porque descargas eletrostáticas invisíveis podem danificar componentes semicondutores sensíveis"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "RBAC nº 43",
+    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
+    "topic": "Inspeções e testes após manutenção",
+    "locator": "RBAC 43, inspeções e verificações funcionais",
+    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
+   }
+  ],
+  "explanation": {
+   "correct": "A proteção ESD equaliza o potencial do técnico com o do componente, evitando descargas que degradam ou destroem circuitos integrados.",
+   "whyOthersAreWrong": {
+    "A": "A finalidade é proteção do componente, não rapidez.",
+    "B": "É requisito técnico de proteção, não regra de uniforme.",
+    "C": "A pulseira é ligada ao ponto de aterramento da bancada, não alimenta módulo algum."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-CEL-10-045",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-CEL",
+  "anacSectionCode": "CEL.10",
+  "anacSectionTitle": "Sistemas Elétricos de Aeronaves",
+  "anacTopicCode": "CEL.10.E",
+  "anacTopicTitle": "Inspeção e manutenção elétrica",
+  "topicPath": [
+   {
+    "code": "CEL.10",
+    "title": "Sistemas Elétricos de Aeronaves"
+   },
+   {
+    "code": "CEL.10.E",
+    "title": "Inspeção e manutenção elétrica"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Após a substituição de um alternador, antes de devolver a aeronave ao serviço, o que o RBAC nº 43 exige em essência?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Execução do serviço conforme dados aprovados, teste operacional do sistema e registro completo da manutenção"
+   },
+   {
+    "id": "B",
+    "text": "Apenas um voo de experiência sem qualquer registro"
+   },
+   {
+    "id": "C",
+    "text": "Somente a assinatura do piloto que fará o próximo voo"
+   },
+   {
+    "id": "D",
+    "text": "Nenhum registro, desde que a peça seja nova"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Célula (CEL)",
+    "topic": "CEL.10 Sistemas Elétricos de Aeronaves — Inspeção e manutenção elétrica",
+    "locator": "Currículo CEL, seção CEL.10, tópico CEL.10.E",
+    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Inspeção e manutenção elétrica."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "Capacitação e procedimentos de organizações de manutenção",
+    "locator": "RBAC 145, requisitos de organização e registros",
+    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+   }
+  ],
+  "explanation": {
+   "correct": "Toda manutenção deve seguir o manual do fabricante, ser verificada/testada e registrada, com aprovação para retorno ao serviço por pessoa autorizada.",
+   "whyOthersAreWrong": {
+    "B": "Voo de experiência não substitui teste em solo nem registro.",
+    "C": "Quem aprova o retorno ao serviço é o mecânico/inspetor autorizado, não o piloto do próximo voo.",
+    "D": "Peça nova não dispensa registro; a rastreabilidade é obrigatória."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

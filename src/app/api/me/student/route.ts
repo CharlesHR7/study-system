@@ -144,6 +144,18 @@ export async function GET() {
         logbook: eff.logbook,
         ...meta,
       };
+    } else if (key.startsWith('anac-')) {
+      // ANAC One (30/nov/2026): idem — mesma régua das licenças.
+      const eff = effectiveEntitlement(r);
+      const exp = experienceForPlan(eff.plan);
+      licenseEntitlements[key] = {
+        plan: eff.plan,
+        flashcards: exp.flashcards,
+        practice: exp.practice,
+        test: exp.test,
+        logbook: eff.logbook,
+        ...meta,
+      };
     } else {
       licenseEntitlements[key] = {
         plan: r.plan,
@@ -210,6 +222,7 @@ export async function GET() {
     for (const lic of [
       'm', 'e', 's', 'balloons', 'regs',
       'faa-general', 'faa-airframe', 'faa-powerplant',
+      'anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi',
       ...FAM_COURSES.map((c) => c.product),
     ]) {
       licenseEntitlements[lic] = premiumEntry(true);
@@ -269,7 +282,7 @@ export async function GET() {
       where: {
         userId,
         status: 'active',
-        productKey: { in: ['bundle', 'faa-bundle'] },
+        productKey: { in: ['bundle', 'faa-bundle', 'anac-bundle'] },
       },
       select: { productKey: true },
     });

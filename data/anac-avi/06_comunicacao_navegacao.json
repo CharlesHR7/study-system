@@ -1,0 +1,4082 @@
+[
+ {
+  "id": "ANAC-AVI-06-001",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um sinal de rádio tem frequência de 150 MHz. Considerando c = 300.000 km/s, seu comprimento de onda é de aproximadamente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 metros"
+   },
+   {
+    "id": "B",
+    "text": "20 metros"
+   },
+   {
+    "id": "C",
+    "text": "0,5 metro"
+   },
+   {
+    "id": "D",
+    "text": "200 metros"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "λ = c/f = 300.000.000 / 150.000.000 = 2 m. Conferência: MHz × metros = 300.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: 20 metros — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 0,5 metro — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: 200 metros — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-002",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A faixa de frequências do serviço móvel aeronáutico em VHF, usada nas comunicações ATS, é aproximadamente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "30 a 88 MHz, exclusiva militar tática"
+   },
+   {
+    "id": "B",
+    "text": "118,000 a 136,975 MHz"
+   },
+   {
+    "id": "C",
+    "text": "225 a 400 MHz, faixa UHF militar"
+   },
+   {
+    "id": "D",
+    "text": "108 a 118 MHz, reservada só a auxílios de navegação"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "A banda aeronáutica VHF de comunicações vai de 118 a 136,975 MHz, em AM.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: 30 a 88 MHz, exclusiva militar tática — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 225 a 400 MHz, faixa UHF militar — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: 108 a 118 MHz, reservada só a auxílios de navegação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-003",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Na modulação em amplitude (AM), a informação é transmitida por meio de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Variações da frequência da portadora, mantida a amplitude"
+   },
+   {
+    "id": "B",
+    "text": "Desligamentos completos da portadora a cada sílaba"
+   },
+   {
+    "id": "C",
+    "text": "Variações da amplitude da portadora, mantida a frequência"
+   },
+   {
+    "id": "D",
+    "text": "Variações da fase apenas, sem qualquer portadora"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "No AM, o sinal modulante altera a envoltória (amplitude) da portadora.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: variações da frequência da portadora, mantida a amplitude — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: desligamentos completos da portadora a cada sílaba — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: variações da fase apenas, sem qualquer portadora — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-004",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Uma vantagem prática da modulação AM nas comunicações aeronáuticas VHF é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Imunidade total a descargas atmosféricas"
+   },
+   {
+    "id": "B",
+    "text": "Alcance além do horizonte sem repetidoras"
+   },
+   {
+    "id": "C",
+    "text": "Dispensa completa de antena externa"
+   },
+   {
+    "id": "D",
+    "text": "Permitir que duas transmissões simultâneas sejam percebidas (efeito heteródino/aviso), sem captura total por uma delas como ocorre tipicamente no FM"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "No AM não há efeito de captura forte do FM: transmissões sobrepostas geram sinal audível de interferência, alertando a tripulação.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: imunidade total a descargas atmosféricas — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: alcance além do horizonte sem repetidoras — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: dispensa completa de antena externa — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-005",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As ondas VHF propagam-se predominantemente por:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Onda espacial (direta), com alcance essencialmente limitado à linha de visada"
+   },
+   {
+    "id": "B",
+    "text": "Reflexão ionosférica regular em qualquer horário"
+   },
+   {
+    "id": "C",
+    "text": "Onda de superfície que contorna a curvatura da Terra por milhares de km"
+   },
+   {
+    "id": "D",
+    "text": "Condução pelas linhas de transmissão da aeronave"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Em VHF predomina a propagação em linha de visada, função das alturas das antenas.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: reflexão ionosférica regular em qualquer horário — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: onda de superfície que contorna a curvatura da Terra por milhares de km — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: condução pelas linhas de transmissão da aeronave — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-006",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Uma estação VHF a 200 ft e uma aeronave a 10.000 ft têm alcance teórico de linha de visada maior que o de duas estações ao nível do solo porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A ionosfera reflete VHF proporcionalmente à altitude"
+   },
+   {
+    "id": "B",
+    "text": "O horizonte rádio se afasta com a altura das antenas, somando-se os dois horizontes"
+   },
+   {
+    "id": "C",
+    "text": "A potência do transmissor aumenta com a altitude"
+   },
+   {
+    "id": "D",
+    "text": "O ar rarefeito amplifica sinais de VHF"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O alcance em linha de visada cresce com a raiz das alturas das antenas envolvidas.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: a ionosfera reflete VHF proporcionalmente à altitude — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: a potência do transmissor aumenta com a altitude — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: o ar rarefeito amplifica sinais de VHF — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-007",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Uma antena dipolo simples tem comprimento total próximo de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dois comprimentos de onda completos"
+   },
+   {
+    "id": "B",
+    "text": "Um décimo do comprimento de onda, sempre"
+   },
+   {
+    "id": "C",
+    "text": "Meio comprimento de onda da frequência de trabalho"
+   },
+   {
+    "id": "D",
+    "text": "Exatamente 10 metros, independente da frequência"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O dipolo ressonante clássico mede aproximadamente λ/2, ajustado pelo fator de velocidade.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: dois comprimentos de onda completos — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: um décimo do comprimento de onda, sempre — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: exatamente 10 metros, independente da frequência — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-008",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Relação de onda estacionária (SWR/ROE) muito alta em uma linha de transmissão indica:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Casamento perfeito e máxima irradiação"
+   },
+   {
+    "id": "B",
+    "text": "Excesso de alcance do transmissor"
+   },
+   {
+    "id": "C",
+    "text": "Necessidade de trocar o microfone da estação"
+   },
+   {
+    "id": "D",
+    "text": "Descasamento de impedância entre linha e antena, com reflexão de potência e perda de desempenho"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "ROE alta significa energia refletida de volta ao transmissor, reduzindo a potência irradiada.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: casamento perfeito e máxima irradiação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: excesso de alcance do transmissor — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: necessidade de trocar o microfone da estação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-009",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Se a potência de um transmissor aumenta de 10 W para 40 W, o aumento corresponde a aproximadamente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "+6 dB"
+   },
+   {
+    "id": "B",
+    "text": "+3 dB"
+   },
+   {
+    "id": "C",
+    "text": "+12 dB"
+   },
+   {
+    "id": "D",
+    "text": "+30 dB"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Dobrar a potência = +3 dB; quadruplicar (10→40) = +6 dB.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: +3 dB — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: +12 dB — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: +30 dB — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-010",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.A",
+  "anacTopicTitle": "Fundamentos de rádio (ondas, frequência, modulação)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.A",
+    "title": "Fundamentos de rádio (ondas, frequência, modulação)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O período de uma onda de 2 MHz vale:",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 microssegundos"
+   },
+   {
+    "id": "B",
+    "text": "0,5 microssegundo"
+   },
+   {
+    "id": "C",
+    "text": "0,5 segundo"
+   },
+   {
+    "id": "D",
+    "text": "5 milissegundos"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.A",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Fundamentos de rádio (ondas, frequência, modulação)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.A Fundamentos de rádio (ondas, frequência, modulação)",
+    "locator": "Requisitos e práticas aplicáveis a Fundamentos de rádio (ondas, frequência, modulação) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Fundamentos de rádio (ondas, frequência, modulação), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "T = 1/f = 1/2.000.000 = 0,5 µs.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: 2 microssegundos — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 0,5 segundo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: 5 milissegundos — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-011",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O espaçamento de canais de 8,33 kHz nas comunicações VHF foi introduzido para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumentar a potência dos transmissores de bordo"
+   },
+   {
+    "id": "B",
+    "text": "Permitir comunicações além do horizonte em VHF"
+   },
+   {
+    "id": "C",
+    "text": "Aumentar o número de canais disponíveis na mesma faixa, diante da congestão do espaçamento de 25 kHz"
+   },
+   {
+    "id": "D",
+    "text": "Substituir definitivamente as comunicações HF"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Com canais mais estreitos, triplica-se aproximadamente a capacidade da banda VHF de voz.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: aumentar a potência dos transmissores de bordo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: permitir comunicações além do horizonte em VHF — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: substituir definitivamente as comunicações HF — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-012",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A função do controle de squelch (silenciador) no receptor é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumentar automaticamente a potência de transmissão"
+   },
+   {
+    "id": "B",
+    "text": "Sintonizar a frequência de emergência sem ação do piloto"
+   },
+   {
+    "id": "C",
+    "text": "Codificar a voz para comunicações seguras"
+   },
+   {
+    "id": "D",
+    "text": "Suprimir o ruído de fundo quando não há portadora/sinal útil, abrindo o áudio apenas com sinal acima do limiar ajustado"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O squelch evita o ruído constante no fone, abrindo o áudio só na presença de sinal.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: aumentar automaticamente a potência de transmissão — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: sintonizar a frequência de emergência sem ação do piloto — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: codificar a voz para comunicações seguras — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-013",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O SELCAL permite à tripulação:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ser alertada seletivamente por código de tons, sem monitorar continuamente o áudio HF/VHF"
+   },
+   {
+    "id": "B",
+    "text": "Selecionar automaticamente a melhor antena de navegação"
+   },
+   {
+    "id": "C",
+    "text": "Calibrar o altímetro por sinal de rádio"
+   },
+   {
+    "id": "D",
+    "text": "Transmitir dados de posição sem piloto automático"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Cada aeronave tem código próprio; ao recebê-lo, um aviso sonoro/luminoso chama a tripulação.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: selecionar automaticamente a melhor antena de navegação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: calibrar o altímetro por sinal de rádio — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: transmitir dados de posição sem piloto automático — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-014",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No painel de áudio (audio control panel), a função de monitoração simultânea permite:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Transmitir em duas frequências ao mesmo tempo pelo mesmo rádio"
+   },
+   {
+    "id": "B",
+    "text": "Ouvir mais de um receptor selecionado ao mesmo tempo, com transmissões roteadas ao transmissor escolhido"
+   },
+   {
+    "id": "C",
+    "text": "Desligar todos os receptores com uma única tecla sempre"
+   },
+   {
+    "id": "D",
+    "text": "Gravar automaticamente todas as conversas da cabine"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O painel distribui áudios de recepção e seleciona em qual transmissor o PTT atuará.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: transmitir em duas frequências ao mesmo tempo pelo mesmo rádio — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: desligar todos os receptores com uma única tecla sempre — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: gravar automaticamente todas as conversas da cabine — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-015",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As comunicações HF em aviação de longo curso utilizam tipicamente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Modulação em frequência de banda larga"
+   },
+   {
+    "id": "B",
+    "text": "Sinais digitais exclusivos de radar"
+   },
+   {
+    "id": "C",
+    "text": "Banda lateral única (SSB), economizando potência e faixa em relação ao AM completo"
+   },
+   {
+    "id": "D",
+    "text": "A mesma faixa do VOR, entre 108 e 118 MHz"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O SSB é o padrão em HF aeronáutico pela eficiência espectral e de potência.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: modulação em frequência de banda larga — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: sinais digitais exclusivos de radar — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: a mesma faixa do VOR, entre 108 e 118 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-016",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O acoplador de antena (antenna coupler) do sistema HF tem a função de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Amplificar o sinal recebido do GPS"
+   },
+   {
+    "id": "B",
+    "text": "Converter HF em VHF para o painel de áudio"
+   },
+   {
+    "id": "C",
+    "text": "Carregar a bateria de emergência do ELT"
+   },
+   {
+    "id": "D",
+    "text": "Casar a impedância da antena com a do transmissor nas diversas frequências de HF, sintonizando-se a cada mudança"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Como a antena é curta frente ao λ de HF, o acoplador realiza o casamento sintonizado.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: amplificar o sinal recebido do GPS — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: converter HF em VHF para o painel de áudio — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: carregar a bateria de emergência do ELT — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-017",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A frequência internacional de emergência aeronáutica em VHF é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "121,500 MHz"
+   },
+   {
+    "id": "B",
+    "text": "121,000 MHz"
+   },
+   {
+    "id": "C",
+    "text": "123,450 MHz"
+   },
+   {
+    "id": "D",
+    "text": "118,100 MHz"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "121,5 MHz é a frequência de emergência VHF, monitorada por órgãos ATS e ELTs antigos/homing.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: 121,000 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 123,450 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: 118,100 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-018",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ao pressionar o PTT e não obter retorno nem sidetone, uma causa provável no sistema de áudio é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Excesso de alcance da estação de solo"
+   },
+   {
+    "id": "B",
+    "text": "Falha no roteamento do microfone/painel de áudio ou no transmissor selecionado"
+   },
+   {
+    "id": "C",
+    "text": "Bússola em processo de compensação"
+   },
+   {
+    "id": "D",
+    "text": "Glideslope fora de captura"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Sem sidetone nem resposta, investiga-se microfone, painel de áudio, PTT e transmissor selecionado.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: excesso de alcance da estação de solo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: bússola em processo de compensação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: glideslope fora de captura — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-019",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O ACARS é um sistema de enlace de dados usado para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Substituir o transponder em áreas radar"
+   },
+   {
+    "id": "B",
+    "text": "Medir distância ao VOR por tempo de propagação"
+   },
+   {
+    "id": "C",
+    "text": "Trocar mensagens digitais curtas entre aeronave e companhia/ATS (ex.: horários, manutenção, meteorologia)"
+   },
+   {
+    "id": "D",
+    "text": "Projetar a simbologia no HUD"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "ACARS (via VHF/HF/satélite) automatiza relatórios e mensagens operacionais.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: substituir o transponder em áreas radar — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: medir distância ao VOR por tempo de propagação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: projetar a simbologia no HUD — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-020",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.B",
+  "anacTopicTitle": "Comunicação VHF/HF e SELCAL/áudio",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.B",
+    "title": "Comunicação VHF/HF e SELCAL/áudio"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Em HF, a escolha da frequência utilizável ao longo do dia depende principalmente de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Apenas da proa magnética da aeronave"
+   },
+   {
+    "id": "B",
+    "text": "Somente da quantidade de combustível a bordo"
+   },
+   {
+    "id": "C",
+    "text": "Da pressão barométrica ajustada no altímetro"
+   },
+   {
+    "id": "D",
+    "text": "Condições ionosféricas: frequências mais altas de dia e mais baixas à noite, dentro das faixas alocadas"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.B",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Comunicação VHF/HF e SELCAL/áudio."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.B Comunicação VHF/HF e SELCAL/áudio",
+    "locator": "Requisitos e práticas aplicáveis a Comunicação VHF/HF e SELCAL/áudio em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Comunicação VHF/HF e SELCAL/áudio, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "A ionosfera muda com a radiação solar, deslocando a janela de frequências propagáveis.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: apenas da proa magnética da aeronave — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: somente da quantidade de combustível a bordo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: da pressão barométrica ajustada no altímetro — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-021",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um radial de VOR é definido como:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Uma linha de posição magnética que parte da estação, identificada pelo seu rumo magnético a partir do VOR"
+   },
+   {
+    "id": "B",
+    "text": "A distância em milhas náuticas até a estação"
+   },
+   {
+    "id": "C",
+    "text": "O curso recíproco voado obrigatoriamente pela aeronave"
+   },
+   {
+    "id": "D",
+    "text": "A altitude mínima do setor de aproximação"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Radiais irradiam-se da estação de 000° a 359°, referenciados ao norte magnético local da estação.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: a distância em milhas náuticas até a estação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: o curso recíproco voado obrigatoriamente pela aeronave — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: a altitude mínima do setor de aproximação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-022",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No CDI em navegação VOR, cada ponto (dot) de desvio representa, em escala típica, cerca de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 milhas náuticas de erro lateral em qualquer distância"
+   },
+   {
+    "id": "B",
+    "text": "2 graus de desvio angular em relação ao curso selecionado"
+   },
+   {
+    "id": "C",
+    "text": "10 graus de desvio, independente da escala"
+   },
+   {
+    "id": "D",
+    "text": "Meia milha de erro de distância DME"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "A escala angular do CDI em VOR é de aproximadamente 2° por ponto, 10° em fundo de escala.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: 2 milhas náuticas de erro lateral em qualquer distância — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 10 graus de desvio, independente da escala — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: meia milha de erro de distância DME — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-023",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No sistema ILS, o localizador (LOC) e a rampa (glideslope) operam, respectivamente, em:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ambos em VHF de comunicações, 118–137 MHz"
+   },
+   {
+    "id": "B",
+    "text": "HF de 3–30 MHz e VHF de navegação"
+   },
+   {
+    "id": "C",
+    "text": "VHF (108,10–111,95 MHz, décimos ímpares) e UHF pareado (cerca de 329–335 MHz)"
+   },
+   {
+    "id": "D",
+    "text": "UHF de comunicações militares e LF de 200–400 kHz"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "LOC usa o início da faixa VHF de navegação com décimos ímpares; o GS é pareado em UHF.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: ambos em VHF de comunicações, 118–137 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: hF de 3–30 MHz e VHF de navegação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: uHF de comunicações militares e LF de 200–400 kHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-024",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Os marcadores (marker beacons) do ILS transmitem em 75 MHz e o marcador interno (inner) é identificado por:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tom de 400 Hz e luz azul, a cerca de 7 NM da cabeceira"
+   },
+   {
+    "id": "B",
+    "text": "Tom de 1300 Hz e luz âmbar, no início da final"
+   },
+   {
+    "id": "C",
+    "text": "Ausência total de áudio, apenas luz verde"
+   },
+   {
+    "id": "D",
+    "text": "Tom contínuo de traços em código Morse, com luz branca no painel, já próximo ao ponto de toque"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Outer = 400 Hz/azul, middle = 1300 Hz/âmbar, inner = 3000 Hz (traços)/branco.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: tom de 400 Hz e luz azul, a cerca de 7 NM da cabeceira — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: tom de 1300 Hz e luz âmbar, no início da final — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: ausência total de áudio, apenas luz verde — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-025",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A identificação de uma estação VOR é transmitida em código Morse; antes de usar o auxílio para navegar, a tripulação deve:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Confirmar a identificação correta e a ausência de bandeiras/avisos de inválido no indicador"
+   },
+   {
+    "id": "B",
+    "text": "Apenas verificar se há áudio, mesmo sem identificar o código"
+   },
+   {
+    "id": "C",
+    "text": "Desconsiderar a identificação se o DME estiver funcionando"
+   },
+   {
+    "id": "D",
+    "text": "Sintonizar também a frequência de emergência"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Sem identificação positiva, o sinal pode ser de teste ou de outra estação e não deve ser usado.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: apenas verificar se há áudio, mesmo sem identificar o código — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: desconsiderar a identificação se o DME estiver funcionando — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: sintonizar também a frequência de emergência — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-026",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O chamado cone de confusão (cone of silence) sobre uma estação VOR é a região onde:",
+  "options": [
+   {
+    "id": "A",
+    "text": "O DME perde o travamento por excesso de distância"
+   },
+   {
+    "id": "B",
+    "text": "O sinal se torna instável/inutilizável na passagem quase vertical da estação"
+   },
+   {
+    "id": "C",
+    "text": "A bússola sofre seu maior erro de desvio"
+   },
+   {
+    "id": "D",
+    "text": "O transponder é interrogado continuamente"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Sobre a estação, a geometria do sinal torna a indicação de curso errática.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: o DME perde o travamento por excesso de distância — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: a bússola sofre seu maior erro de desvio — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: o transponder é interrogado continuamente — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-027",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um VOT (VOR test facility) serve para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Calibrar o glideslope em voo de cheque"
+   },
+   {
+    "id": "B",
+    "text": "Testar a potência do transmissor HF"
+   },
+   {
+    "id": "C",
+    "text": "Verificar em solo a precisão do receptor VOR de bordo, com indicação esperada conhecida (ex.: CDI centrado em 000 TO/180 FROM conforme o teste)"
+   },
+   {
+    "id": "D",
+    "text": "Medir a ROE da antena de comunicações"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O VOT irradia sinal de teste padronizado para conferência do equipamento de bordo.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: calibrar o glideslope em voo de cheque — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: testar a potência do transmissor HF — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: medir a ROE da antena de comunicações — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-028",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Em uma aproximação ILS categoria I típica, a altura de decisão (DH) de referência é da ordem de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Zero, pois CAT I permite pouso sem referência visual"
+   },
+   {
+    "id": "B",
+    "text": "1.000 ft em qualquer aeroporto"
+   },
+   {
+    "id": "C",
+    "text": "50 ft, igual ao padrão de CAT III"
+   },
+   {
+    "id": "D",
+    "text": "200 ft acima da zona de toque, com RVR mínimo correspondente previsto na carta e na regulação aplicável"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "CAT I: DH não inferior a 200 ft; categorias superiores reduzem progressivamente os mínimos.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: zero, pois CAT I permite pouso sem referência visual — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: 1.000 ft em qualquer aeroporto — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 50 ft, igual ao padrão de CAT III — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-029",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As antenas de bordo do ILS são, tipicamente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Antena VHF para o localizador (frequentemente compartilhada com VOR) e antena UHF própria para o glideslope"
+   },
+   {
+    "id": "B",
+    "text": "Uma única antena LF no dorso para os dois sinais"
+   },
+   {
+    "id": "C",
+    "text": "Antena de HF na cauda para ambos os sinais"
+   },
+   {
+    "id": "D",
+    "text": "A própria antena do radar meteorológico no radome"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "LOC e GS usam faixas distintas e antenas apropriadas a cada faixa.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: uma única antena LF no dorso para os dois sinais — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: antena de HF na cauda para ambos os sinais — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: a própria antena do radar meteorológico no radome — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-030",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.C",
+  "anacTopicTitle": "Navegação VOR/ILS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.C",
+    "title": "Navegação VOR/ILS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A bandeira (flag) de aviso no indicador de desvio ILS/VOR indica:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Que a aeronave cruzou a estação"
+   },
+   {
+    "id": "B",
+    "text": "Sinal insuficiente ou inválido: a indicação de desvio não é confiável"
+   },
+   {
+    "id": "C",
+    "text": "Que o modo de piloto automático capturou a rampa"
+   },
+   {
+    "id": "D",
+    "text": "Apenas que o volume do áudio está baixo"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.C",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Navegação VOR/ILS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.C Navegação VOR/ILS",
+    "locator": "Requisitos e práticas aplicáveis a Navegação VOR/ILS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Navegação VOR/ILS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Flag à vista = não navegue por aquele indicador até restabelecer sinal válido.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: que a aeronave cruzou a estação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: que o modo de piloto automático capturou a rampa — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: apenas que o volume do áudio está baixo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-031",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O ADF navega utilizando estações NDB que transmitem em:",
+  "options": [
+   {
+    "id": "A",
+    "text": "VHF de 108–118 MHz com identificação em voz"
+   },
+   {
+    "id": "B",
+    "text": "UHF de 329–335 MHz pareado ao ILS"
+   },
+   {
+    "id": "C",
+    "text": "Baixas e médias frequências (LF/MF, aproximadamente 190–535 kHz na faixa dos NDB)"
+   },
+   {
+    "id": "D",
+    "text": "Micro-ondas de 9 GHz, como o radar"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "NDBs operam em LF/MF, com propagação por onda de superfície e erros característicos.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: vHF de 108–118 MHz com identificação em voz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: uHF de 329–335 MHz pareado ao ILS — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: micro-ondas de 9 GHz, como o radar — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-032",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O erro noturno (night effect) do ADF decorre de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Descarga da bateria do receptor após o pôr do sol"
+   },
+   {
+    "id": "B",
+    "text": "Aquecimento da antena sense durante o dia"
+   },
+   {
+    "id": "C",
+    "text": "Interferência exclusiva dos rádios FM urbanos"
+   },
+   {
+    "id": "D",
+    "text": "Reflexão ionosférica das ondas LF/MF ao entardecer/à noite, causando oscilações da indicação"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O retorno ionosférico contamina a onda de superfície e faz o ponteiro oscilar, sobretudo no crepúsculo.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: descarga da bateria do receptor após o pôr do sol — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: aquecimento da antena sense durante o dia — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: interferência exclusiva dos rádios FM urbanos — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-033",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A distância indicada pelo DME é a distância inclinada (slant range). Isso significa que, exatamente sobre a estação a 6.000 ft (cerca de 1 NM de altura), o DME indicará aproximadamente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 NM, mesmo com distância horizontal praticamente zero"
+   },
+   {
+    "id": "B",
+    "text": "0 NM, pois a horizontal é zero"
+   },
+   {
+    "id": "C",
+    "text": "6 NM, igual à altitude em milhares de pés"
+   },
+   {
+    "id": "D",
+    "text": "Erro permanente, sem qualquer indicação"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O DME mede a hipotenusa: sobre a estação, lê-se aproximadamente a própria altura em NM.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: 0 NM, pois a horizontal é zero — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 6 NM, igual à altitude em milhares de pés — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: erro permanente, sem qualquer indicação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-034",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O DME opera por pares de pulsos em UHF, com a aeronave interrogando e a estação respondendo, em frequências em torno de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "75 MHz, igual aos marcadores"
+   },
+   {
+    "id": "B",
+    "text": "1 GHz (faixa de 960–1215 MHz)"
+   },
+   {
+    "id": "C",
+    "text": "13,5 MHz, em HF alto"
+   },
+   {
+    "id": "D",
+    "text": "400 kHz, junto aos NDB"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Interrogação e resposta do DME situam-se na faixa L, em torno de 1 GHz.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: 75 MHz, igual aos marcadores — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 13,5 MHz, em HF alto — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: 400 kHz, junto aos NDB — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-035",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um transponder em Modo C difere do Modo A porque, além do código, transmite também:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A proa magnética e a velocidade de solo"
+   },
+   {
+    "id": "B",
+    "text": "A identificação em código Morse contínuo"
+   },
+   {
+    "id": "C",
+    "text": "A altitude-pressão da aeronave (em incrementos de 100 ft) ao radar secundário"
+   },
+   {
+    "id": "D",
+    "text": "O plano de voo completo da aeronave"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Modo A = código de identificação; Modo C = código + altitude-pressão.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: a proa magnética e a velocidade de solo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: a identificação em código Morse contínuo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: o plano de voo completo da aeronave — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-036",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O código de transponder 7600 significa:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Emergência geral"
+   },
+   {
+    "id": "B",
+    "text": "Interferência ilícita (sequestro)"
+   },
+   {
+    "id": "C",
+    "text": "Voo VFR em área não controlada"
+   },
+   {
+    "id": "D",
+    "text": "Falha de comunicações (perda de rádio)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "7500 = interferência ilícita; 7600 = falha de comunicações; 7700 = emergência.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: emergência geral — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: interferência ilícita (sequestro) — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: voo VFR em área não controlada — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-037",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Em um alerta TCAS do tipo RA (resolution advisory), a tripulação deve:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Executar prontamente a manobra vertical comandada, seguindo o RA (e suas correções), conforme procedimentos aprovados"
+   },
+   {
+    "id": "B",
+    "text": "Ignorar o RA se houver contato visual declarado, em qualquer situação"
+   },
+   {
+    "id": "C",
+    "text": "Descer sempre, independente do sentido comandado"
+   },
+   {
+    "id": "D",
+    "text": "Desligar o TCAS para cessar o alerta"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O RA é comando de resolução coordenado; a resposta rápida e correta é o fundamento do sistema.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: ignorar o RA se houver contato visual declarado, em qualquer situação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: descer sempre, independente do sentido comandado — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: desligar o TCAS para cessar o alerta — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-038",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Um TA (traffic advisory) do TCAS serve para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ordenar subida ou descida imediata com voz sintetizada"
+   },
+   {
+    "id": "B",
+    "text": "Alertar sobre tráfego potencialmente conflitante, auxiliando a aquisição visual, sem comando de manobra"
+   },
+   {
+    "id": "C",
+    "text": "Substituir o controle de tráfego em área terminal"
+   },
+   {
+    "id": "D",
+    "text": "Autorizar desvio lateral automático pelo piloto automático"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "TA = aviso para procurar o tráfego; RA = instrução de manobra vertical.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: ordenar subida ou descida imediata com voz sintetizada — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: substituir o controle de tráfego em área terminal — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: autorizar desvio lateral automático pelo piloto automático — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-039",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O radar secundário de vigilância (SSR) difere do primário porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Usa apenas reflexão passiva em antenas maiores"
+   },
+   {
+    "id": "B",
+    "text": "Opera exclusivamente em HF com reflexão ionosférica"
+   },
+   {
+    "id": "C",
+    "text": "Interroga o transponder de bordo e recebe respostas ativas codificadas, em vez de depender só do eco refletido"
+   },
+   {
+    "id": "D",
+    "text": "Dispensa qualquer equipamento a bordo da aeronave"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O SSR obtém código e altitude das respostas do transponder, com maior alcance e identificação.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: usa apenas reflexão passiva em antenas maiores — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: opera exclusivamente em HF com reflexão ionosférica — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: dispensa qualquer equipamento a bordo da aeronave — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-040",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.D",
+  "anacTopicTitle": "ADF, DME e transponder/TCAS",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.D",
+    "title": "ADF, DME e transponder/TCAS"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O Modo S do transponder acrescenta, em relação aos Modos A/C:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Transmissão contínua em 121,5 MHz"
+   },
+   {
+    "id": "B",
+    "text": "Medição direta de distância ao solo"
+   },
+   {
+    "id": "C",
+    "text": "Navegação autônoma sem estações terrestres"
+   },
+   {
+    "id": "D",
+    "text": "Endereçamento seletivo por código único de 24 bits e capacidade de enlace de dados, base da coordenação TCAS"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.D",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: ADF, DME e transponder/TCAS."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.D ADF, DME e transponder/TCAS",
+    "locator": "Requisitos e práticas aplicáveis a ADF, DME e transponder/TCAS em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema ADF, DME e transponder/TCAS, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O endereço único Modo S permite interrogações seletivas e comunicação digital entre sistemas.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: transmissão contínua em 121,5 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: medição direta de distância ao solo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: navegação autônoma sem estações terrestres — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-041",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Para obter uma posição, o receptor GPS mede essencialmente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Os tempos de propagação dos sinais de vários satélites, calculando distâncias (pseudodistâncias) e a posição por interseção"
+   },
+   {
+    "id": "B",
+    "text": "A intensidade do campo magnético sobre cada satélite"
+   },
+   {
+    "id": "C",
+    "text": "A reflexão dos sinais no terreno abaixo da aeronave"
+   },
+   {
+    "id": "D",
+    "text": "A diferença de pressão entre dois altímetros"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Conhecidas as posições dos satélites e as distâncias por tempo de voo do sinal, resolve-se a posição 3D e o erro do relógio.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: a intensidade do campo magnético sobre cada satélite — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: a reflexão dos sinais no terreno abaixo da aeronave — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: a diferença de pressão entre dois altímetros — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-042",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O número mínimo de satélites para uma solução GPS tridimensional (lat, long, altitude) com correção do relógio do receptor é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 satélites"
+   },
+   {
+    "id": "B",
+    "text": "4 satélites"
+   },
+   {
+    "id": "C",
+    "text": "3 satélites"
+   },
+   {
+    "id": "D",
+    "text": "8 satélites"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "São 4 incógnitas (x, y, z e erro de relógio): mínimo de 4 pseudodistâncias.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: 2 satélites — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 3 satélites — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: 8 satélites — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-043",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A função RAIM (monitoramento autônomo de integridade) serve para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aumentar a potência dos satélites em órbita"
+   },
+   {
+    "id": "B",
+    "text": "Substituir a base de dados de navegação do FMS"
+   },
+   {
+    "id": "C",
+    "text": "Detectar, com satélites redundantes, uma medição anômala e alertar/excluir a fonte antes de usar a posição"
+   },
+   {
+    "id": "D",
+    "text": "Calibrar os altímetros barométricos automaticamente"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Com 5+ satélites o RAIM detecta falha; com mais, pode excluir o satélite defeituoso.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: aumentar a potência dos satélites em órbita — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: substituir a base de dados de navegação do FMS — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: calibrar os altímetros barométricos automaticamente — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-044",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Sistemas de aumentação por satélite (SBAS, como o WAAS) melhoram o GPS ao:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Trocar todos os satélites GPS por satélites de comunicação"
+   },
+   {
+    "id": "B",
+    "text": "Eliminar a necessidade de antena externa de GPS"
+   },
+   {
+    "id": "C",
+    "text": "Converter o sinal GPS em sinal VOR equivalente"
+   },
+   {
+    "id": "D",
+    "text": "Transmitir correções diferenciais e de integridade via satélite geoestacionário, elevando precisão e confiança"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O SBAS corrige erros ionosféricos e de relógio/órbita, viabilizando aproximações de precisão.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: trocar todos os satélites GPS por satélites de comunicação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: eliminar a necessidade de antena externa de GPS — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: converter o sinal GPS em sinal VOR equivalente — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-045",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A base de dados de navegação do FMS é atualizada em ciclos regulares de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "28 dias (ciclo AIRAC)"
+   },
+   {
+    "id": "B",
+    "text": "7 dias, sempre às segundas-feiras"
+   },
+   {
+    "id": "C",
+    "text": "365 dias, no aniversário da aeronave"
+   },
+   {
+    "id": "D",
+    "text": "A cada partida, automaticamente por rádio"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O ciclo AIRAC padroniza mundialmente a vigência das informações aeronáuticas.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: 7 dias, sempre às segundas-feiras — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: 365 dias, no aniversário da aeronave — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: a cada partida, automaticamente por rádio — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-046",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "RNP difere de RNAV, em conceito, porque o RNP exige adicionalmente:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Uso obrigatório de estações VOR no solo"
+   },
+   {
+    "id": "B",
+    "text": "Monitoramento e alerta de desempenho a bordo (a tripulação/sistema detecta se o desempenho requerido não é mantido)"
+   },
+   {
+    "id": "C",
+    "text": "Piloto automático engajado durante todo o voo"
+   },
+   {
+    "id": "D",
+    "text": "Velocidades abaixo de 250 kt"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O 'P' de performance no RNP inclui monitoração e alerta embarcados do desempenho de navegação.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: uso obrigatório de estações VOR no solo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: piloto automático engajado durante todo o voo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: velocidades abaixo de 250 kt — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-047",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A principal fonte de erro de posicionamento GPS em condições normais é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A cor da antena instalada na aeronave"
+   },
+   {
+    "id": "B",
+    "text": "A proa magnética mantida pela tripulação"
+   },
+   {
+    "id": "C",
+    "text": "O atraso ionosférico (e troposférico) do sinal, somado a erros de relógio e de órbita dos satélites"
+   },
+   {
+    "id": "D",
+    "text": "A pressão ajustada na janela de Kollsman"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "A ionosfera retarda o código de forma variável; modelos e correções mitigam o efeito.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: a cor da antena instalada na aeronave — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: a proa magnética mantida pela tripulação — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: a pressão ajustada na janela de Kollsman — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-048",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Comparado ao GPS, um sistema inercial (IRS) caracteriza-se por:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Depender de sinais externos contínuos para não derivar"
+   },
+   {
+    "id": "B",
+    "text": "Nunca precisar de alinhamento inicial"
+   },
+   {
+    "id": "C",
+    "text": "Medir diretamente a posição por satélites geoestacionários"
+   },
+   {
+    "id": "D",
+    "text": "Ser autônomo e de excelente desempenho de curto prazo, mas acumular deriva com o tempo"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Inerciais integram acelerações/giros: precisos no início, com erro crescente sem atualização externa.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: depender de sinais externos contínuos para não derivar — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: nunca precisar de alinhamento inicial — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: medir diretamente a posição por satélites geoestacionários — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-049",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No FMS, a unidade pela qual a tripulação insere e verifica o plano de voo é tipicamente a:",
+  "options": [
+   {
+    "id": "A",
+    "text": "CDU/MCDU (unidade de controle e apresentação), ligada aos computadores de gerenciamento de voo"
+   },
+   {
+    "id": "B",
+    "text": "Antena de sense do ADF"
+   },
+   {
+    "id": "C",
+    "text": "Caixa de junção do sistema de áudio"
+   },
+   {
+    "id": "D",
+    "text": "Unidade de controle do radar meteorológico apenas"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "É na CDU que se digitam rotas, performances e se acompanham as páginas do FMC.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: antena de sense do ADF — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: caixa de junção do sistema de áudio — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: unidade de controle do radar meteorológico apenas — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-050",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.E",
+  "anacTopicTitle": "GPS/GNSS e FMS (conceitos)",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.E",
+    "title": "GPS/GNSS e FMS (conceitos)"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O alinhamento inicial de um IRS exige, entre outros dados:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Velocidade de cruzeiro já estabilizada"
+   },
+   {
+    "id": "B",
+    "text": "Posição inicial (latitude/longitude) inserida ou obtida de fonte válida, com a aeronave parada durante o alinhamento"
+   },
+   {
+    "id": "C",
+    "text": "Transponder em Modo S transmitindo"
+   },
+   {
+    "id": "D",
+    "text": "Trem de pouso recolhido e flapes em zero"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.E",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: GPS/GNSS e FMS (conceitos)."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.E GPS/GNSS e FMS (conceitos)",
+    "locator": "Requisitos e práticas aplicáveis a GPS/GNSS e FMS (conceitos) em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema GPS/GNSS e FMS (conceitos), usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O IRS precisa saber 'onde está' e ficar imóvel para medir a rotação da Terra e nivelar a plataforma virtual.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: velocidade de cruzeiro já estabilizada — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: transponder em Modo S transmitindo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: trem de pouso recolhido e flapes em zero — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-051",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O radar meteorológico de bordo opera tipicamente em banda X (em torno de 9,3 GHz) porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sinais de baixa frequência atravessam a chuva sem qualquer retorno"
+   },
+   {
+    "id": "B",
+    "text": "A banda X é a única permitida para ELTs"
+   },
+   {
+    "id": "C",
+    "text": "O comprimento de onda curto é bem refletido por gotas de chuva, permitindo antena de tamanho prático no radome"
+   },
+   {
+    "id": "D",
+    "text": "O radar usa a mesma frequência do VOR por economia"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Radar meteorológico detecta precipitação: λ de ~3 cm interage fortemente com as gotas.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: sinais de baixa frequência atravessam a chuva sem qualquer retorno — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: a banda X é a única permitida para ELTs — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: o radar usa a mesma frequência do VOR por economia — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-052",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A atenuação por chuva intensa pode fazer o radar meteorológico:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mostrar todas as células com intensidade dobrada"
+   },
+   {
+    "id": "B",
+    "text": "Desligar automaticamente o transponder"
+   },
+   {
+    "id": "C",
+    "text": "Aumentar o alcance do VHF de comunicações"
+   },
+   {
+    "id": "D",
+    "text": "Subestimar ou ocultar células mais distantes atrás de precipitação forte (sombra de atenuação)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "A energia é absorvida/espalhada pela primeira célula, mascarando o que está atrás dela.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: mostrar todas as células com intensidade dobrada — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: desligar automaticamente o transponder — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: aumentar o alcance do VHF de comunicações — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-053",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O ajuste de tilt (inclinação) da antena do radar meteorológico serve para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Direcionar o feixe para a camada de interesse, evitando retorno do solo em excesso ou varrer acima das células"
+   },
+   {
+    "id": "B",
+    "text": "Mudar a frequência do radar para banda C"
+   },
+   {
+    "id": "C",
+    "text": "Recolher a antena para dentro da fuselagem"
+   },
+   {
+    "id": "D",
+    "text": "Sincronizar o radar com o DME"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Tilt correto separa eco de solo de eco meteorológico e revela o topo/gradiente das células.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: mudar a frequência do radar para banda C — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: recolher a antena para dentro da fuselagem — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: sincronizar o radar com o DME — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-054",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O ELT moderno transmite sinal de socorro digital em:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Apenas em 75 MHz, como os marcadores"
+   },
+   {
+    "id": "B",
+    "text": "406 MHz (para o sistema satelital Cospas-Sarsat), com sinal de homing em 121,5 MHz"
+   },
+   {
+    "id": "C",
+    "text": "Somente em VHF de voz, 118–137 MHz"
+   },
+   {
+    "id": "D",
+    "text": "Exclusivamente em HF de 3 MHz"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O beacon de 406 MHz carrega identificação e é captado por satélites; 121,5 MHz guia a busca final.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: apenas em 75 MHz, como os marcadores — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: somente em VHF de voz, 118–137 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: exclusivamente em HF de 3 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-055",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A ativação automática do ELT em impacto ocorre por meio de:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sensor de pressão da cabine em qualquer pouso"
+   },
+   {
+    "id": "B",
+    "text": "Comando exclusivo do controlador por enlace de dados"
+   },
+   {
+    "id": "C",
+    "text": "Interruptor de inércia (G-switch) que fecha o circuito ao detectar desaceleração brusca no eixo previsto"
+   },
+   {
+    "id": "D",
+    "text": "Termômetro que mede o calor do incêndio"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O G-switch dispara o ELT em desacelerações típicas de acidente, no sentido de instalação correto.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: sensor de pressão da cabine em qualquer pouso — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: comando exclusivo do controlador por enlace de dados — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: termômetro que mede o calor do incêndio — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-056",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Testes do ELT devem ser feitos:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A qualquer momento, por tempo ilimitado, em 406 MHz"
+   },
+   {
+    "id": "B",
+    "text": "Somente em voo, acima de 10.000 ft"
+   },
+   {
+    "id": "C",
+    "text": "Nunca: ELTs não admitem nenhum teste"
+   },
+   {
+    "id": "D",
+    "text": "Nos horários e condições previstos na regulação/manual (ex.: primeiros minutos da hora, com duração mínima), para não gerar alertas falsos ao sistema de busca"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Testes fora das janelas geram alertas falsos e mobilizam indevidamente o SAR.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: a qualquer momento, por tempo ilimitado, em 406 MHz — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: somente em voo, acima de 10.000 ft — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: nunca: ELTs não admitem nenhum teste — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-057",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O rádio-altímetro mede altura acima do terreno por:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Emissão de sinal de rádio para o solo e medida do retorno (tempo/frequência), tipicamente na faixa de 4,2–4,4 GHz"
+   },
+   {
+    "id": "B",
+    "text": "Diferença entre pressão estática e pressão da cabine"
+   },
+   {
+    "id": "C",
+    "text": "Integração das acelerações verticais do IRS"
+   },
+   {
+    "id": "D",
+    "text": "Comparação de dois sinais GPS consecutivos"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "O rádio-altímetro fornece a altura AGL real, essencial em aproximações de precisão e ao GPWS.",
+   "whyOthersAreWrong": {
+    "B": "Incorreta: diferença entre pressão estática e pressão da cabine — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: integração das acelerações verticais do IRS — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: comparação de dois sinais GPS consecutivos — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-058",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "O GPWS/EGPWS difere do radar meteorológico porque:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Detecta células de chuva por reflexão de micro-ondas"
+   },
+   {
+    "id": "B",
+    "text": "Alerta contra colisão com o terreno usando rádio-altímetro, configuração da aeronave e (no EGPWS) base de dados de terreno"
+   },
+   {
+    "id": "C",
+    "text": "Substitui o ELT em caso de pouso forçado"
+   },
+   {
+    "id": "D",
+    "text": "Mede distâncias a estações DME no solo"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "A função do GPWS é proteção contra CFIT, não detecção meteorológica.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: detecta células de chuva por reflexão de micro-ondas — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: substitui o ELT em caso de pouso forçado — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: mede distâncias a estações DME no solo — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-059",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No modo de mapeamento (MAP) do radar meteorológico, o retorno do solo é usado para:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Medir a altitude-pressão com maior precisão"
+   },
+   {
+    "id": "B",
+    "text": "Transmitir a posição ao SSR automaticamente"
+   },
+   {
+    "id": "C",
+    "text": "Navegação/identificação por contornos do terreno, massas de água e áreas urbanas, com feixe e ganho ajustados"
+   },
+   {
+    "id": "D",
+    "text": "Testar a bateria do ELT em rota"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Com tilt para baixo e ganho adequado, o radar pinta características do terreno úteis à orientação.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: medir a altitude-pressão com maior precisão — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: transmitir a posição ao SSR automaticamente — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "D": "Incorreta: testar a bateria do ELT em rota — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "ANAC-AVI-06-060",
+  "ratingCode": "MMA",
+  "examCode": "ANAC-AVI",
+  "anacSectionCode": "AVI.06",
+  "anacSectionTitle": "Sistemas de Comunicação e de Navegação",
+  "anacTopicCode": "AVI.06.F",
+  "anacTopicTitle": "Radar meteorológico e ELT",
+  "topicPath": [
+   {
+    "code": "AVI.06",
+    "title": "Sistemas de Comunicação e de Navegação"
+   },
+   {
+    "code": "AVI.06.F",
+    "title": "Radar meteorológico e ELT"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Uma precaução essencial ao testar o radar meteorológico no solo é:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Apontar o radome para hangares fechados por tempo prolongado"
+   },
+   {
+    "id": "B",
+    "text": "Operar sempre em potência máxima dentro do hangar"
+   },
+   {
+    "id": "C",
+    "text": "Remover o radome antes de qualquer transmissão curta"
+   },
+   {
+    "id": "D",
+    "text": "Evitar irradiação de pessoas e de superfícies/estruturas próximas e observar interdições de combustível/abastecimento, conforme o manual"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "ANAC IS nº 141-007",
+    "area": "Disciplina Aviônicos — MMA",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Conteúdo programático da disciplina de Aviônicos, seção AVI.06 — Sistemas de Comunicação e de Navegação, tópico AVI.06.F",
+    "note": "A IS nº 141-007 define o conteúdo exigido para o módulo de Aviônicos; este item avalia: Radar meteorológico e ELT."
+   },
+   {
+    "doc": "RBAC nº 145",
+    "area": "Organizações de manutenção de produto aeronáutico",
+    "topic": "AVI.06.F Radar meteorológico e ELT",
+    "locator": "Requisitos e práticas aplicáveis a Radar meteorológico e ELT em aeronaves civis",
+    "note": "Fonte oficial complementar pertinente ao tema Radar meteorológico e ELT, usada como referência de aeronavegabilidade, instalação e manutenção."
+   }
+  ],
+  "explanation": {
+   "correct": "Micro-ondas em banda X exigem área livre e respeito às distâncias de segurança do fabricante.",
+   "whyOthersAreWrong": {
+    "A": "Incorreta: apontar o radome para hangares fechados por tempo prolongado — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "B": "Incorreta: operar sempre em potência máxima dentro do hangar — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item.",
+    "C": "Incorreta: remover o radome antes de qualquer transmissão curta — essa descrição não corresponde ao funcionamento, à definição ou ao procedimento correto tratado neste item."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

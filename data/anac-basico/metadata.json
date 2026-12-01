@@ -1,1 +1,118 @@
-{"module":"anac-basico","moduleDescription":"Preparação para o exame teórico do MMA (ANAC), módulo comum do RBAC 65 — pré-requisito das habilitações CEL/GMP/AVI — estruturada pelas matérias do blueprint da ANAC. Banco em rascunho apenas — nenhum conjunto publicado ainda; os arquivos de rascunho ficam em drafts/.","moduleTitle":"Básico – MMA (ANAC)","exam":{"format":"per-module","regulator":"ANAC — RBAC 65","passMark":7.0,"passPercent":70,"questionsPerExam":null,"note":"Exame teórico da ANAC por módulo (um exame por trilha/habilitação, não uma prova final única), aprovação com nota ≥ 7,0. O número de questões por exame segue o blueprint oficial da ANAC, a extrair na fase de produção do banco."},"submodules":[{"folder":"anac-basico","id":"basico","name":"Básico (Módulo Comum)","sets":[{"file":"01_matematica.json","id":"01_matematica","name":"Matemática","shortTitle":"Matemática"},{"file":"02_ciencias.json","id":"02_ciencias","name":"Ciências Aplicadas","shortTitle":"Ciências"},{"file":"03_desenho.json","id":"03_desenho","name":"Desenho Técnico","shortTitle":"Desenho"},{"file":"04_ingles.json","id":"04_ingles","name":"Inglês Técnico","shortTitle":"Inglês"},{"file":"05_materiais.json","id":"05_materiais","name":"Materiais e Processos","shortTitle":"Materiais"},{"file":"06_corrosao.json","id":"06_corrosao","name":"Corrosão e Proteção","shortTitle":"Corrosão"},{"file":"07_eletricidade.json","id":"07_eletricidade","name":"Eletricidade Básica","shortTitle":"Eletricidade"},{"file":"08_pesoBalanceamento.json","id":"08_pesoBalanceamento","name":"Peso e Balanceamento","shortTitle":"Peso/Balanceamento"},{"file":"09_metrologia.json","id":"09_metrologia","name":"Metrologia, Ferramentas e Inspeção","shortTitle":"Metrologia"},{"file":"10_regulamentacao.json","id":"10_regulamentacao","name":"Regulamentação da Aviação Civil","shortTitle":"Regulamentação"}]}]}
+{
+ "module": "anac-basico",
+ "moduleDescription": "Preparação para o exame teórico do MMA (ANAC), módulo comum do RBAC 65 — pré-requisito das habilitações CEL/GMP/AVI — estruturada pelas matérias do blueprint da ANAC (IS nº 141-007). 400 questões comentadas, cada uma com a fonte oficial.",
+ "moduleTitle": "Básico – MMA (ANAC)",
+ "exam": {
+  "format": "per-module",
+  "regulator": "ANAC — RBAC 65",
+  "passMark": 7.0,
+  "passPercent": 70,
+  "questionsPerExam": 20,
+  "note": "Exame teórico da ANAC por módulo: cadernos de 20 questões por matéria (IS nº 00-003), aprovação com nota ≥ 7,0 (70%) em cada caderno. Os simulados do app espelham o caderno: 20 questões, 70% para passar, 1 minuto por questão."
+ },
+ "submodules": [
+  {
+   "folder": "anac-basico",
+   "id": "basico",
+   "name": "Básico (Módulo Comum)",
+   "sets": [
+    {
+     "file": "01_matematica.json",
+     "id": "01_matematica",
+     "name": "Matemática",
+     "shortTitle": "Matemática"
+    },
+    {
+     "file": "02_ciencias_naturais.json",
+     "id": "02_ciencias_naturais",
+     "name": "Ciências Naturais",
+     "shortTitle": "Ciências Naturais"
+    },
+    {
+     "file": "03_desenho_tecnico.json",
+     "id": "03_desenho_tecnico",
+     "name": "Desenho Técnico",
+     "shortTitle": "Desenho Técnico"
+    },
+    {
+     "file": "04_ingles.json",
+     "id": "04_ingles",
+     "name": "Inglês Básico e Técnico",
+     "shortTitle": "Inglês Básico e Técnico"
+    },
+    {
+     "file": "05_conhecimentos_aeronaves.json",
+     "id": "05_conhecimentos_aeronaves",
+     "name": "Conhecimentos Básicos sobre Aeronaves",
+     "shortTitle": "Conhecimentos Básicos sobre Aeronaves"
+    },
+    {
+     "file": "06_materiais.json",
+     "id": "06_materiais",
+     "name": "Tecnologia dos Materiais Aeronáuticos",
+     "shortTitle": "Tecnologia dos Materiais Aeronáuticos"
+    },
+    {
+     "file": "07_corrosao.json",
+     "id": "07_corrosao",
+     "name": "Controle de Corrosão em Materiais Aeronáuticos",
+     "shortTitle": "Controle de Corrosão em Materiais Aeronáuticos"
+    },
+    {
+     "file": "08_tubulacoes.json",
+     "id": "08_tubulacoes",
+     "name": "Tubulações e Conexões",
+     "shortTitle": "Tubulações e Conexões"
+    },
+    {
+     "file": "09_combustiveis.json",
+     "id": "09_combustiveis",
+     "name": "Combustíveis e Sistemas de Combustível",
+     "shortTitle": "Combustíveis e Sistemas de Combustível"
+    },
+    {
+     "file": "10_eletricidade.json",
+     "id": "10_eletricidade",
+     "name": "Eletricidade e Eletrônica Básicas",
+     "shortTitle": "Eletricidade e Eletrônica Básicas"
+    },
+    {
+     "file": "11_geradores_motores.json",
+     "id": "11_geradores_motores",
+     "name": "Geradores e Motores Elétricos de Aviação",
+     "shortTitle": "Geradores e Motores Elétricos de Aviação"
+    },
+    {
+     "file": "12_peso_balanceamento.json",
+     "id": "12_peso_balanceamento",
+     "name": "Peso e Balanceamento",
+     "shortTitle": "Peso e Balanceamento"
+    },
+    {
+     "file": "13_metrologia_ferramentas.json",
+     "id": "13_metrologia_ferramentas",
+     "name": "Metrologia e Ferramentas",
+     "shortTitle": "Metrologia e Ferramentas"
+    },
+    {
+     "file": "14_inspecao_documentacao.json",
+     "id": "14_inspecao_documentacao",
+     "name": "Princípios da Inspeção e Documentação da Manutenção",
+     "shortTitle": "Princípios da Inspeção e Documentação da Manutenção"
+    },
+    {
+     "file": "15_manuseio_solo.json",
+     "id": "15_manuseio_solo",
+     "name": "Manuseio de Solo, Segurança e Equipamentos de Apoio",
+     "shortTitle": "Manuseio de Solo, Segurança e Equipamentos de Apoio"
+    },
+    {
+     "file": "16_regulamentacao.json",
+     "id": "16_regulamentacao",
+     "name": "Regulamentação da Aviação Civil e da Profissão",
+     "shortTitle": "Regulamentação da Aviação Civil e da Profissão"
+    }
+   ]
+  }
+ ]
+}

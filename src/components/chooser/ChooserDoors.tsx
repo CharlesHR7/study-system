@@ -43,6 +43,17 @@ const FAA_LICENCE_LABEL: Record<string, string> = {
   'faa-powerplant': 'Powerplant',
 };
 
+const ANAC_PRODUCT_IDS = licenceProducts(ANAC).map((p) => p.id);
+
+// ANAC One (LIVE 30/nov/2026): os quatro módulos do MMA — mapa próprio
+// pra linha de estado da porta, como o do FAA.
+const ANAC_LICENCE_LABEL: Record<string, string> = {
+  'anac-basico': 'Básico',
+  'anac-cel': 'Célula',
+  'anac-gmp': 'GMP',
+  'anac-avi': 'Aviônicos',
+};
+
 function fill(template: string, vars: Record<string, string | number>): string {
   let s = template;
   for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
@@ -110,6 +121,19 @@ export default function ChooserDoors({
       ? fill(t('chAmeActive'), { list: faaPremium.map((id) => FAA_LICENCE_LABEL[id]).join(', ') })
       : t('chAmeFree');
 
+  // Estado real da porta ANAC: módulos com plano pago, mesma fonte.
+  const anacPremium = state
+    ? ANAC_PRODUCT_IDS.filter((id) => {
+        const plan = state.licenseEntitlements?.[id]?.plan;
+        return plan && plan !== 'basic';
+      })
+    : [];
+  const anacState = !state
+    ? '\u00a0'
+    : anacPremium.length > 0
+      ? fill(t('chAmeActive'), { list: anacPremium.map((id) => ANAC_LICENCE_LABEL[id]).join(', ') })
+      : t('chAmeFree');
+
   // Estado real da porta FAM: cursos com premium no mapa de produtos.
   const famOwned = state
     ? FAM_COURSES.filter((c) => state.products?.[c.product] === 'premium').length
@@ -130,7 +154,7 @@ export default function ChooserDoors({
   const logbookState = (() => {
     if (!state) return ' ';
     const now = Date.now();
-    for (const family of [AME, FAA]) {
+    for (const family of [AME, FAA, ANAC]) {
       const bundle = bundleProduct(family);
       for (const p of licenceProducts(family)) {
         const exp = state.licenseEntitlements?.[p.id];
@@ -141,11 +165,21 @@ export default function ChooserDoors({
             state.bundlesOwned.includes(bundle.id)
           ) {
             return fill(t('plIncludedIn'), {
-              name: t(family.id === 'ame' ? 'hmPlanBundle' : 'apFaaBundleName'),
+              name: t(
+                family.id === 'ame'
+                  ? 'hmPlanBundle'
+                  : family.id === 'anac'
+                    ? 'apAnacBundleName'
+                    : 'apFaaBundleName',
+              ),
             });
           }
           const label =
-            family.id === 'ame' ? LICENCE_LABEL[p.id] : FAA_LICENCE_LABEL[p.id];
+            family.id === 'ame'
+              ? LICENCE_LABEL[p.id]
+              : family.id === 'anac'
+                ? ANAC_LICENCE_LABEL[p.id]
+                : FAA_LICENCE_LABEL[p.id];
           return fill(t('chLogbookIncluded'), { name: label ?? p.id });
         }
       }
@@ -241,9 +275,8 @@ export default function ChooserDoors({
         </DoorShell>
       </Link>
 
-      {/* ANAC One — o estado vem do registro: 'coming' = cartão
-          tracejado sem link; no lançamento (status 'live' + homeRoute
-          no registro) a porta acende nesta mesma posição. */}
+      {/* ANAC One — no ar (30/nov/2026): o estado vem do registro;
+          a porta acendeu nesta mesma posição no lançamento. */}
       {ANAC.status === 'coming' ? (
         <div aria-disabled="true">
           <DoorShell muted>
@@ -252,10 +285,11 @@ export default function ChooserDoors({
           </DoorShell>
         </div>
       ) : (
-        <Link href={ANAC.homeRoute ?? ROUTES.appHub} className="block transition hover:-translate-y-0.5">
+        <Link href={ANAC.homeRoute ?? ROUTES.anac} className="block transition hover:-translate-y-0.5">
           <DoorShell>
             <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
+            <p className="mt-3 text-sm font-semibold text-[#0d213f]">{anacState}</p>
           </DoorShell>
         </Link>
       )}

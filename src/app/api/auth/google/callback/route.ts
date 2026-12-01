@@ -61,6 +61,11 @@ export async function GET(req: NextRequest) {
               { licenseId: 'faa-general', plan: 'basic' },
               { licenseId: 'faa-airframe', plan: 'basic' },
               { licenseId: 'faa-powerplant', plan: 'basic' },
+              // ANAC One (30/nov/2026): tier gratuito dos quatro módulos.
+              { licenseId: 'anac-basico', plan: 'basic' },
+              { licenseId: 'anac-cel', plan: 'basic' },
+              { licenseId: 'anac-gmp', plan: 'basic' },
+              { licenseId: 'anac-avi', plan: 'basic' },
             ],
           },
         },

@@ -56,9 +56,11 @@ export const PROGRESS_AGENCIES: ProgressAgency[] = [
   // FAA One lançou em 30/nov/2026 — a agência entra no registro com as
   // três provas em PROGRESS_WORLDS (agency 'faa').
   { key: 'faa', nameKey: 'pgAgencyFaa', emblem: '/emblems/faa.png' },
-  // Futuro (quando os irmãos lançarem — as licenças entram em
-  // PROGRESS_WORLDS com agency 'anac' | 'easa'):
-  // { key: 'anac', nameKey: 'pgAgencyAnac', emblem: '/emblems/anac.png' },
+  // ANAC One lançou em 30/nov/2026 — a agência entra no registro com os
+  // quatro módulos em PROGRESS_WORLDS (agency 'anac').
+  { key: 'anac', nameKey: 'pgAgencyAnac', emblem: '/emblems/anac.png' },
+  // Futuro (quando o irmão lançar — as licenças entram em
+  // PROGRESS_WORLDS com agency 'easa'):
   // { key: 'easa', nameKey: 'pgAgencyEasa', emblem: '/emblems/easa.png' },
 ];
 
@@ -132,6 +134,40 @@ export const PROGRESS_WORLDS: ProgressWorld[] = [
     nameKey: 'rkWorldFaaPowerplant',
     modules: [
       { moduleId: 'powerplant', deckLicense: 'faa-powerplant', deckModule: 'powerplant', nameKey: 'pgModFaaPowerplant' },
+    ],
+  },
+  // ANAC One (30/nov/2026): cada módulo do MMA é um mundo de UM deck
+  // (o do próprio módulo) — progresso isolado por (anac, módulo).
+  {
+    key: 'anac-basico',
+    agency: 'anac',
+    nameKey: 'rkWorldAnacBasico',
+    modules: [
+      { moduleId: 'basico', deckLicense: 'anac-basico', deckModule: 'basico', nameKey: 'pgModAnacBasico' },
+    ],
+  },
+  {
+    key: 'anac-cel',
+    agency: 'anac',
+    nameKey: 'rkWorldAnacCel',
+    modules: [
+      { moduleId: 'cel', deckLicense: 'anac-cel', deckModule: 'cel', nameKey: 'pgModAnacCel' },
+    ],
+  },
+  {
+    key: 'anac-gmp',
+    agency: 'anac',
+    nameKey: 'rkWorldAnacGmp',
+    modules: [
+      { moduleId: 'gmp', deckLicense: 'anac-gmp', deckModule: 'gmp', nameKey: 'pgModAnacGmp' },
+    ],
+  },
+  {
+    key: 'anac-avi',
+    agency: 'anac',
+    nameKey: 'rkWorldAnacAvi',
+    modules: [
+      { moduleId: 'avi', deckLicense: 'anac-avi', deckModule: 'avi', nameKey: 'pgModAnacAvi' },
     ],
   },
 ];

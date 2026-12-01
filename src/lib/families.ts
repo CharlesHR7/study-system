@@ -113,16 +113,34 @@ export const FAMILIES: Family[] = [
     ],
   },
   {
-    // ANAC One: anunciada, ainda sem produtos — preço nasce no
-    // lançamento, ancorado no mercado brasileiro, em CAD via Stripe
+    // ANAC One — LIVE (30/nov/2026): preços APROVADOS pelo Charles,
+    // ancorados no mercado brasileiro e cobrados em CAD via Stripe
     // (mensal ou anual, como toda a família; a ideia de Hotmart/BRL foi
-    // SUPERADA pela decisão dele de 30/nov/2026).
+    // SUPERADA pela decisão dele de 30/nov/2026). Módulo avulso
+    // fundador C$13,20 / regular C$17,20; pacote dos 4 módulos
+    // C$36,40 / C$47,20; mensal SÓ no pacote (C$5,40 / C$7,20).
+    // O Básico é o módulo comum: produto avulso E incluído em cada
+    // habilitação (CEL/GMP/AVI) — a inclusão é concedida pelo webhook.
     id: 'anac',
     name: 'ANAC One',
     emblem: '/emblems/anac.png',
-    status: 'coming',
+    status: 'live',
     locale: 'pt-BR',
-    products: [],
+    homeRoute: '/app/anac',
+    products: [
+      { id: 'anac-basico', questions: 400, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'anac-cel', questions: 500, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'anac-gmp', questions: 500, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      { id: 'anac-avi', questions: 400, oneTime: { founding: 'C$13.20', regular: 'C$17.20' }, validityMonths: 12, includesLogbook: true },
+      {
+        id: 'anac-bundle',
+        oneTime: { founding: 'C$36.40', regular: 'C$47.20' },
+        monthly: { founding: 'C$5.40', regular: 'C$7.20' },
+        validityMonths: 12,
+        includesLogbook: true,
+        bundleOf: ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'],
+      },
+    ],
   },
   {
     // EASA One: idem — os 17 módulos são matriz de estudo, não produtos;

@@ -29,7 +29,18 @@ export type CheckoutProduct =
   | 'faa-general'
   | 'faa-airframe'
   | 'faa-powerplant'
-  | 'faa-bundle';
+  | 'faa-bundle'
+  // ANAC One (LIVE 30/nov/2026): um passe por módulo (Básico, Célula,
+  // GMP, Aviônicos) + o pacote MMA completo. Preços APROVADOS pelo
+  // Charles, ancorados no mercado brasileiro e cobrados em CAD: módulo
+  // avulso fundador C$13,20 / regular C$17,20; pacote fundador
+  // C$36,40 / regular C$47,20; mensal SÓ no pacote (fundador C$5,40 /
+  // regular C$7,20) — módulo avulso é compra única.
+  | 'anac-basico'
+  | 'anac-cel'
+  | 'anac-gmp'
+  | 'anac-avi'
+  | 'anac-bundle';
 
 export type CheckoutPlan = 'one-time' | 'monthly';
 
@@ -45,6 +56,11 @@ export const CHECKOUT_PRODUCTS: CheckoutProduct[] = [
   'faa-airframe',
   'faa-powerplant',
   'faa-bundle',
+  'anac-basico',
+  'anac-cel',
+  'anac-gmp',
+  'anac-avi',
+  'anac-bundle',
 ];
 
 function registryOneTime(

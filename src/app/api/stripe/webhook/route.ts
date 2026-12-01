@@ -1,17 +1,25 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { getStripe, ALL_LICENCES, ALL_FAA_LICENCES } from '@/lib/stripe';
+import { getStripe, ALL_LICENCES, ALL_FAA_LICENCES, ALL_ANAC_LICENCES } from '@/lib/stripe';
 
 // Alvos de concessão de um produto de checkout: o pacote AME libera as 5
-// licenças; o pacote A&P (FAA One, 30/nov/2026) libera as 3 provas.
+// licenças; o pacote A&P (FAA One, 30/nov/2026) libera as 3 provas; o
+// pacote MMA (ANAC One, 30/nov/2026) libera os 4 módulos. No ANAC, cada
+// habilitação (CEL/GMP/AVI) inclui o módulo Básico (o comum do RBAC 65,
+// pré-requisito das três — desenho do ANAC One), então a compra dela
+// concede [a habilitação, o Básico]; o Básico avulso concede só ele.
 function grantTargets(licence: string): string[] {
   if (licence === 'bundle') return ALL_LICENCES;
   if (licence === 'faa-bundle') return ALL_FAA_LICENCES;
+  if (licence === 'anac-bundle') return ALL_ANAC_LICENCES;
+  if (licence === 'anac-cel' || licence === 'anac-gmp' || licence === 'anac-avi') {
+    return [licence, 'anac-basico'];
+  }
   return [licence];
 }
 
 function isBundleLicence(licence: string | null | undefined): boolean {
-  return licence === 'bundle' || licence === 'faa-bundle';
+  return licence === 'bundle' || licence === 'faa-bundle' || licence === 'anac-bundle';
 }
 
 // Webhook do Stripe: pagamento confirmado -> libera a licença (plano premium + logbook).
@@ -237,7 +245,8 @@ export async function POST(req: NextRequest) {
         licence &&
         (isBundleLicence(licence) ||
           ALL_LICENCES.includes(licence) ||
-          ALL_FAA_LICENCES.includes(licence))
+          ALL_FAA_LICENCES.includes(licence) ||
+          ALL_ANAC_LICENCES.includes(licence))
       ) {
         const targets = grantTargets(licence);
         await prisma.licenseEntitlement.updateMany({
@@ -266,10 +275,12 @@ export async function POST(req: NextRequest) {
       userId &&
       (isBundleLicence(licence) ||
         ALL_LICENCES.includes(licence) ||
-        ALL_FAA_LICENCES.includes(licence))
+        ALL_FAA_LICENCES.includes(licence) ||
+        ALL_ANAC_LICENCES.includes(licence))
     ) {
       // Assinatura MENSAL de passe encerrada: rebaixa a(s) licença(s) dela
-      // pra basic (bundle → as 5; faa-bundle → as 3 provas). Só o `plan`
+      // pra basic (bundle → as 5; faa-bundle → as 3 provas; anac-bundle
+      // → os 4 módulos). Só o `plan`
       // muda: o logbook NÃO é tocado aqui (o conteúdo do logbook é
       // permanente e o acesso avulso dele tem o ramo próprio abaixo).
       // Limitação conhecida: se o usuário também tem passe único da mesma

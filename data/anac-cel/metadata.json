@@ -1,1 +1,106 @@
-{"module":"anac-cel","moduleDescription":"Preparação para o exame teórico da habilitação Célula (CEL) do MMA (ANAC, RBAC 65), estruturada pelas matérias do blueprint da ANAC. Banco em rascunho apenas — nenhum conjunto publicado ainda; os arquivos de rascunho ficam em drafts/.","moduleTitle":"Célula (CEL) – MMA (ANAC)","exam":{"format":"per-module","regulator":"ANAC — RBAC 65","passMark":7.0,"passPercent":70,"questionsPerExam":null,"note":"Exame teórico da ANAC por módulo (um exame por trilha/habilitação, não uma prova final única), aprovação com nota ≥ 7,0. O número de questões por exame segue o blueprint oficial da ANAC, a extrair na fase de produção do banco."},"submodules":[{"folder":"anac-cel","id":"cel","name":"Célula (CEL)","sets":[{"file":"01_estruturas.json","id":"01_estruturas","name":"Estruturas e Revestimentos","shortTitle":"Estruturas"},{"file":"02_hidraulicos.json","id":"02_hidraulicos","name":"Sistemas Hidráulicos e Pneumáticos","shortTitle":"Hidráulicos"},{"file":"03_tremPouso.json","id":"03_tremPouso","name":"Trem de Pouso","shortTitle":"Trem de Pouso"},{"file":"04_comandos.json","id":"04_comandos","name":"Comandos de Voo","shortTitle":"Comandos"},{"file":"05_pressurizacao.json","id":"05_pressurizacao","name":"Pressurização e Ar Condicionado","shortTitle":"Pressurização"},{"file":"06_protecao.json","id":"06_protecao","name":"Proteção contra Gelo, Chuva e Fogo","shortTitle":"Proteção"},{"file":"07_combustivel.json","id":"07_combustivel","name":"Sistema de Combustível (Célula)","shortTitle":"Combustível"}]}]}
+{
+ "module": "anac-cel",
+ "moduleDescription": "Preparação para o exame teórico da habilitação Célula (CEL) do MMA (ANAC, RBAC 65), estruturada pelas matérias do blueprint da ANAC (IS nº 141-007). 500 questões comentadas, cada uma com a fonte oficial. O módulo Básico está incluído neste passe.",
+ "moduleTitle": "Célula (CEL) – MMA (ANAC)",
+ "exam": {
+  "format": "per-module",
+  "regulator": "ANAC — RBAC 65",
+  "passMark": 7.0,
+  "passPercent": 70,
+  "questionsPerExam": 20,
+  "note": "Exame teórico da ANAC por módulo: cadernos de 20 questões por matéria (IS nº 00-003), aprovação com nota ≥ 7,0 (70%) em cada caderno. Os simulados do app espelham o caderno: 20 questões, 70% para passar, 1 minuto por questão."
+ },
+ "submodules": [
+  {
+   "folder": "anac-cel",
+   "id": "cel",
+   "name": "Célula (CEL)",
+   "sets": [
+    {
+     "file": "01_ingles_celula.json",
+     "id": "01_ingles_celula",
+     "name": "Inglês Técnico – Célula",
+     "shortTitle": "Inglês Técnico – Célula"
+    },
+    {
+     "file": "02_estruturas_controle.json",
+     "id": "02_estruturas_controle",
+     "name": "Estruturas de Aeronaves e Sistemas de Controle de Voo",
+     "shortTitle": "Estruturas de Aeronaves e Sistemas de Controle de Voo"
+    },
+    {
+     "file": "03_entelagem.json",
+     "id": "03_entelagem",
+     "name": "Entelagem",
+     "shortTitle": "Entelagem"
+    },
+    {
+     "file": "04_pintura.json",
+     "id": "04_pintura",
+     "name": "Revestimento, Pintura e Acabamento de Aeronaves",
+     "shortTitle": "Revestimento, Pintura e Acabamento de Aeronaves"
+    },
+    {
+     "file": "05_reparos_estruturas.json",
+     "id": "05_reparos_estruturas",
+     "name": "Reparos em Estruturas Metálicas",
+     "shortTitle": "Reparos em Estruturas Metálicas"
+    },
+    {
+     "file": "06_soldagem.json",
+     "id": "06_soldagem",
+     "name": "Soldagem em Aeronaves",
+     "shortTitle": "Soldagem em Aeronaves"
+    },
+    {
+     "file": "07_compostos.json",
+     "id": "07_compostos",
+     "name": "Materiais Compostos Avançados",
+     "shortTitle": "Materiais Compostos Avançados"
+    },
+    {
+     "file": "08_montagem_alinhamento.json",
+     "id": "08_montagem_alinhamento",
+     "name": "Montagem e Alinhamento",
+     "shortTitle": "Montagem e Alinhamento"
+    },
+    {
+     "file": "09_protecao.json",
+     "id": "09_protecao",
+     "name": "Sistemas de Proteção contra Gelo, Chuva e Fogo",
+     "shortTitle": "Sistemas de Proteção contra Gelo, Chuva e Fogo"
+    },
+    {
+     "file": "10_eletricos.json",
+     "id": "10_eletricos",
+     "name": "Sistemas Elétricos de Aeronaves",
+     "shortTitle": "Sistemas Elétricos de Aeronaves"
+    },
+    {
+     "file": "11_instrumentos.json",
+     "id": "11_instrumentos",
+     "name": "Instrumentos de Aeronaves",
+     "shortTitle": "Instrumentos de Aeronaves"
+    },
+    {
+     "file": "12_comunicacao_navegacao.json",
+     "id": "12_comunicacao_navegacao",
+     "name": "Sistemas de Comunicação e Navegação",
+     "shortTitle": "Sistemas de Comunicação e Navegação"
+    },
+    {
+     "file": "13_hidraulico_trem.json",
+     "id": "13_hidraulico_trem",
+     "name": "Sistema Hidráulico e Trem de Pouso",
+     "shortTitle": "Sistema Hidráulico e Trem de Pouso"
+    },
+    {
+     "file": "14_pneumatico_cabine.json",
+     "id": "14_pneumatico_cabine",
+     "name": "Sistemas Pneumáticos e de Controle do Ambiente de Cabine",
+     "shortTitle": "Sistemas Pneumáticos e de Controle do Ambiente de Cabine"
+    }
+   ]
+  }
+ ]
+}

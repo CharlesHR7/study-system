@@ -14,8 +14,8 @@ export type LicenseId =
   | 'faa-general'
   | 'faa-airframe'
   | 'faa-powerplant'
-  // ANAC One (hidden skeleton — no pages, no routes, no purchase path yet;
-  // see ~/workspace/hangar101/anac-one/DESIGN.md). Lib-level recognition only.
+  // ANAC One — LIVE (30/nov/2026): quatro produtos-módulo, páginas e
+  // compra no mesmo molde do FAA One (ver ~/workspace/hangar101/anac-one/DESIGN.md).
   | 'anac-basico'
   | 'anac-cel'
   | 'anac-gmp'
@@ -181,6 +181,20 @@ export const ROUTES = {
   faaAirframeExam: '/app/faa-airframe/airframe',
   faaPowerplantExam: '/app/faa-powerplant/powerplant',
 
+  // ANAC One (área própria, irmã do FAA One, TODA em PT-BR): a home da
+  // família ANAC e os quatro módulos do MMA (cada módulo é uma
+  // "licença" de um deck só; o Básico é o módulo comum, incluído em
+  // cada habilitação).
+  anac: '/app/anac',
+  anacBasico: '/app/anac-basico',
+  anacCel: '/app/anac-cel',
+  anacGmp: '/app/anac-gmp',
+  anacAvi: '/app/anac-avi',
+  anacBasicoModule: '/app/anac-basico/basico',
+  anacCelModule: '/app/anac-cel/cel',
+  anacGmpModule: '/app/anac-gmp/gmp',
+  anacAviModule: '/app/anac-avi/avi',
+
   // FAM One (linha separada das licenças)
   fam: '/app/fam',
   famA220: '/app/fam/a220',
@@ -240,6 +254,10 @@ const LICENCE_HOME: Partial<Record<string, string>> = {
   'faa-general': ROUTES.faaGeneral,
   'faa-airframe': ROUTES.faaAirframe,
   'faa-powerplant': ROUTES.faaPowerplant,
+  'anac-basico': ROUTES.anacBasico,
+  'anac-cel': ROUTES.anacCel,
+  'anac-gmp': ROUTES.anacGmp,
+  'anac-avi': ROUTES.anacAvi,
 };
 
 export function licenceUnlockHref(licenceId?: string | null): string {
