@@ -652,41 +652,41 @@
    }
   ],
   "questionType": "single_choice",
-  "stem": "How many AMUs are described, including the optional one?",
+  "stem": "How many Audio Management Units (AMUs) does the A320 audio integrating system have, and how many Audio Control Panels (ACPs) serve the cockpit positions?",
   "options": [
    {
     "id": "A",
-    "text": "One"
+    "text": "Three AMUs — one per cockpit position — plus a possible optional fourth AMU"
    },
    {
     "id": "B",
-    "text": "Two"
+    "text": "Two AMUs, one per pilot"
    },
    {
     "id": "C",
-    "text": "Three standard (left, right, observer) plus a possible optional fourth"
+    "text": "One AMU, serving three standard ACPs (left, right, observer), with additional ACPs optional"
    },
    {
     "id": "D",
-    "text": "Six"
+    "text": "Six AMUs"
    }
   ],
   "correctOptionId": "C",
   "references": [
    {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "doc": "Airbus A320 FCOM DSC-23 (Communications — Audio Integrating System)",
     "area": "ATA 23",
     "topic": "3.4",
-    "locator": "Backbone p. 15",
-    "note": ""
+    "locator": "DSC-23 — 1 AMU, 3 ACPs (additional ACPs optional)",
+    "note": "Replaces the UniAzul slide locator, which listed ACP positions under the AMU heading."
    }
   ],
   "explanation": {
-   "correct": "AMU: left, right, observer, and a possible optional 4th.",
+   "correct": "The audio integrating system has a single AMU. The three cockpit positions — left, right and observer — are served by three ACPs, not three AMUs; further ACPs are optional.",
    "whyOthersAreWrong": {
-    "A": "One AMU would not serve three positions.",
-    "B": "Two omits the observer unit.",
-    "D": "Six is not the count."
+    "A": "Three is the ACP count, not the AMU count.",
+    "B": "There are not two AMUs; a single AMU serves all positions.",
+    "D": "Six is not the count of any part of this system."
    }
   },
   "difficulty": 1,

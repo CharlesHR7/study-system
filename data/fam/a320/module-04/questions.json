@@ -90,7 +90,7 @@
    },
    {
     "id": "B",
-    "text": "Blue, with two electric pumps that run automatically when any engine starts"
+    "text": "Blue, with one electric pump (plus a RAT-driven pump for emergency use); the electric pump runs automatically when an engine is running"
    },
    {
     "id": "C",
@@ -107,12 +107,12 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 29",
     "topic": "4.1",
-    "locator": "Backbone p. 17",
+    "locator": "FCOM DSC-29-10-20 (Blue system pumps)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "Blue is the emergency system; its electric pumps run automatically from first engine start until last engine shutdown.",
+   "correct": "Blue is the emergency system. It is normally pressurised by a single electric pump, which runs automatically from first engine start until last engine shutdown; in an emergency the RAT-driven pump can pressurise Blue. There is no second Blue electric pump.",
    "whyOthersAreWrong": {
     "A": "Green is the largest normal system.",
     "C": "Yellow is the alternate/braking system.",
@@ -719,7 +719,7 @@
    }
   ],
   "questionType": "single_choice",
-  "stem": "If the cockpit gear panel (400VU) indications fail completely, where does gear control/indication move?",
+  "stem": "If the cockpit gear panel (400VU) indications fail completely, where is gear position then indicated?",
   "options": [
    {
     "id": "A",
@@ -735,7 +735,7 @@
    },
    {
     "id": "D",
-    "text": "To the gear page on the system (ECAM) display"
+    "text": "On the gear (WHEEL) page on the system (ECAM) display — indication only; gear control remains with the gear lever and the LGCIUs"
    }
   ],
   "correctOptionId": "D",
@@ -744,15 +744,15 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 32",
     "topic": "4.3",
-    "locator": "Backbone p. 19",
+    "locator": "FCOM DSC-32-10-40 (LDG GEAR indicator panel / WHEEL page)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "Per the source, LGCIU 1 controls the 400VU indications; on failure, control is exercised via the gear synoptic page.",
+   "correct": "The 400VU LDG GEAR panel is fed by LGCIU 1. If its indications fail, gear position indication is taken from the ECAM WHEEL page. Control does not move anywhere: extension/retraction remains by the gear lever through the LGCIUs — only the indication source changes.",
    "whyOthersAreWrong": {
     "A": "The refuel panel is fuel servicing.",
-    "B": "Indication is not lost - it reverts to the synoptic.",
+    "B": "Indication is not lost — it reverts to the ECAM WHEEL page.",
     "C": "The DDRMI is a navigation standby instrument."
    }
   },

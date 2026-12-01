@@ -158,7 +158,7 @@
    },
    {
     "id": "C",
-    "text": "Two channels per FDU; two FDUs installed"
+    "text": "Two channels per FDU; three FDUs installed — one for each engine and a separate one for the APU"
    },
    {
     "id": "D",
@@ -168,19 +168,19 @@
   "correctOptionId": "C",
   "references": [
    {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+    "doc": "Airbus A319/A320/A321 Technical Training Manual — ATA 26 Fire Protection",
     "area": "ATA 26",
     "topic": "8.1",
-    "locator": "Backbone p. 41",
+    "locator": "Engine fire detection (FDU 1 / FDU 2) and APU fire detection logic (APU FDU, two channels)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "FDU = control module with 2 channels; total 2 FDUs (plus the APU's separate FDU described in the neo section).",
+   "correct": "Each FDU is a control module with 2 channels (one per detection loop). Three FDUs are installed in total: FDU 1 for engine 1, FDU 2 for engine 2, and a separate FDU for the APU.",
    "whyOthersAreWrong": {
-    "A": "Single/single understates the redundancy.",
-    "B": "Four channels is the engine loop-pair count confusion.",
-    "D": "Four FDUs overstates the installation."
+    "A": "Single/single understates both the channels and the number of units.",
+    "B": "Four channels is the engine loop-pair count confusion; each FDU has two channels.",
+    "D": "Two channels is right, but four FDUs overstates the installation — the total is three."
    }
   },
   "difficulty": 2,
@@ -210,7 +210,7 @@
    }
   ],
   "questionType": "single_choice",
-  "stem": "Cargo smoke detection uses how many sensors per compartment?",
+  "stem": "Cargo smoke detection uses how many smoke detectors in the forward and aft compartments of the A320?",
   "options": [
    {
     "id": "A",
@@ -226,7 +226,7 @@
    },
    {
     "id": "D",
-    "text": "Two in forward cargo, two in aft cargo, two in bulk cargo"
+    "text": "Two in forward cargo and four in aft cargo"
    }
   ],
   "correctOptionId": "D",
@@ -235,16 +235,16 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 26",
     "topic": "8.1",
-    "locator": "Backbone p. 43",
+    "locator": "FCOM DSC-26-50-10 (Cargo smoke detection)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "2 + 2 + 2 sensors across the three cargo areas.",
+   "correct": "The A320 fit is 2 detectors in the forward cargo compartment and 4 in the aft cargo compartment. The bulk compartment is served as part of the aft compartment arrangement; there is no separate 2-detector bulk fit, and a 2/2/2 distribution is not the A320 standard. Note: this fit can vary with operator options; the quantities stated here are the standard A320 type fit and are the closed answer for this study.",
    "whyOthersAreWrong": {
-    "A": "One per compartment understates it.",
-    "B": "Four per compartment overstates it.",
-    "C": "The sensors are spread across all three compartments."
+    "A": "One per compartment understates both compartments.",
+    "B": "Four per compartment overstates the forward compartment (2).",
+    "C": "The detectors are in the forward (2) and aft (4) compartments, not six in forward only."
    }
   },
   "difficulty": 2,
@@ -555,16 +555,16 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 21/26",
     "topic": "8.3",
-    "locator": "Backbone p. 42",
+    "locator": "FCOM DSC-21-30-20 (Avionics ventilation — configurations and skin-temperature thresholds)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "Below 9 C: closed. 9-12 C: cycling. 12-31 C: fully open. Above 31 C: cycling. Above 35 C: fully closed.",
+   "correct": "Below the on-ground threshold the system is in closed-circuit configuration (inlet and outlet valves closed). The logic uses two skin-temperature thresholds with hysteresis — on the ground 12 °C rising / 9 °C falling, in flight 35 °C rising / 32 °C falling — selecting open, closed or intermediate configuration; it is not a five-band model.",
    "whyOthersAreWrong": {
-    "B": "Fully open is the 12-31 C band.",
-    "C": "Cycling is the 9-12 and above-31 bands.",
-    "D": "Partially open is the in-flight smoke configuration."
+    "B": "Fully open is the open-circuit configuration, selected above the on-ground threshold (12 °C rising / 9 °C falling).",
+    "C": "There is no 'cycling' band in the FCOM configuration logic.",
+    "D": "Partially open describes the intermediate configuration (in flight, above the in-flight threshold), not the below-threshold case."
    }
   },
   "difficulty": 1,
@@ -669,7 +669,7 @@
    },
    {
     "id": "C",
-    "text": "BLOWER and EXTRACT show FAULT, both fans go OFF on OVERRIDE selection, isolation valve stays open, inlet/outlet partially open"
+    "text": "BLOWER and EXTRACT show FAULT; on OVERRIDE selection the blower fan stops, the extract fan continues to run, the skin-exchange isolation valve closes, the inlet flap closes and the small outlet flap opens"
    },
    {
     "id": "D",
@@ -682,14 +682,14 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 21/26",
     "topic": "8.3",
-    "locator": "Backbone p. 43",
+    "locator": "FCOM DSC-21-30 (Avionics ventilation — smoke configuration)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "Smoke in flight: FAULT on both pushbuttons, OVERRIDE turns both fans OFF, isolation stays open, vents partially open.",
+   "correct": "Smoke in flight: FAULT lights on both pushbuttons; selecting both to OVERRIDE (smoke configuration) stops the blower fan only — the extract fan continues to run and exhausts air overboard, the skin-exchange isolation valve closes, the inlet flap closes and the small outlet flap opens. Air-conditioning air supplies the cooling flow.",
    "whyOthersAreWrong": {
-    "A": "Fans go OFF, not faster.",
+    "A": "The blower stops and the extract fan keeps running; the fans do not run faster.",
     "B": "No APU auto-start is described.",
     "D": "Cargo bottles are a different system."
    }

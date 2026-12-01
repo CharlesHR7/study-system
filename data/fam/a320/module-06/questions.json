@@ -593,15 +593,15 @@
    }
   ],
   "questionType": "single_choice",
-  "stem": "A yellow blow-out disc on the oxygen system means:",
+  "stem": "On the walk-around, the crew oxygen overboard discharge indicator (green blow-out disc) is missing. This means:",
   "options": [
    {
     "id": "A",
-    "text": "The system is normal"
+    "text": "The system is normal — the disc changes colour when discharged"
    },
    {
     "id": "B",
-    "text": "A discharge has occurred"
+    "text": "A thermal/overpressure discharge of the crew oxygen cylinder has occurred"
    },
    {
     "id": "C",
@@ -618,15 +618,15 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 35",
     "topic": "6.3",
-    "locator": "Backbone p. 28",
+    "locator": "FCOM DSC-35-10 (Crew oxygen — overboard discharge indicator)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "Green disc = system OK. Yellow disc = discharge occurred.",
+   "correct": "The discharge signal is the ABSENCE of the green disc, not a yellow disc: if the green overboard discharge indicator on the lower left forward fuselage is missing, the crew oxygen cylinder has discharged overboard (thermal discharge). A green disc present = no discharge. The missing disc reveals the yellow reflective washer behind it.",
    "whyOthersAreWrong": {
-    "A": "Normal is the green disc.",
-    "C": "Full is a pressure reading, not the disc colour meaning.",
+    "A": "Normal is a green disc present; the disc does not change colour — it is blown out / missing after a discharge.",
+    "C": "Full is a pressure reading, not the disc indication.",
     "D": "Test is not a disc state."
    }
   },
@@ -789,7 +789,7 @@
   "options": [
    {
     "id": "A",
-    "text": "20 minutes"
+    "text": "15 minutes"
    },
    {
     "id": "B",
@@ -810,12 +810,12 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 35",
     "topic": "6.4",
-    "locator": "Backbone p. 29",
+    "locator": "FCOM DSC-35 (Cabin oxygen — chemical generators, approx. 15 min)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "Chemical generators give roughly 20 minutes - sized for an emergency descent.",
+   "correct": "Chemical generators give roughly 15 minutes — sized for an emergency descent to a breathable altitude.",
    "whyOthersAreWrong": {
     "B": "Two minutes would not cover a descent.",
     "C": "An hour exceeds the chemical capacity described.",

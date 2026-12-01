@@ -404,15 +404,15 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "Halfway through your walk-around you are called away for ten minutes. When you come back, what is the correct way to continue?",
+    "stem": "Halfway through the A220 walk-around you are called away for ten minutes. When you come back, what does standard maintenance human-factors practice say is the correct way to continue?",
     "options": [
       {
         "id": "A",
-        "text": "Pick up roughly where you think you left off — the main items were done"
+        "text": "Go back a few stations before the point where you were interrupted and resume from there, so the last stations you covered are checked again"
       },
       {
         "id": "B",
-        "text": "Start again from the forward passenger door in all cases"
+        "text": "Start again from the forward passenger door in all cases — a complete restart is mandatory after any interruption, however brief"
       },
       {
         "id": "C",
@@ -423,21 +423,35 @@
         "text": "Skip to the departure items only — pins and panels"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "references": [
+      {
+        "doc": "FAA-H-8083-30B (AMT Handbook - General)",
+        "area": "Human Factors - Distraction",
+        "topic": "12.1",
+        "locator": "Chapter 14 'Human Factors', Distraction: 'A good practice is to go back three steps in the work procedure when one is distracted and resume the job from that point'",
+        "note": "Source of the interruption rule keyed in this item; the same section requires signing off each step only when completed and marking incomplete work."
+      },
+      {
+        "doc": "UK CAA CAP 716 (Aviation Maintenance Human Factors)",
+        "area": "Human Factors - Dirty Dozen (Distraction)",
+        "topic": "12.1",
+        "locator": "Chapter 3, Table 3: 'When you return to the job, always go back three steps'",
+        "note": "Corroboration; the same rule appears in NTSB Safety Alert SA-054 (June 2016)."
+      },
       {
         "doc": "CAE A220 WalkAround Check R4.1",
         "area": "General - Walk-Around Route",
         "topic": "12.1",
         "locator": "WalkAround Check R4.1, p. 1",
-        "note": ""
+        "note": "Defines the route and stations (the scenario of this item) only; it contains no interruption/resumption procedure — the interruption rule is referenced to FAA-H-8083-30B Ch. 14 and CAP 716."
       }
     ],
     "explanation": {
-      "correct": "The fixed sequence is the memory aid of the check. After an interruption, resuming from the last completed station guarantees no station is silently skipped; guessing a restart point is how items get missed.",
+      "correct": "Distraction is a classic cause of missed steps: after an interruption, your memory of exactly where you stopped is unreliable — you can be certain a station was finished when it was not. The documented practice (FAA-H-8083-30B, Chapter 14, 'Human Factors') is to go back three steps in the work procedure and resume from that point, so the last steps are verified again before you continue. That is why each step is signed off only when it is actually completed, and unfinished work is marked when you are pulled away: the record, not your memory, defines where the check stands. The A220 walk-around document defines the route; it contains no interruption procedure — the rule applied here is the general human-factors standard, repeated in the UK CAA's CAP 716 and in NTSB Safety Alert SA-054. Note: going back further than the standard requires — including restarting the walk-around from the beginning — exceeds the standard and is never wrong; the standard states the minimum re-verification, not a limit on it.",
       "whyOthersAreWrong": {
-        "A": "'Roughly where I left off' is exactly how stations get skipped without anyone noticing.",
-        "B": "A full restart is safe but not required; resuming from the last completed station preserves the sequence without repeating finished work.",
+        "B": "A complete restart is always safe, and nobody is criticised for making one — but it is not the documented standard, and 'mandatory in all cases, however brief' overstates it. The standard is to go back a few steps to a point you can verify and re-check from there. The defect in B is the absolute, not the restart itself.",
+        "C": "This resumes exactly at the last station you believe you completed, with no overlap — it still trusts your memory of the stopping point, which is precisely what the interruption rule guards against. The documented practice backs up beyond that point (three steps) so the last stations are re-verified, not assumed.",
         "D": "The remaining stations still hold their full check items; a departure-only shortcut abandons the check."
       }
     },

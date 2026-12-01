@@ -146,7 +146,7 @@
    }
   ],
   "questionType": "single_choice",
-  "stem": "On the walk-around you find the oxygen blow-out disc yellow. This means:",
+  "stem": "On the walk-around you find the crew oxygen overboard discharge indicator (green blow-out disc) missing. This means:",
   "options": [
    {
     "id": "A",
@@ -158,7 +158,7 @@
    },
    {
     "id": "C",
-    "text": "A discharge occurred - a servicing and investigation item"
+    "text": "A discharge occurred — a servicing and investigation item"
    },
    {
     "id": "D",
@@ -171,16 +171,16 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 35",
     "topic": "10.1",
-    "locator": "Backbone p. 28",
+    "locator": "FCOM DSC-35-10 (Crew oxygen — overboard discharge indicator)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "Yellow = discharge occurred. Green = OK.",
+   "correct": "Missing green disc = discharge occurred. Green disc present = OK. There is no 'yellow disc' indication: the green overboard discharge indicator is either present or blown out/missing. The missing disc reveals the yellow reflective washer behind it.",
    "whyOthersAreWrong": {
-    "A": "Normal is green.",
+    "A": "Normal is the green disc present.",
     "B": "Overfull is not a disc meaning.",
-    "D": "The disc is an indicator, not paintwork."
+    "D": "The disc is an indicator, not paintwork — a missing disc is a discharge indication, not cosmetic damage."
    }
   },
   "difficulty": 2,

@@ -18,7 +18,7 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "Which A350 standard is the basic aircraft standard of the family?",
+    "stem": "In the A350 family presentation, which standard is the basic aircraft standard from which the others are described?",
     "options": [
       {
         "id": "A",
@@ -44,14 +44,14 @@
         "area": "A350 Familiarization - Aircraft General",
         "topic": "1.1",
         "locator": "'The A350-900 is the basic aircraft standard' (Aircraft Family - Presentation)",
-        "note": ""
+        "note": "TTM presentation dated Mar 2014 (pre-EIS); -800 cancelled Sep 2014, not in EASA TCDS A.151."
       }
     ],
     "explanation": {
-      "correct": "The general familiarization presents three standards and names the A350-900 as the basic one; the others are described from it.",
+      "correct": "The general familiarization presents the family standards and names the A350-900 as the basic one; the others are described from it. Currency note: the presentation dates from before entry into service and also listed an A350-800 standard — that variant was cancelled in 2014 and never built; the certified family is the -900 (the baseline) and the -1000, plus the -900-based freighter.",
       "whyOthersAreWrong": {
         "A": "The -1000 is the longer derivative, described by comparison with the -900.",
-        "C": "The -800 is the shorter derivative, not the basic standard.",
+        "C": "The -800 was the planned shorter derivative, not the basic standard — and it was cancelled in 2014 without being built.",
         "D": "No freighter standard is presented in the family description."
       }
     },
@@ -82,7 +82,7 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "How is the A350-800 shorter than the A350-900?",
+    "stem": "How was the A350-800 — the planned shorter variant, cancelled in 2014 and never built — designed to be shorter than the A350-900?",
     "options": [
       {
         "id": "A",
@@ -108,15 +108,15 @@
         "area": "A350 Familiarization - Aircraft General",
         "topic": "1.1",
         "locator": "'Minus 5 frames in the forward fuselage part / Minus 1 frame in the main fuselage part / Minus 4 frames in the aft fuselage part'",
-        "note": ""
+        "note": "TTM presentation dated Mar 2014 (pre-EIS); -800 cancelled Sep 2014, not in EASA TCDS A.151."
       }
     ],
     "explanation": {
-      "correct": "The -800's shorter fuselage is counted in frames: −5 forward, −1 in the main part and −4 aft, compared with the -900.",
+      "correct": "The -800 was planned with a shorter fuselage counted in frames: −5 forward, −1 in the main part and −4 aft, compared with the -900. It remained a design study: Airbus cancelled the -800 in September 2014 and it was never built or certified — the certified family is the -900 and the -1000.",
       "whyOthersAreWrong": {
         "A": "The difference is fuselage frames, not wing or tail dimensions.",
         "B": "Frames are removed from all three fuselage parts, not only the aft.",
-        "D": "The -800 is physically shorter; the frame counts prove it."
+        "D": "The -800 was designed to be physically shorter; the frame counts prove it — but it was cancelled in 2014 and never entered service."
       }
     },
     "difficulty": 2,
@@ -274,7 +274,7 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "What is the Maximum Take-Off Weight (MTOW) of the A350-900?",
+    "stem": "What is the Maximum Take-Off Weight (MTOW) of the A350-900 in its basic weight variant (WV000)?",
     "options": [
       {
         "id": "A",
@@ -299,12 +299,19 @@
         "doc": "A350 TTM Executive General Familiarization",
         "area": "A350 Familiarization - Aircraft General",
         "topic": "1.2",
-        "locator": "'The Maximum Take-off Weight (MTOW): 268000kg' (Aircraft Weights - Presentation)",
+        "locator": "'The Maximum Take-off Weight (MTOW): 268000kg' (Aircraft Weights - Presentation) — basic weight variant WV000",
+        "note": "Weight variants: EASA TCDS EASA.A.151 §1.7"
+      },
+      {
+        "doc": "EASA TCDS EASA.A.151 (Airbus A350)",
+        "area": "Section 1: A350-900 series",
+        "topic": "1.2",
+        "locator": "§1.7 Maximum Certified Weights — Variant 000 (Basic) MTOW 268 t",
         "note": ""
       }
     ],
     "explanation": {
-      "correct": "The A350-900's MTOW is 268,000 kg.",
+      "correct": "The A350-900's MTOW in the basic weight variant (WV000) is 268,000 kg. It is not a single family-wide figure: the type certificate (EASA TCDS A.151) lists many -900 weight variants with different MTOWs (the basic 268 t up to 280 t, and reduced-weight variants below it), so an unqualified 'the MTOW' needs the variant qualifier.",
       "whyOthersAreWrong": {
         "B": "268,900 kg is the Maximum Taxi Weight, slightly above MTOW.",
         "C": "205,000 kg is the Maximum Landing Weight.",

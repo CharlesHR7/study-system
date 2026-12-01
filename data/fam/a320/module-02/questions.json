@@ -158,7 +158,7 @@
    },
    {
     "id": "C",
-    "text": "AC BUS 1, AC ESS and AC ESS SHED, and via TR1 the DC BUS 1 and HOT BUS 1"
+    "text": "AC BUS 1, AC ESS and AC ESS SHED, and via TR1 the DC BUS 1 (the hot buses are fed directly by their batteries, not via a TR)"
    },
    {
     "id": "D",
@@ -171,12 +171,12 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 24",
     "topic": "2.1",
-    "locator": "Backbone p. 7",
+    "locator": "FCOM DSC-24-10 (DC generation / hot buses)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "Gen 1: AC BUS 1 + essential buses, TR1 to DC BUS 1 / HOT BUS 1. Gen 2 feeds AC BUS 2 and TR2 to DC BUS 2.",
+   "correct": "Gen 1: AC BUS 1 + AC ESS / AC ESS SHED, and TR1 to DC BUS 1. HOT BUS 1 is not fed via TR1 — each hot bus is connected directly and permanently to its own battery (BAT 1 → HOT BUS 1, BAT 2 → HOT BUS 2). Gen 2 feeds AC BUS 2 and TR2 to DC BUS 2.",
    "whyOthersAreWrong": {
     "A": "That is generator 2's side.",
     "B": "Ground service is a separate limited configuration.",

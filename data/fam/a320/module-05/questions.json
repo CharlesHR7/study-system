@@ -1039,7 +1039,7 @@
   "options": [
    {
     "id": "A",
-    "text": "The data concentrator/interface function (FCDC) counted with the FMGC interface in the source's hierarchy presentation"
+    "text": "The two Flight Control Data Concentrators (FCDCs), which collect data from the ELACs and SECs for the EIS and CFDS"
    },
    {
     "id": "B",
@@ -1060,12 +1060,12 @@
     "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
     "area": "ATA 27",
     "topic": "5.1",
-    "locator": "Backbone p. 21",
+    "locator": "FCOM DSC-27-10 (Flight control computers — ELAC/SEC/FAC/FCDC)",
     "note": ""
    }
   ],
   "explanation": {
-   "correct": "The source counts 7 primary computers and 9 in the total hierarchy; the FCDC interface function accounts for the wider count presentation. (Lesson teaches the 7 by name and the 9 as the hierarchy total.)",
+   "correct": "The seven primary-surface computers are 2 ELACs, 3 SECs and 2 FACs. The wider count of nine adds the two FCDCs — data concentrators, not surface-control computers — which is why the lesson teaches seven by name and nine as the hierarchy total.",
    "whyOthersAreWrong": {
     "B": "ELAC count stays at two.",
     "C": "No powered-off spare SECs are described.",
