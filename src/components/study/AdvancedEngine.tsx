@@ -48,6 +48,16 @@ import {
 
 export type OptionKey = 'A' | 'B' | 'C' | 'D';
 
+// Figura opcional da questão (2026-12-01, decisão do dono "construir
+// suporte a figuras já" — fecha a D2(a) da Lista A do FAA). `src` é um
+// asset estático servido de /public (ex.: "/figures/faa-....jpg").
+// Item sem `figure` renderiza exatamente como sempre rendeu.
+export interface QuestionFigure {
+  src: string;
+  alt: string;
+  caption?: string;
+}
+
 export interface RawQuestion {
   id: string;
   ratingCode?: string;
@@ -62,6 +72,7 @@ export interface RawQuestion {
 
   questionType?: 'single_choice';
   stem: string;
+  figure?: QuestionFigure;
 
   options: { id: OptionKey; text: string }[];
   correctOptionId: OptionKey;
@@ -108,6 +119,7 @@ interface Question {
   id: QuestionId;
   sectionId: string;
   stem: string;
+  figure?: QuestionFigure;
 
   options: Record<OptionKey, string>;
   correctAnswer: OptionKey;
@@ -238,6 +250,41 @@ function shuffleQuestionOptions(question: Question): Question {
     correctAnswer: newCorrect,
     explanation,
   };
+}
+
+// Figura da questão — parte do ENUNCIADO, não do gabarito: aparece
+// junto da pergunta em Practice, Test (cronometrado inclusive — a
+// prova real da FAA fornece a figura) e Flashcard, e também na
+// revisão das erradas (compact). Sem `figure`, não renderiza nada.
+function QuestionFigureBlock({
+  figure,
+  compact,
+}: {
+  figure?: Question['figure'];
+  compact?: boolean;
+}) {
+  if (!figure?.src) return null;
+  return (
+    <figure
+      className={`rounded-2xl border border-[#d7dee8] bg-white ${
+        compact ? 'p-2' : 'p-3'
+      }`}
+    >
+      <img
+        src={figure.src}
+        alt={figure.alt}
+        loading="lazy"
+        className={`mx-auto w-full rounded-xl ${
+          compact ? 'max-w-md' : 'max-w-2xl'
+        }`}
+      />
+      {figure.caption && (
+        <figcaption className="mt-2 text-center text-xs text-[#64748b]">
+          {figure.caption}
+        </figcaption>
+      )}
+    </figure>
+  );
 }
 
 // "Verify in: {doc} — {locator}" — a FONTE da questão, visível de
@@ -721,6 +768,7 @@ function AdvancedEngine({
           id: String(q.id),
           sectionId: sid,
           stem: q.stem,
+          figure: q.figure,
           options: normalizeOptionsToRecord(q.options),
           correctAnswer: baseCorrect,
 
@@ -1949,6 +1997,7 @@ function AdvancedEngine({
             </CardHeader>
 
             <CardContent className="space-y-4">
+              <QuestionFigureBlock figure={currentQuestion.figure} />
               {isFlashcard ? (
                 <>
                   <div className="p-3 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-sm">
@@ -2232,6 +2281,12 @@ function AdvancedEngine({
                           <p className="font-semibold mb-1 text-[#0d213f]">
                             Q{idx + 1}. {question.stem}
                           </p>
+                          <div className="mb-2">
+                            <QuestionFigureBlock
+                              figure={question.figure}
+                              compact
+                            />
+                          </div>
                           <p className="mb-1 text-[#334155]">
                             Your answer:{' '}
                             <span className="font-semibold text-[#0d213f]">
