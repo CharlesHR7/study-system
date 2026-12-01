@@ -11,12 +11,38 @@ import { ROUTES } from '@/lib/routes';
 import SafetyWireDiagram from '@/components/compass/SafetyWireDiagram';
 import FlightControlsDiagram from '@/components/compass/FlightControlsDiagram';
 import FourStrokeDiagram from '@/components/compass/FourStrokeDiagram';
+import TurbineFlowDiagram from '@/components/compass/TurbineFlowDiagram';
+import OleoCutawayDiagram from '@/components/compass/OleoCutawayDiagram';
 import CarsHierarchyDiagram from '@/components/compass/CarsHierarchyDiagram';
+import StandardsProcessDiagram from '@/components/compass/StandardsProcessDiagram';
 import FiveStressesDiagram from '@/components/compass/FiveStressesDiagram';
+import LoadPathDiagram from '@/components/compass/LoadPathDiagram';
 import RivetedJointDiagram from '@/components/compass/RivetedJointDiagram';
 import ElectricalDistributionDiagram from '@/components/compass/ElectricalDistributionDiagram';
+import VoltageDropDiagram from '@/components/compass/VoltageDropDiagram';
 import DataBusDiagram from '@/components/compass/DataBusDiagram';
 import BalloonAnatomyDiagram from '@/components/compass/BalloonAnatomyDiagram';
+import type { CompassIllustrationKind } from '@/lib/compass';
+
+const ILLUSTRATIONS: Record<
+  CompassIllustrationKind,
+  React.ComponentType<{ className?: string }>
+> = {
+  'safety-wire': SafetyWireDiagram,
+  'flight-controls': FlightControlsDiagram,
+  'four-stroke': FourStrokeDiagram,
+  'turbine-flow': TurbineFlowDiagram,
+  'oleo-cutaway': OleoCutawayDiagram,
+  'cars-hierarchy': CarsHierarchyDiagram,
+  'standards-process': StandardsProcessDiagram,
+  'five-stresses': FiveStressesDiagram,
+  'load-path': LoadPathDiagram,
+  'riveted-joint': RivetedJointDiagram,
+  'electrical-distribution': ElectricalDistributionDiagram,
+  'voltage-drop': VoltageDropDiagram,
+  'data-bus': DataBusDiagram,
+  'balloon-anatomy': BalloonAnatomyDiagram,
+};
 
 import { FAMILIES, minOneTimeFounding } from '@/lib/families';
 
@@ -138,44 +164,69 @@ export default function CompassSubjectClient({
           {content.howWorks.map((p, i) => (
             <p key={i}>{p}</p>
           ))}
-          {content.illustration && (
-            <figure className="pt-2">
-              {content.illustration === 'safety-wire' && (
-                <SafetyWireDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustration === 'flight-controls' && (
-                <FlightControlsDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustration === 'four-stroke' && (
-                <FourStrokeDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustration === 'cars-hierarchy' && (
-                <CarsHierarchyDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustration === 'five-stresses' && (
-                <FiveStressesDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustration === 'riveted-joint' && (
-                <RivetedJointDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustration === 'electrical-distribution' && (
-                <ElectricalDistributionDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustration === 'data-bus' && (
-                <DataBusDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustration === 'balloon-anatomy' && (
-                <BalloonAnatomyDiagram className="w-full rounded-2xl border border-[#d7dee8]" />
-              )}
-              {content.illustrationCaption && (
-                <figcaption className="mt-2 text-xs text-[#64748b]">
-                  {content.illustrationCaption}
-                </figcaption>
-              )}
-            </figure>
+          {(content.illustrations ??
+            (content.illustration
+              ? [
+                  {
+                    kind: content.illustration,
+                    caption: content.illustrationCaption ?? '',
+                  },
+                ]
+              : [])
+          ).map((ill, i) => {
+            const Diagram = ILLUSTRATIONS[ill.kind];
+            return (
+              <figure key={i} className="pt-2">
+                <Diagram className="w-full rounded-2xl border border-[#d7dee8]" />
+                {ill.caption && (
+                  <figcaption className="mt-2 text-xs text-[#64748b]">
+                    {ill.caption}
+                  </figcaption>
+                )}
+              </figure>
+            );
+          })}
+          {content.photos && content.photos.length > 0 && (
+            <div className="space-y-3 pt-2">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#d97706]">
+                {t('cpPhotos')}
+              </p>
+              {content.photos.map((photo, i) => (
+                <figure key={i}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={photo.src}
+                    alt={photo.caption}
+                    className="w-full rounded-2xl border border-[#d7dee8]"
+                    loading="lazy"
+                  />
+                  <figcaption className="mt-2 text-xs text-[#64748b]">
+                    {photo.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           )}
         </CardContent>
       </Card>
+
+      {content.topicMap && content.topicMap.length > 0 && (
+        <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+          <CardHeader className="pb-2">
+            <CardTitle className="text-base text-[#0d213f]">{t('cpTopicMap')}</CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-4">
+            {content.topicMap.map((entry, i) => (
+              <div key={i}>
+                <p className="text-sm font-semibold text-[#0d213f]">{entry.topic}</p>
+                <p className="mt-1 text-sm leading-relaxed text-[#334155]">
+                  {entry.summary}
+                </p>
+              </div>
+            ))}
+          </CardContent>
+        </Card>
+      )}
 
       <Card className="rounded-[30px] border-[#d7dee8] bg-white">
         <CardHeader className="pb-2">

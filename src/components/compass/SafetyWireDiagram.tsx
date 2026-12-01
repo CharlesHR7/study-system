@@ -1,107 +1,223 @@
-// Ilustração ORIGINAL do Hangar 101 (desenhada pra Bússola, 30/nov/2026):
-// arame de frenagem (safety wire) entre dois parafusos, instalado de forma
-// a puxar cada parafuso no sentido do APERTO. Nenhum material de manual
-// foi copiado — o desenho é nosso, no estilo esquemático dos diagramas
-// de práticas padrão.
+'use client';
+
+// Ilustração ORIGINAL do Hangar 101 — REDESENHADA (VB-SP-1 + VB-SP-2):
+// arame de frenagem entre dois parafusos, caminho ÚNICO e rastreável:
+// (1) pelo furo da cabeça do parafuso A e laço BAIXO em volta da cabeça,
+// (2) par torcido de furo a furo (deslocado dos centros), (3) laço em
+// volta do parafuso B e rabicho (pigtail) de 3–6 torções dobrado pra trás.
+// O arame PUXA cada parafuso no sentido do APERTO (horário, rosca direita).
+// Painel 2: a instalação ERRADA — o arame puxa no sentido do afrouxamento.
+// Validado contra FAA-H-8083-30B Cap. 7 (regras de frenagem recuperadas
+// pelo Auditor-A). NENHUMA marcação de cabeça de parafuso é desenhada:
+// os símbolos do VB-SP-3 só podem ser copiados da figura oficial; sem
+// verificação, omitem-se em vez de inventar.
+import { useLang } from '@/lib/i18n';
+
+const L = {
+  en: {
+    aria: 'Diagram with two panels: correct safety wire installation between two bolts — wire through the first bolt hole, looped low around its head, twisted pair hole to hole, loop around the second bolt and a pigtail bent back, pulling each bolt toward tightening — and the wrong installation, where the wire pulls toward loosening',
+    boltA: 'Bolt A',
+    boltB: 'Bolt B',
+    wire: 'Safety wire',
+    tighten: 'tighten (clockwise, RH thread)',
+    loosen: 'loosen (counter-clockwise)',
+    correct: '✓ CORRECT — the wire pulls toward tightening',
+    wrong: '✗ WRONG — the wire pulls toward loosening',
+    step1: '1 · Through the hole, loop low around the head',
+    step2: '2 · Twisted pair, hole to hole',
+    step3: '3 · Loop, pigtail bent back',
+  },
+  pt: {
+    aria: 'Diagrama com dois painéis: instalação correta do arame de frenagem entre dois parafusos — arame pelo furo do primeiro parafuso, laço baixo em volta da cabeça, par torcido de furo a furo, laço no segundo parafuso e ponta dobrada para trás, puxando cada parafuso no sentido do aperto — e a instalação errada, em que o arame puxa no sentido do afrouxamento',
+    boltA: 'Parafuso A',
+    boltB: 'Parafuso B',
+    wire: 'Arame de frenagem',
+    tighten: 'apertar (sentido horário, rosca direita)',
+    loosen: 'afrouxar (sentido anti-horário)',
+    correct: '✓ CORRETO — o arame puxa no sentido do aperto',
+    wrong: '✗ ERRADO — o arame puxa no sentido do afrouxamento',
+    step1: '1 · Pelo furo, laço baixo em volta da cabeça',
+    step2: '2 · Par torcido, de furo a furo',
+    step3: '3 · Laço, ponta (pigtail) dobrada para trás',
+  },
+  es: {
+    aria: 'Diagrama con dos paneles: instalación correcta del alambre de frenado entre dos pernos — alambre por el orificio del primer perno, lazo bajo alrededor de su cabeza, par retorcido de orificio a orificio, lazo en el segundo perno y coleta doblada hacia atrás, tirando de cada perno hacia el apriete — y la instalación incorrecta, en la que el alambre tira hacia el aflojamiento',
+    boltA: 'Perno A',
+    boltB: 'Perno B',
+    wire: 'Alambre de frenado',
+    tighten: 'apretar (sentido horario, rosca derecha)',
+    loosen: 'aflojar (sentido antihorario)',
+    correct: '✓ CORRECTO — el alambre tira hacia el apriete',
+    wrong: '✗ INCORRECTO — el alambre tira hacia el aflojamiento',
+    step1: '1 · Por el orificio, lazo bajo alrededor de la cabeza',
+    step2: '2 · Par retorcido, de orificio a orificio',
+    step3: '3 · Lazo, coleta (pigtail) doblada hacia atrás',
+  },
+} as const;
+
 export default function SafetyWireDiagram({ className }: { className?: string }) {
+  const { lang } = useLang();
+  const t = L[lang];
   const navy = '#0d213f';
   const wire = '#d97706';
+  const red = '#dc2626';
+  const hex = (cx: number, cy: number) =>
+    [0, 60, 120, 180, 240, 300]
+      .map((a) => {
+        const r = (Math.PI / 180) * a;
+        return `${(cx + 52 * Math.cos(r)).toFixed(1)},${(cy + 52 * Math.sin(r)).toFixed(1)}`;
+      })
+      .join(' ');
+
+  // Um painel: dois parafusos; `wrong` inverte o lado do arame (puxa pra soltar).
+  const Panel = ({ top, wrongPanel }: { top: number; wrongPanel: boolean }) => {
+    const cy = top + 92; // centro dos parafusos
+    const ax = 168;
+    const bx = 428;
+    const c = wrongPanel ? red : wire;
+    // Furos: A no lado direito da cabeça, B no lado esquerdo — deslocados do centro.
+    const holeAy = wrongPanel ? cy + 16 : cy - 16;
+    const holeBy = wrongPanel ? cy + 16 : cy - 16;
+    const loopDir = wrongPanel ? -1 : 1; // laço baixo (certo) × laço alto (errado)
+    return (
+      <g>
+        <rect x="24" y={top} width="592" height="268" rx="14" fill="#ffffff" stroke={wrongPanel ? red : '#d7dee8'} strokeWidth="2" />
+        <text x="40" y={top + 28} fontSize="14.5" fontWeight="700" fill={wrongPanel ? red : navy}>
+          {wrongPanel ? t.wrong : t.correct}
+        </text>
+
+        {/* Placa */}
+        <rect x="52" y={cy - 62} width="500" height="124" rx="10" fill="#f7f8fa" stroke="#d7dee8" strokeWidth="1.5" />
+
+        {/* Arcos curtos de rotação sobre cada parafuso (~90°, nunca ~270°) */}
+        {[ax, bx].map((cx) => (
+          <path
+            key={cx}
+            d={
+              wrongPanel
+                ? `M ${cx + 30} ${cy - 58} A 66 66 0 0 0 ${cx - 30} ${cy - 58}`
+                : `M ${cx - 30} ${cy - 58} A 66 66 0 0 1 ${cx + 30} ${cy - 58}`
+            }
+            fill="none"
+            stroke={wrongPanel ? red : navy}
+            strokeWidth="2.5"
+            markerEnd={`url(#${wrongPanel ? 'swArrowR' : 'swArrow'})`}
+          />
+        ))}
+        <text x={ax} y={cy - 76} textAnchor="middle" fontSize="10.5" fill={wrongPanel ? red : navy}>
+          {wrongPanel ? t.loosen : t.tighten}
+        </text>
+        <text x={bx} y={cy - 76} textAnchor="middle" fontSize="10.5" fill={wrongPanel ? red : navy}>
+          {wrongPanel ? t.loosen : t.tighten}
+        </text>
+
+        {/* Cabeças dos parafusos */}
+        {[ax, bx].map((cx) => (
+          <g key={cx}>
+            <polygon points={hex(cx, cy)} fill="#ffffff" stroke={navy} strokeWidth="3" strokeLinejoin="round" />
+            <circle cx={cx} cy={cy} r="20" fill="#eef1f5" stroke={navy} strokeWidth="2.5" />
+          </g>
+        ))}
+
+        {/* LAÇO em volta da cabeça de A — assentado BAIXO (certo) / alto (errado) */}
+        <path
+          d={`M ${ax + 46} ${holeAy} C ${ax + 62} ${cy + loopDir * 34}, ${ax + 40} ${cy + loopDir * 58}, ${ax} ${cy + loopDir * 58} C ${ax - 40} ${cy + loopDir * 58}, ${ax - 58} ${cy + loopDir * 30}, ${ax - 50} ${holeAy}`}
+          fill="none"
+          stroke={c}
+          strokeWidth="4.5"
+          strokeLinecap="round"
+        />
+        {/* LAÇO em volta da cabeça de B */}
+        <path
+          d={`M ${bx - 46} ${holeBy} C ${bx - 62} ${cy + loopDir * 34}, ${bx - 40} ${cy + loopDir * 58}, ${bx} ${cy + loopDir * 58} C ${bx + 40} ${cy + loopDir * 58}, ${bx + 58} ${cy + loopDir * 30}, ${bx + 50} ${holeBy}`}
+          fill="none"
+          stroke={c}
+          strokeWidth="4.5"
+          strokeLinecap="round"
+        />
+        {/* PAR TORCIDO de furo a furo — deslocado dos centros, nunca por eles */}
+        <path
+          d={`M ${ax + 50} ${holeAy} L ${ax + 66} ${holeAy - 9} L ${ax + 84} ${holeAy + 9} L ${ax + 102} ${holeAy - 9} L ${ax + 120} ${holeAy + 9} L ${ax + 138} ${holeAy - 9} L ${ax + 156} ${holeAy + 9} L ${bx - 156} ${holeBy - 9} L ${bx - 138} ${holeBy + 9} L ${bx - 120} ${holeBy - 9} L ${bx - 102} ${holeBy + 9} L ${bx - 84} ${holeBy - 9} L ${bx - 66} ${holeBy + 9} L ${bx - 50} ${holeBy}`}
+          fill="none"
+          stroke={c}
+          strokeWidth="4.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        {/* Setas de tração AO LONGO do arame */}
+        <path d={`M ${ax + 96} ${holeAy - 20} L ${ax + 128} ${holeAy - 20}`} stroke={c} strokeWidth="2.5" markerEnd={`url(#${wrongPanel ? 'swArrowR' : 'swArrowW'})`} />
+        <path d={`M ${bx - 128} ${holeBy - 20} L ${bx - 96} ${holeBy - 20}`} stroke={c} strokeWidth="2.5" markerEnd={`url(#${wrongPanel ? 'swArrowR' : 'swArrowW'})`} />
+
+        {/* RABICHO (pigtail): 3–6 torções depois de B, dobrado pra trás/por baixo */}
+        <path
+          d={`M ${bx + 50} ${holeBy} L ${bx + 64} ${holeBy - 9} L ${bx + 78} ${holeBy + 9} L ${bx + 92} ${holeBy - 9} L ${bx + 106} ${holeBy + 6} C ${bx + 118} ${holeBy + 18}, ${bx + 104} ${holeBy + 26}, ${bx + 94} ${holeBy + 18}`}
+          fill="none"
+          stroke={c}
+          strokeWidth="4.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+
+        {/* Furos */}
+        <circle cx={ax + 48} cy={holeAy} r="5.5" fill={c} />
+        <circle cx={bx - 48} cy={holeBy} r="5.5" fill={c} />
+        <circle cx={bx + 48} cy={holeBy} r="5.5" fill={c} />
+
+        {/* Marcadores numerados do caminho (só no painel correto) */}
+        {!wrongPanel && (
+          <g fontSize="11" fontWeight="700" fill="#ffffff" textAnchor="middle">
+            <circle cx={ax + 48} cy={holeAy - 22} r="10" fill={navy} />
+            <text x={ax + 48} y={holeAy - 18}>1</text>
+            <circle cx={320} cy={holeAy - 22} r="10" fill={navy} />
+            <text x={320} y={holeAy - 18}>2</text>
+            <circle cx={bx + 72} cy={holeBy - 22} r="10" fill={navy} />
+            <text x={bx + 72} y={holeBy - 18}>3</text>
+          </g>
+        )}
+        {wrongPanel && (
+          <text x={bx + 78} y={holeBy - 16} fontSize="22" fontWeight="800" fill={red} textAnchor="middle">
+            ✗
+          </text>
+        )}
+
+        {/* Rótulos */}
+        <text x={ax} y={top + 216} textAnchor="middle" fontSize="13.5" fontWeight="600" fill={navy}>
+          {t.boltA}
+        </text>
+        <text x={bx} y={top + 216} textAnchor="middle" fontSize="13.5" fontWeight="600" fill={navy}>
+          {t.boltB}
+        </text>
+        <text x={320} y={top + 216} textAnchor="middle" fontSize="13" fontWeight="700" fill={c}>
+          {t.wire}
+        </text>
+        {!wrongPanel && (
+          <g fontSize="11.5" fill="#475569">
+            <text x="40" y={top + 236}>{t.step1}</text>
+            <text x="336" y={top + 236}>{t.step2}</text>
+            <text x="40" y={top + 254}>{t.step3}</text>
+          </g>
+        )}
+      </g>
+    );
+  };
+
   return (
-    <svg
-      viewBox="0 0 640 320"
-      className={className}
-      role="img"
-      aria-label="Diagram: safety wire installed between two bolts, pulling each bolt toward tightening"
-    >
+    <svg viewBox="0 0 640 600" className={className} role="img" aria-label={t.aria}>
       <defs>
-        <marker
-          id="cpArrow"
-          viewBox="0 0 10 10"
-          refX="8"
-          refY="5"
-          markerWidth="7"
-          markerHeight="7"
-          orient="auto-start-reverse"
-        >
+        <marker id="swArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
           <path d="M 0 0 L 10 5 L 0 10 z" fill={navy} />
+        </marker>
+        <marker id="swArrowW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill={wire} />
+        </marker>
+        <marker id="swArrowR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill={red} />
         </marker>
       </defs>
 
-      {/* Placa de montagem */}
-      <rect x="40" y="60" width="560" height="200" rx="18" fill="#f7f8fa" stroke="#d7dee8" strokeWidth="2" />
-
-      {/* Setas de aperto (sentido horário) sobre cada parafuso */}
-      <path d="M 158 84 A 62 62 0 1 1 242 84" fill="none" stroke={navy} strokeWidth="3" markerEnd="url(#cpArrow)" />
-      <path d="M 398 84 A 62 62 0 1 1 482 84" fill="none" stroke={navy} strokeWidth="3" markerEnd="url(#cpArrow)" />
-
-      {/* Parafuso A */}
-      <polygon
-        points="255,150 227.5,197.6 172.5,197.6 145,150 172.5,102.4 227.5,102.4"
-        fill="#ffffff"
-        stroke={navy}
-        strokeWidth="3"
-        strokeLinejoin="round"
-      />
-      <circle cx="200" cy="150" r="22" fill="#eef1f5" stroke={navy} strokeWidth="3" />
-
-      {/* Parafuso B */}
-      <polygon
-        points="495,150 467.5,197.6 412.5,197.6 385,150 412.5,102.4 467.5,102.4"
-        fill="#ffffff"
-        stroke={navy}
-        strokeWidth="3"
-        strokeLinejoin="round"
-      />
-      <circle cx="440" cy="150" r="22" fill="#eef1f5" stroke={navy} strokeWidth="3" />
-
-      {/* Arame: ponta ancorada (laço) → furo do parafuso A */}
-      <path
-        d="M 118 150 L 131 141 L 144 152"
-        fill="none"
-        stroke={wire}
-        strokeWidth="4"
-        strokeLinecap="round"
-      />
-      <circle cx="106" cy="150" r="9" fill="none" stroke={wire} strokeWidth="4" />
-
-      {/* Arame torcido entre os dois parafusos (o torcido puxa pro aperto) */}
-      <path
-        d="M 252 150 L 265 140 L 278 160 L 291 140 L 304 160 L 317 140 L 330 160 L 343 140 L 356 160 L 369 140 L 388 150"
-        fill="none"
-        stroke={wire}
-        strokeWidth="4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-
-      {/* Rabicho (pigtail) depois do parafuso B, dobrado pra dentro */}
-      <path
-        d="M 492 150 L 505 140 L 518 160 L 531 140 L 544 158 C 556 168, 566 160, 562 148"
-        fill="none"
-        stroke={wire}
-        strokeWidth="4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-
-      {/* Furos do arame nas cabeças */}
-      <circle cx="250" cy="150" r="5" fill={wire} />
-      <circle cx="390" cy="150" r="5" fill={wire} />
-      <circle cx="490" cy="150" r="5" fill={wire} />
-
-      {/* Rótulos */}
-      <text x="200" y="238" textAnchor="middle" fontSize="15" fontWeight="600" fill={navy}>
-        Bolt A
-      </text>
-      <text x="440" y="238" textAnchor="middle" fontSize="15" fontWeight="600" fill={navy}>
-        Bolt B
-      </text>
-      <text x="320" y="112" textAnchor="middle" fontSize="14" fontWeight="600" fill={wire}>
-        Safety wire
-      </text>
-      <text x="320" y="292" textAnchor="middle" fontSize="13" fill="#64748b">
-        The wire pulls both bolts toward tightening — never toward loosening.
-      </text>
+      <rect x="8" y="8" width="624" height="584" rx="18" fill="#f7f8fa" stroke="#d7dee8" strokeWidth="2" />
+      <Panel top={20} wrongPanel={false} />
+      <Panel top={304} wrongPanel />
     </svg>
   );
 }
