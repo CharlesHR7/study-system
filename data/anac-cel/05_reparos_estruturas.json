@@ -22,7 +22,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Dano reparável por procedimento padrão do manual (reparo menor/rotineiro previsto no SRM)"
+    "text": "Dano reparável como reparo menor: reparo simples, executado por procedimento do SRM, cujo efeito não altera limites de operação nem qualidades de aeronavegabilidade"
    },
    {
     "id": "B",
@@ -55,7 +55,7 @@
    }
   ],
   "explanation": {
-   "correct": "Quando o manual de reparos estruturais (SRM) traz o procedimento pronto e os limites são atendidos, o reparo é executado e registrado como reparo previsto, sem necessidade de dados de engenharia adicionais.",
+   "correct": "A classificação maior/menor faz-se pelo efeito do reparo (Apêndice A do RBAC nº 43): é reparo menor o que, mesmo se mal executado, não afetaria apreciavelmente peso, resistência estrutural, desempenho ou outras qualidades de aeronavegabilidade. No caso descrito — remendo simples, sem cálculo complexo e sem afetar limites — o reparo é menor e executa-se pelo procedimento pronto do SRM, com registo normal. Atenção: 'estar no SRM' não é, por si só, o critério — o SRM também traz procedimentos de grandes reparos, que exigem dados aprovados.",
    "whyOthersAreWrong": {
     "B": "Incorreta: «Dano maior, que sempre exige projeto aprovado pela autoridade» — essa alternativa não corresponde ao conceito cobrado neste item. O correto é: Dano reparável por procedimento padrão do manual (reparo menor/rotineiro previsto no SRM). Quando o manual de reparos estruturais (SRM) traz o procedimento pronto e os limites são atendidos, o reparo é executado e registrado como reparo previsto, sem necessidade de dados de engenharia adicionais.",
     "C": "Incorreta: «Dano negligenciável, que dispensa qualquer registro» — essa alternativa não corresponde ao conceito cobrado neste item. O correto é: Dano reparável por procedimento padrão do manual (reparo menor/rotineiro previsto no SRM). Quando o manual de reparos estruturais (SRM) traz o procedimento pronto e os limites são atendidos, o reparo é executado e registrado como reparo previsto, sem necessidade de dados de engenharia adicionais.",
@@ -1310,7 +1310,7 @@
    }
   ],
   "questionType": "single_choice",
-  "stem": "Um remendo tem fileira de rebites de D = 4 mm ao longo de 180 mm úteis, com passo de 4D. Quantos espaços de passo cabem nesse comprimento e qual o passo em milímetros?",
+  "stem": "Um remendo tem uma fileira de rebites de D = 4 mm ao longo de um comprimento total de 180 mm, com passo nominal de 4D e distância de borda de 2D em cada extremidade. Qual é o passo nominal em milímetros e quantos rebites cabem na fileira?",
   "options": [
    {
     "id": "A",
@@ -1326,7 +1326,7 @@
    },
    {
     "id": "D",
-    "text": "Passo = 16 mm; espaços = 180 / 16 = 11,25, ou seja, 11 espaços completos (12 rebites incluindo as extremidades, respeitadas as bordas)"
+    "text": "Passo nominal = 16 mm; descontadas as bordas (2 × 2D = 16 mm), restam 164 mm entre centros extremos, ou seja, 10 intervalos completos — cabem 11 rebites, com o passo real ajustado para ≈ 16,4 mm"
    }
   ],
   "correctOptionId": "D",
@@ -1347,11 +1347,11 @@
    }
   ],
   "explanation": {
-   "correct": "Passo = 4D = 4 × 4 = 16 mm. 180 / 16 = 11,25 → cabem 11 intervalos completos; somando o rebite inicial, 12 rebites, e o projetista ajusta o passo real para fechar as distâncias de borda.",
+   "correct": "Passo = 4D = 4 × 4 = 16 mm. Doze rebites precisariam de 11 intervalos (176 mm) mais as duas bordas de 2D (16 mm) = 192 mm, mais do que os 180 mm disponíveis. Com as bordas descontadas, cabem 10 intervalos completos e, portanto, 11 rebites; o projetista ajusta o passo real para 164/10 ≈ 16,4 mm para fechar exatamente as distâncias de borda.",
    "whyOthersAreWrong": {
-    "A": "Incorreta: «Passo = 8 mm; espaços = 22,5» — essa alternativa não corresponde ao conceito cobrado neste item. O correto é: Passo = 16 mm; espaços = 180 / 16 = 11,25, ou seja, 11 espaços completos (12 rebites incluindo as extremidades, respeitadas as bordas). Passo = 4D = 4 × 4 = 16 mm. 180 / 16 = 11,25 → cabem 11 intervalos completos; somando o rebite inicial, 12 rebites, e o projetista ajusta o passo real para fechar as distâncias de borda.",
-    "B": "Incorreta: «Passo = 4 mm; espaços = 45» — essa alternativa não corresponde ao conceito cobrado neste item. O correto é: Passo = 16 mm; espaços = 180 / 16 = 11,25, ou seja, 11 espaços completos (12 rebites incluindo as extremidades, respeitadas as bordas). Passo = 4D = 4 × 4 = 16 mm. 180 / 16 = 11,25 → cabem 11 intervalos completos; somando o rebite inicial, 12 rebites, e o projetista ajusta o passo real para fechar as distâncias de borda.",
-    "C": "Incorreta: «Passo = 20 mm; espaços = 9 exatos, sem considerar bordas» — essa alternativa não corresponde ao conceito cobrado neste item. O correto é: Passo = 16 mm; espaços = 180 / 16 = 11,25, ou seja, 11 espaços completos (12 rebites incluindo as extremidades, respeitadas as bordas). Passo = 4D = 4 × 4 = 16 mm. 180 / 16 = 11,25 → cabem 11 intervalos completos; somando o rebite inicial, 12 rebites, e o projetista ajusta o passo real para fechar as distâncias de borda."
+    "A": "Incorreta: «Passo = 8 mm; espaços = 22,5» — essa alternativa não corresponde ao conceito cobrado neste item. O correto é: Passo nominal = 16 mm; descontadas as bordas (2 × 2D = 16 mm), restam 164 mm entre centros extremos, ou seja, 10 intervalos completos — cabem 11 rebites, com o passo real ajustado para ≈ 16,4 mm. Passo = 4D = 4 × 4 = 16 mm. Doze rebites precisariam de 11 intervalos (176 mm) mais as duas bordas de 2D (16 mm) = 192 mm, mais do que os 180 mm disponíveis. Com as bordas descontadas, cabem 10 intervalos completos e, portanto, 11 rebites; o projetista ajusta o passo real para 164/10 ≈ 16,4 mm para fechar exatamente as distâncias de borda.",
+    "B": "Incorreta: «Passo = 4 mm; espaços = 45» — essa alternativa não corresponde ao conceito cobrado neste item. O correto é: Passo nominal = 16 mm; descontadas as bordas (2 × 2D = 16 mm), restam 164 mm entre centros extremos, ou seja, 10 intervalos completos — cabem 11 rebites, com o passo real ajustado para ≈ 16,4 mm. Passo = 4D = 4 × 4 = 16 mm. Doze rebites precisariam de 11 intervalos (176 mm) mais as duas bordas de 2D (16 mm) = 192 mm, mais do que os 180 mm disponíveis. Com as bordas descontadas, cabem 10 intervalos completos e, portanto, 11 rebites; o projetista ajusta o passo real para 164/10 ≈ 16,4 mm para fechar exatamente as distâncias de borda.",
+    "C": "Incorreta: «Passo = 20 mm; espaços = 9 exatos, sem considerar bordas» — essa alternativa não corresponde ao conceito cobrado neste item. O correto é: Passo nominal = 16 mm; descontadas as bordas (2 × 2D = 16 mm), restam 164 mm entre centros extremos, ou seja, 10 intervalos completos — cabem 11 rebites, com o passo real ajustado para ≈ 16,4 mm. Passo = 4D = 4 × 4 = 16 mm. Doze rebites precisariam de 11 intervalos (176 mm) mais as duas bordas de 2D (16 mm) = 192 mm, mais do que os 180 mm disponíveis. Com as bordas descontadas, cabem 10 intervalos completos e, portanto, 11 rebites; o projetista ajusta o passo real para 164/10 ≈ 16,4 mm para fechar exatamente as distâncias de borda."
    }
   },
   "difficulty": 3,

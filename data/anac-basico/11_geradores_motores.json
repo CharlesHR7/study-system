@@ -982,7 +982,7 @@
    },
    {
     "id": "C",
-    "text": "Inverter a polaridade da alimentação ou o sentido da corrente em um dos enrolamentos (campo ou armadura)"
+    "text": "Inverter o sentido da corrente em apenas um dos enrolamentos — o de campo ou o de armadura — mantendo o outro inalterado"
    },
    {
     "id": "D",
@@ -1007,7 +1007,7 @@
    }
   ],
   "explanation": {
-   "correct": "Invertendo a corrente no campo ou na armadura (ou a polaridade geral, conforme o tipo de ligação), inverte-se o torque e a rotação.",
+   "correct": "O torque é proporcional ao produto do fluxo de campo pela corrente de armadura: inverter apenas um dos dois inverte o torque e a rotação. Inverter a polaridade da alimentação inverte campo e armadura ao mesmo tempo (nos motores shunt e série) e a rotação NÃO se inverte.",
    "whyOthersAreWrong": {
     "A": "Dobrar a tensão pode danificar o motor e não inverte a rotação.",
     "B": "Trocar escovas fisicamente sem mudar ligações não define inversão elétrica.",
