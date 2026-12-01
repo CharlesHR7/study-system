@@ -11,7 +11,6 @@ import {
   compassWorld,
   type CompassSubject,
 } from '@/lib/compass';
-import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
 import { ROUTES } from '@/lib/routes';
 import {
   getStudentState,
@@ -125,7 +124,6 @@ export default function CompassHouseClient() {
                   const world = compassWorld(link.world);
                   const subject = compassSubject(link.world, link.subject);
                   if (!world || !subject) return null;
-                  const worldNameKey = MERIT_WORLD_NAME_KEYS[world.key];
                   return (
                     <Link
                       key={`${link.world}/${link.subject}`}
@@ -140,14 +138,12 @@ export default function CompassHouseClient() {
                             className="h-8 w-8 shrink-0 rounded-full object-contain"
                           />
                           <span className="min-w-0 flex-1">
+                            {/* Sem sub-rótulo de licença aqui (Charles, 30/nov/2026):
+                                na página universal da casa a licença é só a
+                                prateleira do guia, não a identidade dele. */}
                             <span className="block truncate text-sm font-semibold text-[#0d213f]">
                               {t('cpTitle')} — {t(subject.nameKey)}
                             </span>
-                            {worldNameKey ? (
-                              <span className="block truncate text-xs text-[#64748b]">
-                                {t(worldNameKey)}
-                              </span>
-                            ) : null}
                           </span>
                           {link.deepDive ? (
                             <span className="rounded-full bg-[#eef1f5] px-2.5 py-0.5 text-[11px] font-bold text-[#0d213f]">
