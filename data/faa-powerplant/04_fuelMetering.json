@@ -939,11 +939,11 @@
       }
     ],
     "explanation": {
-      "correct": "Below 0.067, power falls more slowly than fuel flow until best economy is reached in the 0.060–0.065 band; leaner still, SFC rises again.",
+      "correct": "Below 0.067, power falls more slowly than fuel flow until best economy is reached in the 0.060–0.065 band; leaner still, SFC rises again. (The handbook's ranges are approximations: the 0.060 end of this band corresponds to about 16.7:1, marginally beyond the nominal 16:1 lean burn limit stated in the companion item.)",
       "whyOthersAreWrong": {
         "B": "That band is best power, chosen for maximum power per airflow, not economy.",
         "C": "0.083 (12:1) is a rich, maximum-power mixture, not best economy.",
-        "D": "Those ratios are richer than the burnable rich limit region and waste fuel; best economy is 0.060–0.065."
+        "D": "Those ratios (about 9:1 to 10:1 air-fuel) are inside the burnable range but far richer than best economy — they waste fuel; best economy is 0.060–0.065."
       }
     },
     "difficulty": 3,
@@ -1007,7 +1007,7 @@
       }
     ],
     "explanation": {
-      "correct": "The throat has the lowest pressure in the venturi; carburetors operate on the differential between inlet pressure and throat pressure.",
+      "correct": "The throat has the lowest pressure in the venturi; carburetors operate on the differential between inlet pressure and throat pressure. Note: the handbook states the drop as 'proportional to velocity' as a first approximation; strictly, by Bernoulli the pressure drop grows roughly with the square of the velocity.",
       "whyOthersAreWrong": {
         "A": "The relationship is inverse: velocity up, pressure down.",
         "B": "Throat pressure is the lowest, which is why the discharge nozzle is placed there.",
@@ -2639,7 +2639,7 @@
       }
     ],
     "explanation": {
-      "correct": "Nozzle pressure before the individual nozzles rises and falls in direct proportion to flow through the calibrated nozzle jets.",
+      "correct": "Nozzle pressure before the individual nozzles rises and falls in direct proportion to flow through the calibrated nozzle jets. Note: 'direct proportion' is the handbook's simplification; strictly, flow through the calibrated nozzle jets varies with the square root of nozzle pressure (pressure rises roughly with the square of flow), which the calibrated gauge scale accounts for.",
       "whyOthersAreWrong": {
         "A": "If pressure were constant it could not indicate flow; it varies in proportion to flow.",
         "C": "It senses flow-divider/nozzle pressure, not pump outlet pressure.",
@@ -3214,7 +3214,7 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "In a hydromechanical/electronic fuel control system, normal (automatic) operation versus manual mode works as follows:",
+    "stem": "In the hydromechanical/electronic fuel control system described in FAA-H-8083-32B, Chapter 2, normal (automatic) operation versus manual mode works as follows:",
     "options": [
       {
         "id": "A",
@@ -3622,7 +3622,7 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "The FADEC EEC (electronic engine control) on a large turbofan",
+    "stem": "In the FADEC system for a large turbofan described in FAA-H-8083-32B, Chapter 2, the EEC (electronic engine control)",
     "options": [
       {
         "id": "A",

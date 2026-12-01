@@ -902,7 +902,7 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "When an engine fire switch is pulled and rotated to a DISCH position on the transport installation described, the sequence includes",
+    "stem": "When an engine fire switch is pulled and rotated to a DISCH position on the transport installation described in FAA-H-8083-32B, Chapter 9 (Boeing 777 engine fire panel), the sequence includes",
     "options": [
       {
         "id": "A",
@@ -939,7 +939,7 @@
       }
     ],
     "explanation": {
-      "correct": "The described procedure holds the switch at the discharge stop (about one second on the APU procedure), verifies the bottle discharge light, and uses the second position only if the first bottle does not extinguish the fire.",
+      "correct": "Pulling the fire switch stops and isolates the engine (fuel/hydraulic shutoff per the panel logic) and arms the extinguishing system; rotating it to DISCH 1 or DISCH 2 fires that bottle's squib into the nacelle. The bottle discharge light confirms discharge; the other DISCH position fires the second bottle only if the fire persists.",
       "whyOthersAreWrong": {
         "A": "Bottles are fired selectively to the affected engine; the second bottle is a separate, later selection.",
         "C": "Overboard relief discharge is the thermal safety function, not the crew's firefighting action.",
@@ -1110,7 +1110,7 @@
     "options": [
       {
         "id": "A",
-        "text": "moisture in the detection system, which is the most common cause."
+        "text": "moisture in the detection system."
       },
       {
         "id": "B",
@@ -1211,7 +1211,7 @@
       }
     ],
     "explanation": {
-      "correct": "Related maintenance facts in the same section: cartridge service life is calculated from the manufacturer's date stamp (commonly 5 years or more), and new containers usually arrive with cartridge and discharge valve disassembled, to be assembled with the swivel nut against the packing ring gasket before installation.",
+      "correct": "A removed cartridge must not be used in another discharge valve assembly because the distance its contact point protrudes may vary with each unit: a plug indented by a first valve's longer contact point may fail to make continuity with a different valve's shorter contact point, so the cartridge might not fire (FAA-H-8083-32B, Ch. 9).",
       "whyOthersAreWrong": {
         "A": "Removal does not discharge it; the issue is contact geometry and firing continuity.",
         "B": "The stated reason is contact-point protrusion/continuity between specific valve assemblies, not pressure matching.",

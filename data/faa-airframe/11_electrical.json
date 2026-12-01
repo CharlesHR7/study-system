@@ -570,7 +570,7 @@
    },
    {
     "id": "B",
-    "text": "adjusted so their outputs are in phase — reaching positive and negative peaks at the same time."
+    "text": "adjusted so that their terminal voltages are equal, their frequencies are equal, and their outputs are in phase (same phase sequence) — reaching positive and negative peaks at the same time."
    },
    {
     "id": "C",
@@ -599,7 +599,7 @@
    }
   ],
   "explanation": {
-   "correct": "In a parallel system all generators share the loads through the sync bus, so their frequencies must be adjusted and held in phase throughout the flight. A failed generator is simply isolated and flight continues.",
+   "correct": "Before AC generators are paralleled on the sync bus, three conditions must all be met: equal terminal voltage, equal frequency, and outputs in phase with the same phase sequence. Paralleled generators must then hold the same frequency and phase in flight; a failed generator is isolated and flight continues.",
    "whyOthersAreWrong": {
     "A": "Voltage matching alone is insufficient; out-of-phase paralleling can damage the system.",
     "C": "Paralleling is done with the generators supplying the buses through the sync bus, not unloaded.",
@@ -2946,7 +2946,7 @@
   "options": [
    {
     "id": "A",
-    "text": "crosstalk, and the only way to prevent it is to shield the wire."
+    "text": "crosstalk, which can be reduced by shielding the wire (and by separating the runs or using twisted pairs)."
    },
    {
     "id": "B",
@@ -2979,7 +2979,7 @@
    }
   ],
   "explanation": {
-   "correct": "When wires run close enough for their fields to interact in an operating mode that produces coupling, one circuit induces a charge in the other — crosstalk. Shielding the wire is the only prevention.",
+   "correct": "When wires run close enough for their fields to interact in an operating mode that produces coupling, one circuit induces a charge in the other — crosstalk. Shielding is one effective prevention; physical separation of the wire runs and the use of twisted pairs also reduce crosstalk.",
    "whyOthersAreWrong": {
     "B": "Corona is discharge from a high-potential conductor; it is not circuit-to-circuit coupling.",
     "C": "Bonding jumpers do not stop capacitive coupling between adjacent wires.",
