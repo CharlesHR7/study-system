@@ -7,7 +7,7 @@ import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { FAM_COURSES } from '@/lib/fam/courses';
-import { getFamily, licenceProducts } from '@/lib/families';
+import { bundleProduct, getFamily, licenceProducts } from '@/lib/families';
 
 // Famílias do registro único (lib/families) — estágio 0 do Esqueleto
 // da Vitrine: nome, medalhão, rota e o estado live/coming das portas
@@ -60,8 +60,18 @@ export default function ChooserDoors({
   hubValidated: number;
   hubPendingCount?: number;
 }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [state, setState] = useState<StudentState | null>(null);
+
+  const fmtDate = (iso: string | null | undefined) => {
+    if (!iso) return null;
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return null;
+    return new Intl.DateTimeFormat(
+      lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en-CA',
+      { year: 'numeric', month: 'short', day: 'numeric' },
+    ).format(d);
+  };
 
   useEffect(() => {
     let alive = true;
@@ -112,6 +122,53 @@ export default function ChooserDoors({
         ? fill(t('chFamMany'), { count: famOwned })
         : t('chFamFree');
 
+  // Estado real da porta do Logbook — a MESMA derivação de Meus
+  // Planos (estágio 3) sobre o mesmo snapshot: incluído num passe
+  // vigente (diz qual), avulso ativo (diz até quando) ou ainda não.
+  // Sem preço e sem botão de compra na porta — vender é no /pricing,
+  // em Meus Planos e nos cartões de desbloqueio (régua da portaria).
+  const logbookState = (() => {
+    if (!state) return ' ';
+    const now = Date.now();
+    for (const family of [AME, FAA]) {
+      const bundle = bundleProduct(family);
+      for (const p of licenceProducts(family)) {
+        const exp = state.licenseEntitlements?.[p.id];
+        if (exp?.plan === 'premium' && exp.logbook) {
+          if (
+            bundle &&
+            bundle.bundleOf?.includes(p.id) &&
+            state.bundlesOwned.includes(bundle.id)
+          ) {
+            return fill(t('plIncludedIn'), {
+              name: t(family.id === 'ame' ? 'hmPlanBundle' : 'apFaaBundleName'),
+            });
+          }
+          const label =
+            family.id === 'ame' ? LICENCE_LABEL[p.id] : FAA_LICENCE_LABEL[p.id];
+          return fill(t('chLogbookIncluded'), { name: label ?? p.id });
+        }
+      }
+    }
+    if (state.licenseEntitlements?.['logbook']?.plan === 'premium') {
+      return t('chLogbookActive');
+    }
+    let standaloneExpiry: string | null = null;
+    for (const id of AME_PRODUCT_IDS) {
+      const exp = state.licenseEntitlements?.[id];
+      if (
+        exp?.logbookExpiresAt &&
+        (!standaloneExpiry || exp.logbookExpiresAt > standaloneExpiry)
+      ) {
+        standaloneExpiry = exp.logbookExpiresAt;
+      }
+    }
+    if (standaloneExpiry && Date.parse(standaloneExpiry) > now) {
+      return `${t('acnValidUntil')} ${fmtDate(standaloneExpiry)}`;
+    }
+    return t('chLogbookNone');
+  })();
+
   const hubStats = fill(t(hubValidated === 1 ? 'chHubStats1' : 'chHubStatsN'), {
     points: hubPoints,
     validated: hubValidated,
@@ -157,6 +214,21 @@ export default function ChooserDoors({
               {hubPendingCount} {t(hubPendingCount === 1 ? 'chHubWaiting1' : 'chHubWaitingN')}
             </p>
           )}
+        </DoorShell>
+      </Link>
+
+      {/* Logbook — porta da casa (Esqueleto da Vitrine, seção 4):
+          produto transversal (incluído em todo passe ou avulso), por
+          isso mora na fileira da casa, ao lado de FAM e Hub — achável
+          sem passar por licença nenhuma. A porta leva pra entrada do
+          logbook que já existe (/app/logbook); os logbooks em si
+          continuam dentro de cada licença. Sem preço, sem botão de
+          compra: a porta navega e situa. */}
+      <Link href={ROUTES.logbook} className="block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead emblem={<Medallion src="/emblems/logbook.png" alt="Logbook" />} name={t('acnLogbookTitle')} />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chLogbookDesc')}</p>
+          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{logbookState}</p>
         </DoorShell>
       </Link>
 

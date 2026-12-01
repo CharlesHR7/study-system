@@ -139,6 +139,13 @@ export const ROUTES = {
   balloonsHub: '/app/balloons/hub',
 
   // Logbooks
+  // Entrada transversal do logbook: a rota /app/logbook já existe —
+  // é pra lá que as visitas "secas" ao logbook vão hoje (a página
+  // redireciona pra Meus Planos, onde o acesso ao logbook de cada
+  // licença é listado e gerido). A porta do Logbook no saguão
+  // (Esqueleto da Vitrine, seção 4) aponta pra cá; os logbooks em si
+  // continuam morando dentro de cada licença, sem endereço novo.
+  logbook: '/app/logbook',
   mLogbook: '/app/m/logbook',
   eLogbook: '/app/e/logbook',
   sLogbook: '/app/s/logbook',
