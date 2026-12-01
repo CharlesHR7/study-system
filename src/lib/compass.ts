@@ -2767,7 +2767,7 @@ export const COMPASS_WORLDS: CompassWorld[] = [
   {
     key: 'm',
     one: 'ame',
-    emblem: '/emblems/ame.png',
+    emblem: '/emblems/compass.png',
     subjects: [
       {
         key: 'standard-practices',
@@ -2793,7 +2793,7 @@ export const COMPASS_WORLDS: CompassWorld[] = [
   {
     key: 'e',
     one: 'ame',
-    emblem: '/emblems/ame.png',
+    emblem: '/emblems/compass.png',
     subjects: [
       {
         key: 'standard-practices',
@@ -2812,7 +2812,7 @@ export const COMPASS_WORLDS: CompassWorld[] = [
   {
     key: 's',
     one: 'ame',
-    emblem: '/emblems/ame.png',
+    emblem: '/emblems/compass.png',
     subjects: [
       {
         key: 'standard-practices',
@@ -2831,7 +2831,7 @@ export const COMPASS_WORLDS: CompassWorld[] = [
   {
     key: 'balloons',
     one: 'ame',
-    emblem: '/emblems/ame.png',
+    emblem: '/emblems/compass.png',
     subjects: [
       { key: 'bregs', nameKey: 'cpSubjBregs', gateKey: 'balloons.bregs', content: BREGS_BALLOONS },
     ],
@@ -2839,7 +2839,7 @@ export const COMPASS_WORLDS: CompassWorld[] = [
   {
     key: 'regs',
     one: 'ame',
-    emblem: '/emblems/ame.png',
+    emblem: '/emblems/compass.png',
     subjects: [
       { key: 'cars', nameKey: 'cpSubjCars', gateKey: 'regs.core', content: CARS_REGS },
       { key: 'standards', nameKey: 'cpSubjStandards', gateKey: 'regs.core', content: STANDARDS_REGS },
