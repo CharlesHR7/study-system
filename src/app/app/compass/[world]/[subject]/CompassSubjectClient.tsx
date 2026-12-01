@@ -7,10 +7,12 @@ import { Compass, Lock, BookOpen, Check, ArrowLeft } from 'lucide-react';
 import { useLang } from '@/lib/i18n';
 import { compassSubject, compassWorld } from '@/lib/compass';
 import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
-import { ROUTES, licenceUnlockHref } from '@/lib/routes';
+import { ROUTES } from '@/lib/routes';
+import type { CheckoutProduct } from '@/lib/checkoutClient';
+import UnlockCard from '@/components/student/UnlockCard';
 import {
   getStudentState,
-  canAccessModuleFromState,
+  compassSubjectUnlocked,
   type StudentState,
 } from '@/lib/entitlementsClient';
 import SafetyWireDiagram from '@/components/compass/SafetyWireDiagram';
@@ -26,14 +28,34 @@ import BalloonAnatomyDiagram from '@/components/compass/BalloonAnatomyDiagram';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
+// Destino de estudo de cada guia: a MESMA página de módulo que as
+// páginas de licença abrem pra prática/teste (rotas canônicas de
+// lib/routes) — o CTA de fim de guia leva pra lá. REGS separa por
+// assunto (cars/standards) porque os dois guias dividem o gateKey.
+const STUDY_HREF: Record<string, string> = {
+  'm/standard-practices': ROUTES.mStandardPractices,
+  'm/airframe': ROUTES.mAirframe,
+  'm/powerplant': ROUTES.mPowerplant,
+  'e/standard-practices': ROUTES.eStandardPractices,
+  'e/rating-avionics': ROUTES.eRatingAvionics,
+  's/standard-practices': ROUTES.sStandardPractices,
+  's/rating-structures': ROUTES.sRatingStructures,
+  'balloons/bregs': ROUTES.balloonsBregs,
+  'regs/cars': ROUTES.regsCars,
+  'regs/standards': ROUTES.regsStandards,
+};
+
 // Página de um assunto da Bússola (Charles, 30/nov/2026).
-// Modelo de acesso (decisão dele, 30/nov):
+// Modelo de acesso (decisão dele, 30/nov, revista na mesma noite):
 //   - sem conteúdo ainda → estado honesto "em produção" (visível a
 //     qualquer logado; não há conteúdo pra travar);
 //   - amostra (sample) → conteúdo aberto a qualquer logado;
-//   - demais conteúdos → gate do passe da licença, pela MESMA checagem
-//     dos módulos de estudo (canAccessModuleFromState no gateKey).
-//     Travado mostra o gate (o que é + como destravar) — NUNCA o conteúdo.
+//   - demais conteúdos → a Bússola é UM produto da casa: destrava com
+//     QUALQUER passe de licença ativo de QUALQUER família
+//     (compassSubjectUnlocked / hasAnyLicencePass). O gateKey do
+//     assunto só nomeia a licença de origem do guia — é o passe DELA
+//     que a oferta do gate vende, como caminho mais rápido.
+//     Travado mostra o gate (o que é + a oferta) — NUNCA o conteúdo.
 export default function CompassSubjectClient({
   worldKey,
   subjectKey,
@@ -119,7 +141,7 @@ export default function CompassSubjectClient({
   }
 
   const content = subject.content[lang] ?? subject.content.en;
-  const unlocked = subject.sample || canAccessModuleFromState(student, subject.gateKey);
+  const unlocked = compassSubjectUnlocked(student, subject);
 
   if (needsGate && !ready) {
     return (
@@ -132,9 +154,18 @@ export default function CompassSubjectClient({
     );
   }
 
-  // Travado pelo passe: mostra o gate (o que é + como destravar), no
-  // mesmo padrão do EntitlementGuard — o conteúdo NÃO é renderizado.
+  // Travado pelo passe: mostra o gate (o que é + a OFERTA de compra),
+  // no mesmo padrão do EntitlementGuard — o conteúdo NÃO é renderizado.
+  // A oferta é o próprio UnlockCard da licença (mesmo componente, mesmo
+  // registro de preços, mesmo caminho de checkout das páginas de
+  // licença): passe nomeado, preço fundador, UM botão de compra e o
+  // bundle só como linha de texto. Isto SUPERSEDE, SÓ pro gate da
+  // Bússola, a apresentação "linha com cadeado + link de texto" do
+  // estágio 2 do Esqueleto — o Charles testou o fluxo em 30/nov/2026 e
+  // a oferta não ficou clara ("daí ele oferece para o cara comprar —
+  // não ficou claro").
   if (!unlocked) {
+    const licenceId = subject.gateKey.split('.')[0] as CheckoutProduct;
     return (
       <div className="mx-auto max-w-3xl space-y-6">
         {header}
@@ -147,28 +178,30 @@ export default function CompassSubjectClient({
           </CardHeader>
           <CardContent className="space-y-4 text-sm text-[#334155]">
             <p>{t('cpGateBody').replaceAll('{world}', worldName)}</p>
-            {/* Esqueleto, estágio 2 (design 6.3): recurso premium-only
-                se apresenta como linha com cadeado + LINK DE TEXTO pro
-                cartão de desbloqueio da licença — sem botão de venda. */}
-            <p>
-              <Link
-                href={licenceUnlockHref(subject.gateKey.split('.')[0])}
-                className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
-              >
-                {t('ucGateUnlock').replace('{name}', worldName)}
-              </Link>
-            </p>
-            <div className="flex flex-col gap-2 sm:flex-row">
-              <Button
-                asChild
-                variant="outline"
-                className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
-              >
-                <Link href={backHref}>{t('cpBackToCompass')}</Link>
-              </Button>
-            </div>
           </CardContent>
         </Card>
+        <UnlockCard productId={licenceId} />
+        {/* Linha de texto sob a oferta (NUNCA um segundo botão): a
+            Bússola inteira abre com QUALQUER passe de licença — o
+            cartão acima vende o passe da licença de origem do guia,
+            que é o caminho mais rápido. */}
+        <p className="px-1 text-sm text-[#64748b]">
+          <Link
+            href={ROUTES.pricing}
+            className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
+          >
+            {t('cpGateAnyPass')}
+          </Link>
+        </p>
+        <div className="flex flex-col gap-2 sm:flex-row">
+          <Button
+            asChild
+            variant="outline"
+            className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+          >
+            <Link href={backHref}>{t('cpBackToCompass')}</Link>
+          </Button>
+        </div>
       </div>
     );
   }
@@ -281,6 +314,26 @@ export default function CompassSubjectClient({
             className="border border-[#92400e] bg-[#92400e] text-white hover:bg-[#78350f]"
           >
             <Link href={ROUTES.library}>{t('cpOpenLibrary')}</Link>
+          </Button>
+        </CardContent>
+      </Card>
+
+      {/* Passo seguinte (Charles, 30/nov): o guia termina com UMA
+          chamada só — "Teste seus conhecimentos" — pra área de estudo
+          da licença de origem. Aparece pra todo leitor do guia aberto
+          (dono de passe ou não, amostra ou não): é um passo de estudo,
+          não um bloco de venda; sem passe, a própria área de estudo
+          apresenta o limite gratuito e o cartão de desbloqueio. */}
+      <Card className="rounded-[30px] border-[#d7dee8] bg-white">
+        <CardContent className="space-y-4 py-6">
+          <p className="text-sm leading-relaxed text-[#334155]">{t('cpTestLine')}</p>
+          <Button
+            asChild
+            className="w-full border border-[#d97706] bg-[#d97706] font-semibold text-white hover:bg-[#b45309]"
+          >
+            <Link href={STUDY_HREF[`${world.key}/${subject.key}`] ?? backHref}>
+              {t('cpTestCta')}
+            </Link>
           </Button>
         </CardContent>
       </Card>

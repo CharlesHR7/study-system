@@ -10,7 +10,7 @@ import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
 import { ROUTES } from '@/lib/routes';
 import {
   getStudentState,
-  canAccessModuleFromState,
+  hasAnyLicencePass,
   type StudentState,
 } from '@/lib/entitlementsClient';
 
@@ -20,7 +20,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 // a Bússola + o princípio de que ela não substitui o original), DEPOIS o
 // material (a lista de assuntos). Proposta e lista são visíveis a
 // qualquer logado; o conteúdo de cada assunto segue o modelo de acesso
-// (amostra aberta / passe da licença / em produção).
+// (amostra aberta / qualquer passe de licença da casa / em produção).
 export default function CompassWorldClient({ worldKey }: { worldKey: string }) {
   const { t } = useLang();
   const world = compassWorld(worldKey);
@@ -57,7 +57,7 @@ export default function CompassWorldClient({ worldKey }: { worldKey: string }) {
         </span>
       );
     }
-    if (canAccessModuleFromState(student, s.gateKey)) {
+    if (hasAnyLicencePass(student)) {
       return (
         <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700">
           {t('cpGuideAvailable')}

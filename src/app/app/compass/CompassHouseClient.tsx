@@ -15,7 +15,7 @@ import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
 import { ROUTES } from '@/lib/routes';
 import {
   getStudentState,
-  canAccessModuleFromState,
+  hasAnyLicencePass,
   type StudentState,
 } from '@/lib/entitlementsClient';
 
@@ -60,7 +60,7 @@ export default function CompassHouseClient() {
         </span>
       );
     }
-    if (canAccessModuleFromState(student, s.gateKey)) {
+    if (hasAnyLicencePass(student)) {
       return (
         <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700">
           {t('cpGuideAvailable')}

@@ -125,6 +125,57 @@ export function hasLicenseFromState(state: StudentState | null, licenseId: strin
   return !!state.licenseEntitlements?.[id];
 }
 
+/**
+ * IDs de licença cujo PASSE conta como "passe de licença" da casa —
+ * AME (m/e/s/balloons/regs), FAA (as 3 provas) e ANAC (os 4 módulos).
+ * EASA entra nesta lista quando existir. FAM (linhas fam-*) e o
+ * logbook avulso NÃO são passes de licença: são linhas de produto
+ * separadas e não contam aqui.
+ */
+export const LICENCE_PASS_IDS = [
+  'm',
+  'e',
+  's',
+  'balloons',
+  'regs',
+  'faa-general',
+  'faa-airframe',
+  'faa-powerplant',
+  'anac-basico',
+  'anac-cel',
+  'anac-gmp',
+  'anac-avi',
+] as const;
+
+/**
+ * A Bússola é UM produto da casa (decisão do Charles, 30/nov/2026 —
+ * "comprou qualquer agência fica tudo liberado"): quem tem QUALQUER
+ * passe de licença ativo, de QUALQUER família, destrava a Bússola
+ * inteira, em todos os mundos. O payload do servidor já dobra a
+ * vigência no plano (passe vencido chega como 'basic'), então
+ * plan === 'premium' significa passe ativo — compra única ou mensal.
+ */
+export function hasAnyLicencePass(state: StudentState | null): boolean {
+  if (!state) return false;
+  return LICENCE_PASS_IDS.some(
+    (id) => state.licenseEntitlements?.[id]?.plan === 'premium',
+  );
+}
+
+/**
+ * Desbloqueio de um assunto da Bússola: amostra aberta a qualquer
+ * logado, ou qualquer passe de licença ativo (hasAnyLicencePass).
+ * O gateKey do assunto continua nomeando a licença de origem do guia
+ * (é ela que a oferta do gate vende) — o ACESSO não depende mais dele.
+ */
+export function compassSubjectUnlocked(
+  state: StudentState | null,
+  subject: { sample?: boolean } | null | undefined,
+): boolean {
+  if (subject?.sample) return true;
+  return hasAnyLicencePass(state);
+}
+
 export function canAccessModuleFromState(state: StudentState | null, moduleKey: string): boolean {
   if (!state) return false;
 
