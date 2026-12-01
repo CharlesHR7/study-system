@@ -91,6 +91,7 @@ export interface RawQuestion {
   };
 
   difficulty?: number;
+  sheetIds?: string[];
   tags?: string[];
   status?: 'draft' | 'validated' | 'published';
   version?: number;

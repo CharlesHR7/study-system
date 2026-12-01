@@ -30,6 +30,9 @@
    }
   ],
   "difficulty": 1,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-001",
   "stem": "A driving gear with 15 teeth turns at 1,800 rpm and drives a gear with 45 teeth. At what speed does the driven gear turn?",
   "options": [
@@ -91,6 +94,9 @@
    }
   ],
   "difficulty": 1,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-002",
   "stem": "36 is what percentage of 144?",
   "options": [
@@ -152,6 +158,9 @@
    }
   ],
   "difficulty": 2,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-003",
   "stem": "What is the area of a circular inspection opening with a radius of 4 inches?",
   "options": [
@@ -213,6 +222,9 @@
    }
   ],
   "difficulty": 1,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-004",
   "stem": "A dimension is given as 3.75 inches. What is this dimension in millimetres?",
   "options": [
@@ -274,6 +286,9 @@
    }
   ],
   "difficulty": 2,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-005",
   "stem": "A component weighs 200 lb. What is its mass in kilograms?",
   "options": [
@@ -335,6 +350,9 @@
    }
   ],
   "difficulty": 2,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-006",
   "stem": "An oil temperature reads 104 degrees Fahrenheit. What is this temperature in degrees Celsius?",
   "options": [
@@ -392,12 +410,15 @@
     "area": "Standard Practices",
     "topic": "1.0",
     "locator": "Physics chapter",
-    "note": "Average velocity = distance / time."
+    "note": "Average speed = distance / time. Velocity is speed in a particular direction; with distance only and no direction given, the quantity calculated is speed."
    }
   ],
   "difficulty": 1,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-007",
-  "stem": "An aircraft covers 360 km in 4 hours at a steady speed. What is its average velocity?",
+  "stem": "An aircraft covers 360 km in 4 hours at a steady speed. What is its average speed?",
   "options": [
    {
     "id": "A",
@@ -418,7 +439,7 @@
   ],
   "correctOptionId": "A",
   "explanation": {
-   "correct": "Velocity = distance / time = 360 / 4 = 90 km/h.",
+   "correct": "Speed = distance / time = 360 / 4 = 90 km/h.",
    "whyOthersAreWrong": {
     "B": "1,440 km/h multiplies distance by time instead of dividing.",
     "C": "45 km/h divides by 8 hours instead of the given 4 hours.",
@@ -457,6 +478,9 @@
    }
   ],
   "difficulty": 2,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-008",
   "stem": "A test cart accelerates uniformly from rest to 24 m/s in 8 seconds. What is its acceleration?",
   "options": [
@@ -518,6 +542,10 @@
    }
   ],
   "difficulty": 2,
+  "sheetIds": [
+   "C01",
+   "C13"
+  ],
   "id": "SP-010-009",
   "stem": "A fitting carries a tensile load of 9,000 lb over a cross-sectional area of 2.5 square inches. What is the unit stress?",
   "options": [
@@ -571,14 +599,18 @@
   "version": 1,
   "references": [
    {
-    "doc": "FAA-H-8083-30B",
+    "doc": "TP 14038E",
     "area": "Standard Practices",
     "topic": "1.0",
-    "locator": "Physics chapter",
-    "note": "Strain = change in length / original length; it has no unit."
+    "locator": "Section 1.4, Stress and strain",
+    "note": "Strain = change in length / original length; it has no unit. TC scope formulation (TP 14038E 1.4); FAA-H-8083-30B Ch. 5 defines strain qualitatively only and does not print this ratio."
    }
   ],
   "difficulty": 3,
+  "sheetIds": [
+   "C01",
+   "C13"
+  ],
   "id": "SP-010-010",
   "stem": "A tie rod 30 inches long stretches by 0.06 inch under load. What is the strain in the rod?",
   "options": [
@@ -640,6 +672,9 @@
    }
   ],
   "difficulty": 1,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-011",
   "stem": "A mechanic lifts a 75 lb component straight up by 20 feet. How much work is done against gravity?",
   "options": [
@@ -701,6 +736,9 @@
    }
   ],
   "difficulty": 3,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-012",
   "stem": "A hoist does 99,000 ft-lb of work in 3 minutes. What is its power output in horsepower?",
   "options": [
@@ -762,6 +800,9 @@
    }
   ],
   "difficulty": 1,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-013",
   "stem": "A sample of material has a mass of 500 g and a volume of 250 cubic centimetres. What is its density?",
   "options": [
@@ -819,37 +860,40 @@
     "area": "Standard Practices",
     "topic": "1.0",
     "locator": "Physics chapter",
-    "note": "Boyle's law at constant temperature: P1 x V1 = P2 x V2."
+    "note": "Boyle's law at constant temperature: P1 x V1 = P2 x V2, with pressures in absolute terms (psia)."
    }
   ],
   "difficulty": 2,
+  "sheetIds": [
+   "C01"
+  ],
   "id": "SP-010-014",
-  "stem": "A gas at constant temperature has a pressure of 20 psi and a volume of 6 litres. The volume is reduced to 3 litres. What is the new pressure?",
+  "stem": "A gas at constant temperature has an absolute pressure of 20 psia and a volume of 6 litres. The volume is reduced to 3 litres. What is the new absolute pressure?",
   "options": [
    {
     "id": "A",
-    "text": "10 psi"
+    "text": "10 psia"
    },
    {
     "id": "B",
-    "text": "23 psi"
+    "text": "23 psia"
    },
    {
     "id": "C",
-    "text": "40 psi"
+    "text": "40 psia"
    },
    {
     "id": "D",
-    "text": "120 psi"
+    "text": "120 psia"
    }
   ],
   "correctOptionId": "C",
   "explanation": {
-   "correct": "By Boyle's law, P2 = P1 x V1 / V2 = 20 x 6 / 3 = 40 psi. Halving the volume doubles the pressure.",
+   "correct": "By Boyle's law, P2 = P1 x V1 / V2 = 20 x 6 / 3 = 40 psia. Boyle's law uses absolute pressure. Halving the volume doubles the pressure.",
    "whyOthersAreWrong": {
-    "A": "10 psi halves the pressure, but pressure rises when volume falls at constant temperature.",
-    "B": "23 psi adds the volume change to the pressure; Boyle's law is a multiplication and division.",
-    "D": "120 psi is P1 x V1 with no division by the new volume."
+    "A": "10 psia halves the pressure, but pressure rises when volume falls at constant temperature.",
+    "B": "23 psia adds the volume change to the pressure; Boyle's law is a multiplication and division.",
+    "D": "120 psia is P1 x V1 with no division by the new volume."
    }
   }
  },
@@ -880,10 +924,14 @@
     "area": "Standard Practices",
     "topic": "1.0",
     "locator": "Physics chapter",
-    "note": "Standard sea-level temperature is 15 degrees Celsius and the standard lapse rate is about 1.98 degrees Celsius per 1,000 ft."
+    "note": "Standard sea-level temperature is 15 degrees Celsius (FAA-H-8083-30B, Physics chapter). The standard lapse rate of about 1.98 degrees Celsius per 1,000 ft is a TC-scope value; it is not printed in FAA-H-8083-30B."
    }
   ],
   "difficulty": 3,
+  "sheetIds": [
+   "C01",
+   "C13"
+  ],
   "id": "SP-010-015",
   "stem": "Using the standard lapse rate of 1.98 degrees Celsius per 1,000 ft and a sea-level temperature of 15 degrees Celsius, what is the standard temperature at 6,000 ft?",
   "options": [
