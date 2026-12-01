@@ -114,6 +114,9 @@ export const ROUTES = {
   // Bússola / Compass: guias ilustrados por assunto (agência → licença →
   // assunto). Incluída no passe da licença; piloto de Standard Practices
   // da Licença M é amostra aberta. Ver lib/compass.ts.
+  // Índice da CASA (30/nov/2026): o resumão das 4 áreas universais —
+  // camada por cima dos mundos, sem substituir nenhum.
+  compass: '/app/compass',
   compassWorld: (world: string) => `/app/compass/${world}` as const,
   compassSubject: (world: string, subject: string) =>
     `/app/compass/${world}/${subject}` as const,

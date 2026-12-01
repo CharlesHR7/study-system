@@ -266,6 +266,22 @@ export default function ChooserDoors({
         </DoorShell>
       </Link>
 
+      {/* Compass — porta da casa (Charles, 30/nov/2026): o resumão das
+          4 áreas universais (General/Básico, Powerplant, Airframe,
+          Avionics) mora no nível do Hangar porque o conhecimento é o
+          mesmo em todas as agências — só o nome muda. A porta leva pro
+          índice da casa (/app/compass), que aponta pros guias
+          canônicos dentro dos mundos; as Bússolas por licença e seus
+          cartões de entrada continuam onde estão. Sem preço e sem
+          botão de compra: a porta navega e situa. */}
+      <Link href={ROUTES.compass} className="block transition hover:-translate-y-0.5">
+        <DoorShell>
+          <DoorHead emblem={<Medallion src="/emblems/compass.png" alt="Compass" />} name={t('cpTitle')} />
+          <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chCompassDesc')}</p>
+          <p className="mt-3 text-sm font-semibold text-[#0d213f]">{t('chCompassState')}</p>
+        </DoorShell>
+      </Link>
+
       {/* FAA One — no ar (30/nov/2026) */}
       <Link href={FAA.homeRoute ?? ROUTES.faa} className="block transition hover:-translate-y-0.5">
         <DoorShell>
