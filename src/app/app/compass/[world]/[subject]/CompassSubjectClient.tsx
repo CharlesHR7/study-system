@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Compass, Lock, BookOpen, Check, ArrowLeft } from 'lucide-react';
+import { Compass, Lock, BookOpen, Check, ArrowLeft, ArrowRight } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import { compassSubject, compassWorld } from '@/lib/compass';
@@ -25,25 +25,18 @@ import ElectricalDistributionDiagram from '@/components/compass/ElectricalDistri
 import DataBusDiagram from '@/components/compass/DataBusDiagram';
 import BalloonAnatomyDiagram from '@/components/compass/BalloonAnatomyDiagram';
 
+import { FAMILIES, minOneTimeFounding } from '@/lib/families';
+
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
-// Destino de estudo de cada guia: a MESMA página de módulo que as
-// páginas de licença abrem pra prática/teste (rotas canônicas de
-// lib/routes) — o CTA de fim de guia leva pra lá. REGS separa por
-// assunto (cars/standards) porque os dois guias dividem o gateKey.
-const STUDY_HREF: Record<string, string> = {
-  'm/standard-practices': ROUTES.mStandardPractices,
-  'm/airframe': ROUTES.mAirframe,
-  'm/powerplant': ROUTES.mPowerplant,
-  'e/standard-practices': ROUTES.eStandardPractices,
-  'e/rating-avionics': ROUTES.eRatingAvionics,
-  's/standard-practices': ROUTES.sStandardPractices,
-  's/rating-structures': ROUTES.sRatingStructures,
-  'balloons/bregs': ROUTES.balloonsBregs,
-  'regs/cars': ROUTES.regsCars,
-  'regs/standards': ROUTES.regsStandards,
-};
+// Famílias de LICENÇA vivas pras escolhas do fim do guia — vêm do
+// registro único (lib/families): só status 'live' com home própria.
+// FAM One fica fora (é linha de cursos, não de licenças); quando o
+// EASA virar 'live' e ganhar homeRoute, ele entra aqui sozinho.
+const TEST_FAMILIES = FAMILIES.filter(
+  (f) => f.id !== 'fam' && f.status === 'live' && !!f.homeRoute,
+);
 
 // Página de um assunto da Bússola (Charles, 30/nov/2026).
 // Modelo de acesso (decisão dele, 30/nov, revista na mesma noite):
@@ -318,23 +311,51 @@ export default function CompassSubjectClient({
         </CardContent>
       </Card>
 
-      {/* Passo seguinte (Charles, 30/nov): o guia termina com UMA
-          chamada só — "Teste seus conhecimentos" — pra área de estudo
-          da licença de origem. Aparece pra todo leitor do guia aberto
-          (dono de passe ou não, amostra ou não): é um passo de estudo,
-          não um bloco de venda; sem passe, a própria área de estudo
-          apresenta o limite gratuito e o cartão de desbloqueio. */}
+      {/* Fechamento do guia (Charles, 30/nov): uma PERGUNTA e as
+          escolhas por agência — o conhecimento é o mesmo em todo
+          lugar, o que muda é a prova. Cada escolha leva à home da
+          família: quem tem o passe vai direto estudar; quem não tem
+          encontra lá o cartão de desbloqueio da família. NENHUM
+          checkout aqui, e nenhum destino único de licença de origem.
+          Aparece pra todo leitor do guia aberto, amostra incluída —
+          na amostra, este bloco é o passo do funil. */}
       <Card className="rounded-[30px] border-[#d7dee8] bg-white">
-        <CardContent className="space-y-4 py-6">
+        <CardHeader className="pb-2">
+          <CardTitle className="text-base text-[#0d213f]">{t('cpTestTitle')}</CardTitle>
+        </CardHeader>
+        <CardContent className="space-y-4">
           <p className="text-sm leading-relaxed text-[#334155]">{t('cpTestLine')}</p>
-          <Button
-            asChild
-            className="w-full border border-[#d97706] bg-[#d97706] font-semibold text-white hover:bg-[#b45309]"
-          >
-            <Link href={STUDY_HREF[`${world.key}/${subject.key}`] ?? backHref}>
-              {t('cpTestCta')}
-            </Link>
-          </Button>
+          <div className="space-y-3">
+            {TEST_FAMILIES.map((f) => {
+              // "A partir de" fundador da família — a MESMA conta do
+              // /pricing (minOneTimeFounding sobre o registro), pra o
+              // leitor escolher já sabendo o preço, sem descobrir
+              // depois do clique.
+              const from = minOneTimeFounding(f);
+              return (
+                <Link key={f.id} href={f.homeRoute!} className="block">
+                  <div className="flex items-center gap-3 rounded-2xl border border-[#d7dee8] bg-white px-4 py-3 transition-all hover:bg-[#f7f8fa] hover:shadow-md">
+                    <img
+                      src={f.emblem}
+                      alt=""
+                      className="h-8 w-8 shrink-0 rounded-full object-contain"
+                    />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-semibold text-[#0d213f]">
+                        {f.name}
+                      </span>
+                      {from ? (
+                        <span className="block truncate text-xs text-[#64748b]">
+                          {t('pvPassesFrom').replace('{price}', from)}
+                        </span>
+                      ) : null}
+                    </span>
+                    <ArrowRight className="h-4 w-4 shrink-0 text-[#64748b]" />
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
         </CardContent>
       </Card>
     </div>
