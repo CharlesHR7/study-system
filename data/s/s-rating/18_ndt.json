@@ -162,16 +162,16 @@
   "stem": "What is the major limitation of penetrant inspection?",
   "options": [
    {
+    "id": "C",
+    "text": "It can detect only discontinuities that are open to the surface"
+   },
+   {
     "id": "A",
     "text": "It works only on ferromagnetic materials"
    },
    {
     "id": "B",
     "text": "It requires a couplant to transmit energy into the part"
-   },
-   {
-    "id": "C",
-    "text": "It can detect only discontinuities that are open to the surface"
    },
    {
     "id": "D",
@@ -290,16 +290,16 @@
   "stem": "Magnetic particle inspection can be used only on which type of material?",
   "options": [
    {
-    "id": "A",
-    "text": "Ferro-magnetic materials such as iron and steel"
-   },
-   {
     "id": "B",
     "text": "Any electrically conductive material, including aluminum"
    },
    {
     "id": "C",
     "text": "Nonporous nonmetal materials only"
+   },
+   {
+    "id": "A",
+    "text": "Ferro-magnetic materials such as iron and steel"
    },
    {
     "id": "D",
@@ -358,12 +358,12 @@
     "text": "Accept the part, because one magnetization covers all directions"
    },
    {
-    "id": "B",
-    "text": "Reposition the magnet to the best advantage and recheck, usually with two shots 90 degrees apart, demagnetizing between shots when field direction changes unless the next shot is at least 10 percent stronger"
-   },
-   {
     "id": "C",
     "text": "Switch to penetrant and abandon magnetic particle inspection in all cases"
+   },
+   {
+    "id": "B",
+    "text": "Reposition the magnet to the best advantage and recheck, usually with two shots 90 degrees apart, demagnetizing between shots when field direction changes unless the next shot is at least 10 percent stronger"
    },
    {
     "id": "D",
@@ -426,12 +426,12 @@
     "text": "It must be left magnetized to protect it from corrosion"
    },
    {
-    "id": "C",
-    "text": "It must be demagnetized after the test"
-   },
-   {
     "id": "D",
     "text": "It must be coated with couplant"
+   },
+   {
+    "id": "C",
+    "text": "It must be demagnetized after the test"
    }
   ],
   "correctOptionId": "C",
@@ -490,12 +490,12 @@
     "text": "Sound reflected from the flaw returns to the same transducer"
    },
    {
-    "id": "C",
-    "text": "Penetrant bleeds out of the flaw under developer"
-   },
-   {
     "id": "D",
     "text": "The flaw or thickness change influences the flow of eddy currents and changes the impedance of the coil, which the instrument displays"
+   },
+   {
+    "id": "C",
+    "text": "Penetrant bleeds out of the flaw under developer"
    }
   ],
   "correctOptionId": "D",
@@ -546,12 +546,12 @@
   "stem": "Which statement about eddy current inspection of aircraft structure is correct?",
   "options": [
    {
-    "id": "A",
-    "text": "It can usually be performed without removing surface coatings such as primer, paint, and anodic films, and is well suited to small localized areas where crack initiation is suspected"
-   },
-   {
     "id": "B",
     "text": "It requires stripping all paint before any inspection can begin"
+   },
+   {
+    "id": "A",
+    "text": "It can usually be performed without removing surface coatings such as primer, paint, and anodic films, and is well suited to small localized areas where crack initiation is suspected"
    },
    {
     "id": "C",
@@ -610,12 +610,12 @@
   "stem": "A technician is setting up an eddy current surface-crack inspection. What is required for calibration of the test equipment?",
   "options": [
    {
-    "id": "A",
-    "text": "A film badge and a radiation survey meter"
-   },
-   {
     "id": "B",
     "text": "A reference standard made from the same material as that to be tested, containing known flaws or cracks"
+   },
+   {
+    "id": "A",
+    "text": "A film badge and a radiation survey meter"
    },
    {
     "id": "C",
@@ -682,12 +682,12 @@
     "text": "Pulse-echo and through-transmission are identical in sensitivity and setup"
    },
    {
-    "id": "C",
-    "text": "Pulse-echo uses a transducer to both transmit and receive, while through-transmission uses two transducers and is less sensitive to small defects than pulse-echo"
-   },
-   {
     "id": "D",
     "text": "Through-transmission needs no second transducer because the back surface acts as the receiver"
+   },
+   {
+    "id": "C",
+    "text": "Pulse-echo uses a transducer to both transmit and receive, while through-transmission uses two transducers and is less sensitive to small defects than pulse-echo"
    }
   ],
   "correctOptionId": "C",
@@ -746,12 +746,12 @@
     "text": "To demagnetize the part after inspection"
    },
    {
-    "id": "C",
-    "text": "To make the part electrically conductive"
-   },
-   {
     "id": "D",
     "text": "Because ultrasonic energy will not travel through air; the couplant couples the transducer to the test piece"
+   },
+   {
+    "id": "C",
+    "text": "To make the part electrically conductive"
    }
   ],
   "correctOptionId": "D",
@@ -802,10 +802,6 @@
   "stem": "A composite structure is suspected of having separation between its layers in service. Which method does the source identify as the primary method for detecting this condition?",
   "options": [
    {
-    "id": "A",
-    "text": "Ultrasonic inspection, for delamination in composite structures"
-   },
-   {
     "id": "B",
     "text": "Magnetic particle inspection, because composites are ferro-magnetic"
    },
@@ -816,6 +812,10 @@
    {
     "id": "D",
     "text": "Penetrant inspection, because delamination is always open to the surface"
+   },
+   {
+    "id": "A",
+    "text": "Ultrasonic inspection, for delamination in composite structures"
    }
   ],
   "correctOptionId": "A",
@@ -934,12 +934,12 @@
     "text": "Neither method can detect any internal flaw"
    },
    {
-    "id": "B",
-    "text": "Radiography is more effective for planar flaws and ultrasonic for non-planar flaws"
-   },
-   {
     "id": "C",
     "text": "Radiography is more effective when flaws are not planar, while ultrasonic is more effective when flaws are planar"
+   },
+   {
+    "id": "B",
+    "text": "Radiography is more effective for planar flaws and ultrasonic for non-planar flaws"
    },
    {
     "id": "D",
@@ -994,6 +994,10 @@
   "stem": "In tap testing of a bonded or laminated surface, what response is considered unacceptable, and what is a stated limit of the method?",
   "options": [
    {
+    "id": "D",
+    "text": "A 'flat' or 'dead' response; it is limited to relatively shallow defects in skins less than .080 inch thick"
+   },
+   {
     "id": "A",
     "text": "A ringing response; it can evaluate skins of any thickness from one side"
    },
@@ -1004,10 +1008,6 @@
    {
     "id": "C",
     "text": "No response at all; it requires two transducers"
-   },
-   {
-    "id": "D",
-    "text": "A 'flat' or 'dead' response; it is limited to relatively shallow defects in skins less than .080 inch thick"
    }
   ],
   "correctOptionId": "D",
@@ -1058,16 +1058,16 @@
   "stem": "An inspector must choose an NDI method for a critical structural part where a small defect could cause catastrophic failure, but the manufacturer has not specified a method. What should guide the selection?",
   "options": [
    {
-    "id": "A",
-    "text": "Use a more sensitive NDI method, considering the critical nature of the component, the type, location and orientation of the defect sought, and the required inspection sensitivity"
-   },
-   {
     "id": "B",
     "text": "Always use visual inspection alone because it is the cheapest method"
    },
    {
     "id": "C",
     "text": "Choose the fastest method regardless of defect size or part criticality"
+   },
+   {
+    "id": "A",
+    "text": "Use a more sensitive NDI method, considering the critical nature of the component, the type, location and orientation of the defect sought, and the required inspection sensitivity"
    },
    {
     "id": "D",

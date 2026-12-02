@@ -34,16 +34,16 @@
   "stem": "Approximately what percentage of all NDI procedures on aircraft are accomplished by direct visual methods?",
   "options": [
    {
-    "id": "A",
-    "text": "About 80 percent"
-   },
-   {
     "id": "B",
     "text": "About 20 percent"
    },
    {
     "id": "C",
     "text": "About 50 percent"
+   },
+   {
+    "id": "A",
+    "text": "About 80 percent"
    },
    {
     "id": "D",
@@ -166,12 +166,12 @@
     "text": "Discontinuities in ferromagnetic materials"
    },
    {
-    "id": "B",
-    "text": "Discontinuities that are open to the surface"
-   },
-   {
     "id": "C",
     "text": "Flaws that are completely internal"
+   },
+   {
+    "id": "B",
+    "text": "Discontinuities that are open to the surface"
    },
    {
     "id": "D",
@@ -226,16 +226,16 @@
   "stem": "Tap testing is a quick method used to detect:",
   "options": [
    {
+    "id": "C",
+    "text": "Delamination or debonding in an accessible surface"
+   },
+   {
     "id": "A",
     "text": "Subsurface cracks in thick steel forgings"
    },
    {
     "id": "B",
     "text": "Loss of metal from corrosion on inner surfaces"
-   },
-   {
-    "id": "C",
-    "text": "Delamination or debonding in an accessible surface"
    },
    {
     "id": "D",
@@ -290,12 +290,12 @@
   "stem": "During an eddy current inspection, a crack in the test piece is detected because the flaw:",
   "options": [
    {
-    "id": "A",
-    "text": "Influences the flow of the eddy currents and changes the impedance of the test coil"
-   },
-   {
     "id": "B",
     "text": "Attracts magnetic particles to the leakage field at the surface"
+   },
+   {
+    "id": "A",
+    "text": "Influences the flow of the eddy currents and changes the impedance of the test coil"
    },
    {
     "id": "C",
@@ -358,16 +358,16 @@
     "text": "Ultrasonic is more effective when flaws are not planar, and radiography when flaws are planar"
    },
    {
+    "id": "D",
+    "text": "Radiography is more effective when the flaws are not planar, while ultrasonic is more effective when flaws are planar"
+   },
+   {
     "id": "B",
     "text": "Neither method can detect flaws located well below the surface"
    },
    {
     "id": "C",
     "text": "Radiography is limited to ferromagnetic materials, while ultrasonic is not"
-   },
-   {
-    "id": "D",
-    "text": "Radiography is more effective when the flaws are not planar, while ultrasonic is more effective when flaws are planar"
    }
   ],
   "correctOptionId": "D",
@@ -422,12 +422,12 @@
     "text": "One transducer both sends and receives the sound"
    },
    {
-    "id": "B",
-    "text": "Two transducers are used — one to generate and one to receive — and the method is less sensitive to small defects than pulse-echo"
-   },
-   {
     "id": "C",
     "text": "No couplant is required because the sound travels through air"
+   },
+   {
+    "id": "B",
+    "text": "Two transducers are used — one to generate and one to receive — and the method is less sensitive to small defects than pulse-echo"
    },
    {
     "id": "D",
@@ -482,16 +482,16 @@
   "stem": "Under ATA Specification 105, one route to NDT Level III certification is:",
   "options": [
    {
+    "id": "C",
+    "text": "Graduation from a 4-year college or university with a degree in engineering or science, plus 1 year of NDT experience in an assignment comparable to Level II"
+   },
+   {
     "id": "A",
     "text": "A vision and color perception examination only"
    },
    {
     "id": "B",
     "text": "An FAA Airframe and Powerplant certificate with no further examination"
-   },
-   {
-    "id": "C",
-    "text": "Graduation from a 4-year college or university with a degree in engineering or science, plus 1 year of NDT experience in an assignment comparable to Level II"
    },
    {
     "id": "D",
@@ -550,16 +550,16 @@
     "text": "Penetrant inspection, because it is more sensitive than magnetic particle"
    },
    {
+    "id": "D",
+    "text": "Low-frequency eddy current inspection, which can usually be performed without removing surface coatings such as primer, paint, and anodic films"
+   },
+   {
     "id": "B",
     "text": "Tap testing with a 2-ounce hammer"
    },
    {
     "id": "C",
     "text": "Magnetic particle inspection through the paint film"
-   },
-   {
-    "id": "D",
-    "text": "Low-frequency eddy current inspection, which can usually be performed without removing surface coatings such as primer, paint, and anodic films"
    }
   ],
   "correctOptionId": "D",
@@ -610,10 +610,6 @@
   "stem": "A tight crack is suspected inside a thick section. A single radiograph is taken with the radiation beam perpendicular to the crack plane and shows no indication. What is the correct conclusion?",
   "options": [
    {
-    "id": "A",
-    "text": "No conclusion can be drawn from that exposure: radiography can detect a crack only when it is essentially along the axis of the radiation beam, so the part must be re-oriented (or another method used)"
-   },
-   {
     "id": "B",
     "text": "The part is serviceable, because radiography detects all internal flaws"
    },
@@ -624,6 +620,10 @@
    {
     "id": "D",
     "text": "The crack must be a delamination, because delaminations are the easiest flaw for radiography to detect"
+   },
+   {
+    "id": "A",
+    "text": "No conclusion can be drawn from that exposure: radiography can detect a crack only when it is essentially along the axis of the radiation beam, so the part must be re-oriented (or another method used)"
    }
   ],
   "correctOptionId": "A",
