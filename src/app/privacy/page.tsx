@@ -14,7 +14,7 @@ import { getSessionUser } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
-const LAST_UPDATED = '2026-01-01';
+const LAST_UPDATED = '2026-12-01';
 
 export default async function PrivacyPage() {
   // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).
@@ -151,7 +151,7 @@ export default async function PrivacyPage() {
               </h2>
               <p>
                 <T k="pvS8P1" />{' '}
-                <span className="font-medium text-[#0d213f]">privacy@ameone.app</span>
+                <span className="font-medium text-[#0d213f]">privacy@hangar101.app</span>
               </p>
             </section>
 

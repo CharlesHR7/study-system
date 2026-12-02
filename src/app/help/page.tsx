@@ -29,6 +29,11 @@ import {
 
 const MODULES: { value: string; labelKey: DictKey }[] = [
   { value: 'General', labelKey: 'hpModGeneral' },
+  { value: 'FAA One', labelKey: 'hpModFaa' },
+  { value: 'ANAC One', labelKey: 'hpModAnac' },
+  { value: 'FAM One', labelKey: 'hpModFam' },
+  { value: 'Hub One', labelKey: 'hpModHub' },
+  { value: 'Compass', labelKey: 'hpModCompass' },
   { value: 'Study / Practice / Test', labelKey: 'hpModModes' },
   { value: 'CARs / REGS', labelKey: 'hpModRegs' },
   { value: 'Standard Practices', labelKey: 'hpModStd' },
@@ -44,19 +49,25 @@ const MODULES: { value: string; labelKey: DictKey }[] = [
 export default function HelpPage() {
   const { t } = useLang();
   const { href: backHref, toLobby } = useSessionBack();
-  const supportEmail = 'support@ameone.app';
+  const supportEmail = 'support@hangar101.app';
 
   const [subject, setSubject] = useState('');
   const [desc, setDesc] = useState('');
   const [module, setModule] = useState('General');
   const [userEmail, setUserEmail] = useState('');
+  const [website, setWebsite] = useState(''); // honeypot anti-spam
 
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
+  const [error, setError] = useState(false);
 
   const canSend = useMemo(() => {
-    return subject.trim().length >= 3 && desc.trim().length >= 10;
-  }, [subject, desc]);
+    return (
+      subject.trim().length >= 3 &&
+      desc.trim().length >= 10 &&
+      /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(userEmail.trim())
+    );
+  }, [subject, desc, userEmail]);
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -64,12 +75,29 @@ export default function HelpPage() {
 
     setSending(true);
     setSent(false);
+    setError(false);
 
-    // UI-only: simulate sending (no backend yet)
-    await new Promise((r) => setTimeout(r, 700));
-
-    setSending(false);
-    setSent(true);
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          kind: 'support',
+          subject: subject.trim(),
+          module,
+          email: userEmail.trim(),
+          message: desc.trim(),
+          website,
+        }),
+      });
+      const j = await res.json().catch(() => ({}));
+      if (!res.ok || !j?.ok) throw new Error('send failed');
+      setSent(true);
+    } catch {
+      setError(true);
+    } finally {
+      setSending(false);
+    }
   }
 
   return (
@@ -205,6 +233,16 @@ export default function HelpPage() {
             </CardHeader>
             <CardContent className="space-y-3">
               <form onSubmit={handleSubmit} className="space-y-3">
+                {/* Honeypot anti-spam: invisível para pessoas */}
+                <input
+                  type="text"
+                  value={website}
+                  onChange={(e) => setWebsite(e.target.value)}
+                  className="hidden"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                />
                 <div className="space-y-1">
                   <div className="text-xs text-[#64748b]">{t('hpSubject')}</div>
                   <Input
@@ -275,6 +313,12 @@ export default function HelpPage() {
                   <div className="callout-green text-sm text-[#0d213f] flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#334155]" />
                     {t('hpSent')}
+                  </div>
+                )}
+
+                {error && (
+                  <div className="text-sm text-red-600">
+                    {t('hpError')}
                   </div>
                 )}
               </form>

@@ -14,7 +14,7 @@ import { getSessionUser } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
-const LAST_UPDATED = '2026-01-01';
+const LAST_UPDATED = '2026-12-01';
 
 export default async function TermsPage() {
   // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).
