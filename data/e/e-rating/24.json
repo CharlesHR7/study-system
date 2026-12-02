@@ -4399,19 +4399,19 @@
   "options": [
    {
     "id": "B",
-    "text": "The transmitter produces more power at altitude, where the colder, thinner air lets the output stage run more efficiently and push the signal farther."
+    "text": "The transmitter produces more power at altitude, where the colder, thinner air lets the output stage run more efficiently and push the signal farther than the same transmitter can manage at sea level."
    },
    {
     "id": "C",
-    "text": "VHF travels in near-straight lines, so a higher antenna extends the radio horizon: range in nautical miles is roughly 1.23 times the square root of height in feet to a ground station."
+    "text": "VHF travels primarily by line of sight, so climbing increases the aircraft's radio horizon. Under the standard 4/3-Earth refraction model, the radio horizon between two stations is approximately 1.23 × (√hTX + √hRX) nautical miles, with both antenna heights expressed in feet."
    },
    {
     "id": "D",
-    "text": "At high altitude the aircraft's VHF signals begin to reflect off the ionosphere and bounce back down, reaching ground stations far beyond the horizon."
+    "text": "At high altitude the aircraft's VHF signals begin to reflect off the ionosphere and bounce back down, reaching ground stations far beyond the horizon, much as HF signals skip between distant points."
    },
    {
     "id": "A",
-    "text": "The air is thinner at altitude, so radio waves speed up as they travel through it and carry much farther to the ground station before they weaken."
+    "text": "The air is thinner at altitude, so radio waves speed up as they travel through it and carry much farther to the ground station before they weaken, since the thinner air offers the wave less resistance along the way."
    }
   ],
   "correctOptionId": "C",
@@ -4427,7 +4427,7 @@
     "doc": "ICAO Doc 9718, Vol. II",
     "area": "Avionics",
     "topic": "24.3",
-    "locator": "Ch. 1 – General Methodology for Compatibility Analysis · §1.3.2.5 Radio Horizon (Eq. 9)",
+    "locator": "Ch. 1 – General Methodology for Compatibility Analysis · §1.3.2.5 Radio Horizon (Eq. 9) · §1.3.2.6 (Eq. 10)",
     "note": ""
    }
   ],
@@ -4436,7 +4436,7 @@
    "whyOthersAreWrong": {
     "A": "Wave speed does not depend on air density in this way.",
     "B": "Transmitter power is fixed by the equipment.",
-    "D": "VHF normally penetrates the ionosphere rather than reflecting from it."
+    "D": "Although sporadic-E conditions can occasionally reflect VHF signals, this is anomalous propagation and is not caused by aircraft altitude."
    }
   },
   "difficulty": 3,
