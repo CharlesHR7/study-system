@@ -61,7 +61,7 @@ export async function POST(req: Request) {
 
   const baseUrl = (process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000').replace(/\/$/, '');
   const verifyUrl = `${baseUrl}/signatory/verify/${token}`;
-  const from = process.env.RESEND_FROM || 'AME ONE <onboarding@resend.dev>';
+  const from = process.env.RESEND_FROM || 'Hangar 101 <no-reply@hangar101.app>';
 
   await resend.emails.send({
     from,

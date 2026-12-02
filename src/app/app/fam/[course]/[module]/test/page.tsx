@@ -107,8 +107,6 @@ export default function FamTestPage() {
           sections={sections}
           backHref={ROUTES.famCourse(course.slug)}
           backLabel={t('fmBackToCourse')}
-          enableCredits={false}
-          examCost={0}
           defaultTestQuestionCount={questions.length}
         />
       ) : loadError ? (

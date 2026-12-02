@@ -53,7 +53,7 @@ export async function POST(req: Request) {
   const resetUrl = `${baseUrl || ''}/auth/reset-password?token=${token}`;
 
   const resendKey = process.env.RESEND_API_KEY;
-  const from = process.env.MAIL_FROM || 'AME ONE <no-reply@ameone.app>';
+  const from = process.env.MAIL_FROM || 'Hangar 101 <no-reply@hangar101.app>';
   if (resendKey && baseUrl) {
     try {
       const resend = new Resend(resendKey);

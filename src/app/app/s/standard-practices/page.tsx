@@ -41,8 +41,6 @@ export default function SStandardPracticesPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
-          enableCredits={false}
-          examCost={0}
           defaultTestQuestionCount={90}
         />
       ) : loadError ? (

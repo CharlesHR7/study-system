@@ -51,8 +51,6 @@ export default function RegsPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
-          enableCredits={false}
-          examCost={0}
           defaultTestQuestionCount={50}
         />
       ) : loadError ? (

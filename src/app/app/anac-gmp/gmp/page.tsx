@@ -44,8 +44,6 @@ export default function AnacStudyPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
-          enableCredits={false}
-          examCost={0}
           defaultTestQuestionCount={20}
         />
       ) : loadError ? (

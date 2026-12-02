@@ -34,11 +34,9 @@ import {
   BookOpen,
   Brain,
   Check,
-  Coins,
   Lock,
   RefreshCw,
   Trophy,
-  User,
   X,
 } from 'lucide-react';
 
@@ -175,10 +173,6 @@ interface AdvancedEngineProps {
     | 'anac-avi';
   backHref?: string;
   backLabel?: string;
-
-  // Legacy (kept for compatibility; should remain false in AME ONE pages)
-  enableCredits?: boolean;
-  examCost?: number;
 
   // Final-exam (test mode) size, set per page — spec (Charles, 2026-11-29):
   // licence finals (M/E/S modules) = 90; REGS (CARs) = 50, deliberately;
@@ -474,10 +468,6 @@ function getScoreStorageKey(moduleId: string) {
   return `${moduleId}_questionScores_v2`;
 }
 
-function getCreditsStorageKey(moduleId: string) {
-  return `${moduleId}_examCredits_v1`;
-}
-
 // ✅ novo: histórico local de testes
 function getTestHistoryStorageKey(moduleId: string) {
   return `${moduleId}_testHistory_v1`;
@@ -557,27 +547,6 @@ function applyAnswerToScore(
   return { ...map, [questionId]: next };
 }
 
-function loadCredits(moduleId: string): number {
-  if (typeof window === 'undefined') return 0;
-  try {
-    const raw = window.localStorage.getItem(getCreditsStorageKey(moduleId));
-    if (!raw) return 0;
-    const num = Number(raw);
-    return Number.isFinite(num) ? num : 0;
-  } catch {
-    return 0;
-  }
-}
-
-function saveCredits(moduleId: string, value: number) {
-  if (typeof window === 'undefined') return;
-  try {
-    window.localStorage.setItem(getCreditsStorageKey(moduleId), String(value));
-  } catch {
-    // ignore
-  }
-}
-
 function classifyTopic(percent: number) {
   if (percent >= 80) return 'Strong';
   if (percent >= 60) return 'Borderline';
@@ -596,8 +565,6 @@ function AdvancedEngine({
   licenseId,
   backHref,
   backLabel,
-  enableCredits = true,
-  examCost = 1,
   defaultTestQuestionCount = 50,
 }: AdvancedEngineProps) {
   const { t } = useLang();
@@ -608,7 +575,7 @@ function AdvancedEngine({
   );
 
   const [screenMode, setScreenMode] = useState<
-    'home' | 'quiz' | 'results' | 'practiceResults' | 'account'
+    'home' | 'quiz' | 'results' | 'practiceResults'
   >('home');
 
   // Limite do tier gratuito batido (Esqueleto, estágio 2 — design
@@ -634,7 +601,6 @@ function AdvancedEngine({
   const [isTimerRunning, setIsTimerRunning] = useState(false);
 
   const [questionScores, setQuestionScores] = useState<QuestionScoreMap>({});
-  const [credits, setCredits] = useState<number>(0);
 
   // ----------------------------------------------------
   // Plan-based gating (license plans)
@@ -929,12 +895,11 @@ function AdvancedEngine({
   );
 
   // ----------------------------------------------------
-  // Efeitos: carregar scores / créditos
+  // Efeitos: carregar scores
   // ----------------------------------------------------
 
   useEffect(() => {
     setQuestionScores(loadQuestionScores(moduleId));
-    setCredits(loadCredits(moduleId));
     progressSyncedRef.current = {};
     practiceReportedRef.current = false;
 
@@ -982,10 +947,6 @@ function AdvancedEngine({
     }, 800);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [moduleId, questionScores]);
-
-  useEffect(() => {
-    saveCredits(moduleId, credits);
-  }, [moduleId, credits]);
 
   // timer
   useEffect(() => {
@@ -1087,17 +1048,6 @@ function AdvancedEngine({
     setLimitNotice(null);
 
     if (modeToUse === 'test') {
-      if (enableCredits && credits < examCost) {
-        alert(
-          `You do not have enough exam credits to start a test. Required: ${examCost}.`,
-        );
-        return;
-      }
-
-      if (enableCredits) {
-        setCredits((prev) => Math.max(prev - examCost, 0));
-      }
-
       const testQuestions = buildTestExamQuestions(
         deck,
         selectedSections,
@@ -1277,16 +1227,6 @@ function AdvancedEngine({
     setMeritNotice(null);
 
     if (studyMode === 'test') {
-      if (enableCredits && credits < examCost) {
-        alert(
-          'You do not have enough exam credits to start a new test. Add more credits in My account.',
-        );
-        return;
-      }
-      if (enableCredits) {
-        setCredits((prev) => Math.max(prev - examCost, 0));
-      }
-
       const newTestQuestions = buildTestExamQuestions(
         allQuestions,
         selectedSections,
@@ -1546,81 +1486,7 @@ function AdvancedEngine({
   // TELAS
   // ----------------------------------------------------
 
-  // 1) Minha conta
-  if (screenMode === 'account') {
-    return (
-      <div className="space-y-6 text-[#0d213f]">
-        <div className="max-w-3xl mx-auto space-y-6">
-          <div className="flex items-center justify-between gap-4">
-            <div className="space-y-1">
-              <div className="inline-flex items-center gap-2 rounded-full bg-[#f7f8fa] px-3 py-1 text-xs font-medium text-[#0d213f] border border-[#d7dee8] backdrop-blur-md">
-                <User className="h-3 w-3" />
-                <span>My account – {moduleTitle}</span>
-              </div>
-              <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-                Exam credits
-              </h1>
-              <p className="text-sm text-[#64748b]">
-                Credits for Test mode sessions in this module.
-              </p>
-            </div>
-
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={handleGoHome}
-              className={outlineBtn}
-            >
-              <ArrowLeft className="mr-2 h-4 w-4" />
-              Back
-            </Button>
-          </div>
-
-          <GlassCard>
-            <CardHeader>
-              <CardTitle className="text-[#0d213f]">{t('stCredits')}</CardTitle>
-              <CardDescription className="text-[#64748b]">
-                Test mode consumes credits; Practice and Flashcards are free.
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="flex items-center justify-between rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-3">
-                <div className="flex items-center gap-2 text-[#0d213f]">
-                  <Coins className="h-4 w-4" />
-                  <span className="text-sm font-semibold">
-                    Credits for this module
-                  </span>
-                </div>
-                <span className="font-mono text-lg text-[#0d213f]">{credits}</span>
-              </div>
-
-              <div className="flex flex-wrap gap-2 text-xs text-[#64748b]">
-                <span>• 1 Test = {examCost} credit</span>
-                <span>• Practice and Flashcards are always free</span>
-              </div>
-            </CardContent>
-
-            <CardFooter className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-              <p className="text-xs text-[#64748b]">
-                In the future, credits will be recharged via payment methods.
-              </p>
-
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setCredits((prev) => prev + 5)}
-                className={outlineBtn}
-              >
-                Add 5 test credits (dev)
-              </Button>
-            </CardFooter>
-          </GlassCard>
-        </div>
-      </div>
-    );
-  }
-
-  // 2) Home
+  // 1) Home
   if (screenMode === 'home') {
     return (
       <div className="space-y-6 text-[#0d213f]">
@@ -1633,27 +1499,6 @@ function AdvancedEngine({
               <p className="text-sm text-[#64748b]">{moduleDescription}</p>
             </div>
 
-            {enableCredits && (
-              <div className="flex flex-col items-end gap-2">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs backdrop-blur-md">
-                  <Coins className="h-3 w-3" />
-                  <span className="font-medium text-[#0d213f]">
-                    {t('stCreditsPill')}{' '}
-                    <span className="font-mono text-[#0d213f]">{credits}</span>
-                  </span>
-                </div>
-
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={() => setScreenMode('account')}
-                  className={outlineBtn}
-                >
-                  <User className="mr-2 h-4 w-4" />
-                  {t('stMyAccount')}
-                </Button>
-              </div>
-            )}
           </div>
 
           {limitNotice ? (
@@ -1864,21 +1709,6 @@ function AdvancedEngine({
                   <p className="font-semibold text-[#0d213f]">{t('stTest')}</p>
                   <p className="text-xs text-[#64748b]">
                     {t('stTestDesc')}
-                    {enableCredits && (
-                      <>
-                        {' '}
-                        {t('stTestCostPrefix')}{' '}
-                        <span className="font-semibold text-[#0d213f]">
-                          {examCost}{' '}
-                          {t(
-                            examCost === 1
-                              ? 'stCreditWordOne'
-                              : 'stCreditWordMany',
-                          )}
-                        </span>{' '}
-                        {t('stTestCostSuffix')}
-                      </>
-                    )}
                   </p>
                 </div>
                 <Button
@@ -1906,7 +1736,7 @@ function AdvancedEngine({
     );
   }
 
-  // 3) Quiz
+  // 2) Quiz
   if (screenMode === 'quiz' && currentQuestion) {
     const isFlashcard = studyMode === 'flashcard';
     const isTest = studyMode === 'test';
@@ -2196,7 +2026,7 @@ function AdvancedEngine({
     );
   }
 
-  // 4) Practice results
+  // 3) Practice results
   if (screenMode === 'practiceResults') {
     const { total, correct, incorrect, answered, unanswered, percentage } =
       calculateScore();
@@ -2386,7 +2216,7 @@ function AdvancedEngine({
     );
   }
 
-  // 5) Test results (✅ PASS/FAIL + Focus topics + Save history)
+  // 4) Test results (✅ PASS/FAIL + Focus topics + Save history)
   if (screenMode === 'results') {
     const { total, correct, incorrect, answered, unanswered, percentage } =
       calculateScore();
