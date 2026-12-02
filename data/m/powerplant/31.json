@@ -3474,32 +3474,35 @@
  {
   "correctOptionId": "C",
   "difficulty": 2,
+  "sheetIds": [
+   "P01"
+  ],
   "examCode": "PP",
   "explanation": {
-   "correct": "Only a minority of fuel energy becomes shaft power; roughly three quarters of the heat leaves through the cooling system and the exhaust gases combined (about half by the exhaust alone).",
+   "correct": "FAA-H-8083-32B, Chapter 1 (Thermal Efficiency) distributes the total heat produced as follows: 25 to 30 percent is utilized for power output, 15 to 20 percent is lost in cooling, 5 to 10 percent is lost in overcoming friction, and 40 to 45 percent is lost through the exhaust. Cooling (15 to 20 percent) plus exhaust (40 to 45 percent) therefore account for about 55 to 65 percent of the heat.",
    "whyOthersAreWrong": {
-    "A": "25 percent is closer to the share converted into useful power, not the heat rejected.",
-    "B": "About 50 percent is the exhaust's share alone; cooling plus exhaust together is higher.",
-    "D": "Some energy always becomes useful work, so rejection cannot reach 95 percent."
+    "A": "25 to 30 percent is the share utilized for power output - useful work, not heat rejected through the cooling system and the exhaust.",
+    "B": "40 to 45 percent is the exhaust's share alone; the cooling system's 15 to 20 percent must be added to it.",
+    "D": "70 to 75 percent is all the heat not converted into work; it wrongly includes the 5 to 10 percent lost in overcoming friction, which is not rejected through the cooling system or the exhaust."
    }
   },
   "id": "PP-310-062",
   "options": [
    {
     "id": "A",
-    "text": "About 25 percent."
+    "text": "About 25 to 30 percent."
    },
    {
     "id": "B",
-    "text": "About 50 percent."
+    "text": "About 40 to 45 percent."
    },
    {
     "id": "C",
-    "text": "About 75 percent."
+    "text": "About 55 to 65 percent."
    },
    {
     "id": "D",
-    "text": "About 95 percent."
+    "text": "About 70 to 75 percent."
    }
   ],
   "questionType": "multiple-choice",
@@ -3508,8 +3511,8 @@
    {
     "area": "Powerplant",
     "doc": "FAA-H-8083-32B",
-    "locator": "Engine heat balance",
-    "note": "Fact base: Charles's Powerplant Others study deck, card 41, with card 16 merged (exhaust share).",
+    "locator": "FAA-H-8083-32B, Chapter 1 - Efficiencies: Thermal Efficiency",
+    "note": "Heat distribution per FAA-H-8083-32B Ch. 1, Thermal Efficiency: power output 25-30%, cooling 15-20%, friction 5-10%, exhaust 40-45%. Item rewritten 2026-12-01 per owner decision on dossier D-P01-01; supersedes the former 75 percent key (Charles's Powerplant Others study deck, card 41, with card 16 merged).",
     "topic": "31"
    }
   ],
