@@ -2,6 +2,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The engine-driven tachometer generator produces three-phase AC whose frequency follows engine speed, and that signal drives the indicator.",
@@ -57,6 +60,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 2,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The indicator contains a synchronous motor that turns at the generator frequency, so the pointer follows engine speed and reads in % RPM.",
@@ -112,6 +118,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Turbine tachometers show spool speeds as percentages: N1 for the low-pressure spool and N2 for the high-pressure spool.",
@@ -167,6 +176,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A thermocouple junction of dissimilar metals generates a millivolt signal by the Seebeck effect; the indicator is essentially a sensitive voltmeter calibrated in degrees.",
@@ -223,7 +235,8 @@
   "correctOptionId": "B",
   "difficulty": 1,
   "sheetIds": [
-   "P01"
+   "P01",
+   "P07"
   ],
   "examCode": "PP",
   "explanation": {
@@ -280,6 +293,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A direct gauge needs an oil line to the cockpit; a leak there loses oil and creates a fire hazard, so a transmitter at the engine sends an electrical signal instead.",
@@ -335,6 +351,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Fuel flow is a rate: how fast the engine is burning fuel right now, which the crew uses for power setting and endurance checks.",
@@ -390,6 +409,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The gauge and the warning light are independent channels; a faulty switch or wiring can light the warning with healthy pressure, so actual pressure must be verified before drastic action.",
@@ -445,6 +467,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Torque is measured from the twist of the shaft transmitting the power: the more torque, the more the shaft deflects, and the system converts that deflection into an indication.",
@@ -500,6 +525,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "EPR compares the pressure of the gas leaving the engine with the pressure of the air entering it; that ratio is a direct measure of the thrust being produced.",
@@ -555,6 +583,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 2,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Vibration pickups sense the amplitude of engine vibration; a rising level points to rotor imbalance or mechanical damage and is used both for crew warning and maintenance trending.",
@@ -587,11 +618,7 @@
   "ratingCode": "M",
   "references": [
    {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Indicating - vibration monitoring",
-    "note": "Standard vibration monitoring teaching per FAA powerplant handbook.",
-    "topic": "40"
+    "locator": "Reference pending — a solid source for this item is being verified."
    }
   ],
   "status": "draft",
@@ -610,6 +637,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "BITE is the system's self-test capability: it runs checks, detects failures and helps the mechanic identify the faulty LRU without external test gear for the first step.",
@@ -665,6 +695,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The system stores and correlates fault data so maintenance can go straight to the suspect area, check BITE results and follow the fault isolation manual.",
@@ -720,6 +753,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P09"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Trending turns single readings into a picture of engine health: a shrinking EGT margin signals deterioration early enough to plan maintenance.",
@@ -754,7 +790,7 @@
    {
     "area": "Powerplant",
     "doc": "FAA-H-8083-32B",
-    "locator": "Recording - trend monitoring",
+    "locator": "FAA-H-8083-32B, Chapter 8 — Turbine Engine Condition Monitoring Programs",
     "note": "Standard trend monitoring teaching per FAA powerplant handbook.",
     "topic": "40"
    }
@@ -775,6 +811,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 3,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A running engine with one dead speed indication points at the sensing chain: generator, drive, wiring or indicator. The spool cannot be stopped while the engine runs normally.",
@@ -830,6 +869,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 3,
+  "sheetIds": [
+   "P09"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A steady loss of EGT margin is the classic signature of gas-path deterioration; trend-based action (wash, inspection, planned removal) is exactly what the recording system is for.",
@@ -864,7 +906,7 @@
    {
     "area": "Powerplant",
     "doc": "FAA-H-8083-32B",
-    "locator": "Recording - trend interpretation",
+    "locator": "FAA-H-8083-32B, Chapter 8 — Turbine Engine Condition Monitoring Programs",
     "note": "Scenario built on standard trend monitoring practice in FAA-H-8083-32B.",
     "topic": "40"
    }
@@ -885,6 +927,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The hot section lives close to its material limits; overtemperature events creep and weaken blades and vanes, so EGT/TIT limits are hard limits with required maintenance actions after exceedance.",
@@ -940,6 +985,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 3,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Torque does not swing on its own: if power truly fluctuated, RPM, EGT, fuel flow and flight behaviour would follow. One lying indication among steady parameters means the indicating channel is at fault.",
@@ -995,6 +1043,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 3,
+  "sheetIds": [
+   "P07"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "BITE tests the system as it is on the ground; an intermittent harness or junction fault can pass and still have caused real in-flight flags. The recorded history is evidence to work from, not to erase.",

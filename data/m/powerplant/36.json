@@ -633,7 +633,8 @@
   "correctOptionId": "D",
   "difficulty": 2,
   "sheetIds": [
-   "P02"
+   "P02",
+   "P07"
   ],
   "examCode": "PP",
   "explanation": {
@@ -667,7 +668,11 @@
   "ratingCode": "M",
   "references": [
    {
-    "locator": "Reference pending — a solid source for this item is being verified."
+    "area": "Powerplant",
+    "doc": "FAA-H-8083-32B",
+    "locator": "FAA-H-8083-32B, Chapter 10 — Engine Pressure Ratio Indicator",
+    "note": "FAA-H-8083-32B Ch. 10, Engine Pressure Ratio Indicator: EPR is instrumented by total pressure pickups in the engine inlet (Pt2) and in the turbine exhaust (Pt7) — EPR = Pt7/Pt2. Re-grounded in wave 31 (P07): closes the wave-26 registered note (the item was SEM LASTRO under Ch. 1, D-P02-01, pending this chapter).",
+    "topic": "36"
    }
   ],
   "status": "draft",
@@ -687,7 +692,8 @@
   "correctOptionId": "A",
   "difficulty": 1,
   "sheetIds": [
-   "P02"
+   "P02",
+   "P07"
   ],
   "examCode": "PP",
   "explanation": {
@@ -723,7 +729,7 @@
    {
     "area": "Powerplant",
     "doc": "FAA-H-8083-32B",
-    "locator": "Gas Turbine Engine Theory - torque and shaft horsepower",
+    "locator": "FAA-H-8083-32B, Chapter 10 — Torquemeter (Turboprop Engines)",
     "note": "Fact base: Charles's Theory and Calculations study deck, card 3.",
     "topic": "36"
    }
