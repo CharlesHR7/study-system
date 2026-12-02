@@ -2,6 +2,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The E-gap is the magneto rotor position, a few degrees past the neutral position, at which the breaker points have just opened. At that instant the collapse of the primary magnetic field is greatest, producing the strongest secondary spark.",
@@ -57,6 +60,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "If the E-gap (internal timing) is off, the points open at a point of weaker flux change, so the magneto produces a low secondary voltage and a weak spark, even if the magneto-to-engine timing is correct.",
@@ -112,6 +118,9 @@
  {
   "correctOptionId": "D",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The P-lead connects the ignition switch to the magneto primary circuit. With the switch OFF, the P-lead grounds the primary circuit so the magneto cannot produce a spark; this is what prevents an inadvertent spark (and an unexpected engine start) when the propeller is moved.",
@@ -167,6 +176,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Running on one magneto only, each cylinder fires from a single plug, combustion is slightly less efficient, and a slight drop in RPM is the normal indication that both magnetos were working.",
@@ -223,7 +235,8 @@
   "correctOptionId": "B",
   "difficulty": 1,
   "sheetIds": [
-   "P01"
+   "P01",
+   "P05"
   ],
   "examCode": "PP",
   "explanation": {
@@ -280,6 +293,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The primary capacitor (condenser) absorbs the surge of primary current when the points open, preventing arcing across them. A defective capacitor allows arcing, which burns and pits the breaker point surfaces.",
@@ -335,6 +351,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Flashover is the high-tension current arcing across the distributor block to the wrong terminal or to ground. A cracked distributor insulator is a common cause, because the crack gives the current a low-resistance path.",
@@ -506,6 +525,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Gas turbine engines use a high-intensity (high-energy) capacitor-discharge ignition system, which stores electrical energy in capacitors and releases it as a very powerful spark at the igniter plugs, in the order of joules per spark.",
@@ -561,6 +583,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Turbine ignition systems are intermittent-duty, high-intensity capacitor-discharge systems, classified by their input power source as high-voltage AC types and low-voltage DC types.",
@@ -593,11 +618,7 @@
   "ratingCode": "M",
   "references": [
    {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Ignition Systems - turbine ignition system types",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 26, 35 and 40.",
-    "topic": "33"
+    "locator": "Reference pending — a solid source for this item is being verified."
    }
   ],
   "status": "draft",
@@ -616,6 +637,9 @@
  {
   "correctOptionId": "D",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Turbine ignition output is rated by the energy delivered in each spark, measured in joules. Typical high-energy systems deliver several joules per spark, which is why the spark is so much more powerful than a reciprocating-engine spark.",
@@ -671,6 +695,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "In a DC capacitor-discharge ignition system, the storage capacitor charges and then discharges through the primary of the triggering transformer; the high-voltage pulses that fire the igniter plug are formed in that triggering transformer.",
@@ -726,6 +753,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The turbine igniter produces a very high-energy spark. The heat of that spark burns off fuel and carbon deposits around the plug, so turbine igniters are far less susceptible to fouling than reciprocating-engine spark plugs.",
@@ -781,6 +811,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The igniter plug's gap is much larger than a spark plug's because turbine operating pressures are much lower, so the spark can arc more easily across the wider gap (FAA-H-8083-32B, Ch. 4). Withstanding the high-energy current is the electrode's duty, not the gap's purpose.",
@@ -836,6 +869,9 @@
  {
   "correctOptionId": "D",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Direct-cranking starters use a DC series-wound motor because a series-wound motor develops very high torque at low speed, exactly what is needed to crank an engine from rest.",
@@ -891,6 +927,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Starter circuits draw extremely high current for a short time, so they are normally left unprotected: there is no circuit breaker or fuse in the starter circuit.",
@@ -923,11 +962,7 @@
   "ratingCode": "M",
   "references": [
    {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - starter circuit protection",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 8 and 15.",
-    "topic": "33"
+    "locator": "Reference pending — a solid source for this item is being verified."
    }
   ],
   "status": "draft",
@@ -946,6 +981,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The starter is kept engaged until the engine reaches its self-sustaining (self-accelerating) speed, at which the engine can accelerate to idle on its own. Only then is the starter disengaged (automatically or by the operator, depending on the installation).",
@@ -1001,6 +1039,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Light-up alone does not mean the engine can accelerate by itself. The starter must continue to assist after ignition to help the engine accelerate up to a predetermined RPM (self-sustaining speed); cutting the starter at light-up risks a hung start.",
@@ -1056,6 +1097,9 @@
  {
   "correctOptionId": "D",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Air turbine starters are protected against overspeed by a flyweight cutout switch: at the cutout speed the flyweights move out and open the switch, shutting off the air supply valve and stopping the starter.",
@@ -1111,6 +1155,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Pneumatic (air turbine) starters are turned by a large volume of air at low pressure and high velocity, supplied from a ground source, the APU, or a cross-bleed from a running engine.",
@@ -1166,6 +1213,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Pneumatic starters are built around either a radial inward-flow turbine or an axial-flow turbine; both designs convert the energy of the high-velocity air into shaft torque to crank the engine.",
@@ -1198,11 +1248,7 @@
   "ratingCode": "M",
   "references": [
    {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - air turbine starter designs",
-    "note": "Fact base: Charles's Ignition and Starting study deck, card 18.",
-    "topic": "33"
+    "locator": "Reference pending — a solid source for this item is being verified."
    }
   ],
   "status": "draft",
@@ -1221,6 +1267,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "On a twin-spool engine the starter drives the high-pressure (HP) compressor shaft, through the accessory gearbox. The HP spool is the one that must be rotated to establish airflow and light up the engine; the LP spool is turned by the resulting gas flow.",
@@ -1276,6 +1325,9 @@
  {
   "correctOptionId": "D",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A starter-generator has a drive spline that stays permanently engaged with the engine shaft. It cranks the engine for starting and, once the engine is running, the same machine is driven by the engine and works as a generator.",
@@ -1331,6 +1383,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A starter-generator is a single unit that works as a starter motor to crank the engine and then, driven by the running engine, as a generator supplying the aircraft DC electrical system.",
@@ -1386,6 +1441,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The turbojet starting sequence is: starter first, to establish airflow through the engine; then ignition; then fuel, so the fuel is introduced into a moving airstream with the igniters already sparking.",
@@ -1441,6 +1499,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "After light-up, a rising EGT confirms that combustion has started and the start is progressing normally; the EGT then levels off as the engine stabilizes at idle.",
@@ -1496,6 +1557,9 @@
  {
   "correctOptionId": "D",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A hot start is a start during which the EGT (or TIT) exceeds its allowable limit, usually because too much fuel is scheduled for the airflow available. The start must be aborted to prevent turbine damage.",
@@ -1551,6 +1615,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "In a false start, the engine lights up (EGT rises, showing combustion) but the RPM does not increase: the engine fails to accelerate toward idle and the start must be aborted and the engine motored to clear unburned fuel.",
@@ -1583,11 +1650,7 @@
   "ratingCode": "M",
   "references": [
    {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Starting Systems - false start",
-    "note": "Fact base: Charles's Ignition and Starting study deck, cards 46 and 50 (deck's definition of false start).",
-    "topic": "33"
+    "locator": "Reference pending — a solid source for this item is being verified."
    }
   ],
   "status": "draft",
@@ -1606,6 +1669,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "If the start circuit is selected but no cranking occurs at all, the fault is in the electrical supply path to the starter. A defective starter relay is a probable cause: the relay fails to close the main contacts, so no current reaches the starter-generator.",
@@ -1661,6 +1727,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The distributor (like the camshaft in a four-stroke) turns at half crankshaft speed, so each cylinder is fired once per two crankshaft revolutions.",
@@ -1716,6 +1785,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "In a low-tension system the magneto delivers low voltage around the engine, and a transformer coil at each plug steps it up to sparking voltage locally.",
@@ -1771,6 +1843,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A timing disk graduated in degrees, read against a fixed pointer, shows crankshaft position precisely for magneto timing.",
@@ -1826,6 +1901,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The starter assists until self-sustaining speed; below it the turbine cannot yet accelerate the compressor by itself, and the engine would hang or stall without starter help.",
