@@ -90,6 +90,8 @@ export const ROUTES = {
   instructions: '/instructions',
   feedback: '/feedback',
   becomeAme: '/become-ame',
+  becomeAp: '/become-ap',
+  becomeMma: '/become-mma',
 
   terms: '/terms',
   privacy: '/privacy',

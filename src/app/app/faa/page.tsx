@@ -120,6 +120,14 @@ export default function FaaHomePage() {
                 Examiner are handled by the FAA. Passing these mock exams does
                 not grant any certificate.
               </p>
+              <p>
+                <Link
+                  href={ROUTES.becomeAp}
+                  className="font-semibold text-[#0d213f] underline decoration-[#d7dee8] underline-offset-2 hover:decoration-[#0d213f]"
+                >
+                  How to become an A&amp;P mechanic — the full guide →
+                </Link>
+              </p>
             </CardContent>
           </div>
         </Card>

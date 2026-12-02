@@ -144,6 +144,14 @@ export default function AnacHomePage() {
                 simulados aqui espelham o caderno: 20 questões, 70% para
                 passar, 1 minuto por questão.
               </p>
+              <p>
+                <Link
+                  href={ROUTES.becomeMma}
+                  className="font-semibold text-[#0d213f] underline decoration-[#d7dee8] underline-offset-2 hover:decoration-[#0d213f]"
+                >
+                  Como se tornar um MMA — o guia completo →
+                </Link>
+              </p>
             </CardContent>
           </div>
         </Card>

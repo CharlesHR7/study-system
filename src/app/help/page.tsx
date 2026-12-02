@@ -284,6 +284,12 @@ export default function HelpPage() {
           <Button asChild variant="outline" className="btn-outline-light">
             <Link href={ROUTES.becomeAme}>{t('pgHowToBecome')}</Link>
           </Button>
+          <Button asChild variant="outline" className="btn-outline-light">
+            <Link href={ROUTES.becomeAp}>{t('pgHowToBecomeAp')}</Link>
+          </Button>
+          <Button asChild variant="outline" className="btn-outline-light">
+            <Link href={ROUTES.becomeMma}>{t('pgHowToBecomeMma')}</Link>
+          </Button>
           <Button asChild className="btn-amber">
             <Link href={ROUTES.instructions}>{t('pgAppInstructions')}</Link>
           </Button>

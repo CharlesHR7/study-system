@@ -51,6 +51,8 @@ export default async function AppHomePage() {
 
   const utilityLinks: Array<{ label: string; href: string }> = [
     { label: 'How to Become an AME (Canada)', href: ROUTES.becomeAme },
+    { label: 'How to Become an A&P Mechanic (USA)', href: ROUTES.becomeAp },
+    { label: 'Como se tornar um MMA (Brasil)', href: ROUTES.becomeMma },
     { label: 'App Instructions / FAQ', href: ROUTES.instructions },
     { label: 'Help / Support', href: ROUTES.help },
     { label: 'Send Feedback', href: ROUTES.feedback },

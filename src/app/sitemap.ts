@@ -10,6 +10,8 @@ const PUBLIC_PATHS = [
   '/about',
   '/help',
   '/become-ame',
+  '/become-ap',
+  '/become-mma',
   '/terms',
   '/privacy',
 ] as const;
