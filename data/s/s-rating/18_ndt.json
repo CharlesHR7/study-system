@@ -227,7 +227,7 @@
   "options": [
    {
     "id": "A",
-    "text": "It dissolves paint and grease before penetrant is applied"
+    "text": "It dissolves paint and grease from the surface before penetrant is applied"
    },
    {
     "id": "B",
@@ -235,7 +235,7 @@
    },
    {
     "id": "C",
-    "text": "It removes excess penetrant by washing"
+    "text": "It removes excess penetrant by washing it off the surface"
    },
    {
     "id": "D",
@@ -355,11 +355,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Accept the part, because one magnetization covers all directions"
+    "text": "Accept the part, because one magnetization covers all directions and a second shot is never required"
    },
    {
     "id": "C",
-    "text": "Switch to penetrant and abandon magnetic particle inspection in all cases"
+    "text": "Switch to penetrant inspection and abandon magnetic particle inspection whenever the direction is unknown"
    },
    {
     "id": "B",
@@ -367,7 +367,7 @@
    },
    {
     "id": "D",
-    "text": "Increase dwell time of the developer to reveal cracks in all directions"
+    "text": "Increase the dwell time of the developer and re-inspect, which reveals cracks in all directions"
    }
   ],
   "correctOptionId": "B",
@@ -483,11 +483,11 @@
   "options": [
    {
     "id": "A",
-    "text": "The flaw absorbs radiation and darkens film"
+    "text": "The flaw absorbs radiation and darkens the film, like radiography"
    },
    {
     "id": "B",
-    "text": "Sound reflected from the flaw returns to the same transducer"
+    "text": "Sound reflected from the flaw returns to the same transducer, like ultrasonics"
    },
    {
     "id": "D",
@@ -495,7 +495,7 @@
    },
    {
     "id": "C",
-    "text": "Penetrant bleeds out of the flaw under developer"
+    "text": "Penetrant bleeds out of the flaw under developer, like penetrant inspection"
    }
   ],
   "correctOptionId": "D",
@@ -547,7 +547,7 @@
   "options": [
    {
     "id": "B",
-    "text": "It requires stripping all paint before any inspection can begin"
+    "text": "It requires stripping all paint and primer from the area before any inspection can begin"
    },
    {
     "id": "A",
@@ -555,11 +555,11 @@
    },
    {
     "id": "C",
-    "text": "It works on any material, whether conductive or not"
+    "text": "It works on any material, whether electrically conductive or not, metals and composites alike"
    },
    {
     "id": "D",
-    "text": "It is mainly a method for scanning only very large areas for randomly oriented cracks"
+    "text": "It is mainly a method for scanning very large areas for randomly oriented cracks"
    }
   ],
   "correctOptionId": "A",
@@ -739,11 +739,11 @@
   "options": [
    {
     "id": "A",
-    "text": "To draw penetrant out of a crack"
+    "text": "To draw penetrant out of a crack in the part"
    },
    {
     "id": "B",
-    "text": "To demagnetize the part after inspection"
+    "text": "To demagnetize the part after the inspection is finished"
    },
    {
     "id": "D",
@@ -751,7 +751,7 @@
    },
    {
     "id": "C",
-    "text": "To make the part electrically conductive"
+    "text": "To make the part electrically conductive for the test"
    }
   ],
   "correctOptionId": "D",
@@ -867,7 +867,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Radiography can only inspect parts that have been demagnetized first"
+    "text": "Radiography can only inspect parts that have first been demagnetized and then magnetized again, like magnetic particle inspection"
    },
    {
     "id": "B",
@@ -875,11 +875,11 @@
    },
    {
     "id": "C",
-    "text": "Radiography fails whenever a permanent record is produced"
+    "text": "Radiography fails whenever a permanent record is produced, because film records only thickness changes in flat plates"
    },
    {
     "id": "D",
-    "text": "Radiography cannot inspect hidden areas, so internal defects are always missed"
+    "text": "Radiography cannot inspect hidden or internal areas at all, so every internal defect is missed"
    }
   ],
   "correctOptionId": "B",
@@ -1059,11 +1059,11 @@
   "options": [
    {
     "id": "B",
-    "text": "Always use visual inspection alone because it is the cheapest method"
+    "text": "Always use visual inspection alone, because it is the cheapest method and needs no equipment"
    },
    {
     "id": "C",
-    "text": "Choose the fastest method regardless of defect size or part criticality"
+    "text": "Choose the fastest method available, regardless of defect size or part criticality"
    },
    {
     "id": "A",
@@ -1071,7 +1071,7 @@
    },
    {
     "id": "D",
-    "text": "Use tap testing for every critical part because it needs no reference standard"
+    "text": "Use tap testing for every critical part, because it needs no equipment or reference standard"
    }
   ],
   "correctOptionId": "A",
@@ -1123,7 +1123,7 @@
   "options": [
    {
     "id": "A",
-    "text": "It can size every flaw precisely in a single test"
+    "text": "It can size every flaw precisely in a single test of the structure"
    },
    {
     "id": "B",
@@ -1131,11 +1131,11 @@
    },
    {
     "id": "C",
-    "text": "It requires the structure to be taken to general yielding before any flaw emits sound"
+    "text": "It requires the structure to be stressed to general yielding before any flaw begins to emit sound"
    },
    {
     "id": "D",
-    "text": "Movement of bolted or riveted joints never produces acoustic signals"
+    "text": "Movement of bolted or riveted joints never produces acoustic signals of any kind"
    }
   ],
   "correctOptionId": "B",
