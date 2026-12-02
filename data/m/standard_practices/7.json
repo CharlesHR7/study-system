@@ -162,12 +162,12 @@
   "stem": "Magnetic particle inspection can be used only on which type of material?",
   "options": [
    {
-    "id": "A",
-    "text": "Aluminum and magnesium alloys"
-   },
-   {
     "id": "B",
     "text": "Ferromagnetic materials such as iron and steel"
+   },
+   {
+    "id": "A",
+    "text": "Aluminum and magnesium alloys"
    },
    {
     "id": "C",
@@ -230,12 +230,12 @@
     "text": "By applying a liquid penetrant and a developer to the surface"
    },
    {
-    "id": "B",
-    "text": "By passing high-energy radiation through the part onto film"
-   },
-   {
     "id": "C",
     "text": "By applying an alternating current to a test coil held near the part"
+   },
+   {
+    "id": "B",
+    "text": "By passing high-energy radiation through the part onto film"
    },
    {
     "id": "D",
@@ -290,16 +290,16 @@
   "stem": "Why is a couplant required during ultrasonic inspection?",
   "options": [
    {
-    "id": "A",
-    "text": "Ultrasonic energy will not travel through air, so the couplant couples the transducer to the test piece."
-   },
-   {
     "id": "B",
     "text": "The couplant magnetizes the part so flaws attract particles."
    },
    {
     "id": "C",
     "text": "The couplant draws penetrant out of surface cracks."
+   },
+   {
+    "id": "A",
+    "text": "Ultrasonic energy will not travel through air, so the couplant couples the transducer to the test piece."
    },
    {
     "id": "D",
@@ -358,16 +358,16 @@
     "text": "The area is acceptable and well bonded."
    },
    {
-    "id": "B",
-    "text": "The area is unacceptable, indicating a possible delamination or debond."
-   },
-   {
     "id": "C",
     "text": "The panel is too thick for any inspection method."
    },
    {
     "id": "D",
     "text": "The surface is contaminated with oil and must be repainted."
+   },
+   {
+    "id": "B",
+    "text": "The area is unacceptable, indicating a possible delamination or debond."
    }
   ],
   "correctOptionId": "B",
@@ -490,12 +490,12 @@
     "text": "Eddy current inspection of the paint thickness"
    },
    {
-    "id": "C",
-    "text": "Magnetic particle inspection"
-   },
-   {
     "id": "D",
     "text": "Tap testing"
+   },
+   {
+    "id": "C",
+    "text": "Magnetic particle inspection"
    }
   ],
   "correctOptionId": "C",
@@ -546,10 +546,6 @@
   "stem": "Turbine blades inside an installed engine must be examined for damage without removing or tearing down the engine. Engine access ports are provided for this purpose. Which inspection should be used?",
   "options": [
    {
-    "id": "A",
-    "text": "Borescope inspection"
-   },
-   {
     "id": "B",
     "text": "Magnetic particle inspection"
    },
@@ -560,6 +556,10 @@
    {
     "id": "D",
     "text": "Ultrasonic thickness measurement"
+   },
+   {
+    "id": "A",
+    "text": "Borescope inspection"
    }
   ],
   "correctOptionId": "A",
@@ -618,12 +618,12 @@
     "text": "Liquid penetrant inspection"
    },
    {
-    "id": "C",
-    "text": "Tap testing"
-   },
-   {
     "id": "D",
     "text": "Radiography"
+   },
+   {
+    "id": "C",
+    "text": "Tap testing"
    }
   ],
   "correctOptionId": "D",
@@ -682,12 +682,12 @@
     "text": "Magnetic particle inspection"
    },
    {
-    "id": "C",
-    "text": "Visual inspection alone"
-   },
-   {
     "id": "D",
     "text": "Ultrasonic inspection"
+   },
+   {
+    "id": "C",
+    "text": "Visual inspection alone"
    }
   ],
   "correctOptionId": "D",
@@ -806,16 +806,16 @@
     "text": "Accept the part, because one magnetization checks all crack directions"
    },
    {
-    "id": "B",
-    "text": "Magnetize the part in the second direction, so the flux lines are perpendicular to the suspected cracks, and inspect again"
-   },
-   {
     "id": "C",
     "text": "Switch to penetrant inspection, because crack direction does not matter in any method"
    },
    {
     "id": "D",
     "text": "Increase the penetrant dwell time and re-inspect visually"
+   },
+   {
+    "id": "B",
+    "text": "Magnetize the part in the second direction, so the flux lines are perpendicular to the suspected cracks, and inspect again"
    }
   ],
   "correctOptionId": "B",
@@ -866,16 +866,16 @@
   "stem": "A tight, flat (planar) crack is suspected deep inside a thick part. One inspector proposes radiography and another proposes ultrasonic inspection. Based on AC 43.13-1B, which proposal is stronger for this type of flaw, and why?",
   "options": [
    {
+    "id": "C",
+    "text": "Ultrasonic, because radiography is more effective on non-planar flaws while ultrasonic is more effective on planar flaws, and cracks are hard to detect by radiography unless aligned with the beam"
+   },
+   {
     "id": "A",
     "text": "Radiography, because it detects planar flaws in any orientation"
    },
    {
     "id": "B",
     "text": "Radiography, because it shows the exact depth of every crack in a single exposure"
-   },
-   {
-    "id": "C",
-    "text": "Ultrasonic, because radiography is more effective on non-planar flaws while ultrasonic is more effective on planar flaws, and cracks are hard to detect by radiography unless aligned with the beam"
    },
    {
     "id": "D",

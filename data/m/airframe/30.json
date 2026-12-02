@@ -37,16 +37,16 @@
   "stem": "AC 43.13-1B describes three kinds of autopilot (automatic flight control systems). They are",
   "options": [
    {
+    "id": "C",
+    "text": "two-axis, three-axis, and three-axis with coupled approach capability"
+   },
+   {
     "id": "A",
     "text": "single-axis, dual-axis and tri-axis with coupled approach capability"
    },
    {
     "id": "B",
     "text": "mechanical, hydraulic and fly-by-wire"
-   },
-   {
-    "id": "C",
-    "text": "two-axis, three-axis, and three-axis with coupled approach capability"
    },
    {
     "id": "D",
@@ -105,16 +105,16 @@
     "text": "replace the flight crew for the entire flight, including takeoff and landing in all aircraft"
    },
    {
+    "id": "D",
+    "text": "relieve the pilot of manual control tasks by automatically holding selected headings, altitudes and flight paths"
+   },
+   {
     "id": "B",
     "text": "record flight data for accident investigation"
    },
    {
     "id": "C",
     "text": "increase the maximum speed of the aircraft"
-   },
-   {
-    "id": "D",
-    "text": "relieve the pilot of manual control tasks by automatically holding selected headings, altitudes and flight paths"
    }
   ],
   "correctOptionId": "D",
@@ -229,16 +229,16 @@
   "stem": "When inspecting or testing an autopilot, the disconnect function must be checked so that",
   "options": [
    {
-    "id": "A",
-    "text": "the disconnect switch operates correctly and the crew receives aural and visual alerts of automatic and intentional autopilot disconnects"
-   },
-   {
     "id": "B",
     "text": "the autopilot can only be disconnected by maintenance personnel on the ground"
    },
    {
     "id": "C",
     "text": "the autopilot disconnects silently, so the crew is not disturbed"
+   },
+   {
+    "id": "A",
+    "text": "the disconnect switch operates correctly and the crew receives aural and visual alerts of automatic and intentional autopilot disconnects"
    },
    {
     "id": "D",
@@ -357,16 +357,16 @@
   "stem": "To control the aircraft, a basic autopilot takes its attitude and heading information from",
   "options": [
    {
+    "id": "C",
+    "text": "gyroscopic instruments and air data — for example the attitude indicator, heading indicator and altitude (static/air data) sensing"
+   },
+   {
     "id": "A",
     "text": "the standby magnetic compass only"
    },
    {
     "id": "B",
     "text": "the weather radar antenna position"
-   },
-   {
-    "id": "C",
-    "text": "gyroscopic instruments and air data — for example the attitude indicator, heading indicator and altitude (static/air data) sensing"
    },
    {
     "id": "D",
@@ -429,12 +429,12 @@
     "text": "the annunciator panel powers the servo motors"
    },
    {
-    "id": "C",
-    "text": "mode annunciation sets the transponder code automatically"
-   },
-   {
     "id": "D",
     "text": "the crew must be able to see exactly which autopilot modes are active and armed, so there is no confusion about what the system is controlling"
+   },
+   {
+    "id": "C",
+    "text": "mode annunciation sets the transponder code automatically"
    }
   ],
   "correctOptionId": "D",
@@ -489,16 +489,16 @@
     "text": "couple the two engines' throttles together for takeoff"
    },
    {
-    "id": "B",
-    "text": "fly an instrument approach automatically by following the localizer and glide slope signals of an instrument landing system"
-   },
-   {
     "id": "C",
     "text": "couple a trailer to the aircraft for towing on the ground"
    },
    {
     "id": "D",
     "text": "connect the aircraft to ground power without a cable"
+   },
+   {
+    "id": "B",
+    "text": "fly an instrument approach automatically by following the localizer and glide slope signals of an instrument landing system"
    }
   ],
   "correctOptionId": "B",
@@ -553,16 +553,16 @@
     "text": "pumping fuel between tanks to keep the wings level"
    },
    {
-    "id": "B",
-    "text": "integrating navigation, flight planning and performance information so the aircraft can be guided along a programmed route"
-   },
-   {
     "id": "C",
     "text": "recording cockpit conversations for investigators"
    },
    {
     "id": "D",
     "text": "controlling the temperature of the avionics bay"
+   },
+   {
+    "id": "B",
+    "text": "integrating navigation, flight planning and performance information so the aircraft can be guided along a programmed route"
    }
   ],
   "correctOptionId": "B",
@@ -677,16 +677,16 @@
     "text": "left and right engine navigation modes"
    },
    {
+    "id": "D",
+    "text": "lateral navigation — following the horizontal route — and vertical navigation — following the programmed vertical profile"
+   },
+   {
     "id": "B",
     "text": "localizer and VOR navigation receivers"
    },
    {
     "id": "C",
     "text": "landing and takeoff navigation checks"
-   },
-   {
-    "id": "D",
-    "text": "lateral navigation — following the horizontal route — and vertical navigation — following the programmed vertical profile"
    }
   ],
   "correctOptionId": "D",
@@ -737,10 +737,6 @@
   "stem": "Why must the navigation database of an FMS (and GPS navigator) be kept current?",
   "options": [
    {
-    "id": "A",
-    "text": "Because an out-of-date database can contain changed or deleted waypoints, airways and procedures, making the programmed route wrong"
-   },
-   {
     "id": "B",
     "text": "Because the database powers the aircraft radios"
    },
@@ -751,6 +747,10 @@
    {
     "id": "D",
     "text": "Because the database controls the servo bridle cable tension"
+   },
+   {
+    "id": "A",
+    "text": "Because an out-of-date database can contain changed or deleted waypoints, airways and procedures, making the programmed route wrong"
    }
   ],
   "correctOptionId": "A",
@@ -926,10 +926,6 @@
   "stem": "Modern autopilot and FMS installations depend on aircraft data buses because the buses",
   "options": [
    {
-    "id": "A",
-    "text": "allow the different avionics units — sensors, FMS, displays and autopilot — to exchange digital information in a common format"
-   },
-   {
     "id": "B",
     "text": "carry hydraulic pressure between the autopilot servos"
    },
@@ -940,6 +936,10 @@
    {
     "id": "D",
     "text": "supply the mechanical force that moves the flight controls"
+   },
+   {
+    "id": "A",
+    "text": "allow the different avionics units — sensors, FMS, displays and autopilot — to exchange digital information in a common format"
    }
   ],
   "correctOptionId": "A",

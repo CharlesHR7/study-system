@@ -99,16 +99,16 @@
   "stem": "When sheet metal is bent, the bend allowance is the length of material",
   "options": [
    {
+    "id": "C",
+    "text": "in the bend itself, measured along the neutral axis of the bend"
+   },
+   {
     "id": "A",
     "text": "added to the flat pattern for each rivet hole in the flange"
    },
    {
     "id": "B",
     "text": "removed from the flange to allow for springback"
-   },
-   {
-    "id": "C",
-    "text": "in the bend itself, measured along the neutral axis of the bend"
    },
    {
     "id": "D",
@@ -167,16 +167,16 @@
     "text": "edge of the sheet to the first rivet line"
    },
    {
+    "id": "D",
+    "text": "mold line to the bend tangent line"
+   },
+   {
     "id": "B",
     "text": "bend tangent line to the centre of the bend radius"
    },
    {
     "id": "C",
     "text": "mold point to the outside surface of the flange"
-   },
-   {
-    "id": "D",
-    "text": "mold line to the bend tangent line"
    }
   ],
   "correctOptionId": "D",
@@ -296,16 +296,16 @@
   "stem": "Alclad sheet is aluminum alloy sheet that has",
   "options": [
    {
-    "id": "A",
-    "text": "a coating of pure aluminum rolled onto its surfaces for corrosion protection"
-   },
-   {
     "id": "B",
     "text": "been anodized on both surfaces after forming"
    },
    {
     "id": "C",
     "text": "been heat-treated to a harder temper than the core alloy"
+   },
+   {
+    "id": "A",
+    "text": "a coating of pure aluminum rolled onto its surfaces for corrosion protection"
    },
    {
     "id": "D",
@@ -368,12 +368,12 @@
     "text": "shear stress"
    },
    {
-    "id": "C",
-    "text": "tension (tensile stress)"
-   },
-   {
     "id": "D",
     "text": "torsional stress"
+   },
+   {
+    "id": "C",
+    "text": "tension (tensile stress)"
    }
   ],
   "correctOptionId": "C",
@@ -433,12 +433,12 @@
     "text": "twisting about its own axis"
    },
    {
-    "id": "C",
-    "text": "corrosion along its surface"
-   },
-   {
     "id": "D",
     "text": "buckling (bending sideways) before the material itself is crushed"
+   },
+   {
+    "id": "C",
+    "text": "corrosion along its surface"
    }
   ],
   "correctOptionId": "D",
@@ -493,12 +493,12 @@
     "text": "bending stress"
    },
    {
-    "id": "B",
-    "text": "torsion"
-   },
-   {
     "id": "C",
     "text": "bearing stress"
+   },
+   {
+    "id": "B",
+    "text": "torsion"
    },
    {
     "id": "D",
@@ -554,10 +554,6 @@
   "stem": "A single rivet joining two overlapping sheets will fail in shear if the load",
   "options": [
    {
-    "id": "A",
-    "text": "tries to slide the two sheets past each other, cutting the rivet across its cross-section"
-   },
-   {
     "id": "B",
     "text": "pulls the rivet straight out of its hole"
    },
@@ -568,6 +564,10 @@
    {
     "id": "D",
     "text": "crushes the sheet in front of the rivet hole"
+   },
+   {
+    "id": "A",
+    "text": "tries to slide the two sheets past each other, cutting the rivet across its cross-section"
    }
   ],
   "correctOptionId": "A",
@@ -618,16 +618,16 @@
   "stem": "When a wing spar bends upward under lift, the stresses in the spar caps are",
   "options": [
    {
+    "id": "C",
+    "text": "compression in the upper cap and tension in the lower cap"
+   },
+   {
     "id": "A",
     "text": "tension in both the upper and the lower cap"
    },
    {
     "id": "B",
     "text": "compression in both the upper and the lower cap"
-   },
-   {
-    "id": "C",
-    "text": "compression in the upper cap and tension in the lower cap"
    },
    {
     "id": "D",
@@ -687,12 +687,12 @@
     "text": "strain-hardened to full hardness"
    },
    {
-    "id": "C",
-    "text": "as-fabricated, with no temper control"
-   },
-   {
     "id": "D",
     "text": "annealed — in its softest condition"
+   },
+   {
+    "id": "C",
+    "text": "as-fabricated, with no temper control"
    }
   ],
   "correctOptionId": "D",
@@ -747,16 +747,16 @@
     "text": "annealed only, with no further treatment"
    },
    {
-    "id": "B",
-    "text": "solution heat-treated and then artificially aged"
-   },
-   {
     "id": "C",
     "text": "cold-worked only, with no heat treatment"
    },
    {
     "id": "D",
     "text": "solution heat-treated and then naturally aged at room temperature"
+   },
+   {
+    "id": "B",
+    "text": "solution heat-treated and then artificially aged"
    }
   ],
   "correctOptionId": "B",
@@ -875,12 +875,12 @@
     "text": "increase its hardness so the part holds its shape"
    },
    {
-    "id": "B",
-    "text": "add a protective oxide coating to the surface"
-   },
-   {
     "id": "C",
     "text": "soften the metal and remove the effects of previous cold working, so it can be formed without cracking"
+   },
+   {
+    "id": "B",
+    "text": "add a protective oxide coating to the surface"
    },
    {
     "id": "D",

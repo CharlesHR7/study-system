@@ -165,16 +165,16 @@
   "stem": "On an aircraft where the attitude indicator and heading indicator are vacuum-driven and the turn coordinator is electrically driven, a vacuum pump failure in flight will most likely result in",
   "options": [
    {
+    "id": "C",
+    "text": "unreliable attitude and heading indications, while the turn coordinator keeps working"
+   },
+   {
     "id": "A",
     "text": "loss of the altimeter and vertical speed indicator"
    },
    {
     "id": "B",
     "text": "loss of the airspeed indicator only"
-   },
-   {
-    "id": "C",
-    "text": "unreliable attitude and heading indications, while the turn coordinator keeps working"
    },
    {
     "id": "D",
@@ -293,12 +293,12 @@
   "stem": "Which instrument group is connected to the pitot-static system in the way described?",
   "options": [
    {
-    "id": "A",
-    "text": "The airspeed indicator uses both pitot and static pressure; the altimeter and vertical speed indicator use static pressure only"
-   },
-   {
     "id": "B",
     "text": "The altimeter uses both pitot and static pressure; the airspeed indicator uses static pressure only"
+   },
+   {
+    "id": "A",
+    "text": "The airspeed indicator uses both pitot and static pressure; the altimeter and vertical speed indicator use static pressure only"
    },
    {
     "id": "C",
@@ -425,12 +425,12 @@
     "text": "Because it blocks the pitot heater element inside the port"
    },
    {
-    "id": "B",
-    "text": "Because it increases the electrical resistance of the static system"
-   },
-   {
     "id": "C",
     "text": "Because it can disturb the airflow at speed and cause erroneous airspeed and altitude indications"
+   },
+   {
+    "id": "B",
+    "text": "Because it increases the electrical resistance of the static system"
    },
    {
     "id": "D",
@@ -485,6 +485,10 @@
   "stem": "A pitot-static leak test is being performed. Which practice is correct?",
   "options": [
    {
+    "id": "D",
+    "text": "Apply pressure slowly and release it slowly, to avoid damaging the airspeed indicator diaphragm"
+   },
+   {
     "id": "A",
     "text": "Apply and release pressure quickly, so the test is finished before the gauges can drift"
    },
@@ -495,10 +499,6 @@
    {
     "id": "C",
     "text": "Apply vacuum to the pitot line and pressure to the static line at the same time"
-   },
-   {
-    "id": "D",
-    "text": "Apply pressure slowly and release it slowly, to avoid damaging the airspeed indicator diaphragm"
    }
   ],
   "correctOptionId": "D",
@@ -549,16 +549,16 @@
   "stem": "In compass terminology, deviation is",
   "options": [
    {
-    "id": "A",
-    "text": "the error in a compass reading caused by magnetic fields inside the aircraft itself"
-   },
-   {
     "id": "B",
     "text": "the angle between true north and magnetic north at a given place"
    },
    {
     "id": "C",
     "text": "the error caused by turning and accelerating the aircraft"
+   },
+   {
+    "id": "A",
+    "text": "the error in a compass reading caused by magnetic fields inside the aircraft itself"
    },
    {
     "id": "D",
@@ -617,16 +617,16 @@
     "text": "A routine engine oil change"
    },
    {
-    "id": "B",
-    "text": "The aircraft has had a hard landing, subjecting the compass to a shock"
-   },
-   {
     "id": "C",
     "text": "A passenger seat has been replaced with an identical unit"
    },
    {
     "id": "D",
     "text": "The aircraft has been washed and polished"
+   },
+   {
+    "id": "B",
+    "text": "The aircraft has had a hard landing, subjecting the compass to a shock"
    }
   ],
   "correctOptionId": "B",
@@ -741,6 +741,10 @@
   "stem": "In a remote indicating compass system (slaved gyro compass), the function of the flux valve is to",
   "options": [
    {
+    "id": "D",
+    "text": "sense the direction of the Earth's magnetic field and supply the reference that keeps the heading gyro slaved to magnetic north"
+   },
+   {
     "id": "A",
     "text": "drive the gyro rotor at constant speed"
    },
@@ -751,10 +755,6 @@
    {
     "id": "C",
     "text": "measure static pressure for the heading indicator"
-   },
-   {
-    "id": "D",
-    "text": "sense the direction of the Earth's magnetic field and supply the reference that keeps the heading gyro slaved to magnetic north"
    }
   ],
   "correctOptionId": "D",
@@ -809,16 +809,16 @@
     "text": "Fuel flow, oil pressure and cylinder head temperature"
    },
    {
-    "id": "B",
-    "text": "Pitot pressure, static pressure and total air temperature"
-   },
-   {
     "id": "C",
     "text": "Magnetic heading, VOR bearing and DME distance"
    },
    {
     "id": "D",
     "text": "Rotor speed, manifold pressure and outside air temperature only"
+   },
+   {
+    "id": "B",
+    "text": "Pitot pressure, static pressure and total air temperature"
    }
   ],
   "correctOptionId": "B",
@@ -870,16 +870,16 @@
   "stem": "Which of the following is a normal user of the air data computer's output?",
   "options": [
    {
-    "id": "A",
-    "text": "The transponder, which receives altitude information for altitude-reporting (Mode C) replies"
-   },
-   {
     "id": "B",
     "text": "The landing gear warning horn"
    },
    {
     "id": "C",
     "text": "The cabin pressurization outflow valve motor only"
+   },
+   {
+    "id": "A",
+    "text": "The transponder, which receives altitude information for altitude-reporting (Mode C) replies"
    },
    {
     "id": "D",

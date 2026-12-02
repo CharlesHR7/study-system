@@ -37,16 +37,16 @@
   "stem": "A U.S.-manufactured lead-acid aircraft battery is considered fully charged when a hydrometer reading of its electrolyte (temperature-corrected) is between",
   "options": [
    {
+    "id": "C",
+    "text": "1.275 and 1.300"
+   },
+   {
     "id": "A",
     "text": "1.100 and 1.150"
    },
    {
     "id": "B",
     "text": "1.200 and 1.220"
-   },
-   {
-    "id": "C",
-    "text": "1.275 and 1.300"
    },
    {
     "id": "D",
@@ -101,6 +101,10 @@
   "stem": "The state of charge of a nickel-cadmium (NiCad) battery cannot be determined with a hydrometer because",
   "options": [
    {
+    "id": "D",
+    "text": "the specific gravity of its potassium hydroxide electrolyte does not change with the state of charge"
+   },
+   {
     "id": "A",
     "text": "a NiCad battery contains no liquid electrolyte"
    },
@@ -111,10 +115,6 @@
    {
     "id": "C",
     "text": "NiCad electrolyte is too corrosive for any hydrometer"
-   },
-   {
-    "id": "D",
-    "text": "the specific gravity of its potassium hydroxide electrolyte does not change with the state of charge"
    }
   ],
   "correctOptionId": "D",
@@ -165,12 +165,12 @@
   "stem": "Each cell of a lead-acid battery produces approximately 2 volts. A 24-volt lead-acid aircraft battery therefore contains",
   "options": [
    {
-    "id": "A",
-    "text": "6 cells connected in parallel"
-   },
-   {
     "id": "B",
     "text": "12 cells connected in series"
+   },
+   {
+    "id": "A",
+    "text": "6 cells connected in parallel"
    },
    {
     "id": "C",
@@ -233,16 +233,16 @@
     "text": "the two battery types produce different voltages"
    },
    {
-    "id": "B",
-    "text": "even a small amount of one electrolyte contaminating the other battery type will damage it"
-   },
-   {
     "id": "C",
     "text": "NiCad batteries must be kept warmer than lead-acid batteries"
    },
    {
     "id": "D",
     "text": "their electrolyte levels are checked at different intervals"
+   },
+   {
+    "id": "B",
+    "text": "even a small amount of one electrolyte contaminating the other battery type will damage it"
    }
   ],
   "correctOptionId": "B",
@@ -357,12 +357,12 @@
   "stem": "An inverter is fitted in an aircraft electrical system to",
   "options": [
    {
-    "id": "A",
-    "text": "convert DC from the battery/bus into AC for equipment that requires alternating current"
-   },
-   {
     "id": "B",
     "text": "convert AC into DC for battery charging"
+   },
+   {
+    "id": "A",
+    "text": "convert DC from the battery/bus into AC for equipment that requires alternating current"
    },
    {
     "id": "C",
@@ -429,12 +429,12 @@
     "text": "convert AC into DC"
    },
    {
-    "id": "C",
-    "text": "raise or lower AC voltage, and it works only on alternating current"
-   },
-   {
     "id": "D",
     "text": "store electrical energy like a battery"
+   },
+   {
+    "id": "C",
+    "text": "raise or lower AC voltage, and it works only on alternating current"
    }
   ],
   "correctOptionId": "C",
@@ -485,16 +485,16 @@
   "stem": "The purpose of the voltage regulator in a generator system is to",
   "options": [
    {
-    "id": "A",
-    "text": "keep the generator output voltage constant as engine speed and electrical load change"
-   },
-   {
     "id": "B",
     "text": "convert the generator's AC output into DC"
    },
    {
     "id": "C",
     "text": "disconnect the battery whenever the generator is online"
+   },
+   {
+    "id": "A",
+    "text": "keep the generator output voltage constant as engine speed and electrical load change"
    },
    {
     "id": "D",
@@ -550,12 +550,12 @@
   "stem": "When selecting the size (gauge) of an aircraft electrical wire for a circuit, the two main factors to consider are",
   "options": [
    {
-    "id": "A",
-    "text": "the current the wire must carry and the allowable voltage drop over its length"
-   },
-   {
     "id": "B",
     "text": "the colour of the insulation and the length of the wire"
+   },
+   {
+    "id": "A",
+    "text": "the current the wire must carry and the allowable voltage drop over its length"
    },
    {
     "id": "C",
@@ -748,16 +748,16 @@
     "text": "can be held closed by the pilot during an overload to keep the equipment running"
    },
    {
-    "id": "B",
-    "text": "opens the circuit when an overload or fault exists, regardless of the position of its operating control"
-   },
-   {
     "id": "C",
     "text": "resets itself automatically at regular intervals"
    },
    {
     "id": "D",
     "text": "never needs to be replaced after tripping"
+   },
+   {
+    "id": "B",
+    "text": "opens the circuit when an overload or fault exists, regardless of the position of its operating control"
    }
   ],
   "correctOptionId": "B",
@@ -877,12 +877,12 @@
     "text": "a blown fuse in a different circuit"
    },
    {
-    "id": "C",
-    "text": "low generator output"
-   },
-   {
     "id": "D",
     "text": "an open circuit in the component's ground (return) path"
+   },
+   {
+    "id": "C",
+    "text": "low generator output"
    }
   ],
   "correctOptionId": "D",
