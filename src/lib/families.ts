@@ -143,7 +143,7 @@ export const FAMILIES: Family[] = [
     ],
   },
   {
-    // EASA One: idem — os 17 módulos são matriz de estudo, não produtos;
+    // EASA One: idem — os 18 módulos são matriz de estudo, não produtos;
     // os produtos (passes por categoria + completo) nascem no DESIGN
     // próprio da família, no lançamento.
     id: 'easa',
