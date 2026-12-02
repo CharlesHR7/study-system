@@ -134,5 +134,1365 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-SP-02-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why should a wire bundle not be routed below a fluid line carrying fuel, oil or hydraulic fluid?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Because the weight of a full fluid line resting above the bundle would crush the conductors and flatten the insulation over time."
+   },
+   {
+    "id": "A",
+    "text": "Because fluid lines must always be installed as the lowest item in the airframe, so that any leakage drains downward and away from the structure."
+   },
+   {
+    "id": "B",
+    "text": "A leaking fluid line could drip onto the wiring, damaging insulation and creating a fire or failure hazard; wiring is routed above fluid lines where practical."
+   },
+   {
+    "id": "C",
+    "text": "Because wires routed below fluid lines become magnetized by the flow of fluid and attract metal debris into the bundle."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Standard routing practice keeps electrical wiring above lines carrying flammable fluids so leaks fall away from, not onto, the wiring.",
+   "whyOthersAreWrong": {
+    "A": "There is no rule that fluid lines must be lowest; the concern is leakage onto wiring.",
+    "C": "Magnetism is unrelated to relative routing of wires and fluid lines.",
+    "D": "The hazard is fluid damage and fire, not crushing weight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When lacing a wire bundle with cord, what is the purpose of using a continuous lacing method with locking stitches rather than a series of separate ties?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It eliminates the need for clamps on the bundle, because the continuous lacing itself carries all of the support loads."
+   },
+   {
+    "id": "A",
+    "text": "It makes the bundle electrically conductive along its whole length, so the lacing can double as a bonding path."
+   },
+   {
+    "id": "B",
+    "text": "It allows the finished bundle diameter to be reduced by about half, so the bundle can pass through smaller lightening holes."
+   },
+   {
+    "id": "C",
+    "text": "If one stitch breaks, the remaining locking stitches keep the rest of the lacing in place instead of the whole run unravelling."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Locking stitches isolate a break: each stitch is secured so a single failure does not propagate along the bundle.",
+   "whyOthersAreWrong": {
+    "A": "Lacing cord is an insulator, not a conductor.",
+    "B": "Lacing snugly groups wires but does not halve the bundle diameter.",
+    "D": "Clamps/support are still required; lacing only groups the wires."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A crimped terminal shows the conductor strands protruding well beyond the barrel and the insulation entering deep inside the barrel. What is wrong with this termination?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The crimp is defective: the conductor should extend only slightly beyond the barrel, and the insulation should butt against the barrel (with support sleeve where fitted), not be crimped inside it."
+   },
+   {
+    "id": "A",
+    "text": "Nothing; protruding strands and insulation buried in the barrel are the preferred arrangement for high-vibration areas, since they prove the crimp was fully compressed."
+   },
+   {
+    "id": "B",
+    "text": "The terminal is acceptable provided it passes a single pull test at inspection, regardless of how the conductor strands and the insulation are positioned."
+   },
+   {
+    "id": "C",
+    "text": "Only the colour band of the terminal is wrong for the wire gauge in use; the position of the strands and of the insulation is within acceptable limits."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Crimping over insulation gives a poor electrical and mechanical joint, and excessive conductor protrusion risks shorting to adjacent terminals.",
+   "whyOthersAreWrong": {
+    "A": "A crimp over insulation is a classic defect, not a preferred practice.",
+    "B": "A single pull test does not make a wrongly formed crimp acceptable.",
+    "C": "Terminal colour coding relates to wire size, not to this forming defect."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the minimum bend radius generally applied to a wire bundle at a turn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "About 1 times the bundle diameter, measured at the tightest point of the turn in the run."
+   },
+   {
+    "id": "B",
+    "text": "About 10 times the outside diameter of the bundle, unless the wire specification allows a smaller radius."
+   },
+   {
+    "id": "C",
+    "text": "About 3 times the bundle diameter, applied as one standard value for all wire bundles regardless of their size."
+   },
+   {
+    "id": "D",
+    "text": "Bend radius does not matter for insulated wire, provided the bundle is laced tightly before it is bent into place."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A generous bend radius (commonly 10× bundle diameter) prevents insulation damage, conductor strand breakage and excessive stress at the bend.",
+   "whyOthersAreWrong": {
+    "A": "A 1× bend would kink and damage the bundle.",
+    "C": "Three times is below the general standard practice value for bundles.",
+    "D": "Sharp bends damage insulation and conductors, so radius does matter."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-017",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must slack be left in a wire run between the last clamp and a connector on a piece of equipment?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To make the bundle heavier at the connector end so that it hangs still and does not swing in flight."
+   },
+   {
+    "id": "A",
+    "text": "To increase the electrical resistance of the run to a safe value by making the wire longer."
+   },
+   {
+    "id": "B",
+    "text": "To allow the spare length of wire to serve as a bonding jumper between the equipment case and the airframe."
+   },
+   {
+    "id": "C",
+    "text": "To allow the equipment to be removed and reinstalled, and to absorb vibration and movement without putting tension on the connector pins."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Service slack (a service loop) permits maintenance removal and prevents mechanical loads being transferred to terminations.",
+   "whyOthersAreWrong": {
+    "A": "Slack has a negligible effect on resistance and that is not its purpose.",
+    "B": "A slack power wire is not a substitute for a proper bonding jumper.",
+    "D": "Slack is for serviceability and strain relief, not weight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-018",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A wire must be routed near a hot exhaust component. Which protection is appropriate?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Use wire with high-temperature insulation and, where required, a heat-reflective or fire-resistant sleeve, maintaining the specified clearance from the hot part."
+   },
+   {
+    "id": "A",
+    "text": "Use standard PVC-insulated wire wrapped in ordinary plastic tape, provided the tape is renewed at every inspection."
+   },
+   {
+    "id": "B",
+    "text": "Route the wire in direct contact with the hot component so that it stays warm, dry and flexible throughout the flight."
+   },
+   {
+    "id": "C",
+    "text": "Use a wire several gauges larger than normal so that the heat has less effect on the conductor and on the insulation."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "High-temperature areas require insulation and sleeving rated for the environment plus the specified separation from the heat source.",
+   "whyOthersAreWrong": {
+    "A": "PVC insulation and plastic tape soften and fail with heat.",
+    "B": "Contact with a hot component destroys insulation.",
+    "C": "Wire size addresses current capacity, not ambient heat damage."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-019",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does EWIS stand for, and what is its central maintenance concern?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Engine Wiring Isolation System; separating the engine wiring looms from the airframe looms by colour so that the two can never be confused."
+   },
+   {
+    "id": "A",
+    "text": "Electrical Wiring Interconnection System; keeping all wiring, connectors and terminations clean, undamaged, correctly supported and free of contamination so wiring does not become an ignition source or failure point."
+   },
+   {
+    "id": "B",
+    "text": "Electronic Warning Indication System; keeping the cockpit warning lights, captions and alerting tones tested and serviceable so the crew is warned of failures."
+   },
+   {
+    "id": "C",
+    "text": "Electrical Wiring Inspection Standard; painting wires in standard identification colours so that they can be recognised quickly during zonal inspections."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "EWIS covers the whole wiring installation as a system; its programme stresses inspection, cleanliness, protection from fluids/heat/chafing and proper repair, especially on ageing aircraft.",
+   "whyOthersAreWrong": {
+    "B": "That expansion and function are invented; EWIS is about the wiring itself.",
+    "C": "Identification is only a small part; EWIS is a system-wide airworthiness concept.",
+    "D": "Engine wiring is included, but EWIS applies aircraft-wide, not only to engines."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-020",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During an EWIS zonal inspection, a bundle is found contaminated with hydraulic fluid and metal shavings. What is the correct action?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Ignore it; hydraulic fluid and metal shavings do not affect aircraft wiring and require no action."
+   },
+   {
+    "id": "A",
+    "text": "Wipe the outside of the bundle only and return the aircraft to service, since contamination inside the bundle is not a concern."
+   },
+   {
+    "id": "B",
+    "text": "Clean the bundle, inspect the insulation for swelling or damage, repair or replace damaged wires, and eliminate the source of contamination."
+   },
+   {
+    "id": "C",
+    "text": "Add more lacing over the contaminated section to seal the contamination in and protect the wires underneath from further damage."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Fluid and debris contamination degrades insulation and can cause arcing/tracking; EWIS practice requires cleaning, detailed inspection and rectification.",
+   "whyOthersAreWrong": {
+    "A": "Surface wiping leaves fluid soaked into the bundle and damage uninspected.",
+    "C": "Lacing over contamination traps it against the insulation.",
+    "D": "Hydraulic fluid attacks many insulation materials and is a known EWIS hazard."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-021",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.12",
+  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.12",
+    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between grounding and bonding in aircraft practice?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Bonding connects conductive parts to the Earth, and it only becomes effective while the aircraft is parked on the ground with a cable attached."
+   },
+   {
+    "id": "A",
+    "text": "They are identical terms with no practical difference, and either word may be used in maintenance documents, wiring diagrams and inspection records."
+   },
+   {
+    "id": "B",
+    "text": "Grounding is used only for discharging static electricity, while bonding is used only to provide the path for lightning current through the structure."
+   },
+   {
+    "id": "C",
+    "text": "Grounding connects a component to the primary structure as the current return/reference path; bonding electrically connects conductive parts together to equalize potential and provide paths for current and static."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.12",
+    "locator": "TP 14038E SPE 1.12",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.12",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In airframe usage, a ground is the common return/reference, while bonding jumpers tie structures and components to the same potential for fault current, lightning and static control.",
+   "whyOthersAreWrong": {
+    "A": "The terms describe different functions in aircraft electrical practice.",
+    "B": "Both play roles in static and lightning protection; the split stated is wrong.",
+    "D": "Bonding is a permanent airframe installation, not a parking-only connection."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-022",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.12",
+  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.12",
+    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A bonding jumper is installed across a hinged control surface. Why is a flexible jumper used rather than relying on the hinge?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Hinge contact is intermittent and can have high resistance; the flexible jumper provides a continuous low-resistance path that moves with the surface."
+   },
+   {
+    "id": "A",
+    "text": "The hinge would become too stiff electrically and make the control surface too heavy for the pilot to move in flight."
+   },
+   {
+    "id": "B",
+    "text": "A jumper is fitted only to hold the surface in place mechanically and to stop it moving while the aircraft is parked."
+   },
+   {
+    "id": "C",
+    "text": "Hinges are insulators by design, so no current could ever pass through them in any case, whatever their condition."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.12",
+    "locator": "TP 14038E SPE 1.12",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.12",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bearings and hinges do not guarantee electrical continuity, so a flexible bonding jumper carries static and lightning current across the joint.",
+   "whyOthersAreWrong": {
+    "A": "The jumper is electrical, not a weight or balance device.",
+    "B": "Mechanical retention is the hinge's job; the jumper's job is electrical.",
+    "C": "Metal hinges conduct, but unreliably through bearing surfaces — hence the jumper."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-023",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.12",
+  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.12",
+    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When terminating the shield of a shielded cable at a connector, where is the shield normally grounded?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Never; shields must float at both ends so that noise currents cannot enter the signal wiring and disturb the equipment."
+   },
+   {
+    "id": "A",
+    "text": "At one end only for most signal cables (typically at the equipment/source end), unless the installation instructions specify grounding at both ends, to avoid ground loops while still draining induced noise."
+   },
+   {
+    "id": "B",
+    "text": "At every clamp along the run, so that the shield is earthed at many points and cannot pick up any induced voltage anywhere along its length."
+   },
+   {
+    "id": "C",
+    "text": "At both ends in all cases, without exception, whatever type of signal the cable carries and whatever the equipment maker specifies."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.12",
+    "locator": "TP 14038E SPE 1.12",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.12",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Single-point shield grounding drains induced interference without creating a ground loop that would itself carry noise current in the shield.",
+   "whyOthersAreWrong": {
+    "B": "Clamps are supports, not shield ground points.",
+    "C": "Some power/RF applications do use both ends, but it is not universal; installation data governs.",
+    "D": "A floating shield cannot drain induced noise and is ineffective."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-024",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.12",
+  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.12",
+    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What class of bonding is concerned with protecting the aircraft and occupants from lightning current?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Bonding plays no part in lightning protection; the airframe structure alone carries the current safely to earth."
+   },
+   {
+    "id": "A",
+    "text": "Radio-frequency bonding only, using long thin straps routed around the structure to the aerial earthing point."
+   },
+   {
+    "id": "B",
+    "text": "Lightning bonding requires low-impedance paths sized to carry very high currents across structure and joints without sparking or excessive heating."
+   },
+   {
+    "id": "C",
+    "text": "Static bonding only, using deliberately high-resistance paths so the lightning charge discharges slowly and safely."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.12",
+    "locator": "TP 14038E SPE 1.12",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.12",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Lightning protection bonding is a structural/electrical requirement: joints, surfaces and components must pass lightning current safely to the extremities.",
+   "whyOthersAreWrong": {
+    "A": "RF bonding is about impedance at frequency for radio performance, not lightning current capacity.",
+    "C": "Static paths deliberately may have resistance; lightning paths must not.",
+    "D": "Bonding is a primary element of the lightning protection system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-025",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.12",
+  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.12",
+    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why should a bonding connection to aluminium structure be protected after installation, for example with a sealant or protective coating?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To increase the resistance of the joint up to a standard specified value for that bond."
+   },
+   {
+    "id": "A",
+    "text": "To insulate the finished joint electrically so that no current can pass through the connection."
+   },
+   {
+    "id": "B",
+    "text": "To make the joint invisible to inspectors so that it is not disturbed at later checks."
+   },
+   {
+    "id": "C",
+    "text": "To prevent corrosion at the joint, which would raise the bond resistance over time and defeat the bond."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.12",
+    "locator": "TP 14038E SPE 1.12",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.12",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bare metal-to-metal bonds corrode in service; protecting the finished joint preserves the low resistance that the bond was measured to have.",
+   "whyOthersAreWrong": {
+    "A": "The coating goes over the outside of the completed joint; it must not insulate the contact surfaces.",
+    "B": "The joint must remain inspectable; concealment is not the purpose.",
+    "D": "Corrosion raises resistance unpredictably — protection keeps it low, not standardized high."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-026",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.12",
+  "tcTopicTitle": "Aircraft electrical wiring – Grounding, bonding and shielding",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.12",
+    "title": "Aircraft electrical wiring – Grounding, bonding and shielding"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A static discharger (static wick) on a trailing edge is found broken off. What is the effect on the aircraft?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Static charge will build up more on that area and discharge less controllably, increasing radio interference (P-static noise); the discharger should be replaced per the maintenance data."
+   },
+   {
+    "id": "A",
+    "text": "The aircraft will lose electrical power generation on that side, because the discharger carries the generator earth return path."
+   },
+   {
+    "id": "B",
+    "text": "The bonding of the whole wing is lost, and the wing must be completely re-bonded before further flight is permitted."
+   },
+   {
+    "id": "C",
+    "text": "Nothing; dischargers are decorative fittings with no electrical function, and their loss need not be recorded."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.12",
+    "locator": "TP 14038E SPE 1.12",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.12",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Static dischargers bleed charge quietly into the air at points of high concentration; losing them raises precipitation-static noise and interference.",
+   "whyOthersAreWrong": {
+    "A": "Dischargers are unrelated to power generation.",
+    "B": "One wick does not carry the wing's structural bonding.",
+    "C": "Dischargers have a real interference-control function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-027",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.13",
+  "tcTopicTitle": "Soldering and desoldering techniques",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.13",
+    "title": "Soldering and desoldering techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What flux type is permitted for soldering aircraft electrical connections?",
+  "options": [
+   {
+    "id": "D",
+    "text": "No flux of any kind is ever used in aircraft soldering; all joints are made completely dry."
+   },
+   {
+    "id": "A",
+    "text": "Rosin-based (non-corrosive) flux only; acid fluxes are prohibited because their residues corrode the joint and wiring."
+   },
+   {
+    "id": "B",
+    "text": "Acid flux, because it cleans the joint faster and produces a stronger, longer-lasting connection."
+   },
+   {
+    "id": "C",
+    "text": "Any flux may be used, provided the finished joint is painted over afterwards to seal in the residue."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.13",
+    "locator": "TP 14038E SPE 1.13",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.13",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Only non-corrosive rosin flux may be used on aircraft electrical work; acid (plumber's) flux leaves corrosive residue that destroys the connection.",
+   "whyOthersAreWrong": {
+    "B": "Acid flux is expressly prohibited for electrical work.",
+    "C": "Paint does not neutralize acid residue inside a joint.",
+    "D": "Flux is needed to clean oxides and let solder flow."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-028",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.13",
+  "tcTopicTitle": "Soldering and desoldering techniques",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.13",
+    "title": "Soldering and desoldering techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a 'cold' solder joint, and how is it recognized?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A joint made with too much solder applied, recognized by its smooth, bright and shiny convex surface."
+   },
+   {
+    "id": "A",
+    "text": "A joint made in a cold hangar, recognized by a layer of frost that forms on the solder surface as it cools."
+   },
+   {
+    "id": "B",
+    "text": "A joint made with insufficient heat, recognized by a dull, grainy or lumpy appearance; it has high resistance and poor mechanical strength and must be remade."
+   },
+   {
+    "id": "C",
+    "text": "A joint cooled quickly with compressed air after soldering, which makes it the strongest and most reliable type of joint."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.13",
+    "locator": "TP 14038E SPE 1.13",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.13",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Insufficient heat prevents proper wetting/alloying, giving the characteristic dull, crystalline look and an unreliable connection.",
+   "whyOthersAreWrong": {
+    "A": "Ambient temperature is not what 'cold joint' means.",
+    "C": "Rapid cooling does not create strength; a good joint is smooth and shiny.",
+    "D": "Excess solder with good wetting is a different defect; shininess indicates a good joint."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-029",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.13",
+  "tcTopicTitle": "Soldering and desoldering techniques",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.13",
+    "title": "Soldering and desoldering techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is solder not permitted as the sole means of mechanically securing a wire to a terminal in most aircraft applications?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Because soldered joints cannot be inspected once they have been made and covered by the connector backshell."
+   },
+   {
+    "id": "A",
+    "text": "Because solder is far stronger than the crimped barrel and would damage the wire where it enters the terminal under vibration."
+   },
+   {
+    "id": "B",
+    "text": "Because solder conducts electricity too well and would overload the circuit that the terminal connects."
+   },
+   {
+    "id": "C",
+    "text": "Solder alone has low mechanical strength and can creep or melt; the wire must be mechanically secured (for example by crimping or wrapping) with solder providing the electrical connection."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.13",
+    "locator": "TP 14038E SPE 1.13",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.13",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft practice requires a sound mechanical connection independent of the solder, which is comparatively weak and heat-sensitive.",
+   "whyOthersAreWrong": {
+    "A": "Solder is weaker than the wire, not stronger.",
+    "B": "Conductivity is solder's virtue, not a reason to restrict it.",
+    "D": "Solder joints are readily inspected visually."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-030",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.13",
+  "tcTopicTitle": "Soldering and desoldering techniques",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.13",
+    "title": "Soldering and desoldering techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When soldering a connector pin, why must the wire insulation not be allowed to melt or char?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Melted insulation indicates overheating, which wicks solder up the conductor, embrittles it, and leaves the wire stiff and prone to fatigue failure at the joint."
+   },
+   {
+    "id": "A",
+    "text": "Charring changes the wire's colour code, so the wire can no longer be identified in the bundle at inspection."
+   },
+   {
+    "id": "B",
+    "text": "Heat on the insulation increases the wire's current-carrying rating well beyond its design value."
+   },
+   {
+    "id": "C",
+    "text": "It has no effect beyond appearance, and charred insulation may be left as found provided the conductor is unbroken."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.13",
+    "locator": "TP 14038E SPE 1.13",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.13",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Overheating damages insulation and causes solder wicking under the insulation, creating a rigid section that fails in vibration.",
+   "whyOthersAreWrong": {
+    "A": "Colour change is cosmetic; the real damage is wicking and embrittlement.",
+    "B": "Heat damage lowers, not raises, the wire's serviceability.",
+    "C": "The effects are structural and electrical, not merely cosmetic."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-031",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.13",
+  "tcTopicTitle": "Soldering and desoldering techniques",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.13",
+    "title": "Soldering and desoldering techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What solder alloy is standard for aircraft electrical soldering?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Aluminium welding rod, used because it matches the material of the airframe."
+   },
+   {
+    "id": "A",
+    "text": "Tin-lead solder, commonly 60/40 or 63/37 (tin/lead), chosen for its melting range and wetting properties."
+   },
+   {
+    "id": "B",
+    "text": "Pure lead solder, melted and applied with no tin content in the alloy at all."
+   },
+   {
+    "id": "C",
+    "text": "Silver brazing alloy, applied with a high-temperature torch flame to the joint."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.13",
+    "locator": "TP 14038E SPE 1.13",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.13",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electronic/aircraft soldering uses tin-lead alloys around 60/40–63/37, which melt at low temperature and wet copper well.",
+   "whyOthersAreWrong": {
+    "B": "Pure lead melts too high and wets poorly.",
+    "C": "Brazing requires far higher temperatures and is a structural joining process.",
+    "D": "Welding rod is not used for electrical solder joints."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-032",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.13",
+  "tcTopicTitle": "Soldering and desoldering techniques",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.13",
+    "title": "Soldering and desoldering techniques"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After soldering a joint on an avionics unit, flux residue remains on the board. What should be done?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Wash it off with plain water and leave the unit to dry out in normal service use."
+   },
+   {
+    "id": "A",
+    "text": "Leave it; flux residue forms a protective coating that guards the board against moisture in service."
+   },
+   {
+    "id": "B",
+    "text": "Clean the residue off with the approved solvent, because leftover flux attracts moisture and contamination and can cause leakage paths and corrosion."
+   },
+   {
+    "id": "C",
+    "text": "Cover it with conformal coating without cleaning first, so the residue is sealed permanently underneath."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.13",
+    "locator": "TP 14038E SPE 1.13",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.13",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rosin residue and activators must be removed from electronic assemblies to prevent corrosion and surface leakage, especially in avionics.",
+   "whyOthersAreWrong": {
+    "A": "Flux residue is not a designed protective coating.",
+    "C": "Coating over contamination traps it against the circuitry.",
+    "D": "Uncontrolled washing and in-service drying are not approved cleaning practice."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

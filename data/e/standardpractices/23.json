@@ -1154,5 +1154,2657 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-SP-06-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 24-ohm resistor is connected across a 28-volt bus. What power does it dissipate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Approximately 32.7 watts, from P = V² ÷ R = 784 ÷ 24."
+   },
+   {
+    "id": "B",
+    "text": "Approximately 1.17 watts, obtained by dividing the voltage by the resistance."
+   },
+   {
+    "id": "C",
+    "text": "Approximately 672 watts, obtained by multiplying the voltage by the resistance."
+   },
+   {
+    "id": "D",
+    "text": "Approximately 52 watts, from adding the voltage and the resistance together."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "P = V²/R: 28² = 784; 784 ÷ 24 ≈ 32.7 W. Equivalently, I = 28/24 ≈ 1.17 A and P = V × I ≈ 32.7 W.",
+   "whyOthersAreWrong": {
+    "B": "1.17 is the current in amperes, not the power.",
+    "C": "672 is V × R, the wrong operation.",
+    "D": "52 would require a different resistance; the calculation gives about 32.7 W."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Three resistors of 10, 20 and 30 ohms are connected in series across a supply. What is the total resistance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "5.45 ohms — the value obtained by combining the three as a parallel network."
+   },
+   {
+    "id": "B",
+    "text": "60 ohms; series resistances add directly."
+   },
+   {
+    "id": "C",
+    "text": "20 ohms — simply the value of the middle resistor of the three in the chain."
+   },
+   {
+    "id": "D",
+    "text": "600 ohms — the value obtained by multiplying all three resistances together."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In series, R total = R1 + R2 + R3 = 10 + 20 + 30 = 60 ohms.",
+   "whyOthersAreWrong": {
+    "A": "5.45 ohms is the parallel combination of the three.",
+    "C": "20 ohms is just the middle resistor.",
+    "D": "600 is the product, not the series sum."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two parallel branches of 6 ohms and 3 ohms are connected across a bus. What is the total resistance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "9 ohms — the two branch resistances added together as if they were in series."
+   },
+   {
+    "id": "B",
+    "text": "4.5 ohms — the average of the two branch resistances of 6 ohms and 3 ohms."
+   },
+   {
+    "id": "C",
+    "text": "18 ohms — the two branch resistances multiplied together, 6 times 3."
+   },
+   {
+    "id": "D",
+    "text": "2 ohms; the parallel total is less than the smallest branch."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "1/R = 1/6 + 1/3 = 1/2, so R = 2 ohms — always less than the smallest parallel branch (3 ohms).",
+   "whyOthersAreWrong": {
+    "A": "9 ohms is the series sum.",
+    "B": "4.5 is the arithmetic mean, not the parallel formula.",
+    "C": "18 is the product of the two values."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-019",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens to the total current drawn from a supply when another load is added in parallel with an existing load?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The total current decreases, because the added load shares the current that the first load was drawing."
+   },
+   {
+    "id": "B",
+    "text": "The total current stays exactly the same, because the supply delivers a fixed current to the circuit."
+   },
+   {
+    "id": "C",
+    "text": "The total current increases, because the combined resistance decreases while the voltage stays the same."
+   },
+   {
+    "id": "D",
+    "text": "The voltage doubles to supply both loads, while the total current drawn from the supply stays unchanged."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each parallel branch draws its own current at bus voltage; adding a branch adds its current to the total.",
+   "whyOthersAreWrong": {
+    "A": "More paths for current means more total current, not less.",
+    "B": "Current stays the same only in a series path.",
+    "D": "The bus voltage is regulated; it does not double when loads are added."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-020",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A wire run has a total (out-and-return) resistance of 0.5 ohm and carries 20 amperes. What voltage is lost in the wiring?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.025 volts — obtained by dividing the resistance by the current carried."
+   },
+   {
+    "id": "B",
+    "text": "40 volts — obtained by adding the current and the resistance values together."
+   },
+   {
+    "id": "C",
+    "text": "10 amperes — a current value, not the voltage lost in the wiring run."
+   },
+   {
+    "id": "D",
+    "text": "10 volts, from V = I × R = 20 × 0.5."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Voltage drop = current × resistance = 20 × 0.5 = 10 V — which is why long runs need larger wire to keep the drop acceptable.",
+   "whyOthersAreWrong": {
+    "A": "0.025 is R ÷ I, the wrong operation.",
+    "B": "40 is 20 ÷ 0.5, also the wrong operation.",
+    "C": "The answer is a voltage, not a current."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-021",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the unit of electrical energy consumption used when a load of 100 watts runs for 2 hours, and how much is consumed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "200 watt-hours of energy (0.2 kilowatt-hours)."
+   },
+   {
+    "id": "B",
+    "text": "200 watts of energy — the energy consumed is expressed in watts alone."
+   },
+   {
+    "id": "C",
+    "text": "50 watt-hours — obtained by dividing the power by the running time."
+   },
+   {
+    "id": "D",
+    "text": "100 amperes — the load rating multiplied by the running time in hours."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Energy = power × time = 100 W × 2 h = 200 Wh. Watts alone express rate (power), not energy consumed.",
+   "whyOthersAreWrong": {
+    "B": "200 W is a power value; energy needs the time factor and the watt-hour unit.",
+    "C": "50 results from dividing instead of multiplying.",
+    "D": "Amperes measure current, not energy."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-022",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A capacitor and a resistor are not involved: a simple DC circuit has a 12-volt source and a lamp drawing 3 amperes. What is the lamp's hot resistance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "36 ohms — obtained by multiplying the voltage by the current drawn."
+   },
+   {
+    "id": "B",
+    "text": "4 ohms, from R = V ÷ I = 12 ÷ 3."
+   },
+   {
+    "id": "C",
+    "text": "0.25 ohms — obtained by dividing the current by the voltage applied."
+   },
+   {
+    "id": "D",
+    "text": "15 ohms — obtained by adding the voltage and the current values together."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ohm's law: R = V/I = 12/3 = 4 ohms.",
+   "whyOthersAreWrong": {
+    "A": "36 is V × I (that product is the power, 36 watts).",
+    "C": "0.25 is I ÷ V, inverted.",
+    "D": "15 is V + I, not a valid operation here."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-023",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the period of a 400 Hz aircraft AC supply?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.4 seconds — that is the period of a 2.5 Hz supply, not of 400 Hz."
+   },
+   {
+    "id": "B",
+    "text": "25 milliseconds — ten times the true period of a 400 Hz supply."
+   },
+   {
+    "id": "C",
+    "text": "2.5 milliseconds; period = 1 ÷ frequency = 1 ÷ 400."
+   },
+   {
+    "id": "D",
+    "text": "400 milliseconds — the frequency figure read directly as a time."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "T = 1/f = 1/400 s = 0.0025 s = 2.5 ms.",
+   "whyOthersAreWrong": {
+    "A": "0.4 s would be the period of a 2.5 Hz signal.",
+    "B": "25 ms corresponds to 40 Hz.",
+    "D": "400 ms confuses the frequency value with time."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-025",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A single capacitor with negligible resistance is connected across an AC supply and its waveforms are viewed on an oscilloscope. What will the traces show about the current compared with the voltage?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The current is zero at all times, because a capacitor blocks all current flow in any circuit in which it is fitted."
+   },
+   {
+    "id": "A",
+    "text": "The current waveform reaches its peak a quarter of a cycle before the voltage waveform — the current leads the voltage by 90 degrees."
+   },
+   {
+    "id": "B",
+    "text": "The current waveform lags the voltage waveform by a quarter of a cycle, reaching its peak 90 degrees after the voltage."
+   },
+   {
+    "id": "C",
+    "text": "The current and voltage waveforms are exactly in phase at every point of the cycle, as they are in a purely resistive circuit."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A capacitor charges and discharges so that current peaks before the voltage across it — current leads by 90 degrees in the pure case.",
+   "whyOthersAreWrong": {
+    "B": "Lagging current describes a pure inductor.",
+    "C": "In-phase describes a pure resistor.",
+    "D": "A capacitor in an AC circuit passes a continuous alternating current."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-027",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A series AC circuit is at resonance. What is true of its impedance and current?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Resonance in a series AC circuit can only occur at the aircraft supply frequency of exactly 400 Hz."
+   },
+   {
+    "id": "A",
+    "text": "Impedance is at its maximum and the current drawn from the supply is at its minimum for the applied voltage."
+   },
+   {
+    "id": "B",
+    "text": "The circuit draws no current at all, because the two reactances cancel each other's current completely."
+   },
+   {
+    "id": "C",
+    "text": "The inductive and capacitive reactances cancel, impedance is minimum (resistive only) and current is maximum for the applied voltage."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "At series resonance X_L = X_C, leaving only resistance to limit current, so current peaks.",
+   "whyOthersAreWrong": {
+    "A": "Maximum impedance/minimum current describes parallel resonance.",
+    "B": "With minimum impedance, current is at its highest, not zero.",
+    "D": "Resonance occurs at whatever frequency the L and C values set."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-028",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the power factor of an AC circuit, and when is it unity?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The ratio of true power to apparent power (cosine of the phase angle); it is unity when voltage and current are in phase, as with a purely resistive load."
+   },
+   {
+    "id": "A",
+    "text": "The ratio of voltage to current in the circuit; it is unity whenever a circuit is at resonance, including DC circuits."
+   },
+   {
+    "id": "B",
+    "text": "A measure of how stable the supply frequency is; it is unity when the generator holds exactly 400 Hz."
+   },
+   {
+    "id": "C",
+    "text": "The product of volts and amperes in the circuit, expressed directly as the power factor of the load."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Power factor = true power (W) ÷ apparent power (VA) = cos φ. A resistive load has φ = 0, so the factor is 1.",
+   "whyOthersAreWrong": {
+    "A": "Voltage/current is impedance, not power factor, and DC has no power factor.",
+    "B": "Frequency stability is a separate generator characteristic.",
+    "C": "Volts × amperes is apparent power, not the factor."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-029",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do aircraft use 400 Hz AC instead of 60 Hz for most AC power?",
+  "options": [
+   {
+    "id": "D",
+    "text": "400 Hz eliminates the need for circuit protection devices on the AC distribution system."
+   },
+   {
+    "id": "A",
+    "text": "Higher frequency allows smaller, lighter transformers, motors and filters for the same power — a major weight saving in aircraft."
+   },
+   {
+    "id": "B",
+    "text": "400 Hz electricity is safer for personnel than 60 Hz if they should contact a live conductor."
+   },
+   {
+    "id": "C",
+    "text": "60 Hz cannot be generated by an aircraft alternator driven by the engine at any speed."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Component size for magnetic devices shrinks as frequency rises, so 400 Hz equipment is much lighter — critical in aircraft design.",
+   "whyOthersAreWrong": {
+    "B": "Shock hazard is not reduced by the higher frequency.",
+    "C": "Alternators can generate 60 Hz; it is simply heavier to use.",
+    "D": "Protection is required at any frequency."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-032",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.4",
+  "tcTopicTitle": "Magnetism/electromagnetism – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.4",
+    "title": "Magnetism/electromagnetism – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "According to Fleming's right-hand rule as used for generators, what do the thumb, first finger and second finger represent?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Thumb: direction of motion of the conductor; first finger: direction of the magnetic field; second finger: direction of the induced EMF/current."
+   },
+   {
+    "id": "A",
+    "text": "Thumb: magnetic field; first finger: induced current; second finger: direction of motion of the conductor."
+   },
+   {
+    "id": "B",
+    "text": "Thumb: induced current; first finger: direction of motion; second finger: direction of the magnetic field."
+   },
+   {
+    "id": "C",
+    "text": "Thumb: voltage; first finger: resistance of the conductor; second finger: power produced by the machine."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.4",
+    "locator": "TP 14038E SPE 23.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.4",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The generator rule maps motion, field and induced current to thumb, first finger and second finger respectively.",
+   "whyOthersAreWrong": {
+    "A": "That mapping mixes up the three quantities.",
+    "B": "That is not the standard assignment of the rule.",
+    "C": "Resistance and power are not part of the Fleming rule."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-037",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.2",
+  "tcTopicTitle": "Sources of electrical energy – Basic theory",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.2",
+    "title": "Sources of electrical energy – Basic theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What device converts mechanical energy directly into electrical energy by electromagnetic induction?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A generator (or alternator, producing AC)."
+   },
+   {
+    "id": "B",
+    "text": "A battery, which produces electrical energy from the rotation of the engine."
+   },
+   {
+    "id": "C",
+    "text": "A transformer, which generates electrical energy from a rotating drive shaft."
+   },
+   {
+    "id": "D",
+    "text": "An inverter, which converts engine motion directly into AC electrical power."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.2",
+    "locator": "TP 14038E SPE 23.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.2",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Generators/alternators rotate conductors in a magnetic field to produce electrical power from engine or APU drive.",
+   "whyOthersAreWrong": {
+    "B": "A battery converts stored chemical energy, not mechanical energy.",
+    "C": "A transformer changes AC voltage level; it needs electrical input.",
+    "D": "An inverter converts DC to AC electrically."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-038",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.2",
+  "tcTopicTitle": "Sources of electrical energy – Basic theory",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.2",
+    "title": "Sources of electrical energy – Basic theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a thermocouple, as a source of electrical energy?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A coil of wire that stores energy in a magnetic field and releases it to the ignition system when required."
+   },
+   {
+    "id": "A",
+    "text": "A chemical cell that stores charge and releases it in service, in the same way as the aircraft's emergency battery."
+   },
+   {
+    "id": "B",
+    "text": "A junction of two dissimilar metals that produces a small EMF when the junction is heated — used mainly as a temperature sensor rather than a power source."
+   },
+   {
+    "id": "C",
+    "text": "A device that converts light falling on its surface directly into electrical energy to feed the aircraft bus."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.2",
+    "locator": "TP 14038E SPE 23.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.2",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Heating a dissimilar-metal junction generates a measurable voltage (Seebeck effect), the basis of exhaust-gas temperature measurement.",
+   "whyOthersAreWrong": {
+    "A": "Storage by chemistry describes a cell/battery.",
+    "C": "Light conversion describes a photovoltaic cell.",
+    "D": "Energy storage in a field describes an inductor."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-039",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.2",
+  "tcTopicTitle": "Sources of electrical energy – Basic theory",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.2",
+    "title": "Sources of electrical energy – Basic theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why can a transformer not operate from a steady DC supply?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Because DC applied to a transformer would be stepped up uncontrollably until the winding insulation failed."
+   },
+   {
+    "id": "A",
+    "text": "Because DC has no voltage, so there is nothing for the transformer to work with in its primary winding."
+   },
+   {
+    "id": "B",
+    "text": "Because transformers only work at the aircraft frequency of 400 Hz and at no other supply frequency at all."
+   },
+   {
+    "id": "C",
+    "text": "Because induction requires a changing flux; steady DC produces a constant flux, so no EMF is induced in the secondary (and the primary would overheat)."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.2",
+    "locator": "TP 14038E SPE 23.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.2",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A transformer works by mutual induction from alternating flux. On steady DC the flux is fixed after switch-on, so there is no secondary output and the primary draws excessive current.",
+   "whyOthersAreWrong": {
+    "A": "DC certainly has voltage; the missing element is change.",
+    "B": "Transformers work over a range of AC frequencies, not only 400 Hz.",
+    "D": "On DC there is no transformation at all, not uncontrolled step-up."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-040",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.2",
+  "tcTopicTitle": "Sources of electrical energy – Basic theory",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.2",
+    "title": "Sources of electrical energy – Basic theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft inverter is used to",
+  "options": [
+   {
+    "id": "D",
+    "text": "Convert DC from the battery/bus into AC for equipment that requires AC power when the normal AC sources are unavailable."
+   },
+   {
+    "id": "A",
+    "text": "Convert AC power into DC for charging the aircraft battery from the engine generators."
+   },
+   {
+    "id": "B",
+    "text": "Increase the DC bus voltage to the higher level needed for starting the engines on the ground."
+   },
+   {
+    "id": "C",
+    "text": "Rectify the alternator output so that it can be used to feed the DC distribution buses."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.2",
+    "locator": "TP 14038E SPE 23.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.2",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Inverters provide emergency/standby AC (often 115 V, 400 Hz) from the DC system.",
+   "whyOthersAreWrong": {
+    "A": "AC-to-DC conversion is rectification, done by rectifiers or TRUs.",
+    "B": "Starting voltage is a battery/contactor matter, not the inverter's role.",
+    "C": "Rectifying the alternator output is the job of rectifier diodes/TRU."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-041",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.3",
+  "tcTopicTitle": "Batteries, primary cells and secondary cells – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.3",
+    "title": "Batteries, primary cells and secondary cells – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the nominal voltage of one lead-acid cell and one nickel-cadmium cell?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lead-acid: about 2 volts per cell; nickel-cadmium: about 1.2 volts per cell."
+   },
+   {
+    "id": "B",
+    "text": "Both types give exactly 1.5 volts per cell, the same as a dry torch cell."
+   },
+   {
+    "id": "C",
+    "text": "Lead-acid about 1.2 volts per cell; nickel-cadmium about 2 volts per cell."
+   },
+   {
+    "id": "D",
+    "text": "Both types give 12 volts per cell, matching the nominal aircraft bus voltage."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.3",
+    "locator": "TP 14038E SPE 23.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A 24-volt lead-acid battery has 12 cells of ~2 V; a NiCd battery uses more cells (~19–20) of ~1.2 V to reach the same bus voltage.",
+   "whyOthersAreWrong": {
+    "B": "1.5 V is a dry-cell value, not these aircraft chemistries.",
+    "C": "The two values are reversed in that option.",
+    "D": "12 V is a complete small battery, not a single cell."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-042",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.3",
+  "tcTopicTitle": "Batteries, primary cells and secondary cells – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.3",
+    "title": "Batteries, primary cells and secondary cells – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During servicing of a nickel-cadmium battery, the electrolyte level in several cells is low. What may be added to restore the level, and why is nothing else added?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Tap water, in any amount and at any point in the charge cycle, whenever the level is found low during servicing."
+   },
+   {
+    "id": "A",
+    "text": "Potassium hydroxide concentrate, added to strengthen the electrolyte, restore the cells' capacity and bring the specific gravity back up."
+   },
+   {
+    "id": "B",
+    "text": "Distilled or deionized water only, added at the specified point of the charge cycle; in normal service only water is consumed, while the potassium hydroxide electrolyte itself is not used up."
+   },
+   {
+    "id": "C",
+    "text": "Dilute sulphuric acid, added to match the electrolyte used in a lead-acid battery of the same size and voltage rating."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.3",
+    "locator": "TP 14038E SPE 23.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "NiCd servicing replaces water lost by electrolysis and evaporation; the KOH is not consumed, so adding chemicals would unbalance the cells, and impurities in tap water damage them.",
+   "whyOthersAreWrong": {
+    "A": "Adding KOH concentrate would over-concentrate the electrolyte; it is not consumed in service.",
+    "C": "Acid in an alkaline battery is destructive cross-contamination.",
+    "D": "Tap water carries minerals that poison the cells, and level is only adjusted at the specified charge state."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-043",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.3",
+  "tcTopicTitle": "Batteries, primary cells and secondary cells – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.3",
+    "title": "Batteries, primary cells and secondary cells – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is thermal runaway in a nickel-cadmium battery?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It is a controlled deep-discharge test carried out in the battery shop at each overhaul to measure the capacity of every cell."
+   },
+   {
+    "id": "A",
+    "text": "It is the normal warming of the battery during a fast charge on the ground, which is expected in service and needs no action by the technician."
+   },
+   {
+    "id": "B",
+    "text": "It is the battery freezing in extremely cold weather, which cracks the cell cases, vents the electrolyte and destroys the cells."
+   },
+   {
+    "id": "C",
+    "text": "A self-reinforcing condition in which a hot cell draws more charge current, gets hotter still, and can destroy the battery; it is associated with constant-voltage charging of a hot or faulty battery."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.3",
+    "locator": "TP 14038E SPE 23.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In thermal runaway, cell voltage falls as temperature rises, so on a constant-voltage bus the cell takes ever more current and overheats — a serious NiCd hazard monitored by temperature sensors.",
+   "whyOthersAreWrong": {
+    "A": "Fast charging under control is not runaway.",
+    "B": "Cold reduces battery performance but does not cause runaway.",
+    "D": "A capacity test is a deliberate, monitored procedure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-044",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.3",
+  "tcTopicTitle": "Batteries, primary cells and secondary cells – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.3",
+    "title": "Batteries, primary cells and secondary cells – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the state of charge of a lead-acid battery checked directly?",
+  "options": [
+   {
+    "id": "D",
+    "text": "By measuring the specific gravity of the electrolyte with a hydrometer (together with cell voltage checks)."
+   },
+   {
+    "id": "A",
+    "text": "By weighing the battery before and after a period of service use on the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "By measuring the electrolyte temperature only, with a thermometer placed in one cell."
+   },
+   {
+    "id": "C",
+    "text": "By checking the colour of the battery case and the level of the electrolyte."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.3",
+    "locator": "TP 14038E SPE 23.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electrolyte specific gravity falls as a lead-acid battery discharges, so a hydrometer reading indicates state of charge.",
+   "whyOthersAreWrong": {
+    "A": "Weight change is not a practical state-of-charge method.",
+    "B": "Temperature alone does not indicate charge state.",
+    "C": "Case colour gives no charge information."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-045",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.3",
+  "tcTopicTitle": "Batteries, primary cells and secondary cells – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.3",
+    "title": "Batteries, primary cells and secondary cells – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must lead-acid and nickel-cadmium batteries be serviced in separate areas with separate tools?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Because the regulations require different lighting in the two servicing areas of the battery shop."
+   },
+   {
+    "id": "A",
+    "text": "Because acid and alkaline electrolyte contamination destroys the other chemistry: acid fumes/residue damage NiCd batteries and vice versa."
+   },
+   {
+    "id": "B",
+    "text": "Because the two battery types are painted in different colours and must not be mixed on the shelves."
+   },
+   {
+    "id": "C",
+    "text": "Because NiCd batteries are always larger and heavier than lead-acid batteries of the same rating."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.3",
+    "locator": "TP 14038E SPE 23.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cross-contamination between sulphuric acid and potassium hydroxide systems ruins plates and electrolyte; shops keep the servicing completely separate.",
+   "whyOthersAreWrong": {
+    "B": "Colour is irrelevant to the separation rule.",
+    "C": "Size varies by installation and is not the reason.",
+    "D": "Lighting is not the issue; chemical contamination is."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-046",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.3",
+  "tcTopicTitle": "Batteries, primary cells and secondary cells – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.3",
+    "title": "Batteries, primary cells and secondary cells – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the ampere-hour capacity rating of a battery mean?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The charging current that must always be used when the battery is placed on charge in the shop after removal."
+   },
+   {
+    "id": "A",
+    "text": "The maximum current the battery can deliver for one second into a dead short circuit when fully charged, before its voltage collapses."
+   },
+   {
+    "id": "B",
+    "text": "The amount of current the battery can supply for a stated time — for example, a 40 Ah battery can theoretically deliver 2 amperes for 20 hours (at its rated discharge conditions)."
+   },
+   {
+    "id": "C",
+    "text": "The voltage the battery produces under load, measured at its terminals during discharge at the rated current."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.3",
+    "locator": "TP 14038E SPE 23.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.3",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Capacity in ampere-hours is current × time available from a charged battery under specified conditions.",
+   "whyOthersAreWrong": {
+    "A": "A one-second maximum describes cranking/short-circuit capability, not capacity.",
+    "C": "Voltage under load is a different characteristic.",
+    "D": "Charge current is set by the charging method, not by the Ah rating."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-047",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.13",
+  "tcTopicTitle": "Switches and relays – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.13",
+    "title": "Switches and relays – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A solenoid differs from a relay mainly in that",
+  "options": [
+   {
+    "id": "D",
+    "text": "A solenoid has no coil at all and works purely by the permanent magnetism of its plunger and core."
+   },
+   {
+    "id": "A",
+    "text": "A solenoid operates only on AC, while a relay can operate on either AC or DC supplies of any voltage."
+   },
+   {
+    "id": "B",
+    "text": "A relay produces mechanical movement of a valve, while a solenoid only operates electrical contacts in a circuit."
+   },
+   {
+    "id": "C",
+    "text": "A solenoid converts electrical energy into linear mechanical movement of a plunger, while a relay uses its coil to operate electrical contacts."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.13",
+    "locator": "TP 14038E SPE 23.13",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.13",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Both use electromagnet coils, but the solenoid's output is mechanical motion (for valves, locks, starters), whereas a relay switches circuits.",
+   "whyOthersAreWrong": {
+    "A": "Solenoids work on DC or AC depending on design.",
+    "B": "Operating a valve mechanically is solenoid work, not relay work.",
+    "D": "A solenoid is built around a coil and plunger."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-048",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.13",
+  "tcTopicTitle": "Switches and relays – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.13",
+    "title": "Switches and relays – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is a suppression diode often connected across a relay or solenoid coil?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To absorb the high-voltage inductive spike produced when the coil is de-energized, protecting switches and electronics from the transient."
+   },
+   {
+    "id": "A",
+    "text": "To increase the coil's pulling force so that the contacts close more firmly against their springs."
+   },
+   {
+    "id": "B",
+    "text": "To rectify the coil supply so that the relay will work on either AC or DC without modification."
+   },
+   {
+    "id": "C",
+    "text": "To delay the relay operation by about one second after the switch is made by the crew or the system."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.13",
+    "locator": "TP 14038E SPE 23.13",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.13",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Interrupting current in an inductor generates a large reverse EMF; the diode gives the collapsing field a safe current path.",
+   "whyOthersAreWrong": {
+    "A": "The diode does not add operating force.",
+    "B": "Rectification of a supply is a power-supply function.",
+    "C": "Any delay from the diode is incidental and tiny, not a timing feature."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-049",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.13",
+  "tcTopicTitle": "Switches and relays – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.13",
+    "title": "Switches and relays – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the term 'derating' a switch mean in aircraft practice?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Using one switch to control two separate circuits at the same time from one position on the panel."
+   },
+   {
+    "id": "A",
+    "text": "Using the switch at less than its nameplate rating — especially for inductive or lamp loads and at altitude — because its DC and inrush capability is lower than its simple resistive rating suggests."
+   },
+   {
+    "id": "B",
+    "text": "Operating the switch above its nameplate rating for short periods, relying on the thermal mass of the contacts to absorb the extra load."
+   },
+   {
+    "id": "C",
+    "text": "Painting the switch body to match the panel colour so that it can be identified as part of that system."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.13",
+    "locator": "TP 14038E SPE 23.13",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.13",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Switch ratings depend on load type: inductive kick and lamp inrush destroy contacts, so aircraft practice derates switches (and DC ratings are lower than AC ratings for the same switch).",
+   "whyOthersAreWrong": {
+    "B": "Exceeding the rating is the opposite of derating.",
+    "C": "Panel finish has nothing to do with electrical rating.",
+    "D": "Sharing a switch between circuits is a design choice, not derating."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-050",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.14",
+  "tcTopicTitle": "Fuses and circuit breakers – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.14",
+    "title": "Fuses and circuit breakers – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a current limiter, and where is it used?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A switch that the crew uses to limit the current manually during engine starting and ground operations."
+   },
+   {
+    "id": "A",
+    "text": "An electronic device that limits the voltage supplied to the bus to a fixed maximum value by absorbing all surges and fault currents."
+   },
+   {
+    "id": "B",
+    "text": "A high-capacity, slow-acting fuse-type device used in heavy power feeders, such as generator or battery leads, to protect against major faults while tolerating brief surges."
+   },
+   {
+    "id": "C",
+    "text": "A small fast-acting fuse used to protect individual instrument and radio circuits against overloads."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.14",
+    "locator": "TP 14038E SPE 23.14",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "23.14",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Current limiters protect high-current distribution paths; their time-current characteristic rides through short surges but opens on serious faults.",
+   "whyOthersAreWrong": {
+    "A": "Voltage limiting is done by regulators, not current limiters.",
+    "C": "Instrument fuses are small and fast by comparison.",
+    "D": "It is an automatic protective device, not a manual switch."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-051",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.14",
+  "tcTopicTitle": "Fuses and circuit breakers – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.14",
+    "title": "Fuses and circuit breakers – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why should a circuit breaker that has tripped in flight generally not be reset repeatedly?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Because a tripped breaker always means that the generator supplying that bus has failed and must be replaced."
+   },
+   {
+    "id": "A",
+    "text": "Because circuit breakers are designed to be reset only on the ground, and resetting one in flight damages the mechanism permanently."
+   },
+   {
+    "id": "B",
+    "text": "Because resetting a breaker wears out the panel switch mechanism and its mounting in the panel."
+   },
+   {
+    "id": "C",
+    "text": "Because a tripping breaker indicates a fault; repeated resets can overheat wiring and cause fire — at most one reset attempt is made if the circuit is essential, per the flight manual procedure."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.14",
+    "locator": "TP 14038E SPE 23.14",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "23.14",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The breaker is protecting the wire from a real overload or short; forcing the circuit back on defeats that protection.",
+   "whyOthersAreWrong": {
+    "A": "Breakers can physically be reset in flight — procedure, not mechanism, restricts it.",
+    "B": "Contact wear is not the safety concern.",
+    "D": "Trips are usually local circuit faults, not generator failure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a semiconductor, what is 'doping'?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Connecting the material to a higher voltage so that its atoms rearrange themselves into a crystal lattice."
+   },
+   {
+    "id": "A",
+    "text": "Adding controlled amounts of impurity atoms to pure semiconductor material to create N-type or P-type material with the desired conduction properties."
+   },
+   {
+    "id": "B",
+    "text": "Heating the pure material until it melts and then letting it cool slowly in a controlled furnace."
+   },
+   {
+    "id": "C",
+    "text": "Coating the material with an insulating varnish before it is cut into wafers for the device packages."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Doping introduces donor or acceptor impurities that set whether the material conducts mainly by electrons (N) or holes (P).",
+   "whyOthersAreWrong": {
+    "B": "Melting is crystal growth, not doping.",
+    "C": "Varnish insulates a finished device; it does not set its semiconductor type.",
+    "D": "Applied voltage operates a device but does not change its material type."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of a light-dependent resistor (LDR/photoconductive cell)?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It stores light falling on it as an electrical charge for later use."
+   },
+   {
+    "id": "A",
+    "text": "Its resistance decreases as the light falling on it increases, allowing it to sense light level."
+   },
+   {
+    "id": "B",
+    "text": "Its resistance increases steadily as the light falling on it becomes brighter."
+   },
+   {
+    "id": "C",
+    "text": "It generates a fixed 28 volts whenever sunlight falls on its surface."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Photoconductive material conducts better when photons free more charge carriers, so resistance falls with illumination.",
+   "whyOthersAreWrong": {
+    "B": "The relationship is inverse: more light, less resistance.",
+    "C": "An LDR is a sensor, not a power generator.",
+    "D": "Charge storage describes a capacitor or battery."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A thyristor (SCR), once triggered into conduction by its gate, will continue to conduct until",
+  "options": [
+   {
+    "id": "D",
+    "text": "The gate voltage is doubled, which forces the device out of conduction and resets it."
+   },
+   {
+    "id": "A",
+    "text": "The gate signal is removed, which switches the device off immediately like a transistor."
+   },
+   {
+    "id": "B",
+    "text": "The current through it falls below its holding current (for example when the supply is removed or reversed)."
+   },
+   {
+    "id": "C",
+    "text": "A fixed one second has passed since the gate pulse was applied to the gate terminal."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An SCR latches on: the gate loses control after triggering, and conduction stops only when anode current drops below the holding value.",
+   "whyOthersAreWrong": {
+    "A": "Removing the gate signal does not switch a conducting SCR off.",
+    "C": "There is no built-in one-second timer.",
+    "D": "More gate voltage cannot turn it off either."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-017",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.11",
+  "tcTopicTitle": "Basic semiconductor circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.11",
+    "title": "Basic semiconductor circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a filter capacitor do in a power supply after the rectifier?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It regulates the output voltage exactly, holding it constant under all loads."
+   },
+   {
+    "id": "A",
+    "text": "It increases the ripple on the output to a level the equipment can use."
+   },
+   {
+    "id": "B",
+    "text": "It converts the smoothed DC back into AC for the next stage of the supply."
+   },
+   {
+    "id": "C",
+    "text": "It charges at the peaks of the pulsating DC and discharges between peaks, smoothing the output ripple."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.11",
+    "locator": "TP 14038E SPE 23.11",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.11",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The capacitor stores energy at each peak and releases it as the rectified voltage falls, reducing ripple before regulation.",
+   "whyOthersAreWrong": {
+    "A": "Filtering reduces ripple; increasing it would defeat the purpose.",
+    "B": "AC conversion is inversion, not filtering.",
+    "D": "Exact regulation is the regulator's job; the capacitor only smooths."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-018",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.11",
+  "tcTopicTitle": "Basic semiconductor circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.11",
+    "title": "Basic semiconductor circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A transistor switch is driven into saturation. What does that mean?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The transistor is fully on: both junctions are forward-biased and collector current is limited by the external circuit, not by the base drive."
+   },
+   {
+    "id": "A",
+    "text": "The transistor is fully off and no collector current can flow at all through the device."
+   },
+   {
+    "id": "B",
+    "text": "The transistor has been damaged by excess heat and must be replaced before the circuit will work."
+   },
+   {
+    "id": "C",
+    "text": "The collector current is held at zero by the base drive signal applied to its base terminal."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.11",
+    "locator": "TP 14038E SPE 23.11",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.11",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Saturation is the fully-on switching state, giving minimum collector-emitter voltage drop.",
+   "whyOthersAreWrong": {
+    "A": "Fully off is cutoff, the opposite state.",
+    "B": "Saturation is a normal switching state, not damage.",
+    "C": "In saturation the collector current is at its (circuit-limited) maximum."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-019",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.11",
+  "tcTopicTitle": "Basic semiconductor circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.11",
+    "title": "Basic semiconductor circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of biasing a transistor amplifier?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To convert the amplifier into an oscillator that generates its own signal at a fixed frequency."
+   },
+   {
+    "id": "A",
+    "text": "To set its quiescent (no-signal) operating point so the signal can swing in the linear region without distortion."
+   },
+   {
+    "id": "B",
+    "text": "To make the amplifier draw the maximum possible current at all times, signal or no signal."
+   },
+   {
+    "id": "C",
+    "text": "To protect the transistor from ever being switched off by the input signal applied to the stage."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.11",
+    "locator": "TP 14038E SPE 23.11",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.11",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Correct bias places the operating point mid-range so both halves of the signal are amplified faithfully.",
+   "whyOthersAreWrong": {
+    "B": "Maximum current would saturate the device and distort the signal.",
+    "C": "Bias is about the operating point, not about preventing switch-off.",
+    "D": "An amplifier biased correctly is stable, not an oscillator."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-020",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.9",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.9",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What advantage does CMOS logic have over TTL logic in avionics equipment?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It operates without any power supply connected to the logic gates in the equipment at all."
+   },
+   {
+    "id": "A",
+    "text": "Higher power consumption and greater heat dissipation than TTL in normal avionics use."
+   },
+   {
+    "id": "B",
+    "text": "Much lower power consumption (especially when static), at the cost of greater sensitivity to electrostatic discharge damage."
+   },
+   {
+    "id": "C",
+    "text": "Complete immunity to static electricity and to electrostatic discharge damage during handling and installation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.9",
+    "locator": "TP 14038E SPE 23.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.9",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "CMOS draws significant current mainly when switching, suiting battery-conscious avionics, but its insulated gates are easily damaged by ESD.",
+   "whyOthersAreWrong": {
+    "A": "Low consumption, not high, is the CMOS advantage.",
+    "C": "CMOS is notably ESD-sensitive, the opposite of immune.",
+    "D": "CMOS still needs a supply; it just uses very little."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-027",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.15",
+  "tcTopicTitle": "Synchros – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.15",
+    "title": "Synchros – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a synchro system, what do the transmitter (TX) and receiver (TR) units do?",
+  "options": [
+   {
+    "id": "D",
+    "text": "They measure the temperature at two locations and average the readings for display on one indicator."
+   },
+   {
+    "id": "A",
+    "text": "They transmit radio signals between aircraft so that formation position and heading data can be shared between the crews."
+   },
+   {
+    "id": "B",
+    "text": "They convert AC power into DC power for the instrument panel buses of the aircraft's electrical system."
+   },
+   {
+    "id": "C",
+    "text": "The transmitter converts a shaft position into three-wire electrical signals (stator voltages), and the receiver reproduces the same shaft position at a remote location."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.15",
+    "locator": "TP 14038E SPE 23.15",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "23.15",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Synchros transmit angular position electrically: the receiver's rotor aligns itself with the transmitter's rotor position.",
+   "whyOthersAreWrong": {
+    "A": "Synchros are wired position systems, not radio links.",
+    "B": "Power conversion is done by rectifiers/inverters.",
+    "D": "Temperature sensing uses probes and thermocouples, not synchros."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-023",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.16",
+  "tcTopicTitle": "Decimal, binary, hexadecimal and octal number systems – Computation and conversion",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.16",
+    "title": "Decimal, binary, hexadecimal and octal number systems – Computation and conversion"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many distinct values can be represented by 8 bits (one byte)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 values — one distinct value for each bit in the byte, counted directly."
+   },
+   {
+    "id": "B",
+    "text": "128 values — half of the combinations, because the first bit is used as a sign bit."
+   },
+   {
+    "id": "C",
+    "text": "256 values (0 through 255)."
+   },
+   {
+    "id": "D",
+    "text": "1024 values — the number of combinations given by ten binary digits instead of eight."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.16",
+    "locator": "TP 14038E SPE 23.16",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.16",
+    "locator": "FAA-H-8083-30B – Mathematics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each added bit doubles the combinations: 2⁸ = 256.",
+   "whyOthersAreWrong": {
+    "A": "8 is just the number of bits, not the combinations.",
+    "B": "128 is 2⁷ — one bit short.",
+    "D": "1024 is 2¹⁰."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-025",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.18",
+  "tcTopicTitle": "Boolean expressions, logic gates and truth tables – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.18",
+    "title": "Boolean expressions, logic gates and truth tables – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A NAND gate is best described as",
+  "options": [
+   {
+    "id": "D",
+    "text": "A gate that adds two binary numbers and produces a sum and a carry output."
+   },
+   {
+    "id": "A",
+    "text": "An AND gate followed by a NOT function: its output is LOW only when all inputs are HIGH."
+   },
+   {
+    "id": "B",
+    "text": "An OR gate with inverted inputs only, and no inversion at its output."
+   },
+   {
+    "id": "C",
+    "text": "A gate whose output is always HIGH whatever signals are applied to its inputs."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.18",
+    "locator": "TP 14038E SPE 23.18",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.18",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "NAND = NOT AND. It is a universal gate from which all other logic functions can be built.",
+   "whyOthersAreWrong": {
+    "B": "Inverted inputs describe a different configuration (equivalent by De Morgan, but the definition is AND + NOT at the output).",
+    "C": "NAND output is LOW for the all-HIGH input case.",
+    "D": "Addition is done by adder circuits built from several gates."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-026",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.18",
+  "tcTopicTitle": "Boolean expressions, logic gates and truth tables – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.18",
+    "title": "Boolean expressions, logic gates and truth tables – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a flip-flop in a digital circuit?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A temporary short circuit used in testing digital boards in the avionics shop."
+   },
+   {
+    "id": "A",
+    "text": "A gate that produces a continuous sine wave output for use in timing circuits."
+   },
+   {
+    "id": "B",
+    "text": "A bistable device that stores one bit of information, changing state in response to clock or input signals."
+   },
+   {
+    "id": "C",
+    "text": "A device that converts analogue signals into digital form for a computer."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.18",
+    "locator": "TP 14038E SPE 23.18",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.18",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Flip-flops are the basic memory elements of digital systems, holding a 0 or 1 until clocked to change.",
+   "whyOthersAreWrong": {
+    "A": "Sine-wave generation is an oscillator function.",
+    "C": "Analogue-to-digital conversion is done by an ADC, not a flip-flop.",
+    "D": "A flip-flop is a designed logic element, not a test short."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

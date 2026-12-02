@@ -134,5 +134,549 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-SP-03-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the coupling nut and bayonet or threaded coupling on an aircraft circular connector?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To allow the connector to rotate freely in flight so that the cable run is never twisted."
+   },
+   {
+    "id": "A",
+    "text": "To adjust the electrical resistance of the contacts so that the circuit current stays within its limits."
+   },
+   {
+    "id": "B",
+    "text": "To change the connector's voltage rating to suit the circuit in which it is installed in the aircraft."
+   },
+   {
+    "id": "C",
+    "text": "To lock the plug and receptacle together mechanically and maintain contact pressure and environmental sealing under vibration."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The coupling mechanism keeps the mated pair engaged against vibration so contacts stay seated and seals stay compressed.",
+   "whyOthersAreWrong": {
+    "A": "Coupling hardware is mechanical; it does not set resistance.",
+    "B": "Voltage rating is set by insert arrangement and spacing, not the nut.",
+    "D": "Free rotation in service would unmate the connector — the opposite of its purpose."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A connector contact shows green corrosion products and intermittent operation. What is the most likely cause and remedy?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Moisture has entered the connector; clean or replace the affected contacts, restore the environmental sealing and strain relief, and check the backshell and grommet condition."
+   },
+   {
+    "id": "A",
+    "text": "The contact is overloaded by its circuit; fit a larger circuit breaker so the contact can carry the higher load."
+   },
+   {
+    "id": "B",
+    "text": "The connector is done up too tightly; back the coupling nut off a quarter turn to restore proper contact."
+   },
+   {
+    "id": "C",
+    "text": "Corrosion on contacts is normal in service and should be left alone until the contact fails completely in flight and the circuit is lost."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Green corrosion on copper-alloy contacts indicates moisture ingress; rectification means cleaning/replacing contacts and fixing the seal path that let water in.",
+   "whyOthersAreWrong": {
+    "A": "Overload causes heating damage, not green corrosion products.",
+    "B": "A loose coupling would worsen sealing and retention.",
+    "C": "Corrosion raises contact resistance and causes intermittents; it must be rectified."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of a connector backshell with a cable clamp?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It converts the connector to a different insert arrangement so that other plugs can be mated to it."
+   },
+   {
+    "id": "A",
+    "text": "It increases the connector's pin count by adding an extension shell at the rear for extra circuits beyond the capacity of the insert."
+   },
+   {
+    "id": "B",
+    "text": "It provides strain relief so mechanical loads on the cable are taken by the clamp, not by the soldered or crimped contacts, and it supports the wire bundle entry."
+   },
+   {
+    "id": "C",
+    "text": "It seals the front mating face of the connector against moisture and dust when the pair is mated."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The backshell clamp grips the bundle/jacket so vibration and pulling forces do not reach the terminations.",
+   "whyOthersAreWrong": {
+    "A": "Pin count is fixed by the insert, not the backshell.",
+    "C": "Front-face sealing is done by the mating interface and grommets.",
+    "D": "Insert arrangement is a property of the connector body/insert."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An unused wire in a harness is cut back and capped. What is the correct treatment of its end?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Coil it tightly around a hot component so that it stays in place and cannot move about in the bay."
+   },
+   {
+    "id": "A",
+    "text": "Leave the bare end free inside the bundle, where it is protected by the surrounding wires and lacing."
+   },
+   {
+    "id": "B",
+    "text": "Connect it to the nearest ground point so that it is kept safe, drained of any static charge and held at earth potential in service."
+   },
+   {
+    "id": "C",
+    "text": "Insulate and secure the spare wire (cap or insulate the end and tie it to the bundle) so it cannot short to structure or other wires, and identify it per the wiring data."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Spare wires must be terminated safely — insulated, stowed and identified — so a live or future circuit cannot short or chafe.",
+   "whyOthersAreWrong": {
+    "A": "A bare loose end is a short-circuit and chafing hazard.",
+    "B": "Grounding a spare may connect it to an unknown future circuit and is not standard stowage.",
+    "D": "Heat damages insulation; routing near hot parts is prohibited practice."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the insert arrangement (contact layout) of a connector determine?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The number, size and pattern of contacts, and the keying that prevents mating with an incompatible connector."
+   },
+   {
+    "id": "A",
+    "text": "The maximum length of wire bundle that may be connected to that receptacle."
+   },
+   {
+    "id": "B",
+    "text": "The colour of the connector shell only, and nothing about the contacts inside it."
+   },
+   {
+    "id": "C",
+    "text": "The torque value to be applied to the coupling nut when the connector is mated."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Insert arrangement defines how many circuits of which gauge the connector carries and, with shell keying, prevents cross-connection errors.",
+   "whyOthersAreWrong": {
+    "A": "Bundle length is an installation matter.",
+    "B": "Shell colour is not determined by the insert layout.",
+    "C": "Coupling torque is a hardware specification, not an insert function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-018",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Aircraft electrical wiring – Types, characteristics, wire sizes",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Aircraft electrical wiring – Types, characteristics, wire sizes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a harness repair, a technician reads the code printed at intervals along a wire, in the form of a circuit letter/number group followed by a segment number and a final number group. What does the final number group tell the technician?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The name of the installer who fitted that wire segment during aircraft production."
+   },
+   {
+    "id": "A",
+    "text": "The date on which the wire was manufactured and delivered to the aircraft manufacturer."
+   },
+   {
+    "id": "B",
+    "text": "The gauge (size) of that wire segment, so the correct replacement wire and termination tooling can be selected."
+   },
+   {
+    "id": "C",
+    "text": "The maximum voltage that the wire can ever be allowed to carry in any installation."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.3",
+    "locator": "TP 14038E SPE 3.3",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.3",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft wire identification codes end with the wire gauge; the earlier groups give the circuit and the segment of that circuit.",
+   "whyOthersAreWrong": {
+    "A": "Manufacture date is not encoded in the wire identification code.",
+    "C": "Voltage capability comes from the wire specification, not from a printed number group.",
+    "D": "Installer identity is never part of a wire code."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-019",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Aircraft electrical wiring – Types, characteristics, wire sizes",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Aircraft electrical wiring – Types, characteristics, wire sizes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a coaxial cable used for an antenna feeder, what determines its characteristic impedance (for example 50 ohms)?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The type of connector fitted at one end of the cable only, regardless of the cable itself."
+   },
+   {
+    "id": "A",
+    "text": "The length of the cable run between the radio and the antenna installation on the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "The output power of the transmitter that is connected to the feeder at its input connector."
+   },
+   {
+    "id": "C",
+    "text": "The physical construction of the cable — the conductor diameters and the dielectric between them — not its length."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.3",
+    "locator": "TP 14038E SPE 3.3",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.3",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Characteristic impedance is a built-in property of the cable geometry and dielectric; the system must use cable of the specified impedance to avoid reflections.",
+   "whyOthersAreWrong": {
+    "A": "Length affects loss, not characteristic impedance.",
+    "B": "Transmitter power does not change cable impedance.",
+    "D": "Connectors must match the cable, but the cable's own impedance is set by its construction."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-020",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Aircraft electrical wiring – Types, characteristics, wire sizes",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Aircraft electrical wiring – Types, characteristics, wire sizes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are thermocouple leads (for example chromel/alumel) treated differently from ordinary copper wiring during repair?",
+  "options": [
+   {
+    "id": "D",
+    "text": "They are part of the measuring system: substituting copper or adding ordinary splices changes the junction characteristics and causes indication errors, so only approved materials and methods may be used."
+   },
+   {
+    "id": "A",
+    "text": "They carry very high currents that would melt ordinary copper wiring if it were spliced into the run between the exhaust probe and the cockpit indicator it feeds."
+   },
+   {
+    "id": "B",
+    "text": "They are purely mechanical cables with no electrical function, used only to hold the exhaust gas temperature probe in position."
+   },
+   {
+    "id": "C",
+    "text": "Their insulation colour is the only difference from copper wire, and any repair method approved for copper may be used on them."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.3",
+    "locator": "TP 14038E SPE 3.3",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.3",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A thermocouple circuit works by dissimilar-metal junctions; introducing other metals or joints creates extra junctions and false readings.",
+   "whyOthersAreWrong": {
+    "A": "Thermocouple currents are tiny signals, not heavy loads.",
+    "B": "They are electrical measuring leads — that is exactly why material matters.",
+    "C": "The materials themselves, not the colour, define the measurement."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]
