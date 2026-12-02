@@ -1037,15 +1037,18 @@
   "version": 1
  },
  {
-  "correctOptionId": "C",
+  "correctOptionId": "B",
   "difficulty": 3,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
-   "correct": "Running leaner than the recommended lean setting removes the cooling effect of excess fuel and pushes combustion temperatures to their highest.",
+   "correct": "Combustion temperature peaks at the stoichiometric (chemically correct) mixture — a fuel-air ratio of 0.067 — where the proportion of heat released to the mass of charge is the greatest. Of the four settings listed, the best economy mixture (0.060 to 0.065) is the closest to that peak, just lean of stoichiometric, so it produces the highest temperatures of the four. Leaner than 0.067, the excess air performs the same cooling function that excess fuel performs on the rich side, so power and temperature decrease together; below best economy they continue to fall. Richer settings run cooler: enriching from stoichiometric lowers the combustion-gas temperature, and at full rich the cooling effect of the excess fuel dominates.",
    "whyOthersAreWrong": {
-    "A": "Full rich provides extra fuel cooling and lowers temperatures.",
-    "B": "Best economy is a controlled lean setting that stays within temperature limits.",
-    "D": "At idle, power and heat output are low regardless of mixture."
+    "A": "Full rich is far on the rich side of stoichiometric. The chapter states that the combustion-gas temperature is lowered as the mixture is enriched, and that with ratios above 0.080 the cooling effects of the excess fuel cause a further reduction in temperature. Full rich protects against detonation at takeoff power precisely because it runs cooler, not hotter.",
+    "C": "Leaning below the stoichiometric ratio (0.067) does not raise temperatures. With constant airflow, power and temperature decrease together, because on the lean side the cooling is performed by the excess air — not by a lack of excess fuel, as is sometimes claimed. A mixture leaner than the normal manual lean mixture is leaner than best economy, and below the best economical mixture strength, power and temperature continue to fall.",
+    "D": "The idle mixture is a tailored setting for smooth low-power operation; it is not positioned at or near the stoichiometric peak (0.067) where combustion temperatures are highest. At idle, power output and heat release are low, so the idle mixture cannot produce the highest operating temperatures."
    }
   },
   "id": "PP-320-019",
@@ -1073,8 +1076,8 @@
    {
     "area": "Powerplant",
     "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - mixture and engine temperature",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 23.",
+    "locator": "FAA-H-8083-32B, Chapter 2 - Air-Fuel Mixtures",
+    "note": "FAA-H-8083-32B Ch. 2, Air-Fuel Mixtures: the stoichiometric mixture (0.067) produces the highest combustion temperatures; best economy is 0.060 to 0.065; leaned below 0.067, power and temperature decrease together, the excess air performing the cooling function. Key corrected from C to B and explanation rewritten per owner decision 2026-12-01 (dossier D-P04-01); the previous key/explanation (deck card 23) inverted the chapter's lean-side cooling mechanism.",
     "topic": "32"
    }
   ],
