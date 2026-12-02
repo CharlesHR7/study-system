@@ -22,15 +22,15 @@
   "options": [
    {
     "id": "B",
-    "text": "o ponto exato onde fica o centro de gravidade da aeronave"
+    "text": "o ponto exato onde fica o centro de gravidade da aeronave em qualquer condição de carregamento e de voo da aeronave"
    },
    {
     "id": "C",
-    "text": "a linha do solo onde a aeronave é pesada"
+    "text": "a linha do solo onde a aeronave é pesada, marcada no piso do hangar durante a pesagem oficial da aeronave para fins"
    },
    {
     "id": "D",
-    "text": "o eixo das rodas do trem de pouso principal"
+    "text": "o eixo das rodas do trem de pouso principal, tomado como a origem oficial de todas as medidas de braço utilizadas"
    },
    {
     "id": "A",
@@ -235,11 +235,11 @@
   "options": [
    {
     "id": "A",
-    "text": "apenas a estrutura sem motores"
+    "text": "apenas a estrutura sem motores, sem hélices e sem nenhum dos equipamentos fixos instalados pelo fabricante"
    },
    {
     "id": "B",
-    "text": "a aeronave com tripulação, passageiros e carga"
+    "text": "a aeronave com tripulação, passageiros e carga a bordo, pronta para a decolagem com todos os ocupantes"
    },
    {
     "id": "D",
@@ -247,7 +247,7 @@
    },
    {
     "id": "C",
-    "text": "a aeronave com todo o combustível utilizável cheio"
+    "text": "a aeronave com todo o combustível utilizável cheio em todos os tanques"
    }
   ],
   "correctOptionId": "D",
@@ -377,7 +377,7 @@
   "options": [
    {
     "id": "A",
-    "text": "o ponto médio geométrico da fuselagem"
+    "text": "o ponto médio geométrico da fuselagem, calculado apenas pelo comprimento total e pela forma externa"
    },
    {
     "id": "B",
@@ -385,11 +385,11 @@
    },
    {
     "id": "C",
-    "text": "o ponto onde ficam as asas"
+    "text": "o ponto onde ficam as asas, marcado sobre a longarina principal e invariável para cada modelo"
    },
    {
     "id": "D",
-    "text": "um ponto fixo que nunca muda com a carga"
+    "text": "um ponto fixo que nunca muda com a carga, permanecendo sempre na mesma estação em qualquer condição"
    }
   ],
   "correctOptionId": "B",
@@ -949,15 +949,15 @@
    },
    {
     "id": "A",
-    "text": "apenas o peso total, pois o CG se ajusta sozinho em voo"
+    "text": "apenas o peso total, pois o CG se ajusta sozinho em voo até ficar dentro do envelope de centragem previsto"
    },
    {
     "id": "C",
-    "text": "apenas o CG, pois o peso nunca excede em aeronaves leves"
+    "text": "apenas o CG, pois o peso nunca excede em aeronaves leves, mesmo com os tanques cheios e a carga máxima permitida"
    },
    {
     "id": "D",
-    "text": "somente a quantidade de combustível nos tanques"
+    "text": "somente a quantidade de combustível nos tanques, pois seria o único item de peso que varia entre um voo e outro da mesma"
    }
   ],
   "correctOptionId": "B",
@@ -1020,15 +1020,15 @@
    },
    {
     "id": "A",
-    "text": "pesar ao ar livre em dia de vento para ventilar a aeronave"
+    "text": "pesar ao ar livre em dia de vento para ventilar a aeronave, com as portas abertas durante toda a leitura das balanças"
    },
    {
     "id": "B",
-    "text": "manter ferramentas e equipamentos soltos espalhados na cabine"
+    "text": "manter ferramentas e equipamentos soltos espalhados na cabine, tal como foram deixados pela última equipe que trabalhou"
    },
    {
     "id": "D",
-    "text": "encher todos os tanques ao máximo em qualquer aeronave"
+    "text": "encher todos os tanques ao máximo em qualquer aeronave, independentemente do que o manual do fabricante estabelece"
    }
   ],
   "correctOptionId": "C",
@@ -1091,15 +1091,15 @@
    },
    {
     "id": "A",
-    "text": "aumentar o peso indicado nas balanças"
+    "text": "aumentar o peso indicado nas balanças, corrigindo qualquer erro de leitura que o vento no hangar pudesse"
    },
    {
     "id": "B",
-    "text": "dispensar o uso de calços nas rodas"
+    "text": "dispensar o uso de calços nas rodas, que só seriam necessários se a aeronave fosse permanecer estacionada"
    },
    {
     "id": "C",
-    "text": "alinhar a aeronave com o vento predominante"
+    "text": "alinhar a aeronave com o vento predominante, de modo que o vento ajudasse a manter a aeronave parada"
    }
   ],
   "correctOptionId": "D",
@@ -1158,15 +1158,15 @@
   "options": [
    {
     "id": "B",
-    "text": "o peso total da aeronave vazia"
+    "text": "o peso total da aeronave vazia, já com os calços, macacos e traves incluídos no valor final obtido durante a pesagem oficial"
    },
    {
     "id": "C",
-    "text": "a tara é o mesmo que peso máximo de pouso"
+    "text": "a tara é o mesmo que peso máximo de pouso certificado da aeronave"
    },
    {
     "id": "D",
-    "text": "o desconto comercial dado pelo fabricante da balança"
+    "text": "o desconto comercial dado pelo fabricante da balança, negociado na compra do equipamento e abatido do preço final cobrado"
    },
    {
     "id": "A",
