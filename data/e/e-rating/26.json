@@ -2430,10 +2430,10 @@
     "note": ""
    },
    {
-    "doc": "FAA-H-8083-31B",
+    "doc": "MIL-STD-1553B",
     "area": "Avionics",
     "topic": "26.6",
-    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "locator": "MIL-STD-1553B §4.2 – Data bus operation",
     "note": ""
    }
   ],
@@ -2446,6 +2446,9 @@
    }
   },
   "difficulty": 1,
+  "sheetIds": [
+   "V04"
+  ],
   "tags": [],
   "status": "draft",
   "version": 1
@@ -2726,6 +2729,574 @@
   "difficulty": 1,
   "sheetIds": [
    "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which transmission rates are defined for ARINC 429, and what must be true of all units connected to one bus?",
+  "options": [
+   {
+    "id": "B",
+    "text": "1 megabit per second and 10 megabits per second, with the rate selected automatically by each receiver on the bus."
+   },
+   {
+    "id": "C",
+    "text": "The transmitter changes the transmission speed from word to word, choosing the rate that the label of each word requires."
+   },
+   {
+    "id": "D",
+    "text": "Low speed at 400 bits per second and high speed at 400 kilobits per second, depending on the length of the bus run."
+   },
+   {
+    "id": "A",
+    "text": "High speed at 100 kilobits per second and low speed at about 12.5 kilobits per second; every unit on a given bus must be set to that bus's rate."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 3 – Data Bus Networks · §3.4 ARINC 429",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "429 defines a low-speed (12-14.5 kbps) and a high-speed (100 kbps) bus; mixing rates on one pair would make the words unreadable to the other units.",
+   "whyOthersAreWrong": {
+    "B": "Megabit rates belong to Ethernet-based buses such as AFDX, not 429.",
+    "C": "The rate is fixed for the bus, not changed per word.",
+    "D": "400 appears in aircraft AC power (400 Hz), not in 429 bit rates."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-014",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the ARINC 429 standard limit the number of receivers that may be connected to one transmitter?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Because the single parity bit in each word can only provide error checking for a maximum of twenty receiving units."
+   },
+   {
+    "id": "C",
+    "text": "Because a longer bus with more units would require a different label format with more bits to identify each receiver."
+   },
+   {
+    "id": "D",
+    "text": "Each receiver loads the bus electrically; beyond the specified number the signal levels and waveform fall outside the limits receivers need to decode the words reliably."
+   },
+   {
+    "id": "A",
+    "text": "Because the supply of label codes is limited, and each connected receiver uses up some of the available label addresses."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Spitzer (ed.), Digital Avionics Handbook (3rd ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 34 – ARINC 429 Digital Information Transfer System · §34.3.4 Receiver loading",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 20-receiver limit is an electrical loading limit: too many input impedances in parallel degrade the transmitted signal.",
+   "whyOthersAreWrong": {
+    "A": "Labels identify data types and are not consumed by receivers.",
+    "B": "Parity checks the word content, independent of receiver count.",
+    "C": "Label format does not change with bus length or loading."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-017",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ARINC 664 Part 7, known as AFDX, is based on which network technology, and at what typical link speed does it operate?",
+  "options": [
+   {
+    "id": "B",
+    "text": "A token-ring network at 4 megabits per second."
+   },
+   {
+    "id": "C",
+    "text": "Switched, full-duplex Ethernet, typically operating at 100 megabits per second."
+   },
+   {
+    "id": "D",
+    "text": "The CAN bus used in automobiles at 500 kilobits per second."
+   },
+   {
+    "id": "A",
+    "text": "ARINC 429 wiring operated at 1 megabit per second."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 3 – Data Bus Networks · §3.7 ARINC 664 Part 7 (AFDX)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AFDX adapts commercial Ethernet switching to avionics, giving two-way high-bandwidth communication at 100 Mbps between end systems.",
+   "whyOthersAreWrong": {
+    "A": "AFDX is Ethernet-based, not an extension of the 429 bus.",
+    "B": "Token ring is not the basis of AFDX.",
+    "D": "CAN is a different, much slower bus and is not AFDX."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-018",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an AFDX (ARINC 664) network, what is a virtual link (VL)?",
+  "options": [
+   {
+    "id": "B",
+    "text": "A wireless backup radio path between two LRUs, used when the wired network between them is interrupted."
+   },
+   {
+    "id": "C",
+    "text": "A temporary link that the pilot creates for a single flight to connect an additional system to the network."
+   },
+   {
+    "id": "D",
+    "text": "A logical, one-way connection from one end system to one or more destinations, with a guaranteed share of bandwidth that the switches police."
+   },
+   {
+    "id": "A",
+    "text": "A spare physical cable run alongside the main network cable, which is connected in place of it only after a failure."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 3 – Data Bus Networks · §3.7.5 Virtual links",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Virtual links are the AFDX traffic contracts: each VL has an allocated bandwidth (set by its bandwidth allocation gap), so one function cannot flood the network and starve another.",
+   "whyOthersAreWrong": {
+    "A": "A VL is logical, not a spare cable.",
+    "B": "AFDX is a wired switched network.",
+    "C": "VLs are defined in the network configuration, not created by the crew."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-019",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an AFDX installation protect data against the failure of one network?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The sending unit retransmits each frame until the receiving end system acknowledges that the frame has been received correctly."
+   },
+   {
+    "id": "C",
+    "text": "A single network is used for all traffic, but it is built with a much thicker and better-screened cable than usual."
+   },
+   {
+    "id": "D",
+    "text": "The standby network is normally kept powered off and is switched on automatically only after the active network has failed."
+   },
+   {
+    "id": "A",
+    "text": "Each frame is sent over two independent networks (A and B); the receiving end system accepts the first valid copy and discards the duplicate."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 3 – Data Bus Networks · §3.7 ARINC 664 Part 7 (AFDX)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AFDX redundancy is by duplication, not retransmission: both networks carry the same frames at the same time, so losing one network causes no interruption.",
+   "whyOthersAreWrong": {
+    "B": "AFDX does not rely on acknowledge-and-retry for this protection.",
+    "C": "Cable size is not the redundancy mechanism.",
+    "D": "Both networks are active continuously; there is no cold standby to switch on."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-020",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the basic idea of Integrated Modular Avionics (IMA)?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Several avionics functions that once needed separate dedicated LRUs are hosted as software applications on shared computing modules installed in a common cabinet."
+   },
+   {
+    "id": "C",
+    "text": "IMA is a new type of integrated cockpit display unit that replaces the older separate flight instruments."
+   },
+   {
+    "id": "D",
+    "text": "IMA removes the need for data buses and networks, because the hosted functions no longer exchange data."
+   },
+   {
+    "id": "A",
+    "text": "All of the avionics functions are replaced by one single central computer, with every function running together and no separation between them."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 5 – Avionics Architectures · §5.2.5 Common computing resource (IMA)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "IMA shares certified computing resources among functions to save weight, space and spares, while the hosted functions remain logically separate applications.",
+   "whyOthersAreWrong": {
+    "A": "IMA uses multiple shared modules with strict separation, not one undivided computer.",
+    "C": "Displays are only one possible hosted function; IMA is about the computing platform.",
+    "D": "Hosted functions still exchange data over buses and networks."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-021",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an IMA platform, what does robust partitioning (as in ARINC 653) guarantee between hosted applications?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The partitions are kept apart simply by installing each application in a different cabinet in the avionics bay, with no isolation inside a module."
+   },
+   {
+    "id": "C",
+    "text": "A fault in one application cannot corrupt another application's memory or take more than its guaranteed share of processing time; each partition receives protected space and scheduled time."
+   },
+   {
+    "id": "D",
+    "text": "Partitioning arranges for every hosted application to run at the maximum processor speed at all times, regardless of the other applications."
+   },
+   {
+    "id": "A",
+    "text": "All of the hosted applications share one common memory area, so that they can exchange data with each other as quickly as possible."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 2 – Avionics Technology · ARINC 653 partitioning",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Partitioning is the safety basis of IMA: time and space isolation, enforced by the platform's operating system, keeps a faulty application contained.",
+   "whyOthersAreWrong": {
+    "A": "Free memory sharing is exactly what partitioning prevents.",
+    "B": "Partitioning works between applications on the same module; separate cabinets are not required.",
+    "D": "Each application gets a guaranteed window, not unlimited maximum speed."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a central maintenance computer (CMC) add beyond the BITE of individual LRUs?",
+  "options": [
+   {
+    "id": "B",
+    "text": "It collects fault reports from many systems over the data buses, correlates them, stores them by flight leg, and presents consolidated fault messages and ground-test menus to maintenance."
+   },
+   {
+    "id": "C",
+    "text": "It takes over flying the aircraft and keeps it under control while the autopilot is unserviceable and being repaired by maintenance."
+   },
+   {
+    "id": "D",
+    "text": "It stores the cockpit voice recording and the flight data recording, keeping both safe so they can be replayed after an incident."
+   },
+   {
+    "id": "A",
+    "text": "It replaces the built-in test equipment of the individual LRUs, so that line units no longer need any self-test capability of their own."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "Ch. 7 – Electrical Systems · §7.10 Central Maintenance Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The CMC is the systems-level view: one LRU's report plus another's often identifies the real culprit, and the CMC keeps the history organized by leg.",
+   "whyOthersAreWrong": {
+    "A": "LRU BITE remains the source of the reports the CMC collects.",
+    "C": "Flight control is not a maintenance-computer function.",
+    "D": "Voice recording is the CVR's separate, protected function."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V06"
   ],
   "tags": [],
   "status": "draft",

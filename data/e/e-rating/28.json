@@ -4763,5 +4763,289 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-280-042",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is enhanced GPWS (EGPWS) terrain presented to the crew in an EFIS cockpit?",
+  "options": [
+   {
+    "id": "B",
+    "text": "By changing the colour of the sky and ground segments of the attitude ball on the primary flight display as terrain gets closer."
+   },
+   {
+    "id": "C",
+    "text": "Only as a written warning message on the FMS control and display unit, without any picture of the surrounding terrain."
+   },
+   {
+    "id": "D",
+    "text": "As a colour-coded terrain image on the navigation display: terrain well below the aircraft in green shades, terrain near the aircraft altitude in yellow, and terrain above it in red."
+   },
+   {
+    "id": "A",
+    "text": "As a scrolling list of terrain heights and distances presented on the engine and system display in the centre of the panel."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "Ch. 11 – Navigation Systems · TAWS terrain display (Fig. 11.32)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The terrain display paints relative height, so the crew can see at a glance which terrain threatens the aircraft and where the safe areas are.",
+   "whyOthersAreWrong": {
+    "A": "The engine display shows engine/system data, not terrain pictures.",
+    "B": "The attitude indicator colour is not used for terrain.",
+    "C": "A CDU message alone would not give the crew the terrain picture."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-049",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an integrated standby instrument system (ISIS) differ from the older set of separate standby instruments?",
+  "options": [
+   {
+    "id": "B",
+    "text": "It depends entirely on the captain's symbol generator to produce its picture, in the same way as the primary flight display does."
+   },
+   {
+    "id": "C",
+    "text": "It combines attitude, airspeed, altitude and heading in one self-contained electronic unit with its own internal sensors, powered from the aircraft essential bus."
+   },
+   {
+    "id": "D",
+    "text": "It is a ground-use-only unit that can be switched on for testing but is not available to the crew during flight."
+   },
+   {
+    "id": "A",
+    "text": "It is a purely mechanical instrument that groups three separate pneumatic dials together in a single case on the standby panel."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "Ch. 12 – Flight Deck Displays · §12.6 Standby instruments (ISIS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ISIS replaces several standby gauges with one self-contained electronic unit, independent of the main EFIS sources so it survives their failure.",
+   "whyOthersAreWrong": {
+    "A": "ISIS is electronic and integrated, not three mechanical dials.",
+    "B": "Independence from the main SG/EFIS is the point of a standby system.",
+    "D": "Standby instruments exist precisely for in-flight failures."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is an air data module (ADM) in a modular air data system?",
+  "options": [
+   {
+    "id": "B",
+    "text": "A display unit mounted in the centre of the cockpit panel that presents the computed air data to the flight crew in digital form."
+   },
+   {
+    "id": "C",
+    "text": "A pneumatic amplifier unit that raises the pitot and static pressures to a higher level so that the air data instruments can use them."
+   },
+   {
+    "id": "D",
+    "text": "A backup battery pack that supplies emergency electrical power to the air data computer in the event of a generator failure."
+   },
+   {
+    "id": "A",
+    "text": "A small unit mounted near the pressure source that converts pitot or static pressure into digital electrical signals for transmission to the air data computer or inertial reference unit."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "Ch. 8 – Sensors · Air data modules",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ADMs digitize the pressures at the source, so long pneumatic lines to a central computer are replaced by data-bus wiring.",
+   "whyOthersAreWrong": {
+    "B": "Displays present data; they do not sense pressure.",
+    "C": "ADMs convert and transmit; they do not amplify pressure.",
+    "D": "Power supply is not an ADM function."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is an ADIRU?",
+  "options": [
+   {
+    "id": "B",
+    "text": "An antenna assembly for the radio altimeter, mounted on the underside of the fuselage near the nose landing gear."
+   },
+   {
+    "id": "C",
+    "text": "A portable data loader unit through which the navigation database is loaded into the flight management system before flight."
+   },
+   {
+    "id": "D",
+    "text": "An air data inertial reference unit: a combined unit integrating air data functions with inertial reference (attitude, heading and position) functions in one LRU."
+   },
+   {
+    "id": "A",
+    "text": "A standby altimeter that is kept available on the instrument panel for use by the crew if both of the main altimeters fail."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "Ch. 5 – Avionics Architectures · ADIRU (B777)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Transport aircraft commonly combine the ADC with the inertial reference system in an ADIRU feeding displays, flight controls and other systems.",
+   "whyOthersAreWrong": {
+    "A": "It is a primary computing unit, not a standby instrument.",
+    "B": "Antennas are passive sensors, not computing units.",
+    "C": "Loading is done through a data loader/PMAT, not the ADIRU itself."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

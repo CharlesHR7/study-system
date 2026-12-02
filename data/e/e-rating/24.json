@@ -6353,5 +6353,147 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-244-017",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How many GPS satellites must be received for a three-dimensional position fix, and why is one more needed than the three position coordinates suggest?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Two, provided the altitude is already known accurately from the barometric altimeter, so only latitude and longitude remain to be solved."
+   },
+   {
+    "id": "C",
+    "text": "Four: three to solve latitude, longitude and altitude, and a fourth to solve the receiver clock error, which would otherwise corrupt the range measurements."
+   },
+   {
+    "id": "D",
+    "text": "Twenty-four: the receiver must be tracking the complete constellation before it can produce any three-dimensional position solution."
+   },
+   {
+    "id": "A",
+    "text": "Three: one satellite for each of the three position coordinates — latitude, longitude and altitude — with no further satellite required."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "Spitzer (ed.), Digital Avionics Handbook (3rd ed.)",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "Ch. 4 – Global Positioning System · §4.2 Pseudorange solution",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pseudoranges are measured against an imperfect receiver clock; the fourth satellite provides the extra equation that removes clock bias from the solution.",
+   "whyOthersAreWrong": {
+    "A": "Three satellites leave the clock error unsolved, so the fix is unreliable.",
+    "B": "Two satellites cannot fix even a two-dimensional position with clock error present.",
+    "D": "24 is the constellation size, not the number needed for a fix."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-019",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is RAIM in a GPS navigation installation?",
+  "options": [
+   {
+    "id": "B",
+    "text": "A ground-based radar surveillance system that continuously watches the GPS satellites and uplinks integrity warnings to aircraft."
+   },
+   {
+    "id": "C",
+    "text": "A method of recharging the receiver's internal battery from the satellite signals so that the unit keeps working after a power failure."
+   },
+   {
+    "id": "D",
+    "text": "A special calibration mode of the radio altimeter that is used to check the accuracy of the GPS altitude readout before an approach."
+   },
+   {
+    "id": "A",
+    "text": "Receiver Autonomous Integrity Monitoring: the receiver uses redundant satellite measurements to detect a faulty satellite signal and alert the crew if the navigation solution cannot be trusted."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "Spitzer (ed.), Digital Avionics Handbook (3rd ed.)",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "Ch. 4 – Global Positioning System · §4.3.1 Aircraft-based integrity monitoring (RAIM)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With more satellites than the minimum, the receiver can cross-check the solution; disagreement beyond limits means integrity is lost and the approach/navigation must not continue on GPS alone.",
+   "whyOthersAreWrong": {
+    "B": "RAIM is computed inside the receiver, not by ground radar.",
+    "C": "It is a software integrity function, not a power function.",
+    "D": "It belongs to GNSS, not to the radio altimeter."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

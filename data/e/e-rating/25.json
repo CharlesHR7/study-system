@@ -942,12 +942,12 @@
     "note": ""
    },
    {
-   "doc": "Pallett & Coyle, Automatic Flight Control (4th ed.)",
-   "area": "Avionics",
-   "topic": "25.4",
-   "locator": "Ch. 10 \u2013 Automatic Landing and Autothrottle Systems",
-   "note": ""
-  }
+    "doc": "Pallett & Coyle, Automatic Flight Control (4th ed.)",
+    "area": "Avionics",
+    "topic": "25.4",
+    "locator": "Ch. 10 – Automatic Landing and Autothrottle Systems",
+    "note": ""
+   }
   ],
   "explanation": {
    "correct": "Fail-passive means a failure leaves the aircraft in a safe, controllable state but the automatic landing is abandoned; fail-operational means the remaining equipment completes the landing after a single failure.",
@@ -2137,6 +2137,290 @@
    }
   },
   "difficulty": 1,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the vertical navigation (VNAV) function of the FMS compute?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The automatic tuning of the navigation radios along the route, selecting each VOR and ILS frequency as the aircraft progresses toward destination."
+   },
+   {
+    "id": "C",
+    "text": "The vertical profile of the flight — climb and descent paths, top of climb and top of descent, altitude constraints at waypoints, and the speed and thrust targets needed to fly that profile."
+   },
+   {
+    "id": "D",
+    "text": "The sequence and timing for extending the landing gear and the flaps during the approach, based on the aircraft's speed and configuration schedule."
+   },
+   {
+    "id": "A",
+    "text": "Only the sequence of lateral waypoints in the flight plan between the departure and destination airports, together with the leg distances and tracks."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "Spitzer (ed.), Digital Avionics Handbook (3rd ed.)",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "Ch. 24 – Flight Management Systems · §24.2 Trajectory predictions",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "VNAV turns the lateral route plus performance data into a flyable vertical path and couples it to the autopilot and autothrottle.",
+   "whyOthersAreWrong": {
+    "A": "The waypoint list is the lateral (LNAV) side of the plan.",
+    "B": "Radio tuning is an FMS convenience function, not VNAV.",
+    "D": "Gear and flap sequencing is not an FMS computation."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must the crew enter zero fuel weight (or gross weight) and check the fuel data in the FMC?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Because the FMC cannot accept or store any other data at all until a weight figure has been typed into it by the crew."
+   },
+   {
+    "id": "C",
+    "text": "Because the aircraft's weight has to be printed on the passenger tickets and on the load documentation carried in the cockpit."
+   },
+   {
+    "id": "D",
+    "text": "Because the engines cannot be started until the FMC has received a valid weight entry from the crew during the pre-flight procedure."
+   },
+   {
+    "id": "A",
+    "text": "Because the FMC needs the aircraft weight to compute takeoff and climb speeds, performance predictions and VNAV targets; a wrong weight produces wrong speeds and predictions."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "Spitzer (ed.), Digital Avionics Handbook (3rd ed.)",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "Ch. 24 – Flight Management Systems · Vertical planning and performance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Weight is a primary performance input: predictions, optimum altitudes and speeds all scale with it, so the entered value must match the load sheet.",
+   "whyOthersAreWrong": {
+    "B": "Other FMC functions work without it; it is the performance computations that need weight.",
+    "C": "Ticket printing is not an FMC function.",
+    "D": "Engine starting does not depend on FMC entries."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does the FMS help the crew obtain takeoff speeds V1, VR and V2?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The air data computer measures the actual speeds during the takeoff roll and presents them to the crew on the display afterwards."
+   },
+   {
+    "id": "C",
+    "text": "It computes them from the entered weight, flap setting, runway and environmental data using its performance database, for the crew to verify and select."
+   },
+   {
+    "id": "D",
+    "text": "The takeoff speeds are always copied unchanged from the previous flight's performance calculation, whatever the conditions."
+   },
+   {
+    "id": "A",
+    "text": "The speeds are fixed values for the aircraft type, stored permanently in the navigation database and the same for every departure."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "Spitzer (ed.), Digital Avionics Handbook (3rd ed.)",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "Ch. 24 – Flight Management Systems · Take-off reference data",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FMC's performance model turns the day's conditions into the day's speeds; the crew cross-checks them against the load sheet and runway data before accepting.",
+   "whyOthersAreWrong": {
+    "A": "The speeds change with weight and conditions; they are not fixed database constants.",
+    "B": "Speeds must be known before the roll begins, not measured during it.",
+    "D": "Each takeoff is computed for its own conditions, not copied."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-014",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the only (or master) flight management computer fails in flight, what is the operational effect?",
+  "options": [
+   {
+    "id": "B",
+    "text": "FMS guidance is lost; the crew reverts to standby navigation, tuning the VOR, ILS and DME receivers directly on the radio management panel and flying raw navigation data until the FMS is restored."
+   },
+   {
+    "id": "C",
+    "text": "The engines stop being controlled electronically and have to be shut down, because engine control is driven by the flight management computer."
+   },
+   {
+    "id": "D",
+    "text": "Nothing of operational significance changes, because the FMS plays no real part in navigating the aircraft and the autopilot does everything."
+   },
+   {
+    "id": "A",
+    "text": "All of the flight deck displays go blank immediately, because every display depends on the flight management computer for its data."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "Moir, Seabridge & Jukes, Civil Avionics Systems (2nd ed.)",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "Ch. 9 – Communications and Navigation Aids · §9.6 Standby navigation (RMP)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Losing the FMS removes managed navigation, not the aircraft's basic instruments or engines; raw-data navigation is the designed fallback.",
+   "whyOthersAreWrong": {
+    "A": "The EFIS is fed by its own sources and keeps working.",
+    "C": "Engine control is independent of the FMS.",
+    "D": "Managed guidance and predictions are core FMS roles, so the loss is significant but manageable."
+   }
+  },
+  "difficulty": 2,
   "sheetIds": [
    "V05"
   ],
