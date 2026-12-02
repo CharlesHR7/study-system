@@ -2335,5 +2335,821 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-249-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is magnetic variation (declination)?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The dip of the Earth's magnetic field below the horizontal at that place on the Earth's surface."
+   },
+   {
+    "id": "A",
+    "text": "The angle between true north and magnetic north at a given place, labelled east or west depending on which side magnetic north lies."
+   },
+   {
+    "id": "B",
+    "text": "The angle between the compass needle and the aircraft's nose (the lubber line) in a turn onto a heading."
+   },
+   {
+    "id": "C",
+    "text": "The error in the compass indication caused by the aircraft's own magnetic fields and electrical equipment."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Variation is a property of the Earth's field at a location, shown on charts as isogonic lines; it changes slowly with time and place.",
+   "whyOthersAreWrong": {
+    "B": "Compass-to-nose angle relates to heading/deviation, not variation.",
+    "C": "Aircraft-induced error is deviation, a different correction.",
+    "D": "Dip (inclination) is the vertical angle of the field."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is compass deviation?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Error caused by the latitude at which the aircraft is operating, growing toward the poles."
+   },
+   {
+    "id": "A",
+    "text": "The angle between true north and magnetic north at the place in question, which is charted as variation and changes with position."
+   },
+   {
+    "id": "B",
+    "text": "The error in compass indication caused by magnetic fields within the aircraft itself (structure, electrical equipment), corrected by swinging the compass and applying a deviation card."
+   },
+   {
+    "id": "C",
+    "text": "Error caused by the acceleration and turning of the aircraft in flight, at any heading or speed."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Deviation is aircraft-generated and heading-dependent; a compass swing measures it and the residual is tabulated on the correction card.",
+   "whyOthersAreWrong": {
+    "A": "True/magnetic difference is variation.",
+    "C": "Acceleration error is a dynamic compass error, not deviation.",
+    "D": "Latitude affects dip-related errors, not deviation as defined."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is a compass swing performed on a compass rose (calibrated pad)?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To test the pitot-static system against the calibrated pad's references marked on the pad."
+   },
+   {
+    "id": "A",
+    "text": "To recharge the compass magnet so that it points north more strongly after years of service."
+   },
+   {
+    "id": "B",
+    "text": "To align the runway direction with magnetic north for departing aircraft using that runway."
+   },
+   {
+    "id": "C",
+    "text": "To measure and compensate the aircraft's own magnetic errors across headings, minimizing deviation and producing the correction card."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "On the rose the aircraft is aligned on known magnetic headings and compensator magnets are adjusted so the compass reads correctly on each.",
+   "whyOthersAreWrong": {
+    "A": "Compass magnets are permanent; swinging does not recharge them.",
+    "B": "The rose is calibrated to magnetic headings; runways are not moved.",
+    "D": "The swing is purely a compass calibration procedure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What causes northerly turning error in a direct-reading magnetic compass?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Magnetic dip: in a turn through north in the northern hemisphere, the compass card lags/turns the wrong way momentarily because the vertical field component tilts the card during bank."
+   },
+   {
+    "id": "A",
+    "text": "A weak compass magnet that can no longer hold the card steady against the forces acting on it in a turn through north or south."
+   },
+   {
+    "id": "B",
+    "text": "Excessive compass fluid, which makes the card float and turn too freely during manoeuvres."
+   },
+   {
+    "id": "C",
+    "text": "A misaligned lubber line on the compass glass at the pilot's panel position."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dip makes the card tilt in a bank, so its horizontal sensing is distorted near north/south headings — the classic UNOS (undershoot north, overshoot south) behaviour.",
+   "whyOthersAreWrong": {
+    "A": "Magnet strength is not the mechanism.",
+    "B": "Fluid condition affects damping, not the dip effect.",
+    "C": "The lubber line is a fixed index; the error is in card behaviour."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is the direct-reading compass filled with fluid?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To make the compass work without a magnet, by floating a steel card in the fluid instead."
+   },
+   {
+    "id": "A",
+    "text": "The fluid damps card oscillation, supports the card's weight to reduce pivot friction and wear, and its expansion is accommodated by a diaphragm/bellows."
+   },
+   {
+    "id": "B",
+    "text": "To magnify the card markings electrically so they can be read at night from the pilot's seat without any other lighting."
+   },
+   {
+    "id": "C",
+    "text": "To cool the magnet so that it keeps its strength in hot climates and in a hot cockpit."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Compass liquid (a refined petroleum fluid) gives smooth, damped indications and protects the pivot; leaks cause bubbles and sluggish, unreliable readings.",
+   "whyOthersAreWrong": {
+    "B": "Magnification is optical (the curved lens face), not a fluid function.",
+    "C": "Cooling is not required.",
+    "D": "The compass still works by its magnet aligning with the Earth's field."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A bubble appears in the compass fluid. What is the effect and the correct action?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Top it up with water through the dial until the bubble disappears from the glass."
+   },
+   {
+    "id": "A",
+    "text": "No effect; small bubbles are normal in a service compass and are only removed when the unit is overhauled in the shop."
+   },
+   {
+    "id": "B",
+    "text": "The bubble can displace fluid, make the card sluggish or stick and cause reading errors; the compass should be removed, serviced/refilled or replaced per the maintenance data."
+   },
+   {
+    "id": "C",
+    "text": "The compass will read exactly 180 degrees wrong on every heading flown by the aircraft."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Loss of fluid changes damping and buoyancy of the card; a bubbled compass is unserviceable until properly refilled with the specified fluid.",
+   "whyOthersAreWrong": {
+    "A": "A bubble is a defect, not a normal condition.",
+    "C": "Errors from a bubble are erratic, not a fixed 180-degree offset.",
+    "D": "Water is not compass fluid and the dial is not a filler opening."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where should a flux valve (flux gate detector) be installed on the aircraft?",
+  "options": [
+   {
+    "id": "D",
+    "text": "On the engine mount, where it is accessible at every engine change for inspection and testing."
+   },
+   {
+    "id": "A",
+    "text": "Next to the battery and the starter cables in the nose, where the wiring run to the panel is shortest and simplest to install."
+   },
+   {
+    "id": "B",
+    "text": "Inside the instrument panel, close behind the heading indicator it feeds on the flight deck."
+   },
+   {
+    "id": "C",
+    "text": "In a magnetically clean area, away from structure-borne magnetic disturbances and electrical equipment — commonly in a wingtip or tail area — aligned with the aircraft axes."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The flux valve senses the Earth's field, so it must sit where the aircraft's own fields are weakest and most constant, and be aligned to the aircraft datum.",
+   "whyOthersAreWrong": {
+    "A": "Heavy current cables produce exactly the interference to avoid.",
+    "B": "The panel area is magnetically noisy with equipment and currents.",
+    "D": "Engine mounts have strong, varying magnetic disturbances."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a slaved gyro compass system, what does the slaving (synchronizing) system do continuously?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It compares the directional gyro's heading with the flux valve's magnetic reference and applies a slow correction torque so the gyro follows magnetic heading without drifting."
+   },
+   {
+    "id": "A",
+    "text": "It spins the gyro rotor up to its normal operating speed after start of the aircraft's systems."
+   },
+   {
+    "id": "B",
+    "text": "It converts the directional gyro's heading to true north automatically, applying the local variation wherever the aircraft flies."
+   },
+   {
+    "id": "C",
+    "text": "It drives the standby compass card so that both compasses always agree with each other in flight."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Slaving keeps the inherently drifting free gyro tied to the long-term-stable magnetic reference, with an annunciator showing when synchronization is achieved.",
+   "whyOthersAreWrong": {
+    "A": "Rotor spin-up is a power function.",
+    "B": "The system references magnetic heading; true conversion needs variation applied separately.",
+    "C": "The standby compass is an independent direct-reading instrument."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the free/slaved (DG/slaved) selector found on some heading systems?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To free the compass card from its fluid so that it can swing faster to a new heading."
+   },
+   {
+    "id": "A",
+    "text": "In FREE mode the gyro is used as a directional gyro without magnetic slaving (useful at high latitudes where the magnetic reference is unreliable); in SLAVED mode it is corrected by the flux valve."
+   },
+   {
+    "id": "B",
+    "text": "To switch the compass system off completely for takeoff and landing, so that it cannot disturb the other navigation systems on the flight deck."
+   },
+   {
+    "id": "C",
+    "text": "To select between two flux valves so that the faster one can be used at high latitudes in flight."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Near the magnetic poles the horizontal field component is weak and variation changes rapidly, so crews may operate the gyro unslaved and reset it manually.",
+   "whyOthersAreWrong": {
+    "B": "It does not power the system down.",
+    "C": "Only one reference is used at a time; speed is not the issue.",
+    "D": "The selector has nothing to do with compass fluid."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft's magnetic compass must be swung after which maintenance events?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Never; the compass swing carried out at manufacture remains valid for the whole life of the aircraft, whatever equipment is fitted later."
+   },
+   {
+    "id": "A",
+    "text": "After every refuelling of the aircraft, because the fuel load changes the magnetic balance of the wings."
+   },
+   {
+    "id": "B",
+    "text": "After installation of new equipment with magnetic influence, major structural or engine changes, or whenever compass accuracy is in doubt — any change to the aircraft's magnetic signature."
+   },
+   {
+    "id": "C",
+    "text": "After an oil change only, because the oil contains magnetic particles from engine wear."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Deviation depends on the aircraft's magnetic environment; equipment or structural changes alter it, so a new swing and card are required.",
+   "whyOthersAreWrong": {
+    "A": "Refuelling does not change the magnetic signature.",
+    "C": "An oil change alone is not the trigger — magnetic-influence changes are.",
+    "D": "The swing is repeated whenever the magnetic environment changes."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the two components of the Earth's magnetic field at the aircraft, and which one does a compass use?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The compass uses the vertical component, which points down into the Earth at the aircraft's position."
+   },
+   {
+    "id": "A",
+    "text": "An AC component and a DC component; the compass uses the AC component of the field to align itself."
+   },
+   {
+    "id": "B",
+    "text": "A north-seeking component and an east-seeking component only, with no vertical part at any latitude on Earth."
+   },
+   {
+    "id": "C",
+    "text": "A horizontal component and a vertical component; the compass aligns with the horizontal component, while the vertical component causes dip-related errors."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The field resolves into horizontal (directive) and vertical (dip) parts; compasses sense the horizontal part, and dip effects grow toward the poles where the horizontal part weakens.",
+   "whyOthersAreWrong": {
+    "A": "The Earth's field is a static (DC) field in this context.",
+    "B": "North/east are geographic directions, not the field's component pair here.",
+    "D": "If the compass used the vertical component it would point downward near the poles instead of giving heading."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-249-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.9",
+  "tcTopicTitle": "Compass systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.9",
+    "title": "Compass systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a remote indicating compass system differ from a direct-reading compass?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The magnetic sensor (flux valve) is mounted remotely in a clean area and drives panel indicators electrically, instead of the pilot reading a magnet card inside a fluid-filled bowl at the panel."
+   },
+   {
+    "id": "A",
+    "text": "It uses GPS satellite signals instead of the Earth's magnetism, so its heading is unaffected by the aircraft's magnetic fields and equipment."
+   },
+   {
+    "id": "B",
+    "text": "It has no magnetic sensor at all and computes heading from the gyros alone without any earth reference."
+   },
+   {
+    "id": "C",
+    "text": "It reads true heading directly with no corrections of any kind applied by the crew or the system."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "TP 14038E AV 24.9",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.9",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Remote systems separate sensing from display: flux valve plus slaved gyro give stable, repeatable panel indications (HSI/RMI) without panel magnetic interference.",
+   "whyOthersAreWrong": {
+    "A": "GPS heading systems exist but a remote compass is still magnetic.",
+    "B": "The flux valve is precisely the magnetic sensor of the system.",
+    "C": "It indicates magnetic heading; variation/deviation handling still applies."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

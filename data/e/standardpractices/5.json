@@ -4460,5 +4460,481 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-SP-05-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Types – Identification",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.1",
+    "title": "Types – Identification"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is a combined pitot-static probe (pitot-static tube)?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A radio altimeter antenna mounted under the fuselage of the aircraft for height measurement."
+   },
+   {
+    "id": "A",
+    "text": "A single probe that senses total (pitot) pressure at its forward opening and static pressure at ports on its body, supplying both pressures from one unit."
+   },
+   {
+    "id": "B",
+    "text": "A probe that measures temperature and pressure together at the nose of the aircraft for the engine instruments."
+   },
+   {
+    "id": "C",
+    "text": "Two static ports joined together to give an average static pressure to the altimeter only."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.1",
+    "locator": "TP 14038E SPE 6.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Combined probes are common on smaller aircraft and some installations: one mast provides Pt and Ps to the instruments.",
+   "whyOthersAreWrong": {
+    "B": "Temperature sensing is done by a separate TAT/OAT probe.",
+    "C": "It supplies both pressure types, not two statics.",
+    "D": "Radio altimeter antennas are flat belly antennas, unrelated."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Types – Identification",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.1",
+    "title": "Types – Identification"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are pitot heads and static ports electrically heated on aircraft that fly in icing conditions?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To increase the pressure sensed at the ports so the readings are higher."
+   },
+   {
+    "id": "A",
+    "text": "To warm the instruments in the cockpit so their mechanisms work freely."
+   },
+   {
+    "id": "B",
+    "text": "To prevent ice from blocking the pressure openings, which would corrupt airspeed and altitude information."
+   },
+   {
+    "id": "C",
+    "text": "To melt ice that has formed on the wings and tailplane in flight in icing conditions."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.1",
+    "locator": "TP 14038E SPE 6.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Heated probes/ports keep the sensing apertures clear; pitot or static icing is a classic cause of erroneous flight data.",
+   "whyOthersAreWrong": {
+    "A": "Instrument heating is not the purpose of probe heat.",
+    "C": "Wing de-icing is a separate system (boots/hot air).",
+    "D": "Heat protects the openings; it is not meant to change the pressure value."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Types – Identification",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.1",
+    "title": "Types – Identification"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the drain holes in a pitot-static system?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To vent the cabin air out through the pitot lines in an emergency depressurization."
+   },
+   {
+    "id": "A",
+    "text": "To bleed off excess pressure that builds up in the lines while the aircraft is in flight at high altitude in cold air."
+   },
+   {
+    "id": "B",
+    "text": "To calibrate the altimeter by venting the static line to the cabin at a set pressure."
+   },
+   {
+    "id": "C",
+    "text": "To allow moisture that enters the lines or probe to drain out at low points (often via drain traps/sumps) instead of collecting and blocking or freezing in the lines."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.1",
+    "locator": "TP 14038E SPE 6.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Water traps and drains at system low points are opened during maintenance to remove accumulated moisture that would otherwise cause errors or freeze.",
+   "whyOthersAreWrong": {
+    "A": "Drains are closed in flight; they are not pressure reliefs.",
+    "B": "Calibration is done with test sets, not drains.",
+    "D": "Cabin venting is a pressurization function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes – Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a static system leak test, the test set is evacuated to a pressure corresponding to about 1,000 feet above field elevation. What is being verified?",
+  "options": [
+   {
+    "id": "D",
+    "text": "That the static system leakage is within the specified limit (indicated altitude loss over a set time), proving the system is tight enough for IFR/altimetry use."
+   },
+   {
+    "id": "A",
+    "text": "That the pitot system, tested at the same time, can hold its test pressure without any leakage at all during the test."
+   },
+   {
+    "id": "B",
+    "text": "That the altimeter pointer can reach the 1,000-foot mark on its dial during the evacuation."
+   },
+   {
+    "id": "C",
+    "text": "That the vertical speed indicator reads exactly zero during the test with the vacuum applied."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Regulatory static leak checks (for example for RVSM/IFR altimetry) measure how much the trapped vacuum decays — a direct measure of system leakage.",
+   "whyOthersAreWrong": {
+    "A": "Pitot integrity is checked separately with positive pressure.",
+    "B": "Pointer travel is not the criterion; leak rate is.",
+    "C": "VSI behaviour is a separate functional check."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes – Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must the pitot system be tested with pressure applied gently and never by blowing into the pitot tube with the mouth or shop air?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Shop air would clean the lines beneficially and is quicker than a test set connected to the aircraft."
+   },
+   {
+    "id": "A",
+    "text": "Uncontrolled pressure can exceed the airspeed indicator's and ADC transducer's limits and rupture capsules or damage sensors; only a regulated test set may be used."
+   },
+   {
+    "id": "B",
+    "text": "Mouth pressure is too weak and too unsteady to register at all on the airspeed indicator or to move the ADC outputs."
+   },
+   {
+    "id": "C",
+    "text": "Blowing into the tube adds oxygen to the system, which corrodes the lines from the inside over time."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Instruments and transducers are easily destroyed by overpressure; test sets apply precise, limited pressures and rates.",
+   "whyOthersAreWrong": {
+    "B": "Mouth pressure is actually enough to damage sensitive instruments — that is the point.",
+    "C": "Oxygen content is irrelevant to the hazard.",
+    "D": "Shop air is far above instrument limits and would cause damage, not cleaning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes – Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After any opening of the pitot-static system for maintenance, what must be accomplished before return to service?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A full compass swing, because the system was opened near the compass position in the cockpit."
+   },
+   {
+    "id": "A",
+    "text": "Nothing further, provided the fittings were tightened by feel and look secure to the inspecting technician."
+   },
+   {
+    "id": "B",
+    "text": "The required leak/functional tests of the affected system, and an altimeter/system check as applicable, recorded per the regulations and maintenance manual."
+   },
+   {
+    "id": "C",
+    "text": "Only a visual inspection of the lines and fittings along their whole run inside the aircraft structure."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Breaking into the system invalidates its proven integrity; the prescribed tests re-establish it and are a legal return-to-service requirement.",
+   "whyOthersAreWrong": {
+    "A": "Untested reassembly leaves leaks undetected.",
+    "C": "Visual checks cannot prove a pressure system is tight.",
+    "D": "Compass swinging is unrelated to pitot-static work."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-05-018",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes – Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What precaution applies to the altimeter during a static leak test in which vacuum is applied?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Do not allow the applied vacuum to drive the altimeter beyond its range or apply it faster than the specified rate, to avoid damaging the aneroid mechanism."
+   },
+   {
+    "id": "A",
+    "text": "Keep the altimeter setting knob wound to zero for the whole test of the static system."
+   },
+   {
+    "id": "B",
+    "text": "Remove the altimeter from the panel before every static leak test to protect its mechanism."
+   },
+   {
+    "id": "C",
+    "text": "Apply the maximum vacuum as quickly as possible to finish the test sooner and release the aircraft back to service."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Test procedures limit both the differential and the rate (typically simulating a climb rate the mechanism can follow) to protect capsules and linkages.",
+   "whyOthersAreWrong": {
+    "A": "The setting used is the field/test setting specified, not zero.",
+    "B": "Removal is not required when the test is done within limits.",
+    "C": "Fast, maximum vacuum is exactly what damages instruments."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

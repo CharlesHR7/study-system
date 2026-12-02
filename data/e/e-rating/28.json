@@ -2179,5 +2179,1977 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-280-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between indicated airspeed and true airspeed at high altitude?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Indicated airspeed already includes a correction for the wind acting on the aircraft along its route."
+   },
+   {
+    "id": "A",
+    "text": "They are always equal, because the ASI measures the aircraft's true speed directly at any altitude."
+   },
+   {
+    "id": "B",
+    "text": "True airspeed is lower than indicated because the air is thinner and offers less resistance to the aircraft."
+   },
+   {
+    "id": "C",
+    "text": "True airspeed is greater than indicated airspeed because the air is less dense; the ASI under-reads relative to the actual speed through the air mass."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ASI is calibrated for sea-level density; in thin air it needs a higher true speed to produce the same dynamic pressure, so TAS exceeds IAS as altitude increases.",
+   "whyOthersAreWrong": {
+    "A": "Equality holds only near sea-level standard conditions.",
+    "B": "The density effect makes TAS higher, not lower, than IAS at altitude.",
+    "D": "Wind affects groundspeed, not the IAS-to-TAS relationship."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a gyroscope, what is precession?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The erection of the gyro axis back to the vertical after a manoeuvre has disturbed it."
+   },
+   {
+    "id": "A",
+    "text": "The response of a spinning gyro to an applied force, appearing 90 degrees ahead in the direction of rotation from the point of application."
+   },
+   {
+    "id": "B",
+    "text": "The tendency of the gyro axis to remain fixed in space, pointing in the same direction relative to the stars."
+   },
+   {
+    "id": "C",
+    "text": "The gradual slowing of the rotor in its bearings due to friction over a long flight at altitude."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Precession is the second gyro property used in instruments: a force applied to the rotor produces movement at right angles in the rotation sense.",
+   "whyOthersAreWrong": {
+    "B": "Staying fixed in space is rigidity, the other gyro property.",
+    "C": "Friction slowdown is rundown, not precession.",
+    "D": "Erection is a correction process, not precession."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-016",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why do pneumatic (vacuum-driven) gyros lose reliability at high altitude?",
+  "options": [
+   {
+    "id": "D",
+    "text": "High-altitude air contains more moisture, which corrodes the rotor bearings and slows the rotor."
+   },
+   {
+    "id": "A",
+    "text": "Vacuum pumps produce too much pressure at altitude and overspeed the rotor until it fails."
+   },
+   {
+    "id": "B",
+    "text": "The air density and pressure differential available to spin the rotor decrease, so rotor speed and rigidity fall off."
+   },
+   {
+    "id": "C",
+    "text": "The gyro becomes too rigid at altitude and cannot precess when the instrument requires it."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air-driven gyros depend on a flow of air across the rotor; thin air at altitude reduces drive, which is why electric gyros are preferred for high-altitude operation.",
+   "whyOthersAreWrong": {
+    "A": "The problem is too little, not too much, driving pressure.",
+    "C": "Rigidity falls as rotor speed falls — the opposite claim.",
+    "D": "Moisture is not the altitude-related limitation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-017",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the turn coordinator's inclinometer (ball) indicate?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The direction of the turn, whether the aircraft is turning left or right at any moment."
+   },
+   {
+    "id": "A",
+    "text": "The rate of turn of the aircraft, in degrees per second of heading change in the turn."
+   },
+   {
+    "id": "B",
+    "text": "The aircraft's angle of bank on the turn, read against a scale of degrees on the instrument."
+   },
+   {
+    "id": "C",
+    "text": "Whether the aircraft is in coordinated flight, slipping, or skidding — it shows the quality of the turn, not its rate."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ball responds to the balance of gravity and centrifugal force: centred means coordinated; displaced means slip or skid.",
+   "whyOthersAreWrong": {
+    "A": "Turn rate is shown by the miniature aircraft/needle against the index marks.",
+    "B": "Bank angle is read from the attitude indicator.",
+    "D": "Direction comes from the needle/miniature aircraft deflection, not the ball."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-019",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What error affects a pressure altimeter when flying from a warm air mass into a colder air mass at a constant indicated altitude?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The altimeter mechanism freezes at its last indicated value when cold air is encountered at altitude."
+   },
+   {
+    "id": "A",
+    "text": "True altitude becomes lower than indicated — 'high to low (temperature), look out below' — because cold, denser air compresses the pressure levels."
+   },
+   {
+    "id": "B",
+    "text": "True altitude becomes higher than indicated, because the cold air lifts the pressure levels above the aircraft."
+   },
+   {
+    "id": "C",
+    "text": "There is no temperature error in a pressure altimeter; it responds to pressure alone at all times and in all air masses."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In colder-than-standard air the aircraft's true altitude is below the indicated value, reducing terrain clearance if uncorrected.",
+   "whyOthersAreWrong": {
+    "B": "The error is in the unsafe direction: true altitude is lower, not higher.",
+    "C": "Temperature error is a well-known altimeter limitation.",
+    "D": "The instrument keeps working; its calibration assumption (ISA) is what fails."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-020",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is position (installation) error in a pitot-static system?",
+  "options": [
+   {
+    "id": "D",
+    "text": "An error caused only by a blocked drain hole in the pitot head, and by nothing else in the whole installation."
+   },
+   {
+    "id": "A",
+    "text": "An error in the aircraft's navigation position, shown as a difference between the indicated position and the true position on the route."
+   },
+   {
+    "id": "B",
+    "text": "Error in the sensed pressures caused by the airflow pattern around the pitot head and static ports in their installed locations, varying with speed, configuration and angle of attack."
+   },
+   {
+    "id": "C",
+    "text": "A defect in the printing of the instrument dial, which shifts the scale markings relative to the pointer."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Local airflow distorts the pressures at the sensors; manufacturers measure and correct for this position error (for example with SSEC in an ADC).",
+   "whyOthersAreWrong": {
+    "A": "It concerns pressure sensing, not navigation position.",
+    "C": "Dial printing is a manufacturing quality item, not position error.",
+    "D": "A blocked drain is a blockage fault, a different category."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-021",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is an alternate static source provided in many aircraft?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To pressurize the cabin through the instrument lines in the event of a failure of the pressurization system."
+   },
+   {
+    "id": "A",
+    "text": "To double the accuracy of the altimeter in normal use by averaging the readings of two independent static sources at all times."
+   },
+   {
+    "id": "B",
+    "text": "To provide pitot (dynamic) pressure to the airspeed indicator in an emergency if the pitot head becomes blocked by ice."
+   },
+   {
+    "id": "C",
+    "text": "To supply static pressure to the instruments if the external static ports become blocked, accepting a small error because cabin pressure differs slightly from outside static pressure."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Selecting alternate static vents the instruments to cabin air, keeping altimeter, ASI and VSI working with minor errors when the main ports ice over or block.",
+   "whyOthersAreWrong": {
+    "A": "It is an emergency source, not an accuracy booster.",
+    "B": "It supplies static pressure only, never pitot pressure.",
+    "D": "Cabin pressurization is an environmental system function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-022",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an angle-of-attack (AOA) vane measure?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The angle between the aircraft's longitudinal reference (chord line) and the relative airflow, sensed by a vane that aligns itself with the airflow."
+   },
+   {
+    "id": "A",
+    "text": "The angle of bank of the aircraft relative to the horizon in a turn, like a turn indicator."
+   },
+   {
+    "id": "B",
+    "text": "The pitch angle of the aircraft relative to the horizon, in the same way as an attitude indicator senses pitch."
+   },
+   {
+    "id": "C",
+    "text": "The sideslip angle only, measured against the relative airflow in yaw during manoeuvres."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The AOA vane weathercocks into the local airflow, giving the angle of attack used by stall warning, flight controls and displays.",
+   "whyOthersAreWrong": {
+    "A": "Bank is sensed by gyros/accelerometers.",
+    "B": "Pitch is attitude relative to the horizon, not to the airflow — the distinction matters in stalls.",
+    "C": "A sideslip vane is a different sensor (beta vane)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-023",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an attitude indicator, what keeps the gyro axis aligned with the vertical on the ground and in flight?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The magnetic compass, which slaves the gyro axis to the vertical through a flux valve in the wing."
+   },
+   {
+    "id": "A",
+    "text": "An erection system (pendulous vanes, torque motors or accelerometers, depending on design) that slowly corrects the axis toward the local vertical."
+   },
+   {
+    "id": "B",
+    "text": "The pilot manually erects it every few minutes using the knob on the instrument case in front of him."
+   },
+   {
+    "id": "C",
+    "text": "Nothing; the gyro drifts randomly in flight and its indication is read anyway by the pilot as if it were correct."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Erection mechanisms sense gravity and apply gentle precession to hold the gyro vertical, correcting drift and turn errors.",
+   "whyOthersAreWrong": {
+    "B": "Erection is automatic in service; manual caging/fast-erect is only an auxiliary feature.",
+    "C": "Uncorrected drift would make the instrument useless; erection is fitted precisely to prevent that.",
+    "D": "Compass slaving applies to heading gyros, not to the vertical gyro's erection."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-024",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the caging mechanism on a mechanical attitude indicator?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To calibrate the pitch marks on the display against the horizon bar before flight."
+   },
+   {
+    "id": "A",
+    "text": "To increase the rotor speed so the gyro reaches full rigidity more quickly after start-up."
+   },
+   {
+    "id": "B",
+    "text": "To lock the gyro gimbals in the erect position during handling, installation or aerobatics, preventing tumbling and damage."
+   },
+   {
+    "id": "C",
+    "text": "To connect the instrument to the aircraft static system for its pressure reference."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Caging holds the gimbals fixed so the gyro is not damaged by shocks or extreme attitudes beyond its gimbal limits.",
+   "whyOthersAreWrong": {
+    "A": "Rotor speed is set by its power source, not the cage.",
+    "C": "The attitude indicator has no static connection.",
+    "D": "Pitch trim adjustment, not caging, aligns the horizon bar."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-025",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A suction gauge for vacuum-driven instruments reads below the normal range in flight. What should the pilot/technician expect?",
+  "options": [
+   {
+    "id": "D",
+    "text": "No effect; the suction gauge is advisory only and the gyros are unaffected by suction level."
+   },
+   {
+    "id": "A",
+    "text": "The pitot-static instruments will fail, beginning with the altimeter and airspeed indicator."
+   },
+   {
+    "id": "B",
+    "text": "Only the vertical speed indicator will be affected by the low suction reading in flight."
+   },
+   {
+    "id": "C",
+    "text": "The gyro instruments driven by vacuum (attitude and heading indicators) will become unreliable as rotor speed decays."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Low suction means low gyro rotor speed and loss of rigidity: vacuum attitude and heading gyros will drift and give false indications.",
+   "whyOthersAreWrong": {
+    "A": "Pitot-static instruments do not use vacuum drive.",
+    "B": "The VSI is pneumatic from static pressure, not vacuum-driven.",
+    "D": "Suction is the power source for those gyros — its loss is a real failure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-026",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does an airspeed indicator's white arc represent?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The flap operating range: from the stalling speed in the landing configuration to the maximum flap-extended speed."
+   },
+   {
+    "id": "A",
+    "text": "The normal operating range of the aircraft, from cruise speed to maximum speed in level flight."
+   },
+   {
+    "id": "B",
+    "text": "The never-exceed speed band, within which the aircraft must never be flown at any time."
+   },
+   {
+    "id": "C",
+    "text": "The Mach operating range used at high altitude in the cruise portion of the flight."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The white arc marks speeds at which flaps may be used, bounded below by Vs0 and above by Vfe.",
+   "whyOthersAreWrong": {
+    "A": "Normal operating range is the green arc.",
+    "B": "Never-exceed is the red line (Vne).",
+    "C": "Mach limits are shown on Machmeters or combined displays, not by the white arc."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-028",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a pitot head cover be removed before flight and its removal verified?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The cover interferes with the radio altimeter antenna under the fuselage and its signals."
+   },
+   {
+    "id": "A",
+    "text": "The cover increases drag beyond the certified limits for takeoff and climb performance of the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "A covered pitot head blocks dynamic pressure, giving false (often zero or misleading) airspeed indications during takeoff and flight."
+   },
+   {
+    "id": "C",
+    "text": "The cover blocks the static ports on the fuselage sides when it is fitted over the pitot head."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Airspeed depends on an open pitot inlet; a forgotten cover is a classic cause of rejected takeoffs and airspeed emergencies.",
+   "whyOthersAreWrong": {
+    "A": "Drag from a small cover is negligible; the sensing blockage is the danger.",
+    "C": "The cover fits the pitot head, not the fuselage static ports.",
+    "D": "Radio altimeter antennas are separate belly antennas."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-029",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What instrument indication results from a leak in the static system inside an unpressurized part of the aircraft?",
+  "options": [
+   {
+    "id": "D",
+    "text": "No instruments are affected, because the leak is inside the aircraft structure."
+   },
+   {
+    "id": "A",
+    "text": "Only the altimeter is affected, since it is the most sensitive of the three instruments."
+   },
+   {
+    "id": "B",
+    "text": "Only the airspeed indicator is affected, since it uses the static line more than the others."
+   },
+   {
+    "id": "C",
+    "text": "Altimeter, VSI and ASI will all be in error because all three use static pressure as their reference."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Static pressure is the common reference for the whole pitot-static group, so a leak corrupts every instrument that uses it.",
+   "whyOthersAreWrong": {
+    "A": "The VSI and ASI also depend on static pressure.",
+    "B": "The ASI compares pitot against static, so it errs too.",
+    "D": "A shared reference leak is a system-wide fault."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-031",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an electronic flight instrument system (EFIS), what replaces the mechanical gyro of a traditional attitude indicator?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A pitot-driven mechanism that senses pitch and bank from air pressure changes in the airflow."
+   },
+   {
+    "id": "A",
+    "text": "Attitude and heading reference sensors (AHRS) using solid-state or laser gyros and accelerometers, with the attitude shown on an electronic display."
+   },
+   {
+    "id": "B",
+    "text": "A larger vacuum pump, sized to drive the electronic displays of the EFIS in the cockpit."
+   },
+   {
+    "id": "C",
+    "text": "A magnetic compass card, driven electrically to show attitude on the display in place of a gyro reference."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Modern attitude reference comes from an AHRS — ring laser/fibre-optic gyros or MEMS sensors — feeding the primary flight display.",
+   "whyOthersAreWrong": {
+    "B": "EFIS removes the vacuum gyro rather than enlarging its pump.",
+    "C": "The compass is a heading sensor, not an attitude source.",
+    "D": "Pitot pressure has no role in attitude sensing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-032",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does a standby (emergency) attitude indicator provide after a total failure of the main instrument power?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Cabin pressure control, maintaining the differential pressure automatically after the failure."
+   },
+   {
+    "id": "A",
+    "text": "Full navigation capability, including area navigation, instrument approaches and automatic landing guidance for the crew."
+   },
+   {
+    "id": "B",
+    "text": "Independent attitude information from its own power source (battery or dedicated supply) for a limited time, so the pilot can keep control in instrument conditions."
+   },
+   {
+    "id": "C",
+    "text": "Engine instrument indications, so the crew can monitor the engines during the emergency."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standby attitude indicator is the last-resort pitch and bank reference, independent of the main electrical and vacuum systems.",
+   "whyOthersAreWrong": {
+    "A": "It provides attitude only, not navigation.",
+    "C": "Engine indications are a separate system.",
+    "D": "It has no pressurization function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-033",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is gimbal lock (gimbal error) in a two-gimbal gyro instrument?",
+  "options": [
+   {
+    "id": "D",
+    "text": "An electrical fault in the gyro motor that stops the rotor from spinning at its normal speed."
+   },
+   {
+    "id": "A",
+    "text": "A mechanical lock applied to the gyro for shipping and storage purposes only, before installation in the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "The normal state of a gyro at rest, before it is erected and caged for flight."
+   },
+   {
+    "id": "C",
+    "text": "A condition at extreme attitudes where the gimbals align and the gyro loses a degree of freedom, causing the indication to tumble or become meaningless."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When pitch approaches the gimbal limit (around 70–90° depending on design), the axes coincide and the display tumbles — a known limitation of mechanical attitude gyros.",
+   "whyOthersAreWrong": {
+    "A": "Shipping caging is deliberate locking; gimbal lock in flight is a geometry limitation.",
+    "B": "At rest the gyro is simply not erected.",
+    "D": "It is a mechanical/geometry phenomenon, not an electrical fault."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which parameter does the ADC compute from the difference between total pressure and static pressure, corrected for density?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Fuel flow, computed from the pressure drop across the fuel metering unit."
+   },
+   {
+    "id": "A",
+    "text": "Pressure altitude only, computed from the static pressure sensed at the ports."
+   },
+   {
+    "id": "B",
+    "text": "Airspeed-related outputs (indicated/calibrated airspeed and, with temperature, true airspeed)."
+   },
+   {
+    "id": "C",
+    "text": "Magnetic heading, derived from the pressure difference across the fuselage."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dynamic pressure (Pt − Ps) is the basis of airspeed; the ADC combines it with static pressure and temperature to output the airspeed family.",
+   "whyOthersAreWrong": {
+    "A": "Altitude comes from static pressure alone.",
+    "C": "Heading comes from compass/AHRS sources.",
+    "D": "Fuel flow is an engine system measurement."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-011",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the ADC apply barometric correction from the altimeter setting?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To set the transponder code that the aircraft squawks in flight to ATC radar."
+   },
+   {
+    "id": "A",
+    "text": "To correct the airspeed indication for the outside air temperature at altitude."
+   },
+   {
+    "id": "B",
+    "text": "To calibrate the static port position error and the instrument error out of the altitude output of the computer."
+   },
+   {
+    "id": "C",
+    "text": "To convert pressure altitude into barometric (indicated) altitude referenced to the local pressure setting, so all aircraft in the area use a common reference."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pressure altitude assumes standard pressure; applying the local altimeter setting gives the altitude the crew flies by and separates traffic consistently.",
+   "whyOthersAreWrong": {
+    "A": "Temperature correction affects true altitude/TAS, not the baro setting function.",
+    "B": "Position error is handled by SSEC, a different correction.",
+    "D": "The transponder code is set by the crew on the control panel."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-013",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the total air temperature (TAT) probe ices or fails, which ADC outputs are most affected?",
+  "options": [
+   {
+    "id": "D",
+    "text": "No outputs; the TAT probe is not an input to the air data computer at any time."
+   },
+   {
+    "id": "A",
+    "text": "Temperature-dependent outputs such as true airspeed, static air temperature and density/Mach corrections, while basic pressure altitude remains available."
+   },
+   {
+    "id": "B",
+    "text": "All ADC outputs are lost immediately, and both PFDs lose their air data tapes and flags."
+   },
+   {
+    "id": "C",
+    "text": "Only the transponder altitude output to ATC is affected by the failure of the temperature probe in flight."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "TAT feeds the density and temperature calculations; pressure-only outputs (barometric altitude, IAS basics) continue, which is why the fault is degradative rather than total.",
+   "whyOthersAreWrong": {
+    "B": "The ADC degrades; it does not fail completely on one input.",
+    "C": "Transponder altitude comes from pressure altitude, not TAT.",
+    "D": "TAT is a standard ADC input (existing bank AV-281-007 covers its purpose)."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-014",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the ADC's built-in test equipment (BITE) provide to maintenance?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Certification of the unit for another 12 months of service without inspection by maintenance staff."
+   },
+   {
+    "id": "A",
+    "text": "Automatic repair of failed sensors, which the BITE carries out in flight without crew action."
+   },
+   {
+    "id": "B",
+    "text": "Fault monitoring, isolation to the LRU or input level, and fault history that can be read through the maintenance system (for example the CMC/FMS)."
+   },
+   {
+    "id": "C",
+    "text": "Physical cleaning of the pitot and static lines whenever a blockage is sensed by the pressure sensors."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "BITE detects and reports failures and stores them for line maintenance action; it diagnoses but does not repair.",
+   "whyOthersAreWrong": {
+    "A": "BITE cannot fix hardware; it only reports.",
+    "C": "Line cleaning is a manual maintenance task.",
+    "D": "BITE has no certification authority."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are the captain's and first officer's air data systems kept independent, with separate pitot and static sources?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To supply the cabin and passenger displays separately from the flight deck instrument systems."
+   },
+   {
+    "id": "A",
+    "text": "To double the airspeed indication by combining and averaging the outputs of the two sides into one displayed value."
+   },
+   {
+    "id": "B",
+    "text": "Because the two pilots use different units of measurement on their displays in the cockpit."
+   },
+   {
+    "id": "C",
+    "text": "So that a single blockage or sensor failure affects only one side, allowing cross-comparison to identify the faulty side and preserving one reliable set of data."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Independence plus comparison is the safety architecture of air data: disagreement alerts the crew, and the good side (checked against standby) remains usable.",
+   "whyOthersAreWrong": {
+    "A": "Indications are compared, not added together.",
+    "B": "Both sides use the same units.",
+    "D": "Display supply follows the source architecture; independence is for fault tolerance."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-016",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the ADC output of 'corrected altitude' to the flight control/autopilot system?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To provide altitude data already corrected for position error (SSEC) and barometric setting so the autopilot and altitude alerting work from accurate values."
+   },
+   {
+    "id": "A",
+    "text": "To display altitude in feet and metres simultaneously on the captain's altimeter and the standby instrument."
+   },
+   {
+    "id": "B",
+    "text": "To replace the standby altimeter as the third source of altitude data for the flight control system."
+   },
+   {
+    "id": "C",
+    "text": "To record altitude on the cockpit voice recorder for accident investigation after an incident."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Consumers like the autopilot, altitude alerter and transponder need the corrected value, not raw pressure altitude.",
+   "whyOthersAreWrong": {
+    "A": "Dual-unit display is a display function.",
+    "B": "The standby altimeter remains a separate pneumatic instrument.",
+    "C": "The CVR records audio; altitude recording is an FDR function using its own inputs."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-017",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An ADC flag appears on the captain's PFD airspeed tape and the value is removed. What does the flag signify?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The flag is decorative and the displayed value may continue to be used as normal by the crew."
+   },
+   {
+    "id": "A",
+    "text": "The displayed data has been declared invalid by the source (ADC/AHRS monitoring) and must not be used; the crew should cross-check and select an alternate source if available."
+   },
+   {
+    "id": "B",
+    "text": "The airspeed has reached its certified maximum for the configuration and the tape is warning the crew not to exceed it."
+   },
+   {
+    "id": "C",
+    "text": "The tape is in a test mode selected by the crew for ground checks of the display system."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Failure flags are the EFIS way of withdrawing unreliable data — the value is removed so it cannot be mistaken for valid information.",
+   "whyOthersAreWrong": {
+    "B": "Limits are shown by coloured bands, not failure flags.",
+    "C": "Test mode is a ground maintenance state.",
+    "D": "Flags are critical validity signals, never decoration."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-018",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What pressure does a standby altimeter use, and does it depend on the ADC?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It uses cabin pressure only, vented from the cockpit area behind the instrument panel."
+   },
+   {
+    "id": "A",
+    "text": "It uses pitot pressure supplied to it from the air data computer's output bus in the cockpit."
+   },
+   {
+    "id": "B",
+    "text": "It uses static pressure directly (pneumatic), independent of the ADC, which is why it remains available after an ADC failure."
+   },
+   {
+    "id": "C",
+    "text": "It is powered by the ADC data bus and simply displays whatever the ADC computes for the PFD."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Standby instruments are deliberately independent: a simple aneroid altimeter on the static system (often a dedicated standby port).",
+   "whyOthersAreWrong": {
+    "A": "Altimeters never use pitot pressure.",
+    "C": "Its independence from the ADC/bus is the whole point of a standby.",
+    "D": "Cabin pressure is the alternate static source, not the normal standby feed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-019",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does an ADC-based system provide Mach number to the displays?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It copies the value shown by the standby mechanical Machmeter on the panel of the first officer."
+   },
+   {
+    "id": "A",
+    "text": "It measures the speed of sound directly with a microphone in the air duct on the fuselage."
+   },
+   {
+    "id": "B",
+    "text": "It uses GPS groundspeed divided by the outside air temperature in degrees Celsius at altitude, with no pressure input at all."
+   },
+   {
+    "id": "C",
+    "text": "It computes Mach from the ratio of total to static pressure inside the ADC and outputs it digitally, rather than by a mechanical Machmeter mechanism."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Mach is a pressure-ratio function; the ADC calculates it from Pt/Ps and sends it to the PFD and flight control systems.",
+   "whyOthersAreWrong": {
+    "A": "No acoustic sensor is involved.",
+    "B": "Groundspeed includes wind and cannot give Mach.",
+    "D": "There is normally no standby mechanical Machmeter to copy from."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-021",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a pitot-static ground test, the ADC outputs are checked with a test set applying known pressures. Why must the test respect the ADC's rate and limit protections?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Because the ADC software will be erased if its pressure limits are exceeded during the ground test."
+   },
+   {
+    "id": "A",
+    "text": "Applying pressure or vacuum too fast, or beyond limits, can damage the ADC's pressure transducers (and instruments) — the same reason pneumatic instruments are protected during testing."
+   },
+   {
+    "id": "B",
+    "text": "Because the ADC will record a false flight in its non-volatile memory and raise nuisance faults if pressures are applied too fast."
+   },
+   {
+    "id": "C",
+    "text": "Because the test set battery will drain before the check can be completed at the higher rates."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Pressure transducers are delicate; test procedures limit differential pressure and rate of change to avoid rupturing capsules/sensors.",
+   "whyOthersAreWrong": {
+    "B": "No flight is recorded by a ground pressure test.",
+    "C": "Battery drain is not the hazard.",
+    "D": "Software is not erased by pressure; hardware damage is the risk."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-023",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which ADC output is used by the pressurization system on many aircraft?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Mach number, computed by the ADC from the pressure ratio it senses at altitude."
+   },
+   {
+    "id": "A",
+    "text": "Pitot pressure, sensed at the pitot head and supplied to the controller as a digital output from the ADC."
+   },
+   {
+    "id": "B",
+    "text": "Total air temperature, measured by the TAT probe on the fuselage side in the airflow."
+   },
+   {
+    "id": "C",
+    "text": "Static pressure (ambient pressure) and pressure altitude, so the controller can schedule cabin altitude against the aircraft's actual altitude."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin pressure control is fundamentally a comparison between cabin pressure and ambient static pressure/altitude, supplied from air data.",
+   "whyOthersAreWrong": {
+    "A": "Dynamic pressure has no pressurization role.",
+    "B": "Temperature is not the controlling input for cabin altitude scheduling.",
+    "D": "Mach is a flight-envelope parameter, not a pressurization input."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-024",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens to ADC computations if the static source is partially blocked by ice in flight?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Static pressure is trapped or lags, so altitude, vertical speed and airspeed outputs from that ADC become erroneous while the pitot-based dynamic element may still respond."
+   },
+   {
+    "id": "A",
+    "text": "Only the heading output is affected, because the static line also feeds the compass system."
+   },
+   {
+    "id": "B",
+    "text": "The ADC shuts down completely in all cases and removes all of its outputs from the displays."
+   },
+   {
+    "id": "C",
+    "text": "Nothing; the ADC detects any static blockage and corrects the trapped pressure automatically, so the outputs stay accurate."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A corrupted static input corrupts every pressure-derived output of that channel — the reason for independent sources, heating and cross-checks.",
+   "whyOthersAreWrong": {
+    "A": "Heading is not an air data output.",
+    "B": "The ADC may keep computing wrong values rather than shutting down — more dangerous than a clean failure.",
+    "C": "SSEC corrects known position error, not a physical blockage."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]
