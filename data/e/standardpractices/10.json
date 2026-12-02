@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "AV-SP-020-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Subsonic air flows through a diverging duct, where the cross-sectional area steadily increases from entry to exit. What happens to the air as it moves through the duct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its velocity increases and its static pressure decreases"
+   },
+   {
+    "id": "B",
+    "text": "Its velocity and static pressure both decrease"
+   },
+   {
+    "id": "C",
+    "text": "Its velocity and static pressure both increase"
+   },
+   {
+    "id": "D",
+    "text": "Its velocity decreases and its static pressure increases"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Bernoulli's Principle and Subsonic Flow",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In a diverging duct the area gets larger from entry to exit, so the airflow slows down and the static pressure rises. The total energy does not change: what is lost in velocity (kinetic energy) is gained in static pressure (potential energy).",
+   "whyOthersAreWrong": {
+    "A": "That is the behaviour in a converging duct, where the area gets smaller.",
+    "C": "Velocity falls in a diverging duct; it cannot rise together with pressure when no energy is added.",
+    "B": "Static pressure rises, not falls, as the slowing air regains potential energy."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A wing is 5 ft wide and 15 ft long, giving a surface area of 75 ft2 (10,800 in2). If the difference in static pressure between the lower and upper surfaces is 0.1 psi, how much lift does the wing produce?",
+  "options": [
+   {
+    "id": "A",
+    "text": "108 lb"
+   },
+   {
+    "id": "B",
+    "text": "750 lb"
+   },
+   {
+    "id": "C",
+    "text": "1,080 lb"
+   },
+   {
+    "id": "D",
+    "text": "10,800 lb"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Bernoulli's Principle and Subsonic Flow",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Lift = pressure difference x area. Each square inch carries 0.1 lb of lift, and the wing has 10,800 in2, so lift = 0.1 x 10,800 = 1,080 lb.",
+   "whyOthersAreWrong": {
+    "A": "108 lb results from using only 1,080 in2, one tenth of the actual area.",
+    "B": "750 lb comes from multiplying 0.1 psi by 7,500, which is neither the area in square inches nor in square feet.",
+    "D": "10,800 is the area in square inches before applying the 0.1 psi pressure difference."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is in a forward, descending flightpath. In which direction does the relative wind act on the wing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Backward and upward"
+   },
+   {
+    "id": "B",
+    "text": "Backward and downward"
+   },
+   {
+    "id": "C",
+    "text": "Forward and upward"
+   },
+   {
+    "id": "D",
+    "text": "Forward and downward"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Relative Wind",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The relative wind is parallel to the flightpath and travels in the opposite direction. A forward and downward flightpath therefore gives a relative wind that is backward and upward.",
+   "whyOthersAreWrong": {
+    "B": "Backward and downward is the relative wind for a forward and upward (climbing) flightpath.",
+    "C": "The relative wind never travels forward; it always opposes the flightpath.",
+    "D": "Forward and downward reverses both components of the actual relative wind."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The angle of incidence of a wing is the angle between",
+  "options": [
+   {
+    "id": "A",
+    "text": "the chord line and the relative wind."
+   },
+   {
+    "id": "B",
+    "text": "the upper and lower camber lines."
+   },
+   {
+    "id": "C",
+    "text": "the chord line and the aircraft longitudinal axis."
+   },
+   {
+    "id": "D",
+    "text": "the wing span line and the lateral axis."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Chord Line",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The chord line runs from the leading edge to the trailing edge, and the angle between that line and the longitudinal axis of the airplane is the angle of incidence, a built-in rigging angle.",
+   "whyOthersAreWrong": {
+    "A": "That angle is the angle of attack, not the angle of incidence.",
+    "B": "The distance between the camber lines relates to thickness and camber, not to an installed angle.",
+    "D": "The span line and lateral axis do not define any installed wing angle."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As the angle of attack of a wing increases, what happens to the boundary layer transition point, where the flow changes from laminar to turbulent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It moves aft toward the trailing edge"
+   },
+   {
+    "id": "B",
+    "text": "It moves forward toward the leading edge"
+   },
+   {
+    "id": "C",
+    "text": "It stays fixed at mid-chord at all angles"
+   },
+   {
+    "id": "D",
+    "text": "It disappears because the flow stays laminar"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Boundary Layer Airflow",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The point where the boundary layer changes from laminar to turbulent is the transition point. As speed increases, and as the angle of attack increases, the transition point tends to move forward; with further thickening the air eventually breaks away and the wing stalls.",
+   "whyOthersAreWrong": {
+    "A": "The movement is forward, not aft, as angle of attack or speed rises.",
+    "C": "The transition point is not fixed; it shifts with speed and angle of attack.",
+    "D": "The flow does become turbulent, and at high angles it separates from the surface entirely."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Vortex generators fitted on the upper surface of a high-subsonic wing work by",
+  "options": [
+   {
+    "id": "A",
+    "text": "sucking slow air away through small holes in the skin."
+   },
+   {
+    "id": "B",
+    "text": "ducting air from below the wing to the upper surface."
+   },
+   {
+    "id": "C",
+    "text": "heating the boundary layer so it stays attached."
+   },
+   {
+    "id": "D",
+    "text": "pulling high-energy air down into the boundary layer to prevent separation."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Boundary Layer Control",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Vortex generators are short airfoils arranged in pairs on the wing's upper surface. They pull high-energy air down into the boundary layer region and prevent the airflow separation that follows the shock wave formed when the air over the wing reaches Mach 1.",
+   "whyOthersAreWrong": {
+    "A": "Removing slow air through many small holes is the suction method of boundary layer control, not a vortex generator.",
+    "B": "Ducting air from the lower surface to the top describes a leading edge slot.",
+    "C": "Vortex generators work aerodynamically by mixing air, not by heating the boundary layer."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wingtip vortices are produced because",
+  "options": [
+   {
+    "id": "A",
+    "text": "higher-pressure air beneath the wing flows around the tip toward the lower-pressure top."
+   },
+   {
+    "id": "B",
+    "text": "the propeller slipstream is deflected sideways at the tips."
+   },
+   {
+    "id": "C",
+    "text": "the ailerons shed air whenever they are deflected."
+   },
+   {
+    "id": "D",
+    "text": "frost on the tip changes the direction of the spanwise flow."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Wingtip Vortices",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The air beneath the wing is at higher pressure than the air on top. It flows over the wingtip and up toward the top of the wing, producing a spiral vortex that trails behind the tip any time lift is being produced; this is also called wake turbulence.",
+   "whyOthersAreWrong": {
+    "B": "Vortices form at the tips of any lifting wing, with or without a propeller.",
+    "C": "Aileron deflection is not required; vortices exist whenever the wing produces lift.",
+    "D": "Frost can disturb the boundary layer, but it is not what creates the tip vortex."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After a disturbance, an aircraft pitches up and down in oscillations that steadily become smaller until level flight is regained. This behaviour shows",
+  "options": [
+   {
+    "id": "A",
+    "text": "negative dynamic stability."
+   },
+   {
+    "id": "B",
+    "text": "neutral dynamic stability."
+   },
+   {
+    "id": "C",
+    "text": "positive dynamic stability."
+   },
+   {
+    "id": "D",
+    "text": "negative static stability."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Dynamic Stability",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dynamic stability concerns the oscillations as the aircraft returns to equilibrium over time. If the oscillations lessen over time, the aircraft has positive dynamic stability, even though it passes through level flight several times during the recovery.",
+   "whyOthersAreWrong": {
+    "A": "With negative dynamic stability the oscillations increase over time and equilibrium is never regained.",
+    "B": "With neutral dynamic stability the oscillations remain the same size over time.",
+    "D": "Static stability describes only the initial tendency after the disturbance, not the behaviour of the oscillations over time."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A Dutch roll is best described as",
+  "options": [
+   {
+    "id": "A",
+    "text": "a spin entry caused by a stalled wing dropping."
+   },
+   {
+    "id": "B",
+    "text": "a small oscillation around both the longitudinal and vertical axes."
+   },
+   {
+    "id": "C",
+    "text": "a pitch oscillation around the lateral axis only."
+   },
+   {
+    "id": "D",
+    "text": "a steady sideslip held with crossed controls."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Dutch Roll",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the dihedral effect and the vertical fin effect combine unfavourably, the aircraft oscillates a small amount around both the longitudinal (roll) and vertical (yaw) axes: a Dutch roll. It is not considered dangerous, but passengers find it uncomfortable, so airliners use yaw dampers to cancel it.",
+   "whyOthersAreWrong": {
+    "A": "A Dutch roll is a mild coupled oscillation in cruise-type flight, not a stall or spin departure.",
+    "C": "A pitch-only oscillation about the lateral axis is a longitudinal motion, not a Dutch roll.",
+    "D": "A held sideslip is a steady condition, whereas a Dutch roll is an oscillation."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.1",
+  "tcTopicTitle": "Theory of flight - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.1",
+    "title": "Theory of flight - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a hot, damp day an aircraft needs a longer takeoff run than on a dry day at the same temperature and pressure. This is because",
+  "options": [
+   {
+    "id": "A",
+    "text": "water vapour is heavier than dry air and increases drag."
+   },
+   {
+    "id": "B",
+    "text": "humidity raises the atmospheric pressure at the runway."
+   },
+   {
+    "id": "C",
+    "text": "moist air drives the propeller less efficiently through condensation."
+   },
+   {
+    "id": "D",
+    "text": "air density varies inversely with humidity, so moist air is less dense."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.1",
+    "locator": "TP 14038E SPE 2.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "2.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Humidity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Assuming temperature and pressure stay the same, the density of air varies inversely with humidity: on damp days the air is less dense than on dry days. Water vapour weighs about five-eighths as much as an equal amount of dry air, so moist air is lighter, and the aircraft needs a longer runway for takeoff.",
+   "whyOthersAreWrong": {
+    "A": "Water vapour is lighter, not heavier, than dry air; that is why density falls.",
+    "B": "The comparison is made at the same pressure; humidity lowers density rather than raising pressure.",
+    "C": "The longer run comes from reduced air density and the lift and power loss that follow, not from condensation on the propeller."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Theory of flight - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.2",
+    "title": "Theory of flight - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a fully articulated main rotor head, the hinge that allows a blade to move fore and aft is called the",
+  "options": [
+   {
+    "id": "A",
+    "text": "flap hinge, and the movement is called flapping."
+   },
+   {
+    "id": "B",
+    "text": "pitch change bearing, and the movement is called feathering only."
+   },
+   {
+    "id": "C",
+    "text": "drag (lag) hinge, and the movement is called dragging or hunting."
+   },
+   {
+    "id": "D",
+    "text": "teeter hinge, and the movement is called seesawing."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.2",
+    "locator": "TP 14038E SPE 2.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.2",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Helicopter Structures and Airfoils",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In a fully articulated system the blades are hinged to move up and down and fore and aft, with bearings for the pitch change axis. The up-and-down hinge is the flap hinge; the fore-and-aft hinge is the drag or lag hinge, and movement around it is called dragging, lead/lag, or hunting.",
+   "whyOthersAreWrong": {
+    "A": "The flap hinge allows up-and-down movement (flap), not fore-and-aft movement.",
+    "B": "Pitch change bearings allow rotation about the blade's own pitch axis, not fore-and-aft swinging.",
+    "D": "A teeter hinge belongs to the semi-rigid two-blade system, not to a fully articulated head."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Theory of flight - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.2",
+    "title": "Theory of flight - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A rigid rotor system compensates for the uneven lift of forward flight without flap or drag hinges because",
+  "options": [
+   {
+    "id": "A",
+    "text": "its blades are strong yet flexible enough to bend as required."
+   },
+   {
+    "id": "B",
+    "text": "the whole hub teeters on a single central bolt."
+   },
+   {
+    "id": "C",
+    "text": "each blade is hinged three times at the root."
+   },
+   {
+    "id": "D",
+    "text": "the blades are locked against any movement at all."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.2",
+    "locator": "TP 14038E SPE 2.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.2",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Helicopter Structures and Airfoils",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With a rigid rotor system the blades are not hinged for flapping or dragging; they can only move around the pitch change axis. The blades are very strong and yet flexible, so they bend when they need to, without hinges or a teetering hub, to compensate for the uneven lift in forward flight.",
+   "whyOthersAreWrong": {
+    "B": "Teetering on a central arrangement describes the semi-rigid system.",
+    "C": "Multiple root hinges describe the fully articulated system, the opposite of a rigid head.",
+    "D": "The blades are not locked rigidly; their flexibility is exactly what replaces the hinges."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Theory of flight - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.2",
+    "title": "Theory of flight - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a NOTAR anti-torque system, the main anti-torque force in a hover comes from",
+  "options": [
+   {
+    "id": "A",
+    "text": "a variable-pitch tail rotor inside the fin."
+   },
+   {
+    "id": "B",
+    "text": "air exiting slots on the tail boom, via the Coanda effect with rotor downwash."
+   },
+   {
+    "id": "C",
+    "text": "a second main rotor turning in the opposite direction."
+   },
+   {
+    "id": "D",
+    "text": "deflection of the engine exhaust through the boom."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.2",
+    "locator": "TP 14038E SPE 2.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.2",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Anti-Torque Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "NOTAR uses a fan driven by the engine to force a high volume of low-pressure air into the tail boom. Part of it exits through slots on the right side of the boom and, with the main rotor downwash, creates the Coanda effect: higher velocity and lower pressure on that side, so the pressure difference on the boom is the primary force counteracting main rotor torque. The rest exits a rotating nozzle at the tail as additional thrust.",
+   "whyOthersAreWrong": {
+    "A": "NOTAR by definition has no tail rotor; a fenestron is the enclosed-fan alternative.",
+    "C": "Counter-rotating twin main rotors cancel each other's torque, but that is a different configuration, not NOTAR.",
+    "D": "The boom air comes from an engine-driven fan, not from the exhaust stream."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Theory of flight - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.2",
+    "title": "Theory of flight - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ground effect for a hovering helicopter is at its maximum when the surface below is",
+  "options": [
+   {
+    "id": "A",
+    "text": "tall grass in a strong wind."
+   },
+   {
+    "id": "B",
+    "text": "open water with a rough surface."
+   },
+   {
+    "id": "C",
+    "text": "rough, sloping terrain."
+   },
+   {
+    "id": "D",
+    "text": "firm and smooth, in a no-wind condition."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.2",
+    "locator": "TP 14038E SPE 2.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "2.2",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Ground Effect",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Ground effect occurs between the surface and about one rotor diameter above it, as surface friction turns the downwash outward and reduces induced flow through the disc. It is at its maximum in a no-wind condition over a firm, smooth surface; tall grass, rough terrain and water alter the airflow pattern and increase rotor tip vortices.",
+   "whyOthersAreWrong": {
+    "A": "Tall grass disturbs the outward flow, and wind lessens the ground effect benefit.",
+    "B": "Water surfaces alter the airflow pattern and increase tip vortices, reducing the effect.",
+    "C": "Rough terrain breaks up the smooth outward flow that produces maximum ground effect."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Theory of flight - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.2",
+    "title": "Theory of flight - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the pilot pushes the cyclic pitch control forward, the helicopter moves forward because the rotor blades",
+  "options": [
+   {
+    "id": "A",
+    "text": "all increase pitch together by the same amount."
+   },
+   {
+    "id": "B",
+    "text": "create more lift in the back half of their rotation than in the front half."
+   },
+   {
+    "id": "C",
+    "text": "create more lift passing through the front half than the back half."
+   },
+   {
+    "id": "D",
+    "text": "are driven faster by the throttle grip on the cyclic."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.2",
+    "locator": "TP 14038E SPE 2.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.2",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Helicopters in Flight",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The cyclic changes blade pitch as each blade travels around. Pushed forward, the blades create more lift as they pass through the back half of their rotation and less in the front half, so the rotor tilts forward, the nose tilts down, and the helicopter moves forward.",
+   "whyOthersAreWrong": {
+    "A": "Increasing the pitch of all blades together and uniformly is the collective, which makes the helicopter climb, not move forward.",
+    "C": "More lift in the front half would tilt the disc back and move the helicopter backward; that is what pulling the cyclic back produces.",
+    "D": "The throttle is on the collective grip, and forward movement comes from disc tilt, not rotor speed."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-020-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "2.0",
+  "tcSectionTitle": "Aerodynamics",
+  "tcTopicCode": "2.2",
+  "tcTopicTitle": "Theory of flight - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "2.0",
+    "title": "Aerodynamics"
+   },
+   {
+    "code": "2.2",
+    "title": "Theory of flight - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During an autorotation descent, the rotor keeps turning because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the engine idles and drives the rotor through the freewheel unit."
+   },
+   {
+    "id": "B",
+    "text": "stored battery power turns an electric backup motor."
+   },
+   {
+    "id": "C",
+    "text": "altitude (potential energy) is given up to keep the blades turning."
+   },
+   {
+    "id": "D",
+    "text": "the tail rotor drives the main rotor through the boom shaft."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "2.2",
+    "locator": "TP 14038E SPE 2.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "2.2",
+    "locator": "FAA-H-8083-30B, Chapter 5 — Helicopters in Flight",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In autorotation the pilot lowers blade angle with the collective while maintaining forward speed and descending. The altitude of the helicopter, which is potential energy, is given up to provide the kinetic energy that keeps the rotor blades turning; near the ground the cyclic flares the helicopter and the collective cushions the landing.",
+   "whyOthersAreWrong": {
+    "A": "Autorotation is used precisely when engine drive is lost; the freewheel unit disconnects the engine so it cannot drive the rotor.",
+    "B": "No electric backup motor drives the main rotor in autorotation.",
+    "D": "The tail rotor is driven by the transmission from the main rotor system, not the other way around."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

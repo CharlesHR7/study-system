@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "AV-SP-130-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Structural and non-structural repairs - Identification and modification requirements",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.1",
+    "title": "Structural and non-structural repairs - Identification and modification requirements"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A crack is found in a structural sheet metal member, and the approved repair scheme calls for the crack to be arrested before reinforcement is added. What size of stop-drill hole does AC 43.13-1B specify at the extreme ends of the crack?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1/16 inch"
+   },
+   {
+    "id": "B",
+    "text": "1/4 inch"
+   },
+   {
+    "id": "C",
+    "text": "3/16 inch"
+   },
+   {
+    "id": "D",
+    "text": "3/32 inch or 1/8 inch"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.1",
+    "locator": "TP 14038E SPE 13.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Sheet Metal",
+    "topic": "13.1",
+    "locator": "AC 43.13-1B, Chapter 4 — Repairing Cracked Members, ¶4-59",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B ¶4-59 directs: drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the cracks to minimize the possibility of their spreading further, then add reinforcement to carry the stresses across the damaged portion.",
+   "whyOthersAreWrong": {
+    "A": "1/16 inch is smaller than either size the AC specifies for stop-drilling crack ends.",
+    "C": "3/16 inch removes more material than specified and is not one of the two sizes given in ¶4-59.",
+    "B": "1/4 inch is far larger than the specified stop-drill sizes and would weaken the member unnecessarily."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Structural and non-structural repairs - Identification and modification requirements",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.1",
+    "title": "Structural and non-structural repairs - Identification and modification requirements"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Damage to a bulkhead area is too extensive to be bridged by a patch, and a patch repair would interfere with the structural alignment of the bulkhead. Which repair classification applies?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Negligible damage"
+   },
+   {
+    "id": "B",
+    "text": "Damage repairable by patching"
+   },
+   {
+    "id": "C",
+    "text": "Damage repairable by insertion"
+   },
+   {
+    "id": "D",
+    "text": "Damage necessitating replacement of the complete bulkhead assembly only"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.1",
+    "locator": "TP 14038E SPE 13.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.1",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Damage Repairable by Insertion",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook states that damage must be repaired by insertion when the area is too large to be patched or the structure is arranged such that repair members would interfere with structural alignment, as in a hinge or bulkhead. The damaged portion is removed and replaced by a member identical in material and shape, with splice connections at each end for load transfer.",
+   "whyOthersAreWrong": {
+    "A": "Negligible damage is only slight surface damage that does not affect structural integrity; this damage is extensive.",
+    "B": "Patching is ruled out by the stated conditions: the area is too large to patch and a patch would disturb alignment.",
+    "D": "Replacement of parts applies when repair is impractical or uneconomical; here an insertion repair is the prescribed method for this condition."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Structural and non-structural repairs - Identification and modification requirements",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.1",
+    "title": "Structural and non-structural repairs - Identification and modification requirements"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The original alloy for a structural repair is unavailable, and the only substitute alloy on hand is weaker than the original material. What does the repair material selection rule require?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use the substitute in the same gauge, because alloy strength differences are minor"
+   },
+   {
+    "id": "B",
+    "text": "Use a lighter gauge of the weaker alloy to save weight"
+   },
+   {
+    "id": "C",
+    "text": "Use the weaker alloy only if its temper is increased"
+   },
+   {
+    "id": "D",
+    "text": "Use a heavier gauge of the weaker alloy to give equivalent cross-sectional strength"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.1",
+    "locator": "TP 14038E SPE 13.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.1",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Repair Material Selection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook's repair material selection rule: the repair material must duplicate the strength of the original structure. If an alloy weaker than the original material has to be used, a heavier gauge must be used to give equivalent cross-sectional strength. A lighter gauge material should not be used even when using a stronger alloy.",
+   "whyOthersAreWrong": {
+    "A": "Same gauge in a weaker alloy gives less cross-sectional strength than the original structure, so the repair would not duplicate the original strength.",
+    "B": "A lighter gauge of a weaker alloy reduces strength in both respects and is the opposite of the rule.",
+    "C": "The rule is expressed in terms of gauge for equivalent cross-sectional strength; changing temper is not the stated compensation."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Structural and non-structural repairs - Identification and modification requirements",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.1",
+    "title": "Structural and non-structural repairs - Identification and modification requirements"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A replacement channel for a structural repair is to be bent 90°. The inside bend radius is 0.250 inch and the material thickness is 0.050 inch. Using the handbook bend allowance formula BA = (0.01743R + 0.0078T) × N, where N is the number of degrees of bend, what is the bend allowance?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.43 inch"
+   },
+   {
+    "id": "B",
+    "text": "0.21 inch"
+   },
+   {
+    "id": "C",
+    "text": "0.85 inch"
+   },
+   {
+    "id": "D",
+    "text": "0.05 inch"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.1",
+    "locator": "TP 14038E SPE 13.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.1",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Bend Allowance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Substitute the givens in BA = (0.01743R + 0.0078T)N: 0.01743 × 0.250 = 0.00436; 0.0078 × 0.050 = 0.00039; sum = 0.00475 per degree; × 90 degrees = 0.427 inch, approximately 0.43 inch. The stem gives only the radius, thickness and angle — the candidate must carry out this derivation.",
+   "whyOthersAreWrong": {
+    "B": "0.21 inch is about half the correct value, as if only a 45° bend had been calculated.",
+    "C": "0.85 inch is about double the correct value, as if the per-degree amount had been multiplied by 180 instead of 90.",
+    "D": "0.05 inch is the material thickness itself, not a bend allowance; the formula was not applied."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Structural and non-structural repairs - Identification and modification requirements",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.1",
+    "title": "Structural and non-structural repairs - Identification and modification requirements"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A two-row repair layout uses 1/4-inch rivets at a rivet pitch of 6 rivet diameters. What transverse pitch (distance between the rows) should be laid out?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1.50 inches"
+   },
+   {
+    "id": "B",
+    "text": "0.63 inch"
+   },
+   {
+    "id": "C",
+    "text": "1.13 inches"
+   },
+   {
+    "id": "D",
+    "text": "2.00 inches"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.1",
+    "locator": "TP 14038E SPE 13.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.1",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Transverse Pitch",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "First find the rivet pitch: 6D = 6 × 0.250 = 1.50 inches. Transverse pitch is usually 75 percent of the rivet pitch: 0.75 × 1.50 = 1.125 inches, approximately 1.13 inches.",
+   "whyOthersAreWrong": {
+    "A": "1.50 inches is the rivet pitch itself (6D); the transverse pitch is 75 percent of it, not equal to it.",
+    "B": "0.63 inch is 2½D, the smallest allowable transverse pitch — a minimum limit, not the usual 75-percent layout value asked for.",
+    "D": "2.00 inches exceeds the rivet pitch and does not follow the 75-percent rule."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Structural and non-structural repairs - Identification and modification requirements",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.1",
+    "title": "Structural and non-structural repairs - Identification and modification requirements"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A repair joins a stack of sheets with a total grip length of 3/16 inch using 1/8-inch diameter universal-head rivets. Using the preferred protrusion of 1.5 rivet diameters to form the shop head, what total rivet length is required?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1/4 inch"
+   },
+   {
+    "id": "B",
+    "text": "5/16 inch"
+   },
+   {
+    "id": "C",
+    "text": "7/16 inch"
+   },
+   {
+    "id": "D",
+    "text": "3/8 inch"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.1",
+    "locator": "TP 14038E SPE 13.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.1",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Rivet Length",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Total rivet length equals the grip length plus the shank needed to form a proper shop head. The driven-head standard for A, AD, B and DD rivets gives a preferred predrive protrusion of 1.5d: 1.5 × 1/8 = 3/16 inch. Total length = 3/16 + 3/16 = 6/16 = 3/8 inch.",
+   "whyOthersAreWrong": {
+    "A": "1/4 inch leaves only 1/16 inch of protrusion (0.5d) beyond the grip — far short of the preferred 1.5d protrusion needed to form the head.",
+    "B": "5/16 inch allows 1/8 inch of protrusion (1.0d), short of the preferred 1.5d.",
+    "C": "7/16 inch allows 1/4 inch of protrusion (2.0d), more than the preferred 1.5d; the excess would have to be trimmed or would form an oversize head."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Special fasteners - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.2",
+    "title": "Special fasteners - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For which location does the handbook state that blind rivets shall NOT be used, even where access is only from one side?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aircraft interior furnishing attachments"
+   },
+   {
+    "id": "B",
+    "text": "Air intake areas where rivet parts may be ingested by the engine"
+   },
+   {
+    "id": "C",
+    "text": "Securing nutplates in inaccessible areas"
+   },
+   {
+    "id": "D",
+    "text": "Nonstructural fairing panels"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.2",
+    "locator": "TP 14038E SPE 13.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.2",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Blind Rivets",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook lists locations where blind rivets shall not be used, including fluid-tight areas and, as asked here, aircraft air intake areas where rivet parts may be ingested by the engine. Other prohibited locations include control surfaces, hinges and hinge brackets, flight control actuating systems, wing attachment fittings, landing gear fittings, and floats or amphibian hulls below the waterline.",
+   "whyOthersAreWrong": {
+    "A": "Nonstructural attachments such as interior furnishings are a typical permitted use of fasteners that do not need the full strength of solid shank rivets.",
+    "C": "Certain blind rivets, such as the Cherry SPR 3/32-inch self-plugging rivet, are specifically noted as ideal for securing nutplates in inaccessible areas.",
+    "D": "Blind rivets are commonly used on nonstructural applications; the prohibition list concerns the critical locations named in the chapter."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Special fasteners - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.2",
+    "title": "Special fasteners - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During inspection, the center stem of a friction-lock blind rivet is found to have fallen out in service. What is the significance of this finding?",
+  "options": [
+   {
+    "id": "A",
+    "text": "None; the stem is decorative once the rivet is installed"
+   },
+   {
+    "id": "B",
+    "text": "The rivet now has increased shear strength because the sleeve can expand"
+   },
+   {
+    "id": "C",
+    "text": "The rivet's shear strength is greatly reduced, because friction-lock stems are known to fall out due to vibration"
+   },
+   {
+    "id": "D",
+    "text": "The finding indicates the rivet was a mechanical-lock type"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.2",
+    "locator": "TP 14038E SPE 13.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.2",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Friction-Locked Blind Rivets",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook states that many friction-locked blind rivet center stems fall out due to vibration, which greatly reduces the rivet's shear strength. This is why most friction-lock blind rivets are replaced by the mechanical-lock type, which was developed to lock the center stem in place and prevent exactly this loss.",
+   "whyOthersAreWrong": {
+    "A": "The stem is the locking element of the friction-lock rivet; its loss is a strength defect, not a cosmetic one.",
+    "B": "Losing the stem removes the plug that upsets and locks the shank, so strength falls rather than rises.",
+    "D": "A mechanical-lock rivet has a device that locks the center stem into place when installed; a stem that fell out in service is the known friction-lock failure mode."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Special fasteners - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.2",
+    "title": "Special fasteners - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A repair requires substituting fasteners between the Hi-Lite® and Hi-Lok® systems. Which substitution does the handbook permit?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hi-Lok® fasteners may be replaced with Hi-Lite® fasteners in all applications"
+   },
+   {
+    "id": "B",
+    "text": "Hi-Lite® collars may be used on Hi-Lok® pins to save weight, since the collars of the two systems are interchangeable"
+   },
+   {
+    "id": "C",
+    "text": "Neither system may ever replace the other under any circumstances, regardless of the application or the joint design"
+   },
+   {
+    "id": "D",
+    "text": "Hi-Lite® fasteners may be replaced with Hi-Lok® fasteners for most applications, but Hi-Lok® fasteners may not be replaced with Hi-Lite® fasteners"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.2",
+    "locator": "TP 14038E SPE 13.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.2",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Hi-Lite® Fastening System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Hi-Lite® is similar to the Hi-Lok® but has a shorter transition area and approximately one less thread; all Hi-Lite® fasteners are titanium. These differences reduce weight without lessening shear strength, but Hi-Lite® clamping forces are less than those of a Hi-Lok®. The handbook therefore states that Hi-Lite® fasteners can be replaced with Hi-Lok® fasteners for most applications, but Hi-Loks® cannot be replaced with Hi-Lites®.",
+   "whyOthersAreWrong": {
+    "A": "The substitution is one-directional; replacing a Hi-Lok® with a Hi-Lite® would reduce the clamping force the joint was designed for.",
+    "B": "Hi-Lite® collars are different from Hi-Lok® collars and are not interchangeable with them.",
+    "C": "One direction of substitution is expressly permitted for most applications, so a blanket prohibition is wrong."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Special fasteners - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.2",
+    "title": "Special fasteners - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A lockbolt must be installed where there is not enough clearance to use the extended pulling stem of a pull-type lockbolt. Which lockbolt type, and which tool, are used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stump-type lockbolt, driven with a standard pneumatic riveting hammer with a swaging set"
+   },
+   {
+    "id": "B",
+    "text": "Blind-type lockbolt, installed with a torque wrench"
+   },
+   {
+    "id": "C",
+    "text": "Pull-type lockbolt, installed with a bucking bar"
+   },
+   {
+    "id": "D",
+    "text": "Stump-type lockbolt, installed with a pneumatic pull gun"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.2",
+    "locator": "TP 14038E SPE 13.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.2",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Lockbolt Fastening Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The stump-type lockbolt has no extended stem with pull grooves and is the companion fastener to the pull-type. It is used primarily where clearance does not permit effective installation of the pull-type lockbolt, and it is driven with a standard pneumatic riveting hammer fitted with a hammer set for swaging the collar into the pin grooves.",
+   "whyOthersAreWrong": {
+    "B": "The blind-type is a different lockbolt category, and lockbolts are not installed by torque; the collar is swaged into the pin's locking grooves.",
+    "C": "The pull-type is precisely the type that cannot be used here, because its extended stem needs the clearance that is lacking; it also uses a pull gun, not a bucking bar.",
+    "D": "The stump-type is correct, but it is driven with a riveting hammer and swaging set — the pull gun belongs to the pull-type."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Scratch inspection - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.3",
+    "title": "Scratch inspection - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A steel fitting is being examined for scratches, vise and nibbler marks, and sharp bends or edges. What inspection aid does AC 43.13-1B state is acceptable for this examination?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Unaided visual inspection only"
+   },
+   {
+    "id": "B",
+    "text": "A medium-power magnifying glass of at least 10 power"
+   },
+   {
+    "id": "C",
+    "text": "Eddy current inspection in all cases"
+   },
+   {
+    "id": "D",
+    "text": "A 100-power microscope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.3",
+    "locator": "TP 14038E SPE 13.3",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Sheet Metal",
+    "topic": "13.3",
+    "locator": "AC 43.13-1B, Chapter 4 — Steel and Aluminum Fittings, ¶4-60",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B ¶4-60 requires steel fittings to be free from scratches, vise and nibbler marks, and sharp bends or edges, and states that a careful examination of the fitting with a medium power (at least 10 power) magnifying glass is acceptable as an inspection.",
+   "whyOthersAreWrong": {
+    "A": "The AC specifies magnification for this examination; unaided visual inspection is not the stated acceptable method.",
+    "C": "Eddy current is an NDT method for other purposes; the AC's stated acceptable examination for fittings is the magnifying glass check.",
+    "D": "100 power is microscope territory and far beyond the 'medium power, at least 10 power' the AC specifies."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Scratch inspection - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.3",
+    "title": "Scratch inspection - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the edge of a sheet metal part, an inspector finds a local break or notch. The metal at the damage is displaced rather than lost. Using the handbook's damage definitions, this damage is classified as a:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Gouge"
+   },
+   {
+    "id": "B",
+    "text": "Nick"
+   },
+   {
+    "id": "C",
+    "text": "Score"
+   },
+   {
+    "id": "D",
+    "text": "Pit"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.3",
+    "locator": "TP 14038E SPE 13.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.3",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Classification of Damage",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook defines a nick as a local break or notch on an edge, which usually involves the displacement of metal rather than loss — exactly the condition described: on an edge, metal displaced, not lost.",
+   "whyOthersAreWrong": {
+    "A": "A gouge is a groove or breakdown of a metal surface from contact with foreign material under heavy pressure, usually indicating metal loss — not an edge notch with displacement only.",
+    "D": "Pitting is a sharp, localized breakdown forming a small, deep cavity in the surface, not a notch on an edge.",
+    "C": "A score is a tear or break deeper than a scratch from contact under pressure, possibly with friction discoloration; it is a surface tear, not an edge notch."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Scratch inspection - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.3",
+    "title": "Scratch inspection - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An Alclad surface is found with chipped protective coating and a scratch that exposes the underlying metal. What action does the handbook require, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Monitor it at the next scheduled inspection; exposed alloy corrodes slowly"
+   },
+   {
+    "id": "B",
+    "text": "Apply sealant over the scratch without recoating"
+   },
+   {
+    "id": "C",
+    "text": "Blend the scratch out and leave the area uncoated if the blend is smooth"
+   },
+   {
+    "id": "D",
+    "text": "Recoat the area at once, because corrosion may develop rapidly on the exposed metal"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.3",
+    "locator": "TP 14038E SPE 13.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.3",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Basic Principles of Sheet Metal Repair",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook states that aluminum alloy surfaces having chipped protective coating, scratches, or worn spots that expose the surface of the metal should be recoated at once, as corrosion may develop rapidly. The same principle applies to Alclad surfaces, because scratches that penetrate the pure aluminum surface layer permit corrosion to take place in the alloy beneath.",
+   "whyOthersAreWrong": {
+    "A": "The handbook requires immediate recoating precisely because corrosion on the exposed metal may develop rapidly; deferring it contradicts the instruction.",
+    "C": "Blending addresses the scratch profile, but the exposed metal still needs its protective coating restored at once.",
+    "B": "Sealant over an unrecoated scratch is not the prescribed treatment; the requirement is to recoat the exposed surface."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.4",
+  "tcTopicTitle": "Sealant - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.4",
+    "title": "Sealant - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pressurized fuselage skin repair is being installed with a doubler and an insert. What does the handbook procedure require regarding sealant and the fasteners?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sealant is applied only around the edge of the finished repair"
+   },
+   {
+    "id": "B",
+    "text": "Fasteners are installed dry, and sealant is added only if a leak is found afterward"
+   },
+   {
+    "id": "C",
+    "text": "A thin layer of sealant is spread on the doubler, and all fasteners are dipped in sealant before installation"
+   },
+   {
+    "id": "D",
+    "text": "Sealant is used only between the insert and the original skin"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.4",
+    "locator": "TP 14038E SPE 13.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Sheet Metal",
+    "topic": "13.4",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Repair of Pressurized Skin (doubler and insert procedure)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The pressurized skin repair procedure in Chapter 4 directs: spread a thin layer of sealant on the doubler and secure it to the skin with Clecos, then use the same type of fastener as in the surrounding area and install the doubler to the skin and the insertion to the doubler — dipping all fasteners in the sealant before installation. A pressurized repair must restore the pressure seal as well as the strength.",
+   "whyOthersAreWrong": {
+    "A": "Edge sealing alone leaves the faying surface and the fastener holes unsealed; the procedure seals the doubler interface and wets every fastener.",
+    "B": "Installing fasteners dry defeats the wet-installation step the procedure specifies; sealing is built into the installation, not a leak remedy.",
+    "D": "The sealant layer goes on the doubler and the fasteners are dipped; limiting sealant to the insert/skin interface omits both."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.4",
+  "tcTopicTitle": "Sealant - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.4",
+    "title": "Sealant - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An exterior doubler is being installed over an area where corrosion was removed from aluminum alloy sheet. Per AC 43.13-1B, how is the doubler area sealed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Apply sealing compound under the doubler thickly enough to fill all voids, and install the rivets wet with sealant so all fasteners and edges are sealed against moisture"
+   },
+   {
+    "id": "B",
+    "text": "Install the doubler dry over the cleaned area and rely on the protective paint finish applied afterward to keep moisture out of the repair"
+   },
+   {
+    "id": "C",
+    "text": "Apply sealant only to the heads of the rivets after installation, leaving the faying surface between doubler and skin unsealed"
+   },
+   {
+    "id": "D",
+    "text": "Seal the doubler only when it is installed on a pressurized area of the fuselage; unpressurized repairs do not require sealing"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.4",
+    "locator": "TP 14038E SPE 13.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Sheet Metal",
+    "topic": "13.4",
+    "locator": "AC 43.13-1B, Chapter 6 — Repair of Aluminum Alloy Sheet Metal, ¶6-134",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B ¶6-134 directs: apply a suitable sealing compound in the area to be covered by the doubler, with sufficient thickness to fill all voids in the area being repaired; install rivets wet with sealant, with enough sealant squeezed out into the holes so that all fasteners, as well as all edges of the repair plate, will be sealed against moisture. Exterior doublers must be sealed and insulated adequately to prevent further corrosion.",
+   "whyOthersAreWrong": {
+    "B": "A dry doubler traps moisture against the repaired aluminum and invites further corrosion; the paint finish is applied after the sealant has cured, over a sealed repair.",
+    "C": "Sealing only the rivet heads leaves the voids under the doubler and the fastener holes unsealed, contrary to ¶6-134.",
+    "D": "The sealing requirement in ¶6-134 is for corrosion protection of the repair and is not limited to pressurized areas."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-130-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "13.0",
+  "tcSectionTitle": "Sheet Metal",
+  "tcTopicCode": "13.4",
+  "tcTopicTitle": "Sealant - Theory and application",
+  "topicPath": [
+   {
+    "code": "13.0",
+    "title": "Sheet Metal"
+   },
+   {
+    "code": "13.4",
+    "title": "Sealant - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Removable steel fasteners are being reinstalled in an aluminum access panel where corrosion was found around the countersunk fastener heads. Which installation method does AC 43.13-1B identify as the preferred method?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Install the fasteners dry, then apply sealant around each fastener head and torque the fasteners only after the sealant has fully cured and hardened"
+   },
+   {
+    "id": "B",
+    "text": "Brush corrosion-preventive compound on the substructure, start the fastener, apply a bead of sealant to the fastener countersink, then set and torque the fastener within the sealant's working time"
+   },
+   {
+    "id": "C",
+    "text": "Coat each fastener with primer only, allow the primer to dry completely, and install the fasteners dry without any sealant in the countersink or on the threads"
+   },
+   {
+    "id": "D",
+    "text": "Torque each fastener to its final value first, then apply sealant to the countersink around the installed fastener head and rely on it to seal the joint"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "13.4",
+    "locator": "TP 14038E SPE 13.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Sheet Metal",
+    "topic": "13.4",
+    "locator": "AC 43.13-1B, Chapter 6 — Corrosion Removal Around Countersunk Fasteners in Aluminum Alloy, ¶6-135",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B ¶6-135 lists three fastener installation methods after corrosion removal around countersunk fasteners and marks the first as preferred: brush a corrosion-preventive compound on the substructure around and in the fastener hole, start the fastener, apply a bead of sealant to the fastener countersink, and set and torque the fastener within the working time of the sealant.",
+   "whyOthersAreWrong": {
+    "A": "Torquing after the sealant has cured breaks the seal being formed; the preferred method torques within the sealant's working time.",
+    "C": "The primer method is the third listed alternative — install while wet with primer — not the preferred method, and not after drying.",
+    "D": "Sealant applied after torquing cannot seal the countersink interface under the fastener head; the bead is applied before the fastener is set and torqued."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

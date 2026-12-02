@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "AV-SP-180-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a high-tension magneto, the rotating magnet is in the full register position when",
+  "options": [
+   {
+    "id": "A",
+    "text": "The magnet poles are perfectly aligned with the pole shoes, giving maximum flux through the coil core"
+   },
+   {
+    "id": "B",
+    "text": "One magnet pole is centred between the pole shoes and no flux flows through the coil core, under all normal operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "The magnet has moved a few degrees past neutral and the breaker points are about to open, at all engine speeds and loads"
+   },
+   {
+    "id": "D",
+    "text": "The flux through the coil core has just reversed direction for the second time, regardless of altitude or temperature"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Magnetic Circuit",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "At full register, two magnetically opposite poles are perfectly aligned with the pole shoes, so the maximum number of magnetic lines of force pass through the coil core.",
+   "whyOthersAreWrong": {
+    "B": "That describes the neutral position, 45 degrees from full register, where the flux is short-circuited through the pole shoe ends and none flows through the core.",
+    "C": "A few degrees past neutral is the E-gap position, not full register.",
+    "D": "Flux reversal occurs as the magnet moves out of the neutral position, not at full register, where flux is at maximum in one direction."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As a four-pole magneto magnet rotates from full register to the neutral position, the flux through the coil core",
+  "options": [
+   {
+    "id": "A",
+    "text": "Increases steadily to a second maximum, in both starting and normal running operation"
+   },
+   {
+    "id": "B",
+    "text": "Decreases to zero, because the flux lines take a shorter path through the ends of the pole shoes"
+   },
+   {
+    "id": "C",
+    "text": "Stays constant because the pole shoes are soft iron, at all engine speeds and loads"
+   },
+   {
+    "id": "D",
+    "text": "Reverses direction twice before reaching neutral, regardless of altitude or temperature"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Magnetic Circuit",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Moving away from full register, the magnet poles move away from the pole shoes and some flux lines take the shorter path through the pole shoe ends; at neutral (45 degrees) all flux lines are short-circuited and no flux flows through the coil core.",
+   "whyOthersAreWrong": {
+    "A": "Flux falls, not rises, between full register and neutral; the next maximum is another 45 degrees beyond neutral.",
+    "C": "The soft iron core carries the flux but does not hold it constant; flux density varies with magnet position.",
+    "D": "Only one reversal occurs, as the magnet passes through neutral, not two before it."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For one complete revolution (360 degrees) of a four-pole magneto magnet, the flux in the coil core reaches a maximum, reaches zero, and reverses",
+  "options": [
+   {
+    "id": "A",
+    "text": "Twice in each case, regardless of altitude or temperature"
+   },
+   {
+    "id": "B",
+    "text": "Eight times in each case"
+   },
+   {
+    "id": "C",
+    "text": "Four times in each case"
+   },
+   {
+    "id": "D",
+    "text": "Once in each case, in both starting and normal running operation"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Magnetic Circuit",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Each 90 degrees of travel of the four-pole magnet gives one maximum, one zero and one reversal, so in 360 degrees there are four positions of maximum flux, four positions of zero flux, and four flux reversals.",
+   "whyOthersAreWrong": {
+    "A": "Twice would apply to a two-pole magnet, not the four-pole magnet described.",
+    "B": "Eight would require a maximum every 45 degrees; maxima occur every 90 degrees.",
+    "D": "Once per revolution ignores the other three poles of the four-pole magnet."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The secondary winding of a high-tension magneto coil contains approximately how many turns, and can produce a voltage as high as approximately",
+  "options": [
+   {
+    "id": "A",
+    "text": "180 turns; 2,000 volts, during every phase of engine operation"
+   },
+   {
+    "id": "B",
+    "text": "1,800 turns; 12,000 volts, in both starting and normal running operation"
+   },
+   {
+    "id": "C",
+    "text": "6,000 turns; 15,000 volts, whenever the system is selected on"
+   },
+   {
+    "id": "D",
+    "text": "13,000 turns of fine insulated wire; 20,000 volts"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Secondary Electrical Circuit",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The secondary coil is a winding of approximately 13,000 turns of fine, insulated wire. Because induced voltage depends on the number of turns, the secondary generates a very high voltage, often as high as 20,000 volts, to jump the spark plug gap.",
+   "whyOthersAreWrong": {
+    "A": "About 180 turns of No. 18 wire describes the primary coil shown in the chapter, not the secondary.",
+    "B": "1,800 turns is far below the secondary winding count given in the source and would not produce the stated voltage.",
+    "C": "6,000 turns understates the approximately 13,000 turns of the secondary winding."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The numbers marked on a magneto distributor block represent",
+  "options": [
+   {
+    "id": "A",
+    "text": "The magneto sparking order; electrode 1 goes to the No. 1 cylinder and electrode 2 to the second cylinder to be fired"
+   },
+   {
+    "id": "B",
+    "text": "The engine cylinder numbers in all cases, whether the engine is running or being cranked"
+   },
+   {
+    "id": "C",
+    "text": "The firing order of the opposite magneto only, during every phase of engine operation"
+   },
+   {
+    "id": "D",
+    "text": "The order in which the leads must be removed for inspection, whenever the system is selected on"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Secondary Electrical Circuit",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The distributor numbers represent the magneto sparking order rather than the engine cylinder numbers: electrode 1 connects to the spark plug in the No. 1 cylinder, electrode 2 to the second cylinder to be fired, and so on. On a nine-cylinder radial (firing order 1-3-5-7-9-2-4-6-8), distributor electrode 3 therefore fires cylinder No. 5.",
+   "whyOthersAreWrong": {
+    "B": "The source states the numbers are the sparking order, not the cylinder numbers; the two coincide only for the first cylinder.",
+    "C": "The numbering belongs to that magneto's own distributor and its sparking sequence.",
+    "D": "The numbers are an electrical sequence marking, not a maintenance removal sequence."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the pivotless breaker assembly used in most aircraft magneto ignition systems,",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both breaker points are movable and insulated from the housing, whether the engine is running or being cranked"
+   },
+   {
+    "id": "B",
+    "text": "The movable point, on a leaf spring, is insulated from the housing and connected to the primary coil; the stationary point is grounded to the housing"
+   },
+   {
+    "id": "C",
+    "text": "The movable point is grounded to the housing and the stationary point is connected to the primary coil, during every phase of engine operation"
+   },
+   {
+    "id": "D",
+    "text": "The points are opened by a pushrod from the engine camshaft, at any point in the operating cycle"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Primary Electrical Circuit",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In the pivotless assembly, the movable breaker point attached to the leaf spring is insulated from the magneto housing and connected to the primary coil, while the stationary breaker point is grounded to the housing and is adjustable so the points open at the proper time.",
+   "whyOthersAreWrong": {
+    "A": "Only one point is movable; the other is stationary.",
+    "C": "This reverses the connections: the movable point is the insulated one connected to the primary coil.",
+    "D": "The points are opened by the breaker cam acting through the cam follower, not by an engine pushrod."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A compensated breaker cam, used on most large radial engines, has its lobes machine-ground at unequal intervals in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reduce wear on the cam follower felt pad, under all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "Allow one cam to serve engines with different numbers of cylinders, whether the engine is running or being cranked"
+   },
+   {
+    "id": "C",
+    "text": "Compensate for the elliptical path of the articulated connecting rods, which makes piston top dead centre position vary from cylinder to cylinder"
+   },
+   {
+    "id": "D",
+    "text": "Keep the E-gap angle exactly the same for every cylinder, at any point in the operating cycle"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Primary Electrical Circuit",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The compensated cam is designed for a specific engine, with one lobe per cylinder; the unequal lobe spacing compensates for the elliptical path of the articulated connecting rods, which causes the pistons' top dead centre positions to vary with crankshaft rotation, so ignition occurs at the same relative piston position for each cylinder.",
+   "whyOthersAreWrong": {
+    "A": "Cam lubrication is handled by the felt oiler pad on the leaf spring, not by lobe spacing.",
+    "B": "A compensated cam is tailored to one particular engine and cylinder; it is not a universal part.",
+    "D": "The unequal spacing actually causes a slight variation of the E-gap position from lobe to lobe, as the source notes."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a low-tension magneto ignition system, the high voltage that fires the spark plug is produced",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the magneto itself, then distributed at high voltage to all plugs, at any point in the operating cycle"
+   },
+   {
+    "id": "B",
+    "text": "By a battery coil in the cockpit, whenever the start switch is held, under all normal operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "In the distributor, by a brush-type rotor, at all engine speeds and loads"
+   },
+   {
+    "id": "D",
+    "text": "In a transformer coil located near each spark plug, which steps up the low voltage delivered from the magneto"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - High- & Low-Tension Magneto Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In the low-tension system, low voltage is generated in the magneto and flows to the primary winding of a transformer coil located near the spark plug; there the voltage is increased to high voltage by transformer action and reaches the plug through very short high-tension leads.",
+   "whyOthersAreWrong": {
+    "A": "That is the high-tension system, in which the magneto generates and distributes the high voltage itself.",
+    "B": "A booster coil is a separate starting aid on high-tension systems; it is not how a low-tension system produces its spark in normal running.",
+    "C": "The brush-type distributor in a low-tension system distributes low voltage; it does not step the voltage up."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why does the low-tension system virtually eliminate flashover in the distributor and harness?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the distributor air gaps are eliminated by a brush-type distributor, and high voltage exists only in the short leads between each transformer and its spark plug"
+   },
+   {
+    "id": "B",
+    "text": "Because its magneto and distributor are hermetically sealed against moisture and pressure changes, so no flashover path can ever form inside the unit at any altitude or temperature"
+   },
+   {
+    "id": "C",
+    "text": "Because the spark plugs used with it have no air gap at all and fire through a solid conductor, so there is no high-voltage path anywhere in the system that could flash over to ground"
+   },
+   {
+    "id": "D",
+    "text": "Because the whole harness is pressurised with engine bleed air and the distributor is filled with insulating oil, under all normal operating conditions and at all engine speeds and loads"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - High- & Low-Tension Magneto Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With low voltage throughout most of the system, leakage is greatly reduced; flashover is virtually eliminated because the brush-type distributor has no air gaps and high voltage is present only in the short transformer-to-plug leads.",
+   "whyOthersAreWrong": {
+    "B": "Magnetos cannot be hermetically sealed, because of pressure and temperature changes with altitude; venting and drains are used instead.",
+    "C": "The plugs still fire across an air gap; what changes is where the high voltage is generated.",
+    "D": "Pressurisation is a feature of some high-altitude high-tension magnetos, not the reason low-tension systems avoid flashover."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Low-tension ignition systems have limited use in modern aircraft mainly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "They cannot be shielded against radio interference and their leads radiate so much interference that radio-equipped aircraft cannot use them, in both starting and normal running operation"
+   },
+   {
+    "id": "B",
+    "text": "Modern materials and shielding made good high-tension leads practical, while the low-tension system adds the cost of a separate coil for each spark plug"
+   },
+   {
+    "id": "C",
+    "text": "Their spark is too weak for high-compression engines and cannot be strengthened by the transformer at each plug, regardless of altitude, temperature, or the engine's compression ratio"
+   },
+   {
+    "id": "D",
+    "text": "They require a battery and cannot work from a magneto, so the engine stops whenever the battery fails, at all engine speeds and loads and in every phase of engine operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - High- & Low-Tension Magneto Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The source states low-tension systems have limited modern use because of the excellent materials and shielding available for high-tension leads and the added cost of a coil for each spark plug in the low-tension system.",
+   "whyOthersAreWrong": {
+    "A": "Low-tension systems actually reduce radio-shielding leakage problems, since most of the system runs at low voltage.",
+    "C": "The transformer at each plug produces full high voltage for the spark; weakness is not the stated reason.",
+    "D": "The low-tension system is magneto-generated; it is not a battery ignition system."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On an older radial engine fitted with a booster coil, the booster coil's high-voltage output reaches the cylinders through",
+  "options": [
+   {
+    "id": "A",
+    "text": "The main distributor electrode, at the normal advanced timing position, regardless of altitude or temperature"
+   },
+   {
+    "id": "B",
+    "text": "The ignition switch P-lead, which is ungrounded during starting, in both starting and normal running operation"
+   },
+   {
+    "id": "C",
+    "text": "A separate auxiliary (trailing) electrode in the distributor rotor, which retards the spark during the starting period"
+   },
+   {
+    "id": "D",
+    "text": "The low-tension transformer coils at each spark plug, whenever the system is selected on"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Auxiliary Ignition Units / Booster Coil",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The booster coil is separate from the magneto and can generate a series of sparks on its own. Because the regular distributor terminal is grounded through the magneto coil, the booster output is distributed by a second electrode in the rotor: the main finger carries magneto voltage, while the auxiliary trailing finger distributes only booster-coil output and, trailing the main electrode, retards the spark during starting.",
+   "whyOthersAreWrong": {
+    "A": "The main electrode carries the magneto's own output at normal timing; booster output uses the separate circuit in the rotor.",
+    "B": "The P-lead grounds the primary to stop the magneto; it does not distribute booster high voltage.",
+    "D": "Transformer coils at the plugs belong to low-tension systems, not to a booster-coil installation on a high-tension system."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The starting vibrator in a 'shower of sparks' system differs from a booster coil in that the vibrator",
+  "options": [
+   {
+    "id": "A",
+    "text": "Produces the high ignition voltage inside its own secondary winding, in both starting and normal running operation"
+   },
+   {
+    "id": "B",
+    "text": "Is driven mechanically by the magneto camshaft, whenever the system is selected on"
+   },
+   {
+    "id": "C",
+    "text": "Works only on low-tension systems, during every phase of engine operation"
+   },
+   {
+    "id": "D",
+    "text": "Does not produce high voltage itself; it changes battery DC into pulsating DC and delivers it to the primary coil of the magneto"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - High-Tension Retard Breaker Vibrator",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Unlike the booster coil, the starting vibrator does not produce the high ignition voltage within itself. Its function is to change the DC of the battery into pulsating DC delivered to the magneto primary coil; the interrupted current builds and collapses the field across the primary and secondary many times per second, producing a shower of sparks at the plug.",
+   "whyOthersAreWrong": {
+    "A": "Generating its own high voltage in a secondary winding is what the booster coil does; the vibrator does not.",
+    "B": "The vibrator is an electrically operated unit (vibrator, condenser and relay on a base plate), not a mechanically driven device.",
+    "C": "The retard breaker vibrator system described is part of the high-tension starting system used on many aircraft types."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An impulse coupling produces no starting spark. A cause given in the handbook is that",
+  "options": [
+   {
+    "id": "A",
+    "text": "The flyweights have become magnetised, or congealed oil or sludge on the flyweights in cold weather prevents them engaging the stop pins"
+   },
+   {
+    "id": "B",
+    "text": "The distributor rotor has slipped one electrode out of sequence, whenever the system is selected on"
+   },
+   {
+    "id": "C",
+    "text": "The condenser across the breaker points has too much capacity, during every phase of engine operation"
+   },
+   {
+    "id": "D",
+    "text": "The magneto drive gear has sheared its key, whether the engine is running or being cranked"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Impulse Coupling",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "If the flyweights cannot catch on the stop pins, the coupling spring is never wound and released, so no snap spin and no starting spark is produced. The handbook names magnetised flyweights and congealed oil or sludge on the flyweights during cold weather as causes of exactly this failure.",
+   "whyOthersAreWrong": {
+    "B": "A slipped distributor affects which cylinder fires, not whether the impulse coupling snaps the magneto around.",
+    "C": "Condenser faults cause point arcing and weak output in normal running; they do not stop the coupling engaging.",
+    "D": "A sheared drive would stop the magneto turning at all, a different and more drastic failure than the coupling fault described."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The principal factor that establishes a spark plug's heat range is",
+  "options": [
+   {
+    "id": "A",
+    "text": "The diameter of the threaded shell, during every phase of engine operation"
+   },
+   {
+    "id": "B",
+    "text": "The length of the insulator nose core, which sets the heat transfer path to the cylinder head"
+   },
+   {
+    "id": "C",
+    "text": "The size of the spark gap, at any point in the operating cycle"
+   },
+   {
+    "id": "D",
+    "text": "The material of the copper gasket, whether the engine is running or being cranked"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Spark Plugs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Heat range is a measure of the plug's ability to transfer combustion heat to the cylinder head, and the length of the nose core is the principal factor establishing it: hot plugs have a long insulator nose and a long heat transfer path; cold plugs have a short insulator nose for rapid heat transfer.",
+   "whyOthersAreWrong": {
+    "A": "Shell thread size relates to fit and reach, not to how fast the plug sheds heat.",
+    "C": "Gap size affects the spark and erosion, not the plug's heat range.",
+    "D": "The copper gasket seals cylinder pressure at the shell; it does not set the heat range."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with massive-electrode spark plugs, fine-wire iridium or platinum electrode plugs",
+  "options": [
+   {
+    "id": "A",
+    "text": "Have a lower melting point and corrode more easily, but cost less, at any point in the operating cycle"
+   },
+   {
+    "id": "B",
+    "text": "Cannot be used with a larger spark gap, under all normal operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "Have a very high melting point and longer service life; the fine wire also allows a larger gap and a more intense spark, at higher cost"
+   },
+   {
+    "id": "D",
+    "text": "Must be replaced at the same interval because the electrode material is softer, whether the engine is running or being cranked"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Spark Plugs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Massive electrode material has a lower melting point and is more susceptible to corrosion. Fine-wire iridium and platinum are precious metals with a very high melting point: the plugs cost more but give longer service life and increased performance, and the iridium electrode allows a larger spark gap, creating a more intense spark.",
+   "whyOthersAreWrong": {
+    "A": "That comparison is backwards: the massive electrode has the lower melting point and higher corrosion susceptibility, and fine-wire plugs cost more, not less.",
+    "B": "The source states the opposite: the fine iridium electrode allows a larger spark gap.",
+    "D": "Fine-wire plugs have a longer service life than massive-electrode plugs, not the same interval."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-180-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "18.0",
+  "tcSectionTitle": "IGNITION SYSTEMS",
+  "tcTopicCode": "18.1",
+  "tcTopicTitle": "Low, high tension - Theory and application",
+  "topicPath": [
+   {
+    "code": "18.0",
+    "title": "IGNITION SYSTEMS"
+   },
+   {
+    "code": "18.1",
+    "title": "Low, high tension - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After flashover occurs inside a magneto or distributor, carbon tracking appears as",
+  "options": [
+   {
+    "id": "A",
+    "text": "A white, powdery deposit on the distributor block, under all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "A blue discoloration of the breaker points only, at all engine speeds and loads"
+   },
+   {
+    "id": "C",
+    "text": "Cracks radiating from the distributor rotor finger, at any point in the operating cycle"
+   },
+   {
+    "id": "D",
+    "text": "A fine pencil-like line across the unit; the spark keeps following this carbon path to ground, so the cylinder does not fire"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "18.1",
+    "locator": "TP 14038E SPE 18.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "18.1",
+    "locator": "FAA-H-8083-32B, Chapter 4 - Magneto & Distributor Venting",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Flashover burns dirt particles containing hydrocarbons; the water evaporates and leaves carbon forming a conducting path. Carbon tracking appears as a fine pencil-like line on the unit, and even when moisture is gone the spark continues to follow the carbon track to ground, preventing the spark from reaching the plug so the cylinder does not fire.",
+   "whyOthersAreWrong": {
+    "A": "Carbon tracking is a dark carbon line, not a white powder deposit.",
+    "B": "Point discoloration is a breaker-point condition; tracking is the carbon line left across the insulating surface by flashover.",
+    "C": "Cracking is mechanical/insulator damage, not the conducting carbon trail that defines tracking."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

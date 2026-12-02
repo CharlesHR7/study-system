@@ -1228,5 +1228,573 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-251-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "AUTOFLIGHT SYSTEMS",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "AUTOFLIGHT SYSTEMS"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the basis for autopilot system operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Error correction: when the aircraft fails to meet the conditions selected, an error has occurred and the system automatically corrects it"
+   },
+   {
+    "id": "B",
+    "text": "Continuous manual trimming by the pilot through the autopilot control panel, checked against the standby compass throughout the flight"
+   },
+   {
+    "id": "C",
+    "text": "Comparison of two independent GPS positions, with any correction applied only after landing, during the post-flight download"
+   },
+   {
+    "id": "D",
+    "text": "Periodic discharge of static electricity that has built up on the control surfaces during flight in cloud and precipitation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Basis for Autopilot Operation",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The basis for autopilot system operation is error correction. When an aircraft fails to meet the conditions selected, an error is said to have occurred. The autopilot system automatically corrects that error and restores the aircraft to the flight attitude desired by the pilot.",
+   "whyOthersAreWrong": {
+    "B": "The correction is automatic once conditions are selected; the pilot does not trim continuously through the panel.",
+    "C": "Autopilot correction is a continuous in-flight function and is not based on comparing GPS positions.",
+    "D": "Static discharge is unrelated to autopilot operation."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-251-502",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "AUTOFLIGHT SYSTEMS",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "AUTOFLIGHT SYSTEMS"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Most autopilot systems consist of four basic elements, with a fifth element found in many advanced systems. What are they?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A gyroscope, a vacuum pump, a servo tab and a trim wheel, plus a standby battery for emergency operation"
+   },
+   {
+    "id": "B",
+    "text": "Sensing, computing, output and command elements, plus feedback (follow-up) in advanced systems"
+   },
+   {
+    "id": "C",
+    "text": "A transponder, an altitude encoder, an antenna and a test panel, plus a warning horn for failure alerts"
+   },
+   {
+    "id": "D",
+    "text": "An accelerometer, a laser gyro, a data bus and a display unit, plus a printer for fault messages"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Autopilot Components",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Most autopilot systems consist of four basic elements, plus various switches and auxiliary units: sensing elements, computing element, output elements, and command elements. Many advanced autopilot systems contain a fifth element: feedback or follow-up, the signals sent as corrections are being made.",
+   "whyOthersAreWrong": {
+    "A": "Those are assorted flight instrument and trim components, not the functional elements of an autopilot system.",
+    "C": "That list describes a transponder installation, not an autopilot.",
+    "D": "Those components belong to inertial and display systems; the autopilot is described by its sensing, computing, output, command and feedback elements."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-251-503",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "AUTOFLIGHT SYSTEMS",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "AUTOFLIGHT SYSTEMS"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How are autopilot servos matched to the type of flight control actuation fitted to the aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "All autopilot servos are pneumatic, regardless of the type of flight control system fitted to the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Hydraulically actuated flight controls use cable-and-pulley servos driven by the aircraft vacuum system"
+   },
+   {
+    "id": "C",
+    "text": "Cable-actuated systems use electric or electro-pneumatic servos; hydraulically actuated systems use electro-hydraulic servos"
+   },
+   {
+    "id": "D",
+    "text": "Fly-by-wire aircraft require a completely separate set of mechanical servos used only by the autopilot"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Autopilot Components",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Autopilot servo designs vary widely depending on the method of actuation of the flight controls. Cable-actuated systems typically utilize electric servo motors or electro-pneumatic servos. Hydraulic actuated flight control systems use electro-hydraulic autopilot servos. Digital fly-by-wire aircraft utilize the same actuators for carrying out manual and autopilot maneuvers.",
+   "whyOthersAreWrong": {
+    "A": "Servo type follows the flight control actuation method; pneumatic-only is incorrect.",
+    "B": "Hydraulic flight controls are matched with electro-hydraulic servos, not vacuum-driven cable servos.",
+    "D": "Fly-by-wire aircraft use the same actuators for manual and autopilot maneuvers, not a separate autopilot-only set."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-251-504",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "AUTOFLIGHT SYSTEMS",
+  "tcTopicCode": "25.1",
+  "tcTopicTitle": "Autopilot systems - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "AUTOFLIGHT SYSTEMS"
+   },
+   {
+    "code": "25.1",
+    "title": "Autopilot systems - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the autopilot installation described in the handbook, from which source does the yaw damper receive its error signals, and how is Dutch roll counteracted?",
+  "options": [
+   {
+    "id": "A",
+    "text": "From the magnetic compass; Dutch roll is counteracted by aileron movement only, with the rudder remaining streamlined"
+   },
+   {
+    "id": "B",
+    "text": "From the GPS receiver; Dutch roll is counteracted by automatically varying engine thrust on each side of the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "From the radio altimeter; Dutch roll is counteracted by automatically extending the speed brakes in proportion to yaw rate"
+   },
+   {
+    "id": "D",
+    "text": "From the turn coordinator rate gyro; oscillating yaw is counteracted automatically by rudder movement from the rudder servo(s)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.1",
+    "locator": "TP 14038E AV 25.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Autopilot Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The yaw damper receives error signals from the turn coordinator rate gyro. Oscillating yaw motion is counteracted by rudder movement, which is made automatically by the rudder servo(s) in response to the polarity and magnitude of the error signal. Dutch roll itself is an out-of-phase combination of yaw and roll whose stability can be artificially increased by a yaw damper.",
+   "whyOthersAreWrong": {
+    "A": "The sensing source is the rate gyro, and the correcting surface is the rudder, not the ailerons driven from a compass signal.",
+    "B": "GPS position data and thrust changes play no part in yaw damping as described.",
+    "C": "The radio altimeter and speed brakes are not part of the yaw damper function."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "AUTOFLIGHT SYSTEMS",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "AUTOFLIGHT SYSTEMS"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which capability of the flight management computer (FMC), arising from its integration with the NAV-COM aids, is described in the handbook?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The FMC can reprogram the transponder codes of other aircraft operating in the same area of airspace when requested by air traffic control"
+   },
+   {
+    "id": "B",
+    "text": "The FMS can change radio frequencies as the flight plan progresses, drawing on the hundreds of stored flight plans in its database"
+   },
+   {
+    "id": "C",
+    "text": "The FMS can replace the flight crew for all voice radio communication with air traffic control"
+   },
+   {
+    "id": "D",
+    "text": "The FMC database stores the complete maintenance history and fault log of every LRU on the aircraft since it entered service"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Flight Management System (FMS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FMC has stored in its database literally hundreds of flight plans with predetermined operational parameters that can be selected and implemented. Integration with NAV-COM aids allows the FMS to change radio frequencies as the flight plan is flown.",
+   "whyOthersAreWrong": {
+    "A": "The FMS manages its own aircraft's navigation and radios; it cannot reprogram other aircraft.",
+    "C": "The FMS tunes radios automatically but does not conduct voice communication with ATC.",
+    "D": "Maintenance history and fault records belong to the maintenance system, not to the FMC flight plan database described here."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-502",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "AUTOFLIGHT SYSTEMS",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "AUTOFLIGHT SYSTEMS"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is an inertial navigation system (INS) used together with the flight management system on a large aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The INS is integrated into the FMS and automatic flight control system, guiding the aircraft to each entered waypoint in succession"
+   },
+   {
+    "id": "B",
+    "text": "The INS is used only as a standby compass reference and is never connected to the flight management system"
+   },
+   {
+    "id": "C",
+    "text": "The FMS is used only to initialize the INS while on the ground and has no further role once airborne"
+   },
+   {
+    "id": "D",
+    "text": "The INS replaces the FMS entirely in flight, so waypoints cannot be entered, stored or changed by the crew"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Inertial Navigation System (INS)/Inertial Reference System (IRS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "INS is integrated into an airliner's flight management system and automatic flight control system. Waypoints can be entered for a predetermined flightpath and the INS will guide the aircraft to each waypoint in succession. Integration with other NAV aids is also possible to ensure continuous correction and improved accuracy, but is not required.",
+   "whyOthersAreWrong": {
+    "B": "The INS is a primary long-range navigation source integrated with the FMS, not merely a standby compass.",
+    "C": "Initialization is only the starting point; the integrated INS continues to guide the aircraft along the entered flightpath.",
+    "D": "Waypoints are entered precisely because the INS works with the FMS; it does not eliminate waypoint entry."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-253-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "AUTOFLIGHT SYSTEMS",
+  "tcTopicCode": "25.3",
+  "tcTopicTitle": "Autothrottle and thrust management systems - Theory, components and operation",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "AUTOFLIGHT SYSTEMS"
+   },
+   {
+    "code": "25.3",
+    "title": "Autothrottle and thrust management systems - Theory, components and operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "At the automatic flight control system (AFCS) level of integration, how is the autothrottle related to the other automatic flight systems?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It operates completely independently of the other systems and must never be connected to the autopilot in flight"
+   },
+   {
+    "id": "B",
+    "text": "It replaces the flight director entirely and displays its thrust commands on the transponder control panel"
+   },
+   {
+    "id": "C",
+    "text": "It is integrated only with the weather radar system, to set penetration thrust when turbulence is detected ahead"
+   },
+   {
+    "id": "D",
+    "text": "It is integrated into the flight director and autopilot systems, with glideslope modes, so automatic landings are possible"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.3",
+    "locator": "TP 14038E AV 25.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Autopilot Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "It is at the AFCS level of integration that an autothrottle system is integrated into the flight director and autopilot systems with glideslope modes so that auto landings are possible. Small general aviation aircraft AFCS may lack the throttle-dependent features.",
+   "whyOthersAreWrong": {
+    "A": "The described design intent is integration with the flight director and autopilot, not independence from them.",
+    "B": "The autothrottle does not replace the flight director, and its commands are not displayed on a transponder panel.",
+    "C": "Weather radar integration is not the described relationship; the autothrottle integrates with the flight director and autopilot."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-254-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "AUTOFLIGHT SYSTEMS",
+  "tcTopicCode": "25.4",
+  "tcTopicTitle": "Automatic landing system - Theory, components and operation",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "AUTOFLIGHT SYSTEMS"
+   },
+   {
+    "code": "25.4",
+    "title": "Automatic landing system - Theory, components and operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the integrated AFCS control panel illustrated in the handbook, how are automatic landing (autoland) functions commanded?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Autoland has a separate mechanical lever on the throttle quadrant and cannot be selected from the AFCS panel at all"
+   },
+   {
+    "id": "B",
+    "text": "Autoland is engaged automatically by the radio altimeter at 2,500 feet, with no crew selection possible or required"
+   },
+   {
+    "id": "C",
+    "text": "Mode selections for the integrated systems - flight directors, autopilots, autothrottles, autoland and navigational aids - are made from this single AFCS panel"
+   },
+   {
+    "id": "D",
+    "text": "Autoland modes and approach categories are selected on the weather radar control panel below the glareshield"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.4",
+    "locator": "TP 14038E AV 25.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Autopilot Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The AFCS control panel commands several integrated systems from a single panel, including flight directors, autopilots, autothrottles, autoland, and navigational aids. Mode selections for many features are made from this single interface.",
+   "whyOthersAreWrong": {
+    "A": "The handbook illustration shows autoland among the systems commanded from the single AFCS panel, not from a separate throttle lever.",
+    "B": "The crew makes mode selections on the panel; the radio altimeter does not engage autoland by itself.",
+    "D": "The weather radar panel controls the radar, not AFCS autoland modes."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

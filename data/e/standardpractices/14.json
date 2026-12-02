@@ -1,0 +1,1067 @@
+[
+ {
+  "id": "AV-SP-090-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A balance tab on a primary control surface is designed to move in which direction relative to that surface, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the same direction, so the tab increases the surface's total area and lift"
+   },
+   {
+    "id": "B",
+    "text": "In the opposite direction, so aerodynamic force on the tab assists in moving the surface"
+   },
+   {
+    "id": "C",
+    "text": "In the opposite direction, so the tab cancels all hinge moment and locks the surface rigidly in its streamlined position"
+   },
+   {
+    "id": "D",
+    "text": "In the same direction, so the tab doubles the pilot's control effectiveness"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Trim Controls",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Balance tabs are designed to move in the opposite direction of the primary flight control, so the aerodynamic forces acting on the tab assist in moving the primary control surface.",
+   "whyOthersAreWrong": {
+    "A": "Moving with the surface is not the balance-tab principle; the tab must oppose the surface so its aerodynamic force helps deflect it.",
+    "C": "The tab assists movement; it neither cancels all hinge moment nor locks the surface in position.",
+    "D": "The tab does not add area to double effectiveness; it uses airflow force to reduce the effort needed to move the surface."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is the cable system the most widely used mechanical control system in aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cables are the lightest of all control linkages in every installation, including on large transport aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Cables never require tension adjustment after initial installation"
+   },
+   {
+    "id": "C",
+    "text": "Cables eliminate the need for pulleys, guides and fairleads in the run"
+   },
+   {
+    "id": "D",
+    "text": "Deflections of the structure to which it is attached do not affect its operation"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Control Systems for Large Aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The mechanical system can include cables, push-pull tubes and torque tubes; the cable system is the most widely used because deflections of the structure to which it is attached do not affect its operation.",
+   "whyOthersAreWrong": {
+    "A": "The handbook gives structural-deflection immunity, not weight, as the reason for the cable system's wide use.",
+    "B": "Cable tension must be set and checked in rigging; cables do require adjustment.",
+    "C": "Cable runs are supported and routed by cable guides, pulleys and fairleads; they are part of the system."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a fly-by-wire control system, what can the flight control computers be programmed to do beyond transmitting the pilot's inputs?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Re-rig the control cables automatically as they stretch in service"
+   },
+   {
+    "id": "B",
+    "text": "Prevent undesirable and dangerous characteristics such as stalling and spinning"
+   },
+   {
+    "id": "C",
+    "text": "Replace the hydraulic actuators with direct cable drives in an emergency if the flight control computers fail"
+   },
+   {
+    "id": "D",
+    "text": "Measure cable tension and display it on the flight deck"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Control Systems for Large Aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electronic fly-by-wire systems can respond to changing aerodynamic conditions so aircraft response is consistent, and the computers can be programmed to prevent undesirable and dangerous characteristics, such as stalling and spinning.",
+   "whyOthersAreWrong": {
+    "A": "Fly-by-wire replaces the mechanical cable path with electrical signals; there are no control cables to re-rig.",
+    "C": "FBW transmits signals through a computer to actuators; it does not revert to cable drives.",
+    "D": "Cable tension measurement with a tensiometer is a maintenance task on mechanical systems, not an FBW computer function."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a ground spoiler differ from a flight spoiler in operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The ground spoiler extends only on the ground, to assist braking; the flight spoiler rises with the up-going aileron, for lateral control"
+   },
+   {
+    "id": "B",
+    "text": "The ground spoiler works only in flight as a speed brake, while the flight spoiler extends on the ground to dump lift after touchdown and assist the wheel brakes"
+   },
+   {
+    "id": "C",
+    "text": "The ground spoiler is a lift-augmenting device used at low speed, while the flight spoiler increases the effective wing area in flight"
+   },
+   {
+    "id": "D",
+    "text": "Both spoiler types are interconnected and always extend together on both wings whenever either one is selected by the pilot"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Auxiliary Lift Devices",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ground spoiler is extended only after the aircraft is on the ground, assisting the braking action; the flight spoiler assists in lateral control by being extended whenever the aileron on that wing is rotated up.",
+   "whyOthersAreWrong": {
+    "B": "This reverses the two: the ground spoiler is a ground device and the flight spoiler operates in flight.",
+    "C": "Spoilers are lift-decreasing devices; neither increases wing area or augments lift.",
+    "D": "The two types have different triggers — weight on the ground for one, aileron movement for the other."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the aerodynamic benefit of the slot formed when a leading-edge slat is extended at low airspeed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases lift and improves handling, allowing control at airspeeds below the normal landing speed"
+   },
+   {
+    "id": "B",
+    "text": "It reduces the wing's effective area so the aircraft can make a steeper descent approach to landing without the slat being extended"
+   },
+   {
+    "id": "C",
+    "text": "It dumps lift from one wing at a time to assist the ailerons in roll control at low airspeeds"
+   },
+   {
+    "id": "D",
+    "text": "It seals the leading edge against the wing so as to reduce cruising drag at high airspeeds"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Auxiliary Lift Devices",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the slat is extended forward, a slot is created between the slat and the wing leading edge; at low airspeeds this increases lift and improves handling characteristics, allowing the aircraft to be controlled at airspeeds below the normal landing speed.",
+   "whyOthersAreWrong": {
+    "B": "The slot is a lift-augmenting feature; reducing area and steepening descent is not its purpose.",
+    "C": "Lift dumping for roll is the spoiler's role, not the slat/slot's.",
+    "D": "In cruise the slat is retracted and forms the leading edge; the open slot exists at low speed, not for cruise drag reduction."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the nylon coating on a nylon-coated corrosion-resistant steel (CRES) control cable do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases the rated breaking strength of the cable by roughly 25 percent over uncoated cable of the same diameter and construction"
+   },
+   {
+    "id": "B",
+    "text": "It makes the cable stiff enough to be used without pulleys, guides or fairleads in the run"
+   },
+   {
+    "id": "C",
+    "text": "It allows the cable ends to be soldered into their terminals without any risk of fraying"
+   },
+   {
+    "id": "D",
+    "text": "It protects strands from friction wear, keeps out dirt and grit, and dampens work-hardening vibration"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Extruding a flexible nylon coating over CRES cable increases service life by protecting the cable strands from friction wear, keeping dirt and grit out, and dampening vibration which can work-harden the wires in long runs of cable.",
+   "whyOthersAreWrong": {
+    "A": "The coating is a protective measure for service life; it is not credited with raising breaking strength.",
+    "B": "Coated cable still runs over pulleys and through fairleads like any control cable.",
+    "C": "Soldering cable ends is expressly warned against in swaging practice because solder increases the tendency of the cable to pull out of the terminal."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 7 x 7 control cable, described as being of medium flexibility, is typically used for which applications?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primary flight control runs with frequent operation over pulleys"
+   },
+   {
+    "id": "B",
+    "text": "Cargo hoist and winch cables on large aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Bonding jumpers between airframe components"
+   },
+   {
+    "id": "D",
+    "text": "Trim tab controls, engine controls and indicator controls"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 7 x 7 cable consists of seven strands of seven wires each and is of medium flexibility; it is used for trim tab controls, engine controls, and indicator controls.",
+   "whyOthersAreWrong": {
+    "A": "Frequent operation over pulleys in primary control systems is the application of the very flexible 7 x 19 cable.",
+    "B": "The handbook assigns 7 x 7 to trim, engine and indicator controls, not hoisting.",
+    "C": "Bonding is an electrical function performed with bonding straps/jumpers, not with 7 x 7 control cable."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A hand-woven 5-tuck splice is made in an aircraft control cable. What strength does the splice develop, and where is it still seen?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The full rated strength of the cable; it is standard practice on most modern primary control runs in service today"
+   },
+   {
+    "id": "B",
+    "text": "About 90 percent of cable strength; it is used mainly on trim tab control cables"
+   },
+   {
+    "id": "C",
+    "text": "About 75 percent of the original cable strength; it is rarely used except on some antique aircraft"
+   },
+   {
+    "id": "D",
+    "text": "About 50 percent of cable strength; it is used only on non-structural ground handling cables"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The woven splice is a hand-woven 5-tuck splice; the process is very time consuming and produces only about 75 percent of the original cable strength, and it is rarely used except on some antique aircraft where parts are kept in their original configuration.",
+   "whyOthersAreWrong": {
+    "A": "Full rated strength is achieved by swage-type terminals and by the Nicopress process on a thimble loop, not by the woven splice.",
+    "B": "90 percent is not the figure given; the splice develops about 75 percent.",
+    "D": "50 percent understates the splice, and the handbook ties its remaining use to antique aircraft, not ground cables."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the Nicopress process is used with copper sleeves on a cable looped around a thimble, what strength may be developed, and on what cable sizes may it replace the 5-tuck splice?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Up to the full rated strength of the cable; on cables up to and including 3/8-inch diameter"
+   },
+   {
+    "id": "B",
+    "text": "About 75 percent of cable strength; on cables of any diameter"
+   },
+   {
+    "id": "C",
+    "text": "Up to the full rated strength; only on cables larger than 3/8-inch diameter as approved by the sleeve manufacturer"
+   },
+   {
+    "id": "D",
+    "text": "About 60 percent of cable strength; on cables up to 1/8-inch diameter only"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Nicopress process uses copper sleeves and may be used up to the full rated strength of the cable when the cable is looped around a thimble; it may also be used in place of the 5-tuck splice on cables up to and including 3/8-inch diameter.",
+   "whyOthersAreWrong": {
+    "B": "75 percent is the woven 5-tuck splice figure; Nicopress on a thimble loop can reach full rated strength.",
+    "C": "The splice-replacement limit is up to and including 3/8 inch, not above it.",
+    "D": "Neither the 60 percent figure nor the 1/8-inch limit appears in the Nicopress description."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which areas of a control cable run are defined as critical fatigue areas requiring close inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the cable sections routed inside the fuselage centre section and the wing centre section and the sections inside the empennage cone"
+   },
+   {
+    "id": "B",
+    "text": "Any section of cable that is painted or coated with corrosion-preventive compound"
+   },
+   {
+    "id": "C",
+    "text": "Anywhere the cable passes a pulley, sleeve or fairlead, is flexed or rubbed, or lies within 1 foot of a swaged-on fitting"
+   },
+   {
+    "id": "D",
+    "text": "Only the first 6 inches of cable measured from each turnbuckle barrel in the run"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Critical fatigue areas are anywhere the cable runs over, under, or around a pulley, sleeve, or through a fairlead; any section where the cable is flexed or rubbed; or within 1 foot of a swaged-on fitting. Close inspection there can be done by rubbing a rag along the cable — broken strands snag the rag.",
+   "whyOthersAreWrong": {
+    "A": "The definition is based on flexing, rubbing and fittings, not on one fuselage region.",
+    "B": "Coating alone does not make an area critical; the listed mechanical contact/flexing points do.",
+    "D": "The distance criterion in the handbook is 1 foot from a swaged-on fitting, not 6 inches at a turnbuckle."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Per AC 43.13-1B, when adjusting the tension of a long control cable section, how should the temperature used for the tension value be obtained?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use the outside air temperature reported by the nearest weather station for the airport of departure"
+   },
+   {
+    "id": "B",
+    "text": "Use a single reading taken at the tensiometer dial"
+   },
+   {
+    "id": "C",
+    "text": "Temperature is not considered for cable sections of any length"
+   },
+   {
+    "id": "D",
+    "text": "Use the average of two or three temperature readings taken in the immediate area"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "AC 43.13-1B, Chapter 7 — Inspection and Repair of Control Cables and Turnbuckles, ¶7-153",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B ¶7-153 directs that cable tension be adjusted per the airframe manufacturer's recommendations, that on large aircraft the temperature of the immediate area be taken into consideration, and that for long cable sections the average of two or three temperature readings be used to obtain accurate tension values.",
+   "whyOthersAreWrong": {
+    "A": "The AC calls for readings in the immediate area of the aircraft, not a remote weather report.",
+    "B": "A single reading is exactly what the averaging instruction replaces for long sections.",
+    "C": "The AC expressly requires temperature consideration, including compensation for extreme surface temperature variations."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A technician cannot see the tensiometer dial while it is on the cable in the aircraft. What is the correct use of the pointer lock?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Push it in to hold the pointer, remove the tensiometer and read the dial; then pull it out so the pointer returns to zero"
+   },
+   {
+    "id": "B",
+    "text": "Push it in before clamping the cable, so the dial starts the measurement from a locked zero position on every cable checked during the inspection"
+   },
+   {
+    "id": "C",
+    "text": "Leave it engaged between checks so the last tension reading is preserved for the next inspection"
+   },
+   {
+    "id": "D",
+    "text": "Use it to hold the riser pressed against the cable while the turnbuckle is being adjusted"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Tension",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Because the dial may be difficult to see in the aircraft, a pointer lock is built into the tensiometer: push it in to lock the pointer, remove the tensiometer from the cable and observe the reading; after observing, pull the lock out and the pointer returns to zero.",
+   "whyOthersAreWrong": {
+    "B": "The lock is used after the reading is taken, to preserve it while the instrument is removed — not to set the zero beforehand.",
+    "C": "The procedure ends by releasing the lock so the pointer returns to zero; it is not left engaged.",
+    "D": "The lock acts on the dial pointer only; it does not hold the riser or cable during adjustment."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the three general steps, in order, for rigging a control system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Adjust the control stops first; then set the cable tension; then lock the surfaces in the neutral position and only then measure the surface travel with a protractor"
+   },
+   {
+    "id": "B",
+    "text": "Lock the controls, bellcranks and surfaces in neutral; adjust cable tension with the surfaces neutral; then adjust the stops to the specified travel"
+   },
+   {
+    "id": "C",
+    "text": "Set the cable tension first; then measure the surface travel; then safety all of the turnbuckles"
+   },
+   {
+    "id": "D",
+    "text": "Measure the travel with a protractor; then adjust the control stops; then set the cable tension"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Control Surface Travel",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The three general rigging steps are: (1) lock the flight deck control, bellcranks, and the control surfaces in the neutral position; (2) adjust the cable tension, maintaining the surfaces in the neutral position; (3) adjust the control stops to limit the control surface travel to the dimensions given for the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Stops are adjusted last, after tension is set with the system locked in neutral — not first.",
+    "C": "Tension is not set before the system is locked in neutral; the locked neutral position comes first.",
+    "D": "Travel measurement verifies the rigging; the prescribed sequence begins with locking the system in neutral, not with the protractor."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is 'spring-back' in a properly rigged cable control system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The tendency of a control surface to return to its neutral position by itself when released in flight under its own aerodynamic loads"
+   },
+   {
+    "id": "B",
+    "text": "The elastic stretch measured in a long cable run when it is loaded to its maximum rigging tension"
+   },
+   {
+    "id": "C",
+    "text": "The small extra push needed for the flight deck control to reach its stop after the surface has hit its stops at both extremes"
+   },
+   {
+    "id": "D",
+    "text": "The centring force of the return spring fitted at the bellcrank of a cable control system"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Spring-Back",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With a control cable properly rigged, the flight control should hit its stops at both extremes prior to the flight deck control; the spring-back is the small extra push that is needed for the flight deck control to hit its mechanical stop.",
+   "whyOthersAreWrong": {
+    "A": "Return to neutral in flight is an aerodynamic/stability behaviour, not the rigging term spring-back.",
+    "B": "Spring-back is defined by the sequence in which surface stops and cockpit stops are reached, not by cable stretch.",
+    "D": "No centring spring is involved; the term describes the extra cockpit-control movement after the surface reaches its stop."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why should control rods be installed with the flange of the rod end interposed between the ball race and the anchored end of the attaching pin or bolt?",
+  "options": [
+   {
+    "id": "A",
+    "text": "So that the checknut can be fully torqued without holding the rod end with a second wrench"
+   },
+   {
+    "id": "B",
+    "text": "So that if the peening retaining the ball race fails, the flange keeps the rod on the bolt instead of disconnecting"
+   },
+   {
+    "id": "C",
+    "text": "So that the rod end bearing runs preloaded against the flange throughout its normal operation"
+   },
+   {
+    "id": "D",
+    "text": "So that the rod can be removed and refitted without disturbing the checknut adjustment"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Push Rods (Control Rods)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Control rods fitted with bearings can become disconnected if the peening that retains the ball races in the rod end fails; installing the rod so the flange of the rod end is interposed between the ball race and the anchored end of the attaching pin or bolt retains the rod if that failure occurs (a washer larger than the flange hole under the retaining nut is the alternative).",
+   "whyOthersAreWrong": {
+    "A": "The checknut's role is to prevent the rod end or clevis from loosening; the flange arrangement is a retention safeguard, not a torquing aid.",
+    "C": "The flange is not a preload device; it is positioned to catch the rod end after a bearing-retention failure.",
+    "D": "Removal convenience is not the stated purpose; the arrangement exists to prevent disconnection after peening failure."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -179,28 +179,42 @@ async function buildMPowerplant(): Promise<DeckPayload> {
 // --- E · Standard Practices (data/e/standardpractices) --------------------
 async function buildEStandardPractices(): Promise<DeckPayload> {
   const dir = 'e/standardpractices';
-  const meta: [string, string, string, string][] = [
-    ['sp01', '01 – Science & Math', 'Science/Math', 'Basic physics and math for avionics standard practices.'],
-    ['sp02', '02 – Wiring Practices', 'Wiring', 'Wiring installation, routing, protection and terminations.'],
-    ['sp03', '03 – Hardware', 'Hardware', 'Fasteners, connectors and other avionics hardware.'],
-    ['sp04', '04 – Tools & Measuring Devices', 'Tools', 'Hand tools, measuring devices and proper use.'],
-    ['sp05', '05 – Basic Aircraft Systems', 'Systems', 'Overview of aircraft systems relevant to avionics.'],
-    ['sp06', '06 – Basic Electricity', 'Electricity', 'Basic electrical concepts, laws and circuit theory.'],
-    ['sp07', '07 – Basic Electronics', 'Electronics', 'Semiconductors, logic and basic electronic circuits.'],
-    ['sp08', '08 – Corrosion & Prevention', 'Corrosion', 'Corrosion theory, detection and protection methods.'],
-    ['sp09', '09 – NDT – Non-Destructive Testing', 'NDT', 'Non-destructive inspection methods applicable to avionics.'],
+  // [id, title, shortTitle, subtitle, file] — files 1–9 are the original
+  // house subjects; files 10–20 carry the TP 14038E SPE sections wired in
+  // Dec 2026 (E expansion, owner authorization 2026-12-02).
+  const meta: [string, string, string, string, string][] = [
+    ['sp01', '01 – Science & Math', 'Science/Math', 'Basic physics and math for avionics standard practices.', '1.json'],
+    ['sp02', '02 – Wiring Practices', 'Wiring', 'Wiring installation, routing, protection and terminations.', '2.json'],
+    ['sp03', '03 – Hardware', 'Hardware', 'Fasteners, connectors and other avionics hardware.', '3.json'],
+    ['sp04', '04 – Tools & Measuring Devices', 'Tools', 'Hand tools, measuring devices and proper use.', '4.json'],
+    ['sp05', '05 – Basic Aircraft Systems', 'Systems', 'Overview of aircraft systems relevant to avionics.', '5.json'],
+    ['sp06', '06 – Basic Electricity', 'Electricity', 'Basic electrical concepts, laws and circuit theory.', '6.json'],
+    ['sp07', '07 – Basic Electronics', 'Electronics', 'Semiconductors, logic and basic electronic circuits.', '7.json'],
+    ['sp08', '08 – Corrosion & Prevention', 'Corrosion', 'Corrosion theory, detection and protection methods.', '8.json'],
+    ['sp09', '09 – NDT – Non-Destructive Testing', 'NDT', 'Non-destructive inspection methods applicable to avionics.', '9.json'],
+    ['sp10', '2.0 – Aerodynamics', 'Aerodynamics', 'Theory of flight for fixed-wing and rotary-wing aircraft.', '10.json'],
+    ['sp11', '4.0 – Aircraft Drawing', 'Drawing', 'Types of drawings, interpretation of drawings, diagrams and charts, and station diagrams.', '11.json'],
+    ['sp12', '5.0 – Weight & Balance', 'Weight & Balance', 'Weighing procedures and calculations, and centre-of-gravity design limits and range.', '12.json'],
+    ['sp13', '8.0 – Structures', 'Structures', 'Aircraft structures for fixed-wing and rotary-wing aircraft.', '13.json'],
+    ['sp14', '9.0 – Flight Controls & Rigging', 'Flight Controls', 'Flight control systems — theory, types and application, including rigging.', '14.json'],
+    ['sp15', '11.0 – Handling & Servicing', 'Handling/Servicing', 'Ground servicing equipment, jacking and leveling, flight-line and shop safety, and fire protection.', '15.json'],
+    ['sp16', '13.0 – Sheet Metal', 'Sheet Metal', 'Scratch inspection, sealant, special fasteners, and structural and non-structural repairs.', '16.json'],
+    ['sp17', '14.0 – Powerplant', 'Powerplant', 'Piston and turbine engine theory and application.', '17.json'],
+    ['sp18', '18.0 – Ignition Systems', 'Ignition', 'Low-tension and high-tension ignition systems — theory and application.', '18.json'],
+    ['sp19', '21.0 – Starting Systems', 'Starting', 'Electrical starters, starter-generators and turbine engine starters — theory, inspection and servicing.', '19.json'],
+    ['sp20', '22.0 – Ice & Rain Protection', 'Ice & Rain', 'Anti-ice, de-ice and ice detection systems, and rain repellent.', '20.json'],
   ];
 
   const sections: DeckSection[] = [];
   for (let i = 0; i < meta.length; i++) {
-    const [id, title, shortTitle, subtitle] = meta[i];
+    const [id, title, shortTitle, subtitle, file] = meta[i];
     sections.push({
       id,
       title,
       shortTitle,
       subtitle,
       weight: 1,
-      questions: await readJson<RawQuestion[]>(`${dir}/${i + 1}.json`),
+      questions: await readJson<RawQuestion[]>(`${dir}/${file}`),
     });
   }
 

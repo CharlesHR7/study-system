@@ -1,0 +1,996 @@
+[
+ {
+  "id": "AV-SP-210-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with an electric starter capable of starting the same engine, a typical air turbine starter",
+  "options": [
+   {
+    "id": "A",
+    "text": "Weighs about twice as much but develops less torque, in both starting and normal running operation"
+   },
+   {
+    "id": "B",
+    "text": "Weighs the same but needs no reduction gearing, whenever the system is selected on"
+   },
+   {
+    "id": "C",
+    "text": "Weighs from one-fourth to one-half as much and can develop considerably more torque"
+   },
+   {
+    "id": "D",
+    "text": "Is heavier, which is why it is limited to small engines, regardless of altitude or temperature"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.1",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.1",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Air Turbine Starters",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Air turbine starters are designed to provide high starting torque from a small, lightweight source: the typical unit weighs from one-fourth to one-half as much as an electric starter for the same engine and is capable of developing considerably more torque.",
+   "whyOthersAreWrong": {
+    "A": "Both parts are reversed: the air turbine starter is lighter and develops more torque.",
+    "B": "The air turbine starter drives the engine through a reduction gear train and clutch arrangement, so gearing is required.",
+    "D": "Its light weight and high torque are why it is used on large engines, not a limitation to small ones."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before attempting a start with an air turbine starter, the mechanic should check the duct pressure because",
+  "options": [
+   {
+    "id": "A",
+    "text": "The starter needs at least about 100 psi to overcome compressor inertia, in both starting and normal running operation"
+   },
+   {
+    "id": "B",
+    "text": "Duct pressure must be below 20 psi to protect the turbine rotor, whenever the system is selected on"
+   },
+   {
+    "id": "C",
+    "text": "The pressure check is only needed after a failed start, during every phase of engine operation"
+   },
+   {
+    "id": "D",
+    "text": "A normal start needs a minimum of about 30 psi in the ducts, and only one source of around 30-50 psi is used at a time"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.1",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.1",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Air Turbine Starters",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Only one source of around 30-50 psi is used at a time to start the engines, and the pressure in the ducts must be high enough for a complete start, with a normal limit minimum of about 30 psi. The handbook instructs: when starting with an air turbine starter, always check the duct pressure prior to the start attempt.",
+   "whyOthersAreWrong": {
+    "A": "100 psi is far above the 30-50 psi supply range given in the source.",
+    "B": "Pressure below the roughly 30 psi minimum will not complete a normal start; the limit is a minimum, not a maximum to stay under 20 psi.",
+    "C": "The check is made before the attempt, not only after a failure."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.1",
+  "tcTopicTitle": "Turbine engine starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.1",
+    "title": "Turbine engine starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Normal maintenance of an air turbine starter includes checking the oil level, inspecting the magnetic chip detector for metal particles, and checking for leaks. The starter's oil",
+  "options": [
+   {
+    "id": "A",
+    "text": "Is turbine oil, the same as the engine uses, held in the transmission housing reservoir, but it does not circulate through the engine"
+   },
+   {
+    "id": "B",
+    "text": "Is engine oil that circulates continuously through the engine, whenever the system is selected on"
+   },
+   {
+    "id": "C",
+    "text": "Is hydraulic fluid from the aircraft hydraulic system, whether the engine is running or being cranked"
+   },
+   {
+    "id": "D",
+    "text": "Never needs checking because the housing is sealed for life, during every phase of engine operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.1",
+    "locator": "TP 14038E SPE 21.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.1",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Air Turbine Starters",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The transmission housing provides a reservoir for the lubricating oil, with a sight gauge for quantity and a magnetic drain plug that attracts ferrous particles. The starter uses turbine oil, the same as the engine, but this oil does not circulate through the engine; oil is added through a port in the transmission housing sump.",
+   "whyOthersAreWrong": {
+    "B": "The starter oil is self-contained in the starter; it does not circulate through the engine.",
+    "C": "The lubricant is turbine oil, not hydraulic fluid.",
+    "D": "Oil level checks and chip detector inspection are listed normal maintenance, so the housing is not maintenance-free."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For a large reciprocating engine direct-cranking starter, the duty limits given in the handbook are: after energising the starter for 1 minute, allow it to cool for at least 1 minute; after a second or subsequent 1-minute cranking period, allow it to cool for",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 minute, during every phase of engine operation"
+   },
+   {
+    "id": "B",
+    "text": "5 minutes"
+   },
+   {
+    "id": "C",
+    "text": "2 minutes"
+   },
+   {
+    "id": "D",
+    "text": "15 minutes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.2",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.2",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Direct Cranking Electric Starting System for Large Reciprocating Engines",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "All starting systems have operating time limits because of the high energy used during cranking; exceeding them overheats and damages the starter. The stated limits are 1 minute cranking, at least 1 minute cooling, and after a second or subsequent 1-minute period, 5 minutes cooling.",
+   "whyOthersAreWrong": {
+    "A": "One minute is the cooling time after the first cranking period only, not after subsequent ones.",
+    "C": "Two minutes is not the figure given for subsequent cranking periods.",
+    "D": "Fifteen minutes exceeds the handbook figure of 5 minutes for the subsequent cooling period."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As a rule, starter motor brushes on a small aircraft starter should be replaced when they have worn to approximately",
+  "options": [
+   {
+    "id": "A",
+    "text": "Three-quarters of their original length"
+   },
+   {
+    "id": "B",
+    "text": "One-quarter of their original length"
+   },
+   {
+    "id": "C",
+    "text": "One-half of their original length"
+   },
+   {
+    "id": "D",
+    "text": "The point where the lead wire is exposed"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.2",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.2",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Reciprocating Engine Starting System Maintenance Practices",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Starting system maintenance includes replacing brushes and brush springs and cleaning commutators. As a rule, starter brushes should be replaced when worn down to approximately one-half the original length; brush spring tension must still give firm contact with the commutator.",
+   "whyOthersAreWrong": {
+    "A": "Waiting only until three-quarters wear is not the rule; replacement is at about one-half original length.",
+    "B": "One-quarter length is well past the replacement point and risks poor commutation and commutator damage.",
+    "D": "Exposed lead wire indicates a brush worn far beyond the service limit."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A glazed or dirty starter commutator may be cleaned by holding a strip of double-0 sandpaper or a brush seating stone against it as it turns. Emery paper or carborundum must never be used because",
+  "options": [
+   {
+    "id": "A",
+    "text": "They remove copper too quickly and dish the commutator"
+   },
+   {
+    "id": "B",
+    "text": "They leave an oil film that insulates the brushes"
+   },
+   {
+    "id": "C",
+    "text": "They magnetise the armature shaft"
+   },
+   {
+    "id": "D",
+    "text": "Of their possible shorting action"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.2",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.2",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Reciprocating Engine Starting System Maintenance Practices",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The sandpaper or stone is moved back and forth across the commutator to avoid wearing a groove. Emery paper or carborundum should never be used for this purpose because of their possible shorting action (conductive abrasive particles lodging between segments).",
+   "whyOthersAreWrong": {
+    "A": "Excessive copper removal is a concern with turning down a commutator, not the stated reason for banning emery or carborundum.",
+    "B": "No oil film is involved; the hazard is electrical shorting from the abrasive material.",
+    "C": "Magnetisation of the shaft is not the effect described in the source."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A small aircraft starter motor runs when the switch is operated, but the crankshaft does not turn. From the troubleshooting chart, likely causes include",
+  "options": [
+   {
+    "id": "A",
+    "text": "A defective overrunning clutch or starter drive, or damaged starter pinion or crankshaft gear teeth"
+   },
+   {
+    "id": "B",
+    "text": "A low battery and burned starter relay contacts, at all engine speeds and loads"
+   },
+   {
+    "id": "C",
+    "text": "A dirty or worn commutator causing the starter to drag, under all normal operating conditions"
+   },
+   {
+    "id": "D",
+    "text": "Excessive brush spring tension, regardless of altitude or temperature"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.2",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.2",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Troubleshooting Small Aircraft Starting Systems (Figure 5-13)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For the symptom 'starter motor runs but does not turn crankshaft', the chart lists: starter lever adjusted to activate the switch without engaging the pinion, a defective overrunning clutch or drive, and damaged starter pinion gear or crankshaft gear; the remedy is to remove and check or replace the defective parts.",
+   "whyOthersAreWrong": {
+    "B": "A low battery and burned contacts are listed under 'starter drags', a different symptom in which the crankshaft does turn, slowly.",
+    "C": "A dirty, worn commutator is also a 'starter drags' cause, not a runs-but-does-not-turn cause.",
+    "D": "Brush spring condition relates to starter drag and commutation, not to failure of drive engagement."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The typical direct-cranking starter motor is a nonreversible, series interpole motor whose speed",
+  "options": [
+   {
+    "id": "A",
+    "text": "Is constant regardless of voltage and load, regardless of altitude or temperature"
+   },
+   {
+    "id": "B",
+    "text": "Varies directly with the applied voltage and inversely with the load"
+   },
+   {
+    "id": "C",
+    "text": "Varies directly with the load and inversely with the applied voltage"
+   },
+   {
+    "id": "D",
+    "text": "Is governed by a centrifugal switch on the armature, at all engine speeds and loads"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.2",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.2",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Direct Cranking Electric Starting System for Large Reciprocating Engines",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The starter motor is a 12- or 24-volt series-wound motor that develops high starting torque. As a nonreversible, series interpole motor, its speed varies directly with the applied voltage and inversely with the load.",
+   "whyOthersAreWrong": {
+    "A": "A series motor's speed is not constant; it changes with both voltage and load.",
+    "C": "This states the relationship backwards: speed rises with voltage and falls with load.",
+    "D": "No centrifugal governor controls the motor speed; disengagement after starting is done by the drive mechanism."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.2",
+  "tcTopicTitle": "Electrical starters - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.2",
+    "title": "Electrical starters - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the large direct-cranking starter, the clutch pack of interleaved steel and bronze plates protects the starter and engine by",
+  "options": [
+   {
+    "id": "A",
+    "text": "Disconnecting the battery if the starter switch is held too long, in both starting and normal running operation"
+   },
+   {
+    "id": "B",
+    "text": "Locking the starter jaw permanently to the engine jaw once engaged, regardless of altitude or temperature"
+   },
+   {
+    "id": "C",
+    "text": "Slipping when the torque imposed exceeds the clutch setting, so the planet gears rotate while the carrying arm and jaw remain stationary"
+   },
+   {
+    "id": "D",
+    "text": "Absorbing the engine's exhaust pulses during cranking, whenever the system is selected on"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.2",
+    "locator": "TP 14038E SPE 21.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.2",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Direct Cranking Electric Starting System for Large Reciprocating Engines",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Sudden engagement of the moving starter jaw with the stationary engine jaw would develop damaging forces if not for the clutch pack. When engine torque exceeds the clutch-slipping torque, the internal steel gear clutch plates rotate against the friction of the interleaved bronze plates, letting the planet gears rotate while the planetary carrying arm and jaw stay stationary; when torque drops below the setting, the plates are held stationary again and drive resumes.",
+   "whyOthersAreWrong": {
+    "A": "The clutch is a mechanical torque limiter in the gear section; it does not switch the electrical supply.",
+    "B": "The jaw must disengage when the engine overruns the starter; a permanent lock would destroy the starter.",
+    "D": "The clutch works on cranking torque in the gear train, unrelated to exhaust pulses."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A starter-generator has four field windings: a series field (C field), a shunt field, a compensating field, and an interpole (commutating) winding. During starting, the windings used are",
+  "options": [
+   {
+    "id": "A",
+    "text": "The shunt field only, during every phase of engine operation, with the other three windings disconnected from the circuit"
+   },
+   {
+    "id": "B",
+    "text": "All four windings equally, whenever the system is selected on, each carrying the same share of the starting current at all times"
+   },
+   {
+    "id": "C",
+    "text": "The shunt and C fields only, in both starting and normal running operation, with the compensating winding reserved for generating only"
+   },
+   {
+    "id": "D",
+    "text": "The C field, compensating, and commutating windings; the unit makes no practical use of its shunt field while starting"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.3",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.3",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Electric Starting Systems & Starter Generator Starting System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "During starting, the C field, compensating, and commutating windings are used, all in series with the source, giving the strong field and high torque needed for cranking. While acting as a starter, the unit makes no practical use of its shunt field; the shunt field belongs to the voltage control circuit used when generating.",
+   "whyOthersAreWrong": {
+    "A": "The shunt field is the generating field; it is not the starting field.",
+    "B": "The shunt field is not used during starting, so the four windings are not all in use.",
+    "C": "The compensating and commutating windings are also used during starting, and the shunt field is not."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the same starter-generator unit operates as a generator after the engine is running, the windings used are",
+  "options": [
+   {
+    "id": "A",
+    "text": "The shunt, compensating, and commutating windings; the C field is used only for starting"
+   },
+   {
+    "id": "B",
+    "text": "The C field, compensating, and commutating windings, during every phase of engine operation"
+   },
+   {
+    "id": "C",
+    "text": "The shunt field only, with all other windings disconnected, whenever the system is selected on"
+   },
+   {
+    "id": "D",
+    "text": "The C field and shunt field in series, whether the engine is running or being cranked"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.3",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.3",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Electric Starting Systems & Starter Generator Starting System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When operating as a generator, the shunt, compensating, and commutating windings are used. The C field (series field) is used only for starting purposes, while the shunt field is connected in the conventional voltage control circuit for the generator.",
+   "whyOthersAreWrong": {
+    "B": "That is the starting combination; as a generator the C field drops out and the shunt field takes over.",
+    "C": "The compensating and commutating windings remain in use when generating, providing almost sparkless commutation from no load to full load.",
+    "D": "The C field is not used in generation at all, in series or otherwise."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A source of approximately what voltage and peak current is usually required to start an engine with a starter-generator?",
+  "options": [
+   {
+    "id": "A",
+    "text": "12 volts and 300 peak amperes"
+   },
+   {
+    "id": "B",
+    "text": "24 volts and 1,500 peak amperes"
+   },
+   {
+    "id": "C",
+    "text": "28 volts and 200 peak amperes"
+   },
+   {
+    "id": "D",
+    "text": "115 volts AC and 50 amperes, during every phase of engine operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.3",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.3",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Electric Starting Systems & Starter Generator Starting System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Because all the windings used during starting are in series with the source, cranking a turbine engine demands a very heavy current: a source of 24 volts and 1,500 peak amperes is usually required for starting.",
+   "whyOthersAreWrong": {
+    "A": "300 peak amperes is far below the roughly 1,500 peak amperes usually required.",
+    "C": "200 amperes is the level at which the undercurrent relay opens to end the start, not the peak cranking demand.",
+    "D": "The starter-generator starting circuit described is a DC system, not a 115-volt AC supply."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a starter-generator system with an undercurrent controller, the start is automatically halted when",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pilot releases the start switch, under all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "The shunt field reaches full voltage, at any point in the operating cycle"
+   },
+   {
+    "id": "C",
+    "text": "The motor current draw decreases to less than 200 amperes as the motor builds up speed, opening the undercurrent relay"
+   },
+   {
+    "id": "D",
+    "text": "The C field overheats and opens a thermal switch, whether the engine is running or being cranked"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.3",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.3",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Electric Starting Systems & Starter Generator Starting System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Once the motor relay is closed, the undercurrent relay holds the motor, ignition and battery cutout relay coils energised so the start switch can return to off. As the motor builds up speed its current draw decreases; when it falls to less than 200 amps the undercurrent relay opens, de-energising those relay coils and halting the start operation.",
+   "whyOthersAreWrong": {
+    "A": "The system is designed so the start switch is allowed to return to its normal off position while the start continues under relay control.",
+    "B": "Generator voltage build-up is a generating-mode event; the start cutoff described works on falling motor current.",
+    "D": "No thermal switch in the C field performs this function; cutoff is by the undercurrent relay at about 200 amps."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-210-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "21.0",
+  "tcSectionTitle": "STARTING SYSTEMS",
+  "tcTopicCode": "21.3",
+  "tcTopicTitle": "Starter-generators - Theory, application, inspection and servicing",
+  "topicPath": [
+   {
+    "code": "21.0",
+    "title": "STARTING SYSTEMS"
+   },
+   {
+    "code": "21.3",
+    "title": "Starter-generators - Theory, application, inspection and servicing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the undercurrent-controller starting sequence, the battery cutout relay disconnects the battery when the start begins because",
+  "options": [
+   {
+    "id": "A",
+    "text": "The battery must be recharged by the starter-generator during cranking"
+   },
+   {
+    "id": "B",
+    "text": "Battery voltage would otherwise overspeed the starter, at any point in the operating cycle"
+   },
+   {
+    "id": "C",
+    "text": "The ignition vibrator requires an isolated battery circuit"
+   },
+   {
+    "id": "D",
+    "text": "The heavy drain of the starter motor would damage the battery"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "21.3",
+    "locator": "TP 14038E SPE 21.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Powerplant",
+    "topic": "21.3",
+    "locator": "FAA-H-8083-32B, Chapter 5 - Electric Starting Systems & Starter Generator Starting System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the battery and start switch is turned on, the motor relay, ignition relay and battery cutout relay close together. Opening the battery circuit is necessary because the heavy drain of the starter motor would damage the battery.",
+   "whyOthersAreWrong": {
+    "A": "Nothing is recharged during cranking; the battery is taken out of the circuit to protect it.",
+    "B": "Overspeed protection is a function of the drive/clutch arrangement, not of disconnecting the battery.",
+    "C": "The cutout relay's stated purpose is battery protection from starter drain, not vibrator isolation."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "P05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

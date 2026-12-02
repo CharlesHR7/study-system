@@ -1236,5 +1236,502 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-271-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "RECORDING AND EMERGENCY SYSTEMS",
+  "tcTopicCode": "27.1",
+  "tcTopicTitle": "Cockpit Voice Recorder (CVR) - Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "RECORDING AND EMERGENCY SYSTEMS"
+   },
+   {
+    "code": "27.1",
+    "title": "Cockpit Voice Recorder (CVR) - Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A solid state cockpit voice recorder system is composed of which three essential components?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A solid state recorder, a control unit (remote mic amplifier) and an area microphone"
+   },
+   {
+    "id": "B",
+    "text": "A tape transport unit, a bulk erase unit and a cockpit loudspeaker mounted above the pilots' heads"
+   },
+   {
+    "id": "C",
+    "text": "A recorder unit, a flight data acquisition unit (FDAU) and a quick access recorder (QAR) unit"
+   },
+   {
+    "id": "D",
+    "text": "A control unit, an underwater locator beacon and an inertia G-switch for automatic activation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.1",
+    "locator": "TP 14038E AV 27.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "AC 43.13-1B, Chapter 12 - Cockpit Voice Recorders (CVR), ¶12-24",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B ¶12-24: the solid state cockpit voice recorder system is composed of three essential components - a solid state recorder, a control unit (remote mic amplifier), and an area microphone.",
+   "whyOthersAreWrong": {
+    "B": "Tape transports and bulk erasers belong to older tape-based recorders, not to the solid state system composition given in the AC.",
+    "C": "A flight data acquisition unit and quick access recorder belong to the flight data recording side, not the CVR system.",
+    "D": "An underwater beacon and G-switch are associated with recorder location and ELT activation respectively, not the three CVR components."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V06"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-272-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "RECORDING AND EMERGENCY SYSTEMS",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "Flight Data Recorder (FDR) - Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "RECORDING AND EMERGENCY SYSTEMS"
+   },
+   {
+    "code": "27.2",
+    "title": "Flight Data Recorder (FDR) - Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the flight data recorder protected and located in the aircraft, as described in AC 43.13-1B?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is mounted in the nose avionics bay inside a standard LRU tray, with no special crash protection fitted"
+   },
+   {
+    "id": "B",
+    "text": "It is housed in a crush-proof container near the tail section of the aircraft, and the tape unit is fire resistant"
+   },
+   {
+    "id": "C",
+    "text": "It is installed under the pilot's seat inside a waterproof plastic case that the crew can open in flight"
+   },
+   {
+    "id": "D",
+    "text": "It is carried as a portable unit in the cabin overhead bin so that the crew can reach it during flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "TP 14038E AV 27.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "AC 43.13-1B, Chapter 12 - Flight Data Recorder, ¶12-23",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B ¶12-23: the flight data recorder is housed in a crush-proof container located near the tail section of the aircraft. The tape unit is fire resistant, and the unit contains a radio transmitter to help crash investigators locate it under water.",
+   "whyOthersAreWrong": {
+    "A": "The recorder's crash protection and tail location are deliberate; a standard nose-bay tray offers neither.",
+    "C": "A plastic case under a seat provides neither the crush-proof nor fire-resistant protection described.",
+    "D": "The recorder is a fixed, protected installation near the tail, not a portable cabin item."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V06"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-272-502",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "RECORDING AND EMERGENCY SYSTEMS",
+  "tcTopicCode": "27.2",
+  "tcTopicTitle": "Flight Data Recorder (FDR) - Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "RECORDING AND EMERGENCY SYSTEMS"
+   },
+   {
+    "code": "27.2",
+    "title": "Flight Data Recorder (FDR) - Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During flight data recorder inspection and operational checks, what time-based servicing rule applies to the recording tape?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The recording tape must be replaced after every 25 flight hours of recorder operation, without exception"
+   },
+   {
+    "id": "B",
+    "text": "The tape may remain in use indefinitely, provided it still records data when the system is tested"
+   },
+   {
+    "id": "C",
+    "text": "After the same tape has been in use for 1 year (12 months), it must be replaced"
+   },
+   {
+    "id": "D",
+    "text": "The tape must be replaced only when the recorder itself is removed from the aircraft for overhaul"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.2",
+    "locator": "TP 14038E AV 27.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "AC 43.13-1B, Chapter 12 - Flight Data Recorder, ¶12-23",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The inspection/operational check list in AC 43.13-1B ¶12-23 includes the rule that after the same tape has been in use 1 year (12 months), it must be replaced. The checks also include verifying the special sticker on the front of the recorder showing the date of the next tape change/inspection.",
+   "whyOthersAreWrong": {
+    "A": "No 25-hour tape replacement interval is given; the stated limit is 1 year of use.",
+    "B": "Indefinite use is not permitted; the tape has a 12-month in-use replacement limit.",
+    "D": "Tape replacement is a scheduled inspection item at 12 months, not something deferred until recorder overhaul."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V06"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "RECORDING AND EMERGENCY SYSTEMS",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter - Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "RECORDING AND EMERGENCY SYSTEMS"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter - Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the transmitted signal characteristics of the 406 MHz emergency locator transmitter (ELT) described in the handbook?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A continuous analog tone transmitted on 406.025 MHz at 50 watts output, for at least 1 hour after activation"
+   },
+   {
+    "id": "B",
+    "text": "A digital signal transmitted once per minute on 121.5 MHz at 5 watts output, for at least 48 hours after activation"
+   },
+   {
+    "id": "C",
+    "text": "A voice message transmitted every 50 seconds on 243 MHz at 5 watts output, for at least 24 hours after activation"
+   },
+   {
+    "id": "D",
+    "text": "A digital signal transmitted every 50 seconds on 406.025 MHz at 5 watts, for at least 24 hours"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Emergency Locator Transmitter (ELT)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ELT is an independent battery powered transmitter activated by the excessive G-forces experienced during a crash. It transmits a digital signal every 50 seconds on a frequency of 406.025 MHz at 5 watts for at least 24 hours, received anywhere in the world by satellites in the Cospas-Sarsat system.",
+   "whyOthersAreWrong": {
+    "A": "The signal is a digital burst every 50 seconds at 5 watts, not a continuous 50-watt tone, and it lasts at least 24 hours.",
+    "B": "121.5 MHz is the older homing/emergency frequency; the satellite alerting burst described is on 406.025 MHz.",
+    "C": "The ELT transmits a digital data signal, not a voice message, and not on 243 MHz."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V06"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-502",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "RECORDING AND EMERGENCY SYSTEMS",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter - Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "RECORDING AND EMERGENCY SYSTEMS"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter - Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which items are included in the ELT inspection described in the handbook?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only a check that the ELT mounting tray and its retaining strap are painted the correct international orange colour"
+   },
+   {
+    "id": "B",
+    "text": "Proper installation, battery corrosion, operation of the controls and crash sensor, and a sufficient signal at the antenna"
+   },
+   {
+    "id": "C",
+    "text": "Replacement of the ELT antenna and its coaxial cable at every inspection, regardless of their actual condition"
+   },
+   {
+    "id": "D",
+    "text": "A full 24-hour live transmission test on the 406.025 MHz satellite frequency at each scheduled inspection"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Emergency Locator Transmitter (ELT)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ELT inspection covers proper installation, battery corrosion, operation of the controls and crash sensor, and the presence of a sufficient signal at the antenna. Built-in test equipment facilitates testing without unnecessary transmissions.",
+   "whyOthersAreWrong": {
+    "A": "Paint colour is not an ELT inspection item; installation, battery, controls, crash sensor and antenna signal are.",
+    "C": "The antenna is checked for a sufficient signal; it is not replaced unconditionally at each inspection.",
+    "D": "Testing is facilitated by built-in test equipment precisely so that prolonged live transmissions are not needed."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V06"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-503",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "RECORDING AND EMERGENCY SYSTEMS",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter - Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "RECORDING AND EMERGENCY SYSTEMS"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter - Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Once an ELT signal is transmitted, how is it received and relayed within the Cospas-Sarsat system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is received anywhere in the world by Cospas-Sarsat satellites, using low earth orbiting (LEOSAT) and geostationary (GEOSAT) satellites with complementary capability"
+   },
+   {
+    "id": "B",
+    "text": "It is received only by ATC radar sites that are within direct line of sight of the crash site, and then relayed by telephone to rescue coordination centres"
+   },
+   {
+    "id": "C",
+    "text": "It is relayed only by other aircraft that happen to be monitoring the 121.5 MHz emergency frequency and are within radio range of the transmitter"
+   },
+   {
+    "id": "D",
+    "text": "It is stored inside the ELT memory until a rescue aircraft interrogates the unit with a special radar pulse and downloads the stored position data"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Emergency Locator Transmitter (ELT)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ELT signal is received anywhere in the world by satellites in the Cospas-Sarsat satellite system. Two types of satellites, low earth orbiting satellites (LEOSATs) and geostationary satellites (GEOSATs), are used with different, complementary capability; the signal is partially processed and stored in the satellite system for relay to ground stations.",
+   "whyOthersAreWrong": {
+    "B": "Satellite reception gives worldwide coverage; the system is not limited to line-of-sight ATC radar sites.",
+    "C": "Aircraft monitoring 121.5 MHz may hear a homing signal, but the alerting path described is the Cospas-Sarsat satellite system.",
+    "D": "The ELT transmits its bursts autonomously; it does not wait to be interrogated by a rescue aircraft."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V06"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-274-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "RECORDING AND EMERGENCY SYSTEMS",
+  "tcTopicCode": "27.4",
+  "tcTopicTitle": "Underwater Location Device (ULD) - Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "RECORDING AND EMERGENCY SYSTEMS"
+   },
+   {
+    "code": "27.4",
+    "title": "Underwater Location Device (ULD) - Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where is the underwater acoustic beacon fitted on a solid state flight recorder, and what servicing arrangement applies to its battery?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The beacon is mounted inside the ELT case, and its battery is changed by line maintenance at each annual inspection"
+   },
+   {
+    "id": "B",
+    "text": "The beacon is fitted inside the radome, and its battery is recharged from aircraft electrical power during flight"
+   },
+   {
+    "id": "C",
+    "text": "The beacon is a separate free-floating unit stored inside the life raft, with a battery replaced by the flight crew"
+   },
+   {
+    "id": "D",
+    "text": "The beacon is mounted on the recorder's front panel, and the recorder must be returned to the manufacturer for beacon battery servicing"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.4",
+    "locator": "TP 14038E AV 27.4",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "AC 43.13-1B, Chapter 12 - Flight Data Recorder, ¶12-23",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B, in the recorder material at ¶12-23/12-24, states that these recorders have an underwater acoustic beacon mounted on the front panel of the recorder, which must be returned to the respective manufacturer's facility for battery servicing, with maintenance information in the equipment or aircraft manual.",
+   "whyOthersAreWrong": {
+    "A": "The beacon described is mounted on the recorder's front panel, not inside the ELT, and its battery servicing is a manufacturer's task.",
+    "B": "The beacon is part of the recorder installation at the rear of the aircraft, not a radome fitting, and is battery powered, not recharged in flight.",
+    "C": "The beacon is fixed to the recorder so it stays with the recorder after a crash; it is not a life raft item."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V06"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

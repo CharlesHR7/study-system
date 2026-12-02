@@ -1274,5 +1274,502 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-280-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "INSTRUMENT SYSTEMS",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments - Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "INSTRUMENT SYSTEMS"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments - Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the known shortcoming of the differential-pressure rate-of-climb (vertical speed) indicating mechanism?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The indicator mechanism reads correctly only when the aircraft is above 10,000 feet pressure altitude"
+   },
+   {
+    "id": "B",
+    "text": "The mechanism over-reads by exactly 100 feet per minute at all altitudes and in all flight conditions"
+   },
+   {
+    "id": "C",
+    "text": "There is a lag of six to nine seconds before a stable differential pressure is established that indicates the vertical speed"
+   },
+   {
+    "id": "D",
+    "text": "The indication is fully instantaneous, but it reverses its direction whenever the aircraft is in a turn"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Vertical Speed Indicator",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A shortcoming of the rate-of-climb mechanism is that there is a lag of six to nine seconds before a stable differential pressure can be established that indicates the vertical speed. The VSI is a direct reading, differential pressure gauge that compares static pressure directed into a diaphragm with static pressure surrounding the diaphragm in the instrument case.",
+   "whyOthersAreWrong": {
+    "A": "The lag exists at any altitude; it is a property of establishing the differential pressure, not an altitude limitation.",
+    "B": "No fixed 100 ft/min over-read is stated; the described shortcoming is the time lag.",
+    "D": "The indication is notably not instantaneous, and it does not reverse in a turn."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-502",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "INSTRUMENT SYSTEMS",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments - Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "INSTRUMENT SYSTEMS"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments - Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a multiengine aircraft with independent vacuum systems for the pilot's and copilot's gyro instruments, what does an interconnect valve allow?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It connects the instruments of a failed vacuum system to the still-operational pump driven by the other engine"
+   },
+   {
+    "id": "B",
+    "text": "It connects the pitot pressure system to the static system to equalize the pressures while on the ground"
+   },
+   {
+    "id": "C",
+    "text": "It allows both vacuum pumps to drive only the pilot's gyro instruments together at all times in flight"
+   },
+   {
+    "id": "D",
+    "text": "It vents the complete vacuum system to the cabin air whenever the aircraft cabin is pressurized"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Vacuum Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Multiengine aircraft typically contain independent vacuum systems for the pilot and copilot instruments, driven by separate vacuum pumps on each engine. Should an engine fail, the vacuum system driven by the still operating engine supplies a full complement of gyro instruments. An interconnect valve may also be installed to connect the failed instruments to the still operational pump.",
+   "whyOthersAreWrong": {
+    "B": "The interconnect valve is in the vacuum (gyro power) system, not a pitot-static equalizing device.",
+    "C": "Normal operation keeps the two systems independent; the valve is used to cross-feed after a failure, not to combine both pumps permanently.",
+    "D": "The valve does not vent the system for pressurization; it preserves gyro instrument power after an engine or pump failure."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-503",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "INSTRUMENT SYSTEMS",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments - Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "INSTRUMENT SYSTEMS"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments - Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of the gate check valve in a vacuum system for gyroscopic instruments?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It regulates the vacuum in the system to the exact value desired for correct operation of the instruments"
+   },
+   {
+    "id": "B",
+    "text": "It prevents damage to the instruments from engine backfire that would reverse the flow of air and oil from the pump"
+   },
+   {
+    "id": "C",
+    "text": "It separates oil from the vacuum pump exhaust air and returns that oil to the engine sump for reuse"
+   },
+   {
+    "id": "D",
+    "text": "It filters dirt and other contamination from the air before the air is allowed to reach the gyro bearings"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Vacuum Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In a typical vacuum system: the gate check valve prevents possible damage to the instruments by engine backfire that would reverse the flow of air and oil from the pump. (The vacuum regulator, a separate component, is set for the vacuum desired; the air-oil separator, present only with wet-type pumps, returns oil to the engine sump.)",
+   "whyOthersAreWrong": {
+    "A": "Regulating the suction to the desired value is the job of the vacuum regulator or suction relief valve, not the gate check valve.",
+    "C": "Separating oil from exhaust air and returning it to the sump is the air-oil separator's function.",
+    "D": "Filtering is done by system filters; the gate check valve's stated purpose is protection against backfire-driven reverse flow."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-504",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "INSTRUMENT SYSTEMS",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments - Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "INSTRUMENT SYSTEMS"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments - Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is erection accomplished in an electrically driven attitude gyro, compared with a pneumatic (vacuum-driven) gyro?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Erection uses larger pendulous vanes and a higher vacuum flow than the erection system of a pneumatic gyro"
+   },
+   {
+    "id": "B",
+    "text": "Erection is not needed at all because electrically driven gyros can never experience any precession in flight"
+   },
+   {
+    "id": "C",
+    "text": "Erection is done with magnets; erection ports and pendulous vanes responsive to centrifugal force are not employed"
+   },
+   {
+    "id": "D",
+    "text": "Erection is performed manually by the pilot using the caging knob on the instrument before every flight"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Principles of Gyroscopic Instruments",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For the electrically driven gyro, erection mechanism ports are not employed, so pendulous vanes responsive to centrifugal forces are eliminated - the vanes of a pneumatic gyro respond not only to deviation from the plane of rotation but also to centrifugal force in turns, causing inaccurate attitude display. If the electric gyro experiences precession and needs to be erected, this is done with magnets.",
+   "whyOthersAreWrong": {
+    "A": "Pendulous vanes and air ports belong to the pneumatic erection system that the electric gyro eliminates.",
+    "B": "Electric gyros can still experience precession; that is why a magnet-based erection means is provided.",
+    "D": "Erection is automatic by magnets in operation, not a manual caging task before every flight."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-505",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "INSTRUMENT SYSTEMS",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments - Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "INSTRUMENT SYSTEMS"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments - Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a drum-type (counter) altimeter display, why is the classic clock-style pointer indication still needed during rapid climb or descent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The drum-type counter drive mechanism stops working whenever the rate of climb exceeds 500 feet per minute in flight"
+   },
+   {
+    "id": "B",
+    "text": "The clock-style pointers on this type of altimeter are purely decorative and carry no altitude information at all"
+   },
+   {
+    "id": "C",
+    "text": "The drum-type counter operates only while the aircraft is on the ground and engages automatically once airborne"
+   },
+   {
+    "id": "D",
+    "text": "The rotating digits of the drum counter move too fast to read during rapid climb or descent, so reference is directed to the classic clock-style indication"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Pitot-Static Pressure-Sensing Flight Instruments",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Many altimeters contain linkages that rotate a numerical counter in addition to moving pointers around the dial. The motion of the rotating digits or drum-type counter during rapid climb or descent makes it difficult or impossible to read the numbers; reference can then be directed to the classic clock-style indication.",
+   "whyOthersAreWrong": {
+    "A": "The counter does not stop at a fixed climb rate; the problem is readability of the moving digits, not a mechanical cut-off.",
+    "B": "The pointers provide the readable reference during rapid altitude changes; they are functional, not decorative.",
+    "C": "The drum counter operates in flight as well; its limitation is legibility while the digits are moving rapidly."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "INSTRUMENT SYSTEMS",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer - Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "INSTRUMENT SYSTEMS"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer - Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the conversion performed by a digital air data computer (DADC) make possible?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pitot pressure is converted directly into hydraulic pressure, which is then used to drive the aircraft flight control actuators in flight"
+   },
+   {
+    "id": "B",
+    "text": "Sensed air pressures are converted into digital values, which the computer can manipulate to output accurate information compensated for the factors affecting pressure measurement"
+   },
+   {
+    "id": "C",
+    "text": "Static pressure is converted into an AC voltage that is used to spin the rotors of the gyroscopic flight instruments on the panel"
+   },
+   {
+    "id": "D",
+    "text": "Total pressure is converted into fuel flow data and supplied directly to the engine indicating instruments in the flight deck"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Air Data Computers (ADC) & Digital Air Data Computers (DADC)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Modern aircraft utilize digital air data computers (DADC). The conversion of sensed air pressures into digital values makes them more easily manipulated by the computer to output accurate information that has compensated for the factors that can cause inaccurate pressure altitude and airspeed indications. The computed data is distributed to aircraft systems and the flight deck displays using a digital data bus.",
+   "whyOthersAreWrong": {
+    "A": "The DADC outputs digital data on a data bus; it does not generate hydraulic pressure for flight controls.",
+    "C": "Gyro instruments are powered by vacuum or electricity as instruments in their own right, not by a DADC conversion of static pressure.",
+    "D": "Fuel flow is an engine parameter measured by its own sensors, not derived from total pressure by the ADC."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-281-502",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "INSTRUMENT SYSTEMS",
+  "tcTopicCode": "28.1",
+  "tcTopicTitle": "Air Data Computer - Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "INSTRUMENT SYSTEMS"
+   },
+   {
+    "code": "28.1",
+    "title": "Air Data Computer - Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about modern digital air data computer units is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In general, solid-state technology is more reliable, and modern units are small and lightweight"
+   },
+   {
+    "id": "B",
+    "text": "Modern ADCs are large mechanical computers that are driven by the aircraft vacuum system for their operation"
+   },
+   {
+    "id": "C",
+    "text": "An air data computer can only be installed on aircraft that are fitted with pneumatic gyro instruments"
+   },
+   {
+    "id": "D",
+    "text": "Solid-state ADC units require pendulous vane erection systems, in the same way as pneumatic gyroscopes"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.1",
+    "locator": "TP 14038E AV 28.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 10 - Air Data Computers (ADC) & Digital Air Data Computers (DADC)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook notes that, in general, solid-state technology is more reliable and modern units are small and lightweight - one reason digital air data computers are common on high-performance aircraft, where they simplify the pitot-static system while supplying compensated data to many users.",
+   "whyOthersAreWrong": {
+    "B": "Modern ADCs are solid-state electronic units, not vacuum-driven mechanical computers.",
+    "C": "ADCs serve electronic and conventional displays alike; they are not limited to pneumatic-gyro aircraft.",
+    "D": "Pendulous vane erection belongs to pneumatic gyros; it has nothing to do with a solid-state ADC."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

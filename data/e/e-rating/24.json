@@ -1359,5 +1359,573 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-244-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How is the GPS space segment described in the avionics handbook composed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "24 satellites (21 active and 3 spares) in six separate orbital planes"
+   },
+   {
+    "id": "B",
+    "text": "24 satellites in a single geostationary orbital plane, positioned directly above the equator at all times"
+   },
+   {
+    "id": "C",
+    "text": "12 satellites (9 active and 3 spares) in three orbital planes at about 6,000 miles above the Earth"
+   },
+   {
+    "id": "D",
+    "text": "30 satellites in six orbital planes, all of them active, with no spare satellites held in reserve"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Global Positioning System (GPS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The space segment consists of 24 satellites - 21 active and 3 spares - in six separate planes of orbit about 12,625 miles above the Earth, positioned so that at least four are a minimum of 15 degrees above the horizon anywhere on Earth.",
+   "whyOthersAreWrong": {
+    "B": "Geostationary orbit describes the WAAS correction satellites, not the GPS constellation itself.",
+    "C": "The constellation totals 24 satellites, not 12, and uses six orbital planes, not three.",
+    "D": "Only 21 of the 24 satellites are active; 3 are spares."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-502",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the Wide Area Augmentation System (WAAS), how do position corrections reach a WAAS-enabled aircraft receiver?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The GPS satellites themselves recalculate and correct their own signals with no ground involvement"
+   },
+   {
+    "id": "B",
+    "text": "Ground stations forward errors to master stations, and corrections are broadcast to the aircraft via geostationary satellites"
+   },
+   {
+    "id": "C",
+    "text": "Corrections are uplinked to the aircraft by VOR ground stations on the navigation frequency"
+   },
+   {
+    "id": "D",
+    "text": "The aircraft receiver computes all corrections internally from a stored terrain database"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Wide Area Augmentation System (WAAS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Approximately 25 precisely surveyed WAAS ground stations receive GPS signals and forward position errors to two master ground stations. The analysed correction instructions are sent to communication satellites in geostationary orbit, which broadcast GPS-like signals that WAAS-enabled receivers use to correct their position, reducing errors to about 1-3 metres laterally and vertically.",
+   "whyOthersAreWrong": {
+    "A": "WAAS depends on its ground station network and master stations; the GPS satellites do not correct themselves.",
+    "C": "VOR stations play no part in WAAS; corrections arrive via geostationary satellites.",
+    "D": "The corrections are computed on the ground and broadcast to the aircraft, not generated from an onboard terrain database."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-503",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What makes an inertial navigation system (INS) fundamentally different from radio navigation systems such as VOR or GPS?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It derives position only from satellite ranging signals received through its roof-mounted antenna"
+   },
+   {
+    "id": "B",
+    "text": "It requires continuous signals from at least two ground transmitters to compute its position by triangulation"
+   },
+   {
+    "id": "C",
+    "text": "It is self-contained: it derives position from measured accelerations, given a known starting point, with no radio input"
+   },
+   {
+    "id": "D",
+    "text": "It can only operate when slaved to a magnetic compass and a VOR receiver for its heading reference"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Inertial Navigation System (INS)/Inertial Reference System (IRS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "An INS is a self-contained system that does not require input radio signals from a ground navigation facility or transmitter. It derives attitude, velocity and direction from measurement of the aircraft's accelerations, given a known starting point entered while the aircraft is stationary on the ground (initializing), and continuously updates position by calculation.",
+   "whyOthersAreWrong": {
+    "A": "Satellite ranging describes GPS, not inertial navigation.",
+    "B": "Requiring ground transmitter signals describes radio navigation, the opposite of the INS principle.",
+    "D": "An INS needs no compass or VOR slaving; its accelerometers and computer generate the position."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-242-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+  "tcTopicCode": "24.2",
+  "tcTopicTitle": "Antennas - Theory, construction, installation and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+   },
+   {
+    "code": "24.2",
+    "title": "Antennas - Theory, construction, installation and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During weather radar maintenance, why may the radome covering the radar antenna only be painted with approved paint, and what is the purpose of the grounding strips fitted to many radomes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Approved paint increases the transmitted radar pulse power; the strips tune the antenna precisely to 9.375 GHz"
+   },
+   {
+    "id": "B",
+    "text": "Any exterior paint may be used if it is non-metallic; the strips are reinforcement against bird strikes"
+   },
+   {
+    "id": "C",
+    "text": "Approved paint prevents ice formation on the dome surface; the strips measure static pressure for the air data system"
+   },
+   {
+    "id": "D",
+    "text": "Approved paint lets the radio signals pass unobstructed; the strips conduct lightning and static away from the dome"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.2",
+    "locator": "TP 14038E AV 24.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Weather Radar",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The radome must only be painted with approved paint to allow the radio signals to pass unobstructed. Many radomes also contain grounding strips to conduct lightning strikes and static away from the dome.",
+   "whyOthersAreWrong": {
+    "A": "Paint does not change pulse power, and the grounding strips have nothing to do with tuning the antenna frequency.",
+    "B": "Unapproved paint can obstruct or attenuate the radar signals; the strips are electrical conductors, not decoration.",
+    "C": "The strips conduct lightning and static, not air pressure; radome paint approval is about signal transparency, not ice protection."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V02"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-245-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+  "tcTopicCode": "24.5",
+  "tcTopicTitle": "Radio altimeter systems - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+   },
+   {
+    "code": "24.5",
+    "title": "Radio altimeter systems - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a radio altimeter transceiver determine the height shown on its display?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It compares total pressure with static pressure from the pitot-static system and displays height above sea level"
+   },
+   {
+    "id": "B",
+    "text": "It measures the elapsed time the signal travelled and the frequency modulation that occurred, and displays height above the terrain (AGL)"
+   },
+   {
+    "id": "C",
+    "text": "It measures the phase difference between two ground station signals and displays pressure altitude on the altimeter"
+   },
+   {
+    "id": "D",
+    "text": "It times a VHF voice transmission between the aircraft and the tower and converts the measured delay into height"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.5",
+    "locator": "TP 14038E AV 24.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Radio Altimeter",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The radio altimeter signal strikes surface features and bounces back to a second antenna. The transceiver processes the return by measuring the elapsed time the signal travelled and the frequency modulation that occurred. The display indicates height above the terrain, also known as above ground level (AGL).",
+   "whyOthersAreWrong": {
+    "A": "Comparing total and static pressure is the principle of pressure instruments, not of the radio altimeter.",
+    "C": "Phase comparison of ground station signals describes VOR bearing measurement, not radio altitude.",
+    "D": "No voice transmission is involved; the altimeter uses its own transmitted and reflected radio signal."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V03"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-246-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+  "tcTopicCode": "24.6",
+  "tcTopicTitle": "Weather radar - Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+   },
+   {
+    "code": "24.6",
+    "title": "Weather radar - Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an airborne weather radar, what does the duplexer in the transceiver do immediately after each transmitted pulse?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It switches the antenna to receive for about 2,500 microseconds after a pulse of approximately 1 microsecond"
+   },
+   {
+    "id": "B",
+    "text": "It switches the transmitter to a second antenna so that two pulses can be sent at the same time for a stronger return"
+   },
+   {
+    "id": "C",
+    "text": "It converts the transmitted pulse from 9.375 GHz down to 5.44 GHz so the receiver can process the weather returns"
+   },
+   {
+    "id": "D",
+    "text": "It blocks the receiver permanently while the radar remains in transmit mode, to protect the receiver crystals"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.6",
+    "locator": "TP 14038E AV 24.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Weather Radar",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Weather radar pulses of approximately 1 micro-second in length are transmitted forward from a directional antenna. A duplexer in the radar transceiver switches the antenna to receive for about 2,500 micro seconds after a pulse, so the same antenna serves both transmission and reception.",
+   "whyOthersAreWrong": {
+    "B": "The duplexer alternates one antenna between transmit and receive; it does not enable simultaneous transmission from two antennas.",
+    "C": "No frequency conversion between 9.375 GHz and 5.44 GHz is performed by the duplexer; both are examples of weather radar frequencies in the SHF range.",
+    "D": "The receiver is only isolated during the brief transmitted pulse; the duplexer then connects it to the antenna to listen for returns."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V03"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-248-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+  "tcTopicCode": "24.8",
+  "tcTopicTitle": "Ground Proximity Warning System - Theory, components and inspection/calibration",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+   },
+   {
+    "code": "24.8",
+    "title": "Ground Proximity Warning System - Theory, components and inspection/calibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "According to the avionics handbook, what is the stated function of a ground proximity warning system (GPWS) installation on a large aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It automatically flies the aircraft away from the terrain using the autopilot, without any crew action required"
+   },
+   {
+    "id": "B",
+    "text": "It displays a colour terrain map on the navigation display, generated from a satellite terrain database"
+   },
+   {
+    "id": "C",
+    "text": "It records each terrain encounter on the flight data recorder so the event can be analysed after landing"
+   },
+   {
+    "id": "D",
+    "text": "It uses radio altimeter information to aurally alert the crew of potentially dangerous proximity to the terrain below"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.8",
+    "locator": "TP 14038E AV 24.8",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Radio Altimeter",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The handbook states only the basic principle: large aircraft may incorporate radio altimeter information into a ground proximity warning system (GPWS), which aurally alerts the crew of potentially dangerous proximity to the terrain below the aircraft. No warning modes are described in the source text.",
+   "whyOthersAreWrong": {
+    "A": "GPWS alerts the crew; it does not itself command the autopilot to fly the aircraft away from terrain.",
+    "B": "A terrain database display describes enhanced/terrain-awareness functions that the source passage does not state for GPWS.",
+    "C": "Recording is the function of the flight data recorder, not of GPWS."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V03"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-2410-501",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "NAVIGATION AND COMMUNICATION SYSTEMS",
+  "tcTopicCode": "24.10",
+  "tcTopicTitle": "TCAS - Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "NAVIGATION AND COMMUNICATION SYSTEMS"
+   },
+   {
+    "code": "24.10",
+    "title": "TCAS - Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A TCAS installation interrogates the transponders of nearby aircraft and receives their replies. Which frequency pair is used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Interrogation on 1090 MHz and replies on 1030 MHz"
+   },
+   {
+    "id": "B",
+    "text": "Interrogation and replies both on 1575.42 MHz"
+   },
+   {
+    "id": "C",
+    "text": "Interrogation on 1030 MHz and replies on 1090 MHz"
+   },
+   {
+    "id": "D",
+    "text": "Interrogation on 406.025 MHz and replies on 121.5 MHz"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "TP 14038E AV 24.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "",
+    "locator": "FAA-H-8083-31B, Chapter 11 - Traffic Collision Avoidance Systems (TCAS)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The transponder of an aircraft with TCAS interrogates the transponders of other aircraft nearby using SSR technology (Mode C and Mode S) with a 1030 MHz signal. Interrogated aircraft transponders reply with an encoded 1090 MHz signal that allows the TCAS computer to display the position and altitude of each aircraft.",
+   "whyOthersAreWrong": {
+    "A": "The pair is reversed: 1030 MHz is the interrogation and 1090 MHz is the reply.",
+    "B": "1575.42 MHz is the GPS L1 civil aviation frequency, not a transponder frequency.",
+    "D": "406.025 MHz is the ELT satellite alerting frequency and 121.5 MHz is the emergency frequency; neither is used for TCAS interrogation."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V03"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]
