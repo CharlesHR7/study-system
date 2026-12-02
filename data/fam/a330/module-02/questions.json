@@ -21,10 +21,6 @@
   "stem": "Which combination is a normal shape for a cockpit-effect report?",
   "options": [
    {
-    "id": "A",
-    "text": "A warning/malfunction plus a CMS fault message"
-   },
-   {
     "id": "B",
     "text": "Only a verbal report from the crew"
    },
@@ -35,6 +31,10 @@
    {
     "id": "D",
     "text": "A warning alone is the only valid report"
+   },
+   {
+    "id": "A",
+    "text": "A warning/malfunction plus a CMS fault message"
    }
   ],
   "correctOptionId": "A",
@@ -89,12 +89,12 @@
     "text": "Only the ECAM warning texts"
    },
    {
-    "id": "B",
-    "text": "ECAM warnings if any, fault messages with their source, ATA references and the identifiers list — access to the fault list in the TSM"
-   },
-   {
     "id": "C",
     "text": "A list of parts to replace automatically"
+   },
+   {
+    "id": "B",
+    "text": "ECAM warnings if any, fault messages with their source, ATA references and the identifiers list — access to the fault list in the TSM"
    },
    {
     "id": "D",
@@ -149,12 +149,12 @@
   "stem": "The PFR printout is not available. How can its information be retrieved?",
   "options": [
    {
-    "id": "A",
-    "text": "It cannot be retrieved at all"
-   },
-   {
     "id": "B",
     "text": "Through the MCDU, in normal mode or interactive mode"
+   },
+   {
+    "id": "A",
+    "text": "It cannot be retrieved at all"
    },
    {
     "id": "C",
@@ -218,12 +218,12 @@
     "text": "Normal mode is ground only; interactive mode is in flight"
    },
    {
-    "id": "B",
-    "text": "Normal mode records fault messages and warnings; interactive mode, ground only, retrieves troubleshooting data and initiates tests"
-   },
-   {
     "id": "C",
     "text": "They are the same mode with two names"
+   },
+   {
+    "id": "B",
+    "text": "Normal mode records fault messages and warnings; interactive mode, ground only, retrieves troubleshooting data and initiates tests"
    },
    {
     "id": "D",
@@ -282,16 +282,16 @@
     "text": "As soon as ground power is connected"
    },
    {
-    "id": "B",
-    "text": "When one engine has been running for 180 seconds with the flight number inserted, or when speed exceeds 80 knots"
-   },
-   {
     "id": "C",
     "text": "When the parking brake is released"
    },
    {
     "id": "D",
     "text": "At takeoff gear retraction"
+   },
+   {
+    "id": "B",
+    "text": "When one engine has been running for 180 seconds with the flight number inserted, or when speed exceeds 80 knots"
    }
   ],
   "correctOptionId": "B",
@@ -470,12 +470,12 @@
   "stem": "What connection does a type 2 system have to the CMC?",
   "options": [
    {
-    "id": "A",
-    "text": "ARINC 429 input and output buses"
-   },
-   {
     "id": "B",
     "text": "An ARINC 429 output bus, with the test signal as a discrete input"
+   },
+   {
+    "id": "A",
+    "text": "ARINC 429 input and output buses"
    },
    {
     "id": "C",
@@ -538,12 +538,12 @@
     "text": "Sending a 48-character failure message"
    },
    {
-    "id": "B",
-    "text": "A discrete output that indicates the system status — it sends no failure messages"
-   },
-   {
     "id": "C",
     "text": "Storing 64 flights of history"
+   },
+   {
+    "id": "B",
+    "text": "A discrete output that indicates the system status — it sends no failure messages"
    },
    {
     "id": "D",
@@ -598,12 +598,12 @@
   "stem": "In normal mode, when do type 2 systems memorize failure messages?",
   "options": [
    {
-    "id": "A",
-    "text": "At all times on ground and in flight"
-   },
-   {
     "id": "B",
     "text": "Only when the aircraft is airborne — landing gear not compressed"
+   },
+   {
+    "id": "A",
+    "text": "At all times on ground and in flight"
    },
    {
     "id": "C",
@@ -666,12 +666,12 @@
     "text": "Class 3"
    },
    {
-    "id": "B",
-    "text": "Class 1"
-   },
-   {
     "id": "C",
     "text": "Class 2"
+   },
+   {
+    "id": "B",
+    "text": "Class 1"
    },
    {
     "id": "D",
@@ -730,12 +730,12 @@
     "text": "They are never identified anywhere"
    },
    {
-    "id": "B",
-    "text": "Some affected systems are identified on the ECAM STATUS page, and maintenance identifies them on the post-flight report"
-   },
-   {
     "id": "C",
     "text": "Only in the class 3 report"
+   },
+   {
+    "id": "B",
+    "text": "Some affected systems are identified on the ECAM STATUS page, and maintenance identifies them on the post-flight report"
    },
    {
     "id": "D",
@@ -982,12 +982,12 @@
   "stem": "A CMS message reads 'LRU (FIN) SPLY'. What has been identified?",
   "options": [
    {
-    "id": "A",
-    "text": "A wiring failure"
-   },
-   {
     "id": "B",
     "text": "A supply loss to the LRU, identified without ambiguity"
+   },
+   {
+    "id": "A",
+    "text": "A wiring failure"
    },
    {
     "id": "C",
@@ -1046,12 +1046,12 @@
   "stem": "In an ambiguous-fault message, what do the '/' separators and the order mean?",
   "options": [
    {
-    "id": "A",
-    "text": "The parts are all faulty, in no order"
-   },
-   {
     "id": "B",
     "text": "Up to three possible failures are listed in most-probable order, separated by '/', and only one component is effectively responsible"
+   },
+   {
+    "id": "A",
+    "text": "The parts are all faulty, in no order"
    },
    {
     "id": "C",
@@ -1114,16 +1114,16 @@
     "text": "The last suspected component"
    },
    {
-    "id": "B",
-    "text": "The first suspected component"
-   },
-   {
     "id": "C",
     "text": "No component — ATA references are omitted"
    },
    {
     "id": "D",
     "text": "The CMC itself"
+   },
+   {
+    "id": "B",
+    "text": "The first suspected component"
    }
   ],
   "correctOptionId": "B",
@@ -1178,16 +1178,16 @@
     "text": "The last 10 flights"
    },
    {
-    "id": "B",
-    "text": "The last 63 previous flights"
-   },
-   {
     "id": "C",
     "text": "The last 64 flights"
    },
    {
     "id": "D",
     "text": "Only the last flight"
+   },
+   {
+    "id": "B",
+    "text": "The last 63 previous flights"
    }
   ],
   "correctOptionId": "B",

@@ -21,10 +21,6 @@
   "stem": "Which surfaces/areas are protected by hot (pneumatic) air anti-icing?",
   "options": [
    {
-    "id": "A",
-    "text": "The two engine intakes and slats 3, 4 and 5"
-   },
-   {
     "id": "B",
     "text": "All slats and the windshields"
    },
@@ -35,6 +31,10 @@
    {
     "id": "D",
     "text": "The radome"
+   },
+   {
+    "id": "A",
+    "text": "The two engine intakes and slats 3, 4 and 5"
    }
   ],
   "correctOptionId": "A",
@@ -149,16 +149,16 @@
   "stem": "Anti-ice indications appear on:",
   "options": [
    {
+    "id": "C",
+    "text": "The EWD (upper ECAM display)"
+   },
+   {
     "id": "A",
     "text": "The refuel panel"
    },
    {
     "id": "B",
     "text": "The DDRMI"
-   },
-   {
-    "id": "C",
-    "text": "The EWD (upper ECAM display)"
    },
    {
     "id": "D",
@@ -221,12 +221,12 @@
     "text": "Measuring wing temperature"
    },
    {
-    "id": "C",
-    "text": "Counting water droplets"
-   },
-   {
     "id": "D",
     "text": "A reduction in their vibration"
+   },
+   {
+    "id": "C",
+    "text": "Counting water droplets"
    }
   ],
   "correctOptionId": "D",
@@ -276,12 +276,12 @@
   "stem": "The wing anti-ice ground test is limited to a maximum of:",
   "options": [
    {
-    "id": "A",
-    "text": "30 seconds"
-   },
-   {
     "id": "B",
     "text": "5 minutes"
+   },
+   {
+    "id": "A",
+    "text": "30 seconds"
    },
    {
     "id": "C",
@@ -344,16 +344,16 @@
     "text": "Only the leaking wing's valve closes"
    },
    {
-    "id": "B",
-    "text": "The wing anti-ice control valves close automatically on both wings"
-   },
-   {
     "id": "C",
     "text": "The system increases pressure"
    },
    {
     "id": "D",
     "text": "A class 3 message only is generated"
+   },
+   {
+    "id": "B",
+    "text": "The wing anti-ice control valves close automatically on both wings"
    }
   ],
   "correctOptionId": "B",
@@ -476,12 +476,12 @@
     "text": "Five tanks, 6,000 kg"
    },
    {
-    "id": "C",
-    "text": "Seven tanks, 18,500 kg"
-   },
-   {
     "id": "D",
     "text": "Five tanks, about 18,500 kg total"
+   },
+   {
+    "id": "C",
+    "text": "Seven tanks, 18,500 kg"
    }
   ],
   "correctOptionId": "D",
@@ -532,10 +532,6 @@
   "stem": "Collector cells are located:",
   "options": [
    {
-    "id": "A",
-    "text": "Only in the inner tanks"
-   },
-   {
     "id": "B",
     "text": "In every tank"
    },
@@ -546,6 +542,10 @@
    {
     "id": "D",
     "text": "Only in the outer tanks"
+   },
+   {
+    "id": "A",
+    "text": "Only in the inner tanks"
    }
   ],
   "correctOptionId": "A",
@@ -728,16 +728,16 @@
     "text": "Electric motors in each tank"
    },
    {
+    "id": "D",
+    "text": "The Bernoulli principle, driven by fuel pressure - the fuel itself creates the suction"
+   },
+   {
     "id": "B",
     "text": "Hydraulic pressure from Green"
    },
    {
     "id": "C",
     "text": "Bleed air pressure"
-   },
-   {
-    "id": "D",
-    "text": "The Bernoulli principle, driven by fuel pressure - the fuel itself creates the suction"
    }
   ],
   "correctOptionId": "D",
@@ -788,16 +788,16 @@
   "stem": "The refuel panel normally requires what to operate?",
   "options": [
    {
-    "id": "A",
-    "text": "AC power"
-   },
-   {
     "id": "B",
     "text": "No power at all"
    },
    {
     "id": "C",
     "text": "Only hydraulic pressure"
+   },
+   {
+    "id": "A",
+    "text": "AC power"
    },
    {
     "id": "D",
@@ -852,12 +852,12 @@
   "stem": "On BATT POWER selection, energising the refuel panel can take up to:",
   "options": [
    {
-    "id": "A",
-    "text": "Seven seconds"
-   },
-   {
     "id": "B",
     "text": "Seven minutes"
+   },
+   {
+    "id": "A",
+    "text": "Seven seconds"
    },
    {
     "id": "C",
@@ -916,16 +916,16 @@
   "stem": "There are how many fuel measuring sticks in total, and what is the minimum for a check?",
   "options": [
    {
+    "id": "C",
+    "text": "Nine total (three per inner tank); minimum one per tank - five"
+   },
+   {
     "id": "A",
     "text": "Five total; minimum five"
    },
    {
     "id": "B",
     "text": "Nine total; minimum nine"
-   },
-   {
-    "id": "C",
-    "text": "Nine total (three per inner tank); minimum one per tank - five"
    },
    {
     "id": "D",
@@ -980,6 +980,10 @@
   "stem": "During neo refuelling, why must MODE SEL be in AUTO?",
   "options": [
    {
+    "id": "D",
+    "text": "In MAN, automatic transfer between tanks does not occur and a tank can overfill"
+   },
+   {
     "id": "A",
     "text": "MAN is faster and overfills by design"
    },
@@ -990,10 +994,6 @@
    {
     "id": "C",
     "text": "MODE SEL has no effect on refuelling"
-   },
-   {
-    "id": "D",
-    "text": "In MAN, automatic transfer between tanks does not occur and a tank can overfill"
    }
   ],
   "correctOptionId": "D",
@@ -1044,12 +1044,12 @@
   "stem": "A fuel imbalance message appears when the difference between tanks exceeds about:",
   "options": [
    {
-    "id": "A",
-    "text": "1,500 kg"
-   },
-   {
     "id": "B",
     "text": "150 kg"
+   },
+   {
+    "id": "A",
+    "text": "1,500 kg"
    },
    {
     "id": "C",
@@ -1112,16 +1112,16 @@
     "text": "Removing all fuel vapour"
    },
    {
-    "id": "B",
-    "text": "Removing oxygen so flammable vapour cannot form - breaking the fire triangle"
-   },
-   {
     "id": "C",
     "text": "Heating the fuel"
    },
    {
     "id": "D",
     "text": "Pressurising the tank with air"
+   },
+   {
+    "id": "B",
+    "text": "Removing oxygen so flammable vapour cannot form - breaking the fire triangle"
    }
   ],
   "correctOptionId": "B",
@@ -1171,16 +1171,16 @@
   "stem": "On the A320neo in the source, FTIS is applied to:",
   "options": [
    {
+    "id": "C",
+    "text": "The centre tank only"
+   },
+   {
     "id": "A",
     "text": "All five tanks"
    },
    {
     "id": "B",
     "text": "The outer tanks only"
-   },
-   {
-    "id": "C",
-    "text": "The centre tank only"
    },
    {
     "id": "D",

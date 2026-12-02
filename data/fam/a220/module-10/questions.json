@@ -25,12 +25,12 @@
     "text": "Cabin air is compressed by the packs and blown back into the cabin"
    },
    {
-    "id": "B",
-    "text": "Hot pressurized bleed air from the engines or APU is cooled by the packs to the required temperature"
-   },
-   {
     "id": "C",
     "text": "Outside ram air is heated by the packs and supplied directly to the cabin"
+   },
+   {
+    "id": "B",
+    "text": "Hot pressurized bleed air from the engines or APU is cooled by the packs to the required temperature"
    },
    {
     "id": "D",
@@ -149,12 +149,12 @@
   "stem": "The flight deck zone asks for the coldest temperature of the three zones. How do the other zones reach their warmer selected temperatures?",
   "options": [
    {
-    "id": "A",
-    "text": "Their packs run warmer than the flight deck pack"
-   },
-   {
     "id": "B",
     "text": "The packs are controlled to the lowest temperature demanded, and trim air valves add hot bleed air to the warmer zones"
+   },
+   {
+    "id": "A",
+    "text": "Their packs run warmer than the flight deck pack"
    },
    {
     "id": "C",
@@ -213,16 +213,16 @@
   "stem": "With the A220 parked on the ground, what is the normal position of the outflow valve (OFV)?",
   "options": [
    {
+    "id": "C",
+    "text": "Fully open, so cabin pressure equals atmospheric pressure and the doors can be opened safely"
+   },
+   {
     "id": "A",
     "text": "Fully closed, to keep dust out of the cabin"
    },
    {
     "id": "B",
     "text": "Slightly open, as in flight"
-   },
-   {
-    "id": "C",
-    "text": "Fully open, so cabin pressure equals atmospheric pressure and the doors can be opened safely"
    },
    {
     "id": "D",
@@ -341,12 +341,12 @@
   "stem": "You are about to do maintenance that involves the environmental control system, with a risk the aircraft could be pressurized. Which precaution does the chapter require?",
   "options": [
    {
-    "id": "A",
-    "text": "Select pressurization to MANUAL before starting work"
-   },
-   {
     "id": "B",
     "text": "Make sure at least one door is open, to prevent accidental pressurization"
+   },
+   {
+    "id": "A",
+    "text": "Select pressurization to MANUAL before starting work"
    },
    {
     "id": "C",
@@ -409,16 +409,16 @@
     "text": "The flaps, with electrical heating elements"
    },
    {
-    "id": "B",
-    "text": "The outboard slats, with hot bleed air ducted through piccolo tubes inside the slat"
-   },
-   {
     "id": "C",
     "text": "The whole wing, with hot air blown over the upper surface"
    },
    {
     "id": "D",
     "text": "The winglets, with heated de-icing fluid"
+   },
+   {
+    "id": "B",
+    "text": "The outboard slats, with hot bleed air ducted through piccolo tubes inside the slat"
    }
   ],
   "correctOptionId": "B",
@@ -473,12 +473,12 @@
     "text": "From the APU bleed air system"
    },
    {
-    "id": "B",
-    "text": "From the wing anti-ice piccolo tubes"
-   },
-   {
     "id": "C",
     "text": "From the 6th stage of the engine high-pressure compressor"
+   },
+   {
+    "id": "B",
+    "text": "From the wing anti-ice piccolo tubes"
    },
    {
     "id": "D",
@@ -537,16 +537,16 @@
     "text": "By selecting the WING switch to ON - the valves then use APU air"
    },
    {
-    "id": "B",
-    "text": "By opening the cross-bleed valve, so the operating engine supplies bleed air to both wing anti-ice valves"
-   },
-   {
     "id": "C",
     "text": "By using the recirculation fan to move hot air to the dead side"
    },
    {
     "id": "D",
     "text": "It cannot be done - each wing can only ever use its own engine"
+   },
+   {
+    "id": "B",
+    "text": "By opening the cross-bleed valve, so the operating engine supplies bleed air to both wing anti-ice valves"
    }
   ],
   "correctOptionId": "B",
@@ -601,16 +601,16 @@
     "text": "It still waits for the ice detectors before operating"
    },
    {
-    "id": "B",
-    "text": "It operates regardless of icing conditions"
-   },
-   {
     "id": "C",
     "text": "It operates only on the ground"
    },
    {
     "id": "D",
     "text": "It shuts down the cowl anti-ice systems"
+   },
+   {
+    "id": "B",
+    "text": "It operates regardless of icing conditions"
    }
   ],
   "correctOptionId": "B",
@@ -661,16 +661,16 @@
   "stem": "On the ground, you select the PROBE HEAT pushbutton to check the probe heaters. What happens?",
   "options": [
    {
-    "id": "A",
-    "text": "The ADSP and TAT heaters run for 2 minutes, then switch off automatically"
-   },
-   {
     "id": "B",
     "text": "All probe heaters run continuously until the pushbutton is pressed again"
    },
    {
     "id": "C",
     "text": "Only the AOA vane heaters run, for 10 minutes"
+   },
+   {
+    "id": "A",
+    "text": "The ADSP and TAT heaters run for 2 minutes, then switch off automatically"
    },
    {
     "id": "D",
@@ -793,16 +793,16 @@
     "text": "There is one detector, switched on by the crew before entering icing conditions"
    },
    {
-    "id": "B",
-    "text": "There are two independent detectors on the forward fuselage, powered whenever AC power is on the aircraft"
-   },
-   {
     "id": "C",
     "text": "The detectors are installed inside the wing slats"
    },
    {
     "id": "D",
     "text": "The detectors only work when the WING switch is at ON"
+   },
+   {
+    "id": "B",
+    "text": "There are two independent detectors on the forward fuselage, powered whenever AC power is on the aircraft"
    }
   ],
   "correctOptionId": "B",
@@ -853,12 +853,12 @@
   "stem": "During a transit, where can the crew oxygen quantity be checked?",
   "options": [
    {
-    "id": "A",
-    "text": "Only by removing the bottle and weighing it"
-   },
-   {
     "id": "B",
     "text": "On EICAS, at the ground service panel, or directly at the bottle"
+   },
+   {
+    "id": "A",
+    "text": "Only by removing the bottle and weighing it"
    },
    {
     "id": "C",
@@ -921,16 +921,16 @@
     "text": "It shows the bottle pressure in psi"
    },
    {
-    "id": "B",
-    "text": "It indicates that an overpressure has discharged the bottle contents overboard"
-   },
-   {
     "id": "C",
     "text": "It shows that the masks have been deployed"
    },
    {
     "id": "D",
     "text": "It indicates the oxygen service panel is open"
+   },
+   {
+    "id": "B",
+    "text": "It indicates that an overpressure has discharged the bottle contents overboard"
    }
   ],
   "correctOptionId": "B",
@@ -985,12 +985,12 @@
     "text": "About 10,000 ft (3,048 m)"
    },
    {
-    "id": "B",
-    "text": "About 14,826 ft (4,519 m)"
-   },
-   {
     "id": "C",
     "text": "About 25,000 ft (7,620 m)"
+   },
+   {
+    "id": "B",
+    "text": "About 14,826 ft (4,519 m)"
    },
    {
     "id": "D",
@@ -1109,16 +1109,16 @@
   "stem": "Which areas of the A220 have fire and overheat detection (as opposed to smoke detection)?",
   "options": [
    {
-    "id": "A",
-    "text": "Engines, APU and main wheel wells"
-   },
-   {
     "id": "B",
     "text": "Cargo compartments and lavatories"
    },
    {
     "id": "C",
     "text": "Equipment bays and cargo compartments"
+   },
+   {
+    "id": "A",
+    "text": "Engines, APU and main wheel wells"
    },
    {
     "id": "D",
@@ -1237,12 +1237,12 @@
   "stem": "How does the engine fire extinguishing system use its two fire bottles?",
   "options": [
    {
-    "id": "A",
-    "text": "Each bottle is dedicated to one engine and cannot be used for the other"
-   },
-   {
     "id": "B",
     "text": "Each bottle has two discharge heads and can be discharged into either engine"
+   },
+   {
+    "id": "A",
+    "text": "Each bottle is dedicated to one engine and cannot be used for the other"
    },
    {
     "id": "C",

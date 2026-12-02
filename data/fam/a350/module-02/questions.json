@@ -25,12 +25,12 @@
     "text": "Four"
    },
    {
-    "id": "B",
-    "text": "Five"
-   },
-   {
     "id": "C",
     "text": "Six"
+   },
+   {
+    "id": "B",
+    "text": "Five"
    },
    {
     "id": "D",
@@ -85,12 +85,12 @@
   "stem": "In the typical A350 fuselage structure, the skin panels, frames and stringers are made of:",
   "options": [
    {
-    "id": "A",
-    "text": "Skin panels of aluminum, frames of steel, stringers of titanium"
-   },
-   {
     "id": "B",
     "text": "Skin panels of CFRP, frames of CFRP and titanium, stringers of CFRP"
+   },
+   {
+    "id": "A",
+    "text": "Skin panels of aluminum, frames of steel, stringers of titanium"
    },
    {
     "id": "C",
@@ -149,12 +149,12 @@
   "stem": "The forward, center and rear fuselage sections are each made of:",
   "options": [
    {
-    "id": "A",
-    "text": "Four shells/panels"
-   },
-   {
     "id": "B",
     "text": "Two shells/panels"
+   },
+   {
+    "id": "A",
+    "text": "Four shells/panels"
    },
    {
     "id": "C",
@@ -277,10 +277,6 @@
   "stem": "On a composite structure, an impact such as hail, a bird strike or a dropped tool can lead to:",
   "options": [
    {
-    "id": "A",
-    "text": "Delamination between plies, disbonding from a sandwich core, or a combination of delaminations and cracks"
-   },
-   {
     "id": "B",
     "text": "Only a surface scratch, with no internal effect"
    },
@@ -291,6 +287,10 @@
    {
     "id": "D",
     "text": "Corrosion of the resin"
+   },
+   {
+    "id": "A",
+    "text": "Delamination between plies, disbonding from a sandwich core, or a combination of delaminations and cracks"
    }
   ],
   "correctOptionId": "A",
@@ -470,6 +470,10 @@
   "stem": "With the Slide Selector Lever in the ARMED position, the girt bar:",
   "options": [
    {
+    "id": "D",
+    "text": "Stays connected to the fuselage floor fittings, so an emergency opening pulls the slide free and it deploys"
+   },
+   {
     "id": "A",
     "text": "Disengages from the floor fittings so the slide stays with the door"
    },
@@ -480,10 +484,6 @@
    {
     "id": "C",
     "text": "Locks both door handles"
-   },
-   {
-    "id": "D",
-    "text": "Stays connected to the fuselage floor fittings, so an emergency opening pulls the slide free and it deploys"
    }
   ],
   "correctOptionId": "D",
@@ -607,12 +607,12 @@
     "text": "Out and down, manually"
    },
    {
-    "id": "C",
-    "text": "Out and up, turning on a piano hinge on the upper edge, moved by one hydraulic actuator"
-   },
-   {
     "id": "D",
     "text": "Sideways, on tracks"
+   },
+   {
+    "id": "C",
+    "text": "Out and up, turning on a piano hinge on the upper edge, moved by one hydraulic actuator"
    }
   ],
   "correctOptionId": "C",
@@ -663,12 +663,12 @@
   "stem": "The sequence mechanism of the cargo door handles makes sure that:",
   "options": [
    {
-    "id": "A",
-    "text": "No locking is done until the latch mechanism is fully latched, and no unlatching until the lock mechanism is fully unlocked"
-   },
-   {
     "id": "B",
     "text": "The door can be locked before it is latched"
+   },
+   {
+    "id": "A",
+    "text": "No locking is done until the latch mechanism is fully latched, and no unlatching until the lock mechanism is fully unlocked"
    },
    {
     "id": "C",
@@ -727,6 +727,10 @@
   "stem": "If there is no electrical or hydraulic supply available from a ground cart, a forward or aft cargo door can be operated:",
   "options": [
    {
+    "id": "D",
+    "text": "Manually with the Hydraulic Auxiliary Pump (HAP), a task needing two operators"
+   },
+   {
     "id": "A",
     "text": "By the DEOA gas cartridge"
    },
@@ -737,10 +741,6 @@
    {
     "id": "C",
     "text": "Only after removing the actuator"
-   },
-   {
-    "id": "D",
-    "text": "Manually with the Hydraulic Auxiliary Pump (HAP), a task needing two operators"
    }
   ],
   "correctOptionId": "D",
@@ -796,12 +796,12 @@
     "text": "Carry the wing bending loads"
    },
    {
-    "id": "B",
-    "text": "Seal the compartment airtight for fire containment and fire extinguishing"
-   },
-   {
     "id": "C",
     "text": "Cool the avionics bays"
+   },
+   {
+    "id": "B",
+    "text": "Seal the compartment airtight for fire containment and fire extinguishing"
    },
    {
     "id": "D",
@@ -985,16 +985,16 @@
   "stem": "The Doors and Slides Control System (DSCS) monitors:",
   "options": [
    {
-    "id": "A",
-    "text": "The position of the doors and the slide arming levers"
-   },
-   {
     "id": "B",
     "text": "Only the cargo doors"
    },
    {
     "id": "C",
     "text": "Only the cockpit door"
+   },
+   {
+    "id": "A",
+    "text": "The position of the doors and the slide arming levers"
    },
    {
     "id": "D",
@@ -1050,16 +1050,16 @@
   "stem": "The residual pressure warning at the passenger and cargo doors is given when a differential pressure of more than what value is sensed?",
   "options": [
    {
+    "id": "C",
+    "text": "2.5 mbar"
+   },
+   {
     "id": "A",
     "text": "0.5 mbar"
    },
    {
     "id": "B",
     "text": "10 mbar"
-   },
-   {
-    "id": "C",
-    "text": "2.5 mbar"
    },
    {
     "id": "D",

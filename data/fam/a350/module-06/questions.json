@@ -21,12 +21,12 @@
   "stem": "Which three tanks store fuel on the A350?",
   "options": [
    {
-    "id": "A",
-    "text": "The left wing tank, the center tank and the right wing tank"
-   },
-   {
     "id": "B",
     "text": "Two wing tanks and a tail tank"
+   },
+   {
+    "id": "A",
+    "text": "The left wing tank, the center tank and the right wing tank"
    },
    {
     "id": "C",
@@ -85,12 +85,12 @@
   "stem": "What is the function of the collector box in each wing fuel tank?",
   "options": [
    {
-    "id": "A",
-    "text": "To store reserve fuel for an ETOPS diversion"
-   },
-   {
     "id": "B",
     "text": "To keep fuel near the engine feed pumps during aircraft maneuvers, with clack valves preventing fuel from moving out of the box"
+   },
+   {
+    "id": "A",
+    "text": "To store reserve fuel for an ETOPS diversion"
    },
    {
     "id": "C",
@@ -158,12 +158,12 @@
     "text": "To feed nitrogen-enriched air into the tanks"
    },
    {
-    "id": "C",
-    "text": "To keep tank air pressure at approximately the external air pressure, preventing a large pressure difference that could damage the structure"
-   },
-   {
     "id": "D",
     "text": "To drain fuel vapour overboard during refuelling only"
+   },
+   {
+    "id": "C",
+    "text": "To keep tank air pressure at approximately the external air pressure, preventing a large pressure difference that could damage the structure"
    }
   ],
   "correctOptionId": "C",
@@ -214,6 +214,10 @@
   "stem": "Which type of water drain valve removes water from the center fuel tank?",
   "options": [
    {
+    "id": "D",
+    "text": "A remote direct water-drain valve, operated through a remote inlet"
+   },
+   {
     "id": "A",
     "text": "An automatic electric drain valve controlled by the FQMS"
    },
@@ -224,10 +228,6 @@
    {
     "id": "C",
     "text": "An indirect water-drain valve connected to the collector box"
-   },
-   {
-    "id": "D",
-    "text": "A remote direct water-drain valve, operated through a remote inlet"
    }
   ],
   "correctOptionId": "D",
@@ -278,16 +278,16 @@
   "stem": "What do the capacitance probes in the A350 fuel tanks measure?",
   "options": [
    {
-    "id": "A",
-    "text": "The height of the fuel at their locations"
-   },
-   {
     "id": "B",
     "text": "The density of the fuel directly"
    },
    {
     "id": "C",
     "text": "The fuel pressure at the tank outlet"
+   },
+   {
+    "id": "A",
+    "text": "The height of the fuel at their locations"
    },
    {
     "id": "D",
@@ -343,12 +343,12 @@
   "stem": "The fuel temperatures measured by the Probe Dual Temperature (PDT) units are used by the fuel applications to calculate:",
   "options": [
    {
-    "id": "A",
-    "text": "The fuel flow rate to the engines"
-   },
-   {
     "id": "B",
     "text": "The fuel density and permittivity in each tank"
+   },
+   {
+    "id": "A",
+    "text": "The fuel flow rate to the engines"
    },
    {
     "id": "C",
@@ -412,12 +412,12 @@
     "text": "The normal quantity calculation performed by the CPIOM fuel applications"
    },
    {
-    "id": "B",
-    "text": "A cockpit display of fuel quantity in the standby instrument system"
-   },
-   {
     "id": "C",
     "text": "A back-up quantity calculated by the TWDC Tank Signalling Processors, shown only on the Integrated Refuel Panel, with lower accuracy than the CPIOM calculation"
+   },
+   {
+    "id": "B",
+    "text": "A cockpit display of fuel quantity in the standby instrument system"
    },
    {
     "id": "D",
@@ -482,12 +482,12 @@
     "text": "The FQMS always empties the smallest tank first"
    },
    {
-    "id": "C",
-    "text": "Wing fuel is reserved for the APU only"
-   },
-   {
     "id": "D",
     "text": "The center-tank pumps supply more pressure than the wing-tank pumps, so they take priority in feeding the engines"
+   },
+   {
+    "id": "C",
+    "text": "Wing fuel is reserved for the APU only"
    }
   ],
   "correctOptionId": "D",
@@ -538,10 +538,6 @@
   "stem": "When the aircraft is electrically de-energized, the engine low-pressure shut-off valves go to:",
   "options": [
    {
-    "id": "A",
-    "text": "The open fail-safe position"
-   },
-   {
     "id": "B",
     "text": "The last commanded position, locked by the actuator brake"
    },
@@ -552,6 +548,10 @@
    {
     "id": "D",
     "text": "The closed position, to protect the engines"
+   },
+   {
+    "id": "A",
+    "text": "The open fail-safe position"
    }
   ],
   "correctOptionId": "A",
@@ -607,16 +607,16 @@
     "text": "Opens the APU isolation valve wider to compensate"
    },
    {
-    "id": "B",
-    "text": "Assumes the APU feed line is damaged, closes the APU isolation and low-pressure valves and stops the APU fuel pump"
-   },
-   {
     "id": "C",
     "text": "Switches the APU feed to the right side of the gallery"
    },
    {
     "id": "D",
     "text": "Sends a maintenance message only, and APU feed continues"
+   },
+   {
+    "id": "B",
+    "text": "Assumes the APU feed line is damaged, closes the APU isolation and low-pressure valves and stops the APU fuel pump"
    }
   ],
   "correctOptionId": "B",
@@ -671,12 +671,12 @@
     "text": "Under the center wing box"
    },
    {
-    "id": "B",
-    "text": "On the left wing leading edge"
-   },
-   {
     "id": "C",
     "text": "On the right wing leading edge, behind a hinged access panel, with an optional second coupling on the left wing"
+   },
+   {
+    "id": "B",
+    "text": "On the left wing leading edge"
    },
    {
     "id": "D",
@@ -735,16 +735,16 @@
     "text": "Pressure defuel is available on battery power only"
    },
    {
+    "id": "D",
+    "text": "Pressure defuel is not available when the aircraft is electrically energized with batteries only, and the high-level protection is inhibited during defuelling"
+   },
+   {
     "id": "B",
     "text": "During defuelling, the high-level protection stays active to protect the tanks"
    },
    {
     "id": "C",
     "text": "Suction defuel uses the aircraft pumps to push fuel out"
-   },
-   {
-    "id": "D",
-    "text": "Pressure defuel is not available when the aircraft is electrically energized with batteries only, and the high-level protection is inhibited during defuelling"
    }
   ],
   "correctOptionId": "D",
@@ -795,16 +795,16 @@
   "stem": "During a jettison, the FQMS automatically stops the operation when:",
   "options": [
    {
-    "id": "A",
-    "text": "The fuel on board decreases to a minimum value, or the gross weight equals the jettison final gross weight"
-   },
-   {
     "id": "B",
     "text": "The center tank becomes empty"
    },
    {
     "id": "C",
     "text": "The crossfeed valves close"
+   },
+   {
+    "id": "A",
+    "text": "The fuel on board decreases to a minimum value, or the gross weight equals the jettison final gross weight"
    },
    {
     "id": "D",
@@ -859,12 +859,12 @@
   "stem": "What is the function of the Inert Gas System (IGS)?",
   "options": [
    {
-    "id": "A",
-    "text": "To cool the fuel before it reaches the engines"
-   },
-   {
     "id": "B",
     "text": "To decrease the oxygen concentration in the fuel tanks for safety"
+   },
+   {
+    "id": "A",
+    "text": "To cool the fuel before it reaches the engines"
    },
    {
     "id": "C",

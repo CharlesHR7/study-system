@@ -93,12 +93,12 @@
     "text": "It reverses the fan airflow for reverse thrust"
    },
    {
-    "id": "C",
-    "text": "It slows the fan to about one third of the low-pressure spool speed"
-   },
-   {
     "id": "D",
     "text": "It speeds the fan up to match the high-pressure spool"
+   },
+   {
+    "id": "C",
+    "text": "It slows the fan to about one third of the low-pressure spool speed"
    }
   ],
   "correctOptionId": "C",
@@ -157,12 +157,12 @@
     "text": "LPC and LPT"
    },
    {
-    "id": "C",
-    "text": "Fan and LPT"
-   },
-   {
     "id": "D",
     "text": "HPC and HPT"
+   },
+   {
+    "id": "C",
+    "text": "Fan and LPT"
    }
   ],
   "correctOptionId": "D",
@@ -213,12 +213,12 @@
   "stem": "From front to back, which is the correct order of the main engine sections?",
   "options": [
    {
-    "id": "A",
-    "text": "Fan, LPC, HPC, combustor, HPT, LPT"
-   },
-   {
     "id": "B",
     "text": "Combustor, fan, HPC, LPC, HPT, LPT"
+   },
+   {
+    "id": "A",
+    "text": "Fan, LPC, HPC, combustor, HPT, LPT"
    },
    {
     "id": "C",
@@ -349,12 +349,12 @@
     "text": "It contains the engine oil tank and the FADEC computers"
    },
    {
-    "id": "C",
-    "text": "It transfers engine loads into the wing, routes fuel, air, electrical and hydraulic lines, and has fireproofing in critical areas"
-   },
-   {
     "id": "D",
     "text": "It is mainly an aerodynamic fairing with no structural role"
+   },
+   {
+    "id": "C",
+    "text": "It transfers engine loads into the wing, routes fuel, air, electrical and hydraulic lines, and has fireproofing in critical areas"
    }
   ],
   "correctOptionId": "C",
@@ -413,12 +413,12 @@
     "text": "Full automatic dual engine controller; its computer is the DSU"
    },
    {
-    "id": "C",
-    "text": "Fuel and data electronic computer; its computer is the IFPC"
-   },
-   {
     "id": "D",
     "text": "Full authority digital engine control; its computer is the EEC"
+   },
+   {
+    "id": "C",
+    "text": "Fuel and data electronic computer; its computer is the IFPC"
    }
   ],
   "correctOptionId": "D",
@@ -469,10 +469,6 @@
   "stem": "How do the thrust levers control the PW1500G?",
   "options": [
    {
-    "id": "A",
-    "text": "They send an electrical lever-angle signal to the EEC, which schedules the fuel flow — there is no mechanical linkage"
-   },
-   {
     "id": "B",
     "text": "They only work through the autothrottle; manual lever movement has no effect"
    },
@@ -483,6 +479,10 @@
    {
     "id": "D",
     "text": "They pull cables that open the fuel metering valve directly"
+   },
+   {
+    "id": "A",
+    "text": "They send an electrical lever-angle signal to the EEC, which schedules the fuel flow — there is no mechanical linkage"
    }
   ],
   "correctOptionId": "A",
@@ -537,12 +537,12 @@
     "text": "Fuel is cooled to prevent vapor locks in the metering unit"
    },
    {
-    "id": "B",
-    "text": "Hot engine oil warms the fuel so it stays above freezing at the filter, and the fuel cools the oil"
-   },
-   {
     "id": "C",
     "text": "Fuel pressure is raised to high pressure for the actuators"
+   },
+   {
+    "id": "B",
+    "text": "Hot engine oil warms the fuel so it stays above freezing at the filter, and the fuel cools the oil"
    },
    {
     "id": "D",
@@ -601,12 +601,12 @@
     "text": "Into the main gearbox filler; the level shows on a cockpit gauge only"
    },
    {
-    "id": "B",
-    "text": "Through the fan cowl quick-fill port; there is no visual check"
-   },
-   {
     "id": "C",
     "text": "Through the filler cap on top of the engine-mounted oil tank; the level shows on a sight gauge on the side of the tank"
+   },
+   {
+    "id": "B",
+    "text": "Through the fan cowl quick-fill port; there is no visual check"
    },
    {
     "id": "D",
@@ -725,10 +725,6 @@
   "stem": "During a transit, the right engine's oil quantity has dropped noticeably more than the left since the last check. What is the correct familiarization-level response?",
   "options": [
    {
-    "id": "A",
-    "text": "Top up with the approved oil, record the amount added and the final quantity, and report the higher consumption for investigation"
-   },
-   {
     "id": "B",
     "text": "Swap oil between the two engines to balance the quantities"
    },
@@ -739,6 +735,10 @@
    {
     "id": "D",
     "text": "Top up with any turbine oil available on the ramp and say nothing — small losses are always normal"
+   },
+   {
+    "id": "A",
+    "text": "Top up with the approved oil, record the amount added and the final quantity, and report the higher consumption for investigation"
    }
   ],
   "correctOptionId": "A",
@@ -854,16 +854,16 @@
   "stem": "The FAN VIB readout is not visible on EICAS during a ground run. What does that mean?",
   "options": [
    {
+    "id": "C",
+    "text": "That is normal — fan vibration is only displayed when excessive vibration is detected"
+   },
+   {
     "id": "A",
     "text": "The vibration system has failed and the run must be stopped"
    },
    {
     "id": "B",
     "text": "Vibration monitoring only works in flight"
-   },
-   {
-    "id": "C",
-    "text": "That is normal — fan vibration is only displayed when excessive vibration is detected"
    },
    {
     "id": "D",
@@ -918,6 +918,10 @@
   "stem": "At the same N1 on both engines, the right engine shows an EGT about 40 °C higher than the left, flight after flight. What is the right line-mechanic action?",
   "options": [
    {
+    "id": "D",
+    "text": "Write it up with the exact values — a persistent EGT split at equal N1 is an engine health trend to investigate, not to just watch silently"
+   },
+   {
     "id": "A",
     "text": "Swap the EGT probes between engines to see if the reading follows"
    },
@@ -928,10 +932,6 @@
    {
     "id": "C",
     "text": "Nothing — EGT differences between engines are never significant"
-   },
-   {
-    "id": "D",
-    "text": "Write it up with the exact values — a persistent EGT split at equal N1 is an engine health trend to investigate, not to just watch silently"
    }
   ],
   "correctOptionId": "D",
@@ -1047,12 +1047,12 @@
   "stem": "What prevents the thrust reversers from deploying in flight?",
   "options": [
    {
-    "id": "A",
-    "text": "The reversers can deploy in flight below 10,000 ft for descent control"
-   },
-   {
     "id": "B",
     "text": "Weight-on-wheels logic in the control chain — deployment is only enabled with the aircraft on the ground, backed by track locks on the stowed sleeves"
+   },
+   {
+    "id": "A",
+    "text": "The reversers can deploy in flight below 10,000 ft for descent control"
    },
    {
     "id": "C",
@@ -1115,12 +1115,12 @@
     "text": "White means the reversers are stowed; green means they are unlocked only"
    },
    {
-    "id": "B",
-    "text": "The colors show hydraulic pressure: white is low, green is normal"
-   },
-   {
     "id": "C",
     "text": "White means the reversers are in transition; green means they are fully deployed"
+   },
+   {
+    "id": "B",
+    "text": "The colors show hydraulic pressure: white is low, green is normal"
    },
    {
     "id": "D",
@@ -1183,12 +1183,12 @@
     "text": "An electric motor turns the fan directly"
    },
    {
-    "id": "C",
-    "text": "Hydraulic pressure turns the low-pressure spool (N1)"
-   },
-   {
     "id": "D",
     "text": "Bleed air drives an air turbine starter, which turns the high-pressure spool (N2) through the gearboxes"
+   },
+   {
+    "id": "C",
+    "text": "Hydraulic pressure turns the low-pressure spool (N1)"
    }
   ],
   "correctOptionId": "D",
@@ -1239,16 +1239,16 @@
   "stem": "Why does every automatic start begin with a short period of motoring (dry crank)?",
   "options": [
    {
-    "id": "A",
-    "text": "To even out a bowed rotor — a shaft left slightly bent by uneven cooling — before the real start"
-   },
-   {
     "id": "B",
     "text": "To charge the EEC batteries before ignition"
    },
    {
     "id": "C",
     "text": "To test the thrust reversers before engine start"
+   },
+   {
+    "id": "A",
+    "text": "To even out a bowed rotor — a shaft left slightly bent by uneven cooling — before the real start"
    },
    {
     "id": "D",
@@ -1303,12 +1303,12 @@
   "stem": "What does the APU provide to the aircraft?",
   "options": [
    {
-    "id": "A",
-    "text": "Fuel pressure for the engines and oxygen for the crew"
-   },
-   {
     "id": "B",
     "text": "Bleed air for air conditioning and main engine starting, and a backup source of electrical power"
+   },
+   {
+    "id": "A",
+    "text": "Fuel pressure for the engines and oxygen for the crew"
    },
    {
     "id": "C",
@@ -1367,16 +1367,16 @@
   "stem": "An APU fire is detected on the ground. What happens automatically, and what can ground crew do without entering the flight deck?",
   "options": [
    {
+    "id": "C",
+    "text": "FIDEX shuts the APU down immediately and discharges the extinguisher after 10 seconds; crew can also use the external APU SHUTOFF switch on the electrical/towing service panel"
+   },
+   {
     "id": "A",
     "text": "The APU keeps running until the crew shuts it down from the overhead panel; there is no external shutoff"
    },
    {
     "id": "B",
     "text": "Only the APU fuel pump stops; the APU continues to windmill until it cools"
-   },
-   {
-    "id": "C",
-    "text": "FIDEX shuts the APU down immediately and discharges the extinguisher after 10 seconds; crew can also use the external APU SHUTOFF switch on the electrical/towing service panel"
    },
    {
     "id": "D",

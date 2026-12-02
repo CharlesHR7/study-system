@@ -21,12 +21,12 @@
   "stem": "How do the A350 Green and Yellow hydraulic systems relate to each other?",
   "options": [
    {
-    "id": "A",
-    "text": "There are two main systems that operate at the same time, each operating independently, with no hydraulic fluid flow between them"
-   },
-   {
     "id": "B",
     "text": "They are one system with two names"
+   },
+   {
+    "id": "A",
+    "text": "There are two main systems that operate at the same time, each operating independently, with no hydraulic fluid flow between them"
    },
    {
     "id": "C",
@@ -216,16 +216,16 @@
   "stem": "On the Green system, what does the priority valve do?",
   "options": [
    {
+    "id": "C",
+    "text": "It gives priority to the primary flight controls and isolates the heavy load user, the main landing gear extension/retraction system, if hydraulic pressure is low"
+   },
+   {
     "id": "A",
     "text": "It gives priority to the cargo doors over the flight controls"
    },
    {
     "id": "B",
     "text": "It pressurises the reservoir to 70 psi"
-   },
-   {
-    "id": "C",
-    "text": "It gives priority to the primary flight controls and isolates the heavy load user, the main landing gear extension/retraction system, if hydraulic pressure is low"
    },
    {
     "id": "D",
@@ -281,12 +281,12 @@
   "stem": "How is each A350 hydraulic reservoir pressurised, and to what value?",
   "options": [
    {
-    "id": "A",
-    "text": "By bleed air, to 20 psi"
-   },
-   {
     "id": "B",
     "text": "It is self-pressurised (bootstrap type) to 70 psi, to prevent pump cavitation and keep air out of the system"
+   },
+   {
+    "id": "A",
+    "text": "By bleed air, to 20 psi"
    },
    {
     "id": "C",
@@ -602,10 +602,6 @@
   "stem": "What happens if reservoir pressure falls low, and what is the warning threshold given in the control and indicating section?",
   "options": [
    {
-    "id": "A",
-    "text": "A warning appears when reservoir pressure is below 22 psi, asking for the EDPs and/or EMPs to be switched off; starting an engine with a low-pressure reservoir can lead to pump cavitation"
-   },
-   {
     "id": "B",
     "text": "Nothing is monitored"
    },
@@ -616,6 +612,10 @@
    {
     "id": "D",
     "text": "The reservoir automatically fills itself with pneumatic air"
+   },
+   {
+    "id": "A",
+    "text": "A warning appears when reservoir pressure is below 22 psi, asking for the EDPs and/or EMPs to be switched off; starting an engine with a low-pressure reservoir can lead to pump cavitation"
    }
   ],
   "correctOptionId": "A",
@@ -740,12 +740,12 @@
     "text": "Only the Ram Air Turbine"
    },
    {
-    "id": "C",
-    "text": "Only the APU, with no ground option"
-   },
-   {
     "id": "D",
     "text": "The engines and the APU as primary bleed sources, plus an external high-pressure ground cart through two High Pressure Ground Connectors (HPGCs) on the ground"
+   },
+   {
+    "id": "C",
+    "text": "Only the APU, with no ground option"
    }
   ],
   "correctOptionId": "D",
@@ -801,12 +801,12 @@
     "text": "It drains the pneumatic ducts overboard and cannot be moved without power"
    },
    {
-    "id": "B",
-    "text": "It connects or isolates the left-hand and right-hand bleed ducts; it has two independent electrical motors and can also be operated manually, without electrical power, by a manual override lever, with a visual position indicator"
-   },
-   {
     "id": "C",
     "text": "It regulates engine bleed pressure to 90 psi"
+   },
+   {
+    "id": "B",
+    "text": "It connects or isolates the left-hand and right-hand bleed ducts; it has two independent electrical motors and can also be operated manually, without electrical power, by a manual override lever, with a visual position indicator"
    },
    {
     "id": "D",
@@ -869,12 +869,12 @@
     "text": "To pressurise the hydraulic reservoirs"
    },
    {
-    "id": "C",
-    "text": "To prevent reverse flow to the APU during engine bleed air or high-pressure ground cart operation"
-   },
-   {
     "id": "D",
     "text": "To detect hot air leaks in the wings"
+   },
+   {
+    "id": "C",
+    "text": "To prevent reverse flow to the APU during engine bleed air or high-pressure ground cart operation"
    }
   ],
   "correctOptionId": "C",
@@ -926,12 +926,12 @@
   "stem": "Which valves and limit define engine bleed overpressure protection in the EBAS?",
   "options": [
    {
-    "id": "A",
-    "text": "Only the cross bleed valve, limited to 20 psi"
-   },
-   {
     "id": "B",
     "text": "The Manifold Pressure Valve (MPV) and HP Bleed Valve (HPV) regulate and can isolate the bleed supply, and if MPV regulation fails the overpressure shut-off valve limits downstream pressure to a maximum of 90 psi"
+   },
+   {
+    "id": "A",
+    "text": "Only the cross bleed valve, limited to 20 psi"
    },
    {
     "id": "C",

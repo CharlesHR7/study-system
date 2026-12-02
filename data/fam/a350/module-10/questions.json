@@ -25,12 +25,12 @@
     "text": "It cools the air to cabin temperature"
    },
    {
-    "id": "B",
-    "text": "It changes ozone in the hot bleed air into oxygen"
-   },
-   {
     "id": "C",
     "text": "It raises the air pressure for the packs"
+   },
+   {
+    "id": "B",
+    "text": "It changes ozone in the hot bleed air into oxygen"
    },
    {
     "id": "D",
@@ -85,16 +85,16 @@
   "stem": "For each pack, how do the two Flow Control Valves (FCVs) work in normal operation?",
   "options": [
    {
+    "id": "C",
+    "text": "Only one is active; if it fails, the adjacent FCV takes over"
+   },
+   {
     "id": "A",
     "text": "Both are fully open at all times"
    },
    {
     "id": "B",
     "text": "Neither is ever active on the ground"
-   },
-   {
-    "id": "C",
-    "text": "Only one is active; if it fails, the adjacent FCV takes over"
    },
    {
     "id": "D",
@@ -157,12 +157,12 @@
     "text": "100% of the NORM setting"
    },
    {
-    "id": "C",
-    "text": "A fixed manual default value"
-   },
-   {
     "id": "D",
     "text": "80% of the NORM setting"
+   },
+   {
+    "id": "C",
+    "text": "A fixed manual default value"
    }
   ],
   "correctOptionId": "D",
@@ -405,10 +405,6 @@
   "stem": "The Cabin Pressure Control System (CPCS) regulates cabin pressure by:",
   "options": [
    {
-    "id": "A",
-    "text": "Modulating discharge airflow overboard through two Outflow Valves (OFVs)"
-   },
-   {
     "id": "B",
     "text": "Opening the passenger doors slightly in flight"
    },
@@ -419,6 +415,10 @@
    {
     "id": "D",
     "text": "Running the vacuum generator"
+   },
+   {
+    "id": "A",
+    "text": "Modulating discharge airflow overboard through two Outflow Valves (OFVs)"
    }
   ],
   "correctOptionId": "A",
@@ -473,12 +473,12 @@
     "text": "One manual handle and no computers"
    },
    {
-    "id": "B",
-    "text": "Two CPCS applications in CPIOMs and two Outflow Valve Control Units (OCUs)"
-   },
-   {
     "id": "C",
     "text": "The Semi-Automatic Control Unit only"
+   },
+   {
+    "id": "B",
+    "text": "Two CPCS applications in CPIOMs and two Outflow Valve Control Units (OCUs)"
    },
    {
     "id": "D",
@@ -533,6 +533,10 @@
   "stem": "The two negative relief valves in the CPCS provide:",
   "options": [
    {
+    "id": "D",
+    "text": "Last protection against excessive negative pressure"
+   },
+   {
     "id": "A",
     "text": "Normal cruise pressure scheduling"
    },
@@ -543,10 +547,6 @@
    {
     "id": "C",
     "text": "Smoke extraction from the avionics bay"
-   },
-   {
-    "id": "D",
-    "text": "Last protection against excessive negative pressure"
    }
   ],
   "correctOptionId": "D",
@@ -601,12 +601,12 @@
     "text": "A camera watches the wing leading edge"
    },
    {
-    "id": "B",
-    "text": "Ice builds up on its sensing probe and changes the probe vibration frequency"
-   },
-   {
     "id": "C",
     "text": "It measures fuel temperature"
+   },
+   {
+    "id": "B",
+    "text": "Ice builds up on its sensing probe and changes the probe vibration frequency"
    },
    {
     "id": "D",
@@ -665,12 +665,12 @@
     "text": "Spraying de-icing fluid over the slats"
    },
    {
-    "id": "B",
-    "text": "Electrically heating the whole wing"
-   },
-   {
     "id": "C",
     "text": "Releasing hot air through piccolo tubes in the forward area of movable slats 3, 4 and 5"
+   },
+   {
+    "id": "B",
+    "text": "Electrically heating the whole wing"
    },
    {
     "id": "D",
@@ -725,12 +725,12 @@
   "stem": "Engine nacelle anti-icing (NAI) uses:",
   "options": [
    {
-    "id": "A",
-    "text": "Hot bleed air from the engine compressor HP3 bleed port, with one independent system for each engine"
-   },
-   {
     "id": "B",
     "text": "Electric mats powered by the RAT"
+   },
+   {
+    "id": "A",
+    "text": "Hot bleed air from the engine compressor HP3 bleed port, with one independent system for each engine"
    },
    {
     "id": "C",
@@ -793,16 +793,16 @@
     "text": "Simple plastic masks hanging beside each seat"
    },
    {
-    "id": "B",
-    "text": "Full-face quick-donning masks stowed in oxygen-mask stowage boxes"
-   },
-   {
     "id": "C",
     "text": "Masks built into the seat headrests"
    },
    {
     "id": "D",
     "text": "Portable masks carried only by the cabin crew"
+   },
+   {
+    "id": "B",
+    "text": "Full-face quick-donning masks stowed in oxygen-mask stowage boxes"
    }
   ],
   "correctOptionId": "B",
@@ -861,12 +861,12 @@
     "text": "45 minutes"
    },
    {
-    "id": "C",
-    "text": "15 minutes"
-   },
-   {
     "id": "D",
     "text": "2 hours"
+   },
+   {
+    "id": "C",
+    "text": "15 minutes"
    }
   ],
   "correctOptionId": "C",
@@ -917,6 +917,10 @@
   "stem": "Passenger oxygen is triggered in a decompression event when cabin altitude is higher than about:",
   "options": [
    {
+    "id": "D",
+    "text": "13,800 ft"
+   },
+   {
     "id": "A",
     "text": "5,000 ft"
    },
@@ -927,10 +931,6 @@
    {
     "id": "C",
     "text": "18,500 ft"
-   },
-   {
-    "id": "D",
-    "text": "13,800 ft"
    }
   ],
   "correctOptionId": "D",
@@ -1045,12 +1045,12 @@
   "stem": "The APU fire extinguishing system has how many extinguisher bottles?",
   "options": [
    {
-    "id": "A",
-    "text": "One"
-   },
-   {
     "id": "B",
     "text": "None"
+   },
+   {
+    "id": "A",
+    "text": "One"
    },
    {
     "id": "C",

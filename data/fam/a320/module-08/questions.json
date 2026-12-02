@@ -21,16 +21,16 @@
   "stem": "Which zones have fire protection in the source's list?",
   "options": [
    {
-    "id": "A",
-    "text": "APU, both engines, lavatories, avionics bays and cargo compartments"
-   },
-   {
     "id": "B",
     "text": "Only the engines"
    },
    {
     "id": "C",
     "text": "Only the cargo compartments"
+   },
+   {
+    "id": "A",
+    "text": "APU, both engines, lavatories, avionics bays and cargo compartments"
    },
    {
     "id": "D",
@@ -89,12 +89,12 @@
     "text": "Nothing until the crew acts"
    },
    {
-    "id": "B",
-    "text": "Automatic extinguishing"
-   },
-   {
     "id": "C",
     "text": "Only a warning with no shot"
+   },
+   {
+    "id": "B",
+    "text": "Automatic extinguishing"
    },
    {
     "id": "D",
@@ -149,16 +149,16 @@
   "stem": "Each Fire Detection Unit (FDU) has how many channels, and how many FDUs are installed?",
   "options": [
    {
+    "id": "C",
+    "text": "Two channels per FDU; three FDUs installed — one for each engine and a separate one for the APU"
+   },
+   {
     "id": "A",
     "text": "One channel; one FDU"
    },
    {
     "id": "B",
     "text": "Four channels; one FDU"
-   },
-   {
-    "id": "C",
-    "text": "Two channels per FDU; three FDUs installed — one for each engine and a separate one for the APU"
    },
    {
     "id": "D",
@@ -277,10 +277,6 @@
   "stem": "Each engine on the neo has how many extinguisher bottles?",
   "options": [
    {
-    "id": "A",
-    "text": "Two"
-   },
-   {
     "id": "B",
     "text": "One"
    },
@@ -291,6 +287,10 @@
    {
     "id": "D",
     "text": "None - engines use water"
+   },
+   {
+    "id": "A",
+    "text": "Two"
    }
   ],
   "correctOptionId": "A",
@@ -413,12 +413,12 @@
     "text": "Downgraded to a caution only"
    },
    {
-    "id": "C",
-    "text": "Still given as a fire indication"
-   },
-   {
     "id": "D",
     "text": "Delayed until landing"
+   },
+   {
+    "id": "C",
+    "text": "Still given as a fire indication"
    }
   ],
   "correctOptionId": "C",
@@ -533,10 +533,6 @@
   "stem": "At skin temperatures below about 9 C, the avionics vent inlet and outlet are:",
   "options": [
    {
-    "id": "A",
-    "text": "Closed"
-   },
-   {
     "id": "B",
     "text": "Fully open"
    },
@@ -547,6 +543,10 @@
    {
     "id": "D",
     "text": "Partially open"
+   },
+   {
+    "id": "A",
+    "text": "Closed"
    }
   ],
   "correctOptionId": "A",
@@ -600,12 +600,12 @@
     "text": "All valves closed, fans OFF"
    },
    {
-    "id": "B",
-    "text": "Inlet open, outlet open, isolation valve closed, blower fan ON, extract fan ON"
-   },
-   {
     "id": "C",
     "text": "Isolation valve open, inlet closed"
+   },
+   {
+    "id": "B",
+    "text": "Inlet open, outlet open, isolation valve closed, blower fan ON, extract fan ON"
    },
    {
     "id": "D",
@@ -724,6 +724,10 @@
   "stem": "Type 3 doors on this family are considered:",
   "options": [
    {
+    "id": "D",
+    "text": "Emergency exits"
+   },
+   {
     "id": "A",
     "text": "Cargo doors"
    },
@@ -734,10 +738,6 @@
    {
     "id": "C",
     "text": "Catering doors"
-   },
-   {
-    "id": "D",
-    "text": "Emergency exits"
    }
   ],
   "correctOptionId": "D",
@@ -852,12 +852,12 @@
   "stem": "Why does Module 8's doors lesson refuse to give door operating sequences?",
   "options": [
    {
-    "id": "A",
-    "text": "Doors never need operating on a transit"
-   },
-   {
     "id": "B",
     "text": "The backbone's ATA 25/52 pages are diagram-only, so procedures are not supported by the source and must come from the AMM"
+   },
+   {
+    "id": "A",
+    "text": "Doors never need operating on a transit"
    },
    {
     "id": "C",
@@ -916,16 +916,16 @@
   "stem": "The CFM LEAP-1A bypass ratio in the source is about:",
   "options": [
    {
+    "id": "C",
+    "text": "11:1, with most thrust from the secondary (bypass) airflow"
+   },
+   {
     "id": "A",
     "text": "5:1, most thrust from the core"
    },
    {
     "id": "B",
     "text": "1:1"
-   },
-   {
-    "id": "C",
-    "text": "11:1, with most thrust from the secondary (bypass) airflow"
    },
    {
     "id": "D",
@@ -984,16 +984,16 @@
     "text": "38 steel blades"
    },
    {
+    "id": "D",
+    "text": "18 blades, carbon-fibre composite with a titanium-alloy leading edge"
+   },
+   {
     "id": "B",
     "text": "18 solid titanium blades"
    },
    {
     "id": "C",
     "text": "24 aluminium blades"
-   },
-   {
-    "id": "D",
-    "text": "18 blades, carbon-fibre composite with a titanium-alloy leading edge"
    }
   ],
   "correctOptionId": "D",
@@ -1044,16 +1044,16 @@
   "stem": "The LEAP-1A N2 shaft carries:",
   "options": [
    {
-    "id": "A",
-    "text": "10 HPC stages and 2 HPT stages"
-   },
-   {
     "id": "B",
     "text": "3 booster stages and 7 LPT stages"
    },
    {
     "id": "C",
     "text": "18 fan blades"
+   },
+   {
+    "id": "A",
+    "text": "10 HPC stages and 2 HPT stages"
    },
    {
     "id": "D",
@@ -1176,12 +1176,12 @@
     "text": "About 5 kg; during cruise"
    },
    {
-    "id": "B",
-    "text": "About 40 kg; during landing roll"
-   },
-   {
     "id": "C",
     "text": "About 40 kg; most occur at take-off, after maintenance had opened the cowls"
+   },
+   {
+    "id": "B",
+    "text": "About 40 kg; during landing roll"
    },
    {
     "id": "D",
@@ -1240,16 +1240,16 @@
     "text": "Engaged on the hook"
    },
    {
+    "id": "D",
+    "text": "In the not-engaged position, so they hang down and visibly show an unlatched door when it is closed"
+   },
+   {
     "id": "B",
     "text": "Removed and stowed"
    },
    {
     "id": "C",
     "text": "Taped flush"
-   },
-   {
-    "id": "D",
-    "text": "In the not-engaged position, so they hang down and visibly show an unlatched door when it is closed"
    }
   ],
   "correctOptionId": "D",

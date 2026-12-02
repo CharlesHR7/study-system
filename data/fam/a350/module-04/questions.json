@@ -21,6 +21,10 @@
   "stem": "Which surfaces does the A350 Primary Flight Control System (PFCS) include?",
   "options": [
    {
+    "id": "D",
+    "text": "Ailerons, spoilers, elevators, rudder and the Trimmable Horizontal Stabilizer (THS)"
+   },
+   {
     "id": "A",
     "text": "Only the ailerons and elevators"
    },
@@ -31,10 +35,6 @@
    {
     "id": "C",
     "text": "Only the slats and flaps"
-   },
-   {
-    "id": "D",
-    "text": "Ailerons, spoilers, elevators, rudder and the Trimmable Horizontal Stabilizer (THS)"
    }
   ],
   "correctOptionId": "D",
@@ -85,10 +85,6 @@
   "stem": "How is the PFCS organised by control axis in the manual?",
   "options": [
    {
-    "id": "A",
-    "text": "Into lateral functions (roll and yaw) and a vertical function (pitch)"
-   },
-   {
     "id": "B",
     "text": "Into hydraulic and pneumatic functions only"
    },
@@ -99,6 +95,10 @@
    {
     "id": "D",
     "text": "Into captain functions and first officer functions"
+   },
+   {
+    "id": "A",
+    "text": "Into lateral functions (roll and yaw) and a vertical function (pitch)"
    }
   ],
   "correctOptionId": "A",
@@ -149,16 +149,16 @@
   "stem": "Which three blocks make up the PFCS architecture?",
   "options": [
    {
+    "id": "C",
+    "text": "Control inputs, computer group and actuation group"
+   },
+   {
     "id": "A",
     "text": "Fuel, hydraulic and electrical blocks"
    },
    {
     "id": "B",
     "text": "Cockpit, cargo and wing blocks"
-   },
-   {
-    "id": "C",
-    "text": "Control inputs, computer group and actuation group"
    },
    {
     "id": "D",
@@ -217,12 +217,12 @@
     "text": "One PRIM and one SEC"
    },
    {
-    "id": "B",
-    "text": "Two PRIMs and two SECs"
-   },
-   {
     "id": "C",
     "text": "Three PRIMs and three SECs"
+   },
+   {
+    "id": "B",
+    "text": "Two PRIMs and two SECs"
    },
    {
     "id": "D",
@@ -406,12 +406,12 @@
   "stem": "What does direct control law do, and where is it the only law available?",
   "options": [
    {
-    "id": "A",
-    "text": "It deflects the surfaces in direct proportion to sidestick or pedal deflection, and on the ground only direct laws are available"
-   },
-   {
     "id": "B",
     "text": "It deflects the surfaces opposite to the sidestick, and it is used only in cruise"
+   },
+   {
+    "id": "A",
+    "text": "It deflects the surfaces in direct proportion to sidestick or pedal deflection, and on the ground only direct laws are available"
    },
    {
     "id": "C",
@@ -470,12 +470,12 @@
   "stem": "Which statement correctly matches actuator type to power source on the A350?",
   "options": [
    {
-    "id": "A",
-    "text": "Conventional servo-controls use hydraulic power, EHAs use electrical power, and EBHAs can use hydraulic or electrical power"
-   },
-   {
     "id": "B",
     "text": "All three types use fuel pressure"
+   },
+   {
+    "id": "A",
+    "text": "Conventional servo-controls use hydraulic power, EHAs use electrical power, and EBHAs can use hydraulic or electrical power"
    },
    {
     "id": "C",
@@ -535,16 +535,16 @@
   "stem": "What is the stated reason for using EHAs and EBHAs on the A350?",
   "options": [
    {
-    "id": "A",
-    "text": "To remove one hydraulic circuit and so reduce aircraft weight"
-   },
-   {
     "id": "B",
     "text": "To increase the number of hydraulic circuits"
    },
    {
     "id": "C",
     "text": "To replace the sidesticks with a control column"
+   },
+   {
+    "id": "A",
+    "text": "To remove one hydraulic circuit and so reduce aircraft weight"
    },
    {
     "id": "D",
@@ -599,12 +599,12 @@
   "stem": "How do the flight control computers communicate with the actuators, and what does the actuator module do?",
   "options": [
    {
-    "id": "A",
-    "text": "By cable and pulley, with no electronics at the actuator"
-   },
-   {
     "id": "B",
     "text": "Through a full digital MIL 1553 architecture; the FCRM or electronic module converts digital data for the actuator and converts actuator signals back to digital data"
+   },
+   {
+    "id": "A",
+    "text": "By cable and pulley, with no electronics at the actuator"
    },
    {
     "id": "C",
@@ -668,12 +668,12 @@
     "text": "They are driven to full deflection"
    },
    {
-    "id": "B",
-    "text": "They are removed from roll control at all speeds"
-   },
-   {
     "id": "C",
     "text": "They are kept at the neutral position above 240 kt, while the inboard ailerons are used"
+   },
+   {
+    "id": "B",
+    "text": "They are removed from roll control at all speeds"
    },
    {
     "id": "D",
@@ -732,16 +732,16 @@
     "text": "They are locked in the neutral position"
    },
    {
+    "id": "D",
+    "text": "All ailerons are moved down 10 degrees to give more lift for take-off and landing"
+   },
+   {
     "id": "B",
     "text": "Only the rudder moves; the ailerons do nothing"
    },
    {
     "id": "C",
     "text": "They are moved up 10 degrees to dump lift"
-   },
-   {
-    "id": "D",
-    "text": "All ailerons are moved down 10 degrees to give more lift for take-off and landing"
    }
   ],
   "correctOptionId": "D",
@@ -797,12 +797,12 @@
     "text": "The elevators do the long-term work and the THS does the short-term work"
    },
    {
-    "id": "B",
-    "text": "The elevators are used for short-term activity and the THS for long-term activity"
-   },
-   {
     "id": "C",
     "text": "Both are used only on the ground"
+   },
+   {
+    "id": "B",
+    "text": "The elevators are used for short-term activity and the THS for long-term activity"
    },
    {
     "id": "D",
@@ -862,16 +862,16 @@
     "text": "It increases, to give more structural load"
    },
    {
-    "id": "B",
-    "text": "It is progressively reduced, to prevent too much load on the aircraft structure"
-   },
-   {
     "id": "C",
     "text": "It stays fixed at all speeds"
    },
    {
     "id": "D",
     "text": "It is reduced only on the ground"
+   },
+   {
+    "id": "B",
+    "text": "It is progressively reduced, to prevent too much load on the aircraft structure"
    }
   ],
   "correctOptionId": "B",
@@ -987,10 +987,6 @@
   "stem": "Which two conditions are both necessary to activate the ground spoiler function?",
   "options": [
    {
-    "id": "A",
-    "text": "Pre-selection of the ground spoilers and a confirmed ground condition"
-   },
-   {
     "id": "B",
     "text": "Full flaps and reverse thrust at maximum"
    },
@@ -1001,6 +997,10 @@
    {
     "id": "D",
     "text": "Speed brake lever at zero and one engine shut down"
+   },
+   {
+    "id": "A",
+    "text": "Pre-selection of the ground spoilers and a confirmed ground condition"
    }
   ],
   "correctOptionId": "A",
@@ -1050,12 +1050,12 @@
   "stem": "When the Backup Control Module (BCM) is active, which surfaces does it control, and what can it not control?",
   "options": [
    {
-    "id": "A",
-    "text": "It controls every PFCS surface including the THS"
-   },
-   {
     "id": "B",
     "text": "It controls the left and right elevators, the rudder and the left and right inboard ailerons, using servo-control actuators only; it cannot control the THS actuator"
+   },
+   {
+    "id": "A",
+    "text": "It controls every PFCS surface including the THS"
    },
    {
     "id": "C",
@@ -1118,12 +1118,12 @@
     "text": "Both the slat and flap PCUs are purely pneumatic"
    },
    {
-    "id": "B",
-    "text": "The slat PCU is a hybrid unit with an electric motor and a hydraulic motor, while the flap PCU has two hydraulic motors; in normal operation both motors run together in an active/active, speed-summing arrangement"
-   },
-   {
     "id": "C",
     "text": "The flap PCU has no motors and is moved by cables"
+   },
+   {
+    "id": "B",
+    "text": "The slat PCU is a hybrid unit with an electric motor and a hydraulic motor, while the flap PCU has two hydraulic motors; in normal operation both motors run together in an active/active, speed-summing arrangement"
    },
    {
     "id": "D",

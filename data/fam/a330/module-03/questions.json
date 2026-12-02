@@ -85,12 +85,12 @@
   "stem": "In flight, the CFDS operates:",
   "options": [
    {
-    "id": "A",
-    "text": "Always in menu mode"
-   },
-   {
     "id": "B",
     "text": "Always in normal mode — menu mode can only be selected on ground"
+   },
+   {
+    "id": "A",
+    "text": "Always in menu mode"
    },
    {
     "id": "C",
@@ -153,12 +153,12 @@
     "text": "It prints the PFR automatically"
    },
    {
-    "id": "B",
-    "text": "It dialogues with one computer at a time to read its BITE memory and initiate tests"
-   },
-   {
     "id": "C",
     "text": "It erases the last leg report"
+   },
+   {
+    "id": "B",
+    "text": "It dialogues with one computer at a time to read its BITE memory and initiate tests"
    },
    {
     "id": "D",
@@ -213,12 +213,12 @@
   "stem": "The Post Flight Report (PFR) in CFDS terms is:",
   "options": [
    {
-    "id": "A",
-    "text": "The Last Leg Report alone"
-   },
-   {
     "id": "B",
     "text": "The sum of the Last Leg Report and the Last Leg ECAM Report"
+   },
+   {
+    "id": "A",
+    "text": "The Last Leg Report alone"
    },
    {
     "id": "C",
@@ -345,12 +345,12 @@
     "text": "Every occurrence as a separate line, without limit"
    },
    {
-    "id": "B",
-    "text": "The first occurrence only, with an occurrence counter in brackets, counting to a maximum of 8"
-   },
-   {
     "id": "C",
     "text": "It is ignored after the first occurrence, with no record of repeats"
+   },
+   {
+    "id": "B",
+    "text": "The first occurrence only, with an occurrence counter in brackets, counting to a maximum of 8"
    },
    {
     "id": "D",
@@ -409,16 +409,16 @@
     "text": "At pushback"
    },
    {
-    "id": "B",
-    "text": "At first engine start + 3 minutes"
-   },
-   {
     "id": "C",
     "text": "At 80 knots"
    },
    {
     "id": "D",
     "text": "At gear retraction"
+   },
+   {
+    "id": "B",
+    "text": "At first engine start + 3 minutes"
    }
   ],
   "correctOptionId": "B",
@@ -473,12 +473,12 @@
     "text": "Single computer"
    },
    {
-    "id": "B",
-    "text": "Duplicated system — two different subsystems (ADR and IR) in the same unit"
-   },
-   {
     "id": "C",
     "text": "Type 3 system"
+   },
+   {
+    "id": "B",
+    "text": "Duplicated system — two different subsystems (ADR and IR) in the same unit"
    },
    {
     "id": "D",
@@ -598,12 +598,12 @@
   "stem": "According to the CFDS document's failure gravity, a class 2 failure:",
   "options": [
    {
-    "id": "A",
-    "text": "Requires immediate action under the MEL"
-   },
-   {
     "id": "B",
     "text": "May have consequences if a second failure occurs and must be repaired within 10 days"
+   },
+   {
+    "id": "A",
+    "text": "Requires immediate action under the MEL"
    },
    {
     "id": "C",
@@ -666,16 +666,16 @@
     "text": "Every system reports an internal failure"
    },
    {
-    "id": "B",
-    "text": "The air data system transmits an internal failure; the systems affected by the bad data transmit external failures"
-   },
-   {
     "id": "C",
     "text": "No system reports anything"
    },
    {
     "id": "D",
     "text": "Only the CFDIU reports a failure"
+   },
+   {
+    "id": "B",
+    "text": "The air data system transmits an internal failure; the systems affected by the bad data transmit external failures"
    }
   ],
   "correctOptionId": "B",
@@ -730,16 +730,16 @@
     "text": "Remove the unit, then test it on a bench"
    },
    {
-    "id": "B",
-    "text": "Access the SYSTEM REPORT/TEST menu, select the system, run the named test and read the BITE result"
-   },
-   {
     "id": "C",
     "text": "Run the engines at takeoff power for every test"
    },
    {
     "id": "D",
     "text": "Replace the unit if the menu cannot be opened"
+   },
+   {
+    "id": "B",
+    "text": "Access the SYSTEM REPORT/TEST menu, select the system, run the named test and read the BITE result"
    }
   ],
   "correctOptionId": "B",
@@ -790,12 +790,12 @@
   "stem": "In the Status Report (BITE) exercise task, what comes before any test is run?",
   "options": [
    {
-    "id": "A",
-    "text": "The test result is written from memory"
-   },
-   {
     "id": "B",
     "text": "Job set-up per the AMM task: safety barriers/warnings in position, ground safety locks on the landing gear, and the aircraft energized by the referenced procedure"
+   },
+   {
+    "id": "A",
+    "text": "The test result is written from memory"
    },
    {
     "id": "C",
@@ -859,16 +859,16 @@
     "text": "A type 3 system being given a memory"
    },
    {
-    "id": "B",
-    "text": "Using the central maintenance system to initiate a system test and read its result, instead of removing the unit on suspicion"
-   },
-   {
     "id": "C",
     "text": "A flight-crew-only function"
    },
    {
     "id": "D",
     "text": "A test that can be run in flight in menu mode"
+   },
+   {
+    "id": "B",
+    "text": "Using the central maintenance system to initiate a system test and read its result, instead of removing the unit on suspicion"
    }
   ],
   "correctOptionId": "B",
@@ -924,12 +924,12 @@
     "text": "Nothing is memorized on the ground"
    },
    {
-    "id": "B",
-    "text": "On ground, memorization is done only in the BITEs; in flight the full BITE functions and memorization operate"
-   },
-   {
     "id": "C",
     "text": "The CFDIU memorizes everything and the BITEs nothing"
+   },
+   {
+    "id": "B",
+    "text": "On ground, memorization is done only in the BITEs; in flight the full BITE functions and memorization operate"
    },
    {
     "id": "D",

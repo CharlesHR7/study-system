@@ -21,16 +21,16 @@
   "stem": "Each A320 IDG is rated at:",
   "options": [
    {
-    "id": "A",
-    "text": "115/200 V, 400 Hz, 90 kVA"
-   },
-   {
     "id": "B",
     "text": "28 V DC, 100 A"
    },
    {
     "id": "C",
     "text": "115 V, 60 Hz, 5 kVA"
+   },
+   {
+    "id": "A",
+    "text": "115/200 V, 400 Hz, 90 kVA"
    },
    {
     "id": "D",
@@ -89,16 +89,16 @@
     "text": "IDG 1"
    },
    {
-    "id": "B",
-    "text": "The GPU (ground power unit)"
-   },
-   {
     "id": "C",
     "text": "The RAT"
    },
    {
     "id": "D",
     "text": "Battery 1"
+   },
+   {
+    "id": "B",
+    "text": "The GPU (ground power unit)"
    }
   ],
   "correctOptionId": "B",
@@ -149,16 +149,16 @@
   "stem": "In normal flight configuration, generator 1 feeds:",
   "options": [
    {
+    "id": "C",
+    "text": "AC BUS 1, AC ESS and AC ESS SHED, and via TR1 the DC BUS 1 (the hot buses are fed directly by their batteries, not via a TR)"
+   },
+   {
     "id": "A",
     "text": "AC BUS 2 and DC BUS 2 only"
    },
    {
     "id": "B",
     "text": "Only the ground service bus"
-   },
-   {
-    "id": "C",
-    "text": "AC BUS 1, AC ESS and AC ESS SHED, and via TR1 the DC BUS 1 (the hot buses are fed directly by their batteries, not via a TR)"
    },
    {
     "id": "D",
@@ -220,12 +220,12 @@
     "text": "Five"
    },
    {
-    "id": "C",
-    "text": "Nine"
-   },
-   {
     "id": "D",
     "text": "Seven"
+   },
+   {
+    "id": "C",
+    "text": "Nine"
    }
   ],
   "correctOptionId": "D",
@@ -275,10 +275,6 @@
   "stem": "The RAT-driven emergency generator supplies:",
   "options": [
    {
-    "id": "A",
-    "text": "115/200 V, 400 Hz, 5 kVA"
-   },
-   {
     "id": "B",
     "text": "90 kVA"
    },
@@ -289,6 +285,10 @@
    {
     "id": "D",
     "text": "45 psi"
+   },
+   {
+    "id": "A",
+    "text": "115/200 V, 400 Hz, 5 kVA"
    }
   ],
   "correctOptionId": "A",
@@ -402,16 +402,16 @@
   "stem": "When both generators are lost, before the RAT takes over, the essential DC network is fed by:",
   "options": [
    {
+    "id": "C",
+    "text": "Batteries 1 and 2, feeding DC ESS, DC ESS SHED and the static inverter"
+   },
+   {
     "id": "A",
     "text": "The GPU"
    },
    {
     "id": "B",
     "text": "The APU generator only"
-   },
-   {
-    "id": "C",
-    "text": "Batteries 1 and 2, feeding DC ESS, DC ESS SHED and the static inverter"
    },
    {
     "id": "D",
@@ -529,16 +529,16 @@
   "stem": "The IDG operating speed range is approximately:",
   "options": [
    {
-    "id": "A",
-    "text": "4,500 to 9,200 rpm"
-   },
-   {
     "id": "B",
     "text": "Idle to 1,000 rpm"
    },
    {
     "id": "C",
     "text": "10,000 to 20,000 rpm"
+   },
+   {
+    "id": "A",
+    "text": "4,500 to 9,200 rpm"
    },
    {
     "id": "D",
@@ -592,12 +592,12 @@
   "stem": "IDG oil is cooled by:",
   "options": [
    {
-    "id": "A",
-    "text": "Ram air only"
-   },
-   {
     "id": "B",
     "text": "Fuel, through the IDG oil cooler"
+   },
+   {
+    "id": "A",
+    "text": "Ram air only"
    },
    {
     "id": "C",
@@ -660,12 +660,12 @@
     "text": "A red ECAM warning only"
    },
    {
-    "id": "B",
-    "text": "The IDG shutting down immediately"
-   },
-   {
     "id": "C",
     "text": "The DPI pop-out being triggered, with oil then passing through the bypass"
+   },
+   {
+    "id": "B",
+    "text": "The IDG shutting down immediately"
    },
    {
     "id": "D",
@@ -910,16 +910,16 @@
   "stem": "Normally the AC ESS bus is fed by AC BUS 1. The alternate feed is:",
   "options": [
    {
+    "id": "C",
+    "text": "AC BUS 2"
+   },
+   {
     "id": "A",
     "text": "The RAT only"
    },
    {
     "id": "B",
     "text": "DC BUS 1"
-   },
-   {
-    "id": "C",
-    "text": "AC BUS 2"
    },
    {
     "id": "D",
@@ -977,16 +977,16 @@
     "text": "The batteries feed the pump indefinitely"
    },
    {
+    "id": "D",
+    "text": "A relay closes so generator 1 feeds fuel pump 1 directly"
+   },
+   {
     "id": "B",
     "text": "The PTU transfers power to the pump"
    },
    {
     "id": "C",
     "text": "Nothing - the pump is lost"
-   },
-   {
-    "id": "D",
-    "text": "A relay closes so generator 1 feeds fuel pump 1 directly"
    }
   ],
   "correctOptionId": "D",
@@ -1037,16 +1037,16 @@
   "stem": "Ground service power feeds:",
   "options": [
    {
-    "id": "A",
-    "text": "The AC ground service bus and, through TR2, the DC ground flight bus"
-   },
-   {
     "id": "B",
     "text": "The entire aircraft network"
    },
    {
     "id": "C",
     "text": "Only the cargo lights battery"
+   },
+   {
+    "id": "A",
+    "text": "The AC ground service bus and, through TR2, the DC ground flight bus"
    },
    {
     "id": "D",

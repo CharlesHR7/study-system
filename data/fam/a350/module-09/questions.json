@@ -21,12 +21,12 @@
   "stem": "Where is the Flight Guidance and Envelope System (FGES) hosted, and which functions does it group?",
   "options": [
    {
-    "id": "A",
-    "text": "In the display units; display, recording and warning"
-   },
-   {
     "id": "B",
     "text": "In each PRIM; Flight Envelope, Autopilot, Flight Director and Autothrust"
+   },
+   {
+    "id": "A",
+    "text": "In the display units; display, recording and warning"
    },
    {
     "id": "C",
@@ -85,16 +85,16 @@
   "stem": "If the Flight Control Unit (FCU) or an EFIS control panel fails, how can the flight crew's auto-flight orders still be transmitted?",
   "options": [
    {
+    "id": "C",
+    "text": "Through two EFIS/FCU backup applications hosted in two CPIOMs"
+   },
+   {
     "id": "A",
     "text": "They cannot; auto flight is lost"
    },
    {
     "id": "B",
     "text": "Through the standby compass"
-   },
-   {
-    "id": "C",
-    "text": "Through two EFIS/FCU backup applications hosted in two CPIOMs"
    },
    {
     "id": "D",
@@ -149,16 +149,16 @@
   "stem": "What makes the Weight and Balance Backup Computation (WBBC) a backup?",
   "options": [
    {
-    "id": "A",
-    "text": "It estimates aircraft weight and CG independently of the fuel system, to consolidate fuel data or replace it if the fuel system fails"
-   },
-   {
     "id": "B",
     "text": "It copies the fuel system data exactly"
    },
    {
     "id": "C",
     "text": "It is only used on the ground for loading"
+   },
+   {
+    "id": "A",
+    "text": "It estimates aircraft weight and CG independently of the fuel system, to consolidate fuel data or replace it if the fuel system fails"
    },
    {
     "id": "D",
@@ -221,12 +221,12 @@
     "text": "VHF 3 is a spare that is never used"
    },
    {
-    "id": "C",
-    "text": "All three are tuned by the passengers' entertainment system"
-   },
-   {
     "id": "D",
     "text": "VHF 1 and VHF 2 are used for flight crew voice communication; VHF 3 transmits and receives data"
+   },
+   {
+    "id": "C",
+    "text": "All three are tuned by the passengers' entertainment system"
    }
   ],
   "correctOptionId": "D",
@@ -277,16 +277,16 @@
   "stem": "What does the Avionics Communication Router (ACR) do?",
   "options": [
    {
-    "id": "A",
-    "text": "It routes data-link messages between aircraft applications and the ground via HF, VHF or SATCOM, tuning the VHF 3 channel itself for data link"
-   },
-   {
     "id": "B",
     "text": "It records cockpit voice"
    },
    {
     "id": "C",
     "text": "It tunes the navigation receivers"
+   },
+   {
+    "id": "A",
+    "text": "It routes data-link messages between aircraft applications and the ground via HF, VHF or SATCOM, tuning the VHF 3 channel itself for data link"
    },
    {
     "id": "D",
@@ -346,16 +346,16 @@
     "text": "It transmits continuously in normal operation"
    },
    {
-    "id": "B",
-    "text": "It is normally ARMED and starts transmitting automatically when its G-switch senses sufficient force; it must be deactivated before maintenance or to stop an unwanted transmission"
-   },
-   {
     "id": "C",
     "text": "It must be left ON during maintenance"
    },
    {
     "id": "D",
     "text": "It is controlled by the entertainment system"
+   },
+   {
+    "id": "B",
+    "text": "It is normally ARMED and starts transmitting automatically when its G-switch senses sufficient force; it must be deactivated before maintenance or to stop an unwanted transmission"
    }
   ],
   "correctOptionId": "B",
@@ -411,16 +411,16 @@
     "text": "One central computer with six different screens"
    },
    {
+    "id": "D",
+    "text": "Six identical Display Units and two Keyboard and Cursor Control Units"
+   },
+   {
     "id": "B",
     "text": "Two display units only"
    },
    {
     "id": "C",
     "text": "The ECAM control panel alone"
-   },
-   {
-    "id": "D",
-    "text": "Six identical Display Units and two Keyboard and Cursor Control Units"
    }
   ],
   "correctOptionId": "D",
@@ -471,16 +471,16 @@
   "stem": "In abnormal operation, what does ECAM present to the crew, and where do the alerts come from?",
   "options": [
    {
+    "id": "C",
+    "text": "The failure together with visual warnings and cautions, related procedures, limitations and memos — all given by the Flight Warning System"
+   },
+   {
     "id": "A",
     "text": "Only a red light; alerts come from each system separately with no central logic"
    },
    {
     "id": "B",
     "text": "A maintenance report for the next ground stop"
-   },
-   {
-    "id": "C",
-    "text": "The failure together with visual warnings and cautions, related procedures, limitations and memos — all given by the Flight Warning System"
    },
    {
     "id": "D",
@@ -540,16 +540,16 @@
     "text": "It is not protected"
    },
    {
-    "id": "B",
-    "text": "It runs as two fully redundant flight warning applications hosted in two CPIOMs, doing the same computation in parallel"
-   },
-   {
     "id": "C",
     "text": "By a paper checklist"
    },
    {
     "id": "D",
     "text": "By the standby compass computer"
+   },
+   {
+    "id": "B",
+    "text": "It runs as two fully redundant flight warning applications hosted in two CPIOMs, doing the same computation in parallel"
    }
   ],
   "correctOptionId": "B",
@@ -600,12 +600,12 @@
   "stem": "What does each of the three ADIRUs combine?",
   "options": [
    {
-    "id": "A",
-    "text": "An Air Data Reference part computing air data from the probes, and an Inertial Reference part computing attitude, heading, speed and position"
-   },
-   {
     "id": "B",
     "text": "A radio receiver and a display"
+   },
+   {
+    "id": "A",
+    "text": "An Air Data Reference part computing air data from the probes, and an Inertial Reference part computing attitude, heading, speed and position"
    },
    {
     "id": "C",
@@ -672,12 +672,12 @@
     "text": "HF data link messages"
    },
    {
-    "id": "C",
-    "text": "GNSS satellite signals and ILS localizer and glide slope signals, and it supports satellite-based GLS approaches"
-   },
-   {
     "id": "D",
     "text": "Cabin video signals"
+   },
+   {
+    "id": "C",
+    "text": "GNSS satellite signals and ILS localizer and glide slope signals, and it supports satellite-based GLS approaches"
    }
   ],
   "correctOptionId": "C",
@@ -793,12 +793,12 @@
   "stem": "What is the general function of Integrated Modular Avionics (IMA)?",
   "options": [
    {
-    "id": "A",
-    "text": "To organize shared resources and supply a centralized computing and data communication capability for hosted applications"
-   },
-   {
     "id": "B",
     "text": "To give every system its own dedicated computer"
+   },
+   {
+    "id": "A",
+    "text": "To organize shared resources and supply a centralized computing and data communication capability for hosted applications"
    },
    {
     "id": "C",
@@ -865,12 +865,12 @@
     "text": "They generate electrical power for remote areas"
    },
    {
-    "id": "C",
-    "text": "They are spare CPIOMs"
-   },
-   {
     "id": "D",
     "text": "They collect, convert and exchange data between the AFDX network and equipment without AFDX capability — and they host no avionics application"
+   },
+   {
+    "id": "C",
+    "text": "They are spare CPIOMs"
    }
   ],
   "correctOptionId": "D",
@@ -921,12 +921,12 @@
   "stem": "How does the AFDX network achieve its redundancy?",
   "options": [
    {
-    "id": "A",
-    "text": "By a single network with very fast switches"
-   },
-   {
     "id": "B",
     "text": "By two identical networks, A and B, with seven switches each; subscribers can send the same frame over both networks and the first frame received is used"
+   },
+   {
+    "id": "A",
+    "text": "By a single network with very fast switches"
    },
    {
     "id": "C",
@@ -989,12 +989,12 @@
     "text": "Both modes work only in flight"
    },
    {
-    "id": "B",
-    "text": "Interactive mode is for passengers"
-   },
-   {
     "id": "C",
     "text": "Normal mode monitors continuously in flight and on ground; interactive mode, on ground only, runs interactive system tests, ground scanning and report history"
+   },
+   {
+    "id": "B",
+    "text": "Interactive mode is for passengers"
    },
    {
     "id": "D",
@@ -1049,12 +1049,12 @@
   "stem": "What does the Data Loading and Configuration System (DLCS) manage?",
   "options": [
    {
-    "id": "A",
-    "text": "Cargo loading"
-   },
-   {
     "id": "B",
     "text": "Field loadable software: import from a USB device or the ground, uploading into the aircraft computers, repository management, and configuration reporting and storage"
+   },
+   {
+    "id": "A",
+    "text": "Cargo loading"
    },
    {
     "id": "C",
@@ -1113,12 +1113,12 @@
   "stem": "What is the purpose of the Onboard Information System (OIS), and where does it live?",
   "options": [
    {
-    "id": "A",
-    "text": "It replaces onboard paper documentation with electronic documentation and applications for flight, cabin and maintenance operations, hosted in the ASFC and OSFC cabinets with EFB laptops for the flight crew"
-   },
-   {
     "id": "B",
     "text": "It is a passenger entertainment system in the cabin seats"
+   },
+   {
+    "id": "A",
+    "text": "It replaces onboard paper documentation with electronic documentation and applications for flight, cabin and maintenance operations, hosted in the ASFC and OSFC cabinets with EFB laptops for the flight crew"
    },
    {
     "id": "C",

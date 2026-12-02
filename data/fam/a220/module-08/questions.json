@@ -25,16 +25,16 @@
     "text": "400 V AC for main power and 12 V DC for electronics"
    },
    {
-    "id": "B",
-    "text": "115/200 V AC for main power and 28 V DC for electronics and control"
-   },
-   {
     "id": "C",
     "text": "Only AC — the aircraft has no DC system"
    },
    {
     "id": "D",
     "text": "28 V AC for main power and 115 V DC for control"
+   },
+   {
+    "id": "B",
+    "text": "115/200 V AC for main power and 28 V DC for electronics and control"
    }
   ],
   "correctOptionId": "B",
@@ -85,16 +85,16 @@
   "stem": "Why does an airliner carry batteries and a DC system at all, if its generators make AC?",
   "options": [
    {
+    "id": "C",
+    "text": "DC from batteries keeps electronics and control loads alive when no generator is running, and gives steady power for avionics"
+   },
+   {
     "id": "A",
     "text": "DC is a backup form of AC used to power the cabin lights only"
    },
    {
     "id": "B",
     "text": "Regulations require batteries, but they are never used in normal operation"
-   },
-   {
-    "id": "C",
-    "text": "DC from batteries keeps electronics and control loads alive when no generator is running, and gives steady power for avionics"
    },
    {
     "id": "D",
@@ -149,6 +149,10 @@
   "stem": "The EPGDS is made of three parts. Which set is correct?",
   "options": [
    {
+    "id": "D",
+    "text": "Electrical power generation system, power distribution system, emergency electrical generation system"
+   },
+   {
     "id": "A",
     "text": "Generation system, battery system, towing system"
    },
@@ -159,10 +163,6 @@
    {
     "id": "C",
     "text": "AC generation system, DC generation system, lighting system"
-   },
-   {
-    "id": "D",
-    "text": "Electrical power generation system, power distribution system, emergency electrical generation system"
    }
   ],
   "correctOptionId": "D",
@@ -213,10 +213,6 @@
   "stem": "What are the primary sources of AC power on the A220 in normal operation?",
   "options": [
    {
-    "id": "A",
-    "text": "The two engine-driven variable frequency generators (VFGs)"
-   },
-   {
     "id": "B",
     "text": "The two NiCad batteries"
    },
@@ -227,6 +223,10 @@
    {
     "id": "D",
     "text": "The APU generator and external power"
+   },
+   {
+    "id": "A",
+    "text": "The two engine-driven variable frequency generators (VFGs)"
    }
   ],
   "correctOptionId": "A",
@@ -409,16 +409,16 @@
     "text": "Under the flight deck floor, one on each side"
    },
    {
+    "id": "D",
+    "text": "In the right wing-to-body fairing, aft of the wing"
+   },
+   {
     "id": "B",
     "text": "In the APU compartment in the tailcone"
    },
    {
     "id": "C",
     "text": "In the nose equipment bay, beside the external power receptacle"
-   },
-   {
-    "id": "D",
-    "text": "In the right wing-to-body fairing, aft of the wing"
    }
   ],
   "correctOptionId": "D",
@@ -469,10 +469,6 @@
   "stem": "During a change of power source — for example, GPU to APU generator — why don't the DC loads flicker or drop out?",
   "options": [
    {
-    "id": "A",
-    "text": "The batteries back up the DC buses, giving a no-break power transfer"
-   },
-   {
     "id": "B",
     "text": "The VFGs keep running during every transfer"
    },
@@ -483,6 +479,10 @@
    {
     "id": "D",
     "text": "The TRUs store enough energy to run the DC buses for several minutes"
+   },
+   {
+    "id": "A",
+    "text": "The batteries back up the DC buses, giving a no-break power transfer"
    }
   ],
   "correctOptionId": "A",
@@ -602,12 +602,12 @@
     "text": "It charges the APU battery during engine starts"
    },
    {
-    "id": "B",
-    "text": "It regulates the VFG frequency to a constant 400 Hz"
-   },
-   {
     "id": "C",
     "text": "It converts 115 V AC into 28 V DC for the DC buses"
+   },
+   {
+    "id": "B",
+    "text": "It regulates the VFG frequency to a constant 400 Hz"
    },
    {
     "id": "D",
@@ -662,6 +662,10 @@
   "stem": "What is the dividing line between primary and secondary power distribution?",
   "options": [
    {
+    "id": "D",
+    "text": "Primary distribution supplies loads greater than 15 A; secondary supplies loads less than 15 A"
+   },
+   {
     "id": "A",
     "text": "Primary feeds the left side of the aircraft; secondary feeds the right side"
    },
@@ -672,10 +676,6 @@
    {
     "id": "C",
     "text": "Primary works in flight; secondary works only on the ground"
-   },
-   {
-    "id": "D",
-    "text": "Primary distribution supplies loads greater than 15 A; secondary supplies loads less than 15 A"
    }
   ],
   "correctOptionId": "D",
@@ -727,16 +727,16 @@
   "stem": "A system on the aircraft has no power during a transit. In which order should familiarization-level thinking run?",
   "options": [
    {
-    "id": "A",
-    "text": "Check the source is on, check the bus is powered on the electrical synoptic page, then check the protection (SSPC or CB) for that load"
-   },
-   {
     "id": "B",
     "text": "Reset every circuit breaker on both flight deck panels"
    },
    {
     "id": "C",
     "text": "Start the APU — all electrical faults are generation faults"
+   },
+   {
+    "id": "A",
+    "text": "Check the source is on, check the bus is powered on the electrical synoptic page, then check the protection (SSPC or CB) for that load"
    },
    {
     "id": "D",
@@ -791,12 +791,12 @@
   "stem": "Where is the external power receptacle, and what does it accept?",
   "options": [
    {
-    "id": "A",
-    "text": "In the nose gear bay; a 28 V DC connection rated 10 kVA"
-   },
-   {
     "id": "B",
     "text": "On the left forward fuselage; a standard six-pin connection for 115/200 V AC, 400 Hz ground power, rated 75 kVA"
+   },
+   {
+    "id": "A",
+    "text": "In the nose gear bay; a 28 V DC connection rated 10 kVA"
    },
    {
     "id": "C",
@@ -927,12 +927,12 @@
     "text": "Start the engines to charge the receptacle, then try again"
    },
    {
-    "id": "C",
-    "text": "Select EXT PWR anyway; the AVAIL light is only advisory"
-   },
-   {
     "id": "D",
     "text": "Do not select external power onto the buses; report the GPU/power problem — AVAIL is the aircraft's quality check, and no AVAIL means the power is absent or unacceptable"
+   },
+   {
+    "id": "C",
+    "text": "Select EXT PWR anyway; the AVAIL light is only advisory"
    }
   ],
   "correctOptionId": "D",
@@ -983,12 +983,12 @@
   "stem": "For an unpowered tow, what does selecting TOW PWR on the electrical/towing service panel give you?",
   "options": [
    {
-    "id": "A",
-    "text": "Towing power for the panel functions, including the navigation and beacon lights, so the parking brake can be released and the tow lights logic works"
-   },
-   {
     "id": "B",
     "text": "Hydraulic power to retract the landing gear"
+   },
+   {
+    "id": "A",
+    "text": "Towing power for the panel functions, including the navigation and beacon lights, so the parking brake can be released and the tow lights logic works"
    },
    {
     "id": "C",
@@ -1047,12 +1047,12 @@
   "stem": "What is the difference between an SSPC and a thermal circuit breaker when you use the circuit breaker application?",
   "options": [
    {
-    "id": "A",
-    "text": "Both can be reset from the application; the difference is only the current rating"
-   },
-   {
     "id": "B",
     "text": "SSPCs can be monitored, opened and reset from the application; thermal CBs can be monitored there but can only be reset manually on the panel"
+   },
+   {
+    "id": "A",
+    "text": "Both can be reset from the application; the difference is only the current rating"
    },
    {
     "id": "C",
@@ -1119,12 +1119,12 @@
     "text": "The refuel panel: its emergency stop also kills the APU"
    },
    {
-    "id": "C",
-    "text": "The electrical/towing service panel at the lower left nose: it carries an APU SHUTOFF switch, plus external power indications and switches, towing power and parking brake controls, and headset/OMS connections"
-   },
-   {
     "id": "D",
     "text": "The ELECTRICAL panel on the overhead — the ground crew must enter the flight deck to use it"
+   },
+   {
+    "id": "C",
+    "text": "The electrical/towing service panel at the lower left nose: it carries an APU SHUTOFF switch, plus external power indications and switches, towing power and parking brake controls, and headset/OMS connections"
    }
   ],
   "correctOptionId": "C",

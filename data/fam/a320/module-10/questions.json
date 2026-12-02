@@ -89,12 +89,12 @@
     "text": "APU first, then GPU"
    },
    {
-    "id": "B",
-    "text": "GPU first, then the APU generator"
-   },
-   {
     "id": "C",
     "text": "Batteries first"
+   },
+   {
+    "id": "B",
+    "text": "GPU first, then the APU generator"
    },
    {
     "id": "D",
@@ -153,12 +153,12 @@
     "text": "The system is normal"
    },
    {
-    "id": "B",
-    "text": "The cylinder is overfull"
-   },
-   {
     "id": "C",
     "text": "A discharge occurred — a servicing and investigation item"
+   },
+   {
+    "id": "B",
+    "text": "The cylinder is overfull"
    },
    {
     "id": "D",
@@ -221,12 +221,12 @@
     "text": "Shut down the IDG immediately"
    },
    {
-    "id": "C",
-    "text": "Ignore it - it is cosmetic"
-   },
-   {
     "id": "D",
     "text": "Record it and follow the AMM task for the IDG - oil has been bypassing the clogged filter"
+   },
+   {
+    "id": "C",
+    "text": "Ignore it - it is cosmetic"
    }
   ],
   "correctOptionId": "D",
@@ -277,10 +277,6 @@
   "stem": "A class 1 CFDS failure on a transit means:",
   "options": [
    {
-    "id": "A",
-    "text": "Stop and apply the MEL - go or no-go by the book"
-   },
-   {
     "id": "B",
     "text": "Depart and monitor"
    },
@@ -291,6 +287,10 @@
    {
     "id": "D",
     "text": "Ignore if the crew saw nothing"
+   },
+   {
+    "id": "A",
+    "text": "Stop and apply the MEL - go or no-go by the book"
    }
   ],
   "correctOptionId": "A",
@@ -345,12 +345,12 @@
     "text": "Never"
    },
    {
-    "id": "B",
-    "text": "Yes, under the MEL, with repair within 10 days"
-   },
-   {
     "id": "C",
     "text": "Only if the PFR is not printed"
+   },
+   {
+    "id": "B",
+    "text": "Yes, under the MEL, with repair within 10 days"
    },
    {
     "id": "D",
@@ -413,12 +413,12 @@
     "text": "Ground the aircraft on the level alone"
    },
    {
-    "id": "C",
-    "text": "Investigate the mismatch instead of picking the comfortable answer"
-   },
-   {
     "id": "D",
     "text": "Clear both records"
+   },
+   {
+    "id": "C",
+    "text": "Investigate the mismatch instead of picking the comfortable answer"
    }
   ],
   "correctOptionId": "C",
@@ -601,12 +601,12 @@
     "text": "Nothing - quantity is quantity"
    },
    {
-    "id": "B",
-    "text": "Creating a false quantity, because fluid sits in actuators and accumulators"
-   },
-   {
     "id": "C",
     "text": "Damaging the PTU"
+   },
+   {
+    "id": "B",
+    "text": "Creating a false quantity, because fluid sits in actuators and accumulators"
    },
    {
     "id": "D",
@@ -661,16 +661,16 @@
   "stem": "Which two tests must be briefed as 'the test does the real thing'?",
   "options": [
    {
+    "id": "C",
+    "text": "The APU auto-extinguishing test (shuts the APU down) and the wing anti-ice ground test (30-second limit)"
+   },
+   {
     "id": "A",
     "text": "The TCAS BITE and the ADR test"
    },
    {
     "id": "B",
     "text": "The EIS test and the BCL test"
-   },
-   {
-    "id": "C",
-    "text": "The APU auto-extinguishing test (shuts the APU down) and the wing anti-ice ground test (30-second limit)"
    },
    {
     "id": "D",
@@ -921,12 +921,12 @@
     "text": "Always trust the MCDU"
    },
    {
-    "id": "B",
-    "text": "Always trust the glass"
-   },
-   {
     "id": "C",
     "text": "Believe the discrepancy and investigate - not pick the reading you prefer"
+   },
+   {
+    "id": "B",
+    "text": "Always trust the glass"
    },
    {
     "id": "D",
@@ -985,16 +985,16 @@
     "text": "English terminology"
    },
    {
+    "id": "D",
+    "text": "Certification or authorisation on the A320 - it is familiarization only"
+   },
+   {
     "id": "B",
     "text": "Transit awareness"
    },
    {
     "id": "C",
     "text": "System orientation"
-   },
-   {
-    "id": "D",
-    "text": "Certification or authorisation on the A320 - it is familiarization only"
    }
   ],
   "correctOptionId": "D",
@@ -1045,16 +1045,16 @@
   "stem": "Which source in this package was image-only and therefore NOT used for taught facts?",
   "options": [
    {
-    "id": "A",
-    "text": "The ETOPS docx (scanned images, no extractable text)"
-   },
-   {
     "id": "B",
     "text": "The Ramp and Transit backbone PDF"
    },
    {
     "id": "C",
     "text": "The CFDS training manual PDF"
+   },
+   {
+    "id": "A",
+    "text": "The ETOPS docx (scanned images, no extractable text)"
    },
    {
     "id": "D",
@@ -1113,16 +1113,16 @@
     "text": "It is not a defect if the aircraft departed"
    },
    {
-    "id": "B",
-    "text": "Because the next station inherits your paperwork, not your memory - class and MEL reference are the decision trail"
-   },
-   {
     "id": "C",
     "text": "Because classes are secret"
    },
    {
     "id": "D",
     "text": "Because the PFR is not printed at outstations"
+   },
+   {
+    "id": "B",
+    "text": "Because the next station inherits your paperwork, not your memory - class and MEL reference are the decision trail"
    }
   ],
   "correctOptionId": "B",
@@ -1177,12 +1177,12 @@
     "text": "Work faster to beat the weather"
    },
    {
-    "id": "B",
-    "text": "Skip the walk-around in bad weather"
-   },
-   {
     "id": "C",
     "text": "Sequence and verification - latch in one visit or leave the cowl obviously open, regardless of pressure"
+   },
+   {
+    "id": "B",
+    "text": "Skip the walk-around in bad weather"
    },
    {
     "id": "D",
@@ -1237,6 +1237,10 @@
   "stem": "The five verbs the capstone says are 'the whole job' are:",
   "options": [
    {
+    "id": "D",
+    "text": "Classify, inspect, service in configuration, decide by the MEL, and record"
+   },
+   {
     "id": "A",
     "text": "Open, swap, clear, sign, forget"
    },
@@ -1247,10 +1251,6 @@
    {
     "id": "C",
     "text": "Test, break, hide, blame, repeat"
-   },
-   {
-    "id": "D",
-    "text": "Classify, inspect, service in configuration, decide by the MEL, and record"
    }
   ],
   "correctOptionId": "D",

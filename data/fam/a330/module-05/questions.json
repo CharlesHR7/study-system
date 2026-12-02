@@ -21,12 +21,12 @@
   "stem": "What are the three main functions of the SDACs?",
   "options": [
    {
-    "id": "A",
-    "text": "Warning computation, flight phase computation, display image building"
-   },
-   {
     "id": "B",
     "text": "Data acquisition from the aircraft systems, data concentration, and digitizing the data for the DMCs to display on the SD"
+   },
+   {
+    "id": "A",
+    "text": "Warning computation, flight phase computation, display image building"
    },
    {
     "id": "C",
@@ -85,12 +85,12 @@
   "stem": "Which computer generates ALL warning messages and activates the attention getters?",
   "options": [
    {
-    "id": "A",
-    "text": "The SDAC"
-   },
-   {
     "id": "B",
     "text": "The FWC (Flight Warning Computer)"
+   },
+   {
+    "id": "A",
+    "text": "The SDAC"
    },
    {
     "id": "C",
@@ -153,16 +153,16 @@
     "text": "DMC 1"
    },
    {
-    "id": "B",
-    "text": "DMC 3, with DMC 1 and DMC 2 in standby"
-   },
-   {
     "id": "C",
     "text": "DMC 2"
    },
    {
     "id": "D",
     "text": "Each display has a dedicated DMC with no standby"
+   },
+   {
+    "id": "B",
+    "text": "DMC 3, with DMC 1 and DMC 2 in standby"
    }
   ],
   "correctOptionId": "B",
@@ -282,12 +282,12 @@
     "text": "An advisory without attention getters"
    },
    {
-    "id": "B",
-    "text": "A caution, with attention getters — MASTER CAUT and sound"
-   },
-   {
     "id": "C",
     "text": "A red warning, with MASTER WARN and sound"
+   },
+   {
+    "id": "B",
+    "text": "A caution, with attention getters — MASTER CAUT and sound"
    },
    {
     "id": "D",
@@ -346,16 +346,16 @@
     "text": "Alphabetically"
    },
    {
-    "id": "B",
-    "text": "By priority order"
-   },
-   {
     "id": "C",
     "text": "By ATA chapter number"
    },
    {
     "id": "D",
     "text": "By time of occurrence only"
+   },
+   {
+    "id": "B",
+    "text": "By priority order"
    }
   ],
   "correctOptionId": "B",
@@ -406,12 +406,12 @@
   "stem": "What does the STATUS page present after a failure?",
   "options": [
    {
-    "id": "A",
-    "text": "Only the fuel quantity"
-   },
-   {
     "id": "B",
     "text": "The aircraft operational summary: procedures, limitations and inoperative systems"
+   },
+   {
+    "id": "A",
+    "text": "Only the fuel quantity"
    },
    {
     "id": "C",
@@ -474,12 +474,12 @@
     "text": "The status page is empty"
    },
    {
-    "id": "B",
-    "text": "The status page is NOT empty — there is status information to review"
-   },
-   {
     "id": "C",
     "text": "A class 3 fault has occurred"
+   },
+   {
+    "id": "B",
+    "text": "The status page is NOT empty — there is status information to review"
    },
    {
     "id": "D",
@@ -603,12 +603,12 @@
     "text": "An independent failure, unboxed"
    },
    {
-    "id": "B",
-    "text": "A primary failure, displayed boxed in red or amber; the spoiler loss is a secondary failure"
-   },
-   {
     "id": "C",
     "text": "A secondary failure, marked with an asterisk"
+   },
+   {
+    "id": "B",
+    "text": "A primary failure, displayed boxed in red or amber; the spoiler loss is a secondary failure"
    },
    {
     "id": "D",
@@ -667,16 +667,16 @@
     "text": "A primary failure"
    },
    {
-    "id": "B",
-    "text": "An independent failure"
-   },
-   {
     "id": "C",
     "text": "A secondary failure"
    },
    {
     "id": "D",
     "text": "A class 3 fault"
+   },
+   {
+    "id": "B",
+    "text": "An independent failure"
    }
   ],
   "correctOptionId": "B",
@@ -795,16 +795,16 @@
     "text": "The SD image has priority at all times"
    },
    {
-    "id": "B",
-    "text": "The EWD has priority, but a system page can be displayed momentarily by pressing and holding a system key on the ECAM Control Panel"
-   },
-   {
     "id": "C",
     "text": "No system page can ever be shown"
    },
    {
     "id": "D",
     "text": "The ECAM moves to the ISIS"
+   },
+   {
+    "id": "B",
+    "text": "The EWD has priority, but a system page can be displayed momentarily by pressing and holding a system key on the ECAM Control Panel"
    }
   ],
   "correctOptionId": "B",
@@ -920,12 +920,12 @@
   "stem": "DMC 1 fails. What do the captain's displays show, and what is the recovery?",
   "options": [
    {
-    "id": "A",
-    "text": "All six DUs show INVALID DATA; no recovery exists"
-   },
-   {
     "id": "B",
     "text": "A caution on the EWD and amber 'INVALID DATA' in the centre of the captain's PFD and ND; the captain switches to DMC 3 to recover them"
+   },
+   {
+    "id": "A",
+    "text": "All six DUs show INVALID DATA; no recovery exists"
    },
    {
     "id": "C",
@@ -989,12 +989,12 @@
     "text": "Nothing automatic happens"
    },
    {
-    "id": "B",
-    "text": "DMC 1 takes over automatically but not immediately — INVALID DATA shows on EWD and SD for about 1 second — and the crew moves the ECAM switching/DMC selector to position 1 to confirm"
-   },
-   {
     "id": "C",
     "text": "DMC 2 takes over and the crew does nothing"
+   },
+   {
+    "id": "B",
+    "text": "DMC 1 takes over automatically but not immediately — INVALID DATA shows on EWD and SD for about 1 second — and the crew moves the ECAM switching/DMC selector to position 1 to confirm"
    },
    {
     "id": "D",
@@ -1049,12 +1049,12 @@
   "stem": "All three DMCs fail. What remains available to the crew?",
   "options": [
    {
-    "id": "A",
-    "text": "Full ECAM on the SD"
-   },
-   {
     "id": "B",
     "text": "No EFIS or ECAM information — INVALID DATA on all 6 DUs — and the crew uses the ISIS"
+   },
+   {
+    "id": "A",
+    "text": "Full ECAM on the SD"
    },
    {
     "id": "C",

@@ -21,12 +21,12 @@
   "stem": "CFDS MENU mode is available:",
   "options": [
    {
-    "id": "A",
-    "text": "Only on the ground, dialoguing with one system computer at a time"
-   },
-   {
     "id": "B",
     "text": "In flight and on the ground"
+   },
+   {
+    "id": "A",
+    "text": "Only on the ground, dialoguing with one system computer at a time"
    },
    {
     "id": "C",
@@ -85,12 +85,12 @@
   "stem": "In NORMAL mode, the CFDIU:",
   "options": [
    {
-    "id": "A",
-    "text": "Talks to one computer only"
-   },
-   {
     "id": "B",
     "text": "Continuously scans connected systems and memorises failure messages to build the leg reports"
+   },
+   {
+    "id": "A",
+    "text": "Talks to one computer only"
    },
    {
     "id": "C",
@@ -221,12 +221,12 @@
     "text": "The last 64 leg reports"
    },
    {
-    "id": "C",
-    "text": "The menu mode test results"
-   },
-   {
     "id": "D",
     "text": "The Last Leg Report plus the Last Leg ECAM Report"
+   },
+   {
+    "id": "C",
+    "text": "The menu mode test results"
    }
   ],
   "correctOptionId": "D",
@@ -276,12 +276,12 @@
   "stem": "In the Last Leg Report, the SOURCE is:",
   "options": [
    {
-    "id": "A",
-    "text": "The system where the failure originated"
-   },
-   {
     "id": "B",
     "text": "A system affected by the failure"
+   },
+   {
+    "id": "A",
+    "text": "The system where the failure originated"
    },
    {
     "id": "C",
@@ -344,16 +344,16 @@
     "text": "10 lines; repeats are deleted"
    },
    {
-    "id": "B",
-    "text": "Up to 40 lines; repeated identical warnings are counted, with the count (max 8) in brackets"
-   },
-   {
     "id": "C",
     "text": "40 lines; repeats print in full every time"
    },
    {
     "id": "D",
     "text": "Unlimited lines"
+   },
+   {
+    "id": "B",
+    "text": "Up to 40 lines; repeated identical warnings are counted, with the count (max 8) in brackets"
    }
   ],
   "correctOptionId": "B",
@@ -404,16 +404,16 @@
   "stem": "PFR recording ends when?",
   "options": [
    {
+    "id": "C",
+    "text": "At aircraft speed below 80 knots plus 30 seconds (after landing)"
+   },
+   {
     "id": "A",
     "text": "At engine shutdown"
    },
    {
     "id": "B",
     "text": "At gate arrival plus 3 minutes"
-   },
-   {
-    "id": "C",
-    "text": "At aircraft speed below 80 knots plus 30 seconds (after landing)"
    },
    {
     "id": "D",
@@ -468,6 +468,10 @@
   "stem": "An AOA sensor failure is detected by the air data system, and systems A, B and C are affected. The air data system reports:",
   "options": [
    {
+    "id": "D",
+    "text": "An internal failure; A, B and C report external failures"
+   },
+   {
     "id": "A",
     "text": "External; A, B, C report internal"
    },
@@ -478,10 +482,6 @@
    {
     "id": "C",
     "text": "Nothing - sensors are not monitored"
-   },
-   {
-    "id": "D",
-    "text": "An internal failure; A, B and C report external failures"
    }
   ],
   "correctOptionId": "D",
@@ -531,10 +531,6 @@
   "stem": "Type 1 systems connect to the CFDIU via:",
   "options": [
    {
-    "id": "A",
-    "text": "ARINC 429 input and output buses, memorising the last 64 legs"
-   },
-   {
     "id": "B",
     "text": "A single discrete wire"
    },
@@ -545,6 +541,10 @@
    {
     "id": "D",
     "text": "Bluetooth"
+   },
+   {
+    "id": "A",
+    "text": "ARINC 429 input and output buses, memorising the last 64 legs"
    }
   ],
   "correctOptionId": "A",
@@ -595,12 +595,12 @@
   "stem": "In the detailed manual, a class 2 failure must be repaired within:",
   "options": [
    {
-    "id": "A",
-    "text": "24 hours"
-   },
-   {
     "id": "B",
     "text": "10 days"
+   },
+   {
+    "id": "A",
+    "text": "24 hours"
    },
    {
     "id": "C",
@@ -726,16 +726,16 @@
     "text": "BITE test of the cargo doors by hand"
    },
    {
+    "id": "D",
+    "text": "BITE test of the TCAS (AMM 34-43-00-740-001)"
+   },
+   {
     "id": "B",
     "text": "Refuelling by measuring sticks"
    },
    {
     "id": "C",
     "text": "Gravity gear extension"
-   },
-   {
-    "id": "D",
-    "text": "BITE test of the TCAS (AMM 34-43-00-740-001)"
    }
   ],
   "correctOptionId": "D",
@@ -786,10 +786,6 @@
   "stem": "The APU ECB self-test in the exercises is an example of:",
   "options": [
    {
-    "id": "A",
-    "text": "An operational test run through the CFDS (AMM 49-00-00-710-009-A)"
-   },
-   {
     "id": "B",
     "text": "A refuelling procedure"
    },
@@ -800,6 +796,10 @@
    {
     "id": "D",
     "text": "A fire bottle discharge"
+   },
+   {
+    "id": "A",
+    "text": "An operational test run through the CFDS (AMM 49-00-00-710-009-A)"
    }
   ],
   "correctOptionId": "A",
@@ -854,16 +854,16 @@
     "text": "Scanning the ramp for FOD"
    },
    {
-    "id": "B",
-    "text": "Interrogating a system's current status - e.g. ground scanning of the central warning system or the ADR"
-   },
-   {
     "id": "C",
     "text": "A radar weather scan"
    },
    {
     "id": "D",
     "text": "Scanning documents into the tech log"
+   },
+   {
+    "id": "B",
+    "text": "Interrogating a system's current status - e.g. ground scanning of the central warning system or the ADR"
    }
   ],
   "correctOptionId": "B",
@@ -918,12 +918,12 @@
     "text": "Removing the most expensive box first"
    },
    {
-    "id": "B",
-    "text": "Clearing all CFDS messages"
-   },
-   {
     "id": "C",
     "text": "Reproducing the fault and checking the external-failure correlation before condemning a component"
+   },
+   {
+    "id": "B",
+    "text": "Clearing all CFDS messages"
    },
    {
     "id": "D",
@@ -978,6 +978,10 @@
   "stem": "The TSM's philosophy, applied on a transit, is best summarised as:",
   "options": [
    {
+    "id": "D",
+    "text": "Confirm the symptom, read all correlated messages, and test before you replace"
+   },
+   {
     "id": "A",
     "text": "Replace first, test later"
    },
@@ -988,10 +992,6 @@
    {
     "id": "C",
     "text": "Print the PFR and depart"
-   },
-   {
-    "id": "D",
-    "text": "Confirm the symptom, read all correlated messages, and test before you replace"
    }
   ],
   "correctOptionId": "D",
@@ -1042,16 +1042,16 @@
   "stem": "Why does selecting MENU mode on the ground interrupt NORMAL mode, and why does that matter?",
   "options": [
    {
-    "id": "A",
-    "text": "Because the CFDIU can only dialogue with one system at a time in menu mode - so you finish interrogation and return, or the automatic scanning/report building is paused"
-   },
-   {
     "id": "B",
     "text": "It does not interrupt anything"
    },
    {
     "id": "C",
     "text": "Because the printer is busy"
+   },
+   {
+    "id": "A",
+    "text": "Because the CFDIU can only dialogue with one system at a time in menu mode - so you finish interrogation and return, or the automatic scanning/report building is paused"
    },
    {
     "id": "D",

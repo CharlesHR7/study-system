@@ -89,16 +89,16 @@
     "text": "Reservoir full"
    },
    {
-    "id": "B",
-    "text": "The reservoir requires refilling before dispatch, shown when quantity is below 0.75"
-   },
-   {
     "id": "C",
     "text": "Radio failure"
    },
    {
     "id": "D",
     "text": "Refuel required"
+   },
+   {
+    "id": "B",
+    "text": "The reservoir requires refilling before dispatch, shown when quantity is below 0.75"
    }
   ],
   "correctOptionId": "B",
@@ -149,12 +149,12 @@
   "stem": "The RSVR light and a low-quantity advisory appear when reservoir quantity falls below:",
   "options": [
    {
-    "id": "A",
-    "text": "0.75"
-   },
-   {
     "id": "B",
     "text": "0.5"
+   },
+   {
+    "id": "A",
+    "text": "0.75"
    },
    {
     "id": "C",
@@ -217,12 +217,12 @@
     "text": "Extra fluid for the packs"
    },
    {
-    "id": "B",
-    "text": "A reserve of hydraulic fluid for reserve brakes and steering if the centre system leaks"
-   },
-   {
     "id": "C",
     "text": "Air pressure for the tyres"
+   },
+   {
+    "id": "B",
+    "text": "A reserve of hydraulic fluid for reserve brakes and steering if the centre system leaks"
    },
    {
     "id": "D",
@@ -281,12 +281,12 @@
     "text": "Only the cargo doors"
    },
    {
-    "id": "B",
-    "text": "Flight controls, flaps and slats, landing gear, alternate brakes, nose wheel steering, the hydraulic driven generator and the tailskid"
-   },
-   {
     "id": "C",
     "text": "Only the brakes"
+   },
+   {
+    "id": "B",
+    "text": "Flight controls, flaps and slats, landing gear, alternate brakes, nose wheel steering, the hydraulic driven generator and the tailskid"
    },
    {
     "id": "D",
@@ -345,12 +345,12 @@
     "text": "Only during refuelling"
    },
    {
-    "id": "B",
-    "text": "System pressure is low, or large-demand users such as landing gear, flaps/slats and ground spoilers are operated"
-   },
-   {
     "id": "C",
     "text": "The aircraft is parked overnight"
+   },
+   {
+    "id": "B",
+    "text": "System pressure is low, or large-demand users such as landing gear, flaps/slats and ground spoilers are operated"
    },
    {
     "id": "D",
@@ -409,16 +409,16 @@
     "text": "A reservoir inspection tool"
    },
    {
-    "id": "B",
-    "text": "A ram air turbine that drives a hydraulic pump as an emergency source"
-   },
-   {
     "id": "C",
     "text": "A type of brake unit"
    },
    {
     "id": "D",
     "text": "The reservoir filler cap"
+   },
+   {
+    "id": "B",
+    "text": "A ram air turbine that drives a hydraulic pump as an emergency source"
    }
   ],
   "correctOptionId": "B",
@@ -533,16 +533,16 @@
   "stem": "Hydraulic power for gear retraction, extension and steering comes from:",
   "options": [
    {
+    "id": "C",
+    "text": "The centre system"
+   },
+   {
     "id": "A",
     "text": "The left system"
    },
    {
     "id": "B",
     "text": "The right system"
-   },
-   {
-    "id": "C",
-    "text": "The centre system"
    },
    {
     "id": "D",
@@ -665,12 +665,12 @@
     "text": "Fully available to every wheel individually"
    },
    {
-    "id": "B",
-    "text": "Available only to laterally paired wheels"
-   },
-   {
     "id": "C",
     "text": "Completely absent in all cases"
+   },
+   {
+    "id": "B",
+    "text": "Available only to laterally paired wheels"
    },
    {
     "id": "D",
@@ -725,12 +725,12 @@
   "stem": "The centre hydraulic system is the primary source for:",
   "options": [
    {
-    "id": "A",
-    "text": "Normal brakes"
-   },
-   {
     "id": "B",
     "text": "Alternate brakes"
+   },
+   {
+    "id": "A",
+    "text": "Normal brakes"
    },
    {
     "id": "C",
@@ -793,16 +793,16 @@
     "text": "It changes the aircraft's paint scheme"
    },
    {
-    "id": "B",
-    "text": "The un-tilted truck state is the final signal for automatic speedbrake extension logic"
-   },
-   {
     "id": "C",
     "text": "It prevents the cargo doors opening"
    },
    {
     "id": "D",
     "text": "It disables the fuel pumps"
+   },
+   {
+    "id": "B",
+    "text": "The un-tilted truck state is the final signal for automatic speedbrake extension logic"
    }
   ],
   "correctOptionId": "B",
@@ -917,12 +917,12 @@
   "stem": "A centre electric pump's low output pressure is announced by:",
   "options": [
    {
-    "id": "A",
-    "text": "The FUEL CONFIG light"
-   },
-   {
     "id": "B",
     "text": "The pump PRESS light and a matching EICAS advisory (C HYD PRIM 1 or 2)"
+   },
+   {
+    "id": "A",
+    "text": "The FUEL CONFIG light"
    },
    {
     "id": "C",
@@ -985,16 +985,16 @@
     "text": "Measure tyre pressure"
    },
    {
-    "id": "B",
-    "text": "Tell other systems whether the main gear trucks are tilted or flat, feeding logic such as speedbrake extension"
-   },
-   {
     "id": "C",
     "text": "Steer the nose gear"
    },
    {
     "id": "D",
     "text": "Fill the reservoirs"
+   },
+   {
+    "id": "B",
+    "text": "Tell other systems whether the main gear trucks are tilted or flat, feeding logic such as speedbrake extension"
    }
   ],
   "correctOptionId": "B",
@@ -1045,12 +1045,12 @@
   "stem": "'Reserve brakes and steering' share one protected supply because:",
   "options": [
    {
-    "id": "A",
-    "text": "They are the same mechanism"
-   },
-   {
     "id": "B",
     "text": "Both are last-resort ground-control functions fed from the reservoir standpipe reserve"
+   },
+   {
+    "id": "A",
+    "text": "They are the same mechanism"
    },
    {
     "id": "C",

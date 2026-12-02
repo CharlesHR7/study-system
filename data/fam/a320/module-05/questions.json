@@ -21,12 +21,12 @@
   "stem": "How many ELAC, SEC and FAC computers command the primary surfaces?",
   "options": [
    {
-    "id": "A",
-    "text": "2 ELAC, 3 SEC and 2 FAC - seven in total"
-   },
-   {
     "id": "B",
     "text": "1 ELAC, 1 SEC, 1 FAC"
+   },
+   {
+    "id": "A",
+    "text": "2 ELAC, 3 SEC and 2 FAC - seven in total"
    },
    {
     "id": "C",
@@ -85,12 +85,12 @@
   "stem": "ELAC stands for:",
   "options": [
    {
-    "id": "A",
-    "text": "Engine Load Alleviation Computer"
-   },
-   {
     "id": "B",
     "text": "Elevator Aileron Computer"
+   },
+   {
+    "id": "A",
+    "text": "Engine Load Alleviation Computer"
    },
    {
     "id": "C",
@@ -148,16 +148,16 @@
   "stem": "The FCDC's job is to:",
   "options": [
    {
+    "id": "C",
+    "text": "Interface the flight control system with the other aircraft systems"
+   },
+   {
     "id": "A",
     "text": "Drive the rudder directly"
    },
    {
     "id": "B",
     "text": "Store the navigation database"
-   },
-   {
-    "id": "C",
-    "text": "Interface the flight control system with the other aircraft systems"
    },
    {
     "id": "D",
@@ -215,16 +215,16 @@
     "text": "Purely mechanical to the surface"
    },
    {
+    "id": "D",
+    "text": "Hydraulic, with one PCU active and another in damping mode"
+   },
+   {
     "id": "B",
     "text": "Electric motors only"
    },
    {
     "id": "C",
     "text": "Pneumatic"
-   },
-   {
-    "id": "D",
-    "text": "Hydraulic, with one PCU active and another in damping mode"
    }
   ],
   "correctOptionId": "D",
@@ -275,16 +275,16 @@
   "stem": "A PCU in damping mode is:",
   "options": [
    {
-    "id": "A",
-    "text": "Following and stabilising without driving the surface"
-   },
-   {
     "id": "B",
     "text": "Failed and isolated forever"
    },
    {
     "id": "C",
     "text": "Driving at half power"
+   },
+   {
+    "id": "A",
+    "text": "Following and stabilising without driving the surface"
    },
    {
     "id": "D",
@@ -343,16 +343,16 @@
     "text": "One, fixed"
    },
    {
-    "id": "B",
-    "text": "Two, and they are interchangeable"
-   },
-   {
     "id": "C",
     "text": "Two, not interchangeable"
    },
    {
     "id": "D",
     "text": "Three, interchangeable"
+   },
+   {
+    "id": "B",
+    "text": "Two, and they are interchangeable"
    }
   ],
   "correctOptionId": "B",
@@ -402,16 +402,16 @@
   "stem": "The FMS navigation database is loaded on what cycle?",
   "options": [
    {
+    "id": "C",
+    "text": "Every 28 days"
+   },
+   {
     "id": "A",
     "text": "Every 7 days"
    },
    {
     "id": "B",
     "text": "Every 90 days"
-   },
-   {
-    "id": "C",
-    "text": "Every 28 days"
    },
    {
     "id": "D",
@@ -470,16 +470,16 @@
     "text": "One FMGC has failed completely"
    },
    {
+    "id": "D",
+    "text": "The two FMGCs have lost communication with each other but each still works with its MCDU"
+   },
+   {
     "id": "B",
     "text": "Both FMGCs have failed"
    },
    {
     "id": "C",
     "text": "The autopilot is disconnected by design"
-   },
-   {
-    "id": "D",
-    "text": "The two FMGCs have lost communication with each other but each still works with its MCDU"
    }
   ],
   "correctOptionId": "D",
@@ -530,16 +530,16 @@
   "stem": "In FMGC SINGLE mode:",
   "options": [
    {
-    "id": "A",
-    "text": "One FMGC has failed and the healthy one automatically takes over both MCDUs"
-   },
-   {
     "id": "B",
     "text": "Both FMGCs work normally"
    },
    {
     "id": "C",
     "text": "Information goes directly to EFIS"
+   },
+   {
+    "id": "A",
+    "text": "One FMGC has failed and the healthy one automatically takes over both MCDUs"
    },
    {
     "id": "D",
@@ -598,12 +598,12 @@
     "text": "Dual operation with a spare"
    },
    {
-    "id": "B",
-    "text": "Both FMS functions are lost and information is sent directly to the EFIS"
-   },
-   {
     "id": "C",
     "text": "Independent operation"
+   },
+   {
+    "id": "B",
+    "text": "Both FMS functions are lost and information is sent directly to the EFIS"
    },
    {
     "id": "D",
@@ -662,12 +662,12 @@
     "text": "Two"
    },
    {
-    "id": "B",
-    "text": "Three"
-   },
-   {
     "id": "C",
     "text": "One"
+   },
+   {
+    "id": "B",
+    "text": "Three"
    },
    {
     "id": "D",
@@ -784,16 +784,16 @@
   "stem": "The FAC is responsible for which voice message in a low-energy situation?",
   "options": [
    {
-    "id": "A",
-    "text": "The repeated 'SPEED, SPEED, SPEED' message, with PFD indication"
-   },
-   {
     "id": "B",
     "text": "'TERRAIN, TERRAIN'"
    },
    {
     "id": "C",
     "text": "'WINDSHEAR'"
+   },
+   {
+    "id": "A",
+    "text": "The repeated 'SPEED, SPEED, SPEED' message, with PFD indication"
    },
    {
     "id": "D",
@@ -852,16 +852,16 @@
     "text": "Fuel quantity"
    },
    {
-    "id": "B",
-    "text": "Flight envelope protection (the 'law' envelope)"
-   },
-   {
     "id": "C",
     "text": "Bleed pressure"
    },
    {
     "id": "D",
     "text": "Gear sequencing"
+   },
+   {
+    "id": "B",
+    "text": "Flight envelope protection (the 'law' envelope)"
    }
   ],
   "correctOptionId": "B",
@@ -911,16 +911,16 @@
   "stem": "The EIU forms the interface between:",
   "options": [
    {
+    "id": "C",
+    "text": "The engines and the flight control / auto flight system"
+   },
+   {
     "id": "A",
     "text": "The radios and the speakers"
    },
    {
     "id": "B",
     "text": "The CFDIU and the printer"
-   },
-   {
-    "id": "C",
-    "text": "The engines and the flight control / auto flight system"
    },
    {
     "id": "D",
@@ -978,16 +978,16 @@
     "text": "Because surfaces move in the wind"
    },
    {
+    "id": "D",
+    "text": "Because powered hydraulics and computer tests can move surfaces without cockpit control inputs"
+   },
+   {
     "id": "B",
     "text": "Because sidesticks are always active on the ground"
    },
    {
     "id": "C",
     "text": "They are never live on the ground"
-   },
-   {
-    "id": "D",
-    "text": "Because powered hydraulics and computer tests can move surfaces without cockpit control inputs"
    }
   ],
   "correctOptionId": "D",
@@ -1038,10 +1038,6 @@
   "stem": "The wider flight control hierarchy counts nine computers. The extra two beyond the seven primary-surface computers are best described as:",
   "options": [
    {
-    "id": "A",
-    "text": "The two Flight Control Data Concentrators (FCDCs), which collect data from the ELACs and SECs for the EIS and CFDS"
-   },
-   {
     "id": "B",
     "text": "Two extra ELACs"
    },
@@ -1052,6 +1048,10 @@
    {
     "id": "D",
     "text": "The two LGCIUs"
+   },
+   {
+    "id": "A",
+    "text": "The two Flight Control Data Concentrators (FCDCs), which collect data from the ELACs and SECs for the EIS and CFDS"
    }
   ],
   "correctOptionId": "A",
@@ -1102,12 +1102,12 @@
   "stem": "A database disagreement between the two FMGCs would most likely present as which mode?",
   "options": [
    {
-    "id": "A",
-    "text": "Dual mode"
-   },
-   {
     "id": "B",
     "text": "Independent mode"
+   },
+   {
+    "id": "A",
+    "text": "Dual mode"
    },
    {
     "id": "C",

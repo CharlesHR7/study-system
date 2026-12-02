@@ -86,16 +86,16 @@
     "stem": "During the gear portion of the walk-around of an A350-900 you count the wheels and check which of them are braked. The correct picture is:",
     "options": [
       {
+        "id": "C",
+        "text": "Ten wheels — two on the nose gear and eight on the main gears — and only the main-gear wheels are braked"
+      },
+      {
         "id": "A",
         "text": "Twelve wheels, all of them braked"
       },
       {
         "id": "B",
         "text": "Ten wheels — four on the nose gear and six on the main gears — with braking on the nose wheels only"
-      },
-      {
-        "id": "C",
-        "text": "Ten wheels — two on the nose gear and eight on the main gears — and only the main-gear wheels are braked"
       },
       {
         "id": "D",
@@ -347,10 +347,6 @@
     "stem": "Ground power has just been plugged in for the transit. At the nose-gear EXT PWR panel, an amber AVAIL lamp tells you the ground power unit is:",
     "options": [
       {
-        "id": "A",
-        "text": "Plugged in with correct parameters"
-      },
-      {
         "id": "B",
         "text": "Plugged in but not feeding the network"
       },
@@ -361,6 +357,10 @@
       {
         "id": "D",
         "text": "Feeding the network and selected ON in the cockpit"
+      },
+      {
+        "id": "A",
+        "text": "Plugged in with correct parameters"
       }
     ],
     "correctOptionId": "A",
@@ -412,10 +412,6 @@
     "stem": "While the potable water is being serviced, a lavatory flush on the ground seems weak, although the same toilet worked normally in flight. Knowing the vacuum toilet system, the first explanation to check is:",
     "options": [
       {
-        "id": "A",
-        "text": "On the ground the cabin-to-atmosphere differential pressure is not sufficient, so the vacuum generator must supply the vacuum — a weak ground flush points at that ground/low-altitude source"
-      },
-      {
         "id": "B",
         "text": "The waste tank on that side is full, which weakens every flush on the aircraft"
       },
@@ -426,6 +422,10 @@
       {
         "id": "D",
         "text": "The toilet is blocked, because the vacuum system works identically on the ground and in flight"
+      },
+      {
+        "id": "A",
+        "text": "On the ground the cabin-to-atmosphere differential pressure is not sufficient, so the vacuum generator must supply the vacuum — a weak ground flush points at that ground/low-altitude source"
       }
     ],
     "correctOptionId": "A",
@@ -481,16 +481,16 @@
         "text": "Only measures the quantity — the operator still opens and closes every inlet valve by hand"
       },
       {
-        "id": "B",
-        "text": "Drives the inlet valves and closes them when the required quantity is reached, protecting against high level, vent/surge tank overflow and lateral imbalance"
-      },
-      {
         "id": "C",
         "text": "Protects against high level only; overflow and imbalance protection exist only in manual refuelling"
       },
       {
         "id": "D",
         "text": "Is bypassed, because automatic refuelling is a purely mechanical function of the bowser"
+      },
+      {
+        "id": "B",
+        "text": "Drives the inlet valves and closes them when the required quantity is reached, protecting against high level, vent/surge tank overflow and lateral imbalance"
       }
     ],
     "correctOptionId": "B",
@@ -550,12 +550,12 @@
         "text": "Reservoir filling is done from the cockpit, using the ECAM hydraulic page controls"
       },
       {
-        "id": "C",
-        "text": "Reservoirs are filled through the engine-driven pump case drains in the wheel well"
-      },
-      {
         "id": "D",
         "text": "Both reservoirs are filled from the Green Ground Service Panel, whose filling selector valve chooses the reservoir to fill or check"
+      },
+      {
+        "id": "C",
+        "text": "Reservoirs are filled through the engine-driven pump case drains in the wheel well"
       }
     ],
     "correctOptionId": "D",
@@ -940,16 +940,16 @@
         "text": "All FQMS protections are doubled during defuelling"
       },
       {
+        "id": "D",
+        "text": "The high-level protection is inhibited during defuelling so an over-filled tank can be emptied — so the operator's attention replaces that protection, and pressure defuel is not available on battery power only"
+      },
+      {
         "id": "B",
         "text": "The lateral imbalance protection is inhibited, while high-level protection stays fully active"
       },
       {
         "id": "C",
         "text": "Defuelling needs no protection because fuel only ever leaves the aircraft"
-      },
-      {
-        "id": "D",
-        "text": "The high-level protection is inhibited during defuelling so an over-filled tank can be emptied — so the operator's attention replaces that protection, and pressure defuel is not available on battery power only"
       }
     ],
     "correctOptionId": "D",
@@ -1001,12 +1001,12 @@
     "stem": "The inbound crew reports several cockpit effects during the flight. The document the Central Maintenance System builds from the recorded flight, correlating system fault symptoms with those cockpit effects, is the:",
     "options": [
       {
-        "id": "A",
-        "text": "Post Flight Report (PFR)"
-      },
-      {
         "id": "B",
         "text": "Cabin logbook"
+      },
+      {
+        "id": "A",
+        "text": "Post Flight Report (PFR)"
       },
       {
         "id": "C",
@@ -1067,16 +1067,16 @@
     "stem": "At handover you need to run an interactive system test and review report history through the CMS. This is possible because:",
     "options": [
       {
+        "id": "C",
+        "text": "The aircraft is on the ground — the CMS interactive mode, used for interactive tests, ground scanning and report history, is available on ground only"
+      },
+      {
         "id": "A",
         "text": "The CMS interactive mode works in flight and on the ground without restriction"
       },
       {
         "id": "B",
         "text": "Any portable device connected to the aircraft Wi-Fi can run CMS tests at any time"
-      },
-      {
-        "id": "C",
-        "text": "The aircraft is on the ground — the CMS interactive mode, used for interactive tests, ground scanning and report history, is available on ground only"
       },
       {
         "id": "D",
@@ -1198,16 +1198,16 @@
     "stem": "An APU Electronic Control Box is found faulty and a replacement is available; the APU's Data Memory Module is also suspected. The correct records discipline is:",
     "options": [
       {
+        "id": "C",
+        "text": "Never replace the DMM and the ECB at the same time: the DMM stores the APU's serial number, operating hours, start cycles and fault history and hands them to a new ECB"
+      },
+      {
         "id": "A",
         "text": "Replace the ECB and the DMM together, so the APU starts with a completely fresh memory"
       },
       {
         "id": "B",
         "text": "Replace the DMM first and discard it — the ECB keeps a full copy of all APU life data"
-      },
-      {
-        "id": "C",
-        "text": "Never replace the DMM and the ECB at the same time: the DMM stores the APU's serial number, operating hours, start cycles and fault history and hands them to a new ECB"
       },
       {
         "id": "D",
@@ -1272,12 +1272,12 @@
         "text": "Permitted if a certifying mechanic countersigns within 24 hours"
       },
       {
-        "id": "C",
-        "text": "Not permitted in any case, because A350 work may only ever be done by Airbus staff"
-      },
-      {
         "id": "D",
         "text": "Not permitted: this course is familiarization only — not type training — and the training manual behind it is for training purposes and must not be used as a reference for real work; certification requires approved type training and current approved data"
+      },
+      {
+        "id": "C",
+        "text": "Not permitted in any case, because A350 work may only ever be done by Airbus staff"
       }
     ],
     "correctOptionId": "D",

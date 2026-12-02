@@ -21,16 +21,16 @@
   "stem": "How many pneumatic (bleed) sources does the aircraft have, including the external one?",
   "options": [
    {
-    "id": "A",
-    "text": "Four: two engines, the APU, and one external ground source"
-   },
-   {
     "id": "B",
     "text": "Two"
    },
    {
     "id": "C",
     "text": "Three"
+   },
+   {
+    "id": "A",
+    "text": "Four: two engines, the APU, and one external ground source"
    },
    {
     "id": "D",
@@ -89,16 +89,16 @@
     "text": "500 psi"
    },
    {
-    "id": "B",
-    "text": "45 psi"
-   },
-   {
     "id": "C",
     "text": "185 psi"
    },
    {
     "id": "D",
     "text": "90 psi"
+   },
+   {
+    "id": "B",
+    "text": "45 psi"
    }
   ],
   "correctOptionId": "B",
@@ -157,12 +157,12 @@
     "text": "The APU"
    },
    {
-    "id": "C",
-    "text": "Engine 1"
-   },
-   {
     "id": "D",
     "text": "The RAT"
+   },
+   {
+    "id": "C",
+    "text": "Engine 1"
    }
   ],
   "correctOptionId": "C",
@@ -213,6 +213,10 @@
   "stem": "Does a BMC directly control the HP bleed valve?",
   "options": [
    {
+    "id": "D",
+    "text": "No - the BMC monitors; it does not directly control the HP valve"
+   },
+   {
     "id": "A",
     "text": "Yes, fully"
    },
@@ -223,10 +227,6 @@
    {
     "id": "C",
     "text": "Only for the APU"
-   },
-   {
-    "id": "D",
-    "text": "No - the BMC monitors; it does not directly control the HP valve"
    }
   ],
   "correctOptionId": "D",
@@ -276,12 +276,12 @@
   "stem": "BMC 1 monitors which part of the pneumatic system?",
   "options": [
    {
-    "id": "A",
-    "text": "The left side of the aircraft and the APU (APU with a single loop)"
-   },
-   {
     "id": "B",
     "text": "The right side only"
+   },
+   {
+    "id": "A",
+    "text": "The left side of the aircraft and the APU (APU with a single loop)"
    },
    {
     "id": "C",
@@ -468,6 +468,10 @@
   "stem": "The crew oxygen cylinder nominal pressure is about:",
   "options": [
    {
+    "id": "D",
+    "text": "1,850 psi"
+   },
+   {
     "id": "A",
     "text": "500 psi"
    },
@@ -478,10 +482,6 @@
    {
     "id": "C",
     "text": "45 psi"
-   },
-   {
-    "id": "D",
-    "text": "1,850 psi"
    }
   ],
   "correctOptionId": "D",
@@ -600,16 +600,16 @@
     "text": "The system is normal — the disc changes colour when discharged"
    },
    {
-    "id": "B",
-    "text": "A thermal/overpressure discharge of the crew oxygen cylinder has occurred"
-   },
-   {
     "id": "C",
     "text": "The cylinder is full"
    },
    {
     "id": "D",
     "text": "The system is in test"
+   },
+   {
+    "id": "B",
+    "text": "A thermal/overpressure discharge of the crew oxygen cylinder has occurred"
    }
   ],
   "correctOptionId": "B",
@@ -668,12 +668,12 @@
     "text": "Only when masks drop"
    },
    {
-    "id": "C",
-    "text": "On demand, at a flow pressure of roughly 65 to 94 psi, serving three people in the flight deck"
-   },
-   {
     "id": "D",
     "text": "To the whole cabin"
+   },
+   {
+    "id": "C",
+    "text": "On demand, at a flow pressure of roughly 65 to 94 psi, serving three people in the flight deck"
    }
   ],
   "correctOptionId": "C",
@@ -728,16 +728,16 @@
     "text": "8,000 feet"
    },
    {
+    "id": "D",
+    "text": "14,000 feet"
+   },
+   {
     "id": "B",
     "text": "25,000 feet"
    },
    {
     "id": "C",
     "text": "35,000 feet"
-   },
-   {
-    "id": "D",
-    "text": "14,000 feet"
    }
   ],
   "correctOptionId": "D",
@@ -852,12 +852,12 @@
   "stem": "Portable oxygen cylinders are installed, per the source:",
   "options": [
    {
-    "id": "A",
-    "text": "Two forward, none aft"
-   },
-   {
     "id": "B",
     "text": "One forward and two aft, at about 1,850 psi nominal"
+   },
+   {
+    "id": "A",
+    "text": "Two forward, none aft"
    },
    {
     "id": "C",
@@ -920,12 +920,12 @@
     "text": "APS 2300"
    },
    {
-    "id": "B",
-    "text": "A generic gas turbine with no model"
-   },
-   {
     "id": "C",
     "text": "APIC APS 3200"
+   },
+   {
+    "id": "B",
+    "text": "A generic gas turbine with no model"
    },
    {
     "id": "D",
@@ -988,12 +988,12 @@
     "text": "FCDC"
    },
    {
-    "id": "C",
-    "text": "GAPCU"
-   },
-   {
     "id": "D",
     "text": "ECB - Electronic Control Box"
+   },
+   {
+    "id": "C",
+    "text": "GAPCU"
    }
   ],
   "correctOptionId": "D",
@@ -1044,16 +1044,16 @@
   "stem": "APU oil level can be checked:",
   "options": [
    {
-    "id": "A",
-    "text": "Via the MCDU or directly on the sight glass at the APU"
-   },
-   {
     "id": "B",
     "text": "Only by draining the oil"
    },
    {
     "id": "C",
     "text": "Only on the refuel panel"
+   },
+   {
+    "id": "A",
+    "text": "Via the MCDU or directly on the sight glass at the APU"
    },
    {
     "id": "D",

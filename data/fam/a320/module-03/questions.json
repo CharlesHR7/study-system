@@ -21,10 +21,6 @@
   "stem": "How many ADIRUs are installed?",
   "options": [
    {
-    "id": "A",
-    "text": "Three"
-   },
-   {
     "id": "B",
     "text": "One"
    },
@@ -35,6 +31,10 @@
    {
     "id": "D",
     "text": "Four"
+   },
+   {
+    "id": "A",
+    "text": "Three"
    }
   ],
   "correctOptionId": "A",
@@ -84,12 +84,12 @@
   "stem": "ADIRU 3's normal role is:",
   "options": [
    {
-    "id": "A",
-    "text": "Captain's primary unit"
-   },
-   {
     "id": "B",
     "text": "Standby - the spare either side can use"
+   },
+   {
+    "id": "A",
+    "text": "Captain's primary unit"
    },
    {
     "id": "C",
@@ -151,12 +151,12 @@
     "text": "Fuel quantity and oil pressure"
    },
    {
-    "id": "B",
-    "text": "Bleed pressure and duct temperature"
-   },
-   {
     "id": "C",
     "text": "Angle of attack (AOA) and total air temperature (TAT)"
+   },
+   {
+    "id": "B",
+    "text": "Bleed pressure and duct temperature"
    },
    {
     "id": "D",
@@ -219,12 +219,12 @@
     "text": "TCAS and ATC"
    },
    {
-    "id": "C",
-    "text": "Weather radar and radio altimeter"
-   },
-   {
     "id": "D",
     "text": "ILS (localizer, glide slope, marker beacon) and GPS"
+   },
+   {
+    "id": "C",
+    "text": "Weather radar and radio altimeter"
    }
   ],
   "correctOptionId": "D",
@@ -274,10 +274,6 @@
   "stem": "The weather radar's predictive function warns the crew about:",
   "options": [
    {
-    "id": "A",
-    "text": "Windshear ahead of the aircraft"
-   },
-   {
     "id": "B",
     "text": "Traffic ahead"
    },
@@ -288,6 +284,10 @@
    {
     "id": "D",
     "text": "Ice on the wing"
+   },
+   {
+    "id": "A",
+    "text": "Windshear ahead of the aircraft"
    }
   ],
   "correctOptionId": "A",
@@ -342,16 +342,16 @@
     "text": "Reading static pressure"
    },
    {
-    "id": "B",
-    "text": "Timing a signal sent to the ground and reflected back, up to about 2,500 ft"
-   },
-   {
     "id": "C",
     "text": "Using GPS altitude"
    },
    {
     "id": "D",
     "text": "Measuring AOA"
+   },
+   {
+    "id": "B",
+    "text": "Timing a signal sent to the ground and reflected back, up to about 2,500 ft"
    }
   ],
   "correctOptionId": "B",
@@ -401,16 +401,16 @@
   "stem": "On the ground, the TCAS panel (11VU) must be:",
   "options": [
    {
+    "id": "C",
+    "text": "OFF"
+   },
+   {
     "id": "A",
     "text": "In TA/RA"
    },
    {
     "id": "B",
     "text": "In standby with transponder on"
-   },
-   {
-    "id": "C",
-    "text": "OFF"
    },
    {
     "id": "D",
@@ -473,12 +473,12 @@
     "text": "Flight plan route"
    },
    {
-    "id": "C",
-    "text": "Windshear"
-   },
-   {
     "id": "D",
     "text": "Altitude"
+   },
+   {
+    "id": "C",
+    "text": "Windshear"
    }
   ],
   "correctOptionId": "D",
@@ -529,12 +529,12 @@
   "stem": "DME operates in which frequency band and in association with what?",
   "options": [
    {
-    "id": "A",
-    "text": "UHF, working automatically when VOR or ILS is selected"
-   },
-   {
     "id": "B",
     "text": "VHF, only when ADF is selected"
+   },
+   {
+    "id": "A",
+    "text": "UHF, working automatically when VOR or ILS is selected"
    },
    {
     "id": "C",
@@ -659,12 +659,12 @@
     "text": "Three AMUs — one per cockpit position — plus a possible optional fourth AMU"
    },
    {
-    "id": "B",
-    "text": "Two AMUs, one per pilot"
-   },
-   {
     "id": "C",
     "text": "One AMU, serving three standard ACPs (left, right, observer), with additional ACPs optional"
+   },
+   {
+    "id": "B",
+    "text": "Two AMUs, one per pilot"
    },
    {
     "id": "D",
@@ -726,12 +726,12 @@
     "text": "Adjust headset volume at the panel"
    },
    {
-    "id": "C",
-    "text": "Transmit on VHF"
-   },
-   {
     "id": "D",
     "text": "Amplify audio so it is heard on the speakers"
+   },
+   {
+    "id": "C",
+    "text": "Transmit on VHF"
    }
   ],
   "correctOptionId": "D",
@@ -848,12 +848,12 @@
     "text": "Amplifying speaker audio"
    },
    {
-    "id": "B",
-    "text": "Volume adjustment and frequency selection on the audio side"
-   },
-   {
     "id": "C",
     "text": "BITE testing the CFDS"
+   },
+   {
+    "id": "B",
+    "text": "Volume adjustment and frequency selection on the audio side"
    },
    {
     "id": "D",
@@ -907,16 +907,16 @@
   "stem": "How many service interphone jack points does the source count on the aircraft?",
   "options": [
    {
+    "id": "C",
+    "text": "Eight"
+   },
+   {
     "id": "A",
     "text": "Two"
    },
    {
     "id": "B",
     "text": "Four"
-   },
-   {
-    "id": "C",
-    "text": "Eight"
    },
    {
     "id": "D",
@@ -974,16 +974,16 @@
     "text": "To amplify the audio"
    },
    {
+    "id": "D",
+    "text": "To enable the jacks for ground use and avoid interference in flight; the system is disabled via the LGCIUs in flight logic"
+   },
+   {
     "id": "B",
     "text": "To tune the ramp frequency"
    },
    {
     "id": "C",
     "text": "To test the headsets"
-   },
-   {
-    "id": "D",
-    "text": "To enable the jacks for ground use and avoid interference in flight; the system is disabled via the LGCIUs in flight logic"
    }
   ],
   "correctOptionId": "D",
@@ -1101,16 +1101,16 @@
     "text": "Fully interchangeable"
    },
    {
-    "id": "B",
-    "text": "Not interchangeable - the correct type must be fitted"
-   },
-   {
     "id": "C",
     "text": "Interchangeable only on the left wing"
    },
    {
     "id": "D",
     "text": "Decorative - type does not matter"
+   },
+   {
+    "id": "B",
+    "text": "Not interchangeable - the correct type must be fitted"
    }
   ],
   "correctOptionId": "B",

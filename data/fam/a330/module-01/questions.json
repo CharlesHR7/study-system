@@ -25,12 +25,12 @@
     "text": "Both engine generators are tied together onto one common bus"
    },
    {
-    "id": "B",
-    "text": "Each engine generator supplies its own AC busbar independently — a split bus system"
-   },
-   {
     "id": "C",
     "text": "The APU generator supplies both buses at all times"
+   },
+   {
+    "id": "B",
+    "text": "Each engine generator supplies its own AC busbar independently — a split bus system"
    },
    {
     "id": "D",
@@ -89,16 +89,16 @@
     "text": "GEN 2 / EXT A / APU GEN / EXT B / GEN 1"
    },
    {
-    "id": "B",
-    "text": "GEN 1 / APU GEN / EXT B / EXT A / GEN 2"
-   },
-   {
     "id": "C",
     "text": "GEN 1 / GEN 2 / APU GEN / EXT A / EXT B"
    },
    {
     "id": "D",
     "text": "EXT A / EXT B / GEN 1 / APU GEN / GEN 2"
+   },
+   {
+    "id": "B",
+    "text": "GEN 1 / APU GEN / EXT B / EXT A / GEN 2"
    }
   ],
   "correctOptionId": "B",
@@ -149,16 +149,16 @@
   "stem": "What is the supply priority order for AC BUS 2?",
   "options": [
    {
-    "id": "A",
-    "text": "GEN 2 / EXT A / APU GEN / EXT B / GEN 1"
-   },
-   {
     "id": "B",
     "text": "GEN 1 / APU GEN / EXT B / EXT A / GEN 2"
    },
    {
     "id": "C",
     "text": "EXT B / EXT A / GEN 2 / APU GEN / GEN 1"
+   },
+   {
+    "id": "A",
+    "text": "GEN 2 / EXT A / APU GEN / EXT B / GEN 1"
    },
    {
     "id": "D",
@@ -213,12 +213,12 @@
   "stem": "Comparing the two buses' priority lists, which statement is correct?",
   "options": [
    {
-    "id": "A",
-    "text": "Both buses rank EXT A ahead of EXT B"
-   },
-   {
     "id": "B",
     "text": "The external-power order is mirrored: bus 1 ranks EXT B before EXT A, bus 2 ranks EXT A before EXT B"
+   },
+   {
+    "id": "A",
+    "text": "Both buses rank EXT A ahead of EXT B"
    },
    {
     "id": "C",
@@ -281,16 +281,16 @@
     "text": "The aircraft goes completely dark until a generator is restored manually"
    },
    {
-    "id": "B",
-    "text": "The emergency generator (CSM/G) starts automatically, in about 7 to 10 seconds"
-   },
-   {
     "id": "C",
     "text": "The APU starts automatically and feeds both buses"
    },
    {
     "id": "D",
     "text": "The RAT is the only source and feeds all buses"
+   },
+   {
+    "id": "B",
+    "text": "The emergency generator (CSM/G) starts automatically, in about 7 to 10 seconds"
    }
   ],
   "correctOptionId": "B",
@@ -345,12 +345,12 @@
     "text": "Nothing — they are unpowered until the EMER GEN is available"
    },
    {
-    "id": "B",
-    "text": "The aircraft batteries"
-   },
-   {
     "id": "C",
     "text": "The APU generator"
+   },
+   {
+    "id": "B",
+    "text": "The aircraft batteries"
    },
    {
     "id": "D",
@@ -474,12 +474,12 @@
     "text": "10 minutes"
    },
    {
-    "id": "B",
-    "text": "30 minutes"
-   },
-   {
     "id": "C",
     "text": "60 minutes"
+   },
+   {
+    "id": "B",
+    "text": "30 minutes"
    },
    {
     "id": "D",
@@ -534,12 +534,12 @@
   "stem": "In batteries-only supply, how does the AC ESS BUS receive power?",
   "options": [
    {
-    "id": "A",
-    "text": "Directly from the engine generators"
-   },
-   {
     "id": "B",
     "text": "From the batteries via the static inverter (STAT INV)"
+   },
+   {
+    "id": "A",
+    "text": "Directly from the engine generators"
    },
    {
     "id": "C",
@@ -602,16 +602,16 @@
     "text": "To protect the batteries from charging"
    },
    {
-    "id": "B",
-    "text": "To reduce the load on the batteries and stretch their endurance"
-   },
-   {
     "id": "C",
     "text": "Because those buses are faulty"
    },
    {
     "id": "D",
     "text": "To allow the batteries to be removed"
+   },
+   {
+    "id": "B",
+    "text": "To reduce the load on the batteries and stretch their endurance"
    }
   ],
   "correctOptionId": "B",
@@ -795,12 +795,12 @@
     "text": "No wait is needed"
    },
    {
-    "id": "B",
-    "text": "Five minutes, to get a stable oil level"
-   },
-   {
     "id": "C",
     "text": "Fifteen minutes"
+   },
+   {
+    "id": "B",
+    "text": "Five minutes, to get a stable oil level"
    },
    {
     "id": "D",
@@ -987,16 +987,16 @@
     "text": "Make sure the engines can be started quickly for the motoring check"
    },
    {
-    "id": "B",
-    "text": "Open, safety and tag the related circuit breakers so people cannot start the engines"
-   },
-   {
     "id": "C",
     "text": "Use any available oil if the approved brand is out of stock"
    },
    {
     "id": "D",
     "text": "Use a screwdriver to open the overflow drain valve"
+   },
+   {
+    "id": "B",
+    "text": "Open, safety and tag the related circuit breakers so people cannot start the engines"
    }
   ],
   "correctOptionId": "B",
@@ -1047,12 +1047,12 @@
   "stem": "During IDG filling, when do you stop the filling procedure?",
   "options": [
    {
-    "id": "A",
-    "text": "After exactly one litre has been added"
-   },
-   {
     "id": "B",
     "text": "When the quantity of oil collected from the overflow drain hose is above the minimum required"
+   },
+   {
+    "id": "A",
+    "text": "After exactly one litre has been added"
    },
    {
     "id": "C",
@@ -1111,12 +1111,12 @@
   "stem": "At the end of IDG servicing, what must be done in the cockpit?",
   "options": [
    {
-    "id": "A",
-    "text": "Nothing — servicing ends at the IDG"
-   },
-   {
     "id": "B",
     "text": "Reset the oil level sensor by an action on the related generator pushbutton switch, after the final level inspection"
+   },
+   {
+    "id": "A",
+    "text": "Nothing — servicing ends at the IDG"
    },
    {
     "id": "C",
@@ -1175,12 +1175,12 @@
   "stem": "The red DPI on the IDG oil filter is found extended. What does the source allow?",
   "options": [
    {
-    "id": "A",
-    "text": "Push it back in and make no entry"
-   },
-   {
     "id": "B",
     "text": "Refer to the TSM: its alternate procedure allows a DPI reset instead of IDG replacement, maximum 3 resets, with filter replacement at each reset"
+   },
+   {
+    "id": "A",
+    "text": "Push it back in and make no entry"
    },
    {
     "id": "C",

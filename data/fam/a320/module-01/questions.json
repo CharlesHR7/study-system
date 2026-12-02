@@ -21,16 +21,16 @@
   "stem": "How many display units make up the A320 EFIS/ECAM display installation described in the source?",
   "options": [
    {
-    "id": "A",
-    "text": "Six displays in two families: EFIS and ECAM"
-   },
-   {
     "id": "B",
     "text": "Four displays, all EFIS"
    },
    {
     "id": "C",
     "text": "Two displays, one per pilot"
+   },
+   {
+    "id": "A",
+    "text": "Six displays in two families: EFIS and ECAM"
    },
    {
     "id": "D",
@@ -89,16 +89,16 @@
     "text": "DMC 2"
    },
    {
-    "id": "B",
-    "text": "DMC 1"
-   },
-   {
     "id": "C",
     "text": "DMC 3"
    },
    {
     "id": "D",
     "text": "The SDAC directly"
+   },
+   {
+    "id": "B",
+    "text": "DMC 1"
    }
   ],
   "correctOptionId": "B",
@@ -148,16 +148,16 @@
   "stem": "What is the SDAC's role?",
   "options": [
    {
+    "id": "C",
+    "text": "It concentrates system data, generates symbols and sends messages to the DMCs, including amber caution functions"
+   },
+   {
     "id": "A",
     "text": "It generates all red warnings"
    },
    {
     "id": "B",
     "text": "It prints the post flight report"
-   },
-   {
-    "id": "C",
-    "text": "It concentrates system data, generates symbols and sends messages to the DMCs, including amber caution functions"
    },
    {
     "id": "D",
@@ -215,16 +215,16 @@
     "text": "It handles local alerts only"
    },
    {
+    "id": "D",
+    "text": "It generates warnings and sends them to the DMCs; local alerts are not part of the FWC"
+   },
+   {
     "id": "B",
     "text": "It is the same unit as the CFDIU"
    },
    {
     "id": "C",
     "text": "It concentrates all system data"
-   },
-   {
-    "id": "D",
-    "text": "It generates warnings and sends them to the DMCs; local alerts are not part of the FWC"
    }
   ],
   "correctOptionId": "D",
@@ -274,12 +274,12 @@
   "stem": "A Level 3 alert is presented as:",
   "options": [
    {
-    "id": "A",
-    "text": "A red warning with master warning and aural alert"
-   },
-   {
     "id": "B",
     "text": "An amber caution with no attention-getters"
+   },
+   {
+    "id": "A",
+    "text": "A red warning with master warning and aural alert"
    },
    {
     "id": "C",
@@ -341,12 +341,12 @@
     "text": "Is red"
    },
    {
-    "id": "B",
-    "text": "Is an amber caution without the master caution indications"
-   },
-   {
     "id": "C",
     "text": "Always grounds the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Is an amber caution without the master caution indications"
    },
    {
     "id": "D",
@@ -404,12 +404,12 @@
     "text": "Underlined, because it affects nothing else"
    },
    {
-    "id": "B",
-    "text": "With an asterisk, as a secondary result"
-   },
-   {
     "id": "C",
     "text": "Boxed, because it affects other systems or computers"
+   },
+   {
+    "id": "B",
+    "text": "With an asterisk, as a secondary result"
    },
    {
     "id": "D",
@@ -526,10 +526,6 @@
   "stem": "The CFDS is accessed by maintenance through:",
   "options": [
    {
-    "id": "A",
-    "text": "The MCDU, via the CFDIU"
-   },
-   {
     "id": "B",
     "text": "The FCU"
    },
@@ -540,6 +536,10 @@
    {
     "id": "D",
     "text": "The RMP"
+   },
+   {
+    "id": "A",
+    "text": "The MCDU, via the CFDIU"
    }
   ],
   "correctOptionId": "A",
@@ -590,12 +590,12 @@
   "stem": "A failure a computer detects within itself is called:",
   "options": [
    {
-    "id": "A",
-    "text": "An external failure"
-   },
-   {
     "id": "B",
     "text": "An internal failure"
+   },
+   {
+    "id": "A",
+    "text": "An external failure"
    },
    {
     "id": "C",
@@ -654,16 +654,16 @@
   "stem": "A Type 1 CFDS computer records failures for:",
   "options": [
    {
+    "id": "C",
+    "text": "The last 64 flight legs"
+   },
+   {
     "id": "A",
     "text": "Only the last leg"
    },
    {
     "id": "B",
     "text": "No legs - it records nothing"
-   },
-   {
-    "id": "C",
-    "text": "The last 64 flight legs"
    },
    {
     "id": "D",
@@ -722,16 +722,16 @@
     "text": "Records 64 legs"
    },
    {
+    "id": "D",
+    "text": "Does not record failures"
+   },
+   {
     "id": "B",
     "text": "Prints the PFR"
    },
    {
     "id": "C",
     "text": "Generates ECAM warnings"
-   },
-   {
-    "id": "D",
-    "text": "Does not record failures"
    }
   ],
   "correctOptionId": "D",
@@ -782,10 +782,6 @@
   "stem": "Which CFDS failure class is the go/no-go class under the MEL?",
   "options": [
    {
-    "id": "A",
-    "text": "Class 1"
-   },
-   {
     "id": "B",
     "text": "Class 2"
    },
@@ -796,6 +792,10 @@
    {
     "id": "D",
     "text": "All classes are go/no-go"
+   },
+   {
+    "id": "A",
+    "text": "Class 1"
    }
   ],
   "correctOptionId": "A",
@@ -849,12 +849,12 @@
     "text": "In flight on the upper ECAM"
    },
    {
-    "id": "B",
-    "text": "After engine shutdown, in the lower ECAM maintenance status, and on the PFR"
-   },
-   {
     "id": "C",
     "text": "Nowhere - they are not recorded"
+   },
+   {
+    "id": "B",
+    "text": "After engine shutdown, in the lower ECAM maintenance status, and on the PFR"
    },
    {
     "id": "D",
@@ -908,16 +908,16 @@
   "stem": "Class 3 items differ from class 1 and 2 because they:",
   "options": [
    {
+    "id": "C",
+    "text": "Do not appear on the Post Flight Report and must be monitored"
+   },
+   {
     "id": "A",
     "text": "Must be fixed before departure"
    },
    {
     "id": "B",
     "text": "Are always red warnings"
-   },
-   {
-    "id": "C",
-    "text": "Do not appear on the Post Flight Report and must be monitored"
    },
    {
     "id": "D",
@@ -971,6 +971,10 @@
   "stem": "Why can the PFR print function only help you on the ground?",
   "options": [
    {
+    "id": "D",
+    "text": "The PFR is produced/printed on the ground from the recorded leg reports"
+   },
+   {
     "id": "A",
     "text": "The CFDS does not work in flight"
    },
@@ -981,10 +985,6 @@
    {
     "id": "C",
     "text": "PFR data is deleted at take-off"
-   },
-   {
-    "id": "D",
-    "text": "The PFR is produced/printed on the ground from the recorded leg reports"
    }
   ],
   "correctOptionId": "D",
@@ -1034,12 +1034,12 @@
   "stem": "A pilot says 'we had a Level 2 caution'. For the tech log, you still need:",
   "options": [
    {
-    "id": "A",
-    "text": "The maintenance failure class from the CFDS"
-   },
-   {
     "id": "B",
     "text": "Nothing else - level 2 is the write-up"
+   },
+   {
+    "id": "A",
+    "text": "The maintenance failure class from the CFDS"
    },
    {
     "id": "C",
@@ -1102,12 +1102,12 @@
     "text": "Feeds the F/O displays in normal operation"
    },
    {
-    "id": "B",
-    "text": "Takes over the display generation if DMC 1 fails"
-   },
-   {
     "id": "C",
     "text": "Generates amber cautions"
+   },
+   {
+    "id": "B",
+    "text": "Takes over the display generation if DMC 1 fails"
    },
    {
     "id": "D",

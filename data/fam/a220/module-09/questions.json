@@ -21,16 +21,16 @@
     "stem": "What is the basic idea of integrated modular avionics (IMA) on the A220?",
     "options": [
       {
-        "id": "A",
-        "text": "A small number of shared computing cabinets run many aircraft functions as software"
-      },
-      {
         "id": "B",
         "text": "Every function has its own dedicated black box, as on older airliners"
       },
       {
         "id": "C",
         "text": "All avionics are installed in the flight deck, behind the pilots"
+      },
+      {
+        "id": "A",
+        "text": "A small number of shared computing cabinets run many aircraft functions as software"
       },
       {
         "id": "D",
@@ -89,12 +89,12 @@
         "text": "They display the primary flight information to the pilots"
       },
       {
-        "id": "B",
-        "text": "They interface aircraft systems and sensors with the avionics network, collecting and converting their data"
-      },
-      {
         "id": "C",
         "text": "They record cockpit audio for accident investigation"
+      },
+      {
+        "id": "B",
+        "text": "They interface aircraft systems and sensors with the avionics network, collecting and converting their data"
       },
       {
         "id": "D",
@@ -149,16 +149,16 @@
     "stem": "What does the aircraft personality module (APM) provide to the avionics suite?",
     "options": [
       {
+        "id": "C",
+        "text": "Information on this aircraft's applications, configuration, installed options and preferences"
+      },
+      {
         "id": "A",
         "text": "Engine trend snapshots and exceedance records"
       },
       {
         "id": "B",
         "text": "The navigation database for the FMS"
-      },
-      {
-        "id": "C",
-        "text": "Information on this aircraft's applications, configuration, installed options and preferences"
       },
       {
         "id": "D",
@@ -217,12 +217,12 @@
         "text": "The EICAS primary page"
       },
       {
-        "id": "B",
-        "text": "Multifunction windows with charts"
-      },
-      {
         "id": "C",
         "text": "The primary flight displays (PFDs)"
+      },
+      {
+        "id": "B",
+        "text": "Multifunction windows with charts"
       },
       {
         "id": "D",
@@ -277,6 +277,10 @@
     "stem": "A red EICAS message appears in flight. What does the red colour tell the crew?",
     "options": [
       {
+        "id": "D",
+        "text": "It is a warning — the most urgent level, needing immediate recognition and action"
+      },
+      {
         "id": "A",
         "text": "It is a status message about a non-normal selection"
       },
@@ -287,10 +291,6 @@
       {
         "id": "C",
         "text": "It is a caution — act when convenient"
-      },
-      {
-        "id": "D",
-        "text": "It is a warning — the most urgent level, needing immediate recognition and action"
       }
     ],
     "correctOptionId": "D",
@@ -341,10 +341,6 @@
     "stem": "What is an EICAS synoptic page?",
     "options": [
       {
-        "id": "A",
-        "text": "A simplified picture-diagram of one system, showing component positions and values, selectable on a multifunction window"
-      },
-      {
         "id": "B",
         "text": "A printed report of the last flight's faults"
       },
@@ -355,6 +351,10 @@
       {
         "id": "D",
         "text": "A page that only maintenance can open, on the ground only"
+      },
+      {
+        "id": "A",
+        "text": "A simplified picture-diagram of one system, showing component positions and values, selectable on a multifunction window"
       }
     ],
     "correctOptionId": "A",
@@ -473,12 +473,12 @@
         "text": "Through dedicated autopilot servos fitted at each control surface"
       },
       {
-        "id": "B",
-        "text": "Through hydraulic actuators driven directly by the FCP"
-      },
-      {
         "id": "C",
         "text": "It has no dedicated servos: the autopilot function runs in the primary flight control computers and works through the fly-by-wire system"
+      },
+      {
+        "id": "B",
+        "text": "Through hydraulic actuators driven directly by the FCP"
       },
       {
         "id": "D",
@@ -534,12 +534,12 @@
     "stem": "What autoland capability does the basic A220 installation provide, and what does the optional installation add?",
     "options": [
       {
-        "id": "A",
-        "text": "Basic: CAT 2. Optional: CAT 3A"
-      },
-      {
         "id": "B",
         "text": "Basic: CAT 3A. Optional, with triple redundant inputs: CAT 3B"
+      },
+      {
+        "id": "A",
+        "text": "Basic: CAT 2. Optional: CAT 3A"
       },
       {
         "id": "C",
@@ -598,16 +598,16 @@
     "stem": "How many VHF communication transceivers does the A220 have, and what are they mainly used for?",
     "options": [
       {
+        "id": "C",
+        "text": "Three, for everyday air-to-ground voice communication with ATC"
+      },
+      {
         "id": "A",
         "text": "One, used only for emergency frequencies"
       },
       {
         "id": "B",
         "text": "Two, used only for data link"
-      },
-      {
-        "id": "C",
-        "text": "Three, for everyday air-to-ground voice communication with ATC"
       },
       {
         "id": "D",
@@ -727,12 +727,12 @@
     "stem": "What is the purpose of the SELCAL system?",
     "options": [
       {
-        "id": "A",
-        "text": "It records flight deck audio"
-      },
-      {
         "id": "B",
         "text": "It alerts the crew with a chime and a CAS indication when a ground station calls the aircraft's preset code, so the crew need not monitor a noisy frequency continuously"
+      },
+      {
+        "id": "A",
+        "text": "It records flight deck audio"
       },
       {
         "id": "C",
@@ -791,12 +791,12 @@
     "stem": "What does the air data system (ADS) measure and supply?",
     "options": [
       {
-        "id": "A",
-        "text": "It measures pressures, total air temperature and angle of attack, and supplies air data to the displays and many other systems"
-      },
-      {
         "id": "B",
         "text": "It measures the aircraft's position from satellites"
+      },
+      {
+        "id": "A",
+        "text": "It measures pressures, total air temperature and angle of attack, and supplies air data to the displays and many other systems"
       },
       {
         "id": "C",
@@ -927,12 +927,12 @@
         "text": "ADSP 1 and 2 feed the standby instrument; ADSP 3 and 4 feed the PFDs"
       },
       {
-        "id": "C",
-        "text": "ADSP 1 feeds the left PFD, ADSP 2 the right displays, and ADSP 3 and 4 are the primary and secondary sources for the standby flight instrument"
-      },
-      {
         "id": "D",
         "text": "All four probes are averaged into a single air data output"
+      },
+      {
+        "id": "C",
+        "text": "ADSP 1 feeds the left PFD, ADSP 2 the right displays, and ADSP 3 and 4 are the primary and secondary sources for the standby flight instrument"
       }
     ],
     "correctOptionId": "C",
@@ -991,12 +991,12 @@
         "text": "The blended aircraft position from all navigation sources"
       },
       {
-        "id": "C",
-        "text": "The route: origin, destination, airways, waypoints and procedures"
-      },
-      {
         "id": "D",
         "text": "The time at each waypoint along the route"
+      },
+      {
+        "id": "C",
+        "text": "The route: origin, destination, airways, waypoints and procedures"
       }
     ],
     "correctOptionId": "C",
@@ -1051,16 +1051,16 @@
         "text": "In a dedicated FMS box under the flight deck floor"
       },
       {
-        "id": "B",
-        "text": "As a software application running on common computing modules inside the integrated processing cabinets — two FMSs in total"
-      },
-      {
         "id": "C",
         "text": "Inside the display units"
       },
       {
         "id": "D",
         "text": "In the aft equipment bay, next to the APU controller"
+      },
+      {
+        "id": "B",
+        "text": "As a software application running on common computing modules inside the integrated processing cabinets — two FMSs in total"
       }
     ],
     "correctOptionId": "B",
@@ -1111,16 +1111,16 @@
     "stem": "After a flight, where does a line mechanic start in the onboard maintenance system (OMS)?",
     "options": [
       {
-        "id": "A",
-        "text": "The post flight summary, which leads to the flight deck effects and fault messages for that flight"
-      },
-      {
         "id": "B",
         "text": "The utility functions menu"
       },
       {
         "id": "C",
         "text": "The configuration page for LRU part numbers"
+      },
+      {
+        "id": "A",
+        "text": "The post flight summary, which leads to the flight deck effects and fault messages for that flight"
       },
       {
         "id": "D",
@@ -1179,16 +1179,16 @@
         "text": "It deletes it once the aircraft departs"
       },
       {
-        "id": "B",
-        "text": "It automatically correlates the FDE to the underlying fault messages, so troubleshooting starts from the recorded fault behind the crew's observation"
-      },
-      {
         "id": "C",
         "text": "It converts it into a passenger announcement"
       },
       {
         "id": "D",
         "text": "It sends it only to the printer"
+      },
+      {
+        "id": "B",
+        "text": "It automatically correlates the FDE to the underlying fault messages, so troubleshooting starts from the recorded fault behind the crew's observation"
       }
     ],
     "correctOptionId": "B",
@@ -1240,16 +1240,16 @@
     "stem": "How does the OMS become available on a multifunction window?",
     "options": [
       {
+        "id": "C",
+        "text": "The HMU maintenance panel rotary switch must be selected to MAINT, which makes the MAINTENANCE entry appear in the MFW menu"
+      },
+      {
         "id": "A",
         "text": "It is always available, in flight and on the ground"
       },
       {
         "id": "B",
         "text": "Only after both engines are shut down and the parking brake is set"
-      },
-      {
-        "id": "C",
-        "text": "The HMU maintenance panel rotary switch must be selected to MAINT, which makes the MAINTENANCE entry appear in the MFW menu"
       },
       {
         "id": "D",
@@ -1308,12 +1308,12 @@
         "text": "By satellite, automatically, whenever a new version exists"
       },
       {
-        "id": "B",
-        "text": "From a USB stick: files are encrypted, stored on the IMS internal drive, then uploaded to the target LRUs and modules"
-      },
-      {
         "id": "C",
         "text": "The crew types the data in on the FMS pages"
+      },
+      {
+        "id": "B",
+        "text": "From a USB stick: files are encrypted, stored on the IMS internal drive, then uploaded to the target LRUs and modules"
       },
       {
         "id": "D",

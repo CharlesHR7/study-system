@@ -153,12 +153,12 @@
     "text": "Neither type carries axial load; thrust is taken by the thrust links"
    },
    {
-    "id": "B",
-    "text": "Roller bearings carry radial and axial loads; ball bearings carry radial loads only"
-   },
-   {
     "id": "C",
     "text": "Ball (location) bearings transmit radial and axial loads and locate the shafts; roller bearings transmit radial loads only"
+   },
+   {
+    "id": "B",
+    "text": "Roller bearings carry radial and axial loads; ball bearings carry radial loads only"
    },
    {
     "id": "D",
@@ -346,12 +346,12 @@
     "text": "The EEC channel change-over switch"
    },
    {
-    "id": "B",
-    "text": "The starter control valve, for manual operation"
-   },
-   {
     "id": "C",
     "text": "The fan trim balance weights"
+   },
+   {
+    "id": "B",
+    "text": "The starter control valve, for manual operation"
    },
    {
     "id": "D",
@@ -480,12 +480,12 @@
     "text": "Both channels control together, each driving half the actuators"
    },
    {
-    "id": "C",
-    "text": "Channel A always controls; channel B is only a data recorder"
-   },
-   {
     "id": "D",
     "text": "Only one channel controls at a time, the other is in standby, and without a failure there is an automatic change-over at each start"
+   },
+   {
+    "id": "C",
+    "text": "Channel A always controls; channel B is only a data recorder"
    }
   ],
   "correctOptionId": "D",
@@ -536,12 +536,12 @@
   "stem": "Which statement about the Engine Monitoring Unit (EMU) is correct?",
   "options": [
    {
-    "id": "A",
-    "text": "It has no control over engine operation; it computes vibration and fan trim balance and performs engine health monitoring"
-   },
-   {
     "id": "B",
     "text": "It is the primary interface between the EEC and the aircraft systems"
+   },
+   {
+    "id": "A",
+    "text": "It has no control over engine operation; it computes vibration and fan trim balance and performs engine health monitoring"
    },
    {
     "id": "C",
@@ -605,16 +605,16 @@
     "text": "They can be removed without any tool"
    },
    {
-    "id": "B",
-    "text": "The spiral drive gives better contact between screw and driver, for higher torque capability and less damage to the screw"
-   },
-   {
     "id": "C",
     "text": "They are made of titanium to save weight"
    },
    {
     "id": "D",
     "text": "They lock the borescope ports without wire"
+   },
+   {
+    "id": "B",
+    "text": "The spiral drive gives better contact between screw and driver, for higher torque capability and less damage to the screw"
    }
   ],
   "correctOptionId": "B",
@@ -734,16 +734,16 @@
     "text": "By a single central hoist on the external gearbox"
    },
    {
+    "id": "D",
+    "text": "Without a cradle - a direct lift - with the forward hoists on the fan case and the rear hoists on a yoke around the turbine"
+   },
+   {
     "id": "B",
     "text": "With a cradle connected to the two bootstraps"
    },
    {
     "id": "C",
     "text": "By the fan cowl hoist points only"
-   },
-   {
-    "id": "D",
-    "text": "Without a cradle - a direct lift - with the forward hoists on the fan case and the rear hoists on a yoke around the turbine"
    }
   ],
   "correctOptionId": "D",
@@ -795,12 +795,12 @@
   "stem": "The A350 APU engine is:",
   "options": [
    {
-    "id": "A",
-    "text": "A Honeywell HGT1700, single-shaft design running at constant speed"
-   },
-   {
     "id": "B",
     "text": "A twin-shaft engine running at variable speed"
+   },
+   {
+    "id": "A",
+    "text": "A Honeywell HGT1700, single-shaft design running at constant speed"
    },
    {
     "id": "C",
@@ -859,12 +859,12 @@
   "stem": "The APU air intake flap opens to which positions?",
   "options": [
    {
-    "id": "A",
-    "text": "Fully open (90 degrees) in all conditions"
-   },
-   {
     "id": "B",
     "text": "45 degrees for ground operation and 20 degrees for flight operation, and it is flush with the fuselage skin when closed"
+   },
+   {
+    "id": "A",
+    "text": "Fully open (90 degrees) in all conditions"
    },
    {
     "id": "C",
@@ -923,16 +923,16 @@
   "stem": "Up to what altitudes is the APU designed to provide its pneumatic services?",
   "options": [
    {
+    "id": "C",
+    "text": "ECS up to 22,500 ft and main engine start up to 25,000 ft, while electrical power is provided up to the maximum aircraft ceiling"
+   },
+   {
     "id": "A",
     "text": "ECS and main engine start both up to maximum ceiling"
    },
    {
     "id": "B",
     "text": "ECS up to 25,000 ft and main engine start up to 22,500 ft"
-   },
-   {
-    "id": "C",
-    "text": "ECS up to 22,500 ft and main engine start up to 25,000 ft, while electrical power is provided up to the maximum aircraft ceiling"
    },
    {
     "id": "D",
@@ -1053,10 +1053,6 @@
   "stem": "What happens during a normal APU shutdown?",
   "options": [
    {
-    "id": "A",
-    "text": "The ECB runs a cooldown of approximately 90 seconds, decreasing the speed from 100% to 70%, and then shuts the APU down by cutting off the fuel supply"
-   },
-   {
     "id": "B",
     "text": "The APU motoring continues until the starter-generator cools the turbine"
    },
@@ -1067,6 +1063,10 @@
    {
     "id": "D",
     "text": "The fuel is cut immediately at 100% speed"
+   },
+   {
+    "id": "A",
+    "text": "The ECB runs a cooldown of approximately 90 seconds, decreasing the speed from 100% to 70%, and then shuts the APU down by cutting off the fuel supply"
    }
   ],
   "correctOptionId": "A",
@@ -1118,12 +1118,12 @@
   "stem": "Why must the Data Memory Module (DMM) and the ECB never be replaced at the same time?",
   "options": [
    {
-    "id": "A",
-    "text": "Because both units are on the same circuit breaker"
-   },
-   {
     "id": "B",
     "text": "Because the DMM holds the APU's health and life data and transfers it to a new ECB; replacing both together would lose the APU's stored history"
+   },
+   {
+    "id": "A",
+    "text": "Because both units are on the same circuit breaker"
    },
    {
     "id": "C",
