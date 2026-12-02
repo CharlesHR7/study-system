@@ -2,6 +2,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A replacement FCU must be trimmed — adjusted during an engine run — so the engine accelerates and delivers power correctly.",
@@ -57,6 +60,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 1,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Turbine engine fuel pumps are fuel-lubricated: the fuel flowing through the pump lubricates and cools its internal parts.",
@@ -112,6 +118,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 2,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "The FCU schedules fuel from engine speed (RPM), compressor inlet temperature, and compressor discharge pressure, together with power lever position.",
@@ -167,6 +176,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 2,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Trim values are corrected to standard conditions, so the mechanic needs the ambient temperature and the field barometric pressure at the time of the trim run.",
@@ -222,6 +234,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "FCU calibration is a bench operation: it requires approved test equipment and the manufacturer's procedure on a flow bench. On the aircraft, only trimming is performed.",
@@ -277,6 +292,9 @@
  {
   "correctOptionId": "D",
   "difficulty": 2,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A constant-displacement (positive displacement) pump delivers more fuel than the engine needs; the FCU meters what the engine gets and the excess is bypassed back.",
@@ -332,6 +350,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 3,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "A turbine AFCU has no mixture control — that is a reciprocating engine control. The AFCU works from compressor pressures, inlet temperature, and RPM.",
@@ -387,6 +408,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 1,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Last chance filters are fine screens fitted immediately before the fuel spray nozzles, giving final protection against nozzle blockage.",
@@ -442,6 +466,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 1,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Nozzles are cleaned with a soft bristle brush and solvent; anything harder would damage the precisely sized orifices and spray pattern.",
@@ -474,11 +501,7 @@
   "ratingCode": "M",
   "references": [
    {
-    "area": "Powerplant",
-    "doc": "FAA-H-8083-32B",
-    "locator": "Engine Fuel and Fuel Metering Systems chapter - fuel nozzle cleaning",
-    "note": "Fact base: Charles's Fuel and Carburetors study deck, card(s) 35, 39.",
-    "topic": "38"
+    "locator": "Reference pending — a solid source for this item is being verified."
    }
   ],
   "status": "draft",
@@ -497,6 +520,9 @@
  {
   "correctOptionId": "C",
   "difficulty": 2,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Duplex nozzles have primary and secondary spray orifices; a flow divider (pressurizing valve) feeds the primary manifold at low flow and brings in the secondary as flow increases.",
@@ -553,7 +579,8 @@
   "correctOptionId": "B",
   "difficulty": 2,
   "sheetIds": [
-   "P02"
+   "P02",
+   "P04"
   ],
   "examCode": "PP",
   "explanation": {
@@ -610,6 +637,9 @@
  {
   "correctOptionId": "D",
   "difficulty": 2,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "In the fuel-oil heat exchanger, hot engine oil gives up heat to the cooler fuel: the oil is cooled and the fuel is warmed, which also helps prevent fuel icing.",
@@ -665,6 +695,9 @@
  {
   "correctOptionId": "A",
   "difficulty": 2,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Micronic (fine) fuel filter elements trap particles down to roughly 10–25 microns, protecting the close tolerances of the FCU and nozzles.",
@@ -720,6 +753,9 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P04"
+  ],
   "examCode": "PP",
   "explanation": {
    "correct": "Variable IGVs are scheduled by the fuel control unit as a function of engine speed and temperature, so the compressor gets the right airflow angle across its range.",
@@ -754,7 +790,7 @@
    {
     "area": "Powerplant",
     "doc": "FAA-H-8083-32B",
-    "locator": "Fuel control - IGV scheduling",
+    "locator": "FAA-H-8083-32B, Chapter 2 — FADEC Fuel Control Systems",
     "note": "Fact base: Charles's Powerplant Others study deck, card 33.",
     "topic": "38"
    }
