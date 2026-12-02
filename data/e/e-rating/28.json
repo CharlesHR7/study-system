@@ -4151,5 +4151,617 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-280-035",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a classic EFIS installation, what is the function of the symbol generator (SG)?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It converts the aircraft AC power into DC for the instrument panel and the standby instruments on the panel."
+   },
+   {
+    "id": "A",
+    "text": "It receives data from the aircraft systems over the data buses (ADC, IRS, FMS, radios) and generates the symbols and formats that the display units draw."
+   },
+   {
+    "id": "B",
+    "text": "It generates the electrical power for the display units from the aircraft's AC bus system during flight."
+   },
+   {
+    "id": "C",
+    "text": "It stores the navigation database used by the FMS, updating it from the data loader each cycle."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The SG is the EFIS computer: source data comes in digitally, and the SG builds the PFD/ND pictures for its display units.",
+   "whyOthersAreWrong": {
+    "B": "Power generation is part of the electrical system, not the SG.",
+    "C": "The navigation database lives in the FMS, not in the SG.",
+    "D": "Power conversion is done by TRUs and converters, not by the symbol generator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-036",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a typical transport-aircraft EFIS/EICAS flight deck, which display units are installed?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Two displays in total: one for attitude and one for the engines, fitted in the centre panel between the pilots."
+   },
+   {
+    "id": "A",
+    "text": "One single display in the centre of the panel, shared by both pilots for all flight information and warnings."
+   },
+   {
+    "id": "B",
+    "text": "A primary flight display and a navigation display for each pilot, plus one or two central displays for engine and system information (EICAS or ECAM)."
+   },
+   {
+    "id": "C",
+    "text": "Only standby displays, because EFIS installations have no central display for engine data or systems."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standard glass-cockpit layout gives each pilot a PFD and an ND, with engine/system data presented centrally so both pilots can monitor it.",
+   "whyOthersAreWrong": {
+    "A": "Each pilot has dedicated PFD/ND units; a single shared display is not the layout.",
+    "C": "Standby instruments are separate and additional to the EFIS units.",
+    "D": "A full installation has four pilot displays plus the central engine/system display(s)."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-037",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the primary flight display, where do the attitude, airspeed and altitude indications normally come from?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Attitude comes from the GPS receiver and airspeed from the FMS performance pages on the CDU of the captain."
+   },
+   {
+    "id": "A",
+    "text": "All three are computed inside the display unit itself, from its own internal sensors, accelerometers and pressure ports."
+   },
+   {
+    "id": "B",
+    "text": "All three are supplied by the flight management computer, which computes them from its own sensors and databases."
+   },
+   {
+    "id": "C",
+    "text": "Attitude comes from the inertial/attitude reference system and the airspeed and altitude from the air data system (ADIRU/ADC); the PFD only presents what its source systems supply."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A PFD is a presentation device: if the IRS or ADC source fails or is flagged, the corresponding PFD indication is removed or flagged with it.",
+   "whyOthersAreWrong": {
+    "A": "Main-panel DUs do not carry the primary flight sensors; standby units do.",
+    "B": "The FMS supplies route and predictions, not the basic attitude and air data.",
+    "D": "GPS does not provide attitude, and the FMS does not measure airspeed."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-038",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What selections does the EFIS control panel give the pilot?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Navigation display mode and range, barometric setting, and display options such as weather radar, terrain or traffic overlays and VOR/ADF bearing pointers."
+   },
+   {
+    "id": "A",
+    "text": "Engine thrust rating and autobrake selection for takeoff and landing, with the speedbrake armed indication."
+   },
+   {
+    "id": "B",
+    "text": "Radio frequency tuning for the VHF radios, the HF radio and the transponder, all from the one panel."
+   },
+   {
+    "id": "C",
+    "text": "Autopilot servo torque and yaw damper gain, adjusted by the pilot for the flight conditions of the day."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The EFIS control panel is the pilot's interface to the display system: it shapes what the ND shows and sets the baro reference for the altitude readout.",
+   "whyOthersAreWrong": {
+    "A": "Thrust and autobrake are selected on their own panels, not the EFIS panel.",
+    "B": "Frequencies are tuned on the radio tuning panels or via the FMS radio page, not the EFIS panel.",
+    "C": "Servo and gain values are not pilot selections on any EFIS panel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-039",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between the navigation display MAP mode and PLAN mode?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The two modes are identical in content and differ only in the colours used to draw the route on the screen."
+   },
+   {
+    "id": "A",
+    "text": "MAP is a moving, aircraft-centred display (usually track-up) of the active route around the aircraft; PLAN is a static, north-up view of the whole route, used to check or edit the flight plan."
+   },
+   {
+    "id": "B",
+    "text": "PLAN mode shows only the weather radar picture, swept over the route ahead, and MAP mode is the one used to edit the flight plan."
+   },
+   {
+    "id": "C",
+    "text": "MAP mode is used only on the ground, for maintenance checks of the navigation display system by technicians."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "MAP supports flying the route; PLAN supports reviewing it, because the plan view does not move with the aircraft and shows the complete route geometry.",
+   "whyOthersAreWrong": {
+    "B": "Weather can be overlaid in MAP modes; PLAN is a route-review mode.",
+    "C": "MAP is the normal in-flight navigation mode.",
+    "D": "The modes differ in orientation and behaviour, not just colour."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-041",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an EFIS cockpit, where are TCAS indications presented to the crew?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Only on the standby instruments in the centre of the panel, next to the standby horizon display unit."
+   },
+   {
+    "id": "A",
+    "text": "Only as aural warnings in the headsets, with no visual traffic display provided for the crew at any time."
+   },
+   {
+    "id": "B",
+    "text": "Only on the central maintenance computer pages, where the traffic data are stored for engineers on the ground."
+   },
+   {
+    "id": "C",
+    "text": "Traffic symbols appear on the navigation display, and a resolution advisory is shown on the primary flight display as vertical-speed or pitch guidance to follow."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "TCAS uses both displays: the ND shows where the traffic is, and the PFD shows the escape manoeuvre the crew must fly.",
+   "whyOthersAreWrong": {
+    "A": "Aural alerts accompany, but do not replace, the visual indications.",
+    "B": "Maintenance pages are for ground use, not for collision avoidance in flight.",
+    "D": "Standby instruments have no TCAS function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-044",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens on one pilot's side if that side's symbol generator fails, and how is it recovered?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The displays continue to work from the standby batteries, without limit, until the aircraft lands at destination."
+   },
+   {
+    "id": "A",
+    "text": "Nothing happens, because each display unit stores a permanent video picture of its last format indefinitely."
+   },
+   {
+    "id": "B",
+    "text": "That side's displays lose their formats; selecting the remaining symbol generator with the SG reversion switch drives both sides from the serviceable SG."
+   },
+   {
+    "id": "C",
+    "text": "Only the engine display in the centre panel is affected by a symbol generator failure on that side."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Without an SG there is no picture generation for that side; reversion cross-feeds the good SG so both pilots keep their primary formats.",
+   "whyOthersAreWrong": {
+    "A": "Displays draw live generated symbology; they hold no stored picture.",
+    "C": "The SG feeds the pilot displays; the engine display has its own generation path.",
+    "D": "Battery power does not replace the missing symbol generation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-050",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On EICAS, how does the colour of a message or indication rank its importance to the crew?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Red is used for warnings needing immediate action, amber for cautions needing timely attention, and other colours (such as white, green or cyan) for advisories and normal status."
+   },
+   {
+    "id": "A",
+    "text": "All EICAS messages are shown in the same colour; only their position on the page and their order of appearance rank their importance."
+   },
+   {
+    "id": "B",
+    "text": "Red indicates a normal condition, amber a status message and green a failure needing action by the crew."
+   },
+   {
+    "id": "C",
+    "text": "Colour on EICAS is decorative only and carries no meaning for the crew's response to a message."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Colour coding is the first filter the crew uses on EICAS: it separates 'act now' from 'be aware' in a crowded failure situation.",
+   "whyOthersAreWrong": {
+    "A": "Position alone does not rank messages; colour is a primary coding.",
+    "B": "Red is reserved for the most urgent level, the opposite of normal.",
+    "C": "The colour code is a defined human-factors standard, not decoration."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-280-043",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "28.0",
+  "tcSectionTitle": "Instrument Systems",
+  "tcTopicCode": "28.0",
+  "tcTopicTitle": "Flight instruments – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "28.0",
+    "title": "Instrument Systems"
+   },
+   {
+    "code": "28.0",
+    "title": "Flight instruments – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the captain's primary flight display unit fails in flight, what does a typical EFIS installation provide?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Nothing is provided; the captain must fly using the first officer's instruments across the cockpit for the flight."
+   },
+   {
+    "id": "A",
+    "text": "The PFD format is transferred — automatically or by the display reversion switch — onto the other display unit on that side, so primary flight data remains available in a composite format."
+   },
+   {
+    "id": "B",
+    "text": "All displays on the captain's side go blank when the unit fails, and there is no recovery possible for the remainder of the flight."
+   },
+   {
+    "id": "C",
+    "text": "The engine display takes over and shows attitude information on the centre panel only, for both pilots."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "TP 14038E AV 28.0",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "28.0",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Display reversion keeps the essential format on the surviving unit of the pair; some information (such as the full ND) is sacrificed, but attitude and air data stay in front of the pilot.",
+   "whyOthersAreWrong": {
+    "B": "Reversion is a designed feature; the side is not simply lost.",
+    "C": "The reversion happens on the same side's remaining unit, not on the centre display.",
+    "D": "Cross-cockpit flying is the last resort, not the designed response."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

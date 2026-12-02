@@ -1864,5 +1864,280 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-252-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For its performance predictions — fuel and time at each waypoint, and the vertical profile — which continuously updated data does the FMC use besides the stored flight plan?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Data recorded by the cockpit voice recorder during the previous flight sectors of the aircraft."
+   },
+   {
+    "id": "A",
+    "text": "Actual fuel quantity and gross weight, plus air data received over the buses (wind, temperature, altitude and speed) and engine performance data."
+   },
+   {
+    "id": "B",
+    "text": "Only the distances between the waypoints stored in the navigation database, with no other data used."
+   },
+   {
+    "id": "C",
+    "text": "The number of passengers typed into the load sheet printer by the handling agent before departure."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Predictions are only as good as their live inputs: the FMC combines the route with real weight, real fuel and real atmosphere/engine data arriving on the data buses.",
+   "whyOthersAreWrong": {
+    "B": "Distances alone cannot produce fuel or time predictions.",
+    "C": "A passenger count is not an FMC prediction input.",
+    "D": "The CVR records audio; it supplies no flight data to the FMC."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On an aircraft with two flight management computers, how do the two units keep one consistent flight plan?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Consistency between the two plans is checked only during maintenance, when the aircraft is on the ground."
+   },
+   {
+    "id": "A",
+    "text": "They exchange data over a cross-talk bus: normally one FMC is master and the other synchronizes with it, and the second can take over if the master fails."
+   },
+   {
+    "id": "B",
+    "text": "They never exchange data; each pilot works with a fully independent plan, entered separately on each side of the flight deck."
+   },
+   {
+    "id": "C",
+    "text": "The second FMC is switched off until the first one fails, and is then started up by the crew in flight."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Dual FMCs act as one system through cross-talk synchronization, so both CDUs show the same route and a master failure does not lose the plan.",
+   "whyOthersAreWrong": {
+    "B": "Independent, unsynchronized plans would defeat the purpose of dual FMCs.",
+    "C": "The standby FMC is powered and synchronized in flight, not off.",
+    "D": "Synchronization is continuous in operation, not a ground-only check."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the cost index entered by the crew tell the flight management computer?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The number of waypoints the flight plan may contain, limiting the size of the route entered in the CDU."
+   },
+   {
+    "id": "A",
+    "text": "The maximum speed the aircraft structure allows at the current weight, entered so the FMC never plans a faster climb or cruise than that."
+   },
+   {
+    "id": "B",
+    "text": "How to balance time-related costs against fuel cost when it computes the ECON speed schedule: a high cost index gives faster speeds and higher fuel burn, a low one gives slower, more economical speeds."
+   },
+   {
+    "id": "C",
+    "text": "The price of the navigation database subscription, used by the FMC to plan the cheapest route for the flight."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Cost index is an economic input: it trades minutes against kilograms of fuel, and the FMC turns it into target speeds for climb, cruise and descent.",
+   "whyOthersAreWrong": {
+    "A": "Structural limits come from the aircraft design and the performance database, not from the cost index.",
+    "C": "Database cost is a commercial matter outside the FMC.",
+    "D": "Flight plan size is a memory/format matter, unrelated to cost index."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-252-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Besides the navigation database, which other database does a typical FMC carry, and what is in it?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A database of crew licence expiry dates and training records for all pilots of the operator's fleet worldwide."
+   },
+   {
+    "id": "A",
+    "text": "A database of all maintenance faults recorded by the CMC, with the fault history of every system on the aircraft since delivery."
+   },
+   {
+    "id": "B",
+    "text": "A database of weather charts for the whole world, updated by satellite link before every flight departure from base."
+   },
+   {
+    "id": "C",
+    "text": "Performance data stored in the FMC's nonvolatile memory — takeoff, climb, cruise and descent parameters — held together with the navigation data and the operating programs."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "Ch. 17 – Electric Instruments and Autoflight Systems · Flight Management System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The FMC needs two knowledge bases: where to go (navigation database) and how the aircraft performs (performance database).",
+   "whyOthersAreWrong": {
+    "A": "Fault recording belongs to the maintenance system, not the FMC.",
+    "B": "The FMC receives weather as data or uplink; it does not store world weather charts.",
+    "D": "Crew records are company administration, not an FMC function."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V05"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

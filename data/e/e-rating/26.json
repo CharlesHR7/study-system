@@ -1905,5 +1905,830 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-267-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of built-in test equipment (BITE) in a modern avionics LRU?",
+  "options": [
+   {
+    "id": "D",
+    "text": "BITE runs only once, at manufacture, to accept the unit before it is delivered to the operator for installation."
+   },
+   {
+    "id": "A",
+    "text": "The LRU tests itself and its inputs, detects and isolates faults to the unit or its interface, and reports the results for display or storage by the maintenance system."
+   },
+   {
+    "id": "B",
+    "text": "BITE repairs the fault automatically when it finds one, so that no maintenance action is needed afterwards at all."
+   },
+   {
+    "id": "C",
+    "text": "BITE is a bench instrument kept in the workshop and connected to the unit only during overhaul visits to the shop."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "BITE turns each LRU into its own first-line tester: faults are found in service, identified, and handed to the crew/maintenance system with useful information.",
+   "whyOthersAreWrong": {
+    "B": "BITE detects and reports; it does not repair hardware.",
+    "C": "BITE is built into the LRU — that is what 'built-in' means.",
+    "D": "Testing continues throughout the unit's service life, not only at manufacture."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the difference between power-up BITE and continuous monitoring in an avionics LRU?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Continuous monitoring is performed by a technician who watches the unit's indications during operation in flight."
+   },
+   {
+    "id": "A",
+    "text": "They are the same test with two names, used by different manufacturers for the identical function in the unit."
+   },
+   {
+    "id": "B",
+    "text": "Power-up BITE is a self-test run when the unit is energized; continuous monitoring watches the unit's operation and inputs during use and records failures as they happen."
+   },
+   {
+    "id": "C",
+    "text": "Power-up BITE runs only in flight, and continuous monitoring runs only while the aircraft is on the ground for maintenance."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The two layers complement each other: the power-up test proves the unit at the start, and monitoring catches the faults that only appear in operation.",
+   "whyOthersAreWrong": {
+    "A": "They run at different times and catch different fault types.",
+    "C": "Power-up test happens at energization — typically on the ground — and monitoring runs whenever the unit operates.",
+    "D": "Monitoring is automatic and electronic, not a human watch."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-005",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In what number format is the label of an ARINC 429 word expressed, and why does this matter when reading bus data on a test set?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The label is written in binary-coded decimal digits, four bits for each digit of the label."
+   },
+   {
+    "id": "A",
+    "text": "The label is expressed in hexadecimal, like the memory addresses in the source computer."
+   },
+   {
+    "id": "B",
+    "text": "The label is a plain decimal number, read directly with no special format at all on the tester."
+   },
+   {
+    "id": "C",
+    "text": "The label is expressed in octal; the technician must interpret the label shown by the tester in octal to identify the parameter correctly."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 429 labels are defined and displayed in octal (digits 0-7), so a label read as if it were decimal would point to the wrong parameter.",
+   "whyOthersAreWrong": {
+    "A": "Labels are not hexadecimal; testers display them in octal by standard.",
+    "B": "The format is specifically octal, not plain decimal.",
+    "D": "BCD is a way of encoding data values in the word, not the label format."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the function of bit 32, the last bit, of an ARINC 429 word?",
+  "options": [
+   {
+    "id": "D",
+    "text": "It is a parity bit, set so the total number of 1 bits in the word is odd (odd parity), allowing the receiver to detect a corrupted word."
+   },
+   {
+    "id": "A",
+    "text": "It corrects any single-bit error in the word automatically, restoring the original data."
+   },
+   {
+    "id": "B",
+    "text": "It marks the sign of the data value in all formats, positive or negative as required by the data."
+   },
+   {
+    "id": "C",
+    "text": "It tells the receiver the speed of the bus, high speed or low speed, for that word being received."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 429 uses odd parity for error detection: if the received word does not have odd parity, the receiver treats the data as suspect.",
+   "whyOthersAreWrong": {
+    "A": "Parity detects errors; it cannot correct them.",
+    "B": "Sign information is carried in the SSM bits for BNR data, not in the parity bit.",
+    "C": "Bus speed is a wiring/configuration property, not signalled per word."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does BCD encoding in an ARINC 429 word differ from BNR encoding?",
+  "options": [
+   {
+    "id": "D",
+    "text": "BNR is used only for labels and BCD only for the parity bit of the transmitted word."
+   },
+   {
+    "id": "A",
+    "text": "BCD and BNR are identical encodings; only the label of the word changes between them."
+   },
+   {
+    "id": "B",
+    "text": "BCD represents the value as decimal digits, each digit coded in four bits, while BNR represents the value as one binary number."
+   },
+   {
+    "id": "C",
+    "text": "BCD carries the value as an analogue pulse width proportional to the parameter value."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Both formats fill the same 32-bit word, but BCD packs human-style decimal digits (used for values such as selected frequencies) while BNR packs a scaled binary value.",
+   "whyOthersAreWrong": {
+    "A": "The two formats encode the data field differently; they are not interchangeable.",
+    "C": "BCD is fully digital; pulse width is not part of the 429 word.",
+    "D": "Labels and parity have their own fixed fields in both formats."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-010",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the Source/Destination Identifier (SDI) bits in an ARINC 429 word?",
+  "options": [
+   {
+    "id": "D",
+    "text": "To identify which of several identical sources sent the word (for example ADC 1 or ADC 2), or to address the word to a specific destination in some applications."
+   },
+   {
+    "id": "A",
+    "text": "To provide the parity check for the word, duplicating the function of the parity bit so that errors are detected twice."
+   },
+   {
+    "id": "B",
+    "text": "To carry the two most significant bits of the data value in all cases and formats of the word."
+   },
+   {
+    "id": "C",
+    "text": "To set the transmission speed of the bus, selecting high speed or low speed operation of the link."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Where identical units feed similar data, the SDI bits let receivers and test equipment tell the sources apart.",
+   "whyOthersAreWrong": {
+    "A": "Parity is bit 32 alone.",
+    "B": "In some formats SDI bits can extend the data field, but their defined role is source/destination identification.",
+    "C": "Speed is an installation property, not set by data bits."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-015",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does ARINC 629 differ from ARINC 429 in the way units share the bus?",
+  "options": [
+   {
+    "id": "D",
+    "text": "629 uses fibre-optic cable instead of a twisted pair for all of its bus connections in the aircraft."
+   },
+   {
+    "id": "A",
+    "text": "On 629, many units both transmit and receive on the same twisted pair through current-mode couplers, each transmitting in its own timed turn without a central bus controller."
+   },
+   {
+    "id": "B",
+    "text": "629 is simply a faster one-way version of 429, still with a single transmitter feeding many receivers on the one bus pair."
+   },
+   {
+    "id": "C",
+    "text": "629 requires a bus controller that commands each unit to speak, in the manner of MIL-STD-1553 bus operation."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 629 (used on the Boeing 777) is a multi-transmitter, bidirectional bus: terminal controllers in each unit manage access by timing, not by a master controller.",
+   "whyOthersAreWrong": {
+    "B": "629 changes the access method, not only the speed; it is not one-way.",
+    "C": "A commanding bus controller is the MIL-STD-1553 concept, not 629.",
+    "D": "629 still uses a twisted pair with inductive current-mode couplers."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-016",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a MIL-STD-1553 data bus system, what controls all transfers on the bus?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Control passes from terminal to terminal around the bus in the manner of a token ring network system."
+   },
+   {
+    "id": "A",
+    "text": "Any remote terminal may transmit whenever the bus is quiet and it has data ready to send to the controller."
+   },
+   {
+    "id": "B",
+    "text": "A bus controller (BC) commands each remote terminal (RT) to transmit or receive; a terminal never transmits unless the controller tells it to."
+   },
+   {
+    "id": "C",
+    "text": "The central maintenance computer schedules all 1553 traffic and grants each transmission on the bus."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "FAA-H-8083-31B – Avionics Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "1553 is a command/response bus: the BC issues commands and the addressed RT answers, which makes traffic deterministic for flight-critical data.",
+   "whyOthersAreWrong": {
+    "A": "Free access by any terminal describes contention buses, not 1553.",
+    "C": "The maintenance computer is a user of data, not the bus scheduler.",
+    "D": "1553 does not use token passing."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-267-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.7",
+  "tcTopicTitle": "Aircraft electrical systems – Troubleshooting and repair",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.7",
+    "title": "Aircraft electrical systems – Troubleshooting and repair"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A CMC message blames a system whose LRU passes its own BITE test on the ground. What should the technician consider before replacing that LRU?",
+  "options": [
+   {
+    "id": "D",
+    "text": "A passed BITE proves the whole system, wiring included, is serviceable and needs no further check of any kind."
+   },
+   {
+    "id": "A",
+    "text": "The fault may be in the wiring, the data bus or the input data the LRU receives from another system; an LRU can correctly report that its inputs are invalid without being faulty itself."
+   },
+   {
+    "id": "B",
+    "text": "CMC messages are always wrong when the accused LRU passes its BITE, and they should be ignored by the technician in every such case."
+   },
+   {
+    "id": "C",
+    "text": "The CMC itself must be replaced first in every such case, before any other action is taken on the aircraft."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "TP 14038E AV 26.7",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "26.7",
+    "locator": "FAA-H-8083-31B – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "BITE proves the box, not the installation: intermittent wiring, bus faults and bad source data are classic causes of messages against a healthy LRU, which is why the fault isolation procedure checks inputs and interconnects.",
+   "whyOthersAreWrong": {
+    "B": "Messages are evidence to work from, not noise to ignore.",
+    "C": "Replacing the CMC does not fix a wiring or source-data fault.",
+    "D": "LRU BITE does not test the aircraft wiring between systems."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-003",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an ARINC 429 installation, how does data flow between a source unit (for example an ADC) and the units that use its data?",
+  "options": [
+   {
+    "id": "D",
+    "text": "There is no limit to the number of receivers on one bus, so any number of units may be connected to the pair and all receive the data."
+   },
+   {
+    "id": "A",
+    "text": "One transmitter sends its data over a single bus to multiple receivers; the bus is unidirectional, so a unit that must also send data needs its own separate bus."
+   },
+   {
+    "id": "B",
+    "text": "The same pair is shared in both directions, with units taking turns to transmit, each waiting for the bus to fall silent before sending its data."
+   },
+   {
+    "id": "C",
+    "text": "Any receiver may reply to the transmitter on the same pair when the bus is free, so two-way exchanges use the one pair in both directions."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 7 – Digital Electronics · ARINC Specifications",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 429 is a one-way broadcast bus: a single source talks, many listeners receive, and two-way exchange is built from two separate one-way buses.",
+   "whyOthersAreWrong": {
+    "B": "Two-way sharing of one pair describes buses such as ARINC 629 or 1553, not 429.",
+    "C": "A 429 receiver has no transmitter on that bus and cannot reply on it.",
+    "D": "A 429 bus links one transmitter to multiple receivers; the book describes no arrangement with an unlimited number of receivers."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-007",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an ARINC 429 word using BNR (binary) encoding, how is the value of the parameter carried?",
+  "options": [
+   {
+    "id": "D",
+    "text": "As an analogue voltage level added to the bus signal by the transmitter."
+   },
+   {
+    "id": "A",
+    "text": "As a binary number carried in the data field of the word, bits 11 through 28."
+   },
+   {
+    "id": "B",
+    "text": "As four separate decimal digits, one per group of bits in the data field."
+   },
+   {
+    "id": "C",
+    "text": "As a series of ASCII characters spelling out the value in the word."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 7 – Digital Electronics · ARINC Specifications",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "BNR words carry the parameter as a true binary value in the data field (bits 11 through 28), with the sign-status information in the SSM bits (29 through 31).",
+   "whyOthersAreWrong": {
+    "B": "Decimal digits in groups of bits describe BCD encoding, not BNR.",
+    "C": "ASCII text is not used inside a 429 word.",
+    "D": "The bus carries digital words only; there is no analogue level encoding."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-266-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "26.0",
+  "tcSectionTitle": "Electrical Systems",
+  "tcTopicCode": "26.6",
+  "tcTopicTitle": "Digital integrated circuits – Theory and application",
+  "topicPath": [
+   {
+    "code": "26.0",
+    "title": "Electrical Systems"
+   },
+   {
+    "code": "26.6",
+    "title": "Digital integrated circuits – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What do the Sign/Status Matrix (SSM) bits of an ARINC 429 word tell the receiving unit?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The maintenance history of the source unit, including every fault it has recorded since its last visit to the hangar."
+   },
+   {
+    "id": "A",
+    "text": "Which physical unit transmitted the word, identified by a code carried in the SSM field of every word that the unit sends out on the bus."
+   },
+   {
+    "id": "B",
+    "text": "The baud rate the transmitter is using, so that all receivers can set their input speed to match the rate in use on that bus."
+   },
+   {
+    "id": "C",
+    "text": "Sign and direction information common to the data — plus, minus, north, south, east, west, right or left — such as a normal operation indication for a plus (positive) value."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "TP 14038E AV 26.6",
+    "note": ""
+   },
+   {
+    "doc": "Eismin, Aircraft Electricity and Electronics (5th ed.)",
+    "area": "Avionics",
+    "topic": "26.6",
+    "locator": "Ch. 7 – Digital Electronics · ARINC Specifications",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The SSM provides information that might be common to several peripherals — such as north, south, plus, minus, right, left, east and west — so fewer binary characters are required to represent it than if it were spelled out in the data segment.",
+   "whyOthersAreWrong": {
+    "A": "Source identity, when needed, is given by the SDI bits, not the SSM.",
+    "B": "Bus rate is fixed by installation, not announced in the SSM.",
+    "D": "BITE history is stored in maintenance systems, not in each data word."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V04"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]
