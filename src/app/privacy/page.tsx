@@ -150,8 +150,14 @@ export default async function PrivacyPage() {
                 <T k="pvS8H" />
               </h2>
               <p>
-                <T k="pvS8P1" />{' '}
-                <span className="font-medium text-[#0d213f]">privacy@hangar101.app</span>
+                <T k="pvS8P1" />
+                <Link
+                  className="text-[#1d4ed8] underline underline-offset-4 hover:text-[#0d213f]"
+                  href={ROUTES.help}
+                >
+                  <T k="pvS8Link" />
+                </Link>
+                .
               </p>
             </section>
 

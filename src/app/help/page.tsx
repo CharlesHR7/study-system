@@ -49,7 +49,6 @@ const MODULES: { value: string; labelKey: DictKey }[] = [
 export default function HelpPage() {
   const { t } = useLang();
   const { href: backHref, toLobby } = useSessionBack();
-  const supportEmail = 'support@hangar101.app';
 
   const [subject, setSubject] = useState('');
   const [desc, setDesc] = useState('');
@@ -133,12 +132,7 @@ export default function HelpPage() {
 
               <div className="text-sm text-[#334155] pt-2 flex items-center gap-2">
                 <Mail className="h-4 w-4 text-[#64748b]" />
-                <a
-                  className="text-[#1d4ed8] underline underline-offset-4 hover:text-[#0d213f]"
-                  href={`mailto:${supportEmail}`}
-                >
-                  {supportEmail}
-                </a>
+                <span>{t('hpFormOnly')}</span>
               </div>
             </div>
           </div>
