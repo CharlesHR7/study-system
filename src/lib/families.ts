@@ -74,7 +74,7 @@ export const FAMILIES: Family[] = [
     homeRoute: '/app/hub',
     products: [
       { id: 'm', questions: 777, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'e', questions: 596, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'e', questions: 646, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 's', questions: 264, oneTime: LICENCE_98, monthly: LICENCE_98_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 176, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'balloons', questions: 40, oneTime: SMALL_38, monthly: SMALL_38_MONTHLY, validityMonths: 12, includesLogbook: true },

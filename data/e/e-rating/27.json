@@ -1733,5 +1733,209 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-273-006",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the main advantage of a 406 MHz ELT over an older 121.5 MHz-only ELT?",
+  "options": [
+   {
+    "id": "D",
+    "text": "121.5 MHz beacons also transmit a digital identification message with their signal to the satellites."
+   },
+   {
+    "id": "A",
+    "text": "The 406 MHz beacon transmits a digital message with the beacon's unique identification (linked to registration data) to the Cospas-Sarsat satellite system, giving fast detection and identification; 121.5 MHz satellite processing has ended and it now serves only as a homing frequency."
+   },
+   {
+    "id": "B",
+    "text": "406 MHz beacons need no battery at all, because they draw their operating power from the aircraft's electrical bus through the wiring of the remote control panel in the cockpit, even after the aircraft has crashed."
+   },
+   {
+    "id": "C",
+    "text": "406 MHz signals are heard only by aircraft flying nearby in the area, because no satellite system listens on that frequency any longer."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Digital 406 MHz beacons are detected by satellite with the aircraft's identity attached, dramatically improving search-and-rescue response; analogue 121.5 alerts are no longer satellite-monitored.",
+   "whyOthersAreWrong": {
+    "B": "All ELTs depend on a self-contained battery.",
+    "C": "406 MHz is a satellite-uplink frequency, the opposite of local-only.",
+    "D": "The digital identification is unique to the 406 MHz design."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-008",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When and how may an ELT be tested without causing a false alert?",
+  "options": [
+   {
+    "id": "D",
+    "text": "Testing is never permitted; ELTs are sealed units for their whole service life and are only replaced."
+   },
+   {
+    "id": "A",
+    "text": "At any time of day or night, for up to 30 minutes continuously, provided the test is entered in the aircraft technical record and the local tower is informed by telephone first."
+   },
+   {
+    "id": "B",
+    "text": "Only in flight, above 10,000 feet, where the test signal cannot reach any ground station or satellite that might raise an alert."
+   },
+   {
+    "id": "C",
+    "text": "Only briefly, during the first five minutes of any hour, for a few audio sweeps, monitoring 121.5 MHz — and 406 MHz beacons only per the manufacturer's test procedure, which uses a self-test mode that does not radiate a live distress message."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The time window and short duration keep test signals from being treated as real distress; 406 self-tests are coded so satellites do not raise an alert.",
+   "whyOthersAreWrong": {
+    "A": "Long or unscheduled transmissions can trigger a rescue response.",
+    "B": "Testing is a ground maintenance activity, not an in-flight one.",
+    "D": "ELT testing is a required, regulated maintenance task."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-273-009",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "27.0",
+  "tcSectionTitle": "Recording and Emergency Systems",
+  "tcTopicCode": "27.3",
+  "tcTopicTitle": "Emergency Locator Transmitter – Theory, components and inspection/test",
+  "topicPath": [
+   {
+    "code": "27.0",
+    "title": "Recording and Emergency Systems"
+   },
+   {
+    "code": "27.3",
+    "title": "Emergency Locator Transmitter – Theory, components and inspection/test"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must an ELT battery be replaced at its stated expiry (or after more than one cumulative hour of operation)?",
+  "options": [
+   {
+    "id": "D",
+    "text": "The ELT must still transmit at full power for the required endurance (at least 24–48 hours depending on type) at the end of its battery's life; a depleted or expired battery cannot guarantee that performance in a real accident."
+   },
+   {
+    "id": "A",
+    "text": "Because the ELT battery also powers the aircraft's emergency radios and the cockpit lighting after an accident, so it is kept to the same strict life limits as the ELT battery."
+   },
+   {
+    "id": "B",
+    "text": "Because an old battery changes the ELT's transmitted frequency over time as it discharges."
+   },
+   {
+    "id": "C",
+    "text": "Because the battery is also needed for engine starting in an emergency after a forced landing."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "TP 14038E AV 27.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "27.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Rescue value depends on a beacon that keeps transmitting until found; battery life limits are set so the required transmission endurance is always available.",
+   "whyOthersAreWrong": {
+    "A": "The ELT battery is dedicated to the ELT alone.",
+    "B": "Frequency is set by the electronics, not battery age.",
+    "C": "Engine starting uses the aircraft battery, not the ELT's."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]
