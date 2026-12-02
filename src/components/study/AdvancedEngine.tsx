@@ -1821,7 +1821,7 @@ function AdvancedEngine({
                 <div>
                   <p className="font-semibold text-[#0d213f]">{t('stFlash')}</p>
                   <p className="text-xs text-[#64748b]">
-                    {t('stFlashSub')}
+                    {t('stFlashDesc')}
                   </p>
                 </div>
                 <Button
@@ -1837,7 +1837,7 @@ function AdvancedEngine({
                 <div>
                   <p className="font-semibold text-[#0d213f]">{t('stPractice')}</p>
                   <p className="text-xs text-[#64748b]">
-                    {t('stPracticeSub')}
+                    {t('stPracticeDesc')}
                   </p>
                 </div>
                 <Button
@@ -1853,7 +1853,7 @@ function AdvancedEngine({
                 <div>
                   <p className="font-semibold text-[#0d213f]">{t('stTest')}</p>
                   <p className="text-xs text-[#64748b]">
-                    {t('stTestSub')}
+                    {t('stTestDesc')}
                     {enableCredits && (
                       <>
                         {' '}
