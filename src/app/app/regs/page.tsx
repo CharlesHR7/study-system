@@ -5,12 +5,14 @@ import EntitlementGuard from '@/components/EntitlementGuard';
 import UnlockCard from '@/components/student/UnlockCard';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
+import { useLang } from '@/lib/i18n';
 
 type Deck = { title: string; description: string; sections: DeckSection[] };
 
 // Questions are served by /api/study/deck (session + entitlement checked on
 // the server) — the bank no longer ships in the client bundle.
 export default function RegsPage() {
+  const { t } = useLang();
   const [deck, setDeck] = useState<Deck | null>(null);
   const [loadError, setLoadError] = useState(false);
 
@@ -55,20 +57,19 @@ export default function RegsPage() {
         />
       ) : loadError ? (
         <div className="p-4 md:p-8 space-y-3">
-          <p className="text-sm text-[#334155]">
-            The questions could not be loaded. Please check your connection
-            and try again.
-          </p>
+          <p className="text-sm text-[#334155]">{t('rgLoadError')}</p>
           <button
             type="button"
             onClick={() => window.location.reload()}
             className="rounded-full border border-[#0b1e3a] bg-[#0b1e3a] px-4 py-2 text-sm font-semibold text-white hover:bg-[#122e56]"
           >
-            Reload
+            {t('rgReload')}
           </button>
         </div>
       ) : (
-        <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
+        <div className="p-4 md:p-8 text-sm text-[#334155]">
+          {t('fbLoading')}
+        </div>
       )}
     </EntitlementGuard>
     </>

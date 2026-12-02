@@ -4,7 +4,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link';
 
 import { ROUTES, licenceUnlockHref } from '@/lib/routes';
-import { useLang } from '@/lib/i18n';
+import { Plural, useLang } from '@/lib/i18n';
 import { getStudentState, type StudentState } from '@/lib/entitlementsClient';
 import { planCaps } from '@/lib/planEntitlements';
 import { MeritNotice, type MeritNoticeData } from '@/components/merit/MeritNotice';
@@ -1637,7 +1637,7 @@ function AdvancedEngine({
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs backdrop-blur-md">
                   <Coins className="h-3 w-3" />
                   <span className="font-medium text-[#0d213f]">
-                    Credits:{' '}
+                    {t('stCreditsPill')}{' '}
                     <span className="font-mono text-[#0d213f]">{credits}</span>
                   </span>
                 </div>
@@ -1649,7 +1649,7 @@ function AdvancedEngine({
                   className={outlineBtn}
                 >
                   <User className="mr-2 h-4 w-4" />
-                  My account
+                  {t('stMyAccount')}
                 </Button>
               </div>
             )}
@@ -1680,21 +1680,20 @@ function AdvancedEngine({
             <CardHeader>
               <CardTitle className="text-[#0d213f]">{t('stSections')}</CardTitle>
               <CardDescription className="text-[#64748b]">
-                Select one or more sections to build the study deck.
+                {t('stSectionsSub')}
               </CardDescription>
             </CardHeader>
 
             <CardContent className="space-y-4">
               {sections.length === 0 ? (
                 <p className="text-sm text-[#64748b]">
-                  No sections configured for this module yet.
+                  {t('stNoSections')}
                 </p>
               ) : (
                 <>
                   <div className="flex justify-between items-center gap-4">
                     <p className="text-xs text-[#64748b]">
-                      Click to toggle each section. You can combine multiple
-                      sections in one session.
+                      {t('stToggleHint')}
                     </p>
                     <Button
                       variant="outline"
@@ -1702,7 +1701,7 @@ function AdvancedEngine({
                       onClick={handleSelectAllSections}
                       className={outlineBtn}
                     >
-                      Select all
+                      {t('stSelectAll')}
                     </Button>
                   </div>
 
@@ -1712,7 +1711,7 @@ function AdvancedEngine({
                       const count = section.questions?.length ?? 0;
                       const subtitle =
                         section.subtitle ||
-                        `${count} question${count === 1 ? '' : 's'}`;
+                        `${count} ${t(count === 1 ? 'stQuestionWordOne' : 'stQuestionWordMany')}`;
 
                       return (
                         <li key={section.id}>
@@ -1765,7 +1764,13 @@ function AdvancedEngine({
       ))}
 
       {section.topics.length > 4 ? (
-        <li>• +{section.topics.length - 4} more…</li>
+        <li>
+          •{' '}
+          {t('stMoreTopics').replace(
+            '{count}',
+            String(section.topics.length - 4),
+          )}
+        </li>
       ) : null}
     </ul>
   ) : null}
@@ -1779,7 +1784,11 @@ function AdvancedEngine({
                                   : 'bg-[#f7f8fa] text-[#64748b] border-[#d7dee8]',
                               ].join(' ')}
                             >
-                              {count} questions
+                              <Plural
+                                count={count}
+                                one="stQuestionWordOne"
+                                many="stQuestionWordMany"
+                              />
                             </span>
                           </button>
                         </li>
@@ -1788,11 +1797,11 @@ function AdvancedEngine({
                   </ul>
 
                   <p className="text-xs text-[#64748b]">
-                    Selected sections:{' '}
+                    {t('stSelectedSections')}{' '}
                     <span className="font-semibold text-[#0d213f]">
                       {selectedSections.length}
                     </span>{' '}
-                    · Total questions in deck:{' '}
+                    · {t('rsTotal')}{' '}
                     <span className="font-semibold text-[#0d213f]">
                       {totalQuestionsSelected}
                     </span>
@@ -1813,7 +1822,7 @@ function AdvancedEngine({
             <CardContent className="space-y-4">
               {totalQuestionsSelected === 0 && (
                 <p className="text-xs font-medium text-[#b45309]">
-                  Select at least one section above to start a session.
+                  {t('stSelectSectionWarn')}
                 </p>
               )}
 
@@ -1857,11 +1866,16 @@ function AdvancedEngine({
                     {enableCredits && (
                       <>
                         {' '}
-                        Costs{' '}
+                        {t('stTestCostPrefix')}{' '}
                         <span className="font-semibold text-[#0d213f]">
-                          {examCost} credit{examCost !== 1 && 's'}
+                          {examCost}{' '}
+                          {t(
+                            examCost === 1
+                              ? 'stCreditWordOne'
+                              : 'stCreditWordMany',
+                          )}
                         </span>{' '}
-                        per test.
+                        {t('stTestCostSuffix')}
                       </>
                     )}
                   </p>

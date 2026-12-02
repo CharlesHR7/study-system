@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
+import { useLang, type DictKey } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 
 // Retorno do REGS consciente da licença (correção 2026-12-01): o REGS serve
@@ -12,17 +13,18 @@ import { ROUTES } from '@/lib/routes';
 // origem (Study Hub e os hubs M/E/S) ligam com ?from=<ctx>; o contexto fica
 // guardado na sessão pra sobreviver à navegação interna (cars/standards).
 // Sem contexto conhecido, o pai comum a todas as licenças é o Study Hub.
-const CONTEXTS: Record<string, { href: string; label: string }> = {
-  m: { href: ROUTES.m, label: 'Back to M' },
-  e: { href: ROUTES.e, label: 'Back to E' },
-  s: { href: ROUTES.s, label: 'Back to S' },
-  balloons: { href: ROUTES.balloons, label: 'Back to Balloons' },
-  hub: { href: ROUTES.appHub, label: 'Back to Study Hub' },
+const CONTEXTS: Record<string, { href: string; labelKey: DictKey }> = {
+  m: { href: ROUTES.m, labelKey: 'bkBackToM' },
+  e: { href: ROUTES.e, labelKey: 'bkBackToE' },
+  s: { href: ROUTES.s, labelKey: 'bkBackToS' },
+  balloons: { href: ROUTES.balloons, labelKey: 'bkBackToBalloons' },
+  hub: { href: ROUTES.appHub, labelKey: 'bkBackToStudyHub' },
 };
 
 const STORAGE_KEY = 'regsFrom';
 
 export default function RegsBackButton() {
+  const { t } = useLang();
   const [ctx, setCtx] = useState(CONTEXTS.hub);
 
   useEffect(() => {
@@ -49,7 +51,7 @@ export default function RegsBackButton() {
     >
       <Link href={ctx.href} className="flex items-center gap-2">
         <ArrowLeft className="h-4 w-4" />
-        {ctx.label}
+        {t(ctx.labelKey)}
       </Link>
     </Button>
   );

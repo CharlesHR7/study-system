@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Compass, ShieldCheck } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
+import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
 import RegsBackButton from './RegsBackButton';
 
@@ -18,12 +19,11 @@ export default function RegsLayout({ children }: { children: React.ReactNode }) 
           </div>
 
           <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
-            Regulatory Requirements
+            <T k="rgTitle" />
           </h1>
 
           <p className="text-sm text-[#334155] max-w-2xl">
-            Browse Transport Canada CARs and Standards topics and build a study deck
-            by section (based on the TC guide).
+            <T k="rgDesc" />
           </p>
         </div>
 
@@ -39,7 +39,7 @@ export default function RegsLayout({ children }: { children: React.ReactNode }) 
           >
             <Link href={ROUTES.compassWorld('regs')} className="flex items-center gap-2">
               <Compass className="h-4 w-4" />
-              Compass
+              <T k="cpTitle" />
             </Link>
           </Button>
         </div>
