@@ -2408,13 +2408,16 @@
  {
   "correctOptionId": "B",
   "difficulty": 2,
+  "sheetIds": [
+   "P08"
+  ],
   "examCode": "PP",
   "explanation": {
-   "correct": "The shank is a highly stressed area of the blade. The only repair permitted there is the polishing out of superficial (surface) scratches; deeper damage in the shank is cause for rejection or overhaul-station repair.",
+   "correct": "No repair is permitted in the shank of an aluminum-alloy, adjustable-pitch blade — but the ban is on repairs, not on damage itself. A superficial scratch may be present in the shank, and polishing it out is allowed, because polishing is not a repair: it is surface dressing that only smooths the metal and restores the finish. Only damage beyond superficial is disqualifying — the shanks must remain within the manufacturer's limits, and deeper damage means rejection or an overhaul station.",
    "whyOthersAreWrong": {
-    "A": "Blending out deep nicks is permitted within limits on the blade face, but not in the shank area.",
-    "C": "Welding is never an approved field repair on a propeller blade, and certainly not in the shank.",
-    "D": "Straightening a bent blade is an overhaul-shop operation with special equipment, not a permitted shank repair."
+    "A": "Blending out deep nicks is a repair. It is permitted within limits on the blade face, but no repair of any kind is permitted in the shank.",
+    "C": "Welding is a repair, and it is never an approved repair in the shank — nor is it an approved field repair anywhere on a propeller blade.",
+    "D": "Straightening is a repair operation that belongs to an overhaul shop with special equipment; it is not permitted in the shank."
    }
   },
   "id": "PP-420-043",
@@ -2442,13 +2445,13 @@
    {
     "area": "Powerplant",
     "doc": "FAA-H-8083-32B",
-    "locator": "Propellers - shank area repairs",
-    "note": "Fact base: Charles's Propellers study deck, card 73.",
+    "locator": "FAA-H-8083-32B, Chapter 7 — Aluminum Propeller Inspection",
+    "note": "Workbook rule (FAA-H-8083-32B, Chapter 7, 'Aluminum Propeller Inspection'): 'No repairs are permitted to the shanks (roots or hub ends) of aluminum-alloy, adjustable-pitch blades. The shanks must be within manufacturer's limits.' Owner's distinction (dossier D-P08-01, decided Dec 1, 2026): polishing is not a repair — it only smooths a superficial scratch and restores the finish — and 'no repairs permitted' does not mean 'no damage permitted': superficial damage may be present in the shank and be polished out; only damage beyond superficial means rejection or an overhaul station. This item was rewritten to teach that distinction; the earlier wording, which called polishing 'the only repair permitted' in the shank, was replaced. Fact base: Charles's Propellers study deck, card 73.",
     "topic": "42"
    }
   ],
   "status": "draft",
-  "stem": "What repair is permitted in the shank area of a propeller blade?",
+  "stem": "What is permitted in the shank area of an aluminum-alloy, adjustable-pitch propeller blade?",
   "tags": [
    "propellers",
    "pilot-batch-3"
