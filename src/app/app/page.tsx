@@ -7,6 +7,7 @@ import { getHubProfile, getHubUser, hubPinDescriptors } from '@/lib/hub/server';
 import { getValidationQueue, hasQueueRights } from '@/lib/hub/queue';
 import { formatEditorialDate, getHistoryTimeline, getLatestNews } from '@/lib/editorial';
 import ChooserDoors from '@/components/chooser/ChooserDoors';
+import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
 
@@ -48,18 +49,6 @@ export default async function AppHomePage() {
       : timeline.length === 1
         ? `From ${timeline[0].year} — the first entry is on the timeline.`
         : `From ${timeline[0].year} to ${timeline[timeline.length - 1].year} · ${timeline.length} entries on the timeline.`;
-
-  const utilityLinks: Array<{ label: string; href: string }> = [
-    { label: 'How to Become an AME (Canada)', href: ROUTES.becomeAme },
-    { label: 'How to Become an A&P Mechanic (USA)', href: ROUTES.becomeAp },
-    { label: 'Como se tornar um MMA (Brasil)', href: ROUTES.becomeMma },
-    { label: 'App Instructions / FAQ', href: ROUTES.instructions },
-    { label: 'Help / Support', href: ROUTES.help },
-    { label: 'Send Feedback', href: ROUTES.feedback },
-    { label: 'About', href: ROUTES.about },
-    { label: 'Terms', href: ROUTES.terms },
-    { label: 'Privacy', href: ROUTES.privacy },
-  ];
 
   return (
     <div className="py-2">
@@ -178,13 +167,66 @@ export default async function AppHomePage() {
           </div>
         </Link>
 
-        {/* Utilidades — os mesmos destinos que a home antiga oferecia. */}
-        <div className="flex flex-wrap gap-x-4 gap-y-1 border-t border-[#d7dee8] pt-4 text-[13px] text-[#64748b]">
-          {utilityLinks.map((l) => (
-            <Link key={l.href} href={l.href} className="hover:text-[#0d213f] hover:underline">
-              {l.label}
-            </Link>
-          ))}
+        {/* Recursos — guias e utilidades em botões visíveis no rodapé
+            do saguão (Charles, 2026-12-01: a lista de links em texto
+            era praticamente invisível — "se o usuário não sabe, nunca
+            vai achar"). Mesmo estilo da fileira de botões do rodapé da
+            página de Help: guias em pílulas brancas de destaque e o
+            resto em pílulas menores da mesma família, com Instruções
+            em âmbar. Um controle por destino. */}
+        <div className="border-t border-[#d7dee8] pt-5">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
+            <T k="chResources" />
+          </div>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <Button asChild variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.becomeAme}>
+                <T k="pgHowToBecome" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.becomeAp}>
+                <T k="pgHowToBecomeAp" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.becomeMma}>
+                <T k="pgHowToBecomeMma" />
+              </Link>
+            </Button>
+          </div>
+          <div className="mt-2 flex flex-wrap gap-2">
+            <Button asChild size="sm" className="btn-amber">
+              <Link href={ROUTES.instructions}>
+                <T k="pgAppInstructions" />
+              </Link>
+            </Button>
+            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.help}>
+                <T k="pgSupportHelp" />
+              </Link>
+            </Button>
+            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.feedback}>
+                <T k="chSendFeedback" />
+              </Link>
+            </Button>
+            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.about}>
+                <T k="hmAbout" />
+              </Link>
+            </Button>
+            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.terms}>
+                <T k="prTerms" />
+              </Link>
+            </Button>
+            <Button asChild size="sm" variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.privacy}>
+                <T k="prPrivacy" />
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
     </div>
