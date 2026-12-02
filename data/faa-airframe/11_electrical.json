@@ -92,10 +92,6 @@
   "stem": "Aircraft DC generators and alternators are normally rated at about 14 or 28 volts because they must",
   "options": [
    {
-    "id": "A",
-    "text": "produce slightly more than the 12- or 24-volt battery voltage so the battery can be charged."
-   },
-   {
     "id": "B",
     "text": "exactly match battery voltage so no charging current can flow."
    },
@@ -106,6 +102,10 @@
    {
     "id": "D",
     "text": "match the starter motor voltage, which is always 14 or 28 volts."
+   },
+   {
+    "id": "A",
+    "text": "produce slightly more than the 12- or 24-volt battery voltage so the battery can be charged."
    }
   ],
   "correctOptionId": "A",
@@ -163,16 +163,16 @@
   "stem": "The purpose of a voltage regulator (generator control unit) in an aircraft DC system is to",
   "options": [
    {
-    "id": "A",
-    "text": "control generator field current so output stays within limits as engine speed and electrical load change."
-   },
-   {
     "id": "B",
     "text": "convert generator AC output into DC for the bus."
    },
    {
     "id": "C",
     "text": "step bus voltage up for starting and down for cruise."
+   },
+   {
+    "id": "A",
+    "text": "control generator field current so output stays within limits as engine speed and electrical load change."
    },
    {
     "id": "D",
@@ -238,16 +238,16 @@
     "text": "sealed inside the battery box to keep them away from structure."
    },
    {
-    "id": "B",
-    "text": "dispersed by a venting system that flushes air through the enclosure to a safe overboard discharge point."
-   },
-   {
     "id": "C",
     "text": "routed into the cabin ventilation system for dilution."
    },
    {
     "id": "D",
     "text": "collected in the sump jar, which neutralizes all gases as well as liquid."
+   },
+   {
+    "id": "B",
+    "text": "dispersed by a venting system that flushes air through the enclosure to a safe overboard discharge point."
    }
   ],
   "correctOptionId": "B",
@@ -313,12 +313,12 @@
     "text": "increase DC voltage to crank the starter motor."
    },
    {
-    "id": "C",
-    "text": "convert DC power into AC power for equipment that requires AC."
-   },
-   {
     "id": "D",
     "text": "regulate generator field current during overvoltage."
+   },
+   {
+    "id": "C",
+    "text": "convert DC power into AC power for equipment that requires AC."
    }
   ],
   "correctOptionId": "C",
@@ -380,16 +380,16 @@
     "text": "remove the positive lead first, so the ground lead can carry away any spark."
    },
    {
+    "id": "D",
+    "text": "remove the ground lead first, so a tool touching structure while working on the hot terminal cannot complete a short circuit."
+   },
+   {
     "id": "B",
     "text": "remove both leads simultaneously with one insulated tool."
    },
    {
     "id": "C",
     "text": "remove the ground lead last, after taping the positive terminal."
-   },
-   {
-    "id": "D",
-    "text": "remove the ground lead first, so a tool touching structure while working on the hot terminal cannot complete a short circuit."
    }
   ],
   "correctOptionId": "D",
@@ -455,12 +455,12 @@
     "text": "disconnecting all electrical loads from the bus bar."
    },
    {
-    "id": "C",
-    "text": "opening the relay that controls field excitation current when sampled voltage exceeds the reference limit."
-   },
-   {
     "id": "D",
     "text": "increasing field current so the regulator can regain control."
+   },
+   {
+    "id": "C",
+    "text": "opening the relay that controls field excitation current when sampled voltage exceeds the reference limit."
    }
   ],
   "correctOptionId": "C",
@@ -522,16 +522,16 @@
     "text": "are paralleled on a synchronizing bus at all times in flight."
    },
    {
+    "id": "D",
+    "text": "each power only their own main AC bus, and the buses are kept isolated because the generator outputs are not phase regulated."
+   },
+   {
     "id": "B",
     "text": "both feed one common bus, with the APU generator feeding the second bus."
    },
    {
     "id": "C",
     "text": "take turns powering both buses through a rotating contactor."
-   },
-   {
-    "id": "D",
-    "text": "each power only their own main AC bus, and the buses are kept isolated because the generator outputs are not phase regulated."
    }
   ],
   "correctOptionId": "D",
@@ -593,16 +593,16 @@
     "text": "adjusted to exactly equal voltage only; phase does not matter for AC machines."
    },
    {
-    "id": "B",
-    "text": "adjusted so that their terminal voltages are equal, their frequencies are equal, and their outputs are in phase (same phase sequence) — reaching positive and negative peaks at the same time."
-   },
-   {
     "id": "C",
     "text": "disconnected from their loads so they can synchronize unloaded."
    },
    {
     "id": "D",
     "text": "run at slightly different frequencies to share load evenly."
+   },
+   {
+    "id": "B",
+    "text": "adjusted so that their terminal voltages are equal, their frequencies are equal, and their outputs are in phase (same phase sequence) — reaching positive and negative peaks at the same time."
    }
   ],
   "correctOptionId": "B",
@@ -802,16 +802,16 @@
   "stem": "If generator No. 1 fails in a split-bus system, the automatic sequence that keeps AC bus 1 powered is",
   "options": [
    {
-    "id": "A",
-    "text": "the GCU opens generator breaker 1, then the BPCU closes the bus tie breakers so generator 2 feeds bus 1 until the APU generator can take it over."
-   },
-   {
     "id": "B",
     "text": "both generator breakers open and the battery supplies AC bus 1 directly."
    },
    {
     "id": "C",
     "text": "generator 2 is paralleled onto bus 1 while generator 1 remains connected."
+   },
+   {
+    "id": "A",
+    "text": "the GCU opens generator breaker 1, then the BPCU closes the bus tie breakers so generator 2 feeds bus 1 until the APU generator can take it over."
    },
    {
     "id": "D",
@@ -944,10 +944,6 @@
   "stem": "In the American Wire Gauge (AWG) system, as the gauge number increases, the wire",
   "options": [
    {
-    "id": "A",
-    "text": "diameter becomes smaller."
-   },
-   {
     "id": "B",
     "text": "diameter becomes larger."
    },
@@ -958,6 +954,10 @@
    {
     "id": "D",
     "text": "insulation voltage rating increases."
+   },
+   {
+    "id": "A",
+    "text": "diameter becomes smaller."
    }
   ],
   "correctOptionId": "A",
@@ -1086,16 +1086,16 @@
   "stem": "Wire identification markings on a directly marked wire should be placed",
   "options": [
    {
-    "id": "A",
-    "text": "at each end of the wire and at intervals of no more than 15 inches along its length."
-   },
-   {
     "id": "B",
     "text": "only at the connector end, to keep the run uncluttered."
    },
    {
     "id": "C",
     "text": "every 6 feet, matching the indirect sleeve spacing."
+   },
+   {
+    "id": "A",
+    "text": "at each end of the wire and at intervals of no more than 15 inches along its length."
    },
    {
     "id": "D",
@@ -1157,6 +1157,10 @@
   "stem": "Splices in a wire bundle should be staggered so that",
   "options": [
    {
+    "id": "D",
+    "text": "the bundle diameter does not grow at one point and cause congestion or prevent the bundle fitting its designated space."
+   },
+   {
     "id": "A",
     "text": "each splice carries an equal share of the bundle current."
    },
@@ -1167,10 +1171,6 @@
    {
     "id": "C",
     "text": "electromagnetic interference between splices is cancelled."
-   },
-   {
-    "id": "D",
-    "text": "the bundle diameter does not grow at one point and cause congestion or prevent the bundle fitting its designated space."
    }
   ],
   "correctOptionId": "D",
@@ -1228,16 +1228,16 @@
   "stem": "A drip loop is formed in wiring entering a connector, junction box, or equipment so that",
   "options": [
    {
-    "id": "A",
-    "text": "fluids and condensation run down to the bottom of the loop and drip away instead of entering the device."
-   },
-   {
     "id": "B",
     "text": "the wire has extra length for two future reterminations."
    },
    {
     "id": "C",
     "text": "vibration is absorbed before it reaches the terminal."
+   },
+   {
+    "id": "A",
+    "text": "fluids and condensation run down to the bottom of the loop and drip away instead of entering the device."
    },
    {
     "id": "D",
@@ -1370,12 +1370,12 @@
   "stem": "When selecting a wire size for a power run, the acceptable size is the one that satisfies current-carrying capacity together with",
   "options": [
    {
-    "id": "A",
-    "text": "minimum weight only, since voltage drop is corrected by the regulator."
-   },
-   {
     "id": "B",
     "text": "allowable voltage drop in the line and sufficient mechanical strength for service conditions."
+   },
+   {
+    "id": "A",
+    "text": "minimum weight only, since voltage drop is corrected by the regulator."
    },
    {
     "id": "C",
@@ -1512,12 +1512,12 @@
   "stem": "Regarding splices in a single wire segment between two disconnect points, the general rule is",
   "options": [
    {
-    "id": "A",
-    "text": "no more than one splice per segment, with limited exceptions such as attaching to a potted connector's spare pigtail or adjusting wire size to a contact crimp barrel."
-   },
-   {
     "id": "B",
     "text": "up to three splices, provided they are staggered."
+   },
+   {
+    "id": "A",
+    "text": "no more than one splice per segment, with limited exceptions such as attaching to a potted connector's spare pigtail or adjusting wire size to a contact crimp barrel."
    },
    {
     "id": "C",
@@ -1587,16 +1587,16 @@
     "text": "3 times the bundle diameter in all installations."
    },
    {
-    "id": "B",
-    "text": "10 times the outside diameter of the largest wire or cable in the bundle."
-   },
-   {
     "id": "C",
     "text": "6 times the diameter, the same as for coaxial cable."
    },
    {
     "id": "D",
     "text": "equal to the bundle diameter, provided the insulation is flexible."
+   },
+   {
+    "id": "B",
+    "text": "10 times the outside diameter of the largest wire or cable in the bundle."
    }
   ],
   "correctOptionId": "B",
@@ -1662,12 +1662,12 @@
     "text": "it may touch the line if both are clamped to the same structure."
    },
    {
-    "id": "C",
-    "text": "it runs above those lines with 6 inches or more separation where possible, and never less than the specified minimums when positively clamped."
-   },
-   {
     "id": "D",
     "text": "separation does not matter if the wire is shielded."
+   },
+   {
+    "id": "C",
+    "text": "it runs above those lines with 6 inches or more separation where possible, and never less than the specified minimums when positively clamped."
    }
   ],
   "correctOptionId": "C",
@@ -1796,12 +1796,12 @@
   "stem": "A conduit for a wire bundle should be selected with an inside diameter about",
   "options": [
    {
-    "id": "A",
-    "text": "25 percent larger than the maximum diameter of the wire bundle."
-   },
-   {
     "id": "B",
     "text": "equal to the bundle diameter for a snug, chafe-free fit."
+   },
+   {
+    "id": "A",
+    "text": "25 percent larger than the maximum diameter of the wire bundle."
    },
    {
     "id": "C",
@@ -1867,12 +1867,12 @@
   "stem": "A technician must repair a broken aluminum conductor wire in service. The correct action is to",
   "options": [
    {
-    "id": "A",
-    "text": "use the same crimped-splice emergency repair permitted for copper wire."
-   },
-   {
     "id": "B",
     "text": "not make a temporary splice — damaged aluminum wire must not be temporarily spliced; follow the manufacturer's instructions for a proper repair."
+   },
+   {
+    "id": "A",
+    "text": "use the same crimped-splice emergency repair permitted for copper wire."
    },
    {
     "id": "C",
@@ -1938,16 +1938,16 @@
   "stem": "A trip-free circuit breaker is one that",
   "options": [
    {
+    "id": "C",
+    "text": "opens the circuit on overload or fault regardless of the position of its operating control — it cannot be held closed against a fault."
+   },
+   {
     "id": "A",
     "text": "resets itself automatically once the fault clears."
    },
    {
     "id": "B",
     "text": "can be held in the ON position to keep a circuit powered during a fault."
-   },
-   {
-    "id": "C",
-    "text": "opens the circuit on overload or fault regardless of the position of its operating control — it cannot be held closed against a fault."
    },
    {
     "id": "D",
@@ -2013,16 +2013,16 @@
     "text": "expands and pushes the contacts apart mechanically."
    },
    {
+    "id": "D",
+    "text": "has a low melting point and melts open when current exceeds the fuse rating, stopping current flow."
+   },
+   {
     "id": "B",
     "text": "changes resistance gradually to limit current to a safe value."
    },
    {
     "id": "C",
     "text": "absorbs voltage spikes and then recovers for reuse."
-   },
-   {
-    "id": "D",
-    "text": "has a low melting point and melts open when current exceeds the fuse rating, stopping current flow."
    }
   ],
   "correctOptionId": "D",
@@ -2088,12 +2088,12 @@
     "text": "AC can be converted to DC at the bus."
    },
    {
-    "id": "C",
-    "text": "circuit protection is no longer needed on high-current circuits."
-   },
-   {
     "id": "D",
     "text": "a small control current can switch a much larger current, such as battery or starter current, through heavy contacts."
+   },
+   {
+    "id": "C",
+    "text": "circuit protection is no longer needed on high-current circuits."
    }
   ],
   "correctOptionId": "D",
@@ -2159,12 +2159,12 @@
     "text": "anywhere convenient, since only the device rating matters."
    },
    {
-    "id": "C",
-    "text": "as close as possible to the electrical power source (bus), and must open the circuit before the conductor is damaged."
-   },
-   {
     "id": "D",
     "text": "only in the flight deck, where the crew can reach them."
+   },
+   {
+    "id": "C",
+    "text": "as close as possible to the electrical power source (bus), and must open the circuit before the conductor is damaged."
    }
   ],
   "correctOptionId": "C",
@@ -2226,16 +2226,16 @@
     "text": "lamps operate at a higher voltage than other loads."
    },
    {
+    "id": "D",
+    "text": "lamps draw a high inrush current — up to about 15 times their continuous current — when first switched on, which can burn or weld the contacts."
+   },
+   {
     "id": "B",
     "text": "lamp filaments store magnetic energy that arcs at opening."
    },
    {
     "id": "C",
     "text": "lamp circuits are always AC, and switches are rated for DC."
-   },
-   {
-    "id": "D",
-    "text": "lamps draw a high inrush current — up to about 15 times their continuous current — when first switched on, which can burn or weld the contacts."
    }
   ],
   "correctOptionId": "D",
@@ -2293,12 +2293,12 @@
   "stem": "The battery master switch on a light aircraft actually controls the battery circuit indirectly, because it",
   "options": [
    {
-    "id": "A",
-    "text": "carries the full battery current through its own contacts."
-   },
-   {
     "id": "B",
     "text": "energizes the battery solenoid (contactor), whose heavy contacts connect the battery to the distribution bus."
+   },
+   {
+    "id": "A",
+    "text": "carries the full battery current through its own contacts."
    },
    {
     "id": "C",
@@ -2364,16 +2364,16 @@
   "stem": "Starter motors are controlled through a solenoid and wired with large cable located close to the battery because",
   "options": [
    {
+    "id": "C",
+    "text": "a starter can draw 100 amperes or more, so the high-current path must be short and heavy."
+   },
+   {
     "id": "A",
     "text": "the starter switch on the panel is rated for the full cranking current."
    },
    {
     "id": "B",
     "text": "long starter cables would pick up radio interference during cranking."
-   },
-   {
-    "id": "C",
-    "text": "a starter can draw 100 amperes or more, so the high-current path must be short and heavy."
    },
    {
     "id": "D",
@@ -2435,12 +2435,12 @@
   "stem": "A three-unit regulator for a DC generator combines a voltage regulator, a current limiter, and a reverse-current relay. The current limiter's job is to",
   "options": [
    {
-    "id": "A",
-    "text": "disconnect the generator from the bus when battery current flows back into it."
-   },
-   {
     "id": "B",
     "text": "open its points and insert resistance in the field circuit when generator output current exceeds a safe value, protecting the generator from overload."
+   },
+   {
+    "id": "A",
+    "text": "disconnect the generator from the bus when battery current flows back into it."
    },
    {
     "id": "C",
@@ -2577,6 +2577,10 @@
   "stem": "Static discharger wicks are installed on trailing edges of control surfaces, wing tips, and the vertical stabilizer to",
   "options": [
    {
+    "id": "D",
+    "text": "bleed precipitation static off the aircraft at points away from antennas, reducing radio receiver interference from corona discharge."
+   },
+   {
     "id": "A",
     "text": "conduct lightning strikes safely into the cabin ground system."
    },
@@ -2587,10 +2591,6 @@
    {
     "id": "C",
     "text": "measure airspeed static pressure for the instruments."
-   },
-   {
-    "id": "D",
-    "text": "bleed precipitation static off the aircraft at points away from antennas, reducing radio receiver interference from corona discharge."
    }
   ],
   "correctOptionId": "D",
@@ -2648,16 +2648,16 @@
   "stem": "Aircraft position (navigation) lights consist of",
   "options": [
    {
-    "id": "A",
-    "text": "a red light at the left wing tip, a green light at the right wing tip, and a white light visible from the rear."
-   },
-   {
     "id": "B",
     "text": "a green light at the left wing tip and a red light at the right wing tip, with a white light in the nose."
    },
    {
     "id": "C",
     "text": "three white lights, one at each extremity of the aircraft."
+   },
+   {
+    "id": "A",
+    "text": "a red light at the left wing tip, a green light at the right wing tip, and a white light visible from the rear."
    },
    {
     "id": "D",
@@ -2723,16 +2723,16 @@
     "text": "rotating a mirror past a continuously burning lamp."
    },
    {
+    "id": "D",
+    "text": "discharging a capacitor at high voltage through a sealed xenon-filled tube, ionizing the gas."
+   },
+   {
     "id": "B",
     "text": "burning a magnesium filament once per flash."
    },
    {
     "id": "C",
     "text": "switching a halogen lamp rapidly with a relay."
-   },
-   {
-    "id": "D",
-    "text": "discharging a capacitor at high voltage through a sealed xenon-filled tube, ionizing the gas."
    }
   ],
   "correctOptionId": "D",
@@ -2790,6 +2790,10 @@
   "stem": "The resistance of each bonding jumper connection should not exceed",
   "options": [
    {
+    "id": "D",
+    "text": "0.003 ohm, with jumpers made as short as practicable."
+   },
+   {
     "id": "A",
     "text": "1 ohm, the limit for static bonds on large objects."
    },
@@ -2800,10 +2804,6 @@
    {
     "id": "C",
     "text": "10 ohms, verified with a standard multimeter."
-   },
-   {
-    "id": "D",
-    "text": "0.003 ohm, with jumpers made as short as practicable."
    }
   ],
   "correctOptionId": "D",
@@ -2940,12 +2940,12 @@
     "text": "are white and mounted only at the wing tips."
    },
    {
-    "id": "C",
-    "text": "operate only on the ground during taxi."
-   },
-   {
     "id": "D",
     "text": "use an electric motor turning lamps or mirrors inside a red housing to produce flashes at about 40 to 100 cycles per minute."
+   },
+   {
+    "id": "C",
+    "text": "operate only on the ground during taxi."
    }
   ],
   "correctOptionId": "D",
@@ -3153,12 +3153,12 @@
     "text": "an independent reading-light system so passengers can read with cabin lights off."
    },
    {
-    "id": "C",
-    "text": "a single circuit that leaves passengers without any light whenever the main cabin lights are switched off."
-   },
-   {
     "id": "D",
     "text": "an emergency floor-level lighting system to aid evacuation."
+   },
+   {
+    "id": "C",
+    "text": "a single circuit that leaves passengers without any light whenever the main cabin lights are switched off."
    }
   ],
   "correctOptionId": "C",

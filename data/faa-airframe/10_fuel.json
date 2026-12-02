@@ -92,10 +92,6 @@
   "stem": "Which aircraft must use a pump-feed fuel system instead of gravity feed?",
   "options": [
    {
-    "id": "A",
-    "text": "Aircraft whose fuel tanks are too low relative to the engine for gravity to deliver fuel, such as low-wing designs."
-   },
-   {
     "id": "B",
     "text": "Aircraft with carbureted engines only."
    },
@@ -106,6 +102,10 @@
    {
     "id": "D",
     "text": "Aircraft with a single fuel tank."
+   },
+   {
+    "id": "A",
+    "text": "Aircraft whose fuel tanks are too low relative to the engine for gravity to deliver fuel, such as low-wing designs."
    }
   ],
   "correctOptionId": "A",
@@ -171,12 +171,12 @@
     "text": "Metal tanks, plastic tanks, and fabric tanks."
    },
    {
-    "id": "C",
-    "text": "Main tanks, auxiliary tanks, and tip tanks."
-   },
-   {
     "id": "D",
     "text": "Rigid removable tanks, bladder tanks, and integral tanks."
+   },
+   {
+    "id": "C",
+    "text": "Main tanks, auxiliary tanks, and tip tanks."
    }
   ],
   "correctOptionId": "D",
@@ -234,12 +234,12 @@
   "stem": "What is the purpose of the sump at the low point of a fuel tank?",
   "options": [
    {
-    "id": "A",
-    "text": "It stores a reserve of fuel that the gauge does not measure."
-   },
-   {
     "id": "B",
     "text": "It is a low area where water and contaminants settle, fitted with a drain valve so they can be removed."
+   },
+   {
+    "id": "A",
+    "text": "It stores a reserve of fuel that the gauge does not measure."
    },
    {
     "id": "C",
@@ -305,12 +305,12 @@
   "stem": "Where is the finger strainer (outlet strainer) installed, and what does it do?",
   "options": [
    {
-    "id": "A",
-    "text": "At the fuel tank outlet, where it screens out large particles before fuel enters the lines toward the engine."
-   },
-   {
     "id": "B",
     "text": "In the filler neck, to strain fuel as it is poured in."
+   },
+   {
+    "id": "A",
+    "text": "At the fuel tank outlet, where it screens out large particles before fuel enters the lines toward the engine."
    },
    {
     "id": "C",
@@ -376,6 +376,10 @@
   "stem": "What is an integral fuel tank?",
   "options": [
    {
+    "id": "D",
+    "text": "A tank formed by sealing part of the airframe structure itself, such as the inside of a wing, with fuel-resistant sealant - a 'wet wing'."
+   },
+   {
     "id": "A",
     "text": "A flexible rubber cell installed inside a structural bay."
    },
@@ -386,10 +390,6 @@
    {
     "id": "C",
     "text": "A tank built into the engine nacelle behind the firewall."
-   },
-   {
-    "id": "D",
-    "text": "A tank formed by sealing part of the airframe structure itself, such as the inside of a wing, with fuel-resistant sealant - a 'wet wing'."
    }
   ],
   "correctOptionId": "D",
@@ -518,16 +518,16 @@
   "stem": "What jobs does an electric boost pump in or at a fuel tank typically perform?",
   "options": [
    {
+    "id": "C",
+    "text": "It supplies pressurized fuel for starting and priming, backs up the engine-driven pump, and helps prevent vapor lock."
+   },
+   {
     "id": "A",
     "text": "It measures fuel quantity and drives the cockpit gauge."
    },
    {
     "id": "B",
     "text": "It transfers all fuel between tanks in normal cruise."
-   },
-   {
-    "id": "C",
-    "text": "It supplies pressurized fuel for starting and priming, backs up the engine-driven pump, and helps prevent vapor lock."
    },
    {
     "id": "D",
@@ -589,6 +589,10 @@
   "stem": "On a light aircraft with a single fuel valve, what does that selector valve combine?",
   "options": [
    {
+    "id": "D",
+    "text": "Tank selection (such as LEFT or RIGHT) and the fuel shutoff function in one valve, with detents that positively identify its position."
+   },
+   {
     "id": "A",
     "text": "Fuel selection and mixture control in one valve."
    },
@@ -599,10 +603,6 @@
    {
     "id": "C",
     "text": "Shutoff and fuel quantity selection in one valve."
-   },
-   {
-    "id": "D",
-    "text": "Tank selection (such as LEFT or RIGHT) and the fuel shutoff function in one valve, with detents that positively identify its position."
    }
   ],
   "correctOptionId": "D",
@@ -660,12 +660,12 @@
   "stem": "Why must every fuel tank be vented?",
   "options": [
    {
-    "id": "A",
-    "text": "So fuel vapor can be burned off during flight."
-   },
-   {
     "id": "B",
     "text": "So air can replace the fuel as it is used and pressure cannot build up or a vacuum form in the tank."
+   },
+   {
+    "id": "A",
+    "text": "So fuel vapor can be burned off during flight."
    },
    {
     "id": "C",
@@ -735,12 +735,12 @@
     "text": "They shut off fuel to an engine when its fire handle is pulled."
    },
    {
-    "id": "B",
-    "text": "They vent the tank only when the aircraft is on the ground."
-   },
-   {
     "id": "C",
     "text": "They let fuel flow toward the low, inboard part of the tank but prevent it from flowing back outboard, keeping fuel at the boost pumps."
+   },
+   {
+    "id": "B",
+    "text": "They vent the tank only when the aircraft is on the ground."
    },
    {
     "id": "D",
@@ -802,10 +802,6 @@
   "stem": "What is the practical difference between a fuel strainer and a fuel filter?",
   "options": [
    {
-    "id": "A",
-    "text": "A strainer is a relatively coarse screen that stops debris but does not stop water; a filter uses a finer element that removes smaller particles."
-   },
-   {
     "id": "B",
     "text": "A strainer removes water and a filter removes only metal particles."
    },
@@ -816,6 +812,10 @@
    {
     "id": "D",
     "text": "There is no difference; the words name the same part in different manuals."
+   },
+   {
+    "id": "A",
+    "text": "A strainer is a relatively coarse screen that stops debris but does not stop water; a filter uses a finer element that removes smaller particles."
    }
   ],
   "correctOptionId": "A",
@@ -948,12 +948,12 @@
     "text": "A float in the tank drives a needle through a magnetic coupling."
    },
    {
-    "id": "B",
-    "text": "Probes in the tank change capacitance as the level changes."
-   },
-   {
     "id": "C",
     "text": "A clear tube connected to the tank fills to the same level as the fuel in the tank, and the pilot reads the level against a calibrated scale."
+   },
+   {
+    "id": "B",
+    "text": "Probes in the tank change capacitance as the level changes."
    },
    {
     "id": "D",
@@ -1015,10 +1015,6 @@
   "stem": "In an electric float-type fuel quantity system, what does the float in the tank actually move?",
   "options": [
    {
-    "id": "A",
-    "text": "The wiper of a variable resistor in the tank unit, changing the current through the cockpit indicator."
-   },
-   {
     "id": "B",
     "text": "A pointer on a dial inside the tank."
    },
@@ -1029,6 +1025,10 @@
    {
     "id": "D",
     "text": "The plates of a capacitor in the tank unit."
+   },
+   {
+    "id": "A",
+    "text": "The wiper of a variable resistor in the tank unit, changing the current through the cockpit indicator."
    }
   ],
   "correctOptionId": "A",
@@ -1165,12 +1165,12 @@
     "text": "On the fuel truck's delivery hose."
    },
    {
-    "id": "C",
-    "text": "Near the filler port on over-the-wing systems, and at the fueling station on pressure-refueled aircraft."
-   },
-   {
     "id": "D",
     "text": "On the inside of the filler cap only."
+   },
+   {
+    "id": "C",
+    "text": "Near the filler port on over-the-wing systems, and at the fueling station on pressure-refueled aircraft."
    }
   ],
   "correctOptionId": "C",
@@ -1228,6 +1228,10 @@
   "stem": "Why is a bonding cable connected between the fuel truck (or nozzle) and the aircraft before fueling?",
   "options": [
    {
+    "id": "D",
+    "text": "To equalize electrical potential and give static charges a path to flow away instead of building up and sparking."
+   },
+   {
     "id": "A",
     "text": "To power the aircraft's boost pumps from the truck battery."
    },
@@ -1238,10 +1242,6 @@
    {
     "id": "C",
     "text": "To signal the truck pump to start automatically."
-   },
-   {
-    "id": "D",
-    "text": "To equalize electrical potential and give static charges a path to flow away instead of building up and sparking."
    }
   ],
   "correctOptionId": "D",
@@ -1299,12 +1299,12 @@
   "stem": "What physical change makes a capacitance fuel quantity probe work?",
   "options": [
    {
-    "id": "A",
-    "text": "The dielectric between the probe's concentric plates changes as fuel replaces air (or air replaces fuel), changing the probe's capacitance with fuel level."
-   },
-   {
     "id": "B",
     "text": "The weight of fuel bends the probe, changing its resistance."
+   },
+   {
+    "id": "A",
+    "text": "The dielectric between the probe's concentric plates changes as fuel replaces air (or air replaces fuel), changing the probe's capacitance with fuel level."
    },
    {
     "id": "C",
@@ -1374,16 +1374,16 @@
     "text": "By opening each tank's overwing cap and filling the tanks one at a time."
    },
    {
-    "id": "B",
-    "text": "Through a single fueling station where a locked-on nozzle feeds a manifold, with fueling valves directing fuel to the selected tanks and automatic shutoff when they are full."
-   },
-   {
     "id": "C",
     "text": "By pumping fuel in through the tank sump drains."
    },
    {
     "id": "D",
     "text": "By gravity from an elevated fuel farm tank."
+   },
+   {
+    "id": "B",
+    "text": "Through a single fueling station where a locked-on nozzle feeds a manifold, with fueling valves directing fuel to the selected tanks and automatic shutoff when they are full."
    }
   ],
   "correctOptionId": "B",
@@ -1445,16 +1445,16 @@
     "text": "Fuel inside a closed hangar so wind cannot spread vapors."
    },
    {
+    "id": "D",
+    "text": "Fuel outdoors, keep ignition sources and electrical/radio/radar operation away, wear clothing that does not promote static, and have charged Class B extinguishers accessible."
+   },
+   {
     "id": "B",
     "text": "Keep the aircraft radios on so the crew can call for help instantly."
    },
    {
     "id": "C",
     "text": "Sweep spilled fuel across the ramp to spread it thin so it evaporates."
-   },
-   {
-    "id": "D",
-    "text": "Fuel outdoors, keep ignition sources and electrical/radio/radar operation away, wear clothing that does not promote static, and have charged Class B extinguishers accessible."
    }
   ],
   "correctOptionId": "D",
@@ -1591,12 +1591,12 @@
     "text": "It may be mixed with fresh fuel to dilute the contamination."
    },
    {
-    "id": "C",
-    "text": "It must be kept in a separate container, never mixed with good fuel or any other fuel type, and treated or disposed of properly."
-   },
-   {
     "id": "D",
     "text": "It may be used in another aircraft of the same type after settling overnight."
+   },
+   {
+    "id": "C",
+    "text": "It must be kept in a separate container, never mixed with good fuel or any other fuel type, and treated or disposed of properly."
    }
   ],
   "correctOptionId": "C",
@@ -1658,16 +1658,16 @@
     "text": "A float in a chamber rises with the volume of fuel passing."
    },
    {
-    "id": "B",
-    "text": "Fuel is swirled by a motor-driven impeller at a fixed rate and deflects a downstream turbine restrained by calibrated springs; the deflection represents fuel mass flow."
-   },
-   {
     "id": "C",
     "text": "A pressure gauge reads injector pressure and is relabeled in pounds per hour."
    },
    {
     "id": "D",
     "text": "A vane is pushed against a spring by the volume of fuel passing."
+   },
+   {
+    "id": "B",
+    "text": "Fuel is swirled by a motor-driven impeller at a fixed rate and deflects a downstream turbine restrained by calibrated springs; the deflection represents fuel mass flow."
    }
   ],
   "correctOptionId": "B",
@@ -1725,16 +1725,16 @@
   "stem": "On a fuel-injected light aircraft whose flow indicator is a pressure gauge calibrated in gallons per hour, what happens if an injector nozzle clogs?",
   "options": [
    {
-    "id": "A",
-    "text": "Fuel flow actually decreases, but the gauge indicates higher flow because the restriction raises the pressure it senses."
-   },
-   {
     "id": "B",
     "text": "The gauge correctly shows the reduced flow."
    },
    {
     "id": "C",
     "text": "The gauge drops to zero because pressure is lost."
+   },
+   {
+    "id": "A",
+    "text": "Fuel flow actually decreases, but the gauge indicates higher flow because the restriction raises the pressure it senses."
    },
    {
     "id": "D",
@@ -1800,12 +1800,12 @@
     "text": "Green."
    },
    {
-    "id": "B",
-    "text": "Blue."
-   },
-   {
     "id": "C",
     "text": "Red."
+   },
+   {
+    "id": "B",
+    "text": "Blue."
    },
    {
     "id": "D",
@@ -1875,12 +1875,12 @@
     "text": "Both grades were dyed blue like 100LL."
    },
    {
-    "id": "C",
-    "text": "Neither grade was dyed; only jet fuel is colored."
-   },
-   {
     "id": "D",
     "text": "Grade 80/87 was dyed red, and grade 100/130 is dyed green."
+   },
+   {
+    "id": "C",
+    "text": "Neither grade was dyed; only jet fuel is colored."
    }
   ],
   "correctOptionId": "D",
@@ -1938,16 +1938,16 @@
   "stem": "Which turbine fuel is the most commonly available in the continental United States?",
   "options": [
    {
+    "id": "C",
+    "text": "Jet A."
+   },
+   {
     "id": "A",
     "text": "Jet B."
    },
    {
     "id": "B",
     "text": "AVGAS 100LL."
-   },
-   {
-    "id": "C",
-    "text": "Jet A."
    },
    {
     "id": "D",
@@ -2013,12 +2013,12 @@
     "text": "How much energy the fuel releases when burned."
    },
    {
-    "id": "B",
-    "text": "How readily the fuel vaporizes - its tendency to change from liquid to vapor."
-   },
-   {
     "id": "C",
     "text": "How resistant the fuel is to detonation."
+   },
+   {
+    "id": "B",
+    "text": "How readily the fuel vaporizes - its tendency to change from liquid to vapor."
    },
    {
     "id": "D",
@@ -2080,6 +2080,10 @@
   "stem": "What is vapor lock?",
   "options": [
    {
+    "id": "D",
+    "text": "A condition in which fuel vaporizes in the fuel lines or components, and the vapor blocks or disrupts liquid fuel flow to the engine."
+   },
+   {
     "id": "A",
     "text": "Ice forming in the carburetor venturi and blocking airflow."
    },
@@ -2090,10 +2094,6 @@
    {
     "id": "C",
     "text": "Water freezing in a fuel filter element."
-   },
-   {
-    "id": "D",
-    "text": "A condition in which fuel vaporizes in the fuel lines or components, and the vapor blocks or disrupts liquid fuel flow to the engine."
    }
   ],
   "correctOptionId": "D",
@@ -2151,12 +2151,12 @@
   "stem": "Why is water in a fuel tank most likely to be found at the sump drain?",
   "options": [
    {
-    "id": "A",
-    "text": "Water is heavier than fuel, so free water settles to the lowest point of the tank, the sump."
-   },
-   {
     "id": "B",
     "text": "Water floats on top of the fuel and runs down the drain tube."
+   },
+   {
+    "id": "A",
+    "text": "Water is heavier than fuel, so free water settles to the lowest point of the tank, the sump."
    },
    {
     "id": "C",
@@ -2297,12 +2297,12 @@
     "text": "Inside the fuel filters only, where they are harmless."
    },
    {
-    "id": "B",
-    "text": "In the vapor space above the fuel, feeding on vent air."
-   },
-   {
     "id": "C",
     "text": "At the interface between the fuel and water resting in the tank; the water always present in turbine fuel lets microbes assemble and grow on the fuel."
+   },
+   {
+    "id": "B",
+    "text": "In the vapor space above the fuel, feeding on vent air."
    },
    {
     "id": "D",
@@ -2364,12 +2364,12 @@
   "stem": "What does a fuel system icing inhibitor such as Prist do?",
   "options": [
    {
-    "id": "A",
-    "text": "It raises the fuel's octane rating for high-altitude flight."
-   },
-   {
     "id": "B",
     "text": "It dissolves in free water as the water comes out of the fuel and lowers the water's freezing point so ice crystals do not form; it also inhibits microbial growth."
+   },
+   {
+    "id": "A",
+    "text": "It raises the fuel's octane rating for high-altitude flight."
    },
    {
     "id": "C",
@@ -2435,16 +2435,16 @@
   "stem": "Why do turbine aircraft fuel systems include fuel heaters?",
   "options": [
    {
-    "id": "A",
-    "text": "To warm the fuel so ice crystals forming from its water content do not collect on and block the fuel filter."
-   },
-   {
     "id": "B",
     "text": "To vaporize the fuel before it enters the combustor."
    },
    {
     "id": "C",
     "text": "To expand the fuel so the quantity probes read correctly."
+   },
+   {
+    "id": "A",
+    "text": "To warm the fuel so ice crystals forming from its water content do not collect on and block the fuel filter."
    },
    {
     "id": "D",
@@ -2585,12 +2585,12 @@
     "text": "Drain the sumps before fueling only; fueling cannot introduce contamination."
    },
    {
-    "id": "C",
-    "text": "Check only the quantity gauges; sump samples are a maintenance-only task."
-   },
-   {
     "id": "D",
     "text": "Allow the fuel time to settle, then drain a sample from each sump and examine it for water, particles and correct color."
+   },
+   {
+    "id": "C",
+    "text": "Check only the quantity gauges; sump samples are a maintenance-only task."
    }
   ],
   "correctOptionId": "D",
@@ -2656,12 +2656,12 @@
     "text": "By the color of the fuel staining the skin."
    },
    {
-    "id": "C",
-    "text": "By the diameter of the wetted area: a stain is under 3/4 inch, a seep is 3/4 to 1-1/2 inches, a heavy seep is 1-1/2 to 4 inches, and a running leak drips or runs."
-   },
-   {
     "id": "D",
     "text": "All external leaks are classified simply as minor or major."
+   },
+   {
+    "id": "C",
+    "text": "By the diameter of the wetted area: a stain is under 3/4 inch, a seep is 3/4 to 1-1/2 inches, a heavy seep is 1-1/2 to 4 inches, and a running leak drips or runs."
    }
   ],
   "correctOptionId": "C",
@@ -2723,12 +2723,12 @@
     "text": "The sump drains are too small to pass water."
    },
    {
-    "id": "B",
-    "text": "Water dissolved or entrained in the fuel does not settle out; it comes out of solution only as the fuel cools, where it can form ice instead of drainable liquid."
-   },
-   {
     "id": "C",
     "text": "Water and fuel have the same density, so water never separates."
+   },
+   {
+    "id": "B",
+    "text": "Water dissolved or entrained in the fuel does not settle out; it comes out of solution only as the fuel cools, where it can form ice instead of drainable liquid."
    },
    {
     "id": "D",
@@ -2790,12 +2790,12 @@
   "stem": "An engine starves for fuel in flight although the selected tank still contains fuel. Which cause fits a blocked tank vent?",
   "options": [
    {
-    "id": "A",
-    "text": "As fuel is drawn out, the unvented tank develops a vacuum that eventually stops fuel from flowing to the engine."
-   },
-   {
     "id": "B",
     "text": "The vent blockage pressurizes the tank and floods the engine."
+   },
+   {
+    "id": "A",
+    "text": "As fuel is drawn out, the unvented tank develops a vacuum that eventually stops fuel from flowing to the engine."
    },
    {
     "id": "C",

@@ -25,12 +25,12 @@
     "text": "Pitot pressure only."
    },
    {
-    "id": "B",
-    "text": "Both pitot and static pressure, differentially."
-   },
-   {
     "id": "C",
     "text": "Static pressure only, acting on sealed aneroid wafers inside the instrument case."
+   },
+   {
+    "id": "B",
+    "text": "Both pitot and static pressure, differentially."
    },
    {
     "id": "D",
@@ -92,12 +92,12 @@
   "stem": "What is the purpose of the Kollsman window on an altimeter?",
   "options": [
    {
-    "id": "A",
-    "text": "It displays the barometric pressure setting (altimeter setting) dialed in by the pilot to reference the instrument to local pressure."
-   },
-   {
     "id": "B",
     "text": "It shows the aircraft's true altitude in hundreds of feet."
+   },
+   {
+    "id": "A",
+    "text": "It displays the barometric pressure setting (altimeter setting) dialed in by the pilot to reference the instrument to local pressure."
    },
    {
     "id": "C",
@@ -163,12 +163,12 @@
   "stem": "On a three-pointer altimeter, what does each pointer indicate?",
   "options": [
    {
-    "id": "A",
-    "text": "All three pointers show altitude in different units (feet, meters, flight level)."
-   },
-   {
     "id": "B",
     "text": "The long thin pointer shows hundreds of feet, the short thick pointer thousands, and the thin pointer with a triangle/ball shows tens of thousands."
+   },
+   {
+    "id": "A",
+    "text": "All three pointers show altitude in different units (feet, meters, flight level)."
    },
    {
     "id": "C",
@@ -238,16 +238,16 @@
     "text": "It compares pitot pressure with static pressure."
    },
    {
+    "id": "D",
+    "text": "Case pressure changes immediately with static pressure while a calibrated leak delays pressure change inside the diaphragm, creating a differential proportional to rate of climb or descent."
+   },
+   {
     "id": "B",
     "text": "A gyroscope senses pitch changes and drives the needle."
    },
    {
     "id": "C",
     "text": "It measures the temperature lapse rate outside the aircraft."
-   },
-   {
-    "id": "D",
-    "text": "Case pressure changes immediately with static pressure while a calibrated leak delays pressure change inside the diaphragm, creating a differential proportional to rate of climb or descent."
    }
   ],
   "correctOptionId": "D",
@@ -302,10 +302,6 @@
   "stem": "What two pressures does the airspeed indicator compare?",
   "options": [
    {
-    "id": "A",
-    "text": "Pitot (impact) pressure and static pressure; their difference is dynamic pressure, shown as airspeed."
-   },
-   {
     "id": "B",
     "text": "Cabin pressure and static pressure."
    },
@@ -316,6 +312,10 @@
    {
     "id": "D",
     "text": "Manifold pressure and pitot pressure."
+   },
+   {
+    "id": "A",
+    "text": "Pitot (impact) pressure and static pressure; their difference is dynamic pressure, shown as airspeed."
    }
   ],
   "correctOptionId": "A",
@@ -444,12 +444,12 @@
   "stem": "What does the red line (radial) marking on an airspeed indicator denote?",
   "options": [
    {
-    "id": "A",
-    "text": "The maximum speed for extending the landing gear."
-   },
-   {
     "id": "B",
     "text": "The never-exceed speed (VNE), which must not be exceeded in any operation."
+   },
+   {
+    "id": "A",
+    "text": "The maximum speed for extending the landing gear."
    },
    {
     "id": "C",
@@ -523,12 +523,12 @@
     "text": "It will continue to read correctly using static pressure alone."
    },
    {
-    "id": "C",
-    "text": "It will peg at the maximum of the scale."
-   },
-   {
     "id": "D",
     "text": "It will read zero (or near zero), because no impact pressure reaches the diaphragm while static pressure equalizes through the drain/leak path."
+   },
+   {
+    "id": "C",
+    "text": "It will peg at the maximum of the scale."
    }
   ],
   "correctOptionId": "D",
@@ -586,10 +586,6 @@
   "stem": "If the static ports become blocked in flight, which instruments are affected and how?",
   "options": [
    {
-    "id": "A",
-    "text": "Altimeter, VSI, and airspeed indicator: the altimeter freezes at the blockage altitude, the VSI reads zero, and the ASI reads in error (low at higher altitudes, high at lower)."
-   },
-   {
     "id": "B",
     "text": "Only the altimeter; the others use pitot pressure."
    },
@@ -600,6 +596,10 @@
    {
     "id": "D",
     "text": "The altimeter and VSI freeze, but the airspeed indicator stays accurate."
+   },
+   {
+    "id": "A",
+    "text": "Altimeter, VSI, and airspeed indicator: the altimeter freezes at the blockage altitude, the VSI reads zero, and the ASI reads in error (low at higher altitudes, high at lower)."
    }
   ],
   "correctOptionId": "A",
@@ -732,12 +732,12 @@
     "text": "True altitude corrected for temperature."
    },
    {
-    "id": "B",
-    "text": "Pressure altitude (flight level reference), because the instrument is referenced to the standard datum plane."
-   },
-   {
     "id": "C",
     "text": "Density altitude."
+   },
+   {
+    "id": "B",
+    "text": "Pressure altitude (flight level reference), because the instrument is referenced to the standard datum plane."
    },
    {
     "id": "D",
@@ -878,12 +878,12 @@
     "text": "The gyro case is rigidly mounted to the airframe."
    },
    {
-    "id": "C",
-    "text": "A spinning rotor tends to maintain its plane of rotation, resisting changes to the orientation of its spin axis."
-   },
-   {
     "id": "D",
     "text": "The rotor stops precessing at high RPM."
+   },
+   {
+    "id": "C",
+    "text": "A spinning rotor tends to maintain its plane of rotation, resisting changes to the orientation of its spin axis."
    }
   ],
   "correctOptionId": "C",
@@ -949,12 +949,12 @@
     "text": "The rotor speeds up when the aircraft turns."
    },
    {
-    "id": "C",
-    "text": "The gyro tumbles whenever the aircraft banks."
-   },
-   {
     "id": "D",
     "text": "When a force is applied to a spinning gyro, the resulting movement occurs 90 degrees around the rotor in the direction of rotation from the point of application."
+   },
+   {
+    "id": "C",
+    "text": "The gyro tumbles whenever the aircraft banks."
    }
   ],
   "correctOptionId": "D",
@@ -1012,12 +1012,12 @@
   "stem": "On what gyro principle does the attitude indicator operate, and what does it display?",
   "options": [
    {
-    "id": "A",
-    "text": "Precession of a vertically-spinning gyro, displaying rate of turn."
-   },
-   {
     "id": "B",
     "text": "Rigidity in space of a horizontally-spinning gyro, displaying pitch and bank relative to a stable artificial horizon."
+   },
+   {
+    "id": "A",
+    "text": "Precession of a vertically-spinning gyro, displaying rate of turn."
    },
    {
     "id": "C",
@@ -1083,10 +1083,6 @@
   "stem": "Why must a heading indicator (directional gyro) be reset periodically in flight?",
   "options": [
    {
-    "id": "A",
-    "text": "Because friction and earth rotation cause it to precess (drift) away from the magnetic heading over time."
-   },
-   {
     "id": "B",
     "text": "Because it is driven directly by the magnetic compass and follows its errors."
    },
@@ -1097,6 +1093,10 @@
    {
     "id": "D",
     "text": "It does not need resetting if it is electrically driven."
+   },
+   {
+    "id": "A",
+    "text": "Because friction and earth rotation cause it to precess (drift) away from the magnetic heading over time."
    }
   ],
   "correctOptionId": "A",
@@ -1154,16 +1154,16 @@
   "stem": "How does a turn coordinator differ from the older turn-and-slip indicator?",
   "options": [
    {
+    "id": "C",
+    "text": "Its gyro is canted so it senses both rate of roll and rate of turn, and it displays a miniature aircraft instead of a needle."
+   },
+   {
     "id": "A",
     "text": "It is purely electrical and needs no gyro."
    },
    {
     "id": "B",
     "text": "It displays turn rate using static pressure."
-   },
-   {
-    "id": "C",
-    "text": "Its gyro is canted so it senses both rate of roll and rate of turn, and it displays a miniature aircraft instead of a needle."
    },
    {
     "id": "D",
@@ -1225,6 +1225,10 @@
   "stem": "What does the inclinometer (ball) in a turn instrument indicate?",
   "options": [
    {
+    "id": "D",
+    "text": "The quality of the turn — whether the aircraft is slipping or skidding — based on the balance of gravity and centrifugal force."
+   },
+   {
     "id": "A",
     "text": "The rate of turn in degrees per second."
    },
@@ -1235,10 +1239,6 @@
    {
     "id": "C",
     "text": "The pitch attitude during the turn."
-   },
-   {
-    "id": "D",
-    "text": "The quality of the turn — whether the aircraft is slipping or skidding — based on the balance of gravity and centrifugal force."
    }
   ],
   "correctOptionId": "D",
@@ -1296,10 +1296,6 @@
   "stem": "What are the three common ways gyro instruments are driven?",
   "options": [
    {
-    "id": "A",
-    "text": "Vacuum (suction), pressure air, and electricity."
-   },
-   {
     "id": "B",
     "text": "Hydraulic, pneumatic ram air, and battery only."
    },
@@ -1310,6 +1306,10 @@
    {
     "id": "D",
     "text": "Static pressure, pitot pressure, and vacuum."
+   },
+   {
+    "id": "A",
+    "text": "Vacuum (suction), pressure air, and electricity."
    }
   ],
   "correctOptionId": "A",
@@ -1371,12 +1371,12 @@
     "text": "Excess vacuum spinning the rotor too fast."
    },
    {
-    "id": "B",
-    "text": "The magnetic compass deviating nearby."
-   },
-   {
     "id": "C",
     "text": "Insufficient vacuum (e.g., failing pump or clogged filter) letting the rotor slow down, which reduces rigidity and lets the gyro precess in error."
+   },
+   {
+    "id": "B",
+    "text": "The magnetic compass deviating nearby."
    },
    {
     "id": "D",
@@ -1513,16 +1513,16 @@
     "text": "The gyro instantly snaps back with no period of error."
    },
    {
+    "id": "D",
+    "text": "A caging/erecting mechanism realigns the gyro, but the instrument must be allowed to re-erect (and may be unusable) until the rotor is again stable and upright."
+   },
+   {
     "id": "B",
     "text": "Tumbling permanently destroys the instrument in all cases."
    },
    {
     "id": "C",
     "text": "The vacuum system reverses to spin the rotor backward."
-   },
-   {
-    "id": "D",
-    "text": "A caging/erecting mechanism realigns the gyro, but the instrument must be allowed to re-erect (and may be unusable) until the rotor is again stable and upright."
    }
   ],
   "correctOptionId": "D",
@@ -1651,12 +1651,12 @@
   "stem": "What is magnetic variation?",
   "options": [
    {
-    "id": "A",
-    "text": "The error caused by metal and electrical equipment in the aircraft."
-   },
-   {
     "id": "B",
     "text": "The angular difference between true north and magnetic north at a given location."
+   },
+   {
+    "id": "A",
+    "text": "The error caused by metal and electrical equipment in the aircraft."
    },
    {
     "id": "C",
@@ -1793,10 +1793,6 @@
   "stem": "Why does a magnetic compass give erroneous readings during turns and acceleration (at handbook level)?",
   "options": [
    {
-    "id": "A",
-    "text": "Because magnetic dip tilts the compass assembly, so in turns and speed changes the card is pulled by the vertical field component, causing northerly turning and acceleration errors."
-   },
-   {
     "id": "B",
     "text": "Because the gyro inside the compass precesses."
    },
@@ -1807,6 +1803,10 @@
    {
     "id": "D",
     "text": "Because the pilot reads the wrong side of the card."
+   },
+   {
+    "id": "A",
+    "text": "Because magnetic dip tilts the compass assembly, so in turns and speed changes the card is pulled by the vertical field component, causing northerly turning and acceleration errors."
    }
   ],
   "correctOptionId": "A",
@@ -1868,16 +1868,16 @@
     "text": "Manifold pressure in inches of mercury."
    },
    {
+    "id": "D",
+    "text": "Engine (and propeller, through gearing) rotational speed in RPM, which the pilot uses to set power and observe RPM limits such as redline."
+   },
+   {
     "id": "B",
     "text": "Exhaust gas temperature."
    },
    {
     "id": "C",
     "text": "Fuel flow in gallons per hour."
-   },
-   {
-    "id": "D",
-    "text": "Engine (and propeller, through gearing) rotational speed in RPM, which the pilot uses to set power and observe RPM limits such as redline."
    }
   ],
   "correctOptionId": "D",
@@ -1932,12 +1932,12 @@
   "stem": "On a normally aspirated piston engine at a fixed throttle setting, what does the manifold pressure gauge measure?",
   "options": [
    {
-    "id": "A",
-    "text": "The pressure of the exhaust gases leaving the cylinders."
-   },
-   {
     "id": "B",
     "text": "The absolute pressure of the fuel-air mixture in the intake manifold, in inches of mercury."
+   },
+   {
+    "id": "A",
+    "text": "The pressure of the exhaust gases leaving the cylinders."
    },
    {
     "id": "C",
@@ -2000,16 +2000,16 @@
   "stem": "An oil pressure gauge reads zero shortly after engine start on a very cold morning, while oil temperature is still low. What consideration applies?",
   "options": [
    {
-    "id": "A",
-    "text": "Cold oil normally causes high, not low, pressure indications (viscosity and relief-valve action); a sustained zero reading is not a cold-oil effect and requires shutdown and investigation per the manufacturer's limits and procedure."
-   },
-   {
     "id": "B",
     "text": "Zero oil pressure is normal until the oil warms up and may be ignored indefinitely."
    },
    {
     "id": "C",
     "text": "The gauge must be broken because cold oil always reads low."
+   },
+   {
+    "id": "A",
+    "text": "Cold oil normally causes high, not low, pressure indications (viscosity and relief-valve action); a sustained zero reading is not a cold-oil effect and requires shutdown and investigation per the manufacturer's limits and procedure."
    },
    {
     "id": "D",
@@ -2072,12 +2072,12 @@
     "text": "They measure the same thing at different locations and are interchangeable."
    },
    {
-    "id": "B",
-    "text": "EGT measures oil temperature and CHT measures fuel temperature."
-   },
-   {
     "id": "C",
     "text": "EGT measures exhaust gas temperature (used mainly for mixture leaning), while CHT measures cylinder head temperature (the direct check on cylinder cooling and thermal limits)."
+   },
+   {
+    "id": "B",
+    "text": "EGT measures oil temperature and CHT measures fuel temperature."
    },
    {
     "id": "D",
@@ -2208,16 +2208,16 @@
     "text": "It replaces the pitot tube as the source of airspeed."
    },
    {
-    "id": "B",
-    "text": "It takes data from aircraft sensors and systems and formats it into the displays (PFD, navigation display, engine displays) the crew sees."
-   },
-   {
     "id": "C",
     "text": "It generates electrical power for the instrument bus."
    },
    {
     "id": "D",
     "text": "It mechanically drives the standby gyro."
+   },
+   {
+    "id": "B",
+    "text": "It takes data from aircraft sensors and systems and formats it into the displays (PFD, navigation display, engine displays) the crew sees."
    }
   ],
   "correctOptionId": "B",
@@ -2272,16 +2272,16 @@
   "stem": "What does an air data computer (ADC) provide to the flight instruments?",
   "options": [
    {
-    "id": "A",
-    "text": "Computed air data — such as pressure altitude, airspeed, Mach, and temperature — derived from pitot, static, and temperature inputs."
-   },
-   {
     "id": "B",
     "text": "Gyroscopic attitude references."
    },
    {
     "id": "C",
     "text": "Magnetic heading from the flux valve only."
+   },
+   {
+    "id": "A",
+    "text": "Computed air data — such as pressure altitude, airspeed, Mach, and temperature — derived from pitot, static, and temperature inputs."
    },
    {
     "id": "D",
@@ -2351,12 +2351,12 @@
     "text": "Refrigerant control for the air conditioning."
    },
    {
-    "id": "C",
-    "text": "Attitude and heading reference information, computed from its sensors (rate gyros/accelerometers and magnetic sensing) for displays and other systems."
-   },
-   {
     "id": "D",
     "text": "Fuel quantity computation."
+   },
+   {
+    "id": "C",
+    "text": "Attitude and heading reference information, computed from its sensors (rate gyros/accelerometers and magnetic sensing) for displays and other systems."
    }
   ],
   "correctOptionId": "C",
@@ -2419,12 +2419,12 @@
     "text": "To record flight data for accident investigation."
    },
    {
-    "id": "C",
-    "text": "To provide passenger entertainment content."
-   },
-   {
     "id": "D",
     "text": "To display engine parameters and system status centrally, and to present alert messages prioritized by urgency when parameters exceed limits or systems fail."
+   },
+   {
+    "id": "C",
+    "text": "To provide passenger entertainment content."
    }
   ],
   "correctOptionId": "D",
@@ -2479,12 +2479,12 @@
   "stem": "How are alert levels typically prioritized on an EICAS/ECAM display?",
   "options": [
    {
-    "id": "A",
-    "text": "Warnings (most urgent, usually red) require immediate action, cautions (amber/yellow) require awareness and later action, and advisories are lower-level status messages."
-   },
-   {
     "id": "B",
     "text": "All alerts are the same color; only the text differs."
+   },
+   {
+    "id": "A",
+    "text": "Warnings (most urgent, usually red) require immediate action, cautions (amber/yellow) require awareness and later action, and advisories are lower-level status messages."
    },
    {
     "id": "C",
@@ -2547,16 +2547,16 @@
   "stem": "What triggers a typical stall warning system?",
   "options": [
    {
+    "id": "C",
+    "text": "An angle-of-attack or lift sensor (vane, tab, or pressure ports) detecting airflow conditions approaching the stall, activating a horn, stick shaker, or both before the stall occurs."
+   },
+   {
     "id": "A",
     "text": "Airspeed falling below a fixed value set on the ASI."
    },
    {
     "id": "B",
     "text": "The landing gear being retracted at low altitude."
-   },
-   {
-    "id": "C",
-    "text": "An angle-of-attack or lift sensor (vane, tab, or pressure ports) detecting airflow conditions approaching the stall, activating a horn, stick shaker, or both before the stall occurs."
    },
    {
     "id": "D",
@@ -2619,16 +2619,16 @@
     "text": "Whenever the gear handle is moved in flight."
    },
    {
-    "id": "B",
-    "text": "When the throttle is reduced (or flaps are extended beyond a set position) while any gear is not down and locked."
-   },
-   {
     "id": "C",
     "text": "Only on the ground during taxi."
    },
    {
     "id": "D",
     "text": "When the gear is down and locked and power is at idle on approach."
+   },
+   {
+    "id": "B",
+    "text": "When the throttle is reduced (or flaps are extended beyond a set position) while any gear is not down and locked."
    }
   ],
   "correctOptionId": "B",
@@ -2687,16 +2687,16 @@
     "text": "To move the component to the selected position."
    },
    {
+    "id": "D",
+    "text": "To sense the actual position of the component and drive cockpit indications (and warnings) that reflect its real state, not just the control handle position."
+   },
+   {
     "id": "B",
     "text": "To record maintenance actions in the logbook."
    },
    {
     "id": "C",
     "text": "To increase hydraulic pressure when a component stalls."
-   },
-   {
-    "id": "D",
-    "text": "To sense the actual position of the component and drive cockpit indications (and warnings) that reflect its real state, not just the control handle position."
    }
   ],
   "correctOptionId": "D",
@@ -2751,16 +2751,16 @@
   "stem": "A range arc on an engine instrument (e.g., green arc on an oil pressure gauge) tells the operator what?",
   "options": [
    {
-    "id": "A",
-    "text": "The normal operating range for that parameter; operation is expected to stay within the green, with red lines/marks showing limits that must not be exceeded."
-   },
-   {
     "id": "B",
     "text": "The range in which the instrument itself is calibrated to be accurate."
    },
    {
     "id": "C",
     "text": "The range used only during engine run-up checks."
+   },
+   {
+    "id": "A",
+    "text": "The normal operating range for that parameter; operation is expected to stay within the green, with red lines/marks showing limits that must not be exceeded."
    },
    {
     "id": "D",

@@ -163,12 +163,12 @@
   "stem": "Why can HF radio provide communication well beyond line-of-sight range?",
   "options": [
    {
-    "id": "A",
-    "text": "HF waves refract off the ionosphere and return to earth far from the transmitter."
-   },
-   {
     "id": "B",
     "text": "HF waves follow the earth's surface around its curvature."
+   },
+   {
+    "id": "A",
+    "text": "HF waves refract off the ionosphere and return to earth far from the transmitter."
    },
    {
     "id": "C",
@@ -242,12 +242,12 @@
     "text": "The carrier is switched fully on and off to form code pulses."
    },
    {
-    "id": "C",
-    "text": "The amplitude of the carrier varies with the information signal while its frequency stays constant."
-   },
-   {
     "id": "D",
     "text": "The carrier is replaced by two sidebands and suppressed entirely."
+   },
+   {
+    "id": "C",
+    "text": "The amplitude of the carrier varies with the information signal while its frequency stays constant."
    }
   ],
   "correctOptionId": "C",
@@ -313,12 +313,12 @@
     "text": "A receiver that listens for distress calls on the guard frequency."
    },
    {
-    "id": "C",
-    "text": "An aircraft-powered beacon that transmits continuously whenever the master switch is on."
-   },
-   {
     "id": "D",
     "text": "An independent, battery-powered transmitter that activates under crash G-forces and sends a distress signal."
+   },
+   {
+    "id": "C",
+    "text": "An aircraft-powered beacon that transmits continuously whenever the master switch is on."
    }
   ],
   "correctOptionId": "D",
@@ -373,10 +373,6 @@
   "stem": "When two stations use the same VHF comm channel, how does the communication work?",
   "options": [
    {
-    "id": "A",
-    "text": "Both parties transmit and receive on the same channel, and only one party can transmit at a time."
-   },
-   {
     "id": "B",
     "text": "Each party has a separate transmit frequency so both can talk simultaneously."
    },
@@ -387,6 +383,10 @@
    {
     "id": "D",
     "text": "Aircraft transmit on 121.5 MHz and receive on the assigned channel."
+   },
+   {
+    "id": "A",
+    "text": "Both parties transmit and receive on the same channel, and only one party can transmit at a time."
    }
   ],
   "correctOptionId": "A",
@@ -448,12 +448,12 @@
     "text": "FM uses a much higher carrier frequency that static cannot reach."
    },
    {
-    "id": "B",
-    "text": "FM sidebands carry a duplicate copy of the signal for comparison."
-   },
-   {
     "id": "C",
     "text": "FM keeps a constant carrier amplitude, so amplitude noise from static can be stripped away without removing the information."
+   },
+   {
+    "id": "B",
+    "text": "FM sidebands carry a duplicate copy of the signal for comparison."
    },
    {
     "id": "D",
@@ -515,12 +515,12 @@
   "stem": "What signal does a modern 406 MHz ELT transmit?",
   "options": [
    {
-    "id": "A",
-    "text": "A continuous analog tone on 121.5 MHz at 25 watts."
-   },
-   {
     "id": "B",
     "text": "A digital distress signal on 406.025 MHz, sent about every 50 seconds at 5 watts for at least 24 hours."
+   },
+   {
+    "id": "A",
+    "text": "A continuous analog tone on 121.5 MHz at 25 watts."
    },
    {
     "id": "C",
@@ -658,12 +658,12 @@
     "text": "Tune the transponder code without using the transponder control head."
    },
    {
-    "id": "B",
-    "text": "Increase transmitter power when a station is weak."
-   },
-   {
     "id": "C",
     "text": "Select which communication and navigation radios are heard and used through the headsets and microphones."
+   },
+   {
+    "id": "B",
+    "text": "Increase transmitter power when a station is weak."
    },
    {
     "id": "D",
@@ -725,6 +725,10 @@
   "stem": "What is the purpose of static dischargers (wicks) installed on trailing edges, wingtips and the vertical stabilizer?",
   "options": [
    {
+    "id": "D",
+    "text": "To bleed off precipitation static at points away from the antennas, reducing corona-discharge noise in the radio receivers."
+   },
+   {
     "id": "A",
     "text": "To discharge lightning strikes safely into the slipstream."
    },
@@ -735,10 +739,6 @@
    {
     "id": "C",
     "text": "To boost the range of the VHF antennas by sharpening their field pattern."
-   },
-   {
-    "id": "D",
-    "text": "To bleed off precipitation static at points away from the antennas, reducing corona-discharge noise in the radio receivers."
    }
   ],
   "correctOptionId": "D",
@@ -942,12 +942,12 @@
     "text": "The aircraft's distance from the station in nautical miles."
    },
    {
-    "id": "B",
-    "text": "Whether the aircraft is on, or to the left or right of, the course selected with the OBS."
-   },
-   {
     "id": "C",
     "text": "The difference between the aircraft heading and the station bearing in degrees of compass error."
+   },
+   {
+    "id": "B",
+    "text": "Whether the aircraft is on, or to the left or right of, the course selected with the OBS."
    },
    {
     "id": "D",
@@ -1009,16 +1009,16 @@
   "stem": "Which pairing correctly matches the ILS components with their guidance?",
   "options": [
    {
-    "id": "A",
-    "text": "Localizer provides lateral guidance, glideslope provides vertical guidance, and marker beacons mark positions along the approach."
-   },
-   {
     "id": "B",
     "text": "Localizer provides vertical guidance and glideslope provides lateral guidance."
    },
    {
     "id": "C",
     "text": "Marker beacons provide lateral guidance and the localizer marks distance points."
+   },
+   {
+    "id": "A",
+    "text": "Localizer provides lateral guidance, glideslope provides vertical guidance, and marker beacons mark positions along the approach."
    },
    {
     "id": "D",
@@ -1080,6 +1080,10 @@
   "stem": "On what frequency do ILS marker beacons transmit?",
   "options": [
    {
+    "id": "D",
+    "text": "75 MHz."
+   },
+   {
     "id": "A",
     "text": "121.5 MHz."
    },
@@ -1090,10 +1094,6 @@
    {
     "id": "C",
     "text": "329 MHz."
-   },
-   {
-    "id": "D",
-    "text": "75 MHz."
    }
   ],
   "correctOptionId": "D",
@@ -1151,6 +1151,10 @@
   "stem": "Where are ILS localizer frequencies found, and how is the localizer received?",
   "options": [
    {
+    "id": "D",
+    "text": "In the lower part of the VOR band, 108.10 to 111.95 MHz, received with the aircraft's VOR receiver circuitry."
+   },
+   {
     "id": "A",
     "text": "In the comm band, 118.0 to 121.0 MHz, received with the comm transceiver."
    },
@@ -1161,10 +1165,6 @@
    {
     "id": "C",
     "text": "On 75 MHz, received with the marker beacon receiver."
-   },
-   {
-    "id": "D",
-    "text": "In the lower part of the VOR band, 108.10 to 111.95 MHz, received with the aircraft's VOR receiver circuitry."
    }
   ],
   "correctOptionId": "D",
@@ -1222,16 +1222,16 @@
   "stem": "What does the ILS glideslope provide, and what is its usual angle?",
   "options": [
    {
+    "id": "C",
+    "text": "Vertical guidance down an approach path of about 3 degrees to the runway."
+   },
+   {
     "id": "A",
     "text": "Lateral guidance along the extended runway centerline."
    },
    {
     "id": "B",
     "text": "Distance-to-runway readouts during the approach."
-   },
-   {
-    "id": "C",
-    "text": "Vertical guidance down an approach path of about 3 degrees to the runway."
    },
    {
     "id": "D",
@@ -1364,16 +1364,16 @@
   "stem": "How does distance measuring equipment (DME) help a pilot fix the aircraft's position?",
   "options": [
    {
-    "id": "A",
-    "text": "It measures the distance from the aircraft to a ground DME station, which combined with a VOR bearing gives an exact position."
-   },
-   {
     "id": "B",
     "text": "It measures the aircraft's altitude above the station."
    },
    {
     "id": "C",
     "text": "It counts the VOR radials crossed since the last station passage."
+   },
+   {
+    "id": "A",
+    "text": "It measures the distance from the aircraft to a ground DME station, which combined with a VOR bearing gives an exact position."
    },
    {
     "id": "D",
@@ -1439,16 +1439,16 @@
     "text": "A full three-dimensional position including altitude."
    },
    {
-    "id": "B",
-    "text": "A two-dimensional position (latitude and longitude); a fourth satellite is needed to add altitude for a three-dimensional fix."
-   },
-   {
     "id": "C",
     "text": "No position at all until at least six satellites are received."
    },
    {
     "id": "D",
     "text": "Altitude only, with no latitude or longitude."
+   },
+   {
+    "id": "B",
+    "text": "A two-dimensional position (latitude and longitude); a fourth satellite is needed to add altitude for a three-dimensional fix."
    }
   ],
   "correctOptionId": "B",
@@ -1506,12 +1506,12 @@
   "stem": "In an ADF installation, why are a loop antenna and a sense antenna used together?",
   "options": [
    {
-    "id": "A",
-    "text": "The loop finds the direction to the station but has a 180-degree ambiguity, which the sense antenna resolves so the indicator points the correct way."
-   },
-   {
     "id": "B",
     "text": "The loop receives the station audio while the sense antenna receives the navigation signal."
+   },
+   {
+    "id": "A",
+    "text": "The loop finds the direction to the station but has a 180-degree ambiguity, which the sense antenna resolves so the indicator points the correct way."
    },
    {
     "id": "C",
@@ -1652,12 +1652,12 @@
     "text": "A ground station network that rebroadcasts corrected GPS signals to aircraft."
    },
    {
-    "id": "B",
-    "text": "A mode that lets the GPS receiver steer the autopilot during an approach."
-   },
-   {
     "id": "C",
     "text": "A receiver function that uses redundant satellite signals to check the integrity of the navigation solution and warn the crew if a satellite signal cannot be trusted."
+   },
+   {
+    "id": "B",
+    "text": "A mode that lets the GPS receiver steer the autopilot during an approach."
    },
    {
     "id": "D",
@@ -1716,12 +1716,12 @@
   "stem": "How do the ground interrogation and the airborne transponder reply frequencies relate?",
   "options": [
    {
-    "id": "A",
-    "text": "The ground station interrogates on 1030 MHz and the transponder replies on 1090 MHz."
-   },
-   {
     "id": "B",
     "text": "The ground station interrogates on 1090 MHz and the transponder replies on 1030 MHz."
+   },
+   {
+    "id": "A",
+    "text": "The ground station interrogates on 1030 MHz and the transponder replies on 1090 MHz."
    },
    {
     "id": "C",
@@ -1933,16 +1933,16 @@
     "text": "Blue for light, green for heavy and black for extreme returns."
    },
    {
-    "id": "B",
-    "text": "Green for light, yellow for medium and red for heavy returns, with magenta for intense or extreme precipitation or turbulence."
-   },
-   {
     "id": "C",
     "text": "All precipitation is shown in white, with intensity given only by a numeric readout."
    },
    {
     "id": "D",
     "text": "Clouds are shown in red and rain in green."
+   },
+   {
+    "id": "B",
+    "text": "Green for light, yellow for medium and red for heavy returns, with magenta for intense or extreme precipitation or turbulence."
    }
   ],
   "correctOptionId": "B",
@@ -2071,16 +2071,16 @@
   "stem": "What is the difference between a TCAS I traffic advisory and a TCAS II resolution advisory?",
   "options": [
    {
-    "id": "A",
-    "text": "TCAS I only issues traffic advisories to help the crew see the intruder; TCAS II also issues resolution advisories commanding a specific evasive maneuver."
-   },
-   {
     "id": "B",
     "text": "TCAS I commands evasive maneuvers and TCAS II only displays traffic."
    },
    {
     "id": "C",
     "text": "A resolution advisory is issued by ATC, not by the TCAS computer."
+   },
+   {
+    "id": "A",
+    "text": "TCAS I only issues traffic advisories to help the crew see the intruder; TCAS II also issues resolution advisories commanding a specific evasive maneuver."
    },
    {
     "id": "D",
@@ -2142,12 +2142,12 @@
   "stem": "What extra information can ADS-B In provide that TCAS cannot?",
   "options": [
    {
-    "id": "A",
-    "text": "The intruder aircraft's flight plan amendments filed with ATC."
-   },
-   {
     "id": "B",
     "text": "Broadcast traffic information about aircraft not equipped with ADS-B (via TIS-B) and uplinked weather and flight information services."
+   },
+   {
+    "id": "A",
+    "text": "The intruder aircraft's flight plan amendments filed with ATC."
    },
    {
     "id": "C",
@@ -2213,6 +2213,10 @@
   "stem": "Which antenna description is correct?",
   "options": [
    {
+    "id": "D",
+    "text": "A Marconi antenna is a quarter-wave antenna that uses the metal aircraft skin as a ground plane to achieve half-wave efficiency, and it is vertically polarized."
+   },
+   {
     "id": "A",
     "text": "A dipole antenna is a quarter-wave antenna fed at its base through the skin."
    },
@@ -2223,10 +2227,6 @@
    {
     "id": "C",
     "text": "A Marconi antenna must be mounted horizontally to match its polarization."
-   },
-   {
-    "id": "D",
-    "text": "A Marconi antenna is a quarter-wave antenna that uses the metal aircraft skin as a ground plane to achieve half-wave efficiency, and it is vertically polarized."
    }
   ],
   "correctOptionId": "D",
@@ -2284,6 +2284,10 @@
   "stem": "Which practice is correct when installing coaxial cable for avionics antennas?",
   "options": [
    {
+    "id": "D",
+    "text": "Secure the cable about every 2 feet, keep it separate from other wire bundles, and make bends no tighter than 10 times the cable diameter."
+   },
+   {
     "id": "A",
     "text": "Tighten bends to the smallest radius possible to save space behind the panel."
    },
@@ -2294,10 +2298,6 @@
    {
     "id": "C",
     "text": "Leave the cable unsupported so vibration cannot chafe it."
-   },
-   {
-    "id": "D",
-    "text": "Secure the cable about every 2 feet, keep it separate from other wire bundles, and make bends no tighter than 10 times the cable diameter."
    }
   ],
   "correctOptionId": "D",
@@ -2359,12 +2359,12 @@
     "text": "A longer cable increases transmitter power output to the antenna."
    },
    {
-    "id": "B",
-    "text": "These pulse-type transceivers require a precise cable length to keep attenuation of the transmitted and received signals to a minimum."
-   },
-   {
     "id": "C",
     "text": "The cable length sets the transponder's assigned code."
+   },
+   {
+    "id": "B",
+    "text": "These pulse-type transceivers require a precise cable length to keep attenuation of the transmitted and received signals to a minimum."
    },
    {
     "id": "D",
@@ -2426,10 +2426,6 @@
   "stem": "Which weather radar safety practice is correct?",
   "options": [
    {
-    "id": "A",
-    "text": "Do not operate the radar while refueling, pointed at a building, or in a hangar without special absorption material, and never look into a transmitting antenna; the radome may only be painted with approved paint."
-   },
-   {
     "id": "B",
     "text": "The radar may be tested at full power during refueling as long as the fuel caps are closed."
    },
@@ -2440,6 +2436,10 @@
    {
     "id": "D",
     "text": "Radar radiation is harmless to personnel at any distance."
+   },
+   {
+    "id": "A",
+    "text": "Do not operate the radar while refueling, pointed at a building, or in a hangar without special absorption material, and never look into a transmitting antenna; the radome may only be painted with approved paint."
    }
   ],
   "correctOptionId": "A",

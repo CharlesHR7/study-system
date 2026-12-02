@@ -96,16 +96,16 @@
         "text": "The lateral axis, producing pitch"
       },
       {
-        "id": "B",
-        "text": "The longitudinal axis, producing roll"
-      },
-      {
         "id": "C",
         "text": "The vertical axis, producing yaw"
       },
       {
         "id": "D",
         "text": "The vertical axis, producing roll"
+      },
+      {
+        "id": "B",
+        "text": "The longitudinal axis, producing roll"
       }
     ],
     "correctOptionId": "B",
@@ -167,16 +167,16 @@
         "text": "The longitudinal axis; the motion is roll"
       },
       {
+        "id": "D",
+        "text": "The lateral axis; the motion is pitch"
+      },
+      {
         "id": "B",
         "text": "The vertical axis; the motion is yaw"
       },
       {
         "id": "C",
         "text": "The lateral axis; the motion is yaw"
-      },
-      {
-        "id": "D",
-        "text": "The lateral axis; the motion is pitch"
       }
     ],
     "correctOptionId": "D",
@@ -234,12 +234,12 @@
     "stem": "When the aileron on one wing deflects downward, what happens on the opposite wing and why?",
     "options": [
       {
-        "id": "A",
-        "text": "The opposite aileron deflects upward; the down aileron increases camber and lift on its wing while the up aileron decreases lift on the other wing"
-      },
-      {
         "id": "B",
         "text": "The opposite aileron also deflects downward to increase lift on both wings"
+      },
+      {
+        "id": "A",
+        "text": "The opposite aileron deflects upward; the down aileron increases camber and lift on its wing while the up aileron decreases lift on the other wing"
       },
       {
         "id": "C",
@@ -305,10 +305,6 @@
     "stem": "An aircraft disturbed from equilibrium tends to return to its original attitude on its own. This tendency is best described as:",
     "options": [
       {
-        "id": "A",
-        "text": "Positive static stability"
-      },
-      {
         "id": "B",
         "text": "Neutral static stability"
       },
@@ -319,6 +315,10 @@
       {
         "id": "D",
         "text": "Dynamic instability"
+      },
+      {
+        "id": "A",
+        "text": "Positive static stability"
       }
     ],
     "correctOptionId": "A",
@@ -373,6 +373,10 @@
     "stem": "Which fixed surface is the primary contributor to directional (yaw) stability, and which to longitudinal (pitch) stability?",
     "options": [
       {
+        "id": "D",
+        "text": "Vertical stabilizer for directional stability; horizontal stabilizer for longitudinal stability"
+      },
+      {
         "id": "A",
         "text": "Horizontal stabilizer for directional stability; vertical stabilizer for longitudinal stability"
       },
@@ -383,10 +387,6 @@
       {
         "id": "C",
         "text": "Rudder for directional stability; ailerons for longitudinal stability"
-      },
-      {
-        "id": "D",
-        "text": "Vertical stabilizer for directional stability; horizontal stabilizer for longitudinal stability"
       }
     ],
     "correctOptionId": "D",
@@ -588,12 +588,12 @@
         "text": "The spoiler only works on the ground; in flight it stays stowed regardless of aileron position"
       },
       {
-        "id": "C",
-        "text": "Raising both panels together increases total lift for a slower approach"
-      },
-      {
         "id": "D",
         "text": "The rising spoiler dumps lift on the up-aileron wing to assist roll; raising both panels together acts as a speed brake, reducing lift and adding drag"
+      },
+      {
+        "id": "C",
+        "text": "Raising both panels together increases total lift for a slower approach"
       }
     ],
     "correctOptionId": "D",
@@ -651,12 +651,12 @@
     "stem": "Extending trailing-edge flaps and leading-edge slats both increase lift at low speed, but by different geometry. Which statement is correct?",
     "options": [
       {
-        "id": "A",
-        "text": "Flaps decrease camber to reduce drag; slats close off the slot to smooth the leading edge"
-      },
-      {
         "id": "B",
         "text": "Flaps increase wing camber (Fowler flaps also increase wing area); an extended slat opens a slot that energizes airflow over the wing, raising the stall angle of attack"
+      },
+      {
+        "id": "A",
+        "text": "Flaps decrease camber to reduce drag; slats close off the slot to smooth the leading edge"
       },
       {
         "id": "C",
@@ -726,16 +726,16 @@
         "text": "Nineteen strands of seven wires each"
       },
       {
-        "id": "B",
-        "text": "Seven strands of 19 wires each, with six strands laid around a center strand"
-      },
-      {
         "id": "C",
         "text": "Seven wires twisted into a single strand"
       },
       {
         "id": "D",
         "text": "Seven strands of seven wires each"
+      },
+      {
+        "id": "B",
+        "text": "Seven strands of 19 wires each, with six strands laid around a center strand"
       }
     ],
     "correctOptionId": "B",
@@ -793,16 +793,16 @@
     "stem": "Where is 7 x 7 cable typically used, and why is 7 x 19 preferred for primary control runs over pulleys?",
     "options": [
       {
+        "id": "C",
+        "text": "7 x 7 (medium flexibility) suits trim tab, engine, and indicator controls; 7 x 19 is more flexible for frequent bending over pulleys"
+      },
+      {
         "id": "A",
         "text": "7 x 7 is the most flexible cable and is required for all primary controls"
       },
       {
         "id": "B",
         "text": "7 x 19 is a stiff cable used only for standing rigging that never moves"
-      },
-      {
-        "id": "C",
-        "text": "7 x 7 (medium flexibility) suits trim tab, engine, and indicator controls; 7 x 19 is more flexible for frequent bending over pulleys"
       },
       {
         "id": "D",
@@ -868,16 +868,16 @@
         "text": "Measure the cable diameter just aft of the terminal and compare it with the cable chart"
       },
       {
+        "id": "D",
+        "text": "Check the terminal shank diameter with the go/no-go gauge supplied by the swaging tool manufacturer, or a micrometer and swaging chart"
+      },
+      {
         "id": "B",
         "text": "Proof-load the terminal and accept it if the cable does not slip"
       },
       {
         "id": "C",
         "text": "Visually compare the terminal with an unused terminal of the same part number"
-      },
-      {
-        "id": "D",
-        "text": "Check the terminal shank diameter with the go/no-go gauge supplied by the swaging tool manufacturer, or a micrometer and swaging chart"
       }
     ],
     "correctOptionId": "D",
@@ -1085,12 +1085,12 @@
         "text": "Threads must be completely hidden inside the barrel"
       },
       {
-        "id": "C",
-        "text": "Not more than three threads exposed on either side"
-      },
-      {
         "id": "D",
         "text": "Up to half the terminal's threaded length may be exposed"
+      },
+      {
+        "id": "C",
+        "text": "Not more than three threads exposed on either side"
       }
     ],
     "correctOptionId": "C",
@@ -1148,12 +1148,12 @@
     "stem": "How is the left-hand-thread end of a turnbuckle barrel identified, and how must the turnbuckle be secured after adjustment?",
     "options": [
       {
-        "id": "A",
-        "text": "By a groove or knurl around that end of the barrel; after adjustment it must be safetied, with the double-wrap safety wire method preferred"
-      },
-      {
         "id": "B",
         "text": "By a red paint stripe on the barrel; it is secured by the checknuts alone"
+      },
+      {
+        "id": "A",
+        "text": "By a groove or knurl around that end of the barrel; after adjustment it must be safetied, with the double-wrap safety wire method preferred"
       },
       {
         "id": "C",
@@ -1219,10 +1219,6 @@
     "stem": "During a cable inspection, which areas are defined as critical fatigue areas requiring the closest attention?",
     "options": [
       {
-        "id": "A",
-        "text": "Anywhere the cable runs over, under, or around a pulley, sleeve, or through a fairlead; any section that is flexed or rubbed; and any section within 1 foot of a swaged-on fitting"
-      },
-      {
         "id": "B",
         "text": "Only the mid-span sections where the cable is unsupported"
       },
@@ -1233,6 +1229,10 @@
       {
         "id": "D",
         "text": "Areas inside closed structure that cannot be seen without disassembly"
+      },
+      {
+        "id": "A",
+        "text": "Anywhere the cable runs over, under, or around a pulley, sleeve, or through a fairlead; any section that is flexed or rubbed; and any section within 1 foot of a swaged-on fitting"
       }
     ],
     "correctOptionId": "A",
@@ -1290,12 +1290,12 @@
     "stem": "A mechanic runs a cloth along a control cable and the cloth snags. What does this indicate, and what further check can reveal hidden internal damage?",
     "options": [
       {
-        "id": "A",
-        "text": "The cable is over-lubricated; wiping it clean is the only follow-up needed"
-      },
-      {
         "id": "B",
         "text": "Broken wires or strands are present; loosening or removing the cable and bending it can expose internal broken strands not visible from outside"
+      },
+      {
+        "id": "A",
+        "text": "The cable is over-lubricated; wiping it clean is the only follow-up needed"
       },
       {
         "id": "C",
@@ -1369,12 +1369,12 @@
         "text": "Fairleads may be used to change cable direction like a pulley, up to 45 degrees"
       },
       {
-        "id": "C",
-        "text": "There is no angular limit if the fairlead is made of phenolic"
-      },
-      {
         "id": "D",
         "text": "A fairlead should never deflect the alignment of a cable more than 3 degrees from a straight line"
+      },
+      {
+        "id": "C",
+        "text": "There is no angular limit if the fairlead is made of phenolic"
       }
     ],
     "correctOptionId": "D",
@@ -1503,16 +1503,16 @@
     "stem": "What is the purpose of a pressure seal where a control cable passes through a pressure bulkhead, and what inspection point is critical?",
     "options": [
       {
+        "id": "C",
+        "text": "It grips the cable tightly enough to limit air pressure loss without hindering cable movement; the retaining rings must be checked in place, because a loose ring can slide along the cable and jam a pulley"
+      },
+      {
         "id": "A",
         "text": "It locks the cable so cabin pressure cannot push it through the bulkhead; the seal is inspected only at overhaul"
       },
       {
         "id": "B",
         "text": "It is a fairlead that changes cable direction at the bulkhead; the groove depth is the critical check"
-      },
-      {
-        "id": "C",
-        "text": "It grips the cable tightly enough to limit air pressure loss without hindering cable movement; the retaining rings must be checked in place, because a loose ring can slide along the cable and jam a pulley"
       },
       {
         "id": "D",
@@ -1578,12 +1578,12 @@
         "text": "Return the cable to service if fewer than half the wires in one strand are broken"
       },
       {
-        "id": "B",
-        "text": "Clean and re-lubricate the cable and re-inspect it in 100 hours"
-      },
-      {
         "id": "C",
         "text": "Replace the cable; areas such as battery compartments, lavatories, and wheel wells are prime corrosion areas, and internal deterioration may not be visible externally"
+      },
+      {
+        "id": "B",
+        "text": "Clean and re-lubricate the cable and re-inspect it in 100 hours"
       },
       {
         "id": "D",
@@ -1716,12 +1716,12 @@
     "stem": "What is a push rod (control rod) in a flight control system, and how is its length adjusted?",
     "options": [
       {
-        "id": "A",
-        "text": "A flexible cable inside a housing that only pulls; length is set by the turnbuckle only"
-      },
-      {
         "id": "B",
         "text": "A tube with threaded rod ends that transmits push-pull motion; adjustable rod ends or clevises at one or both ends set the length, locked by checknuts"
+      },
+      {
+        "id": "A",
+        "text": "A flexible cable inside a housing that only pulls; length is set by the turnbuckle only"
       },
       {
         "id": "C",
@@ -1787,16 +1787,16 @@
     "stem": "What is the function of a torque tube in a control system?",
     "options": [
       {
-        "id": "A",
-        "text": "It transmits angular or twisting (rotary) motion where the control run must change direction or sense"
-      },
-      {
         "id": "B",
         "text": "It increases cable tension automatically as temperature changes"
       },
       {
         "id": "C",
         "text": "It connects two cables so they can be disconnected quickly"
+      },
+      {
+        "id": "A",
+        "text": "It transmits angular or twisting (rotary) motion where the control run must change direction or sense"
       },
       {
         "id": "D",
@@ -1858,16 +1858,16 @@
     "stem": "Why are control rods fitted with rod-end bearings installed so the rod-end flange (or a large washer) is interposed between the ball race and the anchored end of the attaching bolt?",
     "options": [
       {
+        "id": "C",
+        "text": "So that if the peening retaining the ball race fails, the rod stays captive on the bolt instead of disconnecting"
+      },
+      {
         "id": "A",
         "text": "To allow the bearing to be lubricated without removing the rod"
       },
       {
         "id": "B",
         "text": "To set the correct thread engagement of the rod end in the tube"
-      },
-      {
-        "id": "C",
-        "text": "So that if the peening retaining the ball race fails, the rod stays captive on the bolt instead of disconnecting"
       },
       {
         "id": "D",
@@ -1933,12 +1933,12 @@
         "text": "The rod has a slight bow to preload the control system"
       },
       {
-        "id": "B",
-        "text": "The rod is straight (unless designed otherwise), correctly aligned, and moves freely through its travel without binding"
-      },
-      {
         "id": "C",
         "text": "The rod-end threads are fully hidden inside the tube at all settings"
+      },
+      {
+        "id": "B",
+        "text": "The rod is straight (unless designed otherwise), correctly aligned, and moves freely through its travel without binding"
       },
       {
         "id": "D",
@@ -2071,16 +2071,16 @@
     "stem": "An aircraft has two sets of stops for each primary control surface: one set at the surface and one at the flight deck control. Which set normally limits travel, and what is the other set for?",
     "options": [
       {
+        "id": "C",
+        "text": "The stops at the control surface normally limit travel; the flight deck stops are adjusted to a definite clearance at full travel and act as override stops to prevent cable stretching and system damage in violent maneuvers"
+      },
+      {
         "id": "A",
         "text": "The flight deck stops limit travel; the surface stops are set with clearance as decoration"
       },
       {
         "id": "B",
         "text": "Both sets must contact simultaneously at full travel for correct rigging"
-      },
-      {
-        "id": "C",
-        "text": "The stops at the control surface normally limit travel; the flight deck stops are adjusted to a definite clearance at full travel and act as override stops to prevent cable stretching and system damage in violent maneuvers"
       },
       {
         "id": "D",
@@ -2142,10 +2142,6 @@
     "stem": "What is meant by 'spring-back' in a correctly rigged cable control system?",
     "options": [
       {
-        "id": "A",
-        "text": "At each extreme, the control surface reaches its stop first, and a small extra push is still available before the flight deck control reaches its own mechanical stop"
-      },
-      {
         "id": "B",
         "text": "The tendency of a control surface to return to neutral by itself when released"
       },
@@ -2156,6 +2152,10 @@
       {
         "id": "D",
         "text": "The force that a spring tab applies at high deflection"
+      },
+      {
+        "id": "A",
+        "text": "At each extreme, the control surface reaches its stop first, and a small extra push is still available before the flight deck control reaches its own mechanical stop"
       }
     ],
     "correctOptionId": "A",
@@ -2288,12 +2288,12 @@
         "text": "In the aircraft's registration certificate and airworthiness certificate"
       },
       {
-        "id": "B",
-        "text": "In the manufacturer's maintenance manual, with control surface movements also listed in the Type Certificate Data Sheet (TCDS)"
-      },
-      {
         "id": "C",
         "text": "In Advisory Circulars, which override the maintenance manual"
+      },
+      {
+        "id": "B",
+        "text": "In the manufacturer's maintenance manual, with control surface movements also listed in the Type Certificate Data Sheet (TCDS)"
       },
       {
         "id": "D",
@@ -2434,12 +2434,12 @@
         "text": "Cold cables must always be rigged 20 pounds above chart value as a rule of thumb"
       },
       {
-        "id": "C",
-        "text": "Temperature correction is made by rigging at noon when temperature is average"
-      },
-      {
         "id": "D",
         "text": "Aluminum structure and steel cables expand at different rates, so a cable rigging chart is used: cable size and ambient temperature give the correct rigging load in pounds"
+      },
+      {
+        "id": "C",
+        "text": "Temperature correction is made by rigging at noon when temperature is average"
       }
     ],
     "correctOptionId": "D",
@@ -2501,12 +2501,12 @@
         "text": "Set cable tension first; then force the surfaces to neutral; then remove the stops"
       },
       {
-        "id": "B",
-        "text": "Adjust the stops to maximum travel; then set tension; then check neutral"
-      },
-      {
         "id": "C",
         "text": "Lock the flight deck controls, bell cranks, and surfaces in neutral; adjust cable tension while holding the surfaces in neutral; then adjust the control stops to the manufacturer's specifications"
+      },
+      {
+        "id": "B",
+        "text": "Adjust the stops to maximum travel; then set tension; then check neutral"
       },
       {
         "id": "D",
@@ -2639,6 +2639,10 @@
     "stem": "Which tools are used to measure control surface travel during rigging checks?",
     "options": [
       {
+        "id": "D",
+        "text": "Protractors, rigging fixtures, contour templates, and rulers, as specified for the aircraft"
+      },
+      {
         "id": "A",
         "text": "A tensiometer and a spring scale only"
       },
@@ -2649,10 +2653,6 @@
       {
         "id": "C",
         "text": "A plumb bob and a spirit level only"
-      },
-      {
-        "id": "D",
-        "text": "Protractors, rigging fixtures, contour templates, and rulers, as specified for the aircraft"
       }
     ],
     "correctOptionId": "D",
@@ -2710,16 +2710,16 @@
     "stem": "Before structural alignment (rigging angle) checks are made, how must the aircraft be prepared, and where should the checks be performed?",
     "options": [
       {
-        "id": "A",
-        "text": "The aircraft must be jacked and leveled per the manufacturer's manual (without exceeding maximum jacking weight), preferably in an enclosed hangar; if outdoors, nose into the wind"
-      },
-      {
         "id": "B",
         "text": "The aircraft rests on its gear with full fuel, and checks are made outdoors for better light"
       },
       {
         "id": "C",
         "text": "The aircraft is leveled by tire pressure adjustment only, with no jacking"
+      },
+      {
+        "id": "A",
+        "text": "The aircraft must be jacked and leveled per the manufacturer's manual (without exceeding maximum jacking weight), preferably in an enclosed hangar; if outdoors, nose into the wind"
       },
       {
         "id": "D",
@@ -2785,16 +2785,16 @@
         "text": "Push each surface by hand through its travel while an assistant watches the cockpit control"
       },
       {
-        "id": "B",
-        "text": "Operate the controls from the flight deck (not by pushing the surfaces), and verify that chains and cables have not reached the limit of their own travel when the controls are against their stops"
-      },
-      {
         "id": "C",
         "text": "Operate from the flight deck, and confirm the cables go slack at each stop"
       },
       {
         "id": "D",
         "text": "Move the surfaces with the rig pins installed to protect the system"
+      },
+      {
+        "id": "B",
+        "text": "Operate the controls from the flight deck (not by pushing the surfaces), and verify that chains and cables have not reached the limit of their own travel when the controls are against their stops"
       }
     ],
     "correctOptionId": "B",
@@ -2852,12 +2852,12 @@
     "stem": "What is static balance of a control surface, and how is it judged on a balance stand?",
     "options": [
       {
-        "id": "A",
-        "text": "The surface's tendency to remain stationary when supported at its hinge points; trailing edge dropping below horizontal indicates underbalance, rising above horizontal indicates overbalance"
-      },
-      {
         "id": "B",
         "text": "The absence of vibration while the surface moves in flight; judged by a test flight"
+      },
+      {
+        "id": "A",
+        "text": "The surface's tendency to remain stationary when supported at its hinge points; trailing edge dropping below horizontal indicates underbalance, rising above horizontal indicates overbalance"
       },
       {
         "id": "C",
@@ -3069,16 +3069,16 @@
         "text": "The scale method; it needs the surface suspended over a scale graduated in hundredths of a pound"
       },
       {
+        "id": "D",
+        "text": "The calculation method; it needs the weight of material removed, the weight of material added, and the distance from the hinge center line to the center of the repair area (to the nearest 0.01 inch), giving a net inch-pound value checked against tolerance"
+      },
+      {
         "id": "B",
         "text": "The balance beam method; it needs a locally fabricated beam tool per the manual"
       },
       {
         "id": "C",
         "text": "All three methods require removing the surface to a balance stand"
-      },
-      {
-        "id": "D",
-        "text": "The calculation method; it needs the weight of material removed, the weight of material added, and the distance from the hinge center line to the center of the repair area (to the nearest 0.01 inch), giving a net inch-pound value checked against tolerance"
       }
     ],
     "correctOptionId": "D",
@@ -3136,10 +3136,6 @@
     "stem": "A mechanic prepares a surface for static balance checking on a stand. Which setup conditions are required for a valid check?",
     "options": [
       {
-        "id": "A",
-        "text": "Surface removed and supported from its own hinge points on a level stand in an area free of air currents, free to rotate without binding or excess friction, trim tabs secured in neutral, chord line established horizontal (e.g., with a bubble protractor), and all assemblies that will remain on the surface in place"
-      },
-      {
         "id": "B",
         "text": "Surface left installed on the aircraft with cables connected, hangar doors open for light, tabs free to float"
       },
@@ -3150,6 +3146,10 @@
       {
         "id": "D",
         "text": "Surface supported at its tips on sawhorses, with friction acceptable because it holds the surface steady"
+      },
+      {
+        "id": "A",
+        "text": "Surface removed and supported from its own hinge points on a level stand in an area free of air currents, free to rotate without binding or excess friction, trim tabs secured in neutral, chord line established horizontal (e.g., with a bubble protractor), and all assemblies that will remain on the surface in place"
       }
     ],
     "correctOptionId": "A",

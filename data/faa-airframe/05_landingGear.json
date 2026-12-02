@@ -25,12 +25,12 @@
     "text": "Retractable gear is used only on helicopters, while fixed gear is used only on aeroplanes."
    },
    {
-    "id": "B",
-    "text": "Fixed gear stays attached to the airframe and exposed to the slipstream in flight, while retractable gear is stowed in the fuselage or wing in flight."
-   },
-   {
     "id": "C",
     "text": "Fixed gear is always heavier than retractable gear of the same size."
+   },
+   {
+    "id": "B",
+    "text": "Fixed gear stays attached to the airframe and exposed to the slipstream in flight, while retractable gear is stowed in the fuselage or wing in flight."
    },
    {
     "id": "D",
@@ -92,6 +92,10 @@
   "stem": "Why do faster aircraft use retractable gear despite the weight of the retraction mechanism?",
   "options": [
    {
+    "id": "D",
+    "text": "At higher speeds the parasite drag of exposed gear grows enough that eliminating it outweighs the added weight of retracting it."
+   },
+   {
     "id": "A",
     "text": "Retraction makes the gear stronger for hard landings."
    },
@@ -102,10 +106,6 @@
    {
     "id": "C",
     "text": "Fixed gear cannot be fitted with wheel fairings."
-   },
-   {
-    "id": "D",
-    "text": "At higher speeds the parasite drag of exposed gear grows enough that eliminating it outweighs the added weight of retracting it."
    }
   ],
   "correctOptionId": "D",
@@ -163,10 +163,6 @@
   "stem": "In a typical oleo (air/oil) shock strut, what fills the lower chamber and what fills the upper chamber?",
   "options": [
    {
-    "id": "A",
-    "text": "The lower chamber is filled with hydraulic fluid and the upper chamber with compressed air or nitrogen."
-   },
-   {
     "id": "B",
     "text": "The lower chamber holds air and the upper chamber holds fluid."
    },
@@ -177,6 +173,10 @@
    {
     "id": "D",
     "text": "Both chambers are filled only with compressed nitrogen."
+   },
+   {
+    "id": "A",
+    "text": "The lower chamber is filled with hydraulic fluid and the upper chamber with compressed air or nitrogen."
    }
   ],
   "correctOptionId": "A",
@@ -305,16 +305,16 @@
   "stem": "What is the purpose of the torque links (torque arms) on a shock strut?",
   "options": [
    {
-    "id": "A",
-    "text": "They keep the piston and wheel aligned with the strut and prevent the piston from rotating in the cylinder."
-   },
-   {
     "id": "B",
     "text": "They meter the flow of fluid between the strut chambers."
    },
    {
     "id": "C",
     "text": "They lock the gear in the down position."
+   },
+   {
+    "id": "A",
+    "text": "They keep the piston and wheel aligned with the strut and prevent the piston from rotating in the cylinder."
    },
    {
     "id": "D",
@@ -376,12 +376,12 @@
   "stem": "How does a tapered metering pin control shock absorption during the compression stroke?",
   "options": [
    {
-    "id": "A",
-    "text": "The pin blocks all fluid flow until the strut is fully compressed."
-   },
-   {
     "id": "B",
     "text": "As the strut compresses, the changing diameter of the pin in the orifice varies the fluid flow rate, so flow is not constant during the stroke."
+   },
+   {
+    "id": "A",
+    "text": "The pin blocks all fluid flow until the strut is fully compressed."
    },
    {
     "id": "C",
@@ -455,12 +455,12 @@
     "text": "To hold the strut fully compressed on the ground."
    },
    {
-    "id": "C",
-    "text": "To restrict fluid flow during extension so the strut does not extend too rapidly and strike the end of its stroke with damaging force."
-   },
-   {
     "id": "D",
     "text": "To allow the metering pin to be removed for servicing."
+   },
+   {
+    "id": "C",
+    "text": "To restrict fluid flow during extension so the strut does not extend too rapidly and strike the end of its stroke with damaging force."
    }
   ],
   "correctOptionId": "C",
@@ -518,6 +518,10 @@
   "stem": "What is the function of a drag brace on a retractable landing gear?",
   "options": [
    {
+    "id": "D",
+    "text": "It restrains the gear against fore-and-aft (drag-direction) movement and, when straightened over-center, helps hold the gear rigid for ground operation."
+   },
+   {
     "id": "A",
     "text": "It steers the nose wheel during taxi."
    },
@@ -528,10 +532,6 @@
    {
     "id": "C",
     "text": "It provides the hydraulic power to retract the gear."
-   },
-   {
-    "id": "D",
-    "text": "It restrains the gear against fore-and-aft (drag-direction) movement and, when straightened over-center, helps hold the gear rigid for ground operation."
    }
   ],
   "correctOptionId": "D",
@@ -597,12 +597,12 @@
     "text": "Only air pressure is checked; the fluid level never needs servicing."
    },
    {
-    "id": "C",
-    "text": "The air/nitrogen charge is released, the strut is filled with hydraulic fluid (usually with the strut compressed), and it is then inflated with air or nitrogen to the specified extension or pressure."
-   },
-   {
     "id": "D",
     "text": "Fluid is added until the strut is completely rigid, with no extension measurement needed."
+   },
+   {
+    "id": "C",
+    "text": "The air/nitrogen charge is released, the strut is filled with hydraulic fluid (usually with the strut compressed), and it is then inflated with air or nitrogen to the specified extension or pressure."
    }
   ],
   "correctOptionId": "C",
@@ -660,10 +660,6 @@
   "stem": "A shock strut piston is found dirty with mud and grit on its exposed chrome surface. Why is this a servicing concern?",
   "options": [
    {
-    "id": "A",
-    "text": "Dirt carried past the wiper ring can damage the packing gland seal, causing the strut to leak."
-   },
-   {
     "id": "B",
     "text": "Dirt on the piston increases the strut's air pressure."
    },
@@ -674,6 +670,10 @@
    {
     "id": "D",
     "text": "It only matters cosmetically and needs no action."
+   },
+   {
+    "id": "A",
+    "text": "Dirt carried past the wiper ring can damage the packing gland seal, causing the strut to leak."
    }
   ],
   "correctOptionId": "A",
@@ -739,12 +739,12 @@
     "text": "Low extension proves the torque links are misadjusted."
    },
    {
-    "id": "C",
-    "text": "The strut should simply be over-inflated until it looks right."
-   },
-   {
     "id": "D",
     "text": "The fluid quantity and gas charge must both be verified against the manufacturer's instructions — correct extension depends on the combination of fluid fill and air/nitrogen charge, so a low strut indicates one of them is not to specification."
+   },
+   {
+    "id": "C",
+    "text": "The strut should simply be over-inflated until it looks right."
    }
   ],
   "correctOptionId": "D",
@@ -877,16 +877,16 @@
     "text": "The metering pin, which is located between the two chambers inside the strut."
    },
    {
+    "id": "D",
+    "text": "The packing gland seal at the open end of the outer cylinder, which seals the sliding joint between the two cylinders."
+   },
+   {
     "id": "B",
     "text": "The air servicing valve at the top of the strut."
    },
    {
     "id": "C",
     "text": "The torque links, which contain a small quantity of fluid."
-   },
-   {
-    "id": "D",
-    "text": "The packing gland seal at the open end of the outer cylinder, which seals the sliding joint between the two cylinders."
    }
   ],
   "correctOptionId": "D",
@@ -944,16 +944,16 @@
   "stem": "What is the purpose of a landing gear ground lock (safety pin)?",
   "options": [
    {
+    "id": "C",
+    "text": "It is an external device placed in the retraction mechanism to prevent the gear from collapsing or retracting while the aircraft is on the ground."
+   },
+   {
     "id": "A",
     "text": "It indicates gear position to the flight crew in flight."
    },
    {
     "id": "B",
     "text": "It replaces the downlock during normal flight operations."
-   },
-   {
-    "id": "C",
-    "text": "It is an external device placed in the retraction mechanism to prevent the gear from collapsing or retracting while the aircraft is on the ground."
    },
    {
     "id": "D",
@@ -1086,16 +1086,16 @@
   "stem": "What does a squat switch (safety switch) sense?",
   "options": [
    {
-    "id": "A",
-    "text": "Whether the landing gear strut is compressed by the aircraft's weight or extended in flight."
-   },
-   {
     "id": "B",
     "text": "The hydraulic pressure in the retraction system."
    },
    {
     "id": "C",
     "text": "The position of the gear selector handle only."
+   },
+   {
+    "id": "A",
+    "text": "Whether the landing gear strut is compressed by the aircraft's weight or extended in flight."
    },
    {
     "id": "D",
@@ -1228,6 +1228,10 @@
   "stem": "How is a typical emergency extension system designed to get the gear down if normal power fails?",
   "options": [
    {
+    "id": "D",
+    "text": "It releases the uplocks so the gear can free-fall (extend by gravity, aided by air loads) to the down-and-locked position."
+   },
+   {
     "id": "A",
     "text": "It uses a second engine to drive a duplicate hydraulic pump."
    },
@@ -1238,10 +1242,6 @@
    {
     "id": "C",
     "text": "It reverses the normal retraction motor polarity automatically."
-   },
-   {
-    "id": "D",
-    "text": "It releases the uplocks so the gear can free-fall (extend by gravity, aided by air loads) to the down-and-locked position."
    }
   ],
   "correctOptionId": "D",
@@ -1299,12 +1299,12 @@
   "stem": "What must be done before performing a landing gear retraction test?",
   "options": [
    {
-    "id": "A",
-    "text": "The ground locks must be left installed during the test."
-   },
-   {
     "id": "B",
     "text": "The aircraft must be properly supported on jacks so the gear can cycle without supporting the aircraft's weight."
+   },
+   {
+    "id": "A",
+    "text": "The ground locks must be left installed during the test."
    },
    {
     "id": "C",
@@ -1370,16 +1370,16 @@
   "stem": "On most aircraft, by what means is normal landing gear retraction and extension usually powered?",
   "options": [
    {
+    "id": "C",
+    "text": "Hydraulically, with electric systems used on some aircraft."
+   },
+   {
     "id": "A",
     "text": "By cables and pulleys pulled by the pilot."
    },
    {
     "id": "B",
     "text": "By compressed air on all transport aircraft."
-   },
-   {
-    "id": "C",
-    "text": "Hydraulically, with electric systems used on some aircraft."
    },
    {
     "id": "D",
@@ -1591,12 +1591,12 @@
     "text": "They eliminate the need for any gear position indication."
    },
    {
-    "id": "C",
-    "text": "They mechanically lock the gear in position."
-   },
-   {
     "id": "D",
     "text": "They sense a conductive target without physical contact, so there are no moving switch parts to be contaminated by dirt and moisture from runways."
+   },
+   {
+    "id": "C",
+    "text": "They mechanically lock the gear in position."
    }
   ],
   "correctOptionId": "D",
@@ -1662,12 +1662,12 @@
     "text": "Emergency extension is tested only after an actual failure."
    },
    {
-    "id": "C",
-    "text": "A complete retraction test also verifies proper operation of the emergency back-up extension system."
-   },
-   {
     "id": "D",
     "text": "The emergency system shares all components, so normal cycling proves it."
+   },
+   {
+    "id": "C",
+    "text": "A complete retraction test also verifies proper operation of the emergency back-up extension system."
    }
   ],
   "correctOptionId": "C",
@@ -1729,16 +1729,16 @@
     "text": "The uplock prevented it, because uplocks hold the gear down on the ground."
    },
    {
+    "id": "D",
+    "text": "The squat (safety) switch: with the strut compressed it keeps the lockout active — for example a solenoid lock-pin remains through the selector handle so it cannot be moved to UP (or the circuit remains open)."
+   },
+   {
     "id": "B",
     "text": "The warning horn interlock stopped the selector."
    },
    {
     "id": "C",
     "text": "A ground lock pin must have been installed in the selector."
-   },
-   {
-    "id": "D",
-    "text": "The squat (safety) switch: with the strut compressed it keeps the lockout active — for example a solenoid lock-pin remains through the selector handle so it cannot be moved to UP (or the circuit remains open)."
    }
   ],
   "correctOptionId": "D",
@@ -1867,16 +1867,16 @@
   "stem": "Where on the wheel does the tire bead seal and seat?",
   "options": [
    {
-    "id": "A",
-    "text": "On the bead seat area of the wheel."
-   },
-   {
     "id": "B",
     "text": "On the tie bolts between the wheel halves."
    },
    {
     "id": "C",
     "text": "On the thermal plug."
+   },
+   {
+    "id": "A",
+    "text": "On the bead seat area of the wheel."
    },
    {
     "id": "D",
@@ -1946,12 +1946,12 @@
     "text": "The maximum inflation pressure in psi."
    },
    {
-    "id": "C",
-    "text": "The relative strength of the tire — a higher ply rating indicates a stronger tire able to handle greater loads."
-   },
-   {
     "id": "D",
     "text": "The tread depth remaining on the tire."
+   },
+   {
+    "id": "C",
+    "text": "The relative strength of the tire — a higher ply rating indicates a stronger tire able to handle greater loads."
    }
   ],
   "correctOptionId": "C",
@@ -2017,12 +2017,12 @@
     "text": "Tube-type tires cannot be used with brakes."
    },
    {
-    "id": "C",
-    "text": "A tubeless tire seals air directly against the wheel rim without an inner tube; a tube-type tire contains a separate inner tube that holds the air."
-   },
-   {
     "id": "D",
     "text": "A tubeless wheel needs no valve stem."
+   },
+   {
+    "id": "C",
+    "text": "A tubeless tire seals air directly against the wheel rim without an inner tube; a tube-type tire contains a separate inner tube that holds the air."
    }
   ],
   "correctOptionId": "C",
@@ -2088,12 +2088,12 @@
     "text": "One missing bolt is acceptable if the tire pressure is low."
    },
    {
-    "id": "C",
-    "text": "Tie bolts only matter on tubeless wheels."
-   },
-   {
     "id": "D",
     "text": "They join and clamp the wheel halves together against tire pressure; a missing or loose tie bolt compromises the wheel assembly."
+   },
+   {
+    "id": "C",
+    "text": "Tie bolts only matter on tubeless wheels."
    }
   ],
   "correctOptionId": "D",
@@ -2151,12 +2151,12 @@
   "stem": "A thermal plug is found with its fusible core partially melted. What is the correct action?",
   "options": [
    {
-    "id": "A",
-    "text": "Do not return the wheel to service as-is — a melted thermal plug indicates overheating; the plug(s) and the wheel/tire must be dealt with per the manufacturer's instructions, and adjacent components checked."
-   },
-   {
     "id": "B",
     "text": "Replace only the tire and reuse the plug."
+   },
+   {
+    "id": "A",
+    "text": "Do not return the wheel to service as-is — a melted thermal plug indicates overheating; the plug(s) and the wheel/tire must be dealt with per the manufacturer's instructions, and adjacent components checked."
    },
    {
     "id": "C",
@@ -2297,12 +2297,12 @@
     "text": "To add extra fluid pressure to compensate for worn linings."
    },
    {
-    "id": "B",
-    "text": "To remove unwanted air from the brake system, because air in the lines makes braking spongy and ineffective."
-   },
-   {
     "id": "C",
     "text": "To cool the brakes after a heavy stop."
+   },
+   {
+    "id": "B",
+    "text": "To remove unwanted air from the brake system, because air in the lines makes braking spongy and ineffective."
    },
    {
     "id": "D",
@@ -2368,12 +2368,12 @@
     "text": "Expander tube brakes."
    },
    {
-    "id": "B",
-    "text": "Single-disc brakes with a floating disc."
-   },
-   {
     "id": "C",
     "text": "Segmented rotor (multiple-disc) brakes."
+   },
+   {
+    "id": "B",
+    "text": "Single-disc brakes with a floating disc."
    },
    {
     "id": "D",
@@ -2506,10 +2506,6 @@
   "stem": "What does the anti-skid system do when it detects a wheel beginning to skid?",
   "options": [
    {
-    "id": "A",
-    "text": "The control unit signals that wheel's anti-skid valve to reduce/release brake pressure to the skidding wheel so it can spin back up."
-   },
-   {
     "id": "B",
     "text": "It applies maximum brake pressure to stop the wheel sooner."
    },
@@ -2520,6 +2516,10 @@
    {
     "id": "D",
     "text": "It inflates the tire to increase grip."
+   },
+   {
+    "id": "A",
+    "text": "The control unit signals that wheel's anti-skid valve to reduce/release brake pressure to the skidding wheel so it can spin back up."
    }
   ],
   "correctOptionId": "A",
@@ -2648,16 +2648,16 @@
   "stem": "In a dual-wheel installation, why is a severely underinflated tire a hazard beyond its own condition?",
   "options": [
    {
-    "id": "A",
-    "text": "Its mate must carry the load of both wheels, overloading the good tire, and the underinflated tire itself may be damaged — both must be dealt with per instructions rather than simply re-inflating and flying."
-   },
-   {
     "id": "B",
     "text": "The good tire automatically deflates to match its mate."
    },
    {
     "id": "C",
     "text": "Only the underinflated tire is affected; the mate is designed for double load."
+   },
+   {
+    "id": "A",
+    "text": "Its mate must carry the load of both wheels, overloading the good tire, and the underinflated tire itself may be damaged — both must be dealt with per instructions rather than simply re-inflating and flying."
    },
    {
     "id": "D",
@@ -2723,12 +2723,12 @@
     "text": "By the colour of the brake disc after a stop."
    },
    {
-    "id": "B",
-    "text": "By counting the number of landings since overhaul only."
-   },
-   {
     "id": "C",
     "text": "By measuring the wear indicator / adjusting pin protrusion (or equivalent measurement) against the manufacturer's limit while the brake is applied, as specified for that brake."
+   },
+   {
+    "id": "B",
+    "text": "By counting the number of landings since overhaul only."
    },
    {
     "id": "D",
@@ -2794,12 +2794,12 @@
     "text": "It steers the nose wheel in response to the tiller."
    },
    {
-    "id": "B",
-    "text": "It controls/damps rapid side-to-side oscillation (shimmy) of the nose wheel."
-   },
-   {
     "id": "C",
     "text": "It locks the nose wheel straight for takeoff."
+   },
+   {
+    "id": "B",
+    "text": "It controls/damps rapid side-to-side oscillation (shimmy) of the nose wheel."
    },
    {
     "id": "D",
@@ -2861,12 +2861,12 @@
   "stem": "How is nose wheel steering typically accomplished on a light aircraft versus a heavy aircraft?",
   "options": [
    {
-    "id": "A",
-    "text": "Light aircraft commonly steer through mechanical linkage to the rudder pedals; heavy aircraft typically use hydraulic power controlled by a flight-deck tiller."
-   },
-   {
     "id": "B",
     "text": "Both use only differential braking for steering."
+   },
+   {
+    "id": "A",
+    "text": "Light aircraft commonly steer through mechanical linkage to the rudder pedals; heavy aircraft typically use hydraulic power controlled by a flight-deck tiller."
    },
    {
     "id": "C",
@@ -2932,16 +2932,16 @@
   "stem": "What do the internal centering cams in a nose gear strut do?",
   "options": [
    {
+    "id": "C",
+    "text": "They centre the nose wheel (align the lower strut/wheel straight ahead) when the strut extends, for example after takeoff or for retraction."
+   },
+   {
     "id": "A",
     "text": "They meter hydraulic fluid during strut compression."
    },
    {
     "id": "B",
     "text": "They prevent the strut from extending at all in flight."
-   },
-   {
-    "id": "C",
-    "text": "They centre the nose wheel (align the lower strut/wheel straight ahead) when the strut extends, for example after takeoff or for retraction."
    },
    {
     "id": "D",
@@ -3007,16 +3007,16 @@
     "text": "Low fluid improves damping by making the damper stiffer."
    },
    {
-    "id": "B",
-    "text": "It must be serviced (filled) per the manufacturer's instructions — a hydraulic shimmy damper needs its fluid to provide damping, and a low unit will not control shimmy properly."
-   },
-   {
     "id": "C",
     "text": "The damper should be drained completely and operated dry."
    },
    {
     "id": "D",
     "text": "Fluid level in the damper is never checked."
+   },
+   {
+    "id": "B",
+    "text": "It must be serviced (filled) per the manufacturer's instructions — a hydraulic shimmy damper needs its fluid to provide damping, and a low unit will not control shimmy properly."
    }
   ],
   "correctOptionId": "B",
@@ -3074,6 +3074,10 @@
   "stem": "In a large-aircraft hydraulic nose wheel steering system, what secondary role can the steering actuators perform?",
   "options": [
    {
+    "id": "D",
+    "text": "The steering cylinders can also act as shimmy dampers."
+   },
+   {
     "id": "A",
     "text": "They act as the main landing gear retract actuators."
    },
@@ -3084,10 +3088,6 @@
    {
     "id": "C",
     "text": "They provide emergency brake pressure."
-   },
-   {
-    "id": "D",
-    "text": "The steering cylinders can also act as shimmy dampers."
    }
   ],
   "correctOptionId": "D",
@@ -3145,16 +3145,16 @@
   "stem": "An aircraft without hydraulic nose wheel steering has no separate external shimmy damper fitted where one is normally installed. What risk increases, and why?",
   "options": [
    {
+    "id": "C",
+    "text": "Nose wheel shimmy can develop unchecked during taxi/takeoff/landing roll, because there is no damper to control the wheel's rapid oscillation."
+   },
+   {
     "id": "A",
     "text": "The nose wheel will be unable to caster at all."
    },
    {
     "id": "B",
     "text": "The main gear brakes will overheat."
-   },
-   {
-    "id": "C",
-    "text": "Nose wheel shimmy can develop unchecked during taxi/takeoff/landing roll, because there is no damper to control the wheel's rapid oscillation."
    },
    {
     "id": "D",

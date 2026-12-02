@@ -21,12 +21,12 @@
     "stem": "Under 14 CFR, an aircraft is 'airworthy' only when which two conditions are both met?",
     "options": [
       {
-        "id": "A",
-        "text": "It conforms to its type design (or properly altered condition) and it is in a condition for safe operation"
-      },
-      {
         "id": "B",
         "text": "It has a current registration and its owner holds insurance"
+      },
+      {
+        "id": "A",
+        "text": "It conforms to its type design (or properly altered condition) and it is in a condition for safe operation"
       },
       {
         "id": "C",
@@ -238,16 +238,16 @@
         "text": "Any shop-made list is acceptable, even if it omits Appendix D items"
       },
       {
+        "id": "D",
+        "text": "A checklist must be used that includes at least the scope and detail of items in 14 CFR part 43, Appendix D (as applicable to the particular aircraft)"
+      },
+      {
         "id": "B",
         "text": "Only the aircraft owner's personal checklist may be used"
       },
       {
         "id": "C",
         "text": "No checklist is required if the mechanic holds an IA"
-      },
-      {
-        "id": "D",
-        "text": "A checklist must be used that includes at least the scope and detail of items in 14 CFR part 43, Appendix D (as applicable to the particular aircraft)"
       }
     ],
     "correctOptionId": "D",
@@ -305,10 +305,6 @@
     "stem": "For IFR operation in controlled airspace, how often must the altimeter, static pressure system, and automatic pressure altitude reporting system be tested and inspected, and to what standard?",
     "options": [
       {
-        "id": "A",
-        "text": "Within the preceding 24 calendar months, tested and inspected to comply with 14 CFR part 43, Appendix E (14 CFR 91.411)"
-      },
-      {
         "id": "B",
         "text": "Within the preceding 12 calendar months, to part 43, Appendix D"
       },
@@ -319,6 +315,10 @@
       {
         "id": "D",
         "text": "Only when the altimeter is replaced or reads incorrectly"
+      },
+      {
+        "id": "A",
+        "text": "Within the preceding 24 calendar months, tested and inspected to comply with 14 CFR part 43, Appendix E (14 CFR 91.411)"
       }
     ],
     "correctOptionId": "A",
@@ -380,16 +380,16 @@
         "text": "Within the preceding 12 calendar months, per Appendix E"
       },
       {
-        "id": "B",
-        "text": "Within the preceding 24 calendar months, tested and inspected to comply with 14 CFR part 43, Appendix F (14 CFR 91.413)"
-      },
-      {
         "id": "C",
         "text": "Within the preceding 100 hours of service, per Appendix D"
       },
       {
         "id": "D",
         "text": "Only at each annual inspection, with no separate standard"
+      },
+      {
+        "id": "B",
+        "text": "Within the preceding 24 calendar months, tested and inspected to comply with 14 CFR part 43, Appendix F (14 CFR 91.413)"
       }
     ],
     "correctOptionId": "B",
@@ -451,12 +451,12 @@
         "text": "It eliminates the need for any complete inspection; an IA alone approves it verbally"
       },
       {
-        "id": "B",
-        "text": "It spreads the complete inspection over segments instead of one annual event; it requires a written request by the owner/operator to the local FSDO, supervision by an IA holder (or repair station/manufacturer), and complete inspection of the aircraft within each 12 calendar months"
-      },
-      {
         "id": "C",
         "text": "It doubles the annual interval to 24 months; any A&P may supervise it"
+      },
+      {
+        "id": "B",
+        "text": "It spreads the complete inspection over segments instead of one annual event; it requires a written request by the owner/operator to the local FSDO, supervision by an IA holder (or repair station/manufacturer), and complete inspection of the aircraft within each 12 calendar months"
       },
       {
         "id": "D",
@@ -590,12 +590,12 @@
         "text": "Every 12 months regardless of the marked date, or after any hard landing"
       },
       {
-        "id": "B",
-        "text": "On the expiration date marked on the transmitter (based on 50 percent of useful life), or after the transmitter has been in use for more than 1 cumulative hour"
-      },
-      {
         "id": "C",
         "text": "When the battery voltage drops below half on a voltmeter check, or every 5 years"
+      },
+      {
+        "id": "B",
+        "text": "On the expiration date marked on the transmitter (based on 50 percent of useful life), or after the transmitter has been in use for more than 1 cumulative hour"
       },
       {
         "id": "D",
@@ -662,12 +662,12 @@
         "text": "A 406 MHz ELT needs no registration because it transmits no identification"
       },
       {
-        "id": "C",
-        "text": "An ELT meeting TSO-C91 is acceptable for new installations"
-      },
-      {
         "id": "D",
         "text": "All new ELT installations must be a 406 MHz digital ELT meeting TSO C126, and the ELT should be registered so search and rescue can identify the aircraft and contact the owner/operator"
+      },
+      {
+        "id": "C",
+        "text": "An ELT meeting TSO-C91 is acceptable for new installations"
       }
     ],
     "correctOptionId": "D",
@@ -726,12 +726,12 @@
         "text": "Annual and 100-hour inspections only, the same as small airplanes"
       },
       {
-        "id": "B",
-        "text": "A CAMP-based continuous airworthiness inspection program (part 121/135), an approved aircraft inspection program under part 135, the manufacturer's current recommended program, or another program established by the owner/operator and approved by the FAA"
-      },
-      {
         "id": "C",
         "text": "Any program the owner writes, with no FAA approval needed"
+      },
+      {
+        "id": "B",
+        "text": "A CAMP-based continuous airworthiness inspection program (part 121/135), an approved aircraft inspection program under part 135, the manufacturer's current recommended program, or another program established by the owner/operator and approved by the FAA"
       },
       {
         "id": "D",
@@ -864,6 +864,10 @@
     "stem": "An aircraft is reported to have made a hard landing. Beyond the normal inspection, what does sound inspection practice require?",
     "options": [
       {
+        "id": "D",
+        "text": "A special inspection of the structure for hidden damage — including checking structural alignment items such as wing dihedral and incidence, landing gear attach areas, and looking for evidence such as 'smoking rivets' indicating structural movement or hidden failure"
+      },
+      {
         "id": "A",
         "text": "Only a visual check of the tires and gear struts for obvious damage"
       },
@@ -874,10 +878,6 @@
       {
         "id": "C",
         "text": "No special action unless the pilot reports visible damage"
-      },
-      {
-        "id": "D",
-        "text": "A special inspection of the structure for hidden damage — including checking structural alignment items such as wing dihedral and incidence, landing gear attach areas, and looking for evidence such as 'smoking rivets' indicating structural movement or hidden failure"
       }
     ],
     "correctOptionId": "D",
@@ -935,12 +935,12 @@
     "stem": "What is the purpose of the altimeter/static and transponder integrated-system test after transponder installation or maintenance?",
     "options": [
       {
-        "id": "A",
-        "text": "After any installation or maintenance on an ATC transponder where data correspondence error could be introduced, the integrated system must be tested and inspected per part 43, Appendix E and 91.411 by an appropriately rated person"
-      },
-      {
         "id": "B",
         "text": "No test is needed if the transponder itself passed its bench check"
+      },
+      {
+        "id": "A",
+        "text": "After any installation or maintenance on an ATC transponder where data correspondence error could be introduced, the integrated system must be tested and inspected per part 43, Appendix E and 91.411 by an appropriately rated person"
       },
       {
         "id": "C",
@@ -1077,6 +1077,10 @@
     "stem": "A pilot asks whether the preflight inspection can substitute for any part of the annual inspection. What is the correct answer?",
     "options": [
       {
+        "id": "D",
+        "text": "No. The preflight is an operating check described in the aircraft's POH, performed before flight; it does not replace the annual, 100-hour, or other required inspections performed under part 43"
+      },
+      {
         "id": "A",
         "text": "Yes, if the preflight is documented in the maintenance records"
       },
@@ -1087,10 +1091,6 @@
       {
         "id": "C",
         "text": "Only the cabin portion of the annual may be credited from preflights"
-      },
-      {
-        "id": "D",
-        "text": "No. The preflight is an operating check described in the aircraft's POH, performed before flight; it does not replace the annual, 100-hour, or other required inspections performed under part 43"
       }
     ],
     "correctOptionId": "D",
@@ -1148,16 +1148,16 @@
     "stem": "To establish conformity of an aircraft during an airframe conformity and airworthiness inspection, what document is the starting point?",
     "options": [
       {
-        "id": "A",
-        "text": "The Type Certificate Data Sheet (TCDS), used to verify that the installed engines, propellers, and components are those eligible for the product"
-      },
-      {
         "id": "B",
         "text": "The aircraft registration certificate"
       },
       {
         "id": "C",
         "text": "The owner's insurance policy"
+      },
+      {
+        "id": "A",
+        "text": "The Type Certificate Data Sheet (TCDS), used to verify that the installed engines, propellers, and components are those eligible for the product"
       },
       {
         "id": "D",
@@ -1219,12 +1219,12 @@
     "stem": "At the start of a conformity/airworthiness inspection, which identification items are verified on the aircraft itself?",
     "options": [
       {
-        "id": "A",
-        "text": "The data plate (make, model, serial number, type/production certificate), and that the registration and airworthiness certificates are correct and reflect the 'N' number on the aircraft"
-      },
-      {
         "id": "B",
         "text": "Only the paint scheme and interior placards"
+      },
+      {
+        "id": "A",
+        "text": "The data plate (make, model, serial number, type/production certificate), and that the registration and airworthiness certificates are correct and reflect the 'N' number on the aircraft"
       },
       {
         "id": "C",
@@ -1432,16 +1432,16 @@
     "stem": "What is the purpose of an airworthiness directive (AD), and to what products do ADs apply?",
     "options": [
       {
+        "id": "C",
+        "text": "ADs are FAA rules (part 39) issued when an unsafe condition exists in a product and is likely to exist or develop in others of the same type design; they apply to aircraft, engines, propellers, and appliances"
+      },
+      {
         "id": "A",
         "text": "ADs are manufacturer recommendations that operators may ignore"
       },
       {
         "id": "B",
         "text": "ADs apply only to airframes, never to engines or appliances"
-      },
-      {
-        "id": "C",
-        "text": "ADs are FAA rules (part 39) issued when an unsafe condition exists in a product and is likely to exist or develop in others of the same type design; they apply to aircraft, engines, propellers, and appliances"
       },
       {
         "id": "D",
@@ -1574,6 +1574,10 @@
     "stem": "After the initial engine run-up in an annual/100-hour inspection, what is the required sequence before detailed inspection begins?",
     "options": [
       {
+        "id": "D",
+        "text": "Open the entire aircraft by removing all necessary inspection plates, access doors, fairings, and cowling, then clean the entire aircraft to uncover hidden cracks or defects concealed by dirt"
+      },
+      {
         "id": "A",
         "text": "Wash only the exterior painted surfaces for appearance"
       },
@@ -1584,10 +1588,6 @@
       {
         "id": "C",
         "text": "Remove only the cowling; panels are opened only if a discrepancy is suspected"
-      },
-      {
-        "id": "D",
-        "text": "Open the entire aircraft by removing all necessary inspection plates, access doors, fairings, and cowling, then clean the entire aircraft to uncover hidden cracks or defects concealed by dirt"
       }
     ],
     "correctOptionId": "D",
@@ -1717,12 +1717,12 @@
         "text": "To allow different mechanics to skip areas another mechanic may have seen"
       },
       {
-        "id": "B",
-        "text": "To reduce the inspection to only the areas with known problems"
-      },
-      {
         "id": "C",
         "text": "So the inspection proceeds in an orderly sequence area by area without omissions, with applicable service bulletins and letters listed for specific areas and installed appliances"
+      },
+      {
+        "id": "B",
+        "text": "To reduce the inspection to only the areas with known problems"
       },
       {
         "id": "D",
@@ -1784,12 +1784,12 @@
     "stem": "During the fuselage inspection on a small airplane annual, the inspector looks for 'smoking rivets,' especially near the landing gear. What do smoking rivets indicate?",
     "options": [
       {
-        "id": "A",
-        "text": "Normal rivet sealant discoloration that requires no action"
-      },
-      {
         "id": "B",
         "text": "Possible structural movement or hidden failure at the joint, requiring further evaluation"
+      },
+      {
+        "id": "A",
+        "text": "Normal rivet sealant discoloration that requires no action"
       },
       {
         "id": "C",
@@ -1855,6 +1855,10 @@
     "stem": "When inspecting a flight control surface structure (Chapter 1), which construction features are typical of an aluminum primary control surface on a light aircraft?",
     "options": [
       {
+        "id": "D",
+        "text": "An aluminum alloy structure built around a single spar or torque tube with ribs (often stamped sheet with lightening holes) and a riveted aluminum skin — essentially a small wing structure"
+      },
+      {
         "id": "A",
         "text": "A solid carved foam core with no internal structure"
       },
@@ -1865,10 +1869,6 @@
       {
         "id": "C",
         "text": "A honeycomb panel with no spar on all light aircraft"
-      },
-      {
-        "id": "D",
-        "text": "An aluminum alloy structure built around a single spar or torque tube with ribs (often stamped sheet with lightening holes) and a riveted aluminum skin — essentially a small wing structure"
       }
     ],
     "correctOptionId": "D",
@@ -1926,16 +1926,16 @@
     "stem": "Why must the entire aircraft be cleaned before detailed inspection rather than inspected as-received?",
     "options": [
       {
-        "id": "A",
-        "text": "Dirt and grime can conceal hidden cracks and defects that would otherwise be missed"
-      },
-      {
         "id": "B",
         "text": "Cleaning is only for customer satisfaction at delivery"
       },
       {
         "id": "C",
         "text": "So that discrepancies cannot be photographed before repair"
+      },
+      {
+        "id": "A",
+        "text": "Dirt and grime can conceal hidden cracks and defects that would otherwise be missed"
       },
       {
         "id": "D",
@@ -1997,16 +1997,16 @@
     "stem": "While inspecting the cabin/flight deck area during an annual, which items does the typical checklist include?",
     "options": [
       {
+        "id": "C",
+        "text": "Loose equipment that could foul the controls, seats and seat belts for defects and TSO tags, windows/windshields for deterioration, instruments for condition/markings/operation, and flight and engine controls for proper operation"
+      },
+      {
         "id": "A",
         "text": "Only the upholstery condition and carpet cleanliness"
       },
       {
         "id": "B",
         "text": "The pilot's personal items and headset batteries"
-      },
-      {
-        "id": "C",
-        "text": "Loose equipment that could foul the controls, seats and seat belts for defects and TSO tags, windows/windshields for deterioration, instruments for condition/markings/operation, and flight and engine controls for proper operation"
       },
       {
         "id": "D",
@@ -2076,12 +2076,12 @@
         "text": "To decide which parts to sell with the aircraft"
       },
       {
-        "id": "C",
-        "text": "Life-limited components have mandatory replacement times in the manufacturer's manual Limitations section / type design data that must be complied with during inspections and maintenance"
-      },
-      {
         "id": "D",
         "text": "Life limits apply only to engines, never to airframe components"
+      },
+      {
+        "id": "C",
+        "text": "Life-limited components have mandatory replacement times in the manufacturer's manual Limitations section / type design data that must be complied with during inspections and maintenance"
       }
     ],
     "correctOptionId": "C",
@@ -2139,16 +2139,16 @@
     "stem": "Which areas of an aircraft deserve special corrosion attention during cable and airframe inspection, and why?",
     "options": [
       {
-        "id": "A",
-        "text": "Battery compartments, lavatories, and wheel wells — they are prime corrosion areas because of chemical/moisture exposure"
-      },
-      {
         "id": "B",
         "text": "The upper wing skin and vertical fin tip, because of sunlight"
       },
       {
         "id": "C",
         "text": "The cabin headliner and baggage compartment, because of passenger use"
+      },
+      {
+        "id": "A",
+        "text": "Battery compartments, lavatories, and wheel wells — they are prime corrosion areas because of chemical/moisture exposure"
       },
       {
         "id": "D",
@@ -2210,10 +2210,6 @@
     "stem": "Chapter 1 notes a critical need for primary control surfaces to be balanced. What balance criterion is used, and what can failure cause?",
     "options": [
       {
-        "id": "A",
-        "text": "The surface's center of gravity should be at or forward of the hinge point (per manufacturer's instructions); an improperly balanced surface can vibrate or flutter, which could lead to catastrophic failure"
-      },
-      {
         "id": "B",
         "text": "The CG should be well aft of the hinge point to lighten controls; failure only causes heavy feel"
       },
@@ -2224,6 +2220,10 @@
       {
         "id": "D",
         "text": "No criterion exists; balance is set by pilot preference"
+      },
+      {
+        "id": "A",
+        "text": "The surface's center of gravity should be at or forward of the hinge point (per manufacturer's instructions); an improperly balanced surface can vibrate or flutter, which could lead to catastrophic failure"
       }
     ],
     "correctOptionId": "A",
@@ -2289,12 +2289,12 @@
         "text": "Return the aircraft to service and monitor the damage for one inspection cycle"
       },
       {
-        "id": "C",
-        "text": "Inspect the aircraft and build a list of discrepancies, transfer the list to the work order, complete the repairs, service the fluid systems, and verify repaired areas against the checklist and discrepancy list before return to service"
-      },
-      {
         "id": "D",
         "text": "Have the pilot evaluate the damage in flight and report back"
+      },
+      {
+        "id": "C",
+        "text": "Inspect the aircraft and build a list of discrepancies, transfer the list to the work order, complete the repairs, service the fluid systems, and verify repaired areas against the checklist and discrepancy list before return to service"
       }
     ],
     "correctOptionId": "C",
@@ -2360,12 +2360,12 @@
         "text": "It checks that the paint stripes match on both sides; measured visually"
       },
       {
-        "id": "C",
-        "text": "It verifies engine thrust symmetry; measured with a dynamometer"
-      },
-      {
         "id": "D",
         "text": "It verifies the relative alignment of the airframe (that corresponding points are equidistant as specified); on small aircraft, measurements between defined points are taken with a steel tape, using a spring scale to apply equal tension (about a 5-pound pull) on long measurements"
+      },
+      {
+        "id": "C",
+        "text": "It verifies engine thrust symmetry; measured with a dynamometer"
       }
     ],
     "correctOptionId": "D",
@@ -2565,12 +2565,12 @@
     "stem": "A control surface shows corrosion and skin deterioration during the wing/center-section inspection. How is this dispositioned within the inspection?",
     "options": [
       {
-        "id": "A",
-        "text": "It is noted verbally to the owner with no written record"
-      },
-      {
         "id": "B",
         "text": "It is recorded as a discrepancy, evaluated against the manufacturer's data (including the Structural Repair Manual for allowable damage/repairs), repaired as required, and the aircraft is not approved for return to service until it is in airworthy condition"
+      },
+      {
+        "id": "A",
+        "text": "It is noted verbally to the owner with no written record"
       },
       {
         "id": "C",
@@ -2636,10 +2636,6 @@
     "stem": "How is fin verticality checked during alignment inspection?",
     "options": [
       {
-        "id": "A",
-        "text": "Measurements are taken from a given point on either side of the top of the fin to given points on the left and right horizontal stabilizers; the measurements should be similar within prescribed limits (noting some fins are intentionally offset for engine torque)"
-      },
-      {
         "id": "B",
         "text": "By sighting along the fin from behind the aircraft"
       },
@@ -2650,6 +2646,10 @@
       {
         "id": "D",
         "text": "With a level placed on top of the vertical stabilizer only"
+      },
+      {
+        "id": "A",
+        "text": "Measurements are taken from a given point on either side of the top of the fin to given points on the left and right horizontal stabilizers; the measurements should be similar within prescribed limits (noting some fins are intentionally offset for engine torque)"
       }
     ],
     "correctOptionId": "A",
@@ -2707,12 +2707,12 @@
     "stem": "During an airframe inspection, the flight control system itself must be inspected. Which control-system items from Chapter 2 are part of that inspection?",
     "options": [
       {
-        "id": "A",
-        "text": "Cables (broken wires, wear, corrosion, especially at pulleys/fairleads and within 1 foot of swaged fittings), pulleys and guards, fairleads, turnbuckles and their safetying, push rods and rod-end bearings, and correct control operation through full travel"
-      },
-      {
         "id": "B",
         "text": "Only the cockpit control locks and placards"
+      },
+      {
+        "id": "A",
+        "text": "Cables (broken wires, wear, corrosion, especially at pulleys/fairleads and within 1 foot of swaged fittings), pulleys and guards, fairleads, turnbuckles and their safetying, push rods and rod-end bearings, and correct control operation through full travel"
       },
       {
         "id": "C",
@@ -2782,16 +2782,16 @@
         "text": "It may remain in service until the next annual if it looks serviceable"
       },
       {
+        "id": "D",
+        "text": "It must be replaced (compliance with the replacement time is mandatory); the aircraft may not be operated/returned to service with an expired life-limited part, and current life-limited status must be reflected in the records transferred with the aircraft"
+      },
+      {
         "id": "B",
         "text": "It may be overhauled to reset its life to zero in all cases"
       },
       {
         "id": "C",
         "text": "Only a note in the records is required; replacement is at the owner's discretion"
-      },
-      {
-        "id": "D",
-        "text": "It must be replaced (compliance with the replacement time is mandatory); the aircraft may not be operated/returned to service with an expired life-limited part, and current life-limited status must be reflected in the records transferred with the aircraft"
       }
     ],
     "correctOptionId": "D",
@@ -2853,16 +2853,16 @@
         "text": "To make the aileron easier to remove for painting"
       },
       {
-        "id": "B",
-        "text": "As a flutter-prevention design feature: keeping the hinge near the CG (with surface CG at or forward of the hinge) reduces the tendency of the surface to flutter"
-      },
-      {
         "id": "C",
         "text": "To increase the aileron's mechanical advantage over the cables"
       },
       {
         "id": "D",
         "text": "To allow the aileron to double as a speed brake"
+      },
+      {
+        "id": "B",
+        "text": "As a flutter-prevention design feature: keeping the hinge near the CG (with surface CG at or forward of the hinge) reduces the tendency of the surface to flutter"
       }
     ],
     "correctOptionId": "B",
@@ -2920,16 +2920,16 @@
     "stem": "An aircraft returns after flying through severe turbulence (abnormal flight loads) with no visible damage. What inspection response is appropriate?",
     "options": [
       {
+        "id": "C",
+        "text": "Perform the manufacturer's special/abnormal-load inspection, including structural alignment checks (dihedral and incidence should be checked after abnormal flight loads) to confirm components are not distorted and angles remain within limits"
+      },
+      {
         "id": "A",
         "text": "None; without visible damage the aircraft is airworthy by definition"
       },
       {
         "id": "B",
         "text": "Only an engine run-up is required before the next flight"
-      },
-      {
-        "id": "C",
-        "text": "Perform the manufacturer's special/abnormal-load inspection, including structural alignment checks (dihedral and incidence should be checked after abnormal flight loads) to confirm components are not distorted and angles remain within limits"
       },
       {
         "id": "D",
@@ -2995,16 +2995,16 @@
         "text": "Only the date and the mechanic's signature"
       },
       {
+        "id": "D",
+        "text": "The type of inspection and a brief description of its extent; the date of the inspection and aircraft total time in service; and the signature, certificate number, and kind of certificate held by the person approving or disapproving the aircraft for return to service"
+      },
+      {
         "id": "B",
         "text": "The owner's written acceptance of all discrepancies"
       },
       {
         "id": "C",
         "text": "The total cost of the inspection and parts used"
-      },
-      {
-        "id": "D",
-        "text": "The type of inspection and a brief description of its extent; the date of the inspection and aircraft total time in service; and the signature, certificate number, and kind of certificate held by the person approving or disapproving the aircraft for return to service"
       }
     ],
     "correctOptionId": "D",
@@ -3133,16 +3133,16 @@
     "stem": "If an aircraft is NOT approved for return to service after an annual or 100-hour inspection, what statement is entered and what must the owner/operator receive?",
     "options": [
       {
+        "id": "C",
+        "text": "Enter: 'I certify that this aircraft has been inspected in accordance with a (insert type) inspection and a list of discrepancies and unairworthy items has been provided to the aircraft owner or operator' — and actually provide that list"
+      },
+      {
         "id": "A",
         "text": "Enter the airworthy statement and keep the discrepancy list in the shop file"
       },
       {
         "id": "B",
         "text": "Enter nothing until all repairs are finished"
-      },
-      {
-        "id": "C",
-        "text": "Enter: 'I certify that this aircraft has been inspected in accordance with a (insert type) inspection and a list of discrepancies and unairworthy items has been provided to the aircraft owner or operator' — and actually provide that list"
       },
       {
         "id": "D",
@@ -3208,16 +3208,16 @@
         "text": "All records may be discarded after 90 days"
       },
       {
-        "id": "B",
-        "text": "Inspection records are retained until the work is repeated or for 1 year after the work was performed; records of total time in service, current status of life-limited parts, overhaul times, and AD status must be retained and transferred with the aircraft on sale"
-      },
-      {
         "id": "C",
         "text": "Inspection records are kept for 10 years; status records may be discarded at sale"
       },
       {
         "id": "D",
         "text": "Only AD records transfer with the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "Inspection records are retained until the work is repeated or for 1 year after the work was performed; records of total time in service, current status of life-limited parts, overhaul times, and AD status must be retained and transferred with the aircraft on sale"
       }
     ],
     "correctOptionId": "B",
@@ -3350,16 +3350,16 @@
         "text": "Only that the AD was 'checked'"
       },
       {
-        "id": "B",
-        "text": "The method of compliance, the AD number, and — for recurring ADs — the time and date when the next action is required"
-      },
-      {
         "id": "C",
         "text": "The name of the mechanic who likes the AD least is not recorded; only the AD title"
       },
       {
         "id": "D",
         "text": "Only the AD number and year of issue"
+      },
+      {
+        "id": "B",
+        "text": "The method of compliance, the AD number, and — for recurring ADs — the time and date when the next action is required"
       }
     ],
     "correctOptionId": "B",
@@ -3417,16 +3417,16 @@
     "stem": "Before approving an aircraft for return to service after an annual or 100-hour inspection, what engine check is required and what must it include?",
     "options": [
       {
+        "id": "C",
+        "text": "The engine must be run to determine satisfactory performance per the manufacturer's recommendations, including power output (static and idle rpm), magnetos (drop and switch ground), fuel and oil pressure, and cylinder and oil temperatures; afterwards the engine is checked for fluid leaks and oil level before cowling close-up"
+      },
+      {
         "id": "A",
         "text": "No run is required if the initial run-up was satisfactory"
       },
       {
         "id": "B",
         "text": "A full-power run for 30 minutes at maximum rpm"
-      },
-      {
-        "id": "C",
-        "text": "The engine must be run to determine satisfactory performance per the manufacturer's recommendations, including power output (static and idle rpm), magnetos (drop and switch ground), fuel and oil pressure, and cylinder and oil temperatures; afterwards the engine is checked for fluid leaks and oil level before cowling close-up"
       },
       {
         "id": "D",
@@ -3496,12 +3496,12 @@
         "text": "Leave one panel off so the owner can see the work was done"
       },
       {
-        "id": "C",
-        "text": "Reinstall all inspection plates, access doors, fairings, and cowling that were removed; before close-up, visually check inside inspection areas for tools, shop rags, and other foreign objects, and use the checklist and discrepancy list to review repaired areas"
-      },
-      {
         "id": "D",
         "text": "Foreign object checks are only required on turbine aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Reinstall all inspection plates, access doors, fairings, and cowling that were removed; before close-up, visually check inside inspection areas for tools, shop rags, and other foreign objects, and use the checklist and discrepancy list to review repaired areas"
       }
     ],
     "correctOptionId": "C",
@@ -3559,12 +3559,12 @@
     "stem": "An owner declines to have unairworthy items repaired at the shop that performed the annual and wants to fly the aircraft to another facility. What option exists?",
     "options": [
       {
-        "id": "A",
-        "text": "The owner may obtain a Special Flight Permit (Ferry Permit), applied for at the local FAA FSDO, to fly the aircraft to the other location"
-      },
-      {
         "id": "B",
         "text": "The owner may fly it anyway under the annual's return-to-service approval"
+      },
+      {
+        "id": "A",
+        "text": "The owner may obtain a Special Flight Permit (Ferry Permit), applied for at the local FAA FSDO, to fly the aircraft to the other location"
       },
       {
         "id": "C",
@@ -3705,16 +3705,16 @@
         "text": "Nothing is wrong; the IA can pre-sign the airworthy statement in advance"
       },
       {
+        "id": "D",
+        "text": "The original inspection ended in disapproval: its entry must carry the discrepancy-list statement; the airworthy statement belongs to an approval for return to service made when the aircraft is actually determined airworthy, by the person authorized to make that determination"
+      },
+      {
         "id": "B",
         "text": "The statement may be backdated to the inspection date once repairs are done"
       },
       {
         "id": "C",
         "text": "The owner can add the statement because the repairs are complete"
-      },
-      {
-        "id": "D",
-        "text": "The original inspection ended in disapproval: its entry must carry the discrepancy-list statement; the airworthy statement belongs to an approval for return to service made when the aircraft is actually determined airworthy, by the person authorized to make that determination"
       }
     ],
     "correctOptionId": "D",
@@ -3847,12 +3847,12 @@
         "text": "To increase the paperwork billed to the owner"
       },
       {
-        "id": "B",
-        "text": "Because the inspection approval applies to each product individually: upon completion, the records for each airframe, engine, propeller, and appliance must be signed off with the 43.11 information for that product"
-      },
-      {
         "id": "C",
         "text": "Because one combined entry is prohibited from mentioning more than one product for formatting reasons only"
+      },
+      {
+        "id": "B",
+        "text": "Because the inspection approval applies to each product individually: upon completion, the records for each airframe, engine, propeller, and appliance must be signed off with the 43.11 information for that product"
       },
       {
         "id": "D",

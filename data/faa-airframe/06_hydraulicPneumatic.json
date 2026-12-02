@@ -25,16 +25,16 @@
     "text": "Pressure in a liquid decreases in proportion to the distance from the pump."
    },
    {
-    "id": "B",
-    "text": "Pressure applied to any part of a confined liquid is transmitted with undiminished intensity to every other part of the liquid."
-   },
-   {
     "id": "C",
     "text": "Liquids compress in proportion to the applied pressure."
    },
    {
     "id": "D",
     "text": "Pressure acts only in the direction of fluid flow."
+   },
+   {
+    "id": "B",
+    "text": "Pressure applied to any part of a confined liquid is transmitted with undiminished intensity to every other part of the liquid."
    }
   ],
   "correctOptionId": "B",
@@ -92,6 +92,10 @@
   "stem": "Why are liquids able to transmit and distribute force effectively in a hydraulic system?",
   "options": [
    {
+    "id": "D",
+    "text": "Because they are almost incompressible, so pressure applied at one point is transmitted through the liquid to the actuators."
+   },
+   {
     "id": "A",
     "text": "Because they compress greatly and store energy like a spring."
    },
@@ -102,10 +106,6 @@
    {
     "id": "C",
     "text": "Because they flow only in a straight line."
-   },
-   {
-    "id": "D",
-    "text": "Because they are almost incompressible, so pressure applied at one point is transmitted through the liquid to the actuators."
    }
   ],
   "correctOptionId": "D",
@@ -163,12 +163,12 @@
   "stem": "What colour is mineral-based MIL-H-5606 hydraulic fluid, and what is it made from?",
   "options": [
    {
-    "id": "A",
-    "text": "It is a petroleum-based fluid dyed red."
-   },
-   {
     "id": "B",
     "text": "It is a phosphate-ester fluid dyed purple."
+   },
+   {
+    "id": "A",
+    "text": "It is a petroleum-based fluid dyed red."
    },
    {
     "id": "C",
@@ -238,12 +238,12 @@
     "text": "The temperature at which the fluid gives off ignitable vapour."
    },
    {
-    "id": "B",
-    "text": "The ability of the fluid to resist oxidation over time."
-   },
-   {
     "id": "C",
     "text": "The internal resistance of the liquid to flow — a high-viscosity liquid flows slowly and a low-viscosity liquid flows easily."
+   },
+   {
+    "id": "B",
+    "text": "The ability of the fluid to resist oxidation over time."
    },
    {
     "id": "D",
@@ -305,16 +305,16 @@
   "stem": "A hydraulic actuator piston has an area of 4 square inches and system pressure is 1,500 psi. How much force does the actuator develop? (Force = pressure x area)",
   "options": [
    {
-    "id": "A",
-    "text": "6,000 pounds. (1,500 psi x 4 sq in = 6,000 lb)"
-   },
-   {
     "id": "B",
     "text": "375 pounds. (1,500 / 4 = 375)"
    },
    {
     "id": "C",
     "text": "1,504 pounds. (1,500 + 4 = 1,504)"
+   },
+   {
+    "id": "A",
+    "text": "6,000 pounds. (1,500 psi x 4 sq in = 6,000 lb)"
    },
    {
     "id": "D",
@@ -447,16 +447,16 @@
   "stem": "A 100-pound force is applied to an input piston of 2 square inches. The output piston has an area of 10 square inches. What output force is produced (neglecting friction)?",
   "options": [
    {
+    "id": "C",
+    "text": "500 pounds. Input pressure = 100 lb / 2 sq in = 50 psi; output force = 50 psi x 10 sq in = 500 lb."
+   },
+   {
     "id": "A",
     "text": "100 pounds. The force is the same at both pistons."
    },
    {
     "id": "B",
     "text": "200 pounds. (100 x 2 = 200)"
-   },
-   {
-    "id": "C",
-    "text": "500 pounds. Input pressure = 100 lb / 2 sq in = 50 psi; output force = 50 psi x 10 sq in = 500 lb."
    },
    {
     "id": "D",
@@ -526,12 +526,12 @@
     "text": "All hydraulic fluids are fully interchangeable in an emergency."
    },
    {
-    "id": "C",
-    "text": "Mixing only changes the colour of the fluid."
-   },
-   {
     "id": "D",
     "text": "Fluids are not necessarily compatible — mixing can destroy required properties (for example, MIL-H-5606 contamination can make fire-resistant MIL-H-83282 non-fire-resistant) and the seals for one fluid are not usable with another."
+   },
+   {
+    "id": "C",
+    "text": "Mixing only changes the colour of the fluid."
    }
   ],
   "correctOptionId": "D",
@@ -589,16 +589,16 @@
   "stem": "What seal materials are used with petroleum-based fluids, and what happens if they are used with phosphate-ester fluid?",
   "options": [
    {
+    "id": "C",
+    "text": "Petroleum systems use neoprene or Buna-N seals, which are NOT compatible with phosphate-ester fluids and must be replaced with butyl rubber or ethylene-propylene seals."
+   },
+   {
     "id": "A",
     "text": "Buna-N seals are universal and work with every fluid type."
    },
    {
     "id": "B",
     "text": "Phosphate-ester systems use neoprene seals as standard."
-   },
-   {
-    "id": "C",
-    "text": "Petroleum systems use neoprene or Buna-N seals, which are NOT compatible with phosphate-ester fluids and must be replaced with butyl rubber or ethylene-propylene seals."
    },
    {
     "id": "D",
@@ -660,16 +660,16 @@
   "stem": "What was MIL-H-83282 developed to improve over MIL-H-5606, and what is its main limitation?",
   "options": [
    {
-    "id": "A",
-    "text": "It is significantly more flame/fire resistant, but it has high viscosity at low temperature and is generally limited to about -40 degrees F."
-   },
-   {
     "id": "B",
     "text": "It is cheaper to produce, with no temperature limitation."
    },
    {
     "id": "C",
     "text": "It eliminates the need for seals and hoses."
+   },
+   {
+    "id": "A",
+    "text": "It is significantly more flame/fire resistant, but it has high viscosity at low temperature and is generally limited to about -40 degrees F."
    },
    {
     "id": "D",
@@ -731,6 +731,10 @@
   "stem": "A hydraulic system is accidentally serviced with the wrong type of fluid. What action is required?",
   "options": [
    {
+    "id": "D",
+    "text": "Immediately drain and flush the system and maintain/replace the seals according to the manufacturer's specifications."
+   },
+   {
     "id": "A",
     "text": "Add the correct fluid until the wrong fluid is diluted below 10 percent."
    },
@@ -741,10 +745,6 @@
    {
     "id": "C",
     "text": "No action is needed if the system still operates normally."
-   },
-   {
-    "id": "D",
-    "text": "Immediately drain and flush the system and maintain/replace the seals according to the manufacturer's specifications."
    }
   ],
   "correctOptionId": "D",
@@ -802,12 +802,12 @@
   "stem": "What are the two general types of hydraulic fluid contaminants, with examples?",
   "options": [
    {
-    "id": "A",
-    "text": "Liquids and gases dissolved in the fluid."
-   },
-   {
     "id": "B",
     "text": "Abrasives (core sand, weld spatter, machining chips, rust) and nonabrasives (products of oil oxidation and soft particles worn or shredded from seals and organic components)."
+   },
+   {
+    "id": "A",
+    "text": "Liquids and gases dissolved in the fluid."
    },
    {
     "id": "C",
@@ -944,16 +944,16 @@
   "stem": "Why does the main system pump draw fluid through a standpipe while the emergency pump draws from the bottom of the reservoir?",
   "options": [
    {
+    "id": "C",
+    "text": "So that if the main system loses fluid, the level falls to the standpipe top and a reserve of fluid remains at the bottom for the emergency system."
+   },
+   {
     "id": "A",
     "text": "The standpipe increases main pump pressure."
    },
    {
     "id": "B",
     "text": "The emergency pump needs warmer fluid from the bottom."
-   },
-   {
-    "id": "C",
-    "text": "So that if the main system loses fluid, the level falls to the standpipe top and a reserve of fluid remains at the bottom for the emergency system."
    },
    {
     "id": "D",
@@ -1015,12 +1015,12 @@
   "stem": "What is an accumulator's gas preload (precharge)?",
   "options": [
    {
-    "id": "A",
-    "text": "The maximum pressure the pump can produce."
-   },
-   {
     "id": "B",
     "text": "The predetermined nitrogen/air pressure charged into the gas chamber, somewhat lower than system operating pressure, before hydraulic pressure is applied."
+   },
+   {
+    "id": "A",
+    "text": "The maximum pressure the pump can produce."
    },
    {
     "id": "C",
@@ -1086,10 +1086,6 @@
   "stem": "Before disassembling an accumulator, what safety step is mandatory?",
   "options": [
    {
-    "id": "A",
-    "text": "Ensure all preload air/nitrogen pressure has been discharged."
-   },
-   {
     "id": "B",
     "text": "Fill the fluid side completely to balance the gas pressure."
    },
@@ -1100,6 +1096,10 @@
    {
     "id": "D",
     "text": "Heat the accumulator to expand and weaken the gas charge."
+   },
+   {
+    "id": "A",
+    "text": "Ensure all preload air/nitrogen pressure has been discharged."
    }
   ],
   "correctOptionId": "A",
@@ -1157,16 +1157,16 @@
   "stem": "What does a filter bypass valve do in a hydraulic system?",
   "options": [
    {
-    "id": "A",
-    "text": "It opens if the filter becomes clogged, permitting unfiltered fluid to flow onward so the system is not starved."
-   },
-   {
     "id": "B",
     "text": "It shuts off all flow when the filter clogs, to protect the system."
    },
    {
     "id": "C",
     "text": "It increases filtration to a finer micron rating when clogged."
+   },
+   {
+    "id": "A",
+    "text": "It opens if the filter becomes clogged, permitting unfiltered fluid to flow onward so the system is not starved."
    },
    {
     "id": "D",
@@ -1441,12 +1441,12 @@
   "stem": "What is the purpose of baffles or fins inside a reservoir?",
   "options": [
    {
-    "id": "A",
-    "text": "To increase the reservoir's fluid capacity."
-   },
-   {
     "id": "B",
     "text": "To keep the fluid from random movement such as vortexing (swirling) and surging, which can cause foaming and let air enter the pump."
+   },
+   {
+    "id": "A",
+    "text": "To increase the reservoir's fluid capacity."
    },
    {
     "id": "C",
@@ -1512,16 +1512,16 @@
   "stem": "What is a double-action hand pump, and where is it typically used?",
   "options": [
    {
-    "id": "A",
-    "text": "A pump that produces fluid flow and pressure on each stroke of the handle (both directions); hand pumps are used on some older aircraft and as backup units in many systems."
-   },
-   {
     "id": "B",
     "text": "A pump with two handles operated by two people."
    },
    {
     "id": "C",
     "text": "A pump that can use two different fluid types."
+   },
+   {
+    "id": "A",
+    "text": "A pump that produces fluid flow and pressure on each stroke of the handle (both directions); hand pumps are used on some older aircraft and as backup units in many systems."
    },
    {
     "id": "D",
@@ -1583,6 +1583,10 @@
   "stem": "Which of the accumulator's functions helps when several hydraulic units operate at the same time?",
   "options": [
    {
+    "id": "D",
+    "text": "It aids/supplements the pump by supplying extra stored power, and it also dampens pressure surges and can supply a unit briefly if the pump fails."
+   },
+   {
     "id": "A",
     "text": "It increases the pump's displacement."
    },
@@ -1593,10 +1597,6 @@
    {
     "id": "C",
     "text": "It converts pneumatic power to hydraulic power."
-   },
-   {
-    "id": "D",
-    "text": "It aids/supplements the pump by supplying extra stored power, and it also dampens pressure surges and can supply a unit briefly if the pump fails."
    }
   ],
   "correctOptionId": "D",
@@ -1800,12 +1800,12 @@
     "text": "An overcharged accumulator, which stores too much fluid."
    },
    {
-    "id": "B",
-    "text": "A low/lost accumulator preload: the accumulator can no longer supply fluid under pressure to compensate for small internal leaks, so the system cycles continuously — one of the accumulator's stated functions is preventing exactly this."
-   },
-   {
     "id": "C",
     "text": "A clogged filter bypass valve stuck closed."
+   },
+   {
+    "id": "B",
+    "text": "A low/lost accumulator preload: the accumulator can no longer supply fluid under pressure to compensate for small internal leaks, so the system cycles continuously — one of the accumulator's stated functions is preventing exactly this."
    },
    {
     "id": "D",
@@ -1867,12 +1867,12 @@
   "stem": "Why should a reservoir finger (filler) strainer never be removed or punctured to speed up servicing?",
   "options": [
    {
-    "id": "A",
-    "text": "It strains out foreign matter as fluid enters the reservoir; defeating it lets contamination straight into the system."
-   },
-   {
     "id": "B",
     "text": "Because the reservoir would lose its pressurisation."
+   },
+   {
+    "id": "A",
+    "text": "It strains out foreign matter as fluid enters the reservoir; defeating it lets contamination straight into the system."
    },
    {
     "id": "C",
@@ -1946,12 +1946,12 @@
     "text": "Closed-center systems have no pump running at rest."
    },
    {
-    "id": "C",
-    "text": "In an open-center system fluid circulates freely back to the reservoir until a selector valve is positioned, so operation is slower; in a closed-center system pressure is available the moment a selector valve is positioned, so it is the most widely used."
-   },
-   {
     "id": "D",
     "text": "Open-center systems cannot operate landing gear."
+   },
+   {
+    "id": "C",
+    "text": "In an open-center system fluid circulates freely back to the reservoir until a selector valve is positioned, so operation is slower; in a closed-center system pressure is available the moment a selector valve is positioned, so it is the most widely used."
    }
   ],
   "correctOptionId": "C",
@@ -2017,12 +2017,12 @@
     "text": "To store pressurised fluid for emergency use."
    },
    {
-    "id": "C",
-    "text": "To control the direction of movement of an actuating unit by directing pressurised fluid to one side of the actuator and return fluid from the other."
-   },
-   {
     "id": "D",
     "text": "To filter fluid before it reaches the actuator."
+   },
+   {
+    "id": "C",
+    "text": "To control the direction of movement of an actuating unit by directing pressurised fluid to one side of the actuator and return fluid from the other."
    }
   ],
   "correctOptionId": "C",
@@ -2084,16 +2084,16 @@
     "text": "It divides flow equally between two actuators."
    },
    {
+    "id": "D",
+    "text": "It allows fluid flow in one direction only and blocks flow in the opposite direction."
+   },
+   {
     "id": "B",
     "text": "It reduces pressure by a fixed amount."
    },
    {
     "id": "C",
     "text": "It selects which of two pressure sources feeds a system."
-   },
-   {
-    "id": "D",
-    "text": "It allows fluid flow in one direction only and blocks flow in the opposite direction."
    }
   ],
   "correctOptionId": "D",
@@ -2151,16 +2151,16 @@
   "stem": "What is the purpose of a pressure relief valve?",
   "options": [
    {
-    "id": "A",
-    "text": "To limit system pressure by opening and returning fluid to the reservoir when pressure exceeds its set value, preventing damage."
-   },
-   {
     "id": "B",
     "text": "To maintain a constant reduced pressure to a subsystem."
    },
    {
     "id": "C",
     "text": "To sequence two actuators in order."
+   },
+   {
+    "id": "A",
+    "text": "To limit system pressure by opening and returning fluid to the reservoir when pressure exceeds its set value, preventing damage."
    },
    {
     "id": "D",
@@ -2226,16 +2226,16 @@
     "text": "The speed of a single actuator's stroke."
    },
    {
-    "id": "B",
-    "text": "The order of operation of two units — for example, landing gear doors must open before the gear extends, and the gear must retract before the doors close."
-   },
-   {
     "id": "C",
     "text": "The maximum pressure in the brake system only."
    },
    {
     "id": "D",
     "text": "Which reservoir the pump draws from."
+   },
+   {
+    "id": "B",
+    "text": "The order of operation of two units — for example, landing gear doors must open before the gear extends, and the gear must retract before the doors close."
    }
   ],
   "correctOptionId": "B",
@@ -2297,16 +2297,16 @@
     "text": "To shut off all hydraulic power in an emergency."
    },
    {
-    "id": "B",
-    "text": "To allow a unit to be operated from either the normal system or an alternate/emergency system, automatically connecting the higher/active pressure source to the unit."
-   },
-   {
     "id": "C",
     "text": "To mix fluid from two systems together."
    },
    {
     "id": "D",
     "text": "To reduce system pressure for light-duty actuators."
+   },
+   {
+    "id": "B",
+    "text": "To allow a unit to be operated from either the normal system or an alternate/emergency system, automatically connecting the higher/active pressure source to the unit."
    }
   ],
   "correctOptionId": "B",
@@ -2439,16 +2439,16 @@
     "text": "Single-acting cylinders are only used pneumatically."
    },
    {
+    "id": "D",
+    "text": "A single-acting cylinder is powered in one direction only (the return is by spring, gravity, or external load), while a double-acting cylinder is powered in both directions by fluid pressure."
+   },
+   {
     "id": "B",
     "text": "Double-acting cylinders need no return line."
    },
    {
     "id": "C",
     "text": "Single-acting cylinders develop more force than double-acting ones of the same size."
-   },
-   {
-    "id": "D",
-    "text": "A single-acting cylinder is powered in one direction only (the return is by spring, gravity, or external load), while a double-acting cylinder is powered in both directions by fluid pressure."
    }
   ],
   "correctOptionId": "D",
@@ -2506,12 +2506,12 @@
   "stem": "How do flow-control (restrictor) valves affect an actuator?",
   "options": [
    {
-    "id": "A",
-    "text": "They restrict fluid flow to (or from) the actuator, controlling the speed of its operation."
-   },
-   {
     "id": "B",
     "text": "They increase the force the actuator can develop."
+   },
+   {
+    "id": "A",
+    "text": "They restrict fluid flow to (or from) the actuator, controlling the speed of its operation."
    },
    {
     "id": "C",
@@ -2581,16 +2581,16 @@
     "text": "It replaces the O-ring in high-temperature applications."
    },
    {
+    "id": "D",
+    "text": "It sits behind the O-ring to prevent the O-ring from extruding into the clearance gap under high pressure."
+   },
+   {
     "id": "B",
     "text": "It colours the seal so the fluid type can be identified."
    },
    {
     "id": "C",
     "text": "It allows Buna-N O-rings to be used with phosphate-ester fluid."
-   },
-   {
-    "id": "D",
-    "text": "It sits behind the O-ring to prevent the O-ring from extruding into the clearance gap under high pressure."
    }
   ],
   "correctOptionId": "D",
@@ -2727,12 +2727,12 @@
     "text": "Both actuator ports are connected to pressure in neutral."
    },
    {
-    "id": "C",
-    "text": "Pump pressure is blocked at the valve and the actuator ports are blocked, holding the actuator in position, until the valve is shifted to direct pressure to one side and return from the other."
-   },
-   {
     "id": "D",
     "text": "The actuator vents to atmosphere in neutral."
+   },
+   {
+    "id": "C",
+    "text": "Pump pressure is blocked at the valve and the actuator ports are blocked, holding the actuator in position, until the valve is shifted to direct pressure to one side and return from the other."
    }
   ],
   "correctOptionId": "C",
@@ -2794,12 +2794,12 @@
     "text": "The fuse increases pressure to the remaining brakes to compensate automatically."
    },
    {
-    "id": "B",
-    "text": "The fuse in the ruptured line closes after a set quantity of fluid passes, isolating that line so the rest of the hydraulic system keeps its fluid and pressure."
-   },
-   {
     "id": "C",
     "text": "The fuse allows the ruptured line to keep operating at reduced pressure."
+   },
+   {
+    "id": "B",
+    "text": "The fuse in the ruptured line closes after a set quantity of fluid passes, isolating that line so the rest of the hydraulic system keeps its fluid and pressure."
    },
    {
     "id": "D",
@@ -2861,12 +2861,12 @@
   "stem": "Why must replacement O-rings and packings be positively identified for the fluid type before installation?",
   "options": [
    {
-    "id": "A",
-    "text": "Because seal elastomers are fluid-specific — for example neoprene/Buna-N suits petroleum fluids but is attacked by phosphate-ester fluids, which need butyl or ethylene-propylene — and a wrong seal will swell/degrade and leak."
-   },
-   {
     "id": "B",
     "text": "Any O-ring of the correct size will perform identically."
+   },
+   {
+    "id": "A",
+    "text": "Because seal elastomers are fluid-specific — for example neoprene/Buna-N suits petroleum fluids but is attacked by phosphate-ester fluids, which need butyl or ethylene-propylene — and a wrong seal will swell/degrade and leak."
    },
    {
     "id": "C",
@@ -2936,12 +2936,12 @@
     "text": "Normal operation — closed-center actuators are designed to creep."
    },
    {
-    "id": "B",
-    "text": "A clogged system filter."
-   },
-   {
     "id": "C",
     "text": "Internal leakage past the selector valve (or actuator piston seals) letting pressure/return fluid cross between the actuator ports."
+   },
+   {
+    "id": "B",
+    "text": "A clogged system filter."
    },
    {
     "id": "D",
@@ -3003,12 +3003,12 @@
   "stem": "In a high-pressure pneumatic system, where is the air stored and at what typical pressures?",
   "options": [
    {
-    "id": "A",
-    "text": "In the hydraulic reservoir at 50 to 150 psi."
-   },
-   {
     "id": "B",
     "text": "In metal storage bottles at pressures ranging from about 1,000 to 3,000 psi."
+   },
+   {
+    "id": "A",
+    "text": "In the hydraulic reservoir at 50 to 150 psi."
    },
    {
     "id": "C",
@@ -3149,12 +3149,12 @@
     "text": "It adds moisture to prevent seals drying out."
    },
    {
-    "id": "B",
-    "text": "It is located upstream of the compressor to wet the intake air."
-   },
-   {
     "id": "C",
     "text": "It removes moisture caused by the compressor and is always located downstream of the compressor."
+   },
+   {
+    "id": "B",
+    "text": "It is located upstream of the compressor to wet the intake air."
    },
    {
     "id": "D",
@@ -3216,12 +3216,12 @@
   "stem": "What is a chemical drier cartridge telling you if it is no longer blue?",
   "options": [
    {
-    "id": "A",
-    "text": "A colour change means the cartridge is fully dried and reusable."
-   },
-   {
     "id": "B",
     "text": "It is considered contaminated with moisture and should be replaced."
+   },
+   {
+    "id": "A",
+    "text": "A colour change means the cartridge is fully dried and reusable."
    },
    {
     "id": "C",
@@ -3358,12 +3358,12 @@
   "stem": "Low-pressure pneumatic systems supply about 1 to 10 psi from vane-type pumps. What are they commonly used for?",
   "options": [
    {
-    "id": "A",
-    "text": "Operating wing deicing boot systems."
-   },
-   {
     "id": "B",
     "text": "Emergency landing gear extension."
+   },
+   {
+    "id": "A",
+    "text": "Operating wing deicing boot systems."
    },
    {
     "id": "C",
@@ -3437,12 +3437,12 @@
     "text": "Using hydraulic pressure to compress charging air."
    },
    {
-    "id": "C",
-    "text": "A type of pneumatic tire valve."
-   },
-   {
     "id": "D",
     "text": "Stored nitrogen pressure is applied to hydraulic fluid to move it to the actuators — the gas does not actuate the gear directly, it drives the fluid that does."
+   },
+   {
+    "id": "C",
+    "text": "A type of pneumatic tire valve."
    }
   ],
   "correctOptionId": "D",
@@ -3500,16 +3500,16 @@
   "stem": "What do relief valves protect in a pneumatic system?",
   "options": [
    {
-    "id": "A",
-    "text": "They act as pressure-limiting units, preventing excessive pressure from bursting lines and blowing out seals."
-   },
-   {
     "id": "B",
     "text": "They protect against moisture contamination."
    },
    {
     "id": "C",
     "text": "They protect the compressor from low oil level."
+   },
+   {
+    "id": "A",
+    "text": "They act as pressure-limiting units, preventing excessive pressure from bursting lines and blowing out seals."
    },
    {
     "id": "D",
@@ -3579,12 +3579,12 @@
     "text": "Filters are fitted to add moisture to the air."
    },
    {
-    "id": "C",
-    "text": "Filters protect the system against dirt; if the micronic cartridge clogs, pressure forces its relief valve open and unfiltered air flows to the outlet."
-   },
-   {
     "id": "D",
     "text": "The cartridge dissolves when clogged and must be flushed out."
+   },
+   {
+    "id": "C",
+    "text": "Filters protect the system against dirt; if the micronic cartridge clogs, pressure forces its relief valve open and unfiltered air flows to the outlet."
    }
   ],
   "correctOptionId": "C",
@@ -3642,12 +3642,12 @@
   "stem": "After pneumatic system purging and reconnection, what servicing sequence does Chapter 12 prescribe?",
   "options": [
    {
-    "id": "A",
-    "text": "Refill the bottles with shop air without draining them first."
-   },
-   {
     "id": "B",
     "text": "Drain the air bottles to exhaust accumulated moisture/impurities, then service the system with nitrogen or clean, dry compressed air, and give it a thorough operational check with an inspection for leaks and security."
+   },
+   {
+    "id": "A",
+    "text": "Refill the bottles with shop air without draining them first."
    },
    {
     "id": "C",

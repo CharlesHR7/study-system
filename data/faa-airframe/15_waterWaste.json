@@ -29,12 +29,12 @@
     "text": "The lavatories only."
    },
    {
-    "id": "C",
-    "text": "The drain masts only."
-   },
-   {
     "id": "D",
     "text": "The lavatories and the galleys."
+   },
+   {
+    "id": "C",
+    "text": "The drain masts only."
    }
   ],
   "correctOptionId": "D",
@@ -96,16 +96,16 @@
     "text": "Potable water for distribution to the lavatories."
    },
    {
-    "id": "B",
-    "text": "Gray water from the galleys and lavatories."
-   },
-   {
     "id": "C",
     "text": "Rain water collected from the fuselage crown."
    },
    {
     "id": "D",
     "text": "Hydraulic fluid drained during servicing."
+   },
+   {
+    "id": "B",
+    "text": "Gray water from the galleys and lavatories."
    }
   ],
   "correctOptionId": "B",
@@ -163,12 +163,12 @@
   "stem": "Which devices are used to heat water and waste system components to prevent ice formation?",
   "options": [
    {
-    "id": "A",
-    "text": "Heater blankets, inline heaters, and heater boots."
-   },
-   {
     "id": "B",
     "text": "Engine bleed air ducted directly into the tanks."
+   },
+   {
+    "id": "A",
+    "text": "Heater blankets, inline heaters, and heater boots."
    },
    {
     "id": "C",
@@ -234,16 +234,16 @@
   "stem": "Which components are specifically protected by these electrical heaters?",
   "options": [
    {
+    "id": "C",
+    "text": "Water supply lines, water tank drain hoses, waste drain lines, waste tank rinse fittings, and drain masts."
+   },
+   {
     "id": "A",
     "text": "Only the lavatory faucets."
    },
    {
     "id": "B",
     "text": "The windshield and propeller blades."
-   },
-   {
-    "id": "C",
-    "text": "Water supply lines, water tank drain hoses, waste drain lines, waste tank rinse fittings, and drain masts."
    },
    {
     "id": "D",
@@ -305,6 +305,10 @@
   "stem": "What is the function of the thermostats (temperature sensors) in the water lines?",
   "options": [
    {
+    "id": "D",
+    "text": "They supply temperature data to the control unit, which turns the electrical heaters on and off."
+   },
+   {
     "id": "A",
     "text": "They measure the quantity of water remaining in the tanks."
    },
@@ -315,10 +319,6 @@
    {
     "id": "C",
     "text": "They pressurize the potable water system."
-   },
-   {
-    "id": "D",
-    "text": "They supply temperature data to the control unit, which turns the electrical heaters on and off."
    }
   ],
   "correctOptionId": "D",
@@ -376,10 +376,6 @@
   "stem": "When do the water/waste system electrical heaters operate?",
   "options": [
    {
-    "id": "A",
-    "text": "They turn on when the temperature falls below freezing and stay on until the temperature reaches a safe temperature."
-   },
-   {
     "id": "B",
     "text": "They run continuously whenever the aircraft is powered."
    },
@@ -390,6 +386,10 @@
    {
     "id": "D",
     "text": "They turn on only during ground servicing."
+   },
+   {
+    "id": "A",
+    "text": "They turn on when the temperature falls below freezing and stay on until the temperature reaches a safe temperature."
    }
   ],
   "correctOptionId": "A",
@@ -533,12 +533,12 @@
     "text": "The lavatory mirror and faucet handles."
    },
    {
-    "id": "B",
-    "text": "The waste tank drain valve and the waste tank drain line."
-   },
-   {
     "id": "C",
     "text": "The potable tank filler neck only."
+   },
+   {
+    "id": "B",
+    "text": "The waste tank drain valve and the waste tank drain line."
    },
    {
     "id": "D",

@@ -25,16 +25,16 @@
     "text": "16 years old."
    },
    {
-    "id": "B",
-    "text": "18 years old."
-   },
-   {
     "id": "C",
     "text": "21 years old."
    },
    {
     "id": "D",
     "text": "17 years old, if a parent signs the application."
+   },
+   {
+    "id": "B",
+    "text": "18 years old."
    }
   ],
   "correctOptionId": "B",
@@ -163,16 +163,16 @@
   "stem": "A candidate documents practical experience working full time on airframes and powerplants together. How much experience does Part 65 require for BOTH ratings at the same time?",
   "options": [
    {
-    "id": "A",
-    "text": "30 months of practical experience applicable to both ratings."
-   },
-   {
     "id": "B",
     "text": "18 months of practical experience applicable to both ratings."
    },
    {
     "id": "C",
     "text": "24 months of practical experience applicable to both ratings."
+   },
+   {
+    "id": "A",
+    "text": "30 months of practical experience applicable to both ratings."
    },
    {
     "id": "D",
@@ -242,12 +242,12 @@
     "text": "30 months."
    },
    {
-    "id": "C",
-    "text": "6 months."
-   },
-   {
     "id": "D",
     "text": "18 months."
+   },
+   {
+    "id": "C",
+    "text": "6 months."
    }
   ],
   "correctOptionId": "D",
@@ -305,12 +305,12 @@
   "stem": "A graduate of an FAA-certificated aviation maintenance technician school under Part 147 applies for a mechanic certificate. How does the school route affect the Part 65 experience requirement?",
   "options": [
    {
-    "id": "A",
-    "text": "The graduate must still document the full 30 months in every case."
-   },
-   {
     "id": "B",
     "text": "Graduation from a certificated Part 147 school can satisfy the experience requirement, in place of the 18/30 months of documented practical experience."
+   },
+   {
+    "id": "A",
+    "text": "The graduate must still document the full 30 months in every case."
    },
    {
     "id": "C",
@@ -447,12 +447,12 @@
   "stem": "After passing the required tests, an applicant is issued a temporary mechanic certificate while the permanent certificate is processed. For up to how long is a temporary airman certificate valid under Part 65?",
   "options": [
    {
-    "id": "A",
-    "text": "Not more than 120 days."
-   },
-   {
     "id": "B",
     "text": "30 days."
+   },
+   {
+    "id": "A",
+    "text": "Not more than 120 days."
    },
    {
     "id": "C",
@@ -526,12 +526,12 @@
     "text": "Notice is due only at the next certificate renewal."
    },
    {
-    "id": "C",
-    "text": "Notice is due within 30 days, and the certificate is automatically revoked on day 31."
-   },
-   {
     "id": "D",
     "text": "Notice is due within 30 days; after 30 days the holder may not exercise certificate privileges until the FAA Airman Certification Branch has been notified."
+   },
+   {
+    "id": "C",
+    "text": "Notice is due within 30 days, and the certificate is automatically revoked on day 31."
    }
   ],
   "correctOptionId": "D",
@@ -660,16 +660,16 @@
   "stem": "A mechanic holding only an airframe rating is asked to approve a major alteration to an airframe for return to service. What is the correct action?",
   "options": [
    {
+    "id": "C",
+    "text": "Refuse the approval: a major alteration may be approved for return to service only by an Inspection Authorization holder, an appropriately rated repair station, or another person authorized under Part 43."
+   },
+   {
     "id": "A",
     "text": "Approve it, because an airframe rating covers all airframe work without exception."
    },
    {
     "id": "B",
     "text": "Approve it if the owner signs a waiver accepting responsibility."
-   },
-   {
-    "id": "C",
-    "text": "Refuse the approval: a major alteration may be approved for return to service only by an Inspection Authorization holder, an appropriately rated repair station, or another person authorized under Part 43."
    },
    {
     "id": "D",
@@ -731,12 +731,12 @@
   "stem": "Under section 65.81, a certificated mechanic may not perform a maintenance task the mechanic has never done before unless what condition is met?",
   "options": [
    {
-    "id": "A",
-    "text": "The mechanic has performed the work at an earlier date, or works under the supervision of a mechanic who has performed that type of work."
-   },
-   {
     "id": "B",
     "text": "The mechanic reads the service manual once before starting."
+   },
+   {
+    "id": "A",
+    "text": "The mechanic has performed the work at an earlier date, or works under the supervision of a mechanic who has performed that type of work."
    },
    {
     "id": "C",
@@ -802,6 +802,10 @@
   "stem": "A mechanic is asked to sign an approval for return to service for work done by an unsupervised helper that the mechanic neither performed, supervised, nor inspected. What does Part 65 require?",
   "options": [
    {
+    "id": "D",
+    "text": "The mechanic must not approve it; a mechanic may approve only work the mechanic performed, supervised, or inspected."
+   },
+   {
     "id": "A",
     "text": "The mechanic may approve it if the helper is experienced."
    },
@@ -812,10 +816,6 @@
    {
     "id": "C",
     "text": "The mechanic may approve it after a phone description of the work."
-   },
-   {
-    "id": "D",
-    "text": "The mechanic must not approve it; a mechanic may approve only work the mechanic performed, supervised, or inspected."
    }
   ],
   "correctOptionId": "D",
@@ -948,12 +948,12 @@
     "text": "A powerplant rating authorizes all airframe and propeller work without limits."
    },
    {
-    "id": "B",
-    "text": "Any mechanic rating authorizes approval of any aircraft work."
-   },
-   {
     "id": "C",
     "text": "Privileges are tied to the rating held: the mechanic may exercise privileges only on the subjects covered by that rating, unless working under proper supervision or another authorization applies."
+   },
+   {
+    "id": "B",
+    "text": "Any mechanic rating authorizes approval of any aircraft work."
    },
    {
     "id": "D",
@@ -1015,12 +1015,12 @@
   "stem": "A mechanic knowingly makes a fraudulent entry in an aircraft maintenance record. Under Part 65, what is the possible consequence for the mechanic's certificate?",
   "options": [
    {
-    "id": "A",
-    "text": "Suspension or revocation of the certificate; section 65.20 also covers falsification connected with applications and records."
-   },
-   {
     "id": "B",
     "text": "A verbal warning only, with no certificate action possible."
+   },
+   {
+    "id": "A",
+    "text": "Suspension or revocation of the certificate; section 65.20 also covers falsification connected with applications and records."
    },
    {
     "id": "C",
@@ -1094,12 +1094,12 @@
     "text": "For 5 years, then it expires automatically."
    },
    {
-    "id": "C",
-    "text": "Until the holder turns 65 years of age."
-   },
-   {
     "id": "D",
     "text": "Until it is surrendered, suspended, or revoked."
+   },
+   {
+    "id": "C",
+    "text": "Until the holder turns 65 years of age."
    }
   ],
   "correctOptionId": "D",
@@ -1161,16 +1161,16 @@
     "text": "No. Only certificated mechanics may perform any preventive maintenance."
    },
    {
-    "id": "B",
-    "text": "Yes. Part 43 allows a pilot to perform preventive maintenance on an aircraft the pilot owns or operates that is not used in air carrier operations, and to approve it for return to service for that work."
-   },
-   {
     "id": "C",
     "text": "Yes, and the pilot may also perform and approve major repairs."
    },
    {
     "id": "D",
     "text": "Yes, but only inside a certificated repair station."
+   },
+   {
+    "id": "B",
+    "text": "Yes. Part 43 allows a pilot to perform preventive maintenance on an aircraft the pilot owns or operates that is not used in air carrier operations, and to approve it for return to service for that work."
    }
   ],
   "correctOptionId": "B",
@@ -1228,16 +1228,16 @@
   "stem": "To be eligible for an Inspection Authorization, how long must an applicant have held a mechanic certificate with BOTH airframe and powerplant ratings?",
   "options": [
    {
+    "id": "C",
+    "text": "At least 3 years."
+   },
+   {
     "id": "A",
     "text": "At least 1 year."
    },
    {
     "id": "B",
     "text": "At least 2 years."
-   },
-   {
-    "id": "C",
-    "text": "At least 3 years."
    },
    {
     "id": "D",
@@ -1370,6 +1370,10 @@
   "stem": "Which inspections may an Inspection Authorization holder perform that a mechanic without an IA may not?",
   "options": [
    {
+    "id": "D",
+    "text": "Annual inspections (and progressive inspections within the IA's scope), plus approval of major repairs and major alterations for return to service."
+   },
+   {
     "id": "A",
     "text": "Only 100-hour inspections."
    },
@@ -1380,10 +1384,6 @@
    {
     "id": "C",
     "text": "Only preflight inspections."
-   },
-   {
-    "id": "D",
-    "text": "Annual inspections (and progressive inspections within the IA's scope), plus approval of major repairs and major alterations for return to service."
    }
   ],
   "correctOptionId": "D",
@@ -1445,16 +1445,16 @@
     "text": "Nothing; an IA may be exercised anywhere with no notice at all."
    },
    {
-    "id": "B",
-    "text": "Notify the FAA Flight Standards office responsible for the area of the new location (the change affects where the IA may be exercised until the FAA is informed)."
-   },
-   {
     "id": "C",
     "text": "Surrender the IA and reapply from the beginning."
    },
    {
     "id": "D",
     "text": "Wait until the next March 31 expiry before working at all."
+   },
+   {
+    "id": "B",
+    "text": "Notify the FAA Flight Standards office responsible for the area of the new location (the change affects where the IA may be exercised until the FAA is informed)."
    }
   ],
   "correctOptionId": "B",
@@ -1520,12 +1520,12 @@
     "text": "It expires every December 31 and renews automatically."
    },
    {
-    "id": "C",
-    "text": "It expires on March 31 of each odd-numbered year; renewal requires showing the holder was still eligible and met the activity requirements of section 65.93 during the period held."
-   },
-   {
     "id": "D",
     "text": "It expires after 24 months unless a written test is passed again."
+   },
+   {
+    "id": "C",
+    "text": "It expires on March 31 of each odd-numbered year; renewal requires showing the holder was still eligible and met the activity requirements of section 65.93 during the period held."
    }
   ],
   "correctOptionId": "C",
@@ -1583,16 +1583,16 @@
   "stem": "Under section 43.13, each person performing maintenance must use methods, techniques, and practices that are:",
   "options": [
    {
-    "id": "A",
-    "text": "Acceptable to the Administrator (the FAA), such as those in the manufacturer's maintenance manual or in FAA-acceptable data."
-   },
-   {
     "id": "B",
     "text": "Chosen freely by the mechanic with no external standard."
    },
    {
     "id": "C",
     "text": "Acceptable to the aircraft owner only."
+   },
+   {
+    "id": "A",
+    "text": "Acceptable to the Administrator (the FAA), such as those in the manufacturer's maintenance manual or in FAA-acceptable data."
    },
    {
     "id": "D",
@@ -1658,16 +1658,16 @@
     "text": "Visually clean, regardless of structural condition."
    },
    {
+    "id": "D",
+    "text": "At least equal to its original or properly altered condition with respect to aerodynamic function, structural strength, resistance to vibration and deterioration, and other qualities affecting airworthiness."
+   },
+   {
     "id": "B",
     "text": "Better than new in every respect."
    },
    {
     "id": "C",
     "text": "Equal to the condition of the other aircraft in the fleet."
-   },
-   {
-    "id": "D",
-    "text": "At least equal to its original or properly altered condition with respect to aerodynamic function, structural strength, resistance to vibration and deterioration, and other qualities affecting airworthiness."
    }
   ],
   "correctOptionId": "D",
@@ -1725,12 +1725,12 @@
   "stem": "Who is authorized under section 43.3 to perform maintenance on a U.S.-registered aircraft, besides a certificated mechanic?",
   "options": [
    {
-    "id": "A",
-    "text": "Any person, with no supervision required."
-   },
-   {
     "id": "B",
     "text": "A person working under the supervision of a certificated mechanic (who may perform the work the supervisor is authorized to do, if the supervisor personally observes and is readily available), as well as repair stations and manufacturers within their authorizations."
+   },
+   {
+    "id": "A",
+    "text": "Any person, with no supervision required."
    },
    {
     "id": "C",
@@ -1804,12 +1804,12 @@
     "text": "Whenever the owner requests it, regardless of how the work was done."
    },
    {
-    "id": "C",
-    "text": "Only when the work was performed in accordance with Part 43 and, where an inspection program or required inspection applies, the required entries and approvals have been completed."
-   },
-   {
     "id": "D",
     "text": "Only after the aircraft has flown a test flight."
+   },
+   {
+    "id": "C",
+    "text": "Only when the work was performed in accordance with Part 43 and, where an inspection program or required inspection applies, the required entries and approvals have been completed."
    }
   ],
   "correctOptionId": "C",
@@ -1867,16 +1867,16 @@
   "stem": "During a repair, a mechanic wants to substitute a different material for the one specified in the manufacturer's manual because it 'looks stronger.' What does Part 43 require?",
   "options": [
    {
-    "id": "A",
-    "text": "The substitution is an alteration of the design: it may be done only using acceptable (and, if it is a major alteration, approved) data; a mechanic may not substitute materials on personal judgment alone."
-   },
-   {
     "id": "B",
     "text": "Any stronger material may be substituted freely."
    },
    {
     "id": "C",
     "text": "Substitution is allowed if the owner signs the logbook."
+   },
+   {
+    "id": "A",
+    "text": "The substitution is an alteration of the design: it may be done only using acceptable (and, if it is a major alteration, approved) data; a mechanic may not substitute materials on personal judgment alone."
    },
    {
     "id": "D",
@@ -1942,16 +1942,16 @@
     "text": "Any repair taking more than 8 hours of labour."
    },
    {
+    "id": "D",
+    "text": "A repair that, if improperly done, might appreciably affect weight, balance, structural strength, performance, powerplant operation, flight characteristics, or other qualities affecting airworthiness."
+   },
+   {
     "id": "B",
     "text": "Any repair costing more than a set dollar amount."
    },
    {
     "id": "C",
     "text": "Any repair performed on a transport-category aircraft."
-   },
-   {
-    "id": "D",
-    "text": "A repair that, if improperly done, might appreciably affect weight, balance, structural strength, performance, powerplant operation, flight characteristics, or other qualities affecting airworthiness."
    }
   ],
   "correctOptionId": "D",
@@ -2009,12 +2009,12 @@
   "stem": "Which of the following is classified by Part 43 as PREVENTIVE maintenance rather than a repair?",
   "options": [
    {
-    "id": "A",
-    "text": "Overhauling a hydraulic pump."
-   },
-   {
     "id": "B",
     "text": "Replacing defective safety wiring or cotter keys, lubricating items not requiring disassembly of structural parts, and replenishing hydraulic fluid - tasks listed in Part 43 Appendix A(c)."
+   },
+   {
+    "id": "A",
+    "text": "Overhauling a hydraulic pump."
    },
    {
     "id": "C",
@@ -2088,12 +2088,12 @@
     "text": "Skip the checklist if the mechanic knows the aircraft type well."
    },
    {
-    "id": "C",
-    "text": "Determine that all applicable airworthiness requirements are met, and use a checklist covering the scope and detail of Part 43 Appendix D so no item is overlooked."
-   },
-   {
     "id": "D",
     "text": "Determine airworthiness only from the aircraft's paperwork, without examining the aircraft."
+   },
+   {
+    "id": "C",
+    "text": "Determine that all applicable airworthiness requirements are met, and use a checklist covering the scope and detail of Part 43 Appendix D so no item is overlooked."
    }
   ],
   "correctOptionId": "C",
@@ -2372,12 +2372,12 @@
     "text": "A statement that the owner accepts all future risk."
    },
    {
-    "id": "C",
-    "text": "A statement certifying that the aircraft was inspected in accordance with the type of inspection named and was determined to be in airworthy condition, together with the inspection type, date, aircraft total time, and the approver's signature and certificate information."
-   },
-   {
     "id": "D",
     "text": "No statement is needed if the aircraft flies normally afterwards."
+   },
+   {
+    "id": "C",
+    "text": "A statement certifying that the aircraft was inspected in accordance with the type of inspection named and was determined to be in airworthy condition, together with the inspection type, date, aircraft total time, and the approver's signature and certificate information."
    }
   ],
   "correctOptionId": "C",
@@ -2435,10 +2435,6 @@
   "stem": "An annual inspection is completed and the aircraft is found UNAIRWORTHY. What must the person performing the inspection do under section 43.11?",
   "options": [
    {
-    "id": "A",
-    "text": "Enter the inspection with a statement that the aircraft was inspected and found unairworthy, and give the owner/operator a signed and dated list of the discrepancies and unairworthy items."
-   },
-   {
     "id": "B",
     "text": "Approve the aircraft anyway and note the items for next year."
    },
@@ -2449,6 +2445,10 @@
    {
     "id": "D",
     "text": "Hide the discrepancy list so the aircraft can still be sold quickly."
+   },
+   {
+    "id": "A",
+    "text": "Enter the inspection with a statement that the aircraft was inspected and found unairworthy, and give the owner/operator a signed and dated list of the discrepancies and unairworthy items."
    }
   ],
   "correctOptionId": "A",
@@ -2506,6 +2506,10 @@
   "stem": "Who is primarily responsible under Part 91 for KEEPING the aircraft maintenance records, and for their content?",
   "options": [
    {
+    "id": "D",
+    "text": "The registered owner or operator of the aircraft."
+   },
+   {
     "id": "A",
     "text": "The last mechanic who worked on the aircraft."
    },
@@ -2516,10 +2520,6 @@
    {
     "id": "C",
     "text": "The aircraft manufacturer."
-   },
-   {
-    "id": "D",
-    "text": "The registered owner or operator of the aircraft."
    }
   ],
   "correctOptionId": "D",
@@ -2581,12 +2581,12 @@
     "text": "For 90 days only."
    },
    {
-    "id": "B",
-    "text": "Until the work is repeated or superseded by other work, or for 1 year after the work is performed."
-   },
-   {
     "id": "C",
     "text": "Forever, with no exceptions of any kind."
+   },
+   {
+    "id": "B",
+    "text": "Until the work is repeated or superseded by other work, or for 1 year after the work is performed."
    },
    {
     "id": "D",
@@ -2648,16 +2648,16 @@
   "stem": "When an aircraft is SOLD, which records must the previous owner transfer to the new owner under section 91.419?",
   "options": [
    {
+    "id": "C",
+    "text": "The records specified in 91.417(a)(2) - including total time in service of the airframe, engines and propellers, the status of life-limited parts, time since overhaul, inspection status, and AD compliance status."
+   },
+   {
     "id": "A",
     "text": "No records need to transfer; the new owner starts fresh."
    },
    {
     "id": "B",
     "text": "Only the aircraft registration certificate."
-   },
-   {
-    "id": "C",
-    "text": "The records specified in 91.417(a)(2) - including total time in service of the airframe, engines and propellers, the status of life-limited parts, time since overhaul, inspection status, and AD compliance status."
    },
    {
     "id": "D",
@@ -2719,12 +2719,12 @@
   "stem": "A mechanic reproduces a maintenance record to make a falsified copy for a buyer. Which Part 43 rule is directly violated?",
   "options": [
    {
-    "id": "A",
-    "text": "Section 43.12, which prohibits falsification, reproduction for a fraudulent purpose, or alteration of maintenance records required by Part 43."
-   },
-   {
     "id": "B",
     "text": "Section 43.13, which deals with performance methods."
+   },
+   {
+    "id": "A",
+    "text": "Section 43.12, which prohibits falsification, reproduction for a fraudulent purpose, or alteration of maintenance records required by Part 43."
    },
    {
     "id": "C",
@@ -2798,12 +2798,12 @@
     "text": "The last mechanic to sign a logbook entry."
    },
    {
-    "id": "C",
-    "text": "The aircraft insurer."
-   },
-   {
     "id": "D",
     "text": "The owner or operator of the aircraft."
+   },
+   {
+    "id": "C",
+    "text": "The aircraft insurer."
    }
   ],
   "correctOptionId": "D",
@@ -2940,12 +2940,12 @@
     "text": "Every 24 calendar months; any pilot may perform it."
    },
    {
-    "id": "C",
-    "text": "Within the preceding 12 calendar months; it may be performed by an Inspection Authorization holder, an appropriately rated repair station, or the manufacturer, as authorized by Part 43."
-   },
-   {
     "id": "D",
     "text": "Within the preceding 12 calendar months; any certificated mechanic may perform it."
+   },
+   {
+    "id": "C",
+    "text": "Within the preceding 12 calendar months; it may be performed by an Inspection Authorization holder, an appropriately rated repair station, or the manufacturer, as authorized by Part 43."
    }
   ],
   "correctOptionId": "C",
@@ -3003,16 +3003,16 @@
   "stem": "Under section 91.407, after maintenance or alteration, when may the aircraft be OPERATED?",
   "options": [
    {
-    "id": "A",
-    "text": "Only after it has been approved for return to service by an authorized person and the required maintenance record entry has been made."
-   },
-   {
     "id": "B",
     "text": "Immediately after the work is finished, before any approval or entry."
    },
    {
     "id": "C",
     "text": "After the owner verbally agrees the work looks complete."
+   },
+   {
+    "id": "A",
+    "text": "Only after it has been approved for return to service by an authorized person and the required maintenance record entry has been made."
    },
    {
     "id": "D",
@@ -3078,16 +3078,16 @@
     "text": "Nothing further is ever required."
    },
    {
+    "id": "D",
+    "text": "An appropriately rated pilot holding at least a private pilot certificate must fly the aircraft to determine it is satisfactory for safe flight, and the flight must be recorded in the aircraft records."
+   },
+   {
     "id": "B",
     "text": "The aircraft must be ferried to the manufacturer."
    },
    {
     "id": "C",
     "text": "Passengers may be carried on the check flight to observe."
-   },
-   {
-    "id": "D",
-    "text": "An appropriately rated pilot holding at least a private pilot certificate must fly the aircraft to determine it is satisfactory for safe flight, and the flight must be recorded in the aircraft records."
    }
   ],
   "correctOptionId": "D",
@@ -3149,12 +3149,12 @@
     "text": "Each within the preceding 12 calendar months."
    },
    {
-    "id": "B",
-    "text": "Each within the preceding 24 calendar months."
-   },
-   {
     "id": "C",
     "text": "Each at every annual inspection regardless of date."
+   },
+   {
+    "id": "B",
+    "text": "Each within the preceding 24 calendar months."
    },
    {
     "id": "D",
@@ -3224,12 +3224,12 @@
     "text": "An AD is a manufacturer's marketing bulletin."
    },
    {
-    "id": "C",
-    "text": "An AD is a legally enforceable regulation; no person may operate a product to which an AD applies except in accordance with the AD."
-   },
-   {
     "id": "D",
     "text": "An AD applies only if the owner purchased the aircraft new."
+   },
+   {
+    "id": "C",
+    "text": "An AD is a legally enforceable regulation; no person may operate a product to which an AD applies except in accordance with the AD."
    }
   ],
   "correctOptionId": "C",
@@ -3429,12 +3429,12 @@
   "stem": "What is the status of an FAA Advisory Circular (AC) such as AC 43.13-1, Acceptable Methods, Techniques, and Practices?",
   "options": [
    {
-    "id": "A",
-    "text": "An AC has the same legal force as a regulation in all cases."
-   },
-   {
     "id": "B",
     "text": "An AC is not regulatory by itself, but it describes a method acceptable to the FAA; AC 43.13-1 data is acceptable for minor repairs/alterations and becomes approved data for major work only when specifically approved for that use."
+   },
+   {
+    "id": "A",
+    "text": "An AC has the same legal force as a regulation in all cases."
    },
    {
     "id": "C",
@@ -3504,12 +3504,12 @@
     "text": "Any Advisory Circular, used on its own."
    },
    {
-    "id": "B",
-    "text": "The aircraft owner's written instruction."
-   },
-   {
     "id": "C",
     "text": "A Supplemental Type Certificate (STC) or other FAA-approved data (such as data approved on Form 337 by an authorized FAA representative/DER) - acceptable data alone is not enough for a major alteration."
+   },
+   {
+    "id": "B",
+    "text": "The aircraft owner's written instruction."
    },
    {
     "id": "D",

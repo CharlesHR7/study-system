@@ -29,12 +29,12 @@
     "text": "Blades flap as a pair on a single teetering hinge."
    },
    {
-    "id": "C",
-    "text": "Blades bend but have no hinges at all."
-   },
-   {
     "id": "D",
     "text": "Each blade can flap up and down, lead and lag in the plane of rotation, and feather (change pitch) about its own axis."
+   },
+   {
+    "id": "C",
+    "text": "Blades bend but have no hinges at all."
    }
   ],
   "correctOptionId": "D",
@@ -167,12 +167,12 @@
     "text": "It uses a teetering hinge like a semirigid system."
    },
    {
-    "id": "B",
-    "text": "It cannot change blade pitch."
-   },
-   {
     "id": "C",
     "text": "It has no flapping or lead-lag hinges; blade motions are accommodated by flexing of the blades and hub structure (feathering bearings are still provided)."
+   },
+   {
+    "id": "B",
+    "text": "It cannot change blade pitch."
    },
    {
     "id": "D",
@@ -234,12 +234,12 @@
   "stem": "What is the purpose of the helicopter's antitorque system?",
   "options": [
    {
-    "id": "A",
-    "text": "To add lift during a hover."
-   },
-   {
     "id": "B",
     "text": "To counteract the torque reaction of the main rotor and provide directional (yaw) control."
+   },
+   {
+    "id": "A",
+    "text": "To add lift during a hover."
    },
    {
     "id": "C",
@@ -305,16 +305,16 @@
   "stem": "How does a Fenestron antitorque system differ from a conventional tail rotor?",
   "options": [
    {
-    "id": "A",
-    "text": "It uses a multi-blade fan enclosed in a duct (shroud) built into the tail fin, instead of an exposed two-blade rotor."
-   },
-   {
     "id": "B",
     "text": "It has no rotating parts and uses only bleed air."
    },
    {
     "id": "C",
     "text": "It is mounted at the end of the main rotor mast."
+   },
+   {
+    "id": "A",
+    "text": "It uses a multi-blade fan enclosed in a duct (shroud) built into the tail fin, instead of an exposed two-blade rotor."
    },
    {
     "id": "D",
@@ -451,16 +451,16 @@
     "text": "It increases rotor RPM above engine RPM for efficiency."
    },
    {
+    "id": "D",
+    "text": "It reduces engine RPM to the much lower main rotor RPM and drives the rotor mast, tail rotor drive, and accessories such as generators and hydraulic pumps."
+   },
+   {
     "id": "B",
     "text": "It converts reciprocating motion to rotary motion."
    },
    {
     "id": "C",
     "text": "It stores rotational energy for autorotation landings."
-   },
-   {
-    "id": "D",
-    "text": "It reduces engine RPM to the much lower main rotor RPM and drives the rotor mast, tail rotor drive, and accessories such as generators and hydraulic pumps."
    }
   ],
   "correctOptionId": "D",
@@ -522,16 +522,16 @@
     "text": "Because they are made of wood that rots within weeks outdoors."
    },
    {
-    "id": "B",
-    "text": "They are precision, fatigue-limited airfoils whose balance, surface condition, and structural integrity directly affect vibration and safety; damage or improper storage can warp or degrade them."
-   },
-   {
     "id": "C",
     "text": "Because their paint color determines their balance."
    },
    {
     "id": "D",
     "text": "Because stored blades lose their pitch setting permanently."
+   },
+   {
+    "id": "B",
+    "text": "They are precision, fatigue-limited airfoils whose balance, surface condition, and structural integrity directly affect vibration and safety; damage or improper storage can warp or degrade them."
    }
   ],
   "correctOptionId": "B",
@@ -589,12 +589,12 @@
   "stem": "What is dissymmetry of lift in forward flight?",
   "options": [
    {
-    "id": "A",
-    "text": "The advancing blade experiences higher relative airflow (and more lift) than the retreating blade, because of the helicopter's forward speed adding to one side and subtracting from the other."
-   },
-   {
     "id": "B",
     "text": "The left side of the disc always makes more lift than the right in a hover."
+   },
+   {
+    "id": "A",
+    "text": "The advancing blade experiences higher relative airflow (and more lift) than the retreating blade, because of the helicopter's forward speed adding to one side and subtracting from the other."
    },
    {
     "id": "C",
@@ -664,12 +664,12 @@
     "text": "Both blades flap up together to shed excess lift."
    },
    {
-    "id": "B",
-    "text": "The retreating blade flaps up to reduce its angle of attack further."
-   },
-   {
     "id": "C",
     "text": "The advancing blade flaps up, decreasing its angle of attack, and the retreating blade flaps down, increasing its angle of attack, equalizing lift across the disc."
+   },
+   {
+    "id": "B",
+    "text": "The retreating blade flaps up to reduce its angle of attack further."
    },
    {
     "id": "D",
@@ -735,12 +735,12 @@
     "text": "The lift gained only at maximum cruise speed."
    },
    {
-    "id": "B",
-    "text": "The improved rotor efficiency, felt as extra lift, that occurs as the helicopter moves from a hover into forward flight (roughly 16-24 knots) and the rotor works in cleaner, more horizontal airflow."
-   },
-   {
     "id": "C",
     "text": "Lift produced by the tail rotor in forward flight."
+   },
+   {
+    "id": "B",
+    "text": "The improved rotor efficiency, felt as extra lift, that occurs as the helicopter moves from a hover into forward flight (roughly 16-24 knots) and the rotor works in cleaner, more horizontal airflow."
    },
    {
     "id": "D",
@@ -802,10 +802,6 @@
   "stem": "What is the difference between hovering in ground effect (IGE) and out of ground effect (OGE)?",
   "options": [
    {
-    "id": "A",
-    "text": "IGE hover, within about one rotor diameter of the surface, needs less power because the surface restricts induced flow and reduces induced drag; OGE hover needs more power for the same weight."
-   },
-   {
     "id": "B",
     "text": "OGE hover needs less power because there is no surface interference."
    },
@@ -816,6 +812,10 @@
    {
     "id": "D",
     "text": "Ground effect only applies to fixed-wing aircraft."
+   },
+   {
+    "id": "A",
+    "text": "IGE hover, within about one rotor diameter of the surface, needs less power because the surface restricts induced flow and reduces induced drag; OGE hover needs more power for the same weight."
    }
   ],
   "correctOptionId": "A",
@@ -1086,16 +1086,16 @@
   "stem": "What is the Coriolis effect on a helicopter rotor, and how is it accommodated?",
   "options": [
    {
+    "id": "C",
+    "text": "As blades flap, their center of mass moves in and out, tending to speed up and slow down each blade (conservation of angular momentum); lead-lag hinges or blade flexing accommodate these hunting motions."
+   },
+   {
     "id": "A",
     "text": "It is the tendency of the fuselage to drift sideways in a hover."
    },
    {
     "id": "B",
     "text": "It causes the compass to deviate in the rotor's magnetic field."
-   },
-   {
-    "id": "C",
-    "text": "As blades flap, their center of mass moves in and out, tending to speed up and slow down each blade (conservation of angular momentum); lead-lag hinges or blade flexing accommodate these hunting motions."
    },
    {
     "id": "D",
@@ -1161,16 +1161,16 @@
     "text": "The tendency to climb when forward speed increases through ETL."
    },
    {
-    "id": "B",
-    "text": "The helicopter's tendency to drift in the direction of tail rotor thrust (sideways in a hover), counteracted by rigging/design tilt of the main rotor or by the pilot holding slight lateral cyclic."
-   },
-   {
     "id": "C",
     "text": "The tendency of the nose to yaw left when power is applied."
    },
    {
     "id": "D",
     "text": "Drift caused by a mis-rigged collective."
+   },
+   {
+    "id": "B",
+    "text": "The helicopter's tendency to drift in the direction of tail rotor thrust (sideways in a hover), counteracted by rigging/design tilt of the main rotor or by the pilot holding slight lateral cyclic."
    }
   ],
   "correctOptionId": "B",
@@ -1374,12 +1374,12 @@
     "text": "It drives the tail rotor through the tail boom."
    },
    {
-    "id": "B",
-    "text": "It supports the main transmission on the airframe."
-   },
-   {
     "id": "C",
     "text": "It transfers stationary control inputs from the cockpit into rotating pitch changes at the blades, through its non-rotating and rotating rings connected by pitch links."
+   },
+   {
+    "id": "B",
+    "text": "It supports the main transmission on the airframe."
    },
    {
     "id": "D",
@@ -1441,12 +1441,12 @@
   "stem": "On helicopters without a full governor, what does the throttle correlator do as the collective is raised?",
   "options": [
    {
-    "id": "A",
-    "text": "It decreases throttle to prevent overspeed when climbing."
-   },
-   {
     "id": "B",
     "text": "It automatically increases throttle (engine power) in coordination with the collective increase, helping maintain rotor RPM."
+   },
+   {
+    "id": "A",
+    "text": "It decreases throttle to prevent overspeed when climbing."
    },
    {
     "id": "C",
@@ -1520,12 +1520,12 @@
     "text": "Engine throttle position."
    },
    {
-    "id": "C",
-    "text": "The angle of the horizontal stabilizer."
-   },
-   {
     "id": "D",
     "text": "Tail rotor blade pitch (or equivalent yaw control), changing antitorque thrust to point the nose left or right."
+   },
+   {
+    "id": "C",
+    "text": "The angle of the horizontal stabilizer."
    }
   ],
   "correctOptionId": "D",
@@ -1583,12 +1583,12 @@
   "stem": "What is blade tracking, and what does the flag-and-pole (or modern electronic) method check?",
   "options": [
    {
-    "id": "A",
-    "text": "Tracking checks that all blade tips follow the same path (tip plane) in flight; the flag-and-pole method marks each blade tip's height on a target so out-of-track blades can be identified and adjusted."
-   },
-   {
     "id": "B",
     "text": "It checks that blade serial numbers match the hub positions."
+   },
+   {
+    "id": "A",
+    "text": "Tracking checks that all blade tips follow the same path (tip plane) in flight; the flag-and-pole method marks each blade tip's height on a target so out-of-track blades can be identified and adjusted."
    },
    {
     "id": "C",
@@ -1654,16 +1654,16 @@
   "stem": "A helicopter develops a strong low-frequency, once-per-revolution vertical vibration. Which cause is most likely?",
   "options": [
    {
+    "id": "C",
+    "text": "A rotor out of track or out of balance — a blade not following the same tip path or a mass imbalance in the rotating system."
+   },
+   {
     "id": "A",
     "text": "A high-frequency engine accessory failure."
    },
    {
     "id": "B",
     "text": "A mis-rigged throttle correlator."
-   },
-   {
-    "id": "C",
-    "text": "A rotor out of track or out of balance — a blade not following the same tip path or a mass imbalance in the rotating system."
    },
    {
     "id": "D",
@@ -1729,16 +1729,16 @@
     "text": "By the color of the warning placard displayed."
    },
    {
-    "id": "B",
-    "text": "By frequency — low (main rotor, per-revolution), medium (engine/fans, several per revolution), and high (turbine/accessory, very high frequency) — which points the mechanic to the source system."
-   },
-   {
     "id": "C",
     "text": "By whether they occur on Tuesdays or weekends."
    },
    {
     "id": "D",
     "text": "Only by pilot opinion, with no measurement possible."
+   },
+   {
+    "id": "B",
+    "text": "By frequency — low (main rotor, per-revolution), medium (engine/fans, several per revolution), and high (turbine/accessory, very high frequency) — which points the mechanic to the source system."
    }
   ],
   "correctOptionId": "B",

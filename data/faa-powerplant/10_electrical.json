@@ -92,12 +92,12 @@
     "stem": "A series-wound DC generator is never used as an aircraft generator because",
     "options": [
       {
-        "id": "A",
-        "text": "it cannot produce more than 6 volts."
-      },
-      {
         "id": "B",
         "text": "its voltage regulation is very poor: as load current increases, field current increases with it, so output voltage rises with load and falls when load decreases."
+      },
+      {
+        "id": "A",
+        "text": "it cannot produce more than 6 volts."
       },
       {
         "id": "C",
@@ -171,12 +171,12 @@
         "text": "output voltage stays perfectly constant at all loads."
       },
       {
-        "id": "C",
-        "text": "all external-circuit current passes only through the armature winding, and an increase in load causes output voltage to decrease while a decrease in load makes it increase."
-      },
-      {
         "id": "D",
         "text": "the field current rises in direct proportion to load current."
+      },
+      {
+        "id": "C",
+        "text": "all external-circuit current passes only through the armature winding, and an increase in load causes output voltage to decrease while a decrease in load makes it increase."
       }
     ],
     "correctOptionId": "C",
@@ -238,16 +238,16 @@
         "text": "aircraft batteries are rated 14 and 28 volts."
       },
       {
+        "id": "D",
+        "text": "the generator output must be slightly higher than the battery it charges — 14 volts for a 12-volt battery system and 28 volts for a 24-volt battery system — and its power rating is the maximum amperes it can safely supply, as stamped on its nameplate."
+      },
+      {
         "id": "B",
         "text": "14 and 28 volts are the voltages of the starter motors."
       },
       {
         "id": "C",
         "text": "regulations fix all aircraft buses at exactly 14.0 or 28.0 volts at all times."
-      },
-      {
-        "id": "D",
-        "text": "the generator output must be slightly higher than the battery it charges — 14 volts for a 12-volt battery system and 28 volts for a 24-volt battery system — and its power rating is the maximum amperes it can safely supply, as stamped on its nameplate."
       }
     ],
     "correctOptionId": "D",
@@ -305,16 +305,16 @@
     "stem": "The external circuit powered by an aircraft generator exists to",
     "options": [
       {
-        "id": "A",
-        "text": "charge the aircraft battery and supply power to all electrical equipment in use on the aircraft."
-      },
-      {
         "id": "B",
         "text": "excite the generator's own field winding only."
       },
       {
         "id": "C",
         "text": "drive the starter during engine starting."
+      },
+      {
+        "id": "A",
+        "text": "charge the aircraft battery and supply power to all electrical equipment in use on the aircraft."
       },
       {
         "id": "D",
@@ -380,16 +380,16 @@
         "text": "its voltage doubles compared with a shunt generator."
       },
       {
-        "id": "B",
-        "text": "its output stays relatively constant even as the load changes, combining the characteristics of the series and shunt arrangements."
-      },
-      {
         "id": "C",
         "text": "it can operate without a voltage regulator in all installations."
       },
       {
         "id": "D",
         "text": "its output rises steeply with load like a series generator."
+      },
+      {
+        "id": "B",
+        "text": "its output stays relatively constant even as the load changes, combining the characteristics of the series and shunt arrangements."
       }
     ],
     "correctOptionId": "B",
@@ -451,12 +451,12 @@
         "text": "coming-in speed about 500 rpm, driven at crankshaft speed."
       },
       {
-        "id": "B",
-        "text": "coming-in speed about 3,000 rpm, driven at twice crankshaft speed."
-      },
-      {
         "id": "C",
         "text": "coming-in speed about 1,500 rpm — the speed at which it begins to produce normal voltage — with the drive geared to turn the generator about 1-1/8 to 1-1/2 times engine crankshaft speed."
+      },
+      {
+        "id": "B",
+        "text": "coming-in speed about 3,000 rpm, driven at twice crankshaft speed."
       },
       {
         "id": "D",
@@ -522,16 +522,16 @@
         "text": "the wrong rotation prevents the armature from turning."
       },
       {
+        "id": "D",
+        "text": "using a generator with the wrong rotation reverses the polarity of its output voltage; the rotation is stamped on the data plate."
+      },
+      {
         "id": "B",
         "text": "rotation only affects the cooling fan direction, not the output."
       },
       {
         "id": "C",
         "text": "rotation is interchangeable on all DC generators."
-      },
-      {
-        "id": "D",
-        "text": "using a generator with the wrong rotation reverses the polarity of its output voltage; the rotation is stamped on the data plate."
       }
     ],
     "correctOptionId": "D",
@@ -589,16 +589,16 @@
     "stem": "The output of a shunt generator can be controlled with a rheostat in series with the field windings:",
     "options": [
       {
-        "id": "A",
-        "text": "increasing field-circuit resistance reduces field current and therefore reduces generated voltage; decreasing the resistance raises field current and output. In the aircraft, an automatic voltage regulator replaces the hand rheostat."
-      },
-      {
         "id": "B",
         "text": "increasing field resistance raises output voltage."
       },
       {
         "id": "C",
         "text": "the rheostat controls output by wasting armature current."
+      },
+      {
+        "id": "A",
+        "text": "increasing field-circuit resistance reduces field current and therefore reduces generated voltage; decreasing the resistance raises field current and output. In the aircraft, an automatic voltage regulator replaces the hand rheostat."
       },
       {
         "id": "D",
@@ -660,12 +660,12 @@
     "stem": "When replacing a generator, the data plate governs selection because it carries",
     "options": [
       {
-        "id": "A",
-        "text": "only the manufacturer's serial number and date."
-      },
-      {
         "id": "B",
         "text": "the generator's voltage and power (ampere) ratings and performance data, and may also stamp the direction of rotation."
+      },
+      {
+        "id": "A",
+        "text": "only the manufacturer's serial number and date."
       },
       {
         "id": "C",
@@ -739,12 +739,12 @@
         "text": "50 percent of rated output in all cases."
       },
       {
-        "id": "C",
-        "text": "80 percent of the total rated generator output capacity — so a single 100-ampere generator should carry no more than about 80 amperes of continuous load (100 x 0.80 = 80), and with paralleled generators the combined rating is used."
-      },
-      {
         "id": "D",
         "text": "120 percent for continuous loads, since peaks are allowed."
+      },
+      {
+        "id": "C",
+        "text": "80 percent of the total rated generator output capacity — so a single 100-ampere generator should carry no more than about 80 amperes of continuous load (100 x 0.80 = 80), and with paralleled generators the combined rating is used."
       }
     ],
     "correctOptionId": "C",
@@ -806,16 +806,16 @@
         "text": "redlining the ammeter at 100 percent of rating."
       },
       {
+        "id": "D",
+        "text": "watching that the ammeter does not read discharge (except for short intermittent loads such as gear and flap operation) while a bus voltmeter stays at system voltage — together these show the generator or alternator is not overloaded."
+      },
+      {
         "id": "B",
         "text": "checking that the voltmeter rises steadily with load."
       },
       {
         "id": "C",
         "text": "disconnecting the battery in flight to test the generator."
-      },
-      {
-        "id": "D",
-        "text": "watching that the ammeter does not read discharge (except for short intermittent loads such as gear and flap operation) while a bus voltmeter stays at system voltage — together these show the generator or alternator is not overloaded."
       }
     ],
     "correctOptionId": "D",
@@ -870,10 +870,6 @@
     "stem": "DC generator voltage is controlled by",
     "options": [
       {
-        "id": "A",
-        "text": "regulating the strength of the field current — the method used to hold generator voltage at its regulated value."
-      },
-      {
         "id": "B",
         "text": "throttling engine rpm to the generator."
       },
@@ -884,6 +880,10 @@
       {
         "id": "D",
         "text": "varying the load resistance on the bus."
+      },
+      {
+        "id": "A",
+        "text": "regulating the strength of the field current — the method used to hold generator voltage at its regulated value."
       }
     ],
     "correctOptionId": "A",
@@ -941,12 +941,12 @@
     "stem": "On the aircraft, the automatic device that takes over the field rheostat's job is",
     "options": [
       {
-        "id": "A",
-        "text": "the reverse-current relay acting alone."
-      },
-      {
         "id": "B",
         "text": "the voltage regulator, whose operation is one of the items checked during generator system inspection."
+      },
+      {
+        "id": "A",
+        "text": "the reverse-current relay acting alone."
       },
       {
         "id": "C",
@@ -1012,16 +1012,16 @@
     "stem": "The voltage drop in the main power cables from the generation source or battery to the bus must not exceed",
     "options": [
       {
+        "id": "C",
+        "text": "2 percent of the regulated voltage while the generator carries rated current (or the battery discharges at the 5-minute rate)."
+      },
+      {
         "id": "A",
         "text": "10 percent of the regulated voltage."
       },
       {
         "id": "B",
         "text": "2 volts regardless of system voltage."
-      },
-      {
-        "id": "C",
-        "text": "2 percent of the regulated voltage while the generator carries rated current (or the battery discharges at the 5-minute rate)."
       },
       {
         "id": "D",
@@ -1091,12 +1091,12 @@
         "text": "28 - 24 = 4 volts, the difference from battery voltage."
       },
       {
-        "id": "C",
-        "text": "a fixed 0.56 volt for every system voltage."
-      },
-      {
         "id": "D",
         "text": "28 x 0.02 = 0.56 volt; for a 14-volt system the same rule gives 14 x 0.02 = 0.28 volt."
+      },
+      {
+        "id": "C",
+        "text": "a fixed 0.56 volt for every system voltage."
       }
     ],
     "correctOptionId": "D",
@@ -1154,12 +1154,12 @@
     "stem": "A satisfactory resistance for the current return path is verified when",
     "options": [
       {
-        "id": "A",
-        "text": "a measurement shows 0.005 ohm or less from the ground point of the generator or battery to the ground terminal of any electrical device — or, alternatively, when a voltage-drop check across the circuit stays within the manufacturer's limit with input voltage held constant."
-      },
-      {
         "id": "B",
         "text": "the structure return path measures exactly zero ohms."
+      },
+      {
+        "id": "A",
+        "text": "a measurement shows 0.005 ohm or less from the ground point of the generator or battery to the ground terminal of any electrical device — or, alternatively, when a voltage-drop check across the circuit stays within the manufacturer's limit with input voltage held constant."
       },
       {
         "id": "C",
@@ -1221,12 +1221,12 @@
     "stem": "When two or more generators operate in parallel and one generator or engine fails, protection against sudden overload requires",
     "options": [
       {
-        "id": "A",
-        "text": "nothing, because the battery absorbs the difference indefinitely."
-      },
-      {
         "id": "B",
         "text": "a quick load-reduction system, or a specified procedure that reduces total load to within the rated capacity of the remaining operable generator(s), whenever the connected load can exceed one generator's rating."
+      },
+      {
+        "id": "A",
+        "text": "nothing, because the battery absorbs the difference indefinitely."
       },
       {
         "id": "C",
@@ -1293,12 +1293,12 @@
         "text": "any load may discharge the battery as long as it recharges on the ground."
       },
       {
-        "id": "B",
-        "text": "the battery may be discharged whenever the generator is at full load."
-      },
-      {
         "id": "C",
         "text": "short intermittent loads — such as a radio transmitter, landing gear motor, or similar devices — may place brief demands on the battery."
+      },
+      {
+        "id": "B",
+        "text": "the battery may be discharged whenever the generator is at full load."
       },
       {
         "id": "D",
@@ -1365,12 +1365,12 @@
         "text": "the battery alone can carry the added load for one flight."
       },
       {
-        "id": "C",
-        "text": "a placard is installed, which by itself authorizes the increase."
-      },
-      {
         "id": "D",
         "text": "the new total — previous maximum load plus the added load — does not exceed the rated limits of the existing wires, cables, and circuit protection devices, as well as the generator or alternator output ratings prescribed by the manufacturer."
+      },
+      {
+        "id": "C",
+        "text": "a placard is installed, which by itself authorizes the increase."
       }
     ],
     "correctOptionId": "D",
@@ -1425,12 +1425,12 @@
     "stem": "A general inspection of an installed DC generator includes checking",
     "options": [
       {
-        "id": "A",
-        "text": "security of mounting, condition of electrical connections, dirt and oil inside the generator (checking engine oil seals if oil is present, and blowing dirt out with compressed air), brush condition, generator operation, and voltage regulator operation."
-      },
-      {
         "id": "B",
         "text": "only the output voltage at the bus."
+      },
+      {
+        "id": "A",
+        "text": "security of mounting, condition of electrical connections, dirt and oil inside the generator (checking engine oil seals if oil is present, and blowing dirt out with compressed air), brush condition, generator operation, and voltage regulator operation."
       },
       {
         "id": "C",
@@ -1500,16 +1500,16 @@
         "text": "rubbing emery cloth back and forth under the brush in both directions."
       },
       {
-        "id": "B",
-        "text": "sliding extra-fine 000 (or finer) sandpaper under the lifted brush, rough side toward the brush, and pulling it in the direction of armature rotation, lifting the brush for the return stroke so sanding occurs only in the direction of rotation."
-      },
-      {
         "id": "C",
         "text": "pulling the sandpaper against rotation to cut faster."
       },
       {
         "id": "D",
         "text": "pressing the brush harder with extra spring tension while running."
+      },
+      {
+        "id": "B",
+        "text": "sliding extra-fine 000 (or finer) sandpaper under the lifted brush, rough side toward the brush, and pulling it in the direction of armature rotation, lifting the brush for the return stroke so sanding occurs only in the direction of rotation."
       }
     ],
     "correctOptionId": "B",
@@ -1567,16 +1567,16 @@
     "stem": "Emery cloth must never be used for seating brushes or smoothing commutators because",
     "options": [
       {
+        "id": "C",
+        "text": "it contains conductive materials that cause arcing between the brushes and commutator bars."
+      },
+      {
         "id": "A",
         "text": "it is too coarse and would scratch the carbon."
       },
       {
         "id": "B",
         "text": "it leaves an insulating film that blocks current."
-      },
-      {
-        "id": "C",
-        "text": "it contains conductive materials that cause arcing between the brushes and commutator bars."
       },
       {
         "id": "D",
@@ -1709,10 +1709,6 @@
     "stem": "Circuit protection devices for aircraft conductors must be selected and placed so that",
     "options": [
       {
-        "id": "A",
-        "text": "fuses or circuit breakers sit as close as possible to the electrical power source bus, and the device opens the circuit before the conductor emits smoke, with its time/current characteristic falling below that of the associated conductor."
-      },
-      {
         "id": "B",
         "text": "the breaker rating equals the conductor's smoke point exactly."
       },
@@ -1723,6 +1719,10 @@
       {
         "id": "D",
         "text": "automatic-reset breakers are preferred for unattended circuits."
+      },
+      {
+        "id": "A",
+        "text": "fuses or circuit breakers sit as close as possible to the electrical power source bus, and the device opens the circuit before the conductor emits smoke, with its time/current characteristic falling below that of the associated conductor."
       }
     ],
     "correctOptionId": "A",
@@ -1781,12 +1781,12 @@
         "text": "12 AWG: 20 A breaker or 15 A fuse; 20 AWG: 10 A breaker or 10 A fuse."
       },
       {
-        "id": "B",
-        "text": "12 AWG: 30 A circuit breaker or 20 A fuse; 20 AWG: 7.5 A circuit breaker or 5 A fuse."
-      },
-      {
         "id": "C",
         "text": "12 AWG: 40 A breaker or 30 A fuse; 20 AWG: 5 A breaker or 5 A fuse."
+      },
+      {
+        "id": "B",
+        "text": "12 AWG: 30 A circuit breaker or 20 A fuse; 20 AWG: 7.5 A circuit breaker or 5 A fuse."
       },
       {
         "id": "D",
@@ -1927,12 +1927,12 @@
         "text": "relay contacts never need derating for motor or lamp loads."
       },
       {
-        "id": "C",
-        "text": "relays are used only where weight does not matter."
-      },
-      {
         "id": "D",
         "text": "a relay is an electrically operated switch and is subject to dropout under low system voltage conditions, and the switch contact-rating/derating discussion generally applies to relay contacts as well."
+      },
+      {
+        "id": "C",
+        "text": "relays are used only where weight does not matter."
       }
     ],
     "correctOptionId": "D",

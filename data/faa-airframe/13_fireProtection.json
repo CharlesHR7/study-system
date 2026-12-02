@@ -21,12 +21,12 @@
     "stem": "A fire involving flammable liquids, petroleum oils, greases, solvents, and flammable gases is classified as a",
     "options": [
       {
-        "id": "A",
-        "text": "Class A fire."
-      },
-      {
         "id": "B",
         "text": "Class B fire."
+      },
+      {
+        "id": "A",
+        "text": "Class A fire."
       },
       {
         "id": "C",
@@ -92,6 +92,10 @@
     "stem": "A thermal switch (thermoswitch) fire detection system warns of fire when",
     "options": [
       {
+        "id": "D",
+        "text": "a heat-sensitive switch closes at a set temperature, completing the circuit to the warning light; the switches are wired in parallel with each other and in series with the light."
+      },
+      {
         "id": "A",
         "text": "the rate of temperature rise generates a voltage in a dissimilar-metal junction."
       },
@@ -102,10 +106,6 @@
       {
         "id": "C",
         "text": "smoke particles refract light onto a photoelectric cell."
-      },
-      {
-        "id": "D",
-        "text": "a heat-sensitive switch closes at a set temperature, completing the circuit to the warning light; the switches are wired in parallel with each other and in series with the light."
       }
     ],
     "correctOptionId": "D",
@@ -167,16 +167,16 @@
         "text": "uses no electrical power from the aircraft."
       },
       {
-        "id": "B",
-        "text": "provides more complete coverage of the hazard area than spot-type detectors and survives the harsh turbofan environment."
-      },
-      {
         "id": "C",
         "text": "detects smoke in cargo compartments better than any other system."
       },
       {
         "id": "D",
         "text": "requires no testing provision in the flight deck."
+      },
+      {
+        "id": "B",
+        "text": "provides more complete coverage of the hazard area than spot-type detectors and survives the harsh turbofan environment."
       }
     ],
     "correctOptionId": "B",
@@ -242,12 +242,12 @@
         "text": "two wires embedded in a thermistor core change the loop's total resistance to ground."
       },
       {
-        "id": "C",
-        "text": "the resistance of the thermally sensitive eutectic salt packing drops sharply, letting current flow between the outer Inconel sheath and the nickel center conductor."
-      },
-      {
         "id": "D",
         "text": "a hot junction generates millivoltage that closes a sensitive relay."
+      },
+      {
+        "id": "C",
+        "text": "the resistance of the thermally sensitive eutectic salt packing drops sharply, letting current flow between the outer Inconel sheath and the nickel center conductor."
       }
     ],
     "correctOptionId": "C",
@@ -305,12 +305,12 @@
     "stem": "A thermocouple fire warning system will NOT give a warning when an engine slowly overheats because",
     "options": [
       {
-        "id": "A",
-        "text": "it responds to rate of temperature rise — if both the hot junction and the reference junction heat at the same rate, no voltage is produced."
-      },
-      {
         "id": "B",
         "text": "its switches only close at one fixed temperature."
+      },
+      {
+        "id": "A",
+        "text": "it responds to rate of temperature rise — if both the hot junction and the reference junction heat at the same rate, no voltage is produced."
       },
       {
         "id": "C",
@@ -380,12 +380,12 @@
         "text": "the loop contains two separate elements, one set for overheat and one for fire."
       },
       {
-        "id": "B",
-        "text": "a second loop is switched in when the first reaches its limit."
-      },
-      {
         "id": "C",
         "text": "as core temperature rises, resistance to ground falls through two distinct set points — a higher resistance for overheat (with a time delay) and a lower resistance for fire."
+      },
+      {
+        "id": "B",
+        "text": "a second loop is switched in when the first reaches its limit."
       },
       {
         "id": "D",
@@ -589,6 +589,10 @@
     "stem": "Powerplant fire zones are classified by airflow. A Class C zone is an area",
     "options": [
       {
+        "id": "D",
+        "text": "of relatively low airflow, such as an engine accessory compartment separated from the power section."
+      },
+      {
         "id": "A",
         "text": "of heavy airflow past regular arrangements of similarly shaped obstructions."
       },
@@ -599,10 +603,6 @@
       {
         "id": "C",
         "text": "of heavy airflow with deeply recessed pockets where agent distribution is difficult."
-      },
-      {
-        "id": "D",
-        "text": "of relatively low airflow, such as an engine accessory compartment separated from the power section."
       }
     ],
     "correctOptionId": "D",
@@ -731,12 +731,12 @@
     "stem": "Optical flame detectors used on light turboprop and helicopter engines alarm on",
     "options": [
       {
-        "id": "A",
-        "text": "any bright light in the engine compartment."
-      },
-      {
         "id": "B",
         "text": "the specific radiation emissions of hydrocarbon flames — infrared or ultraviolet — with processing that rejects false sources such as sunlight and incandescent lights."
+      },
+      {
+        "id": "A",
+        "text": "any bright light in the engine compartment."
       },
       {
         "id": "C",
@@ -877,16 +877,16 @@
         "text": "slowly over about 3 minutes to maintain agent concentration."
       },
       {
-        "id": "B",
-        "text": "through open-end tubes, discharging the container's contents in about 1 to 2 seconds."
-      },
-      {
         "id": "C",
         "text": "only after the container pressure has been vented."
       },
       {
         "id": "D",
         "text": "through perforated tubing at cabin pressure."
+      },
+      {
+        "id": "B",
+        "text": "through open-end tubes, discharging the container's contents in about 1 to 2 seconds."
       }
     ],
     "correctOptionId": "B",
@@ -948,16 +948,16 @@
         "text": "melting when compartment temperature reaches about 170 °F."
       },
       {
+        "id": "D",
+        "text": "being electrically fired to rupture the frangible disc/diaphragm sealing the container outlet, releasing the pressurized agent."
+      },
+      {
         "id": "B",
         "text": "puncturing the container's safety relief diaphragm on overpressure."
       },
       {
         "id": "C",
         "text": "driving a pump that pressurizes the agent at discharge."
-      },
-      {
-        "id": "D",
-        "text": "being electrically fired to rupture the frangible disc/diaphragm sealing the container outlet, releasing the pressurized agent."
       }
     ],
     "correctOptionId": "D",
@@ -1015,16 +1015,16 @@
     "stem": "Carbon dioxide extinguishes a fire primarily by",
     "options": [
       {
+        "id": "C",
+        "text": "diluting the air and reducing the oxygen content so combustion is no longer supported, helped by its weight — about 1½ times as heavy as air — which lets it blanket the burning surface."
+      },
+      {
         "id": "A",
         "text": "cooling the fuel below its ignition temperature as its main effect."
       },
       {
         "id": "B",
         "text": "chemically interrupting the combustion chain reaction."
-      },
-      {
-        "id": "C",
-        "text": "diluting the air and reducing the oxygen content so combustion is no longer supported, helped by its weight — about 1½ times as heavy as air — which lets it blanket the burning surface."
       },
       {
         "id": "D",
@@ -1086,12 +1086,12 @@
     "stem": "The two discharge indicator discs on a fire extinguishing system tell maintenance different things:",
     "options": [
       {
-        "id": "A",
-        "text": "a blown red disc means the container dumped overboard through its relief fitting due to excessive heat; a blown yellow disc means the flight crew activated the system."
-      },
-      {
         "id": "B",
         "text": "red means the crew fired the system; yellow means thermal relief occurred."
+      },
+      {
+        "id": "A",
+        "text": "a blown red disc means the container dumped overboard through its relief fitting due to excessive heat; a blown yellow disc means the flight crew activated the system."
       },
       {
         "id": "C",
@@ -1157,10 +1157,6 @@
     "stem": "A two-shot extinguishing system needs a two-way check valve because it",
     "options": [
       {
-        "id": "A",
-        "text": "prevents agent from the reserve container from flowing back into the already-emptied main container instead of reaching the engine."
-      },
-      {
         "id": "B",
         "text": "keeps both containers at equal pressure during storage."
       },
@@ -1171,6 +1167,10 @@
       {
         "id": "D",
         "text": "meters the second discharge over 180 minutes."
+      },
+      {
+        "id": "A",
+        "text": "prevents agent from the reserve container from flowing back into the already-emptied main container instead of reaching the engine."
       }
     ],
     "correctOptionId": "A",
@@ -1228,10 +1228,6 @@
     "stem": "In a cargo compartment system, the dump bottles and metered bottles work together so that",
     "options": [
       {
-        "id": "A",
-        "text": "the dump bottles discharge immediately to knock down the fire, then the metered bottles discharge slowly to maintain extinguishing concentration (for up to about 180 minutes) against leakage."
-      },
-      {
         "id": "B",
         "text": "the metered bottles fire first to test the plumbing, then the dump bottles fire."
       },
@@ -1242,6 +1238,10 @@
       {
         "id": "D",
         "text": "the metered bottles recharge the dump bottles in flight."
+      },
+      {
+        "id": "A",
+        "text": "the dump bottles discharge immediately to knock down the fire, then the metered bottles discharge slowly to maintain extinguishing concentration (for up to about 180 minutes) against leakage."
       }
     ],
     "correctOptionId": "A",
@@ -1441,16 +1441,16 @@
     "stem": "When the flight crew activates an engine fire switch, in addition to arming/firing the extinguishing system the switch typically",
     "options": [
       {
-        "id": "A",
-        "text": "stops the engine by shutting off fuel, and isolates the engine from the aircraft systems."
-      },
-      {
         "id": "B",
         "text": "opens the passenger oxygen masks over the affected side."
       },
       {
         "id": "C",
         "text": "deploys the ram air turbine to power the extinguishing pumps."
+      },
+      {
+        "id": "A",
+        "text": "stops the engine by shutting off fuel, and isolates the engine from the aircraft systems."
       },
       {
         "id": "D",
@@ -1591,12 +1591,12 @@
         "text": "the color of the discharge indicator discs."
       },
       {
-        "id": "C",
-        "text": "a resistance check of the squib bridge wire alone."
-      },
-      {
         "id": "D",
         "text": "the manufacturer's date stamp on the face of the cartridge; lives of 5 years or more are typical, and checking it requires removing the electrical leads and discharge line so the plug body can be removed."
+      },
+      {
+        "id": "C",
+        "text": "a resistance check of the squib bridge wire alone."
       }
     ],
     "correctOptionId": "D",
@@ -1658,12 +1658,12 @@
         "text": "straightened carefully with hand pressure to restore the loop's shape."
       },
       {
-        "id": "B",
-        "text": "left as is — no attempt made to straighten it, because straightening sets up stresses that could cause tubing failure."
-      },
-      {
         "id": "C",
         "text": "replaced immediately, since any dent grounds the loop."
+      },
+      {
+        "id": "B",
+        "text": "left as is — no attempt made to straighten it, because straightening sets up stresses that could cause tubing failure."
       },
       {
         "id": "D",
@@ -1729,16 +1729,16 @@
         "text": "in the control unit, which must be replaced."
       },
       {
+        "id": "D",
+        "text": "in the disconnected sensing loop — inspect it for sections bent into contact with hot engine parts or worn/shorted insulation, isolating elements one by one around the loop to find the shorted section."
+      },
+      {
         "id": "B",
         "text": "a defective warning light bulb drawing excess current."
       },
       {
         "id": "C",
         "text": "moisture in the system, which always causes this symptom."
-      },
-      {
-        "id": "D",
-        "text": "in the disconnected sensing loop — inspect it for sections bent into contact with hot engine parts or worn/shorted insulation, isolating elements one by one around the loop to find the shorted section."
       }
     ],
     "correctOptionId": "D",

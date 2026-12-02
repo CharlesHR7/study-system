@@ -92,12 +92,12 @@
     "stem": "The blade face of a propeller is the",
     "options": [
       {
-        "id": "A",
-        "text": "cambered side of the blade, like the upper surface of a wing."
-      },
-      {
         "id": "B",
         "text": "flat side of the blade."
+      },
+      {
+        "id": "A",
+        "text": "cambered side of the blade, like the upper surface of a wing."
       },
       {
         "id": "C",
@@ -171,12 +171,12 @@
         "text": "thrust vector and the aircraft longitudinal axis."
       },
       {
-        "id": "C",
-        "text": "chord line (or face) of a blade section and the plane of propeller rotation."
-      },
-      {
         "id": "D",
         "text": "blade shank and the engine crankshaft centerline."
+      },
+      {
+        "id": "C",
+        "text": "chord line (or face) of a blade section and the plane of propeller rotation."
       }
     ],
     "correctOptionId": "C",
@@ -234,6 +234,10 @@
     "stem": "Geometric pitch is the distance a propeller",
     "options": [
       {
+        "id": "D",
+        "text": "should advance in one revolution if there were no slippage."
+      },
+      {
         "id": "A",
         "text": "actually advances in one revolution in flight."
       },
@@ -244,10 +248,6 @@
       {
         "id": "C",
         "text": "blade tip travels along its helical path in one revolution."
-      },
-      {
-        "id": "D",
-        "text": "should advance in one revolution if there were no slippage."
       }
     ],
     "correctOptionId": "D",
@@ -384,12 +384,12 @@
         "text": "that fits inside the hub barrel."
       },
       {
-        "id": "C",
-        "text": "farthest from the hub, generally the last 6 inches of the blade."
-      },
-      {
         "id": "D",
         "text": "where the station numbers begin at the hub centerline."
+      },
+      {
+        "id": "C",
+        "text": "farthest from the hub, generally the last 6 inches of the blade."
       }
     ],
     "correctOptionId": "C",
@@ -455,12 +455,12 @@
         "text": "bend the blades opposite the direction of rotation."
       },
       {
-        "id": "C",
-        "text": "twist the blades toward a high blade angle."
-      },
-      {
         "id": "D",
         "text": "throw the blades outward, away from the hub, and is the most dominant force on the propeller."
+      },
+      {
+        "id": "C",
+        "text": "twist the blades toward a high blade angle."
       }
     ],
     "correctOptionId": "D",
@@ -597,12 +597,12 @@
         "text": "exactly zero degrees at all speeds."
       },
       {
-        "id": "C",
-        "text": "a small positive angle, about 2 to 4 degrees."
-      },
-      {
         "id": "D",
         "text": "a negative angle in cruise flight."
+      },
+      {
+        "id": "C",
+        "text": "a small positive angle, about 2 to 4 degrees."
       }
     ],
     "correctOptionId": "C",
@@ -668,12 +668,12 @@
         "text": "effective pitch to blade angle in degrees."
       },
       {
-        "id": "C",
-        "text": "static thrust to aircraft weight."
-      },
-      {
         "id": "D",
         "text": "thrust horsepower to brake horsepower."
+      },
+      {
+        "id": "C",
+        "text": "static thrust to aircraft weight."
       }
     ],
     "correctOptionId": "D",
@@ -806,12 +806,12 @@
         "text": "126 inches, found by adding the two pitches."
       },
       {
-        "id": "B",
-        "text": "14 inches. Slip = geometric pitch - effective pitch = 70 - 56 = 14 inches."
-      },
-      {
         "id": "C",
         "text": "1.25 inches, found by dividing 70 by 56."
+      },
+      {
+        "id": "B",
+        "text": "14 inches. Slip = geometric pitch - effective pitch = 70 - 56 = 14 inches."
       },
       {
         "id": "D",
@@ -877,16 +877,16 @@
         "text": "About 32.6 inches, using only pi x R x tan(angle)."
       },
       {
+        "id": "D",
+        "text": "About 65.2 inches: GP = 2 x 3.14 x 28.5 x 0.364 = 178.98 x 0.364 = 65.15, about 65.2 inches."
+      },
+      {
         "id": "B",
         "text": "About 179 inches, stopping after 2 x pi x R."
       },
       {
         "id": "C",
         "text": "About 570 inches, using the full 57-inch radius arm twice."
-      },
-      {
-        "id": "D",
-        "text": "About 65.2 inches: GP = 2 x 3.14 x 28.5 x 0.364 = 178.98 x 0.364 = 65.15, about 65.2 inches."
       }
     ],
     "correctOptionId": "D",
@@ -1094,12 +1094,12 @@
         "text": "continuously in flight by a governor."
       },
       {
-        "id": "C",
-        "text": "only on the ground, by mechanically resetting the blades in the hub; it cannot be changed in flight."
-      },
-      {
         "id": "D",
         "text": "automatically by centrifugal flyweights as rpm changes."
+      },
+      {
+        "id": "C",
+        "text": "only on the ground, by mechanically resetting the blades in the hub; it cannot be changed in flight."
       }
     ],
     "correctOptionId": "C",
@@ -1157,10 +1157,6 @@
     "stem": "On an aircraft with a fixed-pitch propeller, the flight-deck control arrangement is that the propeller",
     "options": [
       {
-        "id": "A",
-        "text": "has no separate control and requires no in-flight adjustment; engine rpm is managed with the throttle."
-      },
-      {
         "id": "B",
         "text": "is controlled by a lever between the throttle and mixture that sets speeder spring tension."
       },
@@ -1171,6 +1167,10 @@
       {
         "id": "D",
         "text": "must be reset at each altitude change by the pilot."
+      },
+      {
+        "id": "A",
+        "text": "has no separate control and requires no in-flight adjustment; engine rpm is managed with the throttle."
       }
     ],
     "correctOptionId": "A",
@@ -1232,12 +1232,12 @@
         "text": "a higher blade angle so each revolution moves more air at low speed."
       },
       {
-        "id": "B",
-        "text": "a lower blade angle (finer pitch) so the engine can reach high rpm and develop maximum power."
-      },
-      {
         "id": "C",
         "text": "a larger diameter in every installation."
+      },
+      {
+        "id": "B",
+        "text": "a lower blade angle (finer pitch) so the engine can reach high rpm and develop maximum power."
       },
       {
         "id": "D",
@@ -1307,12 +1307,12 @@
         "text": "a rubber boot bonded from root to tip."
       },
       {
-        "id": "C",
-        "text": "a fabric covering cemented over the outer 12 or 15 inches of each finished blade, plus metal tipping."
-      },
-      {
         "id": "D",
         "text": "an internal steel spar that replaces the wood at the tip."
+      },
+      {
+        "id": "C",
+        "text": "a fabric covering cemented over the outer 12 or 15 inches of each finished blade, plus metal tipping."
       }
     ],
     "correctOptionId": "C",
@@ -1370,6 +1370,10 @@
     "stem": "Early one-piece metal propellers, compared with wood propellers, offered",
     "options": [
       {
+        "id": "D",
+        "text": "lower weight (no blade-clamping devices) and lower maintenance cost."
+      },
+      {
         "id": "A",
         "text": "higher weight because of the added clamping hardware."
       },
@@ -1380,10 +1384,6 @@
       {
         "id": "C",
         "text": "the ability to be adjusted in flight."
-      },
-      {
-        "id": "D",
-        "text": "lower weight (no blade-clamping devices) and lower maintenance cost."
       }
     ],
     "correctOptionId": "D",
@@ -1520,12 +1520,12 @@
         "text": "centrifugal force twists the blades to a finer angle."
       },
       {
-        "id": "C",
-        "text": "the relative wind direction changes with forward speed, reducing the blade sections' angle of attack and unloading the propeller so rpm rises."
-      },
-      {
         "id": "D",
         "text": "the governor opens the metering port to hold rpm."
+      },
+      {
+        "id": "C",
+        "text": "the relative wind direction changes with forward speed, reducing the blade sections' angle of attack and unloading the propeller so rpm rises."
       }
     ],
     "correctOptionId": "C",
@@ -1587,16 +1587,16 @@
         "text": "a single fixed pitch can be optimized for both by adding blade twist alone."
       },
       {
+        "id": "D",
+        "text": "one fixed-pitch propeller cannot be best at both; choosing cruise pitch sacrifices takeoff/climb efficiency and vice versa, which is the problem constant-speed propellers solve."
+      },
+      {
         "id": "B",
         "text": "increasing diameter alone restores takeoff efficiency at cruise pitch."
       },
       {
         "id": "C",
         "text": "ground-adjusting the blades before every flight segment is an approved in-operation solution."
-      },
-      {
-        "id": "D",
-        "text": "one fixed-pitch propeller cannot be best at both; choosing cruise pitch sacrifices takeoff/climb efficiency and vice versa, which is the problem constant-speed propellers solve."
       }
     ],
     "correctOptionId": "D",
@@ -1654,12 +1654,12 @@
     "stem": "During manufacture of a wood propeller, proper contour and blade angle at all stations are assured by using",
     "options": [
       {
-        "id": "A",
-        "text": "templates and bench protractors."
-      },
-      {
         "id": "B",
         "text": "the universal protractor mounted on the engine shaft only."
+      },
+      {
+        "id": "A",
+        "text": "templates and bench protractors."
       },
       {
         "id": "C",
@@ -1800,16 +1800,16 @@
         "text": "high pitch (low rpm) to move the most air per revolution."
       },
       {
+        "id": "D",
+        "text": "low pitch (high rpm) with the propeller control full forward to increase rpm."
+      },
+      {
         "id": "B",
         "text": "feather, then unfeather as the roll begins."
       },
       {
         "id": "C",
         "text": "reverse pitch to shorten the ground roll before liftoff."
-      },
-      {
-        "id": "D",
-        "text": "low pitch (high rpm) with the propeller control full forward to increase rpm."
       }
     ],
     "correctOptionId": "D",
@@ -1938,12 +1938,12 @@
     "stem": "Reverse pitch differs from normal pitch in that the blade angle is",
     "options": [
       {
-        "id": "A",
-        "text": "exactly 90 degrees, the same as feather."
-      },
-      {
         "id": "B",
         "text": "negative (about -2 to -8 degrees in the typical range shown), producing thrust opposite the normal direction."
+      },
+      {
+        "id": "A",
+        "text": "exactly 90 degrees, the same as feather."
       },
       {
         "id": "C",
@@ -2080,12 +2080,12 @@
     "stem": "In an overspeed condition, the governor flyweights",
     "options": [
       {
-        "id": "A",
-        "text": "move outward, raising the pilot valve so oil is metered to increase blade angle and slow the engine back to the set rpm."
-      },
-      {
         "id": "B",
         "text": "move inward, lowering the pilot valve to decrease blade angle."
+      },
+      {
+        "id": "A",
+        "text": "move outward, raising the pilot valve so oil is metered to increase blade angle and slow the engine back to the set rpm."
       },
       {
         "id": "C",
@@ -2155,12 +2155,12 @@
         "text": "raising the pilot valve to increase blade angle."
       },
       {
-        "id": "B",
-        "text": "letting the speeder spring force the pilot valve down, metering oil to decrease blade angle and raise engine rpm."
-      },
-      {
         "id": "C",
         "text": "dumping propeller oil to the sump so the blades feather."
+      },
+      {
+        "id": "B",
+        "text": "letting the speeder spring force the pilot valve down, metering oil to decrease blade angle and raise engine rpm."
       },
       {
         "id": "D",
@@ -2226,12 +2226,12 @@
         "text": "the pilot valve is fully raised by the flyweights."
       },
       {
-        "id": "B",
-        "text": "oil flows continuously to the propeller to hold pitch."
-      },
-      {
         "id": "C",
         "text": "flyweight centrifugal force and speeder spring force are balanced and the pilot valve neither supplies oil to nor drains oil from the propeller."
+      },
+      {
+        "id": "B",
+        "text": "oil flows continuously to the propeller to hold pitch."
       },
       {
         "id": "D",
@@ -2293,12 +2293,12 @@
     "stem": "Most Hartzell constant-speed propellers move their blades so that",
     "options": [
       {
-        "id": "A",
-        "text": "blade flyweights (centrifugal force) increase blade pitch, and governor oil pressure moves the blades toward low pitch."
-      },
-      {
         "id": "B",
         "text": "governor oil pressure increases pitch and flyweights decrease it in all models."
+      },
+      {
+        "id": "A",
+        "text": "blade flyweights (centrifugal force) increase blade pitch, and governor oil pressure moves the blades toward low pitch."
       },
       {
         "id": "C",
@@ -2368,12 +2368,12 @@
         "text": "decrease to the low-pitch stop and overspeed the engine."
       },
       {
-        "id": "B",
-        "text": "increase pitch and move toward feather, driven by the feathering spring and blade flyweights as oil drains from the hub."
-      },
-      {
         "id": "C",
         "text": "remain locked at whatever angle they held."
+      },
+      {
+        "id": "B",
+        "text": "increase pitch and move toward feather, driven by the feathering spring and blade flyweights as oil drains from the hub."
       },
       {
         "id": "D",
@@ -2510,16 +2510,16 @@
         "text": "shutting off the fuel only, with no change to propeller oil."
       },
       {
+        "id": "D",
+        "text": "moving the condition/propeller lever past the feather detent, which lets control oil drain from the propeller back to the engine sump; feathering typically takes about 3 to 10 seconds on the Hartzell-type system."
+      },
+      {
         "id": "B",
         "text": "applying governor oil pressure to drive the blades to 90 degrees."
       },
       {
         "id": "C",
         "text": "waiting for centrifugal twisting force to slowly wind the blades up over several minutes."
-      },
-      {
-        "id": "D",
-        "text": "moving the condition/propeller lever past the feather detent, which lets control oil drain from the propeller back to the engine sump; feathering typically takes about 3 to 10 seconds on the Hartzell-type system."
       }
     ],
     "correctOptionId": "D",
@@ -2577,12 +2577,12 @@
     "stem": "An unfeathering accumulator assists restarting because it",
     "options": [
       {
-        "id": "A",
-        "text": "stores compressed air to spin the engine for starting."
-      },
-      {
         "id": "B",
         "text": "stores oil pressure that can drive the blades out of feather quickly, before engine-driven governor pressure is available."
+      },
+      {
+        "id": "A",
+        "text": "stores compressed air to spin the engine for starting."
       },
       {
         "id": "C",
@@ -2648,16 +2648,16 @@
     "stem": "The governor's governing (speeder spring) range is limited - about 200 rpm in the system described - which means that",
     "options": [
       {
+        "id": "C",
+        "text": "beyond that rpm band the governor cannot maintain the selected rpm and other stops/limits (such as low-pitch stops and overspeed protection) govern behavior."
+      },
+      {
         "id": "A",
         "text": "the propeller control has only 200 rpm of travel on every aircraft ever built."
       },
       {
         "id": "B",
         "text": "engine rpm can never exceed the set rpm by any amount."
-      },
-      {
-        "id": "C",
-        "text": "beyond that rpm band the governor cannot maintain the selected rpm and other stops/limits (such as low-pitch stops and overspeed protection) govern behavior."
       },
       {
         "id": "D",
@@ -2727,12 +2727,12 @@
         "text": "dynamic balance run with an analyzer kit."
       },
       {
-        "id": "C",
-        "text": "tachometer calibration check."
-      },
-      {
         "id": "D",
         "text": "visual inspection of blades, hub, controls, and accessories for security, safety, and general condition - but a meticulous one, not a casual glance."
+      },
+      {
+        "id": "C",
+        "text": "tachometer calibration check."
       }
     ],
     "correctOptionId": "D",
@@ -2790,10 +2790,6 @@
     "stem": "Metal propeller blades are especially vulnerable because fatigue failure can start from",
     "options": [
       {
-        "id": "A",
-        "text": "stress concentration at the bottoms of sharp nicks, cuts, and scratches, so such defects must be found and repaired promptly."
-      },
-      {
         "id": "B",
         "text": "normal polishing marks on the blade face."
       },
@@ -2804,6 +2800,10 @@
       {
         "id": "D",
         "text": "the fabric covering over the outer blade."
+      },
+      {
+        "id": "A",
+        "text": "stress concentration at the bottoms of sharp nicks, cuts, and scratches, so such defects must be found and repaired promptly."
       }
     ],
     "correctOptionId": "A",
@@ -2865,12 +2865,12 @@
         "text": "each blade produces equal thrust on a test stand."
       },
       {
-        "id": "B",
-        "text": "the propeller is statically balanced on knife edges."
-      },
-      {
         "id": "C",
         "text": "the blade tips rotate in the same plane of rotation, following one another as closely as possible."
+      },
+      {
+        "id": "B",
+        "text": "the propeller is statically balanced on knife edges."
       },
       {
         "id": "D",
@@ -2940,12 +2940,12 @@
         "text": "exactly zero, with no tolerance permitted."
       },
       {
-        "id": "C",
-        "text": "1 inch, provided vibration is not felt."
-      },
-      {
         "id": "D",
         "text": "plus or minus 1/16 inch of the opposite blade's track."
+      },
+      {
+        "id": "C",
+        "text": "1 inch, provided vibration is not felt."
       }
     ],
     "correctOptionId": "D",
@@ -3003,12 +3003,12 @@
     "stem": "Before marking a blade station or reference line on a propeller blade, you must NOT use",
     "options": [
       {
-        "id": "A",
-        "text": "a metal scribe or other sharp pointed instrument, because the scratch can act as a stress concentrator and induce blade failure."
-      },
-      {
         "id": "B",
         "text": "a universal propeller protractor."
+      },
+      {
+        "id": "A",
+        "text": "a metal scribe or other sharp pointed instrument, because the scratch can act as a stress concentrator and induce blade failure."
       },
       {
         "id": "C",
@@ -3074,12 +3074,12 @@
     "stem": "A transverse crack or flaw of any size found in an aluminum propeller blade is",
     "options": [
       {
-        "id": "A",
-        "text": "acceptable if it is polished out on the spot."
-      },
-      {
         "id": "B",
         "text": "cause for rejection of the blade."
+      },
+      {
+        "id": "A",
+        "text": "acceptable if it is polished out on the spot."
       },
       {
         "id": "C",
@@ -3216,16 +3216,16 @@
     "stem": "Static imbalance of a propeller exists when",
     "options": [
       {
-        "id": "A",
-        "text": "the propeller's center of gravity does not coincide with its axis of rotation."
-      },
-      {
         "id": "B",
         "text": "the thrust of the blades is unequal."
       },
       {
         "id": "C",
         "text": "similar elements do not follow in the same plane of rotation."
+      },
+      {
+        "id": "A",
+        "text": "the propeller's center of gravity does not coincide with its axis of rotation."
       },
       {
         "id": "D",
@@ -3291,12 +3291,12 @@
         "text": "run the engine and continue if no vibration is felt."
       },
       {
-        "id": "B",
-        "text": "follow the engine and propeller manufacturers' manuals - the propeller should be disassembled and inspected."
-      },
-      {
         "id": "C",
         "text": "check tracking only and return it to service if within tolerance."
+      },
+      {
+        "id": "B",
+        "text": "follow the engine and propeller manufacturers' manuals - the propeller should be disassembled and inspected."
       },
       {
         "id": "D",
@@ -3366,12 +3366,12 @@
         "text": "an out-of-track blade that needs re-tracking first."
       },
       {
-        "id": "C",
-        "text": "not a propeller defect but a poor engine-propeller match, since true propeller vibration (balance, angle, or track) typically appears throughout the rpm range."
-      },
-      {
         "id": "D",
         "text": "static imbalance that appears only at resonance of the stand."
+      },
+      {
+        "id": "C",
+        "text": "not a propeller defect but a poor engine-propeller match, since true propeller vibration (balance, angle, or track) typically appears throughout the rpm range."
       }
     ],
     "correctOptionId": "C",
@@ -3429,10 +3429,6 @@
     "stem": "Engine tachometer accuracy matters to propeller life and must be verified",
     "options": [
       {
-        "id": "A",
-        "text": "at 100-hour intervals or at annual inspection, whichever occurs first, because an inaccurate tachometer can allow damaging overspeed operation (Hartzell recommends a tachometer accurate within +/- 10 rpm)."
-      },
-      {
         "id": "B",
         "text": "only when the pilot reports rpm fluctuations."
       },
@@ -3443,6 +3439,10 @@
       {
         "id": "D",
         "text": "never, because governors make tachometer error harmless."
+      },
+      {
+        "id": "A",
+        "text": "at 100-hour intervals or at annual inspection, whichever occurs first, because an inaccurate tachometer can allow damaging overspeed operation (Hartzell recommends a tachometer accurate within +/- 10 rpm)."
       }
     ],
     "correctOptionId": "A",
@@ -3500,12 +3500,12 @@
     "stem": "Certificated mechanics are limited in propeller repair because",
     "options": [
       {
-        "id": "A",
-        "text": "mechanics may not touch propellers at all."
-      },
-      {
         "id": "B",
         "text": "major propeller repairs must be accomplished by a certificated propeller repair station; mechanic repairs are limited to minor repairs."
+      },
+      {
+        "id": "A",
+        "text": "mechanics may not touch propellers at all."
       },
       {
         "id": "C",

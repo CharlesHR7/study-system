@@ -171,12 +171,12 @@
     "text": "Bleed air pressure and cabin air pressure."
    },
    {
-    "id": "C",
-    "text": "Cabin air pressure and the ambient air pressure outside the aircraft."
-   },
-   {
     "id": "D",
     "text": "Cabin altitude pressure and flight altitude pressure in feet."
+   },
+   {
+    "id": "C",
+    "text": "Cabin air pressure and the ambient air pressure outside the aircraft."
    }
   ],
   "correctOptionId": "C",
@@ -234,6 +234,10 @@
   "stem": "What is the purpose of a cabin air pressure safety valve?",
   "options": [
    {
+    "id": "D",
+    "text": "To open and relieve cabin pressure before the maximum differential pressure is exceeded."
+   },
+   {
     "id": "A",
     "text": "To hold cabin pressure constant during the isobaric portion of flight."
    },
@@ -244,10 +248,6 @@
    {
     "id": "C",
     "text": "To prevent the cabin from ever going below outside pressure on the ground."
-   },
-   {
-    "id": "D",
-    "text": "To open and relieve cabin pressure before the maximum differential pressure is exceeded."
    }
   ],
   "correctOptionId": "D",
@@ -376,16 +376,16 @@
   "stem": "Why do pressurization controllers include a rate-of-change (rate) control for cabin altitude?",
   "options": [
    {
+    "id": "C",
+    "text": "To limit how fast cabin pressure changes, for passenger and crew comfort and to protect ears and sinuses."
+   },
+   {
     "id": "A",
     "text": "To keep differential pressure from ever reaching its maximum."
    },
    {
     "id": "B",
     "text": "To speed up depressurization after landing."
-   },
-   {
-    "id": "C",
-    "text": "To limit how fast cabin pressure changes, for passenger and crew comfort and to protect ears and sinuses."
    },
    {
     "id": "D",
@@ -451,12 +451,12 @@
     "text": "It opens the safety valve and dumps cabin pressure to ambient."
    },
    {
-    "id": "B",
-    "text": "It transitions from isobaric control to a constant differential mode, so cabin altitude rises with the aircraft while differential stays at its maximum."
-   },
-   {
     "id": "C",
     "text": "It shuts down one air conditioning pack to reduce inflow."
+   },
+   {
+    "id": "B",
+    "text": "It transitions from isobaric control to a constant differential mode, so cabin altitude rises with the aircraft while differential stays at its maximum."
    },
    {
     "id": "D",
@@ -522,16 +522,16 @@
     "text": "No consequence, because the safety valve will take over normal pressure control."
    },
    {
+    "id": "D",
+    "text": "Cabin pressure cannot be properly controlled, so the flight may have to be limited to unpressurized operation or a lower altitude."
+   },
+   {
     "id": "B",
     "text": "The cabin will automatically pressurize using the second pack."
    },
    {
     "id": "C",
     "text": "Differential pressure will be held by the check valves in the ducting."
-   },
-   {
-    "id": "D",
-    "text": "Cabin pressure cannot be properly controlled, so the flight may have to be limited to unpressurized operation or a lower altitude."
    }
   ],
   "correctOptionId": "D",
@@ -589,12 +589,12 @@
   "stem": "Why must the pressure vessel structure (fuselage skin, frames, and door seals) be inspected carefully on pressurized aircraft?",
   "options": [
    {
-    "id": "A",
-    "text": "Repeated pressurization cycles fatigue the structure, and cracks or seal failures can cause rapid loss of cabin pressure."
-   },
-   {
     "id": "B",
     "text": "Pressurization corrodes the inside of the fuselage faster than the outside."
+   },
+   {
+    "id": "A",
+    "text": "Repeated pressurization cycles fatigue the structure, and cracks or seal failures can cause rapid loss of cabin pressure."
    },
    {
     "id": "C",
@@ -668,12 +668,12 @@
     "text": "About 14.7 psia, standard sea-level pressure."
    },
    {
-    "id": "C",
-    "text": "About 12.1 psia, the sum of ambient pressure and the maximum differential."
-   },
-   {
     "id": "D",
     "text": "About 8.6 psia, equal to the differential value itself."
+   },
+   {
+    "id": "C",
+    "text": "About 12.1 psia, the sum of ambient pressure and the maximum differential."
    }
   ],
   "correctOptionId": "C",
@@ -806,12 +806,12 @@
     "text": "It compresses outside ram air before it enters the heat exchangers."
    },
    {
-    "id": "B",
-    "text": "It expands the compressed air, dropping its pressure and temperature, producing the cold air for the cabin."
-   },
-   {
     "id": "C",
     "text": "It pumps liquid refrigerant through the evaporator."
+   },
+   {
+    "id": "B",
+    "text": "It expands the compressed air, dropping its pressure and temperature, producing the cold air for the cabin."
    },
    {
     "id": "D",
@@ -952,12 +952,12 @@
     "text": "Refrigerant that leaks from the vapor cycle system."
    },
    {
-    "id": "C",
-    "text": "Moisture condensed from the cooled air, to prevent ice formation and water being blown into the cabin."
-   },
-   {
     "id": "D",
     "text": "Carbon dioxide absorbed during pressurization."
+   },
+   {
+    "id": "C",
+    "text": "Moisture condensed from the cooled air, to prevent ice formation and water being blown into the cabin."
    }
   ],
   "correctOptionId": "C",
@@ -1019,16 +1019,16 @@
     "text": "On separate shafts driven by two electric motors."
    },
    {
-    "id": "B",
-    "text": "On a common shaft, so the turbine drives the compressor (and often a fan) as it expands the air."
-   },
-   {
     "id": "C",
     "text": "The compressor is engine-driven and only the turbine is in the pack."
    },
    {
     "id": "D",
     "text": "They are in series in different packs on opposite sides of the aircraft."
+   },
+   {
+    "id": "B",
+    "text": "On a common shaft, so the turbine drives the compressor (and often a fan) as it expands the air."
    }
   ],
   "correctOptionId": "B",
@@ -1232,12 +1232,12 @@
     "text": "It removes moisture from the cabin air before the evaporator."
    },
    {
-    "id": "B",
-    "text": "It separates oil from the refrigerant vapor."
-   },
-   {
     "id": "C",
     "text": "It stores liquid refrigerant and contains a desiccant that removes moisture from the refrigerant."
+   },
+   {
+    "id": "B",
+    "text": "It separates oil from the refrigerant vapor."
    },
    {
     "id": "D",
@@ -1513,16 +1513,16 @@
     "text": "A separate supply of heating oil carried in the heater."
    },
    {
+    "id": "D",
+    "text": "Aircraft fuel, drawn from the aircraft fuel system."
+   },
+   {
     "id": "B",
     "text": "Propane from a dedicated bottle in the baggage compartment."
    },
    {
     "id": "C",
     "text": "Alcohol, to keep combustion products non-toxic."
-   },
-   {
-    "id": "D",
-    "text": "Aircraft fuel, drawn from the aircraft fuel system."
    }
   ],
   "correctOptionId": "D",
@@ -1651,16 +1651,16 @@
   "stem": "How is an exhaust-type (exhaust shroud) heater inspected for the cracks that could admit carbon monoxide?",
   "options": [
    {
-    "id": "A",
-    "text": "By pressure testing / inspecting the exhaust muffler and shroud assembly for cracks, corrosion, and leakage, per the manufacturer's instructions."
-   },
-   {
     "id": "B",
     "text": "By smelling the cabin air during a ground run."
    },
    {
     "id": "C",
     "text": "By checking that the cabin heat knob moves freely."
+   },
+   {
+    "id": "A",
+    "text": "By pressure testing / inspecting the exhaust muffler and shroud assembly for cracks, corrosion, and leakage, per the manufacturer's instructions."
    },
    {
     "id": "D",
@@ -1801,12 +1801,12 @@
     "text": "The oxygen system pressure is low."
    },
    {
-    "id": "C",
-    "text": "The vapor cycle system is low on refrigerant."
-   },
-   {
     "id": "D",
     "text": "The ignition unit or spark plug has failed, or the heater's safety switches have locked it out after an overheat."
+   },
+   {
+    "id": "C",
+    "text": "The vapor cycle system is low on refrigerant."
    }
   ],
   "correctOptionId": "D",
@@ -1864,16 +1864,16 @@
   "stem": "How does bleed-air heating differ from a combustion heater as a cabin heat source?",
   "options": [
    {
-    "id": "A",
-    "text": "Bleed-air heating uses hot engine compressor air mixed with cooler air to control temperature, with no separate burner or fuel burn in the cabin system."
-   },
-   {
     "id": "B",
     "text": "Bleed-air heating burns fuel in a heat exchanger in the tailpipe."
    },
    {
     "id": "C",
     "text": "Bleed-air heating requires a refrigerant loop to move the heat."
+   },
+   {
+    "id": "A",
+    "text": "Bleed-air heating uses hot engine compressor air mixed with cooler air to control temperature, with no separate burner or fuel burn in the cabin system."
    },
    {
     "id": "D",
@@ -1943,12 +1943,12 @@
     "text": "Diluter-demand and pressure-demand only."
    },
    {
-    "id": "C",
-    "text": "Gaseous (stored gas) systems and chemical oxygen generator systems."
-   },
-   {
     "id": "D",
     "text": "Continuous-flow and candle systems only."
+   },
+   {
+    "id": "C",
+    "text": "Gaseous (stored gas) systems and chemical oxygen generator systems."
    }
   ],
   "correctOptionId": "C",
@@ -2081,16 +2081,16 @@
     "text": "It separates oxygen from cabin air electrically and can run indefinitely."
    },
    {
+    "id": "D",
+    "text": "A chemical reaction (ignited candle/core) generates oxygen for a fixed period; once started it cannot be shut off and the unit is spent."
+   },
+   {
     "id": "B",
     "text": "It releases stored liquid oxygen when a valve opens and can be reclosed."
    },
    {
     "id": "C",
     "text": "It produces oxygen only while aircraft power is applied."
-   },
-   {
-    "id": "D",
-    "text": "A chemical reaction (ignited candle/core) generates oxygen for a fixed period; once started it cannot be shut off and the unit is spent."
    }
   ],
   "correctOptionId": "D",
@@ -2290,12 +2290,12 @@
   "stem": "During an oxygen system inspection, a cylinder is found past its hydrostatic test date. What must happen?",
   "options": [
    {
-    "id": "A",
-    "text": "It may be used until empty, then discarded."
-   },
-   {
     "id": "B",
     "text": "The cylinder must be removed and hydrostatically retested by an approved facility before further service."
+   },
+   {
+    "id": "A",
+    "text": "It may be used until empty, then discarded."
    },
    {
     "id": "C",
@@ -2432,16 +2432,16 @@
   "stem": "Why are only approved, oxygen-compatible thread compounds and materials permitted on oxygen fittings?",
   "options": [
    {
-    "id": "A",
-    "text": "Ordinary compounds contain hydrocarbons that can ignite in high-pressure oxygen, and incompatible materials can contaminate the system."
-   },
-   {
     "id": "B",
     "text": "Approved compounds are cheaper and easier to apply."
    },
    {
     "id": "C",
     "text": "Any compound works if the fitting is torqued correctly."
+   },
+   {
+    "id": "A",
+    "text": "Ordinary compounds contain hydrocarbons that can ignite in high-pressure oxygen, and incompatible materials can contaminate the system."
    },
    {
     "id": "D",

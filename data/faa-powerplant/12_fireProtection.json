@@ -21,10 +21,6 @@
     "stem": "Under 14 CFR parts 23 and 25 as summarized in the handbook, a fixed engine fire protection system is mandatory on",
     "options": [
       {
-        "id": "A",
-        "text": "multiengine turbine-powered aircraft, turbocharger-equipped multiengine reciprocating aircraft, aircraft whose engines are not readily visible from the flight deck, all commuter and transport category aircraft, and the APU compartment of any aircraft with an APU."
-      },
-      {
         "id": "B",
         "text": "every single-engine general aviation aircraft."
       },
@@ -35,6 +31,10 @@
       {
         "id": "D",
         "text": "only aircraft equipped with an APU."
+      },
+      {
+        "id": "A",
+        "text": "multiengine turbine-powered aircraft, turbocharger-equipped multiengine reciprocating aircraft, aircraft whose engines are not readily visible from the flight deck, all commuter and transport category aircraft, and the APU compartment of any aircraft with an APU."
       }
     ],
     "correctOptionId": "A",
@@ -92,12 +92,12 @@
     "stem": "A complete fire protection system consists of",
     "options": [
       {
-        "id": "A",
-        "text": "a detection system only, since crews carry portable extinguishers."
-      },
-      {
         "id": "B",
         "text": "both a fire detection system and a fire extinguishing system, with detectors placed in the zones to be monitored."
+      },
+      {
+        "id": "A",
+        "text": "a detection system only, since crews carry portable extinguishers."
       },
       {
         "id": "C",
@@ -163,16 +163,16 @@
     "stem": "In a thermal switch (thermoswitch) detection system, a fire or overheat is indicated when",
     "options": [
       {
+        "id": "C",
+        "text": "any heat-sensitive switch closes at its set temperature, completing the indicator light circuit; the switches are wired in parallel with each other and in series with the light."
+      },
+      {
         "id": "A",
         "text": "a dissimilar-metal junction generates voltage from a rapid temperature rise."
       },
       {
         "id": "B",
         "text": "helium pressure in a sealed tube closes a responder switch."
-      },
-      {
-        "id": "C",
-        "text": "any heat-sensitive switch closes at its set temperature, completing the indicator light circuit; the switches are wired in parallel with each other and in series with the light."
       },
       {
         "id": "D",
@@ -242,12 +242,12 @@
         "text": "alarms whenever compartment temperature exceeds ambient by any amount."
       },
       {
-        "id": "C",
-        "text": "uses a salt-filled tube whose resistance drops with heat."
-      },
-      {
         "id": "D",
         "text": "responds to rate of temperature rise and gives no warning during a slow, uniform engine overheat, because both junctions then heat at the same rate and no voltage is produced."
+      },
+      {
+        "id": "C",
+        "text": "uses a salt-filled tube whose resistance drops with heat."
       }
     ],
     "correctOptionId": "D",
@@ -305,12 +305,12 @@
     "stem": "In the Fenwal continuous-loop system, heating any part of the sensing element causes an alarm because",
     "options": [
       {
-        "id": "A",
-        "text": "gas pressure inside the tube rises until a pressure switch closes."
-      },
-      {
         "id": "B",
         "text": "the thermally sensitive eutectic salt packing loses resistance sharply, allowing current to flow between the Inconel tube and the nickel center conductor; the system resets automatically when temperature falls."
+      },
+      {
+        "id": "A",
+        "text": "gas pressure inside the tube rises until a pressure switch closes."
       },
       {
         "id": "C",
@@ -376,16 +376,16 @@
     "stem": "The Kidde continuous-loop system can give both overheat and fire warnings from one loop because",
     "options": [
       {
+        "id": "C",
+        "text": "as core temperature rises, resistance to ground falls through two set points - reaching the overheat set point gives an overheat indication, and falling further to the fire set point gives a fire warning."
+      },
+      {
         "id": "A",
         "text": "it has two separate tubes, one calibrated for overheat and one for fire."
       },
       {
         "id": "B",
         "text": "its salt melts at the overheat point and vaporizes at the fire point."
-      },
-      {
-        "id": "C",
-        "text": "as core temperature rises, resistance to ground falls through two set points - reaching the overheat set point gives an overheat indication, and falling further to the fire set point gives a fire warning."
       },
       {
         "id": "D",
@@ -455,12 +455,12 @@
         "text": "a eutectic salt melts and bridges two conductors."
       },
       {
-        "id": "C",
-        "text": "flame radiation strikes a filtered sensing surface."
-      },
-      {
         "id": "D",
         "text": "heat raises the pressure of the helium sealed in its sensing tube until the alarm threshold is reached and a switch in the responder assembly closes; a separate integrity pressure switch gives a fault alarm if the tube loses pressure."
+      },
+      {
+        "id": "C",
+        "text": "flame radiation strikes a filtered sensing surface."
       }
     ],
     "correctOptionId": "D",
@@ -518,16 +518,16 @@
     "stem": "An infrared optical flame detector rejects false alarms from sunlight and lighting because",
     "options": [
       {
-        "id": "A",
-        "text": "its filter passes only a tight waveband centered near 4.3 micrometers to the sensing surface, and the signal is processed against the known radiation signature of hydrocarbon flames."
-      },
-      {
         "id": "B",
         "text": "it alarms on any bright visible light in the nacelle."
       },
       {
         "id": "C",
         "text": "it measures nacelle air temperature instead of radiation."
+      },
+      {
+        "id": "A",
+        "text": "its filter passes only a tight waveband centered near 4.3 micrometers to the sensing surface, and the signal is processed against the known radiation signature of hydrocarbon flames."
       },
       {
         "id": "D",
@@ -597,12 +597,12 @@
         "text": "only after container pressure is vented to ambient."
       },
       {
-        "id": "C",
-        "text": "through open-end tubes, discharging the container contents in about 1 to 2 seconds."
-      },
-      {
         "id": "D",
         "text": "by a pump driven from the engine accessory gearbox."
+      },
+      {
+        "id": "C",
+        "text": "through open-end tubes, discharging the container contents in about 1 to 2 seconds."
       }
     ],
     "correctOptionId": "C",
@@ -664,16 +664,16 @@
         "text": "melting at a set temperature like a thermal fuse."
       },
       {
+        "id": "D",
+        "text": "being electrically fired so its slug/explosive action ruptures the frangible disc sealing the outlet, releasing the pressurized agent."
+      },
+      {
         "id": "B",
         "text": "opening whenever container pressure exceeds test pressure."
       },
       {
         "id": "C",
         "text": "metering agent flow for the second shot of a two-shot system."
-      },
-      {
-        "id": "D",
-        "text": "being electrically fired so its slug/explosive action ruptures the frangible disc sealing the outlet, releasing the pressurized agent."
       }
     ],
     "correctOptionId": "D",
@@ -731,10 +731,6 @@
     "stem": "The two skin-mounted discharge indicators are interpreted as follows:",
     "options": [
       {
-        "id": "A",
-        "text": "a missing red disc means the container dumped overboard through its relief fitting because of excessive heat; a missing yellow disc means the flight crew activated the system."
-      },
-      {
         "id": "B",
         "text": "red means crew activation; yellow means thermal relief."
       },
@@ -745,6 +741,10 @@
       {
         "id": "D",
         "text": "the discs indicate how much pressure remains in the container."
+      },
+      {
+        "id": "A",
+        "text": "a missing red disc means the container dumped overboard through its relief fitting because of excessive heat; a missing yellow disc means the flight crew activated the system."
       }
     ],
     "correctOptionId": "A",
@@ -873,12 +873,12 @@
     "stem": "A two-shot extinguishing system requires a two-way check valve so that",
     "options": [
       {
-        "id": "A",
-        "text": "agent from the reserve container cannot flow back into the already-emptied main container instead of going to the engine."
-      },
-      {
         "id": "B",
         "text": "both containers stay at equal pressure while stored."
+      },
+      {
+        "id": "A",
+        "text": "agent from the reserve container cannot flow back into the already-emptied main container instead of going to the engine."
       },
       {
         "id": "C",
@@ -948,12 +948,12 @@
         "text": "discharging both bottles simultaneously into both engines."
       },
       {
-        "id": "B",
-        "text": "firing the selected bottle's squib to release agent into the nacelle, with the fire switch also having isolated the engine (fuel/hydraulic shutoff functions per the panel logic) - and if the fire persists, selecting the other DISCH position to fire the second bottle."
-      },
-      {
         "id": "C",
         "text": "venting the bottles overboard through the red-disc relief."
+      },
+      {
+        "id": "B",
+        "text": "firing the selected bottle's squib to release agent into the nacelle, with the fire switch also having isolated the engine (fuel/hydraulic shutoff functions per the panel logic) - and if the fire persists, selecting the other DISCH position to fire the second bottle."
       },
       {
         "id": "D",
@@ -1019,12 +1019,12 @@
         "text": "straightened carefully with hand tools to restore contour."
       },
       {
-        "id": "B",
-        "text": "rejected automatically, whatever its size."
-      },
-      {
         "id": "C",
         "text": "left as it is - no attempt should be made to straighten it, because straightening can set up stresses that cause tubing failure."
+      },
+      {
+        "id": "B",
+        "text": "rejected automatically, whatever its size."
       },
       {
         "id": "D",
@@ -1090,16 +1090,16 @@
         "text": "discharging a small test quantity and weighing the bottle."
       },
       {
+        "id": "D",
+        "text": "verifying that container pressure falls between the prescribed minimum and maximum for the ambient temperature on the pressure-temperature chart; if it falls outside the chart limits, the container is replaced."
+      },
+      {
         "id": "B",
         "text": "checking only that the gauge needle is above zero."
       },
       {
         "id": "C",
         "text": "reading the cartridge date stamp."
-      },
-      {
-        "id": "D",
-        "text": "verifying that container pressure falls between the prescribed minimum and maximum for the ambient temperature on the pressure-temperature chart; if it falls outside the chart limits, the container is replaced."
       }
     ],
     "correctOptionId": "D",
@@ -1161,16 +1161,16 @@
         "text": "moisture in the detection system."
       },
       {
-        "id": "B",
-        "text": "an intermittent short in the detector system wiring - for example a loose wire touching a terminal, a frayed wire brushing structure, or a sensing element rubbing through its insulation - and can often be located by moving wires to re-create the short."
-      },
-      {
         "id": "C",
         "text": "a weak warning light bulb."
       },
       {
         "id": "D",
         "text": "normal thermocouple response to gradual warm-up."
+      },
+      {
+        "id": "B",
+        "text": "an intermittent short in the detector system wiring - for example a loose wire touching a terminal, a frayed wire brushing structure, or a sensing element rubbing through its insulation - and can often be located by moving wires to re-create the short."
       }
     ],
     "correctOptionId": "B",
@@ -1228,16 +1228,16 @@
     "stem": "A removed discharge cartridge must not be installed into a different discharge valve assembly because",
     "options": [
       {
+        "id": "C",
+        "text": "the protrusion of its contact point may have been indented by the first valve's contact, and a different valve's shorter contact point might then fail to make continuity, so the cartridge might not fire."
+      },
+      {
         "id": "A",
         "text": "the cartridge loses its explosive charge when removed."
       },
       {
         "id": "B",
         "text": "cartridges are matched to containers by pressure rating."
-      },
-      {
-        "id": "C",
-        "text": "the protrusion of its contact point may have been indented by the first valve's contact, and a different valve's shorter contact point might then fail to make continuity, so the cartridge might not fire."
       },
       {
         "id": "D",

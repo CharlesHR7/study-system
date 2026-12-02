@@ -234,6 +234,10 @@
     "stem": "Name the four types of gas turbine engines used to propel and power aircraft.",
     "options": [
       {
+        "id": "D",
+        "text": "Turbofan, turboprop, turboshaft, and turbojet."
+      },
+      {
         "id": "A",
         "text": "Turbofan, ramjet, pulse jet, and turboprop."
       },
@@ -244,10 +248,6 @@
       {
         "id": "C",
         "text": "Turboprop, turboshaft, diesel, and turbofan."
-      },
-      {
-        "id": "D",
-        "text": "Turbofan, turboprop, turboshaft, and turbojet."
       }
     ],
     "correctOptionId": "D",
@@ -305,12 +305,12 @@
     "stem": "In a two-spool turbofan, what does each spool contain?",
     "options": [
       {
-        "id": "A",
-        "text": "The low-pressure spool contains the fan(s) and the turbine stages that drive them; the high-pressure spool contains the high-pressure compressor, its shaft, and its turbines, forming the core where the combustion section is located."
-      },
-      {
         "id": "B",
         "text": "Both spools contain identical compressors for redundancy."
+      },
+      {
+        "id": "A",
+        "text": "The low-pressure spool contains the fan(s) and the turbine stages that drive them; the high-pressure spool contains the high-pressure compressor, its shaft, and its turbines, forming the core where the combustion section is located."
       },
       {
         "id": "C",
@@ -376,12 +376,12 @@
     "stem": "Compute the bypass ratio for a turbofan with 400 lb/sec of fan flow and 50 lb/sec of core flow.",
     "options": [
       {
-        "id": "A",
-        "text": "5:1."
-      },
-      {
         "id": "B",
         "text": "8:1. Bypass ratio = fan bypass flow / core flow = 400 / 50 = 8, expressed as 8:1."
+      },
+      {
+        "id": "A",
+        "text": "5:1."
       },
       {
         "id": "C",
@@ -455,12 +455,12 @@
         "text": "By shutting down the core and running on fan air alone."
       },
       {
-        "id": "C",
-        "text": "An augmenter (afterburner) sprays and burns extra fuel in the exhaust system using additional fuel nozzles and a flame holder, giving large thrust increases for short amounts of time."
-      },
-      {
         "id": "D",
         "text": "By reversing the fan pitch."
+      },
+      {
+        "id": "C",
+        "text": "An augmenter (afterburner) sprays and burns extra fuel in the exhaust system using additional fuel nozzles and a flame holder, giving large thrust increases for short amounts of time."
       }
     ],
     "correctOptionId": "C",
@@ -526,12 +526,12 @@
         "text": "A constant-volume cycle where pressure rises sharply during combustion."
       },
       {
-        "id": "C",
-        "text": "A two-stroke cycle completed in one revolution."
-      },
-      {
         "id": "D",
         "text": "The thermodynamic cycle of the gas turbine: a variable-volume, constant-pressure (continuous combustion) cycle whose four continuous events are intake, compression, expansion (including power), and exhaust."
+      },
+      {
+        "id": "C",
+        "text": "A two-stroke cycle completed in one revolution."
       }
     ],
     "correctOptionId": "D",
@@ -589,12 +589,12 @@
     "stem": "State the jet thrust formula and compute thrust for 80 lb/sec of airflow accelerated from 500 ft/sec to 900 ft/sec.",
     "options": [
       {
-        "id": "A",
-        "text": "Fn = Ms(V2 - V1)/G = 80 x (900 - 500) / 32.2 = 32,000 / 32.2, about 994 lb of thrust."
-      },
-      {
         "id": "B",
         "text": "About 621 lb."
+      },
+      {
+        "id": "A",
+        "text": "Fn = Ms(V2 - V1)/G = 80 x (900 - 500) / 32.2 = 32,000 / 32.2, about 994 lb of thrust."
       },
       {
         "id": "C",
@@ -664,16 +664,16 @@
         "text": "100 lb."
       },
       {
-        "id": "B",
-        "text": "200 lb. F = 100 x 64.4 / 32.2 = 6,440 / 32.2 = 200 lb."
-      },
-      {
         "id": "C",
         "text": "6,440 lb."
       },
       {
         "id": "D",
         "text": "50 lb."
+      },
+      {
+        "id": "B",
+        "text": "200 lb. F = 100 x 64.4 / 32.2 = 6,440 / 32.2 = 200 lb."
       }
     ],
     "correctOptionId": "B",
@@ -731,16 +731,16 @@
     "stem": "What are the two methods of increasing gas turbine thrust, and why does thrust tend to stay nearly constant as aircraft speed first rises?",
     "options": [
       {
+        "id": "C",
+        "text": "Increase mass airflow through the engine or increase gas velocity. Rising aircraft speed raises V1 (reducing the velocity difference), but more air enters the engine and jet velocity increases, so net thrust stays almost constant."
+      },
+      {
         "id": "A",
         "text": "Increase fuel temperature and decrease airflow."
       },
       {
         "id": "B",
         "text": "Thrust falls to zero as soon as the aircraft moves."
-      },
-      {
-        "id": "C",
-        "text": "Increase mass airflow through the engine or increase gas velocity. Rising aircraft speed raises V1 (reducing the velocity difference), but more air enters the engine and jet velocity increases, so net thrust stays almost constant."
       },
       {
         "id": "D",
@@ -806,16 +806,16 @@
         "text": "A convergent duct decreases velocity and increases pressure."
       },
       {
+        "id": "D",
+        "text": "A convergent duct increases velocity and decreases pressure; a divergent duct decreases velocity and increases pressure. Convergent is used for the exhaust nozzle, divergent in the compressor/diffuser path where air slows and pressurizes."
+      },
+      {
         "id": "B",
         "text": "Both duct types increase velocity and pressure together."
       },
       {
         "id": "C",
         "text": "The diffuser is a convergent section that speeds air into the burners."
-      },
-      {
-        "id": "D",
-        "text": "A convergent duct increases velocity and decreases pressure; a divergent duct decreases velocity and increases pressure. Convergent is used for the exhaust nozzle, divergent in the compressor/diffuser path where air slows and pressurizes."
       }
     ],
     "correctOptionId": "D",
@@ -873,10 +873,6 @@
     "stem": "What three factors determine the amount of air passing through a gas turbine engine?",
     "options": [
       {
-        "id": "A",
-        "text": "Compressor speed (rpm), the forward speed of the aircraft, and the density of the ambient air."
-      },
-      {
         "id": "B",
         "text": "Fuel flow, exhaust temperature, and oil pressure."
       },
@@ -887,6 +883,10 @@
       {
         "id": "D",
         "text": "Altitude only, through pressure lapse rate."
+      },
+      {
+        "id": "A",
+        "text": "Compressor speed (rpm), the forward speed of the aircraft, and the density of the ambient air."
       }
     ],
     "correctOptionId": "A",
@@ -1094,12 +1094,12 @@
         "text": "It exists only to enclose the exhaust cone."
       },
       {
-        "id": "C",
-        "text": "Accessories are driven by the low-pressure fan shaft on all engines."
-      },
-      {
         "id": "D",
         "text": "Primarily it provides mounting space for accessories needed for engine operation and control (plus aircraft accessories such as generators and hydraulic pumps); secondarily it can act as an oil reservoir or sump and houses the accessory drive and reduction gears."
+      },
+      {
+        "id": "C",
+        "text": "Accessories are driven by the low-pressure fan shaft on all engines."
       }
     ],
     "correctOptionId": "D",
@@ -1228,12 +1228,12 @@
     "stem": "What are the three main parts of a centrifugal-flow compressor, and what pressure rise can one stage achieve?",
     "options": [
       {
-        "id": "A",
-        "text": "A rotor, a stator, and a turbine wheel; about 1.25:1 per stage."
-      },
-      {
         "id": "B",
         "text": "An impeller (rotor), a diffuser (stator), and a compressor manifold; a centrifugal stage can achieve a pressure rise of about 8:1, and such compressors are generally limited to two stages for efficiency."
+      },
+      {
+        "id": "A",
+        "text": "A rotor, a stator, and a turbine wheel; about 1.25:1 per stage."
       },
       {
         "id": "C",
@@ -1303,12 +1303,12 @@
         "text": "The double-entry impeller is larger and slower than the single-entry."
       },
       {
-        "id": "B",
-        "text": "The single-entry impeller requires a plenum chamber."
-      },
-      {
         "id": "C",
         "text": "The single-entry impeller allows convenient direct ducting to the impeller eye but must be larger in diameter for the same airflow; the double-entry impeller is smaller in diameter, usually runs at higher rotational speed, and needs a plenum chamber because air must surround the compressor at positive pressure and enter near right angles to the axis."
+      },
+      {
+        "id": "B",
+        "text": "The single-entry impeller requires a plenum chamber."
       },
       {
         "id": "D",
@@ -1378,12 +1378,12 @@
         "text": "It mixes fuel with the air before the burners."
       },
       {
-        "id": "C",
-        "text": "It cools the air back to ambient temperature."
-      },
-      {
         "id": "D",
         "text": "As a divergent section it reduces the high velocity of compressor discharge air while increasing its pressure, preparing the air to enter the flame area at low velocity so the combustion flame can burn continuously."
+      },
+      {
+        "id": "C",
+        "text": "It cools the air back to ambient temperature."
       }
     ],
     "correctOptionId": "D",
@@ -1441,10 +1441,6 @@
     "stem": "In an axial-flow compressor, what is a stage, what pressure ratio does each stage give, and how do rotor and stator divide the work?",
     "options": [
       {
-        "id": "A",
-        "text": "A stage is one rotor row plus one stator row and gives about 1.25:1 pressure ratio; the rotor impels air rearward adding velocity energy, and the stator vanes act as diffusers converting velocity to pressure and directing air to the next stage at the correct angle."
-      },
-      {
         "id": "B",
         "text": "A stage is a single rotor blade; ratio is 8:1 per stage."
       },
@@ -1455,6 +1451,10 @@
       {
         "id": "D",
         "text": "Each stage lowers pressure slightly to cool the air."
+      },
+      {
+        "id": "A",
+        "text": "A stage is one rotor row plus one stator row and gives about 1.25:1 pressure ratio; the rotor impels air rearward adding velocity energy, and the stator vanes act as diffusers converting velocity to pressure and directing air to the next stage at the correct angle."
       }
     ],
     "correctOptionId": "A",
@@ -1516,12 +1516,12 @@
         "text": "Guide vanes are behind the last rotor stage and remove swirl."
       },
       {
-        "id": "B",
-        "text": "Inlet guide vanes direct air into the first-stage rotor at the proper angle and impart preswirl in the direction of rotation, reducing drag on the first-stage blades. Variable inlet guide vanes sit in front of the rotor blades; variable stator vanes sit behind the rotor blades."
-      },
-      {
         "id": "C",
         "text": "Variable stator vanes are in front of the rotor; guide vanes are behind it."
+      },
+      {
+        "id": "B",
+        "text": "Inlet guide vanes direct air into the first-stage rotor at the proper angle and impart preswirl in the direction of rotation, reducing drag on the first-stage blades. Variable inlet guide vanes sit in front of the rotor blades; variable stator vanes sit behind the rotor blades."
       },
       {
         "id": "D",
@@ -1658,16 +1658,16 @@
         "text": "Centrifugal's main disadvantage is its small frontal area."
       },
       {
+        "id": "D",
+        "text": "Centrifugal advantages: high pressure rise per stage, efficiency over a wide speed range, simple low-cost manufacture, low weight, and low starting power. Its disadvantages: large frontal area for a given airflow and losses in the turns between stages. Axial advantages include high peak efficiency and small frontal area; its disadvantages include good efficiency only over a narrow speed range, difficult costly manufacture, higher weight, and high starting power."
+      },
+      {
         "id": "B",
         "text": "Axial compressors need low starting power and are cheap to make."
       },
       {
         "id": "C",
         "text": "Centrifugal compressors have poor efficiency at all speeds."
-      },
-      {
-        "id": "D",
-        "text": "Centrifugal advantages: high pressure rise per stage, efficiency over a wide speed range, simple low-cost manufacture, low weight, and low starting power. Its disadvantages: large frontal area for a given airflow and losses in the turns between stages. Axial advantages include high peak efficiency and small frontal area; its disadvantages include good efficiency only over a narrow speed range, difficult costly manufacture, higher weight, and high starting power."
       }
     ],
     "correctOptionId": "D",
@@ -1800,12 +1800,12 @@
         "text": "Can, annular, rotary, and axial types; the can-annular is the modern standard."
       },
       {
-        "id": "B",
-        "text": "Can type, can-annular type, annular type, and reverse-flow type; modern turbine engines usually use the annular chamber, while the can-annular is not used in modern engines."
-      },
-      {
         "id": "C",
         "text": "Simplex, duplex, annular, and can types."
+      },
+      {
+        "id": "B",
+        "text": "Can type, can-annular type, annular type, and reverse-flow type; modern turbine engines usually use the annular chamber, while the can-annular is not used in modern engines."
       },
       {
         "id": "D",
@@ -1867,16 +1867,16 @@
     "stem": "In a can-type combustor, how do primary and secondary air differ, and what temperatures are involved?",
     "options": [
       {
+        "id": "C",
+        "text": "Primary (combustion) air enters inside the liner front end and mixes with fuel to burn; secondary (cooling) air flows between casing and liner and joins through larger holes toward the rear, cooling the gases from about 3,500 degrees F to near 1,500 degrees F."
+      },
+      {
         "id": "A",
         "text": "Primary air cools the liner; secondary air burns the fuel."
       },
       {
         "id": "B",
         "text": "Secondary air raises gas temperature to 3,500 degrees F."
-      },
-      {
-        "id": "C",
-        "text": "Primary (combustion) air enters inside the liner front end and mixes with fuel to burn; secondary (cooling) air flows between casing and liner and joins through larger holes toward the rear, cooling the gases from about 3,500 degrees F to near 1,500 degrees F."
       },
       {
         "id": "D",
@@ -1946,12 +1946,12 @@
         "text": "Drainage is optional because residual fuel burns off harmlessly."
       },
       {
-        "id": "C",
-        "text": "Every can has its own igniter, so tubes are only structural."
-      },
-      {
         "id": "D",
         "text": "Each can is a separate burner, so interconnectors let the flame from the two igniter-equipped chambers spread to all chambers during starting; drains remove unburned fuel after shutdown, preventing gum deposits and afterfire that could overheat the engine on the next start."
+      },
+      {
+        "id": "C",
+        "text": "Every can has its own igniter, so tubes are only structural."
       }
     ],
     "correctOptionId": "D",
@@ -2009,12 +2009,12 @@
     "stem": "What does the turbine section do with the energy in the exhaust gases, and how much does the gas generator turbine absorb?",
     "options": [
       {
-        "id": "A",
-        "text": "It converts part of the gases' kinetic energy into mechanical energy to drive the compressor and accessories; the gas generator turbine absorbs approximately 60 to 70 percent of the total pressure energy available."
-      },
-      {
         "id": "B",
         "text": "It absorbs all of the energy, leaving none for thrust."
+      },
+      {
+        "id": "A",
+        "text": "It converts part of the gases' kinetic energy into mechanical energy to drive the compressor and accessories; the gas generator turbine absorbs approximately 60 to 70 percent of the total pressure energy available."
       },
       {
         "id": "C",
@@ -2084,16 +2084,16 @@
         "text": "They compress the gas and ignite the fuel."
       },
       {
-        "id": "B",
-        "text": "They convert part of the heat and pressure energy into velocity energy by discharging gas at extremely high speed through nozzle-shaped passages, and they deflect the gas at a specific angle in the direction of turbine wheel rotation."
-      },
-      {
         "id": "C",
         "text": "They slow the gas to protect the turbine blades."
       },
       {
         "id": "D",
         "text": "They support the turbine shaft bearings."
+      },
+      {
+        "id": "B",
+        "text": "They convert part of the heat and pressure energy into velocity energy by discharging gas at extremely high speed through nozzle-shaped passages, and they deflect the gas at a specific angle in the direction of turbine wheel rotation."
       }
     ],
     "correctOptionId": "B",
@@ -2159,12 +2159,12 @@
         "text": "Impulse blades have an airfoil shape along their whole length."
       },
       {
-        "id": "C",
-        "text": "Impulse blades (buckets) rotate the disc when the gas stream strikes the blade center and changes direction; reaction blades rotate it by aerodynamic action of gas flowing past an airfoil shape at an angle; reaction-impulse blades combine both, with a bucket shape near the root and an airfoil shape toward the tip."
-      },
-      {
         "id": "D",
         "text": "Reaction-impulse blades are pure buckets from root to tip."
+      },
+      {
+        "id": "C",
+        "text": "Impulse blades (buckets) rotate the disc when the gas stream strikes the blade center and changes direction; reaction blades rotate it by aerodynamic action of gas flowing past an airfoil shape at an angle; reaction-impulse blades combine both, with a bucket shape near the root and an airfoil shape toward the tip."
       }
     ],
     "correctOptionId": "C",
@@ -2222,6 +2222,10 @@
     "stem": "How are turbine blades attached and retained, and why is there clearance at the root when cold?",
     "options": [
       {
+        "id": "D",
+        "text": "The most satisfactory attachment is the fir-tree root fitted into broached grooves in the disc rim; retention is by peening, welding, lock tabs, or riveting. Clearance between root and groove allows thermal expansion: the disc expands in operation and the root fits tightly."
+      },
+      {
         "id": "A",
         "text": "Blades are glued into the disc with high-temperature adhesive."
       },
@@ -2232,10 +2236,6 @@
       {
         "id": "C",
         "text": "Clearance at the root is a defect requiring disc rejection."
-      },
-      {
-        "id": "D",
-        "text": "The most satisfactory attachment is the fir-tree root fitted into broached grooves in the disc rim; retention is by peening, welding, lock tabs, or riveting. Clearance between root and groove allows thermal expansion: the disc expands in operation and the root fits tightly."
       }
     ],
     "correctOptionId": "D",
@@ -2368,12 +2368,12 @@
         "text": "It slows gases to zero velocity before release."
       },
       {
-        "id": "B",
-        "text": "It directs hot gases rearward without turbulence and imparts a high final exit velocity; its components are the exhaust cone, the tailpipe (if required), and the exhaust nozzle."
-      },
-      {
         "id": "C",
         "text": "Its components are the diffuser, combustor, and cone."
+      },
+      {
+        "id": "B",
+        "text": "It directs hot gases rearward without turbulence and imparts a high final exit velocity; its components are the exhaust cone, the tailpipe (if required), and the exhaust nozzle."
       },
       {
         "id": "D",
@@ -2443,12 +2443,12 @@
         "text": "One plain bearing and one roller bearing."
       },
       {
-        "id": "C",
-        "text": "One deep-groove ball bearing, which takes both thrust and radial loads, and one straight roller bearing, which takes radial load only."
-      },
-      {
         "id": "D",
         "text": "A single ball bearing at each end, both thrust-rated, with no rollers."
+      },
+      {
+        "id": "C",
+        "text": "One deep-groove ball bearing, which takes both thrust and radial loads, and one straight roller bearing, which takes radial load only."
       }
     ],
     "correctOptionId": "C",
@@ -2577,16 +2577,16 @@
     "stem": "How do labyrinth, helical (thread), and carbon oil seals differ?",
     "options": [
       {
-        "id": "A",
-        "text": "Labyrinth seals are usually pressurized to minimize oil leakage along the shaft; helical seals depend solely on reverse threading to stop leakage; carbon seals are spring-loaded seals that rest against a surface to seal the bearing cavity, keeping oil out of the compressor airflow and turbine section."
-      },
-      {
         "id": "B",
         "text": "Carbon seals are pressurized with air and labyrinth seals are spring loaded."
       },
       {
         "id": "C",
         "text": "Helical seals use a carbon rubbing face."
+      },
+      {
+        "id": "A",
+        "text": "Labyrinth seals are usually pressurized to minimize oil leakage along the shaft; helical seals depend solely on reverse threading to stop leakage; carbon seals are spring-loaded seals that rest against a surface to seal the bearing cavity, keeping oil out of the compressor airflow and turbine section."
       },
       {
         "id": "D",
@@ -2648,12 +2648,12 @@
     "stem": "What three factors most affect a gas turbine's thermal efficiency?",
     "options": [
       {
-        "id": "A",
-        "text": "Fan diameter, bypass ratio, and exhaust nozzle area."
-      },
-      {
         "id": "B",
         "text": "Turbine inlet temperature, compression (compressor pressure) ratio, and the component efficiencies of the compressor and turbine."
+      },
+      {
+        "id": "A",
+        "text": "Fan diameter, bypass ratio, and exhaust nozzle area."
       },
       {
         "id": "C",
@@ -2719,16 +2719,16 @@
     "stem": "Why can't the operator simply run the highest possible turbine inlet temperature for best efficiency?",
     "options": [
       {
+        "id": "C",
+        "text": "Engine and turbine blade life drop sharply at high turbine inlet temperatures, so the exhaust temperatures specified for continuous operation must not be exceeded."
+      },
+      {
         "id": "A",
         "text": "Higher inlet temperature lowers thermal efficiency."
       },
       {
         "id": "B",
         "text": "The compressor cannot supply air above a fixed temperature."
-      },
-      {
-        "id": "C",
-        "text": "Engine and turbine blade life drop sharply at high turbine inlet temperatures, so the exhaust temperatures specified for continuous operation must not be exceeded."
       },
       {
         "id": "D",
@@ -2794,16 +2794,16 @@
         "text": "Altitude increases thrust because colder air dominates."
       },
       {
+        "id": "D",
+        "text": "Higher altitude reduces thrust because falling density outweighs the benefit of colder temperature. Lower OAT increases thrust (denser air and less compressor work per pound). With airspeed, thrust first dips as specific thrust falls, then rises again as ram recovery increases airflow."
+      },
+      {
         "id": "B",
         "text": "Warmer air increases thrust by expanding more in the combustor."
       },
       {
         "id": "C",
         "text": "Airspeed has no effect on thrust at a fixed throttle setting."
-      },
-      {
-        "id": "D",
-        "text": "Higher altitude reduces thrust because falling density outweighs the benefit of colder temperature. Lower OAT increases thrust (denser air and less compressor work per pound). With airspeed, thrust first dips as specific thrust falls, then rises again as ram recovery increases airflow."
       }
     ],
     "correctOptionId": "D",
@@ -2861,10 +2861,6 @@
     "stem": "What is ram pressure (ram recovery), and what two opposing trends occur as aircraft speed increases?",
     "options": [
       {
-        "id": "A",
-        "text": "Ram pressure is the rise in inlet pressure above atmospheric caused by the aircraft's forward velocity; it raises compressor entrance pressure, mass airflow, and gas velocity, tending to increase thrust, while at a fixed throttle setting the thrust being produced decreases as speed (V1) rises."
-      },
-      {
         "id": "B",
         "text": "Ram pressure is the pressure drop across the exhaust nozzle."
       },
@@ -2875,6 +2871,10 @@
       {
         "id": "D",
         "text": "Ram effect only occurs on the ground at zero speed."
+      },
+      {
+        "id": "A",
+        "text": "Ram pressure is the rise in inlet pressure above atmospheric caused by the aircraft's forward velocity; it raises compressor entrance pressure, mass airflow, and gas velocity, tending to increase thrust, while at a fixed throttle setting the thrust being produced decreases as speed (V1) rises."
       }
     ],
     "correctOptionId": "A",
@@ -2936,16 +2936,16 @@
         "text": "Pressure ratio is inlet pressure divided by outlet pressure."
       },
       {
-        "id": "B",
-        "text": "Compressor pressure ratio is compressor discharge (outlet) pressure divided by inlet pressure. Bleed air is tapped from the stage whose pressure and temperature suit the job, through small ports in the compressor case adjacent to that stage; the final stage gives maximum pressure and temperature."
-      },
-      {
         "id": "C",
         "text": "Bleed air can only be taken from the first stage."
       },
       {
         "id": "D",
         "text": "Bleed air is taken from the turbine section for cabin use."
+      },
+      {
+        "id": "B",
+        "text": "Compressor pressure ratio is compressor discharge (outlet) pressure divided by inlet pressure. Bleed air is tapped from the stage whose pressure and temperature suit the job, through small ports in the compressor case adjacent to that stage; the final stage gives maximum pressure and temperature."
       }
     ],
     "correctOptionId": "B",
@@ -3007,12 +3007,12 @@
         "text": "0.1:1."
       },
       {
-        "id": "B",
-        "text": "165:1."
-      },
-      {
         "id": "C",
         "text": "10:1. Pressure ratio = outlet / inlet = 150 / 15 = 10."
+      },
+      {
+        "id": "B",
+        "text": "165:1."
       },
       {
         "id": "D",
@@ -3082,12 +3082,12 @@
         "text": "Thermal stress is relieved by tightening blade roots when cold."
       },
       {
-        "id": "C",
-        "text": "Compressor blades suffer more damage than turbine blades."
-      },
-      {
         "id": "D",
         "text": "The disc rim runs much hotter than the inner disc because it absorbs heat from the passing gases and by conduction from the blades, adding thermal stress to rotational stress; relief comes from bleed cooling air blown onto the disc face and from the expansion clearance in the blade-root grooves."
+      },
+      {
+        "id": "C",
+        "text": "Compressor blades suffer more damage than turbine blades."
       }
     ],
     "correctOptionId": "D",
@@ -3220,16 +3220,16 @@
         "text": "It rotates with the turbine wheel to reduce clearance losses."
       },
       {
-        "id": "B",
-        "text": "It encloses the turbine wheel and nozzle vane assembly, supports the stator elements directly or indirectly, and has front and rear flanges for bolting to the combustion chamber housing and the exhaust cone assembly."
-      },
-      {
         "id": "C",
         "text": "It is welded permanently to the combustor to prevent leakage."
       },
       {
         "id": "D",
         "text": "It houses the accessory gearbox."
+      },
+      {
+        "id": "B",
+        "text": "It encloses the turbine wheel and nozzle vane assembly, supports the stator elements directly or indirectly, and has front and rear flanges for bolting to the combustion chamber housing and the exhaust cone assembly."
       }
     ],
     "correctOptionId": "B",
@@ -3287,16 +3287,16 @@
     "stem": "Why is the fixed-area exhaust nozzle's size so critical, and when is a variable-area nozzle required?",
     "options": [
       {
+        "id": "C",
+        "text": "If the fixed nozzle area is too large, thrust is wasted; if too small, the engine could choke or stall. A variable-area nozzle is required with an augmenter/afterburner, opening wider when the afterburner is selected for the increased mass flow and closing down when it is off."
+      },
+      {
         "id": "A",
         "text": "A larger nozzle always gives more thrust."
       },
       {
         "id": "B",
         "text": "Variable nozzles are used only on turboprops."
-      },
-      {
-        "id": "C",
-        "text": "If the fixed nozzle area is too large, thrust is wasted; if too small, the engine could choke or stall. A variable-area nozzle is required with an augmenter/afterburner, opening wider when the afterburner is selected for the increased mass flow and closing down when it is off."
       },
       {
         "id": "D",
@@ -3366,12 +3366,12 @@
         "text": "Parallel duct for subsonic and divergent-only for supersonic."
       },
       {
-        "id": "C",
-        "text": "Variable geometry is a third basic design for all speeds."
-      },
-      {
         "id": "D",
         "text": "The converging design for subsonic gas velocities and the converging-diverging design for supersonic gas velocities."
+      },
+      {
+        "id": "C",
+        "text": "Variable geometry is a third basic design for all speeds."
       }
     ],
     "correctOptionId": "D",
@@ -3429,10 +3429,6 @@
     "stem": "What distinguishes a turboprop from other gas turbine engines, and how is its total output expressed?",
     "options": [
       {
-        "id": "A",
-        "text": "It drives a propeller through a speed reduction gearbox, using about 80-85 percent of the developed energy for the propeller and the rest as exhaust thrust; total output is equivalent shaft horsepower, the shaft horsepower plus the horsepower in the exiting thrust."
-      },
-      {
         "id": "B",
         "text": "It produces thrust only from its exhaust jet."
       },
@@ -3443,6 +3439,10 @@
       {
         "id": "D",
         "text": "It needs no gearbox because the turbine turns at propeller speed."
+      },
+      {
+        "id": "A",
+        "text": "It drives a propeller through a speed reduction gearbox, using about 80-85 percent of the developed energy for the propeller and the rest as exhaust thrust; total output is equivalent shaft horsepower, the shaft horsepower plus the horsepower in the exiting thrust."
       }
     ],
     "correctOptionId": "A",
@@ -3504,16 +3504,16 @@
         "text": "1,700 ESHP."
       },
       {
-        "id": "B",
-        "text": "2,300 ESHP. ESHP = shaft horsepower + thrust horsepower = 2,000 + 300 = 2,300."
-      },
-      {
         "id": "C",
         "text": "2,000 ESHP, because exhaust thrust does not count."
       },
       {
         "id": "D",
         "text": "6,000 ESHP."
+      },
+      {
+        "id": "B",
+        "text": "2,300 ESHP. ESHP = shaft horsepower + thrust horsepower = 2,000 + 300 = 2,300."
       }
     ],
     "correctOptionId": "B",
@@ -3575,12 +3575,12 @@
         "text": "The free turbine is bolted rigidly to the compressor shaft."
       },
       {
-        "id": "B",
-        "text": "The fixed turbine has no connection to the gearbox."
-      },
-      {
         "id": "C",
         "text": "In a fixed-turbine engine the gas generator is mechanically connected to the reduction gearbox and propeller; in a free-turbine engine there is only an air (gas) link between the gas generator and the power turbine, with no mechanical link from propeller to gas generator."
+      },
+      {
+        "id": "B",
+        "text": "The fixed turbine has no connection to the gearbox."
       },
       {
         "id": "D",
@@ -3646,16 +3646,16 @@
         "text": "Power section, propeller shaft housing, and fuel control only."
       },
       {
+        "id": "D",
+        "text": "The power section assembly (compressor, combustion, turbine, and exhaust sections), the reduction gear/gearbox assembly, the torquemeter assembly that transmits torque to the gearbox, and the accessory drive housing assembly."
+      },
+      {
         "id": "B",
         "text": "Gas generator, free turbine, and inlet screen only."
       },
       {
         "id": "C",
         "text": "Reduction gear assembly replaces the power section."
-      },
-      {
-        "id": "D",
-        "text": "The power section assembly (compressor, combustion, turbine, and exhaust sections), the reduction gear/gearbox assembly, the torquemeter assembly that transmits torque to the gearbox, and the accessory drive housing assembly."
       }
     ],
     "correctOptionId": "D",
@@ -3713,12 +3713,12 @@
     "stem": "What is a turboshaft engine, how is its output measured, and what is an APU?",
     "options": [
       {
-        "id": "A",
-        "text": "A turboshaft delivers power through a shaft to drive something other than a propeller, such as a helicopter transmission; its output is measured in horsepower. An APU is a turboshaft application providing electrical power and bleed air on the ground and a backup generator in flight."
-      },
-      {
         "id": "B",
         "text": "A turboshaft's output is measured in pounds of thrust."
+      },
+      {
+        "id": "A",
+        "text": "A turboshaft delivers power through a shaft to drive something other than a propeller, such as a helicopter transmission; its output is measured in horsepower. An APU is a turboshaft application providing electrical power and bleed air on the ground and a backup generator in flight."
       },
       {
         "id": "C",
@@ -3788,12 +3788,12 @@
         "text": "The turbofan's fan is unenclosed like a propeller."
       },
       {
-        "id": "B",
-        "text": "The turbofan replaces the turboprop's propeller with a duct-enclosed axial-flow fan; fan air either exits through a separate fan nozzle or flows along the core to a mixed (common) nozzle where it discharges with the core exhaust."
-      },
-      {
         "id": "C",
         "text": "Mixed and separate nozzles differ only in paint scheme."
+      },
+      {
+        "id": "B",
+        "text": "The turbofan replaces the turboprop's propeller with a duct-enclosed axial-flow fan; fan air either exits through a separate fan nozzle or flows along the core to a mixed (common) nozzle where it discharges with the core exhaust."
       },
       {
         "id": "D",
@@ -3855,16 +3855,16 @@
     "stem": "Why does the turbofan produce additional thrust without increasing fuel flow?",
     "options": [
       {
+        "id": "C",
+        "text": "It converts more of the fuel energy into pressure, achieving a greater pressure-times-area product; the added turbine stages extract energy to drive the fan, whose thrust more than replaces the core thrust given up."
+      },
+      {
         "id": "A",
         "text": "It burns fuel twice, once in the core and once in the fan duct."
       },
       {
         "id": "B",
         "text": "It reduces the pressure in the core to zero."
-      },
-      {
-        "id": "C",
-        "text": "It converts more of the fuel energy into pressure, achieving a greater pressure-times-area product; the added turbine stages extract energy to drive the fan, whose thrust more than replaces the core thrust given up."
       },
       {
         "id": "D",
@@ -3930,16 +3930,16 @@
         "text": "The turbojet moves more air more slowly than the turbofan."
       },
       {
+        "id": "D",
+        "text": "The turbofan accelerates a large quantity of air by a relatively small amount; the pure turbojet imparts greater acceleration to a smaller quantity of air, which caused its fuel consumption and noise problems."
+      },
+      {
         "id": "B",
         "text": "The turbofan's advantage is higher exhaust velocity."
       },
       {
         "id": "C",
         "text": "Both engines accelerate identical air quantities."
-      },
-      {
-        "id": "D",
-        "text": "The turbofan accelerates a large quantity of air by a relatively small amount; the pure turbojet imparts greater acceleration to a smaller quantity of air, which caused its fuel consumption and noise problems."
       }
     ],
     "correctOptionId": "D",
@@ -3997,10 +3997,6 @@
     "stem": "In the continuous-flow cycle, trace the air's changes from inlet to exhaust.",
     "options": [
       {
-        "id": "A",
-        "text": "Air enters the inlet where ram effect changes its temperature, pressure, and velocity; the compressor raises pressure and temperature mechanically; in the burner, combustion raises temperature at constant pressure; energy is extracted expanding through the turbine (driving the compressor) and through the exhaust nozzle, which discharges the gas at high velocity for thrust."
-      },
-      {
         "id": "B",
         "text": "The burner raises pressure at constant temperature, and the turbine raises temperature."
       },
@@ -4011,6 +4007,10 @@
       {
         "id": "D",
         "text": "The exhaust nozzle lowers velocity to produce thrust."
+      },
+      {
+        "id": "A",
+        "text": "Air enters the inlet where ram effect changes its temperature, pressure, and velocity; the compressor raises pressure and temperature mechanically; in the burner, combustion raises temperature at constant pressure; energy is extracted expanding through the turbine (driving the compressor) and through the exhaust nozzle, which discharges the gas at high velocity for thrust."
       }
     ],
     "correctOptionId": "A",
@@ -4068,12 +4068,12 @@
     "stem": "What happens to the exhaust cone's gas flow, and what do its radial struts do besides support the inner cone?",
     "options": [
       {
-        "id": "A",
-        "text": "The cone accelerates gases to maximum velocity."
-      },
-      {
         "id": "B",
         "text": "The cone collects turbine discharge into a solid flow, slightly decreasing velocity and increasing pressure through its diverging annular passage; the struts also straighten the swirling exhaust gases that would otherwise leave at about 45 degrees."
+      },
+      {
+        "id": "A",
+        "text": "The cone accelerates gases to maximum velocity."
       },
       {
         "id": "C",
@@ -4214,16 +4214,16 @@
         "text": "Both spools share one solid shaft and must turn at the same speed."
       },
       {
+        "id": "D",
+        "text": "The compressor and high-pressure turbine are split into two segments, each driven by its corresponding turbine through separate coaxial shafts, one inside the other; the first-stage (high-pressure) turbine drives the N2 compressor, while the low-pressure spool carries the fan on most large turbofans."
+      },
+      {
         "id": "B",
         "text": "N2 is the fan spool on all engines."
       },
       {
         "id": "C",
         "text": "Split-spool engines have only one turbine."
-      },
-      {
-        "id": "D",
-        "text": "The compressor and high-pressure turbine are split into two segments, each driven by its corresponding turbine through separate coaxial shafts, one inside the other; the first-stage (high-pressure) turbine drives the N2 compressor, while the low-pressure spool carries the fan on most large turbofans."
       }
     ],
     "correctOptionId": "D",
@@ -4281,10 +4281,6 @@
     "stem": "What is the role of the compressor's bleed air in vortex dissipaters and cabin services?",
     "options": [
       {
-        "id": "A",
-        "text": "Bleed air powers cabin pressurization, heating and cooling (through an air conditioning unit when heat would be detrimental), deicing/anti-icing, pneumatic starting, and auxiliary drive units; vortex dissipaters blow high-velocity bleed air into areas where intake vortices form, destroying vortices that would suck ground debris into low pod-mounted engines."
-      },
-      {
         "id": "B",
         "text": "Vortex dissipaters use exhaust gas to blow debris away."
       },
@@ -4295,6 +4291,10 @@
       {
         "id": "D",
         "text": "Bleed air is extracted only when the engine is shut down."
+      },
+      {
+        "id": "A",
+        "text": "Bleed air powers cabin pressurization, heating and cooling (through an air conditioning unit when heat would be detrimental), deicing/anti-icing, pneumatic starting, and auxiliary drive units; vortex dissipaters blow high-velocity bleed air into areas where intake vortices form, destroying vortices that would suck ground debris into low pod-mounted engines."
       }
     ],
     "correctOptionId": "A",
