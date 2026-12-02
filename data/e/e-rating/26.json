@@ -25,16 +25,16 @@
     "text": "The circuit is energized so that connector pins can be checked for power."
    },
    {
-    "id": "B",
-    "text": "The circuit is de-energized and protected against accidental re-energizing, and any capacitors are discharged."
-   },
-   {
     "id": "C",
     "text": "The battery is connected so that stored faults remain in memory."
    },
    {
     "id": "D",
     "text": "The generator is running so the component can be tested as it is removed."
+   },
+   {
+    "id": "B",
+    "text": "The circuit is de-energized and protected against accidental re-energizing, and any capacitors are discharged."
    }
   ],
   "correctOptionId": "B",
@@ -97,12 +97,12 @@
     "text": "Static electricity only affects equipment when the aircraft is in flight."
    },
    {
-    "id": "C",
-    "text": "Many units contain MOS/CMOS devices that can be damaged by static discharges too small for a person to feel."
-   },
-   {
     "id": "D",
     "text": "A wrist strap is used to keep the unit from falling off the workbench."
+   },
+   {
+    "id": "C",
+    "text": "Many units contain MOS/CMOS devices that can be damaged by static discharges too small for a person to feel."
    }
   ],
   "correctOptionId": "C",
@@ -232,6 +232,10 @@
   "stem": "What is the function of the reverse-current cutout relay in a DC generator system?",
   "options": [
    {
+    "id": "D",
+    "text": "To disconnect the generator from the bus when generator voltage falls below battery voltage, preventing the battery from motoring the generator."
+   },
+   {
     "id": "A",
     "text": "To increase generator output when the electrical load is high."
    },
@@ -242,10 +246,6 @@
    {
     "id": "C",
     "text": "To protect the generator field winding against overheating."
-   },
-   {
-    "id": "D",
-    "text": "To disconnect the generator from the bus when generator voltage falls below battery voltage, preventing the battery from motoring the generator."
    }
   ],
   "correctOptionId": "D",
@@ -311,12 +311,12 @@
     "text": "115 volt, 60 Hz, three-phase AC power."
    },
    {
-    "id": "C",
-    "text": "115 volt, 400 Hz, three-phase AC power."
-   },
-   {
     "id": "D",
     "text": "200 volt DC power converted from the battery bus."
+   },
+   {
+    "id": "C",
+    "text": "115 volt, 400 Hz, three-phase AC power."
    }
   ],
   "correctOptionId": "C",
@@ -453,12 +453,12 @@
     "text": "2 volts per cell; 6 cells in series."
    },
    {
-    "id": "C",
-    "text": "1.5 volts per cell; 16 cells in series."
-   },
-   {
     "id": "D",
     "text": "2 volts per cell; 12 cells in series."
+   },
+   {
+    "id": "C",
+    "text": "1.5 volts per cell; 16 cells in series."
    }
   ],
   "correctOptionId": "D",
@@ -516,12 +516,12 @@
   "stem": "What is the electrolyte used in a nickel-cadmium (nicad) aircraft battery?",
   "options": [
    {
-    "id": "A",
-    "text": "A solution of potassium hydroxide in distilled water."
-   },
-   {
     "id": "B",
     "text": "A solution of sulphuric acid in distilled water."
+   },
+   {
+    "id": "A",
+    "text": "A solution of potassium hydroxide in distilled water."
    },
    {
     "id": "C",
@@ -595,12 +595,12 @@
     "text": "Memory effect; it only reduces the battery capacity slightly."
    },
    {
-    "id": "C",
-    "text": "Thermal runaway; the self-reinforcing heating can vent or destroy the battery and is a fire risk."
-   },
-   {
     "id": "D",
     "text": "Deep discharge; it occurs only when the battery is completely flat."
+   },
+   {
+    "id": "C",
+    "text": "Thermal runaway; the self-reinforcing heating can vent or destroy the battery and is a fire risk."
    }
   ],
   "correctOptionId": "C",
@@ -658,6 +658,10 @@
   "stem": "What is the purpose of the essential (emergency) bus in an aircraft electrical system?",
   "options": [
    {
+    "id": "D",
+    "text": "To keep power available to the loads essential for safe flight from the battery when normal generation is lost."
+   },
+   {
     "id": "A",
     "text": "To supply power to passenger entertainment and galley loads first."
    },
@@ -668,10 +672,6 @@
    {
     "id": "C",
     "text": "To provide a spare bus for future equipment installations."
-   },
-   {
-    "id": "D",
-    "text": "To keep power available to the loads essential for safe flight from the battery when normal generation is lost."
    }
   ],
   "correctOptionId": "D",
@@ -733,12 +733,12 @@
     "text": "It converts 28 volt DC power into 115 volt AC power for the AC buses."
    },
    {
-    "id": "B",
-    "text": "It converts 115 volt AC power into approximately 28 volt DC power to supply the DC buses and charge the battery."
-   },
-   {
     "id": "C",
     "text": "It steps 115 volt AC down to 26 volt AC for instrument lighting only."
+   },
+   {
+    "id": "B",
+    "text": "It converts 115 volt AC power into approximately 28 volt DC power to supply the DC buses and charge the battery."
    },
    {
     "id": "D",
@@ -871,12 +871,12 @@
   "stem": "For a two-input NAND gate, when is the output LOW?",
   "options": [
    {
-    "id": "A",
-    "text": "Only when both inputs are LOW."
-   },
-   {
     "id": "B",
     "text": "Only when both inputs are HIGH."
+   },
+   {
+    "id": "A",
+    "text": "Only when both inputs are LOW."
    },
    {
     "id": "C",
@@ -1009,16 +1009,16 @@
   "stem": "Immediately after a generator change, several electrically unrelated avionics systems fail at the same time. What should the technician suspect first?",
   "options": [
    {
-    "id": "A",
-    "text": "A common point shared by the failed systems, such as bus power, a ground/bonding connection disturbed during the work, or a common circuit protection device."
-   },
-   {
     "id": "B",
     "text": "Simultaneous independent failures inside each of the affected LRUs."
    },
    {
     "id": "C",
     "text": "A software error in each system that happened to occur at the same time."
+   },
+   {
+    "id": "A",
+    "text": "A common point shared by the failed systems, such as bus power, a ground/bonding connection disturbed during the work, or a common circuit protection device."
    },
    {
     "id": "D",
@@ -1080,16 +1080,16 @@
     "text": "The name of the technician who installed the wire and the installation date."
    },
    {
+    "id": "D",
+    "text": "The circuit function or system, the wire number, and the wire gauge (AWG size)."
+   },
+   {
     "id": "B",
     "text": "The maximum voltage of the wire and its colour code only."
    },
    {
     "id": "C",
     "text": "The length of the wire in inches and its weight."
-   },
-   {
-    "id": "D",
-    "text": "The circuit function or system, the wire number, and the wire gauge (AWG size)."
    }
   ],
   "correctOptionId": "D",
@@ -1151,12 +1151,12 @@
     "text": "It contains two separate machines, a starter and a generator, in one case with a selector switch."
    },
    {
-    "id": "B",
-    "text": "It operates as an AC motor for starting and as a DC generator for generation."
-   },
-   {
     "id": "C",
     "text": "During starting it operates as a DC motor powered from the aircraft DC supply; after the engine is running, the same machine is driven by the engine and operates as a generator."
+   },
+   {
+    "id": "B",
+    "text": "It operates as an AC motor for starting and as a DC generator for generation."
    },
    {
     "id": "D",
@@ -1289,16 +1289,16 @@
   "stem": "Why are bonding connections maintained between aircraft structure and electrical equipment from a safety standpoint?",
   "options": [
    {
-    "id": "A",
-    "text": "Bonds keep structure and equipment electrically stable and free from hazards of lightning, static discharge and shock"
-   },
-   {
     "id": "B",
     "text": "Bonds increase the output voltage of the aircraft generators so the batteries can be charged more quickly in flight"
    },
    {
     "id": "C",
     "text": "Bonds are fitted only to reduce the total weight of the aircraft wiring installation and its support structure"
+   },
+   {
+    "id": "A",
+    "text": "Bonds keep structure and equipment electrically stable and free from hazards of lightning, static discharge and shock"
    },
    {
     "id": "D",
@@ -1364,12 +1364,12 @@
     "text": "A voltage regulator, an overvoltage relay and a bus tie contactor"
    },
    {
-    "id": "B",
-    "text": "A voltage regulator, a current limiter and a reverse current cut-out"
-   },
-   {
     "id": "C",
     "text": "A current limiter, a frequency regulator and a synchronizing relay"
+   },
+   {
+    "id": "B",
+    "text": "A voltage regulator, a current limiter and a reverse current cut-out"
    },
    {
     "id": "D",
@@ -1435,12 +1435,12 @@
     "text": "Because unsynchronized generators connected together will immediately discharge the aircraft batteries flat"
    },
    {
-    "id": "B",
-    "text": "Because synchronization is needed only to make the brightness of the cabin lighting equal on all buses"
-   },
-   {
     "id": "C",
     "text": "AC generators operating at unequal frequencies and terminal voltages can cause serious damage if suddenly connected through a common bus"
+   },
+   {
+    "id": "B",
+    "text": "Because synchronization is needed only to make the brightness of the cabin lighting equal on all buses"
    },
    {
     "id": "D",
@@ -1506,16 +1506,16 @@
     "text": "One central GCU controls all of the generators together as a group, and each bus has its own BPCU to regulate generator voltage"
    },
    {
+    "id": "D",
+    "text": "One GCU for each AC generator, controlling its power and detecting faults, while the BPCU controls bus connections through bus tie breakers (BTB)"
+   },
+   {
     "id": "B",
     "text": "The GCU controls only the cabin and galley lighting loads, and the BPCU regulates each generator's field current and voltage output"
    },
    {
     "id": "C",
     "text": "The GCU and the BPCU are interchangeable units that both perform only the recording of electrical system faults"
-   },
-   {
-    "id": "D",
-    "text": "One GCU for each AC generator, controlling its power and detecting faults, while the BPCU controls bus connections through bus tie breakers (BTB)"
    }
   ],
   "correctOptionId": "D",
@@ -1577,12 +1577,12 @@
     "text": "CMOS is a type of analog amplifier circuit used only in the aircraft audio, interphone and public-address panels"
    },
    {
-    "id": "B",
-    "text": "CMOS transistors are the basis of integrated circuit design in nearly all modern electronics, forming its digital logic gates and circuitry"
-   },
-   {
     "id": "C",
     "text": "CMOS devices are used only as power rectifiers inside transformer rectifier units (TRUs) and battery chargers"
+   },
+   {
+    "id": "B",
+    "text": "CMOS transistors are the basis of integrated circuit design in nearly all modern electronics, forming its digital logic gates and circuitry"
    },
    {
     "id": "D",
@@ -1715,6 +1715,10 @@
   "stem": "How is the condition of a bonding connection verified during electrical system inspection, other than by visual inspection alone?",
   "options": [
    {
+    "id": "D",
+    "text": "By a millivolt drop test, as shown in AC 43.13-1B Figure 11-19, measuring the voltage drop across the bond"
+   },
+   {
     "id": "A",
     "text": "By measuring the insulation resistance of the bonding jumper to structure with a megohmmeter (megger) test set"
    },
@@ -1725,10 +1729,6 @@
    {
     "id": "C",
     "text": "By verifying the identification colour code that is printed along the length of the bonding jumper at manufacture"
-   },
-   {
-    "id": "D",
-    "text": "By a millivolt drop test, as shown in AC 43.13-1B Figure 11-19, measuring the voltage drop across the bond"
    }
   ],
   "correctOptionId": "D",
@@ -1857,16 +1857,16 @@
   "stem": "How does an ARINC 429 receiver know where one word ends and the next begins?",
   "options": [
    {
-    "id": "B",
-    "text": "Words are separated by a gap of at least four bit times with no signal on the pair; the receiver synchronizes on this gap."
-   },
-   {
     "id": "C",
     "text": "A separate clock wire runs beside the data pair."
    },
    {
     "id": "D",
     "text": "The transmitter sends an address header before every word."
+   },
+   {
+    "id": "B",
+    "text": "Words are separated by a gap of at least four bit times with no signal on the pair; the receiver synchronizes on this gap."
    },
    {
     "id": "A",
@@ -1932,16 +1932,16 @@
     "text": "BITE runs only once, at manufacture, to accept the unit before it is delivered to the operator for installation."
    },
    {
-    "id": "A",
-    "text": "The LRU tests itself and its inputs, detects and isolates faults to the unit or its interface, and reports the results for display or storage by the maintenance system."
-   },
-   {
     "id": "B",
     "text": "BITE repairs the fault automatically when it finds one, so that no maintenance action is needed afterwards at all."
    },
    {
     "id": "C",
     "text": "BITE is a bench instrument kept in the workshop and connected to the unit only during overhaul visits to the shop."
+   },
+   {
+    "id": "A",
+    "text": "The LRU tests itself and its inputs, detects and isolates faults to the unit or its interface, and reports the results for display or storage by the maintenance system."
    }
   ],
   "correctOptionId": "A",
@@ -2000,12 +2000,12 @@
     "text": "Continuous monitoring is performed by a technician who watches the unit's indications during operation in flight."
    },
    {
-    "id": "A",
-    "text": "They are the same test with two names, used by different manufacturers for the identical function in the unit."
-   },
-   {
     "id": "B",
     "text": "Power-up BITE is a self-test run when the unit is energized; continuous monitoring watches the unit's operation and inputs during use and records failures as they happen."
+   },
+   {
+    "id": "A",
+    "text": "They are the same test with two names, used by different manufacturers for the identical function in the unit."
    },
    {
     "id": "C",
@@ -2072,12 +2072,12 @@
     "text": "The label is expressed in hexadecimal, like the memory addresses in the source computer."
    },
    {
-    "id": "B",
-    "text": "The label is a plain decimal number, read directly with no special format at all on the tester."
-   },
-   {
     "id": "C",
     "text": "The label is expressed in octal; the technician must interpret the label shown by the tester in octal to identify the parameter correctly."
+   },
+   {
+    "id": "B",
+    "text": "The label is a plain decimal number, read directly with no special format at all on the tester."
    }
   ],
   "correctOptionId": "C",
@@ -2132,12 +2132,12 @@
   "stem": "What is the function of bit 32, the last bit, of an ARINC 429 word?",
   "options": [
    {
-    "id": "D",
-    "text": "It is a parity bit, set so the total number of 1 bits in the word is odd (odd parity), allowing the receiver to detect a corrupted word."
-   },
-   {
     "id": "A",
     "text": "It corrects any single-bit error in the word automatically, restoring the original data."
+   },
+   {
+    "id": "D",
+    "text": "It is a parity bit, set so the total number of 1 bits in the word is odd (odd parity), allowing the receiver to detect a corrupted word."
    },
    {
     "id": "B",
@@ -2208,12 +2208,12 @@
     "text": "BCD and BNR are identical encodings; only the label of the word changes between them."
    },
    {
-    "id": "B",
-    "text": "BCD represents the value as decimal digits, each digit coded in four bits, while BNR represents the value as one binary number."
-   },
-   {
     "id": "C",
     "text": "BCD carries the value as an analogue pulse width proportional to the parameter value."
+   },
+   {
+    "id": "B",
+    "text": "BCD represents the value as decimal digits, each digit coded in four bits, while BNR represents the value as one binary number."
    }
   ],
   "correctOptionId": "B",
@@ -2268,12 +2268,12 @@
   "stem": "What is the purpose of the Source/Destination Identifier (SDI) bits in an ARINC 429 word?",
   "options": [
    {
-    "id": "D",
-    "text": "To identify which of several identical sources sent the word (for example ADC 1 or ADC 2), or to address the word to a specific destination in some applications."
-   },
-   {
     "id": "A",
     "text": "To provide the parity check for the word, duplicating the function of the parity bit so that errors are detected twice."
+   },
+   {
+    "id": "D",
+    "text": "To identify which of several identical sources sent the word (for example ADC 1 or ADC 2), or to address the word to a specific destination in some applications."
    },
    {
     "id": "B",
@@ -2404,16 +2404,16 @@
   "stem": "In a MIL-STD-1553 data bus system, what controls all transfers on the bus?",
   "options": [
    {
+    "id": "B",
+    "text": "A bus controller (BC) commands each remote terminal (RT) to transmit or receive; a terminal never transmits unless the controller tells it to."
+   },
+   {
     "id": "D",
     "text": "Control passes from terminal to terminal around the bus in the manner of a token ring network system."
    },
    {
     "id": "A",
     "text": "Any remote terminal may transmit whenever the bus is quiet and it has data ready to send to the controller."
-   },
-   {
-    "id": "B",
-    "text": "A bus controller (BC) commands each remote terminal (RT) to transmit or receive; a terminal never transmits unless the controller tells it to."
    },
    {
     "id": "C",
@@ -2547,12 +2547,12 @@
     "text": "There is no limit to the number of receivers on one bus, so any number of units may be connected to the pair and all receive the data."
    },
    {
-    "id": "A",
-    "text": "One transmitter sends its data over a single bus to multiple receivers; the bus is unidirectional, so a unit that must also send data needs its own separate bus."
-   },
-   {
     "id": "B",
     "text": "The same pair is shared in both directions, with units taking turns to transmit, each waiting for the bus to fall silent before sending its data."
+   },
+   {
+    "id": "A",
+    "text": "One transmitter sends its data over a single bus to multiple receivers; the bus is unidirectional, so a unit that must also send data needs its own separate bus."
    },
    {
     "id": "C",
@@ -2618,16 +2618,16 @@
     "text": "As an analogue voltage level added to the bus signal by the transmitter."
    },
    {
-    "id": "A",
-    "text": "As a binary number carried in the data field of the word, bits 11 through 28."
-   },
-   {
     "id": "B",
     "text": "As four separate decimal digits, one per group of bits in the data field."
    },
    {
     "id": "C",
     "text": "As a series of ASCII characters spelling out the value in the word."
+   },
+   {
+    "id": "A",
+    "text": "As a binary number carried in the data field of the word, bits 11 through 28."
    }
   ],
   "correctOptionId": "A",
@@ -2685,6 +2685,10 @@
   "stem": "What do the Sign/Status Matrix (SSM) bits of an ARINC 429 word tell the receiving unit?",
   "options": [
    {
+    "id": "C",
+    "text": "Sign and direction information common to the data — plus, minus, north, south, east, west, right or left — such as a normal operation indication for a plus (positive) value."
+   },
+   {
     "id": "D",
     "text": "The maintenance history of the source unit, including every fault it has recorded since its last visit to the hangar."
    },
@@ -2695,10 +2699,6 @@
    {
     "id": "B",
     "text": "The baud rate the transmitter is using, so that all receivers can set their input speed to match the rate in use on that bus."
-   },
-   {
-    "id": "C",
-    "text": "Sign and direction information common to the data — plus, minus, north, south, east, west, right or left — such as a normal operation indication for a plus (positive) value."
    }
   ],
   "correctOptionId": "C",
@@ -2902,16 +2902,16 @@
     "text": "A token-ring network at 4 megabits per second."
    },
    {
-    "id": "C",
-    "text": "Switched, full-duplex Ethernet, typically operating at 100 megabits per second."
-   },
-   {
     "id": "D",
     "text": "The CAN bus used in automobiles at 500 kilobits per second."
    },
    {
     "id": "A",
     "text": "ARINC 429 wiring operated at 1 megabit per second."
+   },
+   {
+    "id": "C",
+    "text": "Switched, full-duplex Ethernet, typically operating at 100 megabits per second."
    }
   ],
   "correctOptionId": "C",
@@ -2977,12 +2977,12 @@
     "text": "A temporary link that the pilot creates for a single flight to connect an additional system to the network."
    },
    {
-    "id": "D",
-    "text": "A logical, one-way connection from one end system to one or more destinations, with a guaranteed share of bandwidth that the switches police."
-   },
-   {
     "id": "A",
     "text": "A spare physical cable run alongside the main network cable, which is connected in place of it only after a failure."
+   },
+   {
+    "id": "D",
+    "text": "A logical, one-way connection from one end system to one or more destinations, with a guaranteed share of bandwidth that the switches police."
    }
   ],
   "correctOptionId": "D",
@@ -3040,6 +3040,10 @@
   "stem": "How does an AFDX installation protect data against the failure of one network?",
   "options": [
    {
+    "id": "A",
+    "text": "Each frame is sent over two independent networks (A and B); the receiving end system accepts the first valid copy and discards the duplicate."
+   },
+   {
     "id": "B",
     "text": "The sending unit retransmits each frame until the receiving end system acknowledges that the frame has been received correctly."
    },
@@ -3050,10 +3054,6 @@
    {
     "id": "D",
     "text": "The standby network is normally kept powered off and is switched on automatically only after the active network has failed."
-   },
-   {
-    "id": "A",
-    "text": "Each frame is sent over two independent networks (A and B); the receiving end system accepts the first valid copy and discards the duplicate."
    }
   ],
   "correctOptionId": "A",
@@ -3186,16 +3186,16 @@
     "text": "The partitions are kept apart simply by installing each application in a different cabinet in the avionics bay, with no isolation inside a module."
    },
    {
-    "id": "C",
-    "text": "A fault in one application cannot corrupt another application's memory or take more than its guaranteed share of processing time; each partition receives protected space and scheduled time."
-   },
-   {
     "id": "D",
     "text": "Partitioning arranges for every hosted application to run at the maximum processor speed at all times, regardless of the other applications."
    },
    {
     "id": "A",
     "text": "All of the hosted applications share one common memory area, so that they can exchange data with each other as quickly as possible."
+   },
+   {
+    "id": "C",
+    "text": "A fault in one application cannot corrupt another application's memory or take more than its guaranteed share of processing time; each partition receives protected space and scheduled time."
    }
   ],
   "correctOptionId": "C",
@@ -3253,10 +3253,6 @@
   "stem": "What does a central maintenance computer (CMC) add beyond the BITE of individual LRUs?",
   "options": [
    {
-    "id": "B",
-    "text": "It collects fault reports from many systems over the data buses, correlates them, stores them by flight leg, and presents consolidated fault messages and ground-test menus to maintenance."
-   },
-   {
     "id": "C",
     "text": "It takes over flying the aircraft and keeps it under control while the autopilot is unserviceable and being repaired by maintenance."
    },
@@ -3267,6 +3263,10 @@
    {
     "id": "A",
     "text": "It replaces the built-in test equipment of the individual LRUs, so that line units no longer need any self-test capability of their own."
+   },
+   {
+    "id": "B",
+    "text": "It collects fault reports from many systems over the data buses, correlates them, stores them by flight leg, and presents consolidated fault messages and ground-test menus to maintenance."
    }
   ],
   "correctOptionId": "B",

@@ -167,16 +167,16 @@
     "text": "Re-rig the control cables automatically as they stretch in service"
    },
    {
-    "id": "B",
-    "text": "Prevent undesirable and dangerous characteristics such as stalling and spinning"
-   },
-   {
     "id": "C",
     "text": "Replace the hydraulic actuators with direct cable drives in an emergency if the flight control computers fail"
    },
    {
     "id": "D",
     "text": "Measure cable tension and display it on the flight deck"
+   },
+   {
+    "id": "B",
+    "text": "Prevent undesirable and dangerous characteristics such as stalling and spinning"
    }
   ],
   "correctOptionId": "B",
@@ -234,16 +234,16 @@
   "stem": "How does a ground spoiler differ from a flight spoiler in operation?",
   "options": [
    {
-    "id": "A",
-    "text": "The ground spoiler extends only on the ground, to assist braking; the flight spoiler rises with the up-going aileron, for lateral control"
-   },
-   {
     "id": "B",
     "text": "The ground spoiler works only in flight as a speed brake, while the flight spoiler extends on the ground to dump lift after touchdown and assist the wheel brakes"
    },
    {
     "id": "C",
     "text": "The ground spoiler is a lift-augmenting device used at low speed, while the flight spoiler increases the effective wing area in flight"
+   },
+   {
+    "id": "A",
+    "text": "The ground spoiler extends only on the ground, to assist braking; the flight spoiler rises with the up-going aileron, for lateral control"
    },
    {
     "id": "D",
@@ -305,12 +305,12 @@
   "stem": "What is the aerodynamic benefit of the slot formed when a leading-edge slat is extended at low airspeed?",
   "options": [
    {
-    "id": "A",
-    "text": "It increases lift and improves handling, allowing control at airspeeds below the normal landing speed"
-   },
-   {
     "id": "B",
     "text": "It reduces the wing's effective area so the aircraft can make a steeper descent approach to landing without the slat being extended"
+   },
+   {
+    "id": "A",
+    "text": "It increases lift and improves handling, allowing control at airspeeds below the normal landing speed"
    },
    {
     "id": "C",
@@ -384,12 +384,12 @@
     "text": "It makes the cable stiff enough to be used without pulleys, guides or fairleads in the run"
    },
    {
-    "id": "C",
-    "text": "It allows the cable ends to be soldered into their terminals without any risk of fraying"
-   },
-   {
     "id": "D",
     "text": "It protects strands from friction wear, keeps out dirt and grit, and dampens work-hardening vibration"
+   },
+   {
+    "id": "C",
+    "text": "It allows the cable ends to be soldered into their terminals without any risk of fraying"
    }
   ],
   "correctOptionId": "D",
@@ -447,6 +447,10 @@
   "stem": "A 7 x 7 control cable, described as being of medium flexibility, is typically used for which applications?",
   "options": [
    {
+    "id": "D",
+    "text": "Trim tab controls, engine controls and indicator controls"
+   },
+   {
     "id": "A",
     "text": "Primary flight control runs with frequent operation over pulleys"
    },
@@ -457,10 +461,6 @@
    {
     "id": "C",
     "text": "Bonding jumpers between airframe components"
-   },
-   {
-    "id": "D",
-    "text": "Trim tab controls, engine controls and indicator controls"
    }
   ],
   "correctOptionId": "D",
@@ -589,12 +589,12 @@
   "stem": "When the Nicopress process is used with copper sleeves on a cable looped around a thimble, what strength may be developed, and on what cable sizes may it replace the 5-tuck splice?",
   "options": [
    {
-    "id": "A",
-    "text": "Up to the full rated strength of the cable; on cables up to and including 3/8-inch diameter"
-   },
-   {
     "id": "B",
     "text": "About 75 percent of cable strength; on cables of any diameter"
+   },
+   {
+    "id": "A",
+    "text": "Up to the full rated strength of the cable; on cables up to and including 3/8-inch diameter"
    },
    {
     "id": "C",
@@ -660,16 +660,16 @@
   "stem": "Which areas of a control cable run are defined as critical fatigue areas requiring close inspection?",
   "options": [
    {
+    "id": "C",
+    "text": "Anywhere the cable passes a pulley, sleeve or fairlead, is flexed or rubbed, or lies within 1 foot of a swaged-on fitting"
+   },
+   {
     "id": "A",
     "text": "Only the cable sections routed inside the fuselage centre section and the wing centre section and the sections inside the empennage cone"
    },
    {
     "id": "B",
     "text": "Any section of cable that is painted or coated with corrosion-preventive compound"
-   },
-   {
-    "id": "C",
-    "text": "Anywhere the cable passes a pulley, sleeve or fairlead, is flexed or rubbed, or lies within 1 foot of a swaged-on fitting"
    },
    {
     "id": "D",
@@ -731,6 +731,10 @@
   "stem": "Per AC 43.13-1B, when adjusting the tension of a long control cable section, how should the temperature used for the tension value be obtained?",
   "options": [
    {
+    "id": "D",
+    "text": "Use the average of two or three temperature readings taken in the immediate area"
+   },
+   {
     "id": "A",
     "text": "Use the outside air temperature reported by the nearest weather station for the airport of departure"
    },
@@ -741,10 +745,6 @@
    {
     "id": "C",
     "text": "Temperature is not considered for cable sections of any length"
-   },
-   {
-    "id": "D",
-    "text": "Use the average of two or three temperature readings taken in the immediate area"
    }
   ],
   "correctOptionId": "D",
@@ -802,16 +802,16 @@
   "stem": "A technician cannot see the tensiometer dial while it is on the cable in the aircraft. What is the correct use of the pointer lock?",
   "options": [
    {
-    "id": "A",
-    "text": "Push it in to hold the pointer, remove the tensiometer and read the dial; then pull it out so the pointer returns to zero"
-   },
-   {
     "id": "B",
     "text": "Push it in before clamping the cable, so the dial starts the measurement from a locked zero position on every cable checked during the inspection"
    },
    {
     "id": "C",
     "text": "Leave it engaged between checks so the last tension reading is preserved for the next inspection"
+   },
+   {
+    "id": "A",
+    "text": "Push it in to hold the pointer, remove the tensiometer and read the dial; then pull it out so the pointer returns to zero"
    },
    {
     "id": "D",
@@ -877,16 +877,16 @@
     "text": "Adjust the control stops first; then set the cable tension; then lock the surfaces in the neutral position and only then measure the surface travel with a protractor"
    },
    {
-    "id": "B",
-    "text": "Lock the controls, bellcranks and surfaces in neutral; adjust cable tension with the surfaces neutral; then adjust the stops to the specified travel"
-   },
-   {
     "id": "C",
     "text": "Set the cable tension first; then measure the surface travel; then safety all of the turnbuckles"
    },
    {
     "id": "D",
     "text": "Measure the travel with a protractor; then adjust the control stops; then set the cable tension"
+   },
+   {
+    "id": "B",
+    "text": "Lock the controls, bellcranks and surfaces in neutral; adjust cable tension with the surfaces neutral; then adjust the stops to the specified travel"
    }
   ],
   "correctOptionId": "B",
@@ -952,12 +952,12 @@
     "text": "The elastic stretch measured in a long cable run when it is loaded to its maximum rigging tension"
    },
    {
-    "id": "C",
-    "text": "The small extra push needed for the flight deck control to reach its stop after the surface has hit its stops at both extremes"
-   },
-   {
     "id": "D",
     "text": "The centring force of the return spring fitted at the bellcrank of a cable control system"
+   },
+   {
+    "id": "C",
+    "text": "The small extra push needed for the flight deck control to reach its stop after the surface has hit its stops at both extremes"
    }
   ],
   "correctOptionId": "C",

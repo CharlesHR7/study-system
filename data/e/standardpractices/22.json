@@ -29,12 +29,12 @@
     "text": "Gold makes the contact magnetic for retention."
    },
    {
-    "id": "D",
-    "text": "Gold is used because it is cheaper than tin."
-   },
-   {
     "id": "A",
     "text": "Gold resists oxidation and corrosion, keeping contact resistance low and stable for low-level signals over long service life."
+   },
+   {
+    "id": "D",
+    "text": "Gold is used because it is cheaper than tin."
    }
   ],
   "correctOptionId": "A",
@@ -165,12 +165,12 @@
     "text": "To adjust the electrical resistance of the contacts so that the circuit current stays within its limits."
    },
    {
-    "id": "B",
-    "text": "To change the connector's voltage rating to suit the circuit in which it is installed in the aircraft."
-   },
-   {
     "id": "C",
     "text": "To lock the plug and receptacle together mechanically and maintain contact pressure and environmental sealing under vibration."
+   },
+   {
+    "id": "B",
+    "text": "To change the connector's voltage rating to suit the circuit in which it is installed in the aircraft."
    }
   ],
   "correctOptionId": "C",
@@ -225,10 +225,6 @@
   "stem": "A connector contact shows green corrosion products and intermittent operation. What is the most likely cause and remedy?",
   "options": [
    {
-    "id": "D",
-    "text": "Moisture has entered the connector; clean or replace the affected contacts, restore the environmental sealing and strain relief, and check the backshell and grommet condition."
-   },
-   {
     "id": "A",
     "text": "The contact is overloaded by its circuit; fit a larger circuit breaker so the contact can carry the higher load."
    },
@@ -239,6 +235,10 @@
    {
     "id": "C",
     "text": "Corrosion on contacts is normal in service and should be left alone until the contact fails completely in flight and the circuit is lost."
+   },
+   {
+    "id": "D",
+    "text": "Moisture has entered the connector; clean or replace the affected contacts, restore the environmental sealing and strain relief, and check the backshell and grommet condition."
    }
   ],
   "correctOptionId": "D",
@@ -293,16 +293,16 @@
   "stem": "What is the function of a connector backshell with a cable clamp?",
   "options": [
    {
+    "id": "B",
+    "text": "It provides strain relief so mechanical loads on the cable are taken by the clamp, not by the soldered or crimped contacts, and it supports the wire bundle entry."
+   },
+   {
     "id": "D",
     "text": "It converts the connector to a different insert arrangement so that other plugs can be mated to it."
    },
    {
     "id": "A",
     "text": "It increases the connector's pin count by adding an extension shell at the rear for extra circuits beyond the capacity of the insert."
-   },
-   {
-    "id": "B",
-    "text": "It provides strain relief so mechanical loads on the cable are taken by the clamp, not by the soldered or crimped contacts, and it supports the wire bundle entry."
    },
    {
     "id": "C",
@@ -365,16 +365,16 @@
     "text": "Coil it tightly around a hot component so that it stays in place and cannot move about in the bay."
    },
    {
+    "id": "C",
+    "text": "Insulate and secure the spare wire (cap or insulate the end and tie it to the bundle) so it cannot short to structure or other wires, and identify it per the wiring data."
+   },
+   {
     "id": "A",
     "text": "Leave the bare end free inside the bundle, where it is protected by the surrounding wires and lacing."
    },
    {
     "id": "B",
     "text": "Connect it to the nearest ground point so that it is kept safe, drained of any static charge and held at earth potential in service."
-   },
-   {
-    "id": "C",
-    "text": "Insulate and secure the spare wire (cap or insulate the end and tie it to the bundle) so it cannot short to structure or other wires, and identify it per the wiring data."
    }
   ],
   "correctOptionId": "C",
@@ -429,16 +429,16 @@
   "stem": "What does the insert arrangement (contact layout) of a connector determine?",
   "options": [
    {
-    "id": "D",
-    "text": "The number, size and pattern of contacts, and the keying that prevents mating with an incompatible connector."
-   },
-   {
     "id": "A",
     "text": "The maximum length of wire bundle that may be connected to that receptacle."
    },
    {
     "id": "B",
     "text": "The colour of the connector shell only, and nothing about the contacts inside it."
+   },
+   {
+    "id": "D",
+    "text": "The number, size and pattern of contacts, and the keying that prevents mating with an incompatible connector."
    },
    {
     "id": "C",
@@ -501,12 +501,12 @@
     "text": "The name of the installer who fitted that wire segment during aircraft production."
    },
    {
-    "id": "A",
-    "text": "The date on which the wire was manufactured and delivered to the aircraft manufacturer."
-   },
-   {
     "id": "B",
     "text": "The gauge (size) of that wire segment, so the correct replacement wire and termination tooling can be selected."
+   },
+   {
+    "id": "A",
+    "text": "The date on which the wire was manufactured and delivered to the aircraft manufacturer."
    },
    {
     "id": "C",
@@ -565,6 +565,10 @@
   "stem": "In a coaxial cable used for an antenna feeder, what determines its characteristic impedance (for example 50 ohms)?",
   "options": [
    {
+    "id": "C",
+    "text": "The physical construction of the cable — the conductor diameters and the dielectric between them — not its length."
+   },
+   {
     "id": "D",
     "text": "The type of connector fitted at one end of the cable only, regardless of the cable itself."
    },
@@ -575,10 +579,6 @@
    {
     "id": "B",
     "text": "The output power of the transmitter that is connected to the feeder at its input connector."
-   },
-   {
-    "id": "C",
-    "text": "The physical construction of the cable — the conductor diameters and the dielectric between them — not its length."
    }
   ],
   "correctOptionId": "C",
@@ -633,12 +633,12 @@
   "stem": "Why are thermocouple leads (for example chromel/alumel) treated differently from ordinary copper wiring during repair?",
   "options": [
    {
-    "id": "D",
-    "text": "They are part of the measuring system: substituting copper or adding ordinary splices changes the junction characteristics and causes indication errors, so only approved materials and methods may be used."
-   },
-   {
     "id": "A",
     "text": "They carry very high currents that would melt ordinary copper wiring if it were spliced into the run between the exhaust probe and the cockpit indicator it feeds."
+   },
+   {
+    "id": "D",
+    "text": "They are part of the measuring system: substituting copper or adding ordinary splices changes the junction characteristics and causes indication errors, so only approved materials and methods may be used."
    },
    {
     "id": "B",

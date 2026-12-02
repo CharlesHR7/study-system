@@ -25,12 +25,12 @@
     "text": "0.5 amperes, the same through each."
    },
    {
-    "id": "C",
-    "text": "2 amperes, and yes — in a series circuit the same current flows through every component."
-   },
-   {
     "id": "D",
     "text": "6 amperes, largest through the smallest resistor."
+   },
+   {
+    "id": "C",
+    "text": "2 amperes, and yes — in a series circuit the same current flows through every component."
    },
    {
     "id": "A",
@@ -97,12 +97,12 @@
     "text": "The resistances around the loop always add to zero."
    },
    {
-    "id": "D",
-    "text": "The sum of the voltages is equal to the largest resistor."
-   },
-   {
     "id": "A",
     "text": "The algebraic sum of the voltage rises and drops around the loop is zero."
+   },
+   {
+    "id": "D",
+    "text": "The sum of the voltages is equal to the largest resistor."
    }
   ],
   "correctOptionId": "A",
@@ -233,12 +233,12 @@
     "text": "They are exactly in phase."
    },
    {
-    "id": "C",
-    "text": "They are 180 degrees out of phase."
-   },
-   {
     "id": "D",
     "text": "The current lags the voltage by 90 degrees."
+   },
+   {
+    "id": "C",
+    "text": "They are 180 degrees out of phase."
    }
   ],
   "correctOptionId": "D",
@@ -293,10 +293,6 @@
   "stem": "What is inductive reactance, and how does it change with frequency?",
   "options": [
    {
-    "id": "B",
-    "text": "It is the opposition an inductor offers to AC, X_L = 2πfL, and it increases as frequency increases."
-   },
-   {
     "id": "C",
     "text": "It is measured in farads and does not depend on frequency."
    },
@@ -307,6 +303,10 @@
    {
     "id": "A",
     "text": "It decreases as frequency increases."
+   },
+   {
+    "id": "B",
+    "text": "It is the opposition an inductor offers to AC, X_L = 2πfL, and it increases as frequency increases."
    }
   ],
   "correctOptionId": "B",
@@ -429,12 +429,12 @@
   "stem": "What happens when a conductor is moved through a magnetic field so that it cuts the lines of flux?",
   "options": [
    {
-    "id": "B",
-    "text": "The magnetic field is destroyed."
-   },
-   {
     "id": "C",
     "text": "An EMF is induced in the conductor; this is the basic principle of the generator."
+   },
+   {
+    "id": "B",
+    "text": "The magnetic field is destroyed."
    },
    {
     "id": "D",
@@ -565,16 +565,16 @@
   "stem": "Why are transformer cores made of thin laminated soft-iron sheets insulated from each other?",
   "options": [
    {
-    "id": "B",
-    "text": "To reduce eddy-current losses in the core while providing a low-reluctance path for the flux."
-   },
-   {
     "id": "C",
     "text": "To make the core heavier and more rigid."
    },
    {
     "id": "D",
     "text": "To allow the core to store electric charge."
+   },
+   {
+    "id": "B",
+    "text": "To reduce eddy-current losses in the core while providing a low-reluctance path for the flux."
    },
    {
     "id": "A",
@@ -769,16 +769,16 @@
   "stem": "How does a thermal circuit breaker operate?",
   "options": [
    {
+    "id": "D",
+    "text": "Heat from the load current bends a bimetallic element, which opens the contacts when the current exceeds the rating for long enough."
+   },
+   {
     "id": "B",
     "text": "It melts a wire element like a fuse."
    },
    {
     "id": "C",
     "text": "It senses voltage rather than current."
-   },
-   {
-    "id": "D",
-    "text": "Heat from the load current bends a bimetallic element, which opens the contacts when the current exceeds the rating for long enough."
    },
    {
     "id": "A",
@@ -837,12 +837,12 @@
   "stem": "What are the majority charge carriers in N-type and P-type material?",
   "options": [
    {
-    "id": "A",
-    "text": "N-type: holes; P-type: electrons."
-   },
-   {
     "id": "B",
     "text": "N-type: electrons; P-type: holes."
+   },
+   {
+    "id": "A",
+    "text": "N-type: holes; P-type: electrons."
    },
    {
     "id": "C",
@@ -905,12 +905,12 @@
   "stem": "For a silicon diode, approximately what forward voltage must be reached before it conducts significantly (the barrier/knee voltage)?",
   "options": [
    {
-    "id": "B",
-    "text": "About 5 volts."
-   },
-   {
     "id": "C",
     "text": "About 0.7 volts (about 0.3 volts for germanium)."
+   },
+   {
+    "id": "B",
+    "text": "About 5 volts."
    },
    {
     "id": "D",
@@ -973,16 +973,16 @@
   "stem": "In a bipolar transistor used as an amplifier, which current controls which?",
   "options": [
    {
+    "id": "D",
+    "text": "A small base current controls a much larger collector current."
+   },
+   {
     "id": "B",
     "text": "The emitter current controls the supply voltage."
    },
    {
     "id": "C",
     "text": "No current controls another; the transistor is passive."
-   },
-   {
-    "id": "D",
-    "text": "A small base current controls a much larger collector current."
    },
    {
     "id": "A",
@@ -1117,12 +1117,12 @@
     "text": "The output is undefined."
    },
    {
-    "id": "D",
-    "text": "LOW (0); an OR gate output is HIGH when any input is HIGH."
-   },
-   {
     "id": "A",
     "text": "HIGH (1)."
+   },
+   {
+    "id": "D",
+    "text": "LOW (0); an OR gate output is HIGH when any input is HIGH."
    }
   ],
   "correctOptionId": "D",
@@ -1249,12 +1249,12 @@
     "text": "5.45 ohms — the value obtained by combining the three as a parallel network."
    },
    {
-    "id": "B",
-    "text": "60 ohms; series resistances add directly."
-   },
-   {
     "id": "C",
     "text": "20 ohms — simply the value of the middle resistor of the three in the chain."
+   },
+   {
+    "id": "B",
+    "text": "60 ohms; series resistances add directly."
    },
    {
     "id": "D",
@@ -1317,16 +1317,16 @@
     "text": "9 ohms — the two branch resistances added together as if they were in series."
    },
    {
+    "id": "D",
+    "text": "2 ohms; the parallel total is less than the smallest branch."
+   },
+   {
     "id": "B",
     "text": "4.5 ohms — the average of the two branch resistances of 6 ohms and 3 ohms."
    },
    {
     "id": "C",
     "text": "18 ohms — the two branch resistances multiplied together, 6 times 3."
-   },
-   {
-    "id": "D",
-    "text": "2 ohms; the parallel total is less than the smallest branch."
    }
   ],
   "correctOptionId": "D",
@@ -1385,12 +1385,12 @@
     "text": "The total current decreases, because the added load shares the current that the first load was drawing."
    },
    {
-    "id": "B",
-    "text": "The total current stays exactly the same, because the supply delivers a fixed current to the circuit."
-   },
-   {
     "id": "C",
     "text": "The total current increases, because the combined resistance decreases while the voltage stays the same."
+   },
+   {
+    "id": "B",
+    "text": "The total current stays exactly the same, because the supply delivers a fixed current to the circuit."
    },
    {
     "id": "D",
@@ -1457,12 +1457,12 @@
     "text": "40 volts — obtained by adding the current and the resistance values together."
    },
    {
-    "id": "C",
-    "text": "10 amperes — a current value, not the voltage lost in the wiring run."
-   },
-   {
     "id": "D",
     "text": "10 volts, from V = I × R = 20 × 0.5."
+   },
+   {
+    "id": "C",
+    "text": "10 amperes — a current value, not the voltage lost in the wiring run."
    }
   ],
   "correctOptionId": "D",
@@ -1517,10 +1517,6 @@
   "stem": "What is the unit of electrical energy consumption used when a load of 100 watts runs for 2 hours, and how much is consumed?",
   "options": [
    {
-    "id": "A",
-    "text": "200 watt-hours of energy (0.2 kilowatt-hours)."
-   },
-   {
     "id": "B",
     "text": "200 watts of energy — the energy consumed is expressed in watts alone."
    },
@@ -1531,6 +1527,10 @@
    {
     "id": "D",
     "text": "100 amperes — the load rating multiplied by the running time in hours."
+   },
+   {
+    "id": "A",
+    "text": "200 watt-hours of energy (0.2 kilowatt-hours)."
    }
   ],
   "correctOptionId": "A",
@@ -1589,16 +1589,16 @@
     "text": "36 ohms — obtained by multiplying the voltage by the current drawn."
    },
    {
-    "id": "B",
-    "text": "4 ohms, from R = V ÷ I = 12 ÷ 3."
-   },
-   {
     "id": "C",
     "text": "0.25 ohms — obtained by dividing the current by the voltage applied."
    },
    {
     "id": "D",
     "text": "15 ohms — obtained by adding the voltage and the current values together."
+   },
+   {
+    "id": "B",
+    "text": "4 ohms, from R = V ÷ I = 12 ÷ 3."
    }
   ],
   "correctOptionId": "B",
@@ -1661,12 +1661,12 @@
     "text": "25 milliseconds — ten times the true period of a 400 Hz supply."
    },
    {
-    "id": "C",
-    "text": "2.5 milliseconds; period = 1 ÷ frequency = 1 ÷ 400."
-   },
-   {
     "id": "D",
     "text": "400 milliseconds — the frequency figure read directly as a time."
+   },
+   {
+    "id": "C",
+    "text": "2.5 milliseconds; period = 1 ÷ frequency = 1 ÷ 400."
    }
   ],
   "correctOptionId": "C",
@@ -1797,12 +1797,12 @@
     "text": "Impedance is at its maximum and the current drawn from the supply is at its minimum for the applied voltage."
    },
    {
-    "id": "B",
-    "text": "The circuit draws no current at all, because the two reactances cancel each other's current completely."
-   },
-   {
     "id": "C",
     "text": "The inductive and capacitive reactances cancel, impedance is minimum (resistive only) and current is maximum for the applied voltage."
+   },
+   {
+    "id": "B",
+    "text": "The circuit draws no current at all, because the two reactances cancel each other's current completely."
    }
   ],
   "correctOptionId": "C",
@@ -1857,12 +1857,12 @@
   "stem": "What is the power factor of an AC circuit, and when is it unity?",
   "options": [
    {
-    "id": "D",
-    "text": "The ratio of true power to apparent power (cosine of the phase angle); it is unity when voltage and current are in phase, as with a purely resistive load."
-   },
-   {
     "id": "A",
     "text": "The ratio of voltage to current in the circuit; it is unity whenever a circuit is at resonance, including DC circuits."
+   },
+   {
+    "id": "D",
+    "text": "The ratio of true power to apparent power (cosine of the phase angle); it is unity when voltage and current are in phase, as with a purely resistive load."
    },
    {
     "id": "B",
@@ -1993,12 +1993,12 @@
   "stem": "According to Fleming's right-hand rule as used for generators, what do the thumb, first finger and second finger represent?",
   "options": [
    {
-    "id": "D",
-    "text": "Thumb: direction of motion of the conductor; first finger: direction of the magnetic field; second finger: direction of the induced EMF/current."
-   },
-   {
     "id": "A",
     "text": "Thumb: magnetic field; first finger: induced current; second finger: direction of motion of the conductor."
+   },
+   {
+    "id": "D",
+    "text": "Thumb: direction of motion of the conductor; first finger: direction of the magnetic field; second finger: direction of the induced EMF/current."
    },
    {
     "id": "B",
@@ -2061,10 +2061,6 @@
   "stem": "What device converts mechanical energy directly into electrical energy by electromagnetic induction?",
   "options": [
    {
-    "id": "A",
-    "text": "A generator (or alternator, producing AC)."
-   },
-   {
     "id": "B",
     "text": "A battery, which produces electrical energy from the rotation of the engine."
    },
@@ -2075,6 +2071,10 @@
    {
     "id": "D",
     "text": "An inverter, which converts engine motion directly into AC electrical power."
+   },
+   {
+    "id": "A",
+    "text": "A generator (or alternator, producing AC)."
    }
   ],
   "correctOptionId": "A",
@@ -2137,12 +2137,12 @@
     "text": "A chemical cell that stores charge and releases it in service, in the same way as the aircraft's emergency battery."
    },
    {
-    "id": "B",
-    "text": "A junction of two dissimilar metals that produces a small EMF when the junction is heated — used mainly as a temperature sensor rather than a power source."
-   },
-   {
     "id": "C",
     "text": "A device that converts light falling on its surface directly into electrical energy to feed the aircraft bus."
+   },
+   {
+    "id": "B",
+    "text": "A junction of two dissimilar metals that produces a small EMF when the junction is heated — used mainly as a temperature sensor rather than a power source."
    }
   ],
   "correctOptionId": "B",
@@ -2333,16 +2333,16 @@
   "stem": "What is the nominal voltage of one lead-acid cell and one nickel-cadmium cell?",
   "options": [
    {
-    "id": "A",
-    "text": "Lead-acid: about 2 volts per cell; nickel-cadmium: about 1.2 volts per cell."
-   },
-   {
     "id": "B",
     "text": "Both types give exactly 1.5 volts per cell, the same as a dry torch cell."
    },
    {
     "id": "C",
     "text": "Lead-acid about 1.2 volts per cell; nickel-cadmium about 2 volts per cell."
+   },
+   {
+    "id": "A",
+    "text": "Lead-acid: about 2 volts per cell; nickel-cadmium: about 1.2 volts per cell."
    },
    {
     "id": "D",
@@ -2401,16 +2401,16 @@
   "stem": "During servicing of a nickel-cadmium battery, the electrolyte level in several cells is low. What may be added to restore the level, and why is nothing else added?",
   "options": [
    {
+    "id": "B",
+    "text": "Distilled or deionized water only, added at the specified point of the charge cycle; in normal service only water is consumed, while the potassium hydroxide electrolyte itself is not used up."
+   },
+   {
     "id": "D",
     "text": "Tap water, in any amount and at any point in the charge cycle, whenever the level is found low during servicing."
    },
    {
     "id": "A",
     "text": "Potassium hydroxide concentrate, added to strengthen the electrolyte, restore the cells' capacity and bring the specific gravity back up."
-   },
-   {
-    "id": "B",
-    "text": "Distilled or deionized water only, added at the specified point of the charge cycle; in normal service only water is consumed, while the potassium hydroxide electrolyte itself is not used up."
    },
    {
     "id": "C",
@@ -2473,16 +2473,16 @@
     "text": "It is a controlled deep-discharge test carried out in the battery shop at each overhaul to measure the capacity of every cell."
    },
    {
+    "id": "C",
+    "text": "A self-reinforcing condition in which a hot cell draws more charge current, gets hotter still, and can destroy the battery; it is associated with constant-voltage charging of a hot or faulty battery."
+   },
+   {
     "id": "A",
     "text": "It is the normal warming of the battery during a fast charge on the ground, which is expected in service and needs no action by the technician."
    },
    {
     "id": "B",
     "text": "It is the battery freezing in extremely cold weather, which cracks the cell cases, vents the electrolyte and destroys the cells."
-   },
-   {
-    "id": "C",
-    "text": "A self-reinforcing condition in which a hot cell draws more charge current, gets hotter still, and can destroy the battery; it is associated with constant-voltage charging of a hot or faulty battery."
    }
   ],
   "correctOptionId": "C",
@@ -2537,12 +2537,12 @@
   "stem": "How is the state of charge of a lead-acid battery checked directly?",
   "options": [
    {
-    "id": "D",
-    "text": "By measuring the specific gravity of the electrolyte with a hydrometer (together with cell voltage checks)."
-   },
-   {
     "id": "A",
     "text": "By weighing the battery before and after a period of service use on the aircraft."
+   },
+   {
+    "id": "D",
+    "text": "By measuring the specific gravity of the electrolyte with a hydrometer (together with cell voltage checks)."
    },
    {
     "id": "B",
@@ -2605,12 +2605,12 @@
   "stem": "Why must lead-acid and nickel-cadmium batteries be serviced in separate areas with separate tools?",
   "options": [
    {
-    "id": "D",
-    "text": "Because the regulations require different lighting in the two servicing areas of the battery shop."
-   },
-   {
     "id": "A",
     "text": "Because acid and alkaline electrolyte contamination destroys the other chemistry: acid fumes/residue damage NiCd batteries and vice versa."
+   },
+   {
+    "id": "D",
+    "text": "Because the regulations require different lighting in the two servicing areas of the battery shop."
    },
    {
     "id": "B",
@@ -2681,12 +2681,12 @@
     "text": "The maximum current the battery can deliver for one second into a dead short circuit when fully charged, before its voltage collapses."
    },
    {
-    "id": "B",
-    "text": "The amount of current the battery can supply for a stated time — for example, a 40 Ah battery can theoretically deliver 2 amperes for 20 hours (at its rated discharge conditions)."
-   },
-   {
     "id": "C",
     "text": "The voltage the battery produces under load, measured at its terminals during discharge at the rated current."
+   },
+   {
+    "id": "B",
+    "text": "The amount of current the battery can supply for a stated time — for example, a 40 Ah battery can theoretically deliver 2 amperes for 20 hours (at its rated discharge conditions)."
    }
   ],
   "correctOptionId": "B",
@@ -2745,16 +2745,16 @@
     "text": "A solenoid has no coil at all and works purely by the permanent magnetism of its plunger and core."
    },
    {
+    "id": "C",
+    "text": "A solenoid converts electrical energy into linear mechanical movement of a plunger, while a relay uses its coil to operate electrical contacts."
+   },
+   {
     "id": "A",
     "text": "A solenoid operates only on AC, while a relay can operate on either AC or DC supplies of any voltage."
    },
    {
     "id": "B",
     "text": "A relay produces mechanical movement of a valve, while a solenoid only operates electrical contacts in a circuit."
-   },
-   {
-    "id": "C",
-    "text": "A solenoid converts electrical energy into linear mechanical movement of a plunger, while a relay uses its coil to operate electrical contacts."
    }
   ],
   "correctOptionId": "C",
@@ -2809,10 +2809,6 @@
   "stem": "Why is a suppression diode often connected across a relay or solenoid coil?",
   "options": [
    {
-    "id": "D",
-    "text": "To absorb the high-voltage inductive spike produced when the coil is de-energized, protecting switches and electronics from the transient."
-   },
-   {
     "id": "A",
     "text": "To increase the coil's pulling force so that the contacts close more firmly against their springs."
    },
@@ -2823,6 +2819,10 @@
    {
     "id": "C",
     "text": "To delay the relay operation by about one second after the switch is made by the crew or the system."
+   },
+   {
+    "id": "D",
+    "text": "To absorb the high-voltage inductive spike produced when the coil is de-energized, protecting switches and electronics from the transient."
    }
   ],
   "correctOptionId": "D",
@@ -3085,12 +3085,12 @@
     "text": "Connecting the material to a higher voltage so that its atoms rearrange themselves into a crystal lattice."
    },
    {
-    "id": "A",
-    "text": "Adding controlled amounts of impurity atoms to pure semiconductor material to create N-type or P-type material with the desired conduction properties."
-   },
-   {
     "id": "B",
     "text": "Heating the pure material until it melts and then letting it cool slowly in a controlled furnace."
+   },
+   {
+    "id": "A",
+    "text": "Adding controlled amounts of impurity atoms to pure semiconductor material to create N-type or P-type material with the desired conduction properties."
    },
    {
     "id": "C",
@@ -3153,12 +3153,12 @@
     "text": "It stores light falling on it as an electrical charge for later use."
    },
    {
-    "id": "A",
-    "text": "Its resistance decreases as the light falling on it increases, allowing it to sense light level."
-   },
-   {
     "id": "B",
     "text": "Its resistance increases steadily as the light falling on it becomes brighter."
+   },
+   {
+    "id": "A",
+    "text": "Its resistance decreases as the light falling on it increases, allowing it to sense light level."
    },
    {
     "id": "C",
@@ -3217,16 +3217,16 @@
   "stem": "A thyristor (SCR), once triggered into conduction by its gate, will continue to conduct until",
   "options": [
    {
+    "id": "B",
+    "text": "The current through it falls below its holding current (for example when the supply is removed or reversed)."
+   },
+   {
     "id": "D",
     "text": "The gate voltage is doubled, which forces the device out of conduction and resets it."
    },
    {
     "id": "A",
     "text": "The gate signal is removed, which switches the device off immediately like a transistor."
-   },
-   {
-    "id": "B",
-    "text": "The current through it falls below its holding current (for example when the supply is removed or reversed)."
    },
    {
     "id": "C",
@@ -3353,12 +3353,12 @@
   "stem": "A transistor switch is driven into saturation. What does that mean?",
   "options": [
    {
-    "id": "D",
-    "text": "The transistor is fully on: both junctions are forward-biased and collector current is limited by the external circuit, not by the base drive."
-   },
-   {
     "id": "A",
     "text": "The transistor is fully off and no collector current can flow at all through the device."
+   },
+   {
+    "id": "D",
+    "text": "The transistor is fully on: both junctions are forward-biased and collector current is limited by the external circuit, not by the base drive."
    },
    {
     "id": "B",
@@ -3425,16 +3425,16 @@
     "text": "To convert the amplifier into an oscillator that generates its own signal at a fixed frequency."
    },
    {
-    "id": "A",
-    "text": "To set its quiescent (no-signal) operating point so the signal can swing in the linear region without distortion."
-   },
-   {
     "id": "B",
     "text": "To make the amplifier draw the maximum possible current at all times, signal or no signal."
    },
    {
     "id": "C",
     "text": "To protect the transistor from ever being switched off by the input signal applied to the stage."
+   },
+   {
+    "id": "A",
+    "text": "To set its quiescent (no-signal) operating point so the signal can swing in the linear region without distortion."
    }
   ],
   "correctOptionId": "A",
@@ -3497,12 +3497,12 @@
     "text": "Higher power consumption and greater heat dissipation than TTL in normal avionics use."
    },
    {
-    "id": "B",
-    "text": "Much lower power consumption (especially when static), at the cost of greater sensitivity to electrostatic discharge damage."
-   },
-   {
     "id": "C",
     "text": "Complete immunity to static electricity and to electrostatic discharge damage during handling and installation."
+   },
+   {
+    "id": "B",
+    "text": "Much lower power consumption (especially when static), at the cost of greater sensitivity to electrostatic discharge damage."
    }
   ],
   "correctOptionId": "B",
@@ -3557,6 +3557,10 @@
   "stem": "In a synchro system, what do the transmitter (TX) and receiver (TR) units do?",
   "options": [
    {
+    "id": "C",
+    "text": "The transmitter converts a shaft position into three-wire electrical signals (stator voltages), and the receiver reproduces the same shaft position at a remote location."
+   },
+   {
     "id": "D",
     "text": "They measure the temperature at two locations and average the readings for display on one indicator."
    },
@@ -3567,10 +3571,6 @@
    {
     "id": "B",
     "text": "They convert AC power into DC power for the instrument panel buses of the aircraft's electrical system."
-   },
-   {
-    "id": "C",
-    "text": "The transmitter converts a shaft position into three-wire electrical signals (stator voltages), and the receiver reproduces the same shaft position at a remote location."
    }
   ],
   "correctOptionId": "C",
@@ -3625,16 +3625,16 @@
   "stem": "How many distinct values can be represented by 8 bits (one byte)?",
   "options": [
    {
+    "id": "C",
+    "text": "256 values (0 through 255)."
+   },
+   {
     "id": "A",
     "text": "8 values — one distinct value for each bit in the byte, counted directly."
    },
    {
     "id": "B",
     "text": "128 values — half of the combinations, because the first bit is used as a sign bit."
-   },
-   {
-    "id": "C",
-    "text": "256 values (0 through 255)."
    },
    {
     "id": "D",
@@ -3697,12 +3697,12 @@
     "text": "A gate that adds two binary numbers and produces a sum and a carry output."
    },
    {
-    "id": "A",
-    "text": "An AND gate followed by a NOT function: its output is LOW only when all inputs are HIGH."
-   },
-   {
     "id": "B",
     "text": "An OR gate with inverted inputs only, and no inversion at its output."
+   },
+   {
+    "id": "A",
+    "text": "An AND gate followed by a NOT function: its output is LOW only when all inputs are HIGH."
    },
    {
     "id": "C",

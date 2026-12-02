@@ -21,16 +21,16 @@
   "stem": "What does the pitot-static system supply to the air data instruments?",
   "options": [
    {
+    "id": "C",
+    "text": "Total (pitot) pressure and static (ambient) pressure."
+   },
+   {
     "id": "A",
     "text": "Hydraulic pressure and vacuum."
    },
    {
     "id": "B",
     "text": "Electrical power and gyro erection signals."
-   },
-   {
-    "id": "C",
-    "text": "Total (pitot) pressure and static (ambient) pressure."
    },
    {
     "id": "D",
@@ -93,12 +93,12 @@
     "text": "The test set battery would be discharged too quickly."
    },
    {
-    "id": "B",
-    "text": "Rapid or excessive pressure changes can rupture the delicate diaphragms and capsules in the airspeed indicator, altimeter and VSI."
-   },
-   {
     "id": "C",
     "text": "The static ports would become permanently enlarged."
+   },
+   {
+    "id": "B",
+    "text": "Rapid or excessive pressure changes can rupture the delicate diaphragms and capsules in the airspeed indicator, altimeter and VSI."
    },
    {
     "id": "D",
@@ -303,12 +303,12 @@
     "text": "A float moves a potentiometer wiper as the fuel level changes."
    },
    {
-    "id": "B",
-    "text": "The system weighs the fuel tanks with load cells."
-   },
-   {
     "id": "C",
     "text": "Tank probes form capacitors whose capacitance changes with the amount of fuel between the probe plates, because fuel and air have different dielectric constants."
+   },
+   {
+    "id": "B",
+    "text": "The system weighs the fuel tanks with load cells."
    },
    {
     "id": "D",
@@ -378,12 +378,12 @@
     "text": "The continuous loop is used only in the cabin, while spot detectors are used only in cargo bays."
    },
    {
-    "id": "C",
-    "text": "There is no difference; the two names describe the same device."
-   },
-   {
     "id": "D",
     "text": "The continuous loop senses heat along its entire length, while a spot detector senses temperature only at its own location."
+   },
+   {
+    "id": "C",
+    "text": "There is no difference; the two names describe the same device."
    }
   ],
   "correctOptionId": "D",
@@ -446,12 +446,12 @@
     "text": "In low-pressure bags behind the cabin panels."
    },
    {
-    "id": "B",
-    "text": "In high-pressure cylinders (painted green), charged with aviator's breathing oxygen."
-   },
-   {
     "id": "C",
     "text": "As a liquid in insulated Dewar flasks on all aircraft."
+   },
+   {
+    "id": "B",
+    "text": "In high-pressure cylinders (painted green), charged with aviator's breathing oxygen."
    },
    {
     "id": "D",
@@ -513,12 +513,12 @@
   "stem": "In a typical landing gear indicating system, what do three green lights indicate?",
   "options": [
    {
-    "id": "A",
-    "text": "Each gear is down and locked."
-   },
-   {
     "id": "B",
     "text": "Each gear is up and locked."
+   },
+   {
+    "id": "A",
+    "text": "Each gear is down and locked."
    },
    {
     "id": "C",
@@ -723,12 +723,12 @@
   "stem": "Inside a pitot tube, the incoming ram air first passes a baffled plate. What is the purpose of that plate?",
   "options": [
    {
-    "id": "A",
-    "text": "To heat the air before it reaches the airspeed indicator and prevent ice from forming inside the tube"
-   },
-   {
     "id": "B",
     "text": "To protect the system from moisture and dirt entering the tube"
+   },
+   {
+    "id": "A",
+    "text": "To heat the air before it reaches the airspeed indicator and prevent ice from forming inside the tube"
    },
    {
     "id": "C",
@@ -794,12 +794,12 @@
   "stem": "A pitot-static tube is mounted on the outside of the aircraft in a position where the air is least likely to be turbulent, and it is pointed",
   "options": [
    {
-    "id": "A",
-    "text": "Forward, parallel to the aircraft's line of flight"
-   },
-   {
     "id": "B",
     "text": "Downward, perpendicular to the line of flight, so that it samples air from beneath the fuselage"
+   },
+   {
+    "id": "A",
+    "text": "Forward, parallel to the aircraft's line of flight"
    },
    {
     "id": "C",
@@ -865,16 +865,16 @@
   "stem": "On an aircraft with separate pitot and static sources, two primary static vents are fitted on opposite sides of the fuselage and connected with Y tubing to the instruments. Why is this arrangement used?",
   "options": [
    {
+    "id": "C",
+    "text": "To compensate for variations in static pressure at the vents caused by the aircraft's attitude"
+   },
+   {
     "id": "A",
     "text": "To double the static pressure delivered to the altimeter, the vertical speed indicator and the airspeed indicator together"
    },
    {
     "id": "B",
     "text": "To allow one vent to be used for the pitot pressure line"
-   },
-   {
-    "id": "C",
-    "text": "To compensate for variations in static pressure at the vents caused by the aircraft's attitude"
    },
    {
     "id": "D",
@@ -940,16 +940,16 @@
     "text": "Cabin air is too warm and would melt the static line seals"
    },
    {
+    "id": "D",
+    "text": "Cabin pressure may differ significantly from outside ambient pressure, making the indications grossly inaccurate"
+   },
+   {
     "id": "B",
     "text": "Cabin air contains too much moisture for the instruments"
    },
    {
     "id": "C",
     "text": "Cabin air would overpressure the pitot line instead of the static line and damage the airspeed indicator capsule in flight"
-   },
-   {
-    "id": "D",
-    "text": "Cabin pressure may differ significantly from outside ambient pressure, making the indications grossly inaccurate"
    }
   ],
   "correctOptionId": "D",
@@ -1078,10 +1078,6 @@
   "stem": "A conventional vertical speed indicator lags six to nine seconds before it shows a stable rate of climb or descent. An instantaneous vertical speed indicator (IVSI) reduces this lag by using",
   "options": [
    {
-    "id": "A",
-    "text": "A small dashpot (accelerometer) pump that pumps air into or out of the diaphragm when a climb or descent begins"
-   },
-   {
     "id": "B",
     "text": "A larger calibrated orifice in the instrument case that lets the case pressure change almost as quickly as the diaphragm pressure"
    },
@@ -1092,6 +1088,10 @@
    {
     "id": "D",
     "text": "A second static port dedicated only to the VSI"
+   },
+   {
+    "id": "A",
+    "text": "A small dashpot (accelerometer) pump that pumps air into or out of the diaphragm when a climb or descent begins"
    }
   ],
   "correctOptionId": "A",
@@ -1157,12 +1157,12 @@
     "text": "Scale error in the pointer mechanism"
    },
    {
-    "id": "C",
-    "text": "Hysteresis of the aneroid diaphragm material"
-   },
-   {
     "id": "D",
     "text": "A leaking static system connection"
+   },
+   {
+    "id": "C",
+    "text": "Hysteresis of the aneroid diaphragm material"
    }
   ],
   "correctOptionId": "C",
@@ -1220,6 +1220,10 @@
   "stem": "Position (installation) error in an altimeter installation is dealt with during development and in modern aircraft by",
   "options": [
    {
+    "id": "D",
+    "text": "Adjusting the static vent location in test flights to minimize the error, and removing the remaining error in the air data computer"
+   },
+   {
     "id": "A",
     "text": "Fitting a much larger static vent on the side of the fuselage and connecting both the pilot's and the copilot's instruments to that single vent"
    },
@@ -1230,10 +1234,6 @@
    {
     "id": "C",
     "text": "Replacing the aneroid diaphragm with a bimetallic one"
-   },
-   {
-    "id": "D",
-    "text": "Adjusting the static vent location in test flights to minimize the error, and removing the remaining error in the air data computer"
    }
   ],
   "correctOptionId": "D",
@@ -1291,10 +1291,6 @@
   "stem": "How often must a static system leak check be performed, even if no discrepancy has been noticed?",
   "options": [
    {
-    "id": "A",
-    "text": "Every 24 months"
-   },
-   {
     "id": "B",
     "text": "Every 12 months"
    },
@@ -1305,6 +1301,10 @@
    {
     "id": "D",
     "text": "At every 100-hour inspection"
+   },
+   {
+    "id": "A",
+    "text": "Every 24 months"
    }
   ],
   "correctOptionId": "A",
@@ -1370,12 +1370,12 @@
     "text": "Rests directly on the bay structure without any fastening"
    },
    {
-    "id": "C",
-    "text": "Lies smooth and unwrinkled, especially on the bottom, so contaminants are not blocked from settling into the sump"
-   },
-   {
     "id": "D",
     "text": "Is coated inside with engine oil before the first fueling and then filled with fuel within one hour of installation in the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Lies smooth and unwrinkled, especially on the bottom, so contaminants are not blocked from settling into the sump"
    }
   ],
   "correctOptionId": "C",
@@ -1433,12 +1433,12 @@
   "stem": "An aircraft with integral wing fuel tanks is said to have a 'wet wing.' An integral tank is best described as",
   "options": [
    {
-    "id": "A",
-    "text": "Part of the wing or fuselage structure sealed with fuel-resistant sealant to form the tank, giving the highest volume at the lowest weight"
-   },
-   {
     "id": "B",
     "text": "A flexible bladder installed inside a sealed wing bay, rolled into place through an inspection opening and connected to the structure with padded straps and clips"
+   },
+   {
+    "id": "A",
+    "text": "Part of the wing or fuselage structure sealed with fuel-resistant sealant to form the tank, giving the highest volume at the lowest weight"
    },
    {
     "id": "C",
@@ -1646,12 +1646,12 @@
   "stem": "An ejector pump keeps a positive head of fuel at the inlet of a boost pump by",
   "options": [
    {
-    "id": "A",
-    "text": "Directing a small flow of pump output through a venturi, where the low pressure formed draws fuel from outside the pump area into it"
-   },
-   {
     "id": "B",
     "text": "Pressurizing the whole fuel tank with engine bleed air so that fuel is pushed toward the boost pump inlet at all times and at every aircraft attitude"
+   },
+   {
+    "id": "A",
+    "text": "Directing a small flow of pump output through a venturi, where the low pressure formed draws fuel from outside the pump area into it"
    },
    {
     "id": "C",
@@ -1717,16 +1717,16 @@
   "stem": "Where separation between a fuel hose and electrical wiring cannot be maintained, the correct installation practice is to",
   "options": [
    {
+    "id": "C",
+    "text": "Route the fuel line below the wiring, and never clamp wires to a fuel line"
+   },
+   {
     "id": "A",
     "text": "Clamp the wiring to the fuel line so they cannot chafe"
    },
    {
     "id": "B",
     "text": "Route the fuel line above the wiring so any leak is visible"
-   },
-   {
-    "id": "C",
-    "text": "Route the fuel line below the wiring, and never clamp wires to a fuel line"
    },
    {
     "id": "D",
@@ -1788,6 +1788,10 @@
   "stem": "A fuel leak is wiped dry and, in 30 minutes, the collected fuel covers an area about 2 inches in diameter. Using the standard classification by collected area, this leak is a",
   "options": [
    {
+    "id": "D",
+    "text": "Heavy seep"
+   },
+   {
     "id": "A",
     "text": "Stain"
    },
@@ -1798,10 +1802,6 @@
    {
     "id": "C",
     "text": "Running leak"
-   },
-   {
-    "id": "D",
-    "text": "Heavy seep"
    }
   ],
   "correctOptionId": "D",
@@ -1859,12 +1859,12 @@
   "stem": "A bladder fuel cell must be stored empty for an extended period. Because the flexible material must remain wet, the usual preservation is to",
   "options": [
    {
-    "id": "A",
-    "text": "Fill the cell completely with water and seal it until it is returned to service at the next scheduled inspection"
-   },
-   {
     "id": "B",
     "text": "Wipe the inside of the tank with a coating of clean engine oil, following the manufacturer's dry-storage procedure"
+   },
+   {
+    "id": "A",
+    "text": "Fill the cell completely with water and seal it until it is returned to service at the next scheduled inspection"
    },
    {
     "id": "C",
@@ -1938,12 +1938,12 @@
     "text": "Purge the vapors and post a spotter outside the tank only if the work inside the tank will take more than one hour to complete"
    },
    {
-    "id": "C",
-    "text": "Empty all fuel, purge the fuel vapors, use respiratory equipment, and position a full-time spotter just outside the tank"
-   },
-   {
     "id": "D",
     "text": "Remove the access panels and wait for the tank to air out naturally, with no other precautions"
+   },
+   {
+    "id": "C",
+    "text": "Empty all fuel, purge the fuel vapors, use respiratory equipment, and position a full-time spotter just outside the tank"
    }
   ],
   "correctOptionId": "C",
@@ -2001,10 +2001,6 @@
   "stem": "A hydraulic fluid that is too thick (viscosity too high) for the system will cause problems because it",
   "options": [
    {
-    "id": "A",
-    "text": "Offers resistance to flow, leading to power loss, higher operating temperatures and excessive wear of parts"
-   },
-   {
     "id": "B",
     "text": "Leaks past the pump seals and the valve packings, steadily lowering the reservoir level until the pumps cavitate"
    },
@@ -2015,6 +2011,10 @@
    {
     "id": "D",
     "text": "Becomes chemically unstable and forms acids immediately"
+   },
+   {
+    "id": "A",
+    "text": "Offers resistance to flow, leading to power loss, higher operating temperatures and excessive wear of parts"
    }
   ],
   "correctOptionId": "A",
@@ -2147,16 +2147,16 @@
     "text": "Clean fluid under no pressure at all is better for the actuators than any flow of contaminated fluid could ever be"
    },
    {
-    "id": "B",
-    "text": "Dirty oil is preferred over no flow at all, so system operation can continue"
-   },
-   {
     "id": "C",
     "text": "The bypass routes fluid back to the reservoir until the filter is changed"
    },
    {
     "id": "D",
     "text": "The bypass shuts the system down to protect the actuators"
+   },
+   {
+    "id": "B",
+    "text": "Dirty oil is preferred over no flow at all, so system operation can continue"
    }
   ],
   "correctOptionId": "B",
@@ -2293,12 +2293,12 @@
     "text": "Operate the system until the next scheduled check and change the fluid then"
    },
    {
-    "id": "C",
-    "text": "Replace only the reservoir fluid and leave the rest of the system"
-   },
-   {
     "id": "D",
     "text": "Immediately drain and flush the system, and maintain the seals according to the manufacturer's specifications"
+   },
+   {
+    "id": "C",
+    "text": "Replace only the reservoir fluid and leave the rest of the system"
    }
   ],
   "correctOptionId": "D",
@@ -2356,12 +2356,12 @@
   "stem": "A button-type differential pressure indicator on a hydraulic filter is found popped out. Before condemning the filter element, the indication must be verified because button indicators can be falsely triggered. The correct verification is to",
   "options": [
    {
-    "id": "A",
-    "text": "Reset the indicator and operate the system at maximum flow demand with the fluid at near normal operating temperature, and see if it pops again"
-   },
-   {
     "id": "B",
     "text": "Reset the indicator and check it again after the next cold start of the system, when the fluid is cold and viscous and the system has been idle overnight"
+   },
+   {
+    "id": "A",
+    "text": "Reset the indicator and operate the system at maximum flow demand with the fluid at near normal operating temperature, and see if it pops again"
    },
    {
     "id": "C",
@@ -2431,16 +2431,16 @@
     "text": "Increase the pressure of the fluid delivered to the engine-driven pump so that it can overcome leaks in its suction line"
    },
    {
-    "id": "B",
-    "text": "Prevent the loss of all hydraulic fluid if a leak develops in the engine-driven pump or its related lines"
-   },
-   {
     "id": "C",
     "text": "Filter the fluid before it reaches the engine-driven pump"
    },
    {
     "id": "D",
     "text": "Indicate the reservoir fluid quantity to the flight deck"
+   },
+   {
+    "id": "B",
+    "text": "Prevent the loss of all hydraulic fluid if a leak develops in the engine-driven pump or its related lines"
    }
   ],
   "correctOptionId": "B",
@@ -2498,16 +2498,16 @@
   "stem": "A chemical drier is removed from a pneumatic system for inspection. Its cartridge should be blue in color. If the cartridge is any other color, it is to be considered",
   "options": [
    {
+    "id": "C",
+    "text": "Contaminated with moisture, and the cartridge should be replaced"
+   },
+   {
     "id": "A",
     "text": "Serviceable, because a gradual color change of the cartridge is normal throughout the life of a pneumatic system"
    },
    {
     "id": "B",
     "text": "Overheated, and the drier housing must be replaced"
-   },
-   {
-    "id": "C",
-    "text": "Contaminated with moisture, and the cartridge should be replaced"
    },
    {
     "id": "D",
@@ -2640,6 +2640,10 @@
   "stem": "A thermocouple fire warning system gives no warning when an engine slowly overheats, even though the temperature becomes abnormally high. This is because",
   "options": [
    {
+    "id": "D",
+    "text": "Both the hot junction and the reference junction heat at the same rate, so no voltage is produced"
+   },
+   {
     "id": "A",
     "text": "The thermocouples are disconnected whenever the engine is running slowly"
    },
@@ -2650,10 +2654,6 @@
    {
     "id": "C",
     "text": "The reference junction is cooled by engine airflow at all times"
-   },
-   {
-    "id": "D",
-    "text": "Both the hot junction and the reference junction heat at the same rate, so no voltage is produced"
    }
   ],
   "correctOptionId": "D",
@@ -2782,16 +2782,16 @@
   "stem": "The Kidde continuous-loop system uses two wires embedded in a thermistor core inside an Inconel tube. As the core temperature increases, its electrical resistance to ground decreases. This arrangement allows the same sensing element to provide",
   "options": [
    {
+    "id": "C",
+    "text": "Two levels of response: an overheat indication at a lower set point and a fire warning at a higher set point"
+   },
+   {
     "id": "A",
     "text": "A smoke warning first, and a fire warning only after the crew runs the system test from the flight deck panel"
    },
    {
     "id": "B",
     "text": "Only a fire warning, because the core has a single alarm set point"
-   },
-   {
-    "id": "C",
-    "text": "Two levels of response: an overheat indication at a lower set point and a fire warning at a higher set point"
    },
    {
     "id": "D",
@@ -2999,16 +2999,16 @@
     "text": "Meters the agent slowly into the compartment over about 180 minutes to keep the fire suppressed for the rest of the flight"
    },
    {
-    "id": "B",
-    "text": "Uses open-end tubes to deliver a quantity of extinguishing agent in 1 to 2 seconds"
-   },
-   {
     "id": "C",
     "text": "Discharges the agent only after the fire has been out for 10 seconds"
    },
    {
     "id": "D",
     "text": "Relies on the crew opening a manual valve on the bottle itself"
+   },
+   {
+    "id": "B",
+    "text": "Uses open-end tubes to deliver a quantity of extinguishing agent in 1 to 2 seconds"
    }
   ],
   "correctOptionId": "B",
@@ -3074,12 +3074,12 @@
     "text": "A thermal switch opens a solenoid valve; contents are shown by a red disc"
    },
    {
-    "id": "C",
-    "text": "The solder sealing the nozzles melts and the Halon is discharged; weighing the bottle is often the only way to tell if it is empty or full"
-   },
-   {
     "id": "D",
     "text": "The flight attendant must pull a handle; contents are shown by a sight glass"
+   },
+   {
+    "id": "C",
+    "text": "The solder sealing the nozzles melts and the Halon is discharged; weighing the bottle is often the only way to tell if it is empty or full"
    }
   ],
   "correctOptionId": "C",
@@ -3137,6 +3137,10 @@
   "stem": "During inspection of a continuous-loop sensing element, a dent is found that is within the manufacturer's acceptable limits. What is the correct action regarding the dent?",
   "options": [
    {
+    "id": "D",
+    "text": "Do not attempt to straighten it, because the stresses set up could cause tubing failure"
+   },
+   {
     "id": "A",
     "text": "Straighten it carefully with hand tools so that the tubing contour is perfectly smooth along its whole length again"
    },
@@ -3147,10 +3151,6 @@
    {
     "id": "C",
     "text": "Replace the whole element, because any dent is cause for rejection"
-   },
-   {
-    "id": "D",
-    "text": "Do not attempt to straighten it, because the stresses set up could cause tubing failure"
    }
   ],
   "correctOptionId": "D",
@@ -3212,12 +3212,12 @@
     "text": "Maintains a constant pressure differential between the cabin and the outside air at every altitude flown"
    },
    {
-    "id": "B",
-    "text": "Maintains the cabin altitude at a single selected pressure despite the changing altitude of the aircraft"
-   },
-   {
     "id": "C",
     "text": "Holds the outflow valve fully open until the maximum differential is reached"
+   },
+   {
+    "id": "B",
+    "text": "Maintains the cabin altitude at a single selected pressure despite the changing altitude of the aircraft"
    },
    {
     "id": "D",
@@ -3283,12 +3283,12 @@
     "text": "It opens the safety valve and depressurizes the cabin completely until the aircraft can descend to a lower altitude where the differential is acceptable again"
    },
    {
-    "id": "B",
-    "text": "It continues to hold 8,000 feet cabin altitude regardless of the differential"
-   },
-   {
     "id": "C",
     "text": "It automatically switches from isobaric to constant differential mode, before the maximum differential limit is reached"
+   },
+   {
+    "id": "B",
+    "text": "It continues to hold 8,000 feet cabin altitude regardless of the differential"
    },
    {
     "id": "D",
@@ -3350,16 +3350,16 @@
   "stem": "In an air cycle air conditioning system, bleed air is cooled in a primary heat exchanger, compressed in the air cycle machine, cooled again in a secondary heat exchanger, and then produces its greatest temperature drop when it",
   "options": [
    {
-    "id": "A",
-    "text": "Expands through the expansion turbine of the air cycle machine"
-   },
-   {
     "id": "B",
     "text": "Passes through the water separator fiberglass sock"
    },
    {
     "id": "C",
     "text": "Is mixed with bypassed bleed air at the mixing valve"
+   },
+   {
+    "id": "A",
+    "text": "Expands through the expansion turbine of the air cycle machine"
    },
    {
     "id": "D",
@@ -3496,12 +3496,12 @@
     "text": "Opening a small ram-air scoop above each seat whenever the aircraft is in flight, the cabin is pressurized and the passenger selects air with the nozzle"
    },
    {
-    "id": "B",
-    "text": "Ducting air from the cargo compartment up through the floor"
-   },
-   {
     "id": "C",
     "text": "Ducting air from the cold air manifold to an overhead adjustable delivery nozzle at each passenger station, with an inline fan supplying a steady stream"
+   },
+   {
+    "id": "B",
+    "text": "Ducting air from the cargo compartment up through the floor"
    },
    {
     "id": "D",
@@ -3567,16 +3567,16 @@
     "text": "The pack valves, which are closed on the ground"
    },
    {
-    "id": "B",
-    "text": "A check valve in the distribution system"
-   },
-   {
     "id": "C",
     "text": "The water separator drain valve"
    },
    {
     "id": "D",
     "text": "The cabin outflow valve, held closed by the ground crew"
+   },
+   {
+    "id": "B",
+    "text": "A check valve in the distribution system"
    }
   ],
   "correctOptionId": "B",
@@ -3634,16 +3634,16 @@
   "stem": "A sodium chlorate chemical oxygen generator (oxygen candle) has been activated to supply passenger oxygen. Midway through its use, the crew no longer needs oxygen. What is the correct expectation?",
   "options": [
    {
-    "id": "A",
-    "text": "Once lit, the generator cannot be extinguished; it produces a steady flow of oxygen until it burns out, typically 10 to 20 minutes"
-   },
-   {
     "id": "B",
     "text": "Closing the valve on the mask stops the chemical reaction completely, and the generator can be restarted later when oxygen is needed again on the same flight"
    },
    {
     "id": "C",
     "text": "The generator can be shut off electrically from the flight deck"
+   },
+   {
+    "id": "A",
+    "text": "Once lit, the generator cannot be extinguished; it produces a steady flow of oxygen until it burns out, typically 10 to 20 minutes"
    },
    {
     "id": "D",
@@ -3713,12 +3713,12 @@
     "text": "The cylinder's hydrostatic test expires at 50 psi"
    },
    {
-    "id": "C",
-    "text": "Below 50 psi the oxygen turns back into liquid in the cylinder"
-   },
-   {
     "id": "D",
     "text": "Air containing water vapor may have entered the cylinder, which could cause internal corrosion and ice that clogs a narrow passageway"
+   },
+   {
+    "id": "C",
+    "text": "Below 50 psi the oxygen turns back into liquid in the cylinder"
    }
   ],
   "correctOptionId": "D",
@@ -3847,16 +3847,16 @@
   "stem": "A tricycle-type landing gear arrangement prevents ground-looping of the aircraft because",
   "options": [
    {
-    "id": "A",
-    "text": "The aircraft center of gravity is forward of the main gear, so forces acting on the center of gravity tend to keep the aircraft moving forward"
-   },
-   {
     "id": "B",
     "text": "The nose gear is made heavier than the main gear and anchors the front of the aircraft against any sideways force"
    },
    {
     "id": "C",
     "text": "The main gear are located forward of the center of gravity"
+   },
+   {
+    "id": "A",
+    "text": "The aircraft center of gravity is forward of the main gear, so forces acting on the center of gravity tend to keep the aircraft moving forward"
    },
    {
     "id": "D",
@@ -3926,12 +3926,12 @@
     "text": "Opens a hydraulic bypass so system pressure extends the gear"
    },
    {
-    "id": "C",
-    "text": "Starts an electric motor that cranks the gear down"
-   },
-   {
     "id": "D",
     "text": "Releases the uplock so the gear can free-fall into the extended position"
+   },
+   {
+    "id": "C",
+    "text": "Starts an electric motor that cranks the gear down"
    }
   ],
   "correctOptionId": "D",
@@ -3993,12 +3993,12 @@
     "text": "Locking the steering tiller in the flight deck at its neutral position whenever the gear selector is moved to UP"
    },
    {
-    "id": "B",
-    "text": "Mating an upper cam into a lower cam recess when the strut is fully extended, aligning the gear for retraction"
-   },
-   {
     "id": "C",
     "text": "Applying the brakes so the wheel cannot turn during retraction"
+   },
+   {
+    "id": "B",
+    "text": "Mating an upper cam into a lower cam recess when the strut is fully extended, aligning the gear for retraction"
    },
    {
     "id": "D",
@@ -4060,16 +4060,16 @@
   "stem": "Proximity sensors are used instead of contact switches for landing gear position sensing on many high-performance aircraft. A key maintenance point for these sensors is that",
   "options": [
    {
+    "id": "C",
+    "text": "The technician must ensure the sensor targets are installed the correct distance from the sensor, often set with go-no go gauges"
+   },
+   {
     "id": "A",
     "text": "The sensor must touch its target lightly at all times and be adjusted like a mechanical microswitch, in the same way as the contact switches on older aircraft"
    },
    {
     "id": "B",
     "text": "The target gap never needs checking because there are no moving parts"
-   },
-   {
-    "id": "C",
-    "text": "The technician must ensure the sensor targets are installed the correct distance from the sensor, often set with go-no go gauges"
    },
    {
     "id": "D",
@@ -4131,10 +4131,6 @@
   "stem": "On a retractable-gear aircraft, the gear warning horn blows and the red warning light comes on when",
   "options": [
    {
-    "id": "A",
-    "text": "One or more throttles are retarded and the landing gear is in any position other than down and locked"
-   },
-   {
     "id": "B",
     "text": "The gear selector handle is moved to the UP position in flight while the aircraft is climbing away from the runway"
    },
@@ -4145,6 +4141,10 @@
    {
     "id": "D",
     "text": "Any single gear is in transit for more than 10 seconds"
+   },
+   {
+    "id": "A",
+    "text": "One or more throttles are retarded and the landing gear is in any position other than down and locked"
    }
   ],
   "correctOptionId": "A",
@@ -4210,12 +4210,12 @@
     "text": "Indicate brake temperature on the flight deck"
    },
    {
-    "id": "C",
-    "text": "Lock the wheel if the tire begins to skid"
-   },
-   {
     "id": "D",
     "text": "Melt and release the air from the tire before heat and pressure can cause the wheel assembly to explode"
+   },
+   {
+    "id": "C",
+    "text": "Lock the wheel if the tire begins to skid"
    }
   ],
   "correctOptionId": "D",
@@ -4277,12 +4277,12 @@
     "text": "10 percent lighter than steel brakes, with the same temperature capability"
    },
    {
-    "id": "B",
-    "text": "40 percent lighter than steel brakes, and able to withstand temperatures about 50 percent higher"
-   },
-   {
     "id": "C",
     "text": "The same weight as steel brakes, but they last twice as long"
+   },
+   {
+    "id": "B",
+    "text": "40 percent lighter than steel brakes, and able to withstand temperatures about 50 percent higher"
    },
    {
     "id": "D",
@@ -4348,12 +4348,12 @@
     "text": "Keep steering pressure applied at the actuators until the tiller is returned to neutral by the pilot after every turn, however small the turn may have been"
    },
    {
-    "id": "B",
-    "text": "Increase the steering angle beyond the amount selected, for tight turns"
-   },
-   {
     "id": "C",
     "text": "Return the metering (control) valve to its neutral position once the selected steering angle has been reached, so the gear stops and holds that angle"
+   },
+   {
+    "id": "B",
+    "text": "Increase the steering angle beyond the amount selected, for tight turns"
    },
    {
     "id": "D",
@@ -4555,12 +4555,12 @@
     "text": "To increase the pressure sensed at the ports so the readings are higher."
    },
    {
-    "id": "A",
-    "text": "To warm the instruments in the cockpit so their mechanisms work freely."
-   },
-   {
     "id": "B",
     "text": "To prevent ice from blocking the pressure openings, which would corrupt airspeed and altitude information."
+   },
+   {
+    "id": "A",
+    "text": "To warm the instruments in the cockpit so their mechanisms work freely."
    },
    {
     "id": "C",
@@ -4755,12 +4755,12 @@
   "stem": "Why must the pitot system be tested with pressure applied gently and never by blowing into the pitot tube with the mouth or shop air?",
   "options": [
    {
-    "id": "D",
-    "text": "Shop air would clean the lines beneficially and is quicker than a test set connected to the aircraft."
-   },
-   {
     "id": "A",
     "text": "Uncontrolled pressure can exceed the airspeed indicator's and ADC transducer's limits and rupture capsules or damage sensors; only a regulated test set may be used."
+   },
+   {
+    "id": "D",
+    "text": "Shop air would clean the lines beneficially and is quicker than a test set connected to the aircraft."
    },
    {
     "id": "B",
@@ -4823,16 +4823,16 @@
   "stem": "After any opening of the pitot-static system for maintenance, what must be accomplished before return to service?",
   "options": [
    {
+    "id": "B",
+    "text": "The required leak/functional tests of the affected system, and an altimeter/system check as applicable, recorded per the regulations and maintenance manual."
+   },
+   {
     "id": "D",
     "text": "A full compass swing, because the system was opened near the compass position in the cockpit."
    },
    {
     "id": "A",
     "text": "Nothing further, provided the fittings were tightened by feel and look secure to the inspecting technician."
-   },
-   {
-    "id": "B",
-    "text": "The required leak/functional tests of the affected system, and an altimeter/system check as applicable, recorded per the regulations and maintenance manual."
    },
    {
     "id": "C",
@@ -4891,16 +4891,16 @@
   "stem": "What precaution applies to the altimeter during a static leak test in which vacuum is applied?",
   "options": [
    {
-    "id": "D",
-    "text": "Do not allow the applied vacuum to drive the altimeter beyond its range or apply it faster than the specified rate, to avoid damaging the aneroid mechanism."
-   },
-   {
     "id": "A",
     "text": "Keep the altimeter setting knob wound to zero for the whole test of the static system."
    },
    {
     "id": "B",
     "text": "Remove the altimeter from the panel before every static leak test to protect its mechanism."
+   },
+   {
+    "id": "D",
+    "text": "Do not allow the applied vacuum to drive the altimeter beyond its range or apply it faster than the specified rate, to avoid damaging the aneroid mechanism."
    },
    {
     "id": "C",

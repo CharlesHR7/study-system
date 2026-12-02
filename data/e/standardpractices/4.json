@@ -25,16 +25,16 @@
     "text": "It must be operating at full load."
    },
    {
+    "id": "D",
+    "text": "It must be de-energized (power removed)."
+   },
+   {
     "id": "B",
     "text": "It must be connected to ground power."
    },
    {
     "id": "C",
     "text": "It must be warmed up for 10 minutes."
-   },
-   {
-    "id": "D",
-    "text": "It must be de-energized (power removed)."
    }
   ],
   "correctOptionId": "D",
@@ -92,16 +92,16 @@
   "stem": "How are a voltmeter and an ammeter connected to a circuit?",
   "options": [
    {
-    "id": "A",
-    "text": "The voltmeter in parallel with the load, the ammeter in series with the load."
-   },
-   {
     "id": "B",
     "text": "Both in series with the load."
    },
    {
     "id": "C",
     "text": "Both in parallel with the load."
+   },
+   {
+    "id": "A",
+    "text": "The voltmeter in parallel with the load, the ammeter in series with the load."
    },
    {
     "id": "D",
@@ -167,12 +167,12 @@
     "text": "Very small currents in a transistor circuit, using a low test voltage."
    },
    {
-    "id": "B",
-    "text": "The capacitance of a fuel quantity probe, using AC."
-   },
-   {
     "id": "C",
     "text": "Very high resistance, such as insulation resistance, by applying a high DC test voltage to the item under test."
+   },
+   {
+    "id": "B",
+    "text": "The capacitance of a fuel quantity probe, using AC."
    },
    {
     "id": "D",
@@ -234,6 +234,10 @@
   "stem": "What is a time-domain reflectometer (TDR) used for in avionics maintenance?",
   "options": [
    {
+    "id": "D",
+    "text": "Locating opens, shorts and impedance faults in coaxial cables and measuring the distance to the fault."
+   },
+   {
     "id": "A",
     "text": "Measuring the output power of a transmitter."
    },
@@ -244,10 +248,6 @@
    {
     "id": "C",
     "text": "Testing the insulation of generator windings."
-   },
-   {
-    "id": "D",
-    "text": "Locating opens, shorts and impedance faults in coaxial cables and measuring the distance to the fault."
    }
   ],
   "correctOptionId": "D",
@@ -305,12 +305,12 @@
   "stem": "Which instrument is used to check transmitter output power and the match (SWR) between the transmitter, feedline and antenna?",
   "options": [
    {
-    "id": "A",
-    "text": "An oscilloscope connected to the microphone input."
-   },
-   {
     "id": "B",
     "text": "A wattmeter (SWR/power meter) connected in the antenna line."
+   },
+   {
+    "id": "A",
+    "text": "An oscilloscope connected to the microphone input."
    },
    {
     "id": "C",
@@ -451,12 +451,12 @@
     "text": "So that the wrench handle does not become slippery."
    },
    {
-    "id": "B",
-    "text": "So that the torque it applies to fasteners is accurate; an out-of-calibration wrench can under- or over-torque a joint."
-   },
-   {
     "id": "C",
     "text": "So that the wrench can be used as a hammer in an emergency."
+   },
+   {
+    "id": "B",
+    "text": "So that the torque it applies to fasteners is accurate; an out-of-calibration wrench can under- or over-torque a joint."
    },
    {
     "id": "D",
@@ -590,10 +590,6 @@
   "stem": "Why are air-powered (pneumatic) tools preferred over electric tools for work in areas where fuel vapours may be present?",
   "options": [
    {
-    "id": "A",
-    "text": "Electric tools can produce sparks that could ignite the vapours; pneumatic tools do not."
-   },
-   {
     "id": "B",
     "text": "Pneumatic tools are always more powerful than electric tools."
    },
@@ -604,6 +600,10 @@
    {
     "id": "D",
     "text": "Pneumatic tools do not require any maintenance."
+   },
+   {
+    "id": "A",
+    "text": "Electric tools can produce sparks that could ignite the vapours; pneumatic tools do not."
    }
   ],
   "correctOptionId": "A",

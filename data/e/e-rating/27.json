@@ -25,16 +25,16 @@
     "text": "Engine parameters such as N1, EGT and fuel flow."
    },
    {
+    "id": "D",
+    "text": "Crew conversations, radio transmissions, and aural warnings and sounds in the cockpit, picked up by the cockpit area microphone and the audio panels."
+   },
+   {
     "id": "B",
     "text": "The position of the flight controls and control surfaces."
    },
    {
     "id": "C",
     "text": "Passenger cabin announcements only."
-   },
-   {
-    "id": "D",
-    "text": "Crew conversations, radio transmissions, and aural warnings and sounds in the cockpit, picked up by the cockpit area microphone and the audio panels."
    }
   ],
   "correctOptionId": "D",
@@ -92,10 +92,6 @@
   "stem": "How does a CVR manage its recording time so that it is always capturing the most recent cockpit audio?",
   "options": [
    {
-    "id": "A",
-    "text": "It records continuously in an endless loop, overwriting the oldest audio as new audio is recorded."
-   },
-   {
     "id": "B",
     "text": "It records only when the captain presses the record button."
    },
@@ -106,6 +102,10 @@
    {
     "id": "D",
     "text": "It starts recording only when a warning is generated."
+   },
+   {
+    "id": "A",
+    "text": "It records continuously in an endless loop, overwriting the oldest audio as new audio is recorded."
    }
   ],
   "correctOptionId": "A",
@@ -167,12 +167,12 @@
     "text": "The erase head only works when the engines are shut down for electrical reasons."
    },
    {
-    "id": "B",
-    "text": "Bulk erase is disabled on the ground and enabled in flight."
-   },
-   {
     "id": "C",
     "text": "An interlock (such as weight-on-wheels and/or parking brake logic) prevents erasure in flight, so evidence cannot be destroyed during operation."
+   },
+   {
+    "id": "B",
+    "text": "Bulk erase is disabled on the ground and enabled in flight."
    },
    {
     "id": "D",
@@ -234,16 +234,16 @@
     "text": "A GPS transmitter that sends the position by satellite."
    },
    {
+    "id": "D",
+    "text": "An underwater locator beacon that transmits an acoustic pulse at 37.5 kHz when immersed in water."
+   },
+   {
     "id": "B",
     "text": "A flashing strobe light activated by water pressure."
    },
    {
     "id": "C",
     "text": "A dye marker pack released by a hydrostatic switch."
-   },
-   {
-    "id": "D",
-    "text": "An underwater locator beacon that transmits an acoustic pulse at 37.5 kHz when immersed in water."
    }
   ],
   "correctOptionId": "D",
@@ -305,12 +305,12 @@
     "text": "That the cockpit area microphone is correctly positioned above the captain's seat."
    },
    {
-    "id": "B",
-    "text": "That the test tone was recorded and played back on the recorder channels, confirming the record/playback paths are functional."
-   },
-   {
     "id": "C",
     "text": "That the underwater locator beacon battery is fully charged."
+   },
+   {
+    "id": "B",
+    "text": "That the test tone was recorded and played back on the recorder channels, confirming the record/playback paths are functional."
    },
    {
     "id": "D",
@@ -368,16 +368,16 @@
   "stem": "What kind of information does a flight data recorder store?",
   "options": [
    {
-    "id": "A",
-    "text": "Mandatory flight parameters such as altitude, airspeed, heading, vertical acceleration and control positions, recorded in crash-protected memory."
-   },
-   {
     "id": "B",
     "text": "Cockpit conversations and radio calls."
    },
    {
     "id": "C",
     "text": "Passenger seat belt sign usage only."
+   },
+   {
+    "id": "A",
+    "text": "Mandatory flight parameters such as altitude, airspeed, heading, vertical acceleration and control positions, recorded in crash-protected memory."
    },
    {
     "id": "D",
@@ -435,12 +435,12 @@
   "stem": "For how long must a flight data recorder retain recorded data?",
   "options": [
    {
-    "id": "A",
-    "text": "At least the last 30 minutes of operation."
-   },
-   {
     "id": "B",
     "text": "At least the last 25 hours of aircraft operation."
+   },
+   {
+    "id": "A",
+    "text": "At least the last 30 minutes of operation."
    },
    {
     "id": "C",
@@ -510,12 +510,12 @@
     "text": "By ATC, through a datalink command before departure."
    },
    {
-    "id": "C",
-    "text": "Automatically, by system logic such as engine oil pressure, beacon or weight-on-wheels signals, without crew action."
-   },
-   {
     "id": "D",
     "text": "By the ground crew, through the external power panel."
+   },
+   {
+    "id": "C",
+    "text": "Automatically, by system logic such as engine oil pressure, beacon or weight-on-wheels signals, without crew action."
    }
   ],
   "correctOptionId": "C",
@@ -569,16 +569,16 @@
   "stem": "What is the function of the flight data acquisition unit (FDAU/DFDAU) in an FDR system?",
   "options": [
    {
-    "id": "A",
-    "text": "It collects and conditions the aircraft sensor signals and formats them into the data stream recorded by the FDR."
-   },
-   {
     "id": "B",
     "text": "It protects the FDR memory module against crash impact and fire."
    },
    {
     "id": "C",
     "text": "It converts the recorded data into voice announcements for the crew."
+   },
+   {
+    "id": "A",
+    "text": "It collects and conditions the aircraft sensor signals and formats them into the data stream recorded by the FDR."
    },
    {
     "id": "D",
@@ -636,6 +636,10 @@
   "stem": "A readout of the FDR shows one parameter missing while all others record normally. What is the most logical first area to investigate?",
   "options": [
    {
+    "id": "D",
+    "text": "The source sensor and the wiring/input channel of that parameter at the data acquisition unit, before condemning the recorder."
+   },
+   {
     "id": "A",
     "text": "The crash-protected memory module, which must be replaced immediately."
    },
@@ -646,10 +650,6 @@
    {
     "id": "C",
     "text": "The cockpit voice recorder, which shares the same memory."
-   },
-   {
-    "id": "D",
-    "text": "The source sensor and the wiring/input channel of that parameter at the data acquisition unit, before condemning the recorder."
    }
   ],
   "correctOptionId": "D",
@@ -707,12 +707,12 @@
     "text": "A voice signal on 121.5 MHz only."
    },
    {
-    "id": "B",
-    "text": "A digital signal on 243 MHz only, for military satellites."
-   },
-   {
     "id": "C",
     "text": "A digital distress signal on 406 MHz for satellite detection, plus a homing signal on 121.5 MHz."
+   },
+   {
+    "id": "B",
+    "text": "A digital signal on 243 MHz only, for military satellites."
    },
    {
     "id": "D",
@@ -778,16 +778,16 @@
     "text": "By a barometric switch that senses the loss of cabin pressure."
    },
    {
-    "id": "B",
-    "text": "Automatically, by an inertia (G) switch that senses the impact deceleration along the aircraft's longitudinal axis."
-   },
-   {
     "id": "C",
     "text": "By the pilot pressing the ELT button within 10 seconds of impact."
    },
    {
     "id": "D",
     "text": "By a water-activated switch when the aircraft ditches."
+   },
+   {
+    "id": "B",
+    "text": "Automatically, by an inertia (G) switch that senses the impact deceleration along the aircraft's longitudinal axis."
    }
   ],
   "correctOptionId": "B",
@@ -845,6 +845,10 @@
   "stem": "At what maximum interval must an ELT be inspected for proper installation, battery condition and operation?",
   "options": [
    {
+    "id": "D",
+    "text": "Within the previous 12 calendar months."
+   },
+   {
     "id": "A",
     "text": "Within the previous 30 days."
    },
@@ -855,10 +859,6 @@
    {
     "id": "C",
     "text": "Only when the battery expiry date is reached."
-   },
-   {
-    "id": "D",
-    "text": "Within the previous 12 calendar months."
    }
   ],
   "correctOptionId": "D",
@@ -916,12 +916,12 @@
   "stem": "When must an ELT battery be replaced or recharged?",
   "options": [
    {
-    "id": "A",
-    "text": "After the ELT has been used for more than one cumulative hour, or when 50 percent of its useful life (charge) has expired."
-   },
-   {
     "id": "B",
     "text": "Only after the ELT has transmitted in a real emergency."
+   },
+   {
+    "id": "A",
+    "text": "After the ELT has been used for more than one cumulative hour, or when 50 percent of its useful life (charge) has expired."
    },
    {
     "id": "C",
@@ -983,16 +983,16 @@
   "stem": "An ELT repeatedly activates in normal flight with no impact. Which checks are most appropriate?",
   "options": [
    {
+    "id": "C",
+    "text": "Inspect the G-switch and its mounting orientation, and check the remote switch and wiring for faults or shorts."
+   },
+   {
     "id": "A",
     "text": "Replace the ELT battery and return the aircraft to service without further checks."
    },
    {
     "id": "B",
     "text": "Reprogram the ELT with a new aircraft registration code."
-   },
-   {
-    "id": "C",
-    "text": "Inspect the G-switch and its mounting orientation, and check the remote switch and wiring for faults or shorts."
    },
    {
     "id": "D",
@@ -1062,12 +1062,12 @@
     "text": "To transmit the recorder position by satellite after immersion."
    },
    {
-    "id": "C",
-    "text": "To keep the recorder memory powered for 30 days after a crash."
-   },
-   {
     "id": "D",
     "text": "To emit acoustic pulses in water so the submerged recorder can be located with listening equipment."
+   },
+   {
+    "id": "C",
+    "text": "To keep the recorder memory powered for 30 days after a crash."
    }
   ],
   "correctOptionId": "D",
@@ -1129,16 +1129,16 @@
     "text": "It is activated by the crash G-switch and must operate for at least 24 hours."
    },
    {
-    "id": "B",
-    "text": "It is activated by immersion in water (water switch) and must operate for at least 30 days."
-   },
-   {
     "id": "C",
     "text": "It is activated manually by the crew and must operate for at least 7 days."
    },
    {
     "id": "D",
     "text": "It is activated by loss of aircraft electrical power and must operate for at least 90 days."
+   },
+   {
+    "id": "B",
+    "text": "It is activated by immersion in water (water switch) and must operate for at least 30 days."
    }
   ],
   "correctOptionId": "B",
@@ -1192,16 +1192,16 @@
   "stem": "During a recorder inspection, what must be checked on the underwater locator beacon?",
   "options": [
    {
-    "id": "A",
-    "text": "The battery expiry date marked on the beacon, replacing the battery (or beacon) before that date, and the condition of the water switch and mounting."
-   },
-   {
     "id": "B",
     "text": "The colour of the beacon case, which changes when the battery is weak."
    },
    {
     "id": "C",
     "text": "The GPS position stored in the beacon memory."
+   },
+   {
+    "id": "A",
+    "text": "The battery expiry date marked on the beacon, replacing the battery (or beacon) before that date, and the condition of the water switch and mounting."
    },
    {
     "id": "D",
@@ -1334,16 +1334,16 @@
     "text": "It is mounted in the nose avionics bay inside a standard LRU tray, with no special crash protection fitted"
    },
    {
-    "id": "B",
-    "text": "It is housed in a crush-proof container near the tail section of the aircraft, and the tape unit is fire resistant"
-   },
-   {
     "id": "C",
     "text": "It is installed under the pilot's seat inside a waterproof plastic case that the crew can open in flight"
    },
    {
     "id": "D",
     "text": "It is carried as a portable unit in the cabin overhead bin so that the crew can reach it during flight"
+   },
+   {
+    "id": "B",
+    "text": "It is housed in a crush-proof container near the tail section of the aircraft, and the tape unit is fire resistant"
    }
   ],
   "correctOptionId": "B",
@@ -1409,12 +1409,12 @@
     "text": "The tape may remain in use indefinitely, provided it still records data when the system is tested"
    },
    {
-    "id": "C",
-    "text": "After the same tape has been in use for 1 year (12 months), it must be replaced"
-   },
-   {
     "id": "D",
     "text": "The tape must be replaced only when the recorder itself is removed from the aircraft for overhaul"
+   },
+   {
+    "id": "C",
+    "text": "After the same tape has been in use for 1 year (12 months), it must be replaced"
    }
   ],
   "correctOptionId": "C",
@@ -1472,6 +1472,10 @@
   "stem": "What are the transmitted signal characteristics of the 406 MHz emergency locator transmitter (ELT) described in the handbook?",
   "options": [
    {
+    "id": "D",
+    "text": "A digital signal transmitted every 50 seconds on 406.025 MHz at 5 watts, for at least 24 hours"
+   },
+   {
     "id": "A",
     "text": "A continuous analog tone transmitted on 406.025 MHz at 50 watts output, for at least 1 hour after activation"
    },
@@ -1482,10 +1486,6 @@
    {
     "id": "C",
     "text": "A voice message transmitted every 50 seconds on 243 MHz at 5 watts output, for at least 24 hours after activation"
-   },
-   {
-    "id": "D",
-    "text": "A digital signal transmitted every 50 seconds on 406.025 MHz at 5 watts, for at least 24 hours"
    }
   ],
   "correctOptionId": "D",
@@ -1614,12 +1614,12 @@
   "stem": "Once an ELT signal is transmitted, how is it received and relayed within the Cospas-Sarsat system?",
   "options": [
    {
-    "id": "A",
-    "text": "It is received anywhere in the world by Cospas-Sarsat satellites, using low earth orbiting (LEOSAT) and geostationary (GEOSAT) satellites with complementary capability"
-   },
-   {
     "id": "B",
     "text": "It is received only by ATC radar sites that are within direct line of sight of the crash site, and then relayed by telephone to rescue coordination centres"
+   },
+   {
+    "id": "A",
+    "text": "It is received anywhere in the world by Cospas-Sarsat satellites, using low earth orbiting (LEOSAT) and geostationary (GEOSAT) satellites with complementary capability"
    },
    {
     "id": "C",
@@ -1693,12 +1693,12 @@
     "text": "The beacon is fitted inside the radome, and its battery is recharged from aircraft electrical power during flight"
    },
    {
-    "id": "C",
-    "text": "The beacon is a separate free-floating unit stored inside the life raft, with a battery replaced by the flight crew"
-   },
-   {
     "id": "D",
     "text": "The beacon is mounted on the recorder's front panel, and the recorder must be returned to the manufacturer for beacon battery servicing"
+   },
+   {
+    "id": "C",
+    "text": "The beacon is a separate free-floating unit stored inside the life raft, with a battery replaced by the flight crew"
    }
   ],
   "correctOptionId": "D",
@@ -1760,12 +1760,12 @@
     "text": "121.5 MHz beacons also transmit a digital identification message with their signal to the satellites."
    },
    {
-    "id": "A",
-    "text": "The 406 MHz beacon transmits a digital message with the beacon's unique identification (linked to registration data) to the Cospas-Sarsat satellite system, giving fast detection and identification; 121.5 MHz satellite processing has ended and it now serves only as a homing frequency."
-   },
-   {
     "id": "B",
     "text": "406 MHz beacons need no battery at all, because they draw their operating power from the aircraft's electrical bus through the wiring of the remote control panel in the cockpit, even after the aircraft has crashed."
+   },
+   {
+    "id": "A",
+    "text": "The 406 MHz beacon transmits a digital message with the beacon's unique identification (linked to registration data) to the Cospas-Sarsat satellite system, giving fast detection and identification; 121.5 MHz satellite processing has ended and it now serves only as a homing frequency."
    },
    {
     "id": "C",

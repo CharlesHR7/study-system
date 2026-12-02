@@ -25,12 +25,12 @@
     "text": "The attitude indicator, the heading indicator and the turn coordinator."
    },
    {
-    "id": "B",
-    "text": "The airspeed indicator, the altimeter and the vertical speed indicator."
-   },
-   {
     "id": "C",
     "text": "The radio altimeter, the Machmeter and the clock."
+   },
+   {
+    "id": "B",
+    "text": "The airspeed indicator, the altimeter and the vertical speed indicator."
    },
    {
     "id": "D",
@@ -96,12 +96,12 @@
     "text": "It adjusts the altimeter for temperature errors in the static line."
    },
    {
-    "id": "B",
-    "text": "It converts the indicated altitude into radio altitude."
-   },
-   {
     "id": "C",
     "text": "It sets the reference pressure so the altimeter indicates altitude relative to the current local pressure datum."
+   },
+   {
+    "id": "B",
+    "text": "It converts the indicated altitude into radio altitude."
    },
    {
     "id": "D",
@@ -242,12 +242,12 @@
     "text": "Both instruments continue to work normally using pitot pressure."
    },
    {
-    "id": "C",
-    "text": "The altimeter freezes, and the VSI shows the correct rate of climb."
-   },
-   {
     "id": "D",
     "text": "The altimeter freezes at the altitude where the blockage occurred, and the VSI reads zero."
+   },
+   {
+    "id": "C",
+    "text": "The altimeter freezes, and the VSI shows the correct rate of climb."
    }
   ],
   "correctOptionId": "D",
@@ -309,12 +309,12 @@
     "text": "From the radio altimeter, which measures height above the ground."
    },
    {
-    "id": "B",
-    "text": "From the GPS receiver, which computes geometric altitude."
-   },
-   {
     "id": "C",
     "text": "From an encoding altimeter or air data source that supplies the aircraft pressure altitude in digital (coded) form."
+   },
+   {
+    "id": "B",
+    "text": "From the GPS receiver, which computes geometric altitude."
    },
    {
     "id": "D",
@@ -381,16 +381,16 @@
     "text": "It is driven by static pressure instead of by a gyro."
    },
    {
-    "id": "B",
-    "text": "Its gyro is mounted tilted (canted) so it senses both rate of roll and rate of turn."
-   },
-   {
     "id": "C",
     "text": "It displays the angle of bank directly on a degree scale."
    },
    {
     "id": "D",
     "text": "It senses only rate of turn, like the turn-and-bank indicator."
+   },
+   {
+    "id": "B",
+    "text": "Its gyro is mounted tilted (canted) so it senses both rate of roll and rate of turn."
    }
   ],
   "correctOptionId": "B",
@@ -452,16 +452,16 @@
     "text": "A stable reference for heading indications only."
    },
    {
+    "id": "D",
+    "text": "A stable reference for pitch and bank (roll) indications, using rigidity in space."
+   },
+   {
     "id": "B",
     "text": "A measurement of the rate of turn."
    },
    {
     "id": "C",
     "text": "A measurement of vertical speed."
-   },
-   {
-    "id": "D",
-    "text": "A stable reference for pitch and bank (roll) indications, using rigidity in space."
    }
   ],
   "correctOptionId": "D",
@@ -519,10 +519,6 @@
   "stem": "The pitot tube inlet and its drain hole both become blocked in flight (for example by ice). The trapped pressure stays in the pitot line. How will the airspeed indicator behave as the aircraft climbs?",
   "options": [
    {
-    "id": "A",
-    "text": "It will act like an altimeter: the indicated airspeed will increase as the aircraft climbs, even at constant true airspeed."
-   },
-   {
     "id": "B",
     "text": "It will read zero for the rest of the flight."
    },
@@ -533,6 +529,10 @@
    {
     "id": "D",
     "text": "It will decrease steadily to zero as the aircraft climbs."
+   },
+   {
+    "id": "A",
+    "text": "It will act like an altimeter: the indicated airspeed will increase as the aircraft climbs, even at constant true airspeed."
    }
   ],
   "correctOptionId": "A",
@@ -598,12 +598,12 @@
     "text": "So that it does not need a gyro."
    },
    {
-    "id": "C",
-    "text": "So that a reliable attitude reference remains available after a total failure of the main electrical generation system."
-   },
-   {
     "id": "D",
     "text": "So that it can also serve as the standby compass."
+   },
+   {
+    "id": "C",
+    "text": "So that a reliable attitude reference remains available after a total failure of the main electrical generation system."
    }
   ],
   "correctOptionId": "C",
@@ -665,12 +665,12 @@
     "text": "The difference between indicated and calibrated airspeed."
    },
    {
-    "id": "C",
-    "text": "The speed of the aircraft over the ground."
-   },
-   {
     "id": "D",
     "text": "The ratio between pitot (impact) pressure and static pressure."
+   },
+   {
+    "id": "C",
+    "text": "The speed of the aircraft over the ground."
    }
   ],
   "correctOptionId": "D",
@@ -728,12 +728,12 @@
   "stem": "Which inputs does an air data computer (ADC) require to perform its computations?",
   "options": [
    {
-    "id": "A",
-    "text": "Radar altitude, GPS position and magnetic heading."
-   },
-   {
     "id": "B",
     "text": "Pitot pressure, static pressure and total air temperature (TAT)."
+   },
+   {
+    "id": "A",
+    "text": "Radar altitude, GPS position and magnetic heading."
    },
    {
     "id": "C",
@@ -799,12 +799,12 @@
   "stem": "Which set of outputs is produced by an air data computer?",
   "options": [
    {
-    "id": "A",
-    "text": "Computed airspeed, Mach number, pressure altitude, vertical speed and corrected temperature data."
-   },
-   {
     "id": "B",
     "text": "Hydraulic pressure, brake temperature and tire pressure."
+   },
+   {
+    "id": "A",
+    "text": "Computed airspeed, Mach number, pressure altitude, vertical speed and corrected temperature data."
    },
    {
     "id": "C",
@@ -874,16 +874,16 @@
     "text": "They amplify the pneumatic pressures before sending them to the instruments."
    },
    {
-    "id": "B",
-    "text": "They convert the pneumatic pitot and static pressures into digital electrical signals close to the pressure sources."
-   },
-   {
     "id": "C",
     "text": "They store the air data for the flight data recorder."
    },
    {
     "id": "D",
     "text": "They heat the pitot tubes to prevent icing."
+   },
+   {
+    "id": "B",
+    "text": "They convert the pneumatic pitot and static pressures into digital electrical signals close to the pressure sources."
    }
   ],
   "correctOptionId": "B",
@@ -949,12 +949,12 @@
     "text": "A correction applied to the altimeter setting entered by the crew."
    },
    {
-    "id": "C",
-    "text": "A correction applied to the measured static pressure to compensate for the aerodynamic position error of the static ports."
-   },
-   {
     "id": "D",
     "text": "A correction for the temperature of the static port heater."
+   },
+   {
+    "id": "C",
+    "text": "A correction applied to the measured static pressure to compensate for the aerodynamic position error of the static ports."
    }
   ],
   "correctOptionId": "C",
@@ -1012,16 +1012,16 @@
   "stem": "In flight, the captain's and first officer's altimeters (fed by different ADCs) disagree by several hundred feet, while the standby altimeter agrees with the first officer's. What is the most likely cause?",
   "options": [
    {
-    "id": "A",
-    "text": "A fault in the captain's air data channel, such as a blocked or leaking static line to ADC 1 or an ADC 1 failure."
-   },
-   {
     "id": "B",
     "text": "Both ADCs have failed at the same time."
    },
    {
     "id": "C",
     "text": "The altimeter setting in the Kollsman windows is different because one pilot set QNH and the other set QFE."
+   },
+   {
+    "id": "A",
+    "text": "A fault in the captain's air data channel, such as a blocked or leaking static line to ADC 1 or an ADC 1 failure."
    },
    {
     "id": "D",
@@ -1226,12 +1226,12 @@
   "stem": "After an ADC failure, the affected side's airspeed and altitude displays are restored by air data switching. What has happened?",
   "options": [
    {
-    "id": "A",
-    "text": "The failed ADC has been repaired in flight by the switching system."
-   },
-   {
     "id": "B",
     "text": "The displays on the failed side have been switched to use the remaining (alternate) ADC as their data source."
+   },
+   {
+    "id": "A",
+    "text": "The failed ADC has been repaired in flight by the switching system."
    },
    {
     "id": "C",
@@ -1443,16 +1443,16 @@
     "text": "It regulates the vacuum in the system to the exact value desired for correct operation of the instruments"
    },
    {
-    "id": "B",
-    "text": "It prevents damage to the instruments from engine backfire that would reverse the flow of air and oil from the pump"
-   },
-   {
     "id": "C",
     "text": "It separates oil from the vacuum pump exhaust air and returns that oil to the engine sump for reuse"
    },
    {
     "id": "D",
     "text": "It filters dirt and other contamination from the air before the air is allowed to reach the gyro bearings"
+   },
+   {
+    "id": "B",
+    "text": "It prevents damage to the instruments from engine backfire that would reverse the flow of air and oil from the pump"
    }
   ],
   "correctOptionId": "B",
@@ -1589,12 +1589,12 @@
     "text": "The clock-style pointers on this type of altimeter are purely decorative and carry no altitude information at all"
    },
    {
-    "id": "C",
-    "text": "The drum-type counter operates only while the aircraft is on the ground and engages automatically once airborne"
-   },
-   {
     "id": "D",
     "text": "The rotating digits of the drum counter move too fast to read during rapid climb or descent, so reference is directed to the classic clock-style indication"
+   },
+   {
+    "id": "C",
+    "text": "The drum-type counter operates only while the aircraft is on the ground and engages automatically once airborne"
    }
   ],
   "correctOptionId": "D",
@@ -1656,12 +1656,12 @@
     "text": "Pitot pressure is converted directly into hydraulic pressure, which is then used to drive the aircraft flight control actuators in flight"
    },
    {
-    "id": "B",
-    "text": "Sensed air pressures are converted into digital values, which the computer can manipulate to output accurate information compensated for the factors affecting pressure measurement"
-   },
-   {
     "id": "C",
     "text": "Static pressure is converted into an AC voltage that is used to spin the rotors of the gyroscopic flight instruments on the panel"
+   },
+   {
+    "id": "B",
+    "text": "Sensed air pressures are converted into digital values, which the computer can manipulate to output accurate information compensated for the factors affecting pressure measurement"
    },
    {
     "id": "D",
@@ -1798,16 +1798,16 @@
     "text": "The rate of turn, from pitot pressure."
    },
    {
+    "id": "A",
+    "text": "The rate of climb or descent, derived from the rate of change of static pressure."
+   },
+   {
     "id": "C",
     "text": "The rate of change of altitude, from pitot pressure."
    },
    {
     "id": "D",
     "text": "Groundspeed change, from the ADC only."
-   },
-   {
-    "id": "A",
-    "text": "The rate of climb or descent, derived from the rate of change of static pressure."
    }
   ],
   "correctOptionId": "A",
@@ -1862,12 +1862,12 @@
   "stem": "An altimeter's aneroid capsule responds to static pressure. As the aircraft climbs, what happens inside the instrument?",
   "options": [
    {
-    "id": "B",
-    "text": "Static pressure decreases, the capsule expands, and the linkage drives the pointers to indicate higher altitude."
-   },
-   {
     "id": "C",
     "text": "The capsule is filled with pitot pressure and contracts."
+   },
+   {
+    "id": "B",
+    "text": "Static pressure decreases, the capsule expands, and the linkage drives the pointers to indicate higher altitude."
    },
    {
     "id": "D",
@@ -1930,16 +1930,16 @@
   "stem": "What is the standard rate of turn, and how is it marked on a turn coordinator?",
   "options": [
    {
+    "id": "D",
+    "text": "3 degrees per second (a two-minute turn); the miniature aircraft aligns with the index mark when that rate is achieved."
+   },
+   {
     "id": "B",
     "text": "10 degrees per second."
    },
    {
     "id": "C",
     "text": "It varies with airspeed and has no standard."
-   },
-   {
-    "id": "D",
-    "text": "3 degrees per second (a two-minute turn); the miniature aircraft aligns with the index mark when that rate is achieved."
    },
    {
     "id": "A",
@@ -2206,16 +2206,16 @@
     "text": "Indicated airspeed already includes a correction for the wind acting on the aircraft along its route."
    },
    {
+    "id": "C",
+    "text": "True airspeed is greater than indicated airspeed because the air is less dense; the ASI under-reads relative to the actual speed through the air mass."
+   },
+   {
     "id": "A",
     "text": "They are always equal, because the ASI measures the aircraft's true speed directly at any altitude."
    },
    {
     "id": "B",
     "text": "True airspeed is lower than indicated because the air is thinner and offers less resistance to the aircraft."
-   },
-   {
-    "id": "C",
-    "text": "True airspeed is greater than indicated airspeed because the air is less dense; the ASI under-reads relative to the actual speed through the air mass."
    }
   ],
   "correctOptionId": "C",
@@ -2270,12 +2270,12 @@
   "stem": "In a gyroscope, what is precession?",
   "options": [
    {
-    "id": "D",
-    "text": "The erection of the gyro axis back to the vertical after a manoeuvre has disturbed it."
-   },
-   {
     "id": "A",
     "text": "The response of a spinning gyro to an applied force, appearing 90 degrees ahead in the direction of rotation from the point of application."
+   },
+   {
+    "id": "D",
+    "text": "The erection of the gyro axis back to the vertical after a manoeuvre has disturbed it."
    },
    {
     "id": "B",
@@ -2342,12 +2342,12 @@
     "text": "High-altitude air contains more moisture, which corrodes the rotor bearings and slows the rotor."
    },
    {
-    "id": "A",
-    "text": "Vacuum pumps produce too much pressure at altitude and overspeed the rotor until it fails."
-   },
-   {
     "id": "B",
     "text": "The air density and pressure differential available to spin the rotor decrease, so rotor speed and rigidity fall off."
+   },
+   {
+    "id": "A",
+    "text": "Vacuum pumps produce too much pressure at altitude and overspeed the rotor until it fails."
    },
    {
     "id": "C",
@@ -2414,12 +2414,12 @@
     "text": "The rate of turn of the aircraft, in degrees per second of heading change in the turn."
    },
    {
-    "id": "B",
-    "text": "The aircraft's angle of bank on the turn, read against a scale of degrees on the instrument."
-   },
-   {
     "id": "C",
     "text": "Whether the aircraft is in coordinated flight, slipping, or skidding — it shows the quality of the turn, not its rate."
+   },
+   {
+    "id": "B",
+    "text": "The aircraft's angle of bank on the turn, read against a scale of degrees on the instrument."
    }
   ],
   "correctOptionId": "C",
@@ -2478,16 +2478,16 @@
     "text": "The altimeter mechanism freezes at its last indicated value when cold air is encountered at altitude."
    },
    {
-    "id": "A",
-    "text": "True altitude becomes lower than indicated — 'high to low (temperature), look out below' — because cold, denser air compresses the pressure levels."
-   },
-   {
     "id": "B",
     "text": "True altitude becomes higher than indicated, because the cold air lifts the pressure levels above the aircraft."
    },
    {
     "id": "C",
     "text": "There is no temperature error in a pressure altimeter; it responds to pressure alone at all times and in all air masses."
+   },
+   {
+    "id": "A",
+    "text": "True altitude becomes lower than indicated — 'high to low (temperature), look out below' — because cold, denser air compresses the pressure levels."
    }
   ],
   "correctOptionId": "A",
@@ -2542,16 +2542,16 @@
   "stem": "What is position (installation) error in a pitot-static system?",
   "options": [
    {
+    "id": "B",
+    "text": "Error in the sensed pressures caused by the airflow pattern around the pitot head and static ports in their installed locations, varying with speed, configuration and angle of attack."
+   },
+   {
     "id": "D",
     "text": "An error caused only by a blocked drain hole in the pitot head, and by nothing else in the whole installation."
    },
    {
     "id": "A",
     "text": "An error in the aircraft's navigation position, shown as a difference between the indicated position and the true position on the route."
-   },
-   {
-    "id": "B",
-    "text": "Error in the sensed pressures caused by the airflow pattern around the pitot head and static ports in their installed locations, varying with speed, configuration and angle of attack."
    },
    {
     "id": "C",
@@ -2610,6 +2610,10 @@
   "stem": "Why is an alternate static source provided in many aircraft?",
   "options": [
    {
+    "id": "C",
+    "text": "To supply static pressure to the instruments if the external static ports become blocked, accepting a small error because cabin pressure differs slightly from outside static pressure."
+   },
+   {
     "id": "D",
     "text": "To pressurize the cabin through the instrument lines in the event of a failure of the pressurization system."
    },
@@ -2620,10 +2624,6 @@
    {
     "id": "B",
     "text": "To provide pitot (dynamic) pressure to the airspeed indicator in an emergency if the pitot head becomes blocked by ice."
-   },
-   {
-    "id": "C",
-    "text": "To supply static pressure to the instruments if the external static ports become blocked, accepting a small error because cabin pressure differs slightly from outside static pressure."
    }
   ],
   "correctOptionId": "C",
@@ -2750,16 +2750,16 @@
     "text": "The magnetic compass, which slaves the gyro axis to the vertical through a flux valve in the wing."
    },
    {
-    "id": "A",
-    "text": "An erection system (pendulous vanes, torque motors or accelerometers, depending on design) that slowly corrects the axis toward the local vertical."
-   },
-   {
     "id": "B",
     "text": "The pilot manually erects it every few minutes using the knob on the instrument case in front of him."
    },
    {
     "id": "C",
     "text": "Nothing; the gyro drifts randomly in flight and its indication is read anyway by the pilot as if it were correct."
+   },
+   {
+    "id": "A",
+    "text": "An erection system (pendulous vanes, torque motors or accelerometers, depending on design) that slowly corrects the axis toward the local vertical."
    }
   ],
   "correctOptionId": "A",
@@ -2818,12 +2818,12 @@
     "text": "To calibrate the pitch marks on the display against the horizon bar before flight."
    },
    {
-    "id": "A",
-    "text": "To increase the rotor speed so the gyro reaches full rigidity more quickly after start-up."
-   },
-   {
     "id": "B",
     "text": "To lock the gyro gimbals in the erect position during handling, installation or aerobatics, preventing tumbling and damage."
+   },
+   {
+    "id": "A",
+    "text": "To increase the rotor speed so the gyro reaches full rigidity more quickly after start-up."
    },
    {
     "id": "C",
@@ -2950,10 +2950,6 @@
   "stem": "What does an airspeed indicator's white arc represent?",
   "options": [
    {
-    "id": "D",
-    "text": "The flap operating range: from the stalling speed in the landing configuration to the maximum flap-extended speed."
-   },
-   {
     "id": "A",
     "text": "The normal operating range of the aircraft, from cruise speed to maximum speed in level flight."
    },
@@ -2964,6 +2960,10 @@
    {
     "id": "C",
     "text": "The Mach operating range used at high altitude in the cruise portion of the flight."
+   },
+   {
+    "id": "D",
+    "text": "The flap operating range: from the stalling speed in the landing configuration to the maximum flap-extended speed."
    }
   ],
   "correctOptionId": "D",
@@ -3022,12 +3022,12 @@
     "text": "The cover interferes with the radio altimeter antenna under the fuselage and its signals."
    },
    {
-    "id": "A",
-    "text": "The cover increases drag beyond the certified limits for takeoff and climb performance of the aircraft."
-   },
-   {
     "id": "B",
     "text": "A covered pitot head blocks dynamic pressure, giving false (often zero or misleading) airspeed indications during takeoff and flight."
+   },
+   {
+    "id": "A",
+    "text": "The cover increases drag beyond the certified limits for takeoff and climb performance of the aircraft."
    },
    {
     "id": "C",
@@ -3158,12 +3158,12 @@
     "text": "A pitot-driven mechanism that senses pitch and bank from air pressure changes in the airflow."
    },
    {
-    "id": "A",
-    "text": "Attitude and heading reference sensors (AHRS) using solid-state or laser gyros and accelerometers, with the attitude shown on an electronic display."
-   },
-   {
     "id": "B",
     "text": "A larger vacuum pump, sized to drive the electronic displays of the EFIS in the cockpit."
+   },
+   {
+    "id": "A",
+    "text": "Attitude and heading reference sensors (AHRS) using solid-state or laser gyros and accelerometers, with the attitude shown on an electronic display."
    },
    {
     "id": "C",
@@ -3226,12 +3226,12 @@
     "text": "Cabin pressure control, maintaining the differential pressure automatically after the failure."
    },
    {
-    "id": "A",
-    "text": "Full navigation capability, including area navigation, instrument approaches and automatic landing guidance for the crew."
-   },
-   {
     "id": "B",
     "text": "Independent attitude information from its own power source (battery or dedicated supply) for a limited time, so the pilot can keep control in instrument conditions."
+   },
+   {
+    "id": "A",
+    "text": "Full navigation capability, including area navigation, instrument approaches and automatic landing guidance for the crew."
    },
    {
     "id": "C",
@@ -3366,12 +3366,12 @@
     "text": "Pressure altitude only, computed from the static pressure sensed at the ports."
    },
    {
-    "id": "B",
-    "text": "Airspeed-related outputs (indicated/calibrated airspeed and, with temperature, true airspeed)."
-   },
-   {
     "id": "C",
     "text": "Magnetic heading, derived from the pressure difference across the fuselage."
+   },
+   {
+    "id": "B",
+    "text": "Airspeed-related outputs (indicated/calibrated airspeed and, with temperature, true airspeed)."
    }
   ],
   "correctOptionId": "B",
@@ -3434,12 +3434,12 @@
     "text": "To correct the airspeed indication for the outside air temperature at altitude."
    },
    {
-    "id": "B",
-    "text": "To calibrate the static port position error and the instrument error out of the altitude output of the computer."
-   },
-   {
     "id": "C",
     "text": "To convert pressure altitude into barometric (indicated) altitude referenced to the local pressure setting, so all aircraft in the area use a common reference."
+   },
+   {
+    "id": "B",
+    "text": "To calibrate the static port position error and the instrument error out of the altitude output of the computer."
    }
   ],
   "correctOptionId": "C",
@@ -3630,6 +3630,10 @@
   "stem": "Why are the captain's and first officer's air data systems kept independent, with separate pitot and static sources?",
   "options": [
    {
+    "id": "C",
+    "text": "So that a single blockage or sensor failure affects only one side, allowing cross-comparison to identify the faulty side and preserving one reliable set of data."
+   },
+   {
     "id": "D",
     "text": "To supply the cabin and passenger displays separately from the flight deck instrument systems."
    },
@@ -3640,10 +3644,6 @@
    {
     "id": "B",
     "text": "Because the two pilots use different units of measurement on their displays in the cockpit."
-   },
-   {
-    "id": "C",
-    "text": "So that a single blockage or sensor failure affects only one side, allowing cross-comparison to identify the faulty side and preserving one reliable set of data."
    }
   ],
   "correctOptionId": "C",
@@ -3698,16 +3698,16 @@
   "stem": "What is the purpose of the ADC output of 'corrected altitude' to the flight control/autopilot system?",
   "options": [
    {
-    "id": "D",
-    "text": "To provide altitude data already corrected for position error (SSEC) and barometric setting so the autopilot and altitude alerting work from accurate values."
-   },
-   {
     "id": "A",
     "text": "To display altitude in feet and metres simultaneously on the captain's altimeter and the standby instrument."
    },
    {
     "id": "B",
     "text": "To replace the standby altimeter as the third source of altitude data for the flight control system."
+   },
+   {
+    "id": "D",
+    "text": "To provide altitude data already corrected for position error (SSEC) and barometric setting so the autopilot and altitude alerting work from accurate values."
    },
    {
     "id": "C",
@@ -3766,12 +3766,12 @@
   "stem": "An ADC flag appears on the captain's PFD airspeed tape and the value is removed. What does the flag signify?",
   "options": [
    {
-    "id": "D",
-    "text": "The flag is decorative and the displayed value may continue to be used as normal by the crew."
-   },
-   {
     "id": "A",
     "text": "The displayed data has been declared invalid by the source (ADC/AHRS monitoring) and must not be used; the crew should cross-check and select an alternate source if available."
+   },
+   {
+    "id": "D",
+    "text": "The flag is decorative and the displayed value may continue to be used as normal by the crew."
    },
    {
     "id": "B",
@@ -3838,12 +3838,12 @@
     "text": "It uses cabin pressure only, vented from the cockpit area behind the instrument panel."
    },
    {
-    "id": "A",
-    "text": "It uses pitot pressure supplied to it from the air data computer's output bus in the cockpit."
-   },
-   {
     "id": "B",
     "text": "It uses static pressure directly (pneumatic), independent of the ADC, which is why it remains available after an ADC failure."
+   },
+   {
+    "id": "A",
+    "text": "It uses pitot pressure supplied to it from the air data computer's output bus in the cockpit."
    },
    {
     "id": "C",
@@ -3910,12 +3910,12 @@
     "text": "It measures the speed of sound directly with a microphone in the air duct on the fuselage."
    },
    {
-    "id": "B",
-    "text": "It uses GPS groundspeed divided by the outside air temperature in degrees Celsius at altitude, with no pressure input at all."
-   },
-   {
     "id": "C",
     "text": "It computes Mach from the ratio of total to static pressure inside the ADC and outputs it digitally, rather than by a mechanical Machmeter mechanism."
+   },
+   {
+    "id": "B",
+    "text": "It uses GPS groundspeed divided by the outside air temperature in degrees Celsius at altitude, with no pressure input at all."
    }
   ],
   "correctOptionId": "C",
@@ -3970,12 +3970,12 @@
   "stem": "During a pitot-static ground test, the ADC outputs are checked with a test set applying known pressures. Why must the test respect the ADC's rate and limit protections?",
   "options": [
    {
-    "id": "D",
-    "text": "Because the ADC software will be erased if its pressure limits are exceeded during the ground test."
-   },
-   {
     "id": "A",
     "text": "Applying pressure or vacuum too fast, or beyond limits, can damage the ADC's pressure transducers (and instruments) — the same reason pneumatic instruments are protected during testing."
+   },
+   {
+    "id": "D",
+    "text": "Because the ADC software will be erased if its pressure limits are exceeded during the ground test."
    },
    {
     "id": "B",
@@ -4046,12 +4046,12 @@
     "text": "Pitot pressure, sensed at the pitot head and supplied to the controller as a digital output from the ADC."
    },
    {
-    "id": "B",
-    "text": "Total air temperature, measured by the TAT probe on the fuselage side in the airflow."
-   },
-   {
     "id": "C",
     "text": "Static pressure (ambient pressure) and pressure altitude, so the controller can schedule cabin altitude against the aircraft's actual altitude."
+   },
+   {
+    "id": "B",
+    "text": "Total air temperature, measured by the TAT probe on the fuselage side in the airflow."
    }
   ],
   "correctOptionId": "C",
@@ -4106,12 +4106,12 @@
   "stem": "What happens to ADC computations if the static source is partially blocked by ice in flight?",
   "options": [
    {
-    "id": "D",
-    "text": "Static pressure is trapped or lags, so altitude, vertical speed and airspeed outputs from that ADC become erroneous while the pitot-based dynamic element may still respond."
-   },
-   {
     "id": "A",
     "text": "Only the heading output is affected, because the static line also feeds the compass system."
+   },
+   {
+    "id": "D",
+    "text": "Static pressure is trapped or lags, so altitude, vertical speed and airspeed outputs from that ADC become erroneous while the pitot-based dynamic element may still respond."
    },
    {
     "id": "B",
@@ -4178,12 +4178,12 @@
     "text": "It converts the aircraft AC power into DC for the instrument panel and the standby instruments on the panel."
    },
    {
-    "id": "A",
-    "text": "It receives data from the aircraft systems over the data buses (ADC, IRS, FMS, radios) and generates the symbols and formats that the display units draw."
-   },
-   {
     "id": "B",
     "text": "It generates the electrical power for the display units from the aircraft's AC bus system during flight."
+   },
+   {
+    "id": "A",
+    "text": "It receives data from the aircraft systems over the data buses (ADC, IRS, FMS, radios) and generates the symbols and formats that the display units draw."
    },
    {
     "id": "C",
@@ -4318,12 +4318,12 @@
     "text": "All three are computed inside the display unit itself, from its own internal sensors, accelerometers and pressure ports."
    },
    {
-    "id": "B",
-    "text": "All three are supplied by the flight management computer, which computes them from its own sensors and databases."
-   },
-   {
     "id": "C",
     "text": "Attitude comes from the inertial/attitude reference system and the airspeed and altitude from the air data system (ADIRU/ADC); the PFD only presents what its source systems supply."
+   },
+   {
+    "id": "B",
+    "text": "All three are supplied by the flight management computer, which computes them from its own sensors and databases."
    }
   ],
   "correctOptionId": "C",
@@ -4378,12 +4378,12 @@
   "stem": "What selections does the EFIS control panel give the pilot?",
   "options": [
    {
-    "id": "D",
-    "text": "Navigation display mode and range, barometric setting, and display options such as weather radar, terrain or traffic overlays and VOR/ADF bearing pointers."
-   },
-   {
     "id": "A",
     "text": "Engine thrust rating and autobrake selection for takeoff and landing, with the speedbrake armed indication."
+   },
+   {
+    "id": "D",
+    "text": "Navigation display mode and range, barometric setting, and display options such as weather radar, terrain or traffic overlays and VOR/ADF bearing pointers."
    },
    {
     "id": "B",
@@ -4446,12 +4446,12 @@
   "stem": "What is the difference between the navigation display MAP mode and PLAN mode?",
   "options": [
    {
-    "id": "D",
-    "text": "The two modes are identical in content and differ only in the colours used to draw the route on the screen."
-   },
-   {
     "id": "A",
     "text": "MAP is a moving, aircraft-centred display (usually track-up) of the active route around the aircraft; PLAN is a static, north-up view of the whole route, used to check or edit the flight plan."
+   },
+   {
+    "id": "D",
+    "text": "The two modes are identical in content and differ only in the colours used to draw the route on the screen."
    },
    {
     "id": "B",
@@ -4518,16 +4518,16 @@
     "text": "Only on the standby instruments in the centre of the panel, next to the standby horizon display unit."
    },
    {
+    "id": "C",
+    "text": "Traffic symbols appear on the navigation display, and a resolution advisory is shown on the primary flight display as vertical-speed or pitch guidance to follow."
+   },
+   {
     "id": "A",
     "text": "Only as aural warnings in the headsets, with no visual traffic display provided for the crew at any time."
    },
    {
     "id": "B",
     "text": "Only on the central maintenance computer pages, where the traffic data are stored for engineers on the ground."
-   },
-   {
-    "id": "C",
-    "text": "Traffic symbols appear on the navigation display, and a resolution advisory is shown on the primary flight display as vertical-speed or pitch guidance to follow."
    }
   ],
   "correctOptionId": "C",
@@ -4590,12 +4590,12 @@
     "text": "Nothing happens, because each display unit stores a permanent video picture of its last format indefinitely."
    },
    {
-    "id": "B",
-    "text": "That side's displays lose their formats; selecting the remaining symbol generator with the SG reversion switch drives both sides from the serviceable SG."
-   },
-   {
     "id": "C",
     "text": "Only the engine display in the centre panel is affected by a symbol generator failure on that side."
+   },
+   {
+    "id": "B",
+    "text": "That side's displays lose their formats; selecting the remaining symbol generator with the SG reversion switch drives both sides from the serviceable SG."
    }
   ],
   "correctOptionId": "B",
@@ -4722,16 +4722,16 @@
     "text": "Nothing is provided; the captain must fly using the first officer's instruments across the cockpit for the flight."
    },
    {
-    "id": "A",
-    "text": "The PFD format is transferred — automatically or by the display reversion switch — onto the other display unit on that side, so primary flight data remains available in a composite format."
-   },
-   {
     "id": "B",
     "text": "All displays on the captain's side go blank when the unit fails, and there is no recovery possible for the remainder of the flight."
    },
    {
     "id": "C",
     "text": "The engine display takes over and shows attitude information on the centre panel only, for both pilots."
+   },
+   {
+    "id": "A",
+    "text": "The PFD format is transferred — automatically or by the display reversion switch — onto the other display unit on that side, so primary flight data remains available in a composite format."
    }
   ],
   "correctOptionId": "A",
@@ -4790,12 +4790,12 @@
     "text": "By changing the colour of the sky and ground segments of the attitude ball on the primary flight display as terrain gets closer."
    },
    {
-    "id": "C",
-    "text": "Only as a written warning message on the FMS control and display unit, without any picture of the surrounding terrain."
-   },
-   {
     "id": "D",
     "text": "As a colour-coded terrain image on the navigation display: terrain well below the aircraft in green shades, terrain near the aircraft altitude in yellow, and terrain above it in red."
+   },
+   {
+    "id": "C",
+    "text": "Only as a written warning message on the FMS control and display unit, without any picture of the surrounding terrain."
    },
    {
     "id": "A",
@@ -5007,12 +5007,12 @@
     "text": "A portable data loader unit through which the navigation database is loaded into the flight management system before flight."
    },
    {
-    "id": "D",
-    "text": "An air data inertial reference unit: a combined unit integrating air data functions with inertial reference (attitude, heading and position) functions in one LRU."
-   },
-   {
     "id": "A",
     "text": "A standby altimeter that is kept available on the instrument panel for use by the crew if both of the main altimeters fail."
+   },
+   {
+    "id": "D",
+    "text": "An air data inertial reference unit: a combined unit integrating air data functions with inertial reference (attitude, heading and position) functions in one LRU."
    }
   ],
   "correctOptionId": "D",
@@ -5070,16 +5070,16 @@
   "stem": "What is 'overspeed warning' logic in an air data system based on?",
   "options": [
    {
+    "id": "D",
+    "text": "The ADC compares the computed airspeed/Mach with the maximum operating limits (Vmo/Mmo, which vary with altitude) and triggers the warning when the limit is exceeded."
+   },
+   {
     "id": "B",
     "text": "The position of the flap lever, which selects progressively lower limiting speeds as each successive flap detent is engaged for the approach."
    },
    {
     "id": "C",
     "text": "The computed gross weight of the aircraft only, the limiting speed rising in direct proportion to the weight throughout each phase of flight."
-   },
-   {
-    "id": "D",
-    "text": "The ADC compares the computed airspeed/Mach with the maximum operating limits (Vmo/Mmo, which vary with altitude) and triggers the warning when the limit is exceeded."
    },
    {
     "id": "A",

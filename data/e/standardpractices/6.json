@@ -100,12 +100,12 @@
     "text": "100 ohms."
    },
    {
-    "id": "C",
-    "text": "50 ohms."
-   },
-   {
     "id": "D",
     "text": "25 ohms."
+   },
+   {
+    "id": "C",
+    "text": "50 ohms."
    }
   ],
   "correctOptionId": "C",
@@ -163,10 +163,6 @@
   "stem": "An AC voltage has a peak value of approximately 163 volts. What is its RMS (effective) value?",
   "options": [
    {
-    "id": "A",
-    "text": "Approximately 115 volts."
-   },
-   {
     "id": "B",
     "text": "Approximately 163 volts."
    },
@@ -177,6 +173,10 @@
    {
     "id": "D",
     "text": "Approximately 82 volts."
+   },
+   {
+    "id": "A",
+    "text": "Approximately 115 volts."
    }
   ],
   "correctOptionId": "A",
@@ -242,12 +242,12 @@
     "text": "12,000 RPM."
    },
    {
-    "id": "C",
-    "text": "1,500 RPM."
-   },
-   {
     "id": "D",
     "text": "6,000 RPM."
+   },
+   {
+    "id": "C",
+    "text": "1,500 RPM."
    }
   ],
   "correctOptionId": "D",
@@ -312,16 +312,16 @@
   "stem": "How is the rotor of a typical aircraft AC alternator excited?",
   "options": [
    {
+    "id": "C",
+    "text": "By a variable direct current supplied to the rotor windings, controlled by the voltage regulator."
+   },
+   {
     "id": "A",
     "text": "By permanent magnets only, with no electrical excitation."
    },
    {
     "id": "B",
     "text": "By the 400 Hz AC output fed back into the rotor."
-   },
-   {
-    "id": "C",
-    "text": "By a variable direct current supplied to the rotor windings, controlled by the voltage regulator."
    },
    {
     "id": "D",
@@ -394,12 +394,12 @@
     "text": "Varying the speed of the generator drive."
    },
    {
-    "id": "B",
-    "text": "Varying the strength of the stationary field, by controlling the field current."
-   },
-   {
     "id": "C",
     "text": "Varying the number of armature windings in use."
+   },
+   {
+    "id": "B",
+    "text": "Varying the strength of the stationary field, by controlling the field current."
    },
    {
     "id": "D",
@@ -468,6 +468,10 @@
   "stem": "How does an aircraft generating system normally charge the battery?",
   "options": [
    {
+    "id": "D",
+    "text": "At constant voltage, with the charge current varying according to the battery's state of charge."
+   },
+   {
     "id": "A",
     "text": "At constant current, with the voltage varying without limit."
    },
@@ -478,10 +482,6 @@
    {
     "id": "C",
     "text": "Only when the battery is completely discharged."
-   },
-   {
-    "id": "D",
-    "text": "At constant voltage, with the charge current varying according to the battery's state of charge."
    }
   ],
   "correctOptionId": "D",
@@ -546,12 +546,12 @@
   "stem": "A short circuit develops between the positive field lead and the positive armature lead of a DC generator while the engine is running at cruising RPM. What will happen to the generator output?",
   "options": [
    {
-    "id": "A",
-    "text": "The generator voltage will rise to a high value, because the field receives full, unregulated excitation."
-   },
-   {
     "id": "B",
     "text": "The generator voltage will fall to zero immediately."
+   },
+   {
+    "id": "A",
+    "text": "The generator voltage will rise to a high value, because the field receives full, unregulated excitation."
    },
    {
     "id": "C",
@@ -624,16 +624,16 @@
   "stem": "A generator is malfunctioning in flight. What happens to its output when its field circuit is switched off (generator/master switch)?",
   "options": [
    {
+    "id": "C",
+    "text": "The output falls to the small residual voltage produced by the residual magnetism of the field poles."
+   },
+   {
     "id": "A",
     "text": "The output rises to maximum voltage."
    },
    {
     "id": "B",
     "text": "The output stays at the regulated value."
-   },
-   {
-    "id": "C",
-    "text": "The output falls to the small residual voltage produced by the residual magnetism of the field poles."
    },
    {
     "id": "D",
@@ -706,16 +706,16 @@
     "text": "A larger breaker would reduce the voltage available to the load."
    },
    {
+    "id": "D",
+    "text": "Circuit protection is sized to protect the wire: a larger breaker would let the wire overheat and its insulation fail before the breaker opens."
+   },
+   {
     "id": "B",
     "text": "A larger breaker would make the wire carry less current."
    },
    {
     "id": "C",
     "text": "It is not dangerous, provided the load still works."
-   },
-   {
-    "id": "D",
-    "text": "Circuit protection is sized to protect the wire: a larger breaker would let the wire overheat and its insulation fail before the breaker opens."
    }
   ],
   "correctOptionId": "D",
@@ -777,16 +777,16 @@
     "text": "By decreasing the current and removing the iron core."
    },
    {
-    "id": "B",
-    "text": "By increasing the current through the coil or increasing the number of turns of the coil."
-   },
-   {
     "id": "C",
     "text": "By connecting the coil to AC instead of DC."
    },
    {
     "id": "D",
     "text": "By painting the core with insulating paint."
+   },
+   {
+    "id": "B",
+    "text": "By increasing the current through the coil or increasing the number of turns of the coil."
    }
   ],
   "correctOptionId": "B",
@@ -844,16 +844,16 @@
   "stem": "What is the main advantage of using a relay to control a heavy electrical load, such as a starter or a landing light motor?",
   "options": [
    {
-    "id": "A",
-    "text": "A small control current through the relay coil switches a much larger load current, so heavy wiring and large switches are not needed at the control panel."
-   },
-   {
     "id": "B",
     "text": "A relay increases the voltage available to the load."
    },
    {
     "id": "C",
     "text": "A relay converts DC into AC for the load."
+   },
+   {
+    "id": "A",
+    "text": "A small control current through the relay coil switches a much larger load current, so heavy wiring and large switches are not needed at the control panel."
    },
    {
     "id": "D",

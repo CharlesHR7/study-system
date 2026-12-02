@@ -92,12 +92,12 @@
   "stem": "As a four-pole magneto magnet rotates from full register to the neutral position, the flux through the coil core",
   "options": [
    {
-    "id": "A",
-    "text": "Increases steadily to a second maximum, in both starting and normal running operation"
-   },
-   {
     "id": "B",
     "text": "Decreases to zero, because the flux lines take a shorter path through the ends of the pole shoes"
+   },
+   {
+    "id": "A",
+    "text": "Increases steadily to a second maximum, in both starting and normal running operation"
    },
    {
     "id": "C",
@@ -242,12 +242,12 @@
     "text": "1,800 turns; 12,000 volts, in both starting and normal running operation"
    },
    {
-    "id": "C",
-    "text": "6,000 turns; 15,000 volts, whenever the system is selected on"
-   },
-   {
     "id": "D",
     "text": "13,000 turns of fine insulated wire; 20,000 volts"
+   },
+   {
+    "id": "C",
+    "text": "6,000 turns; 15,000 volts, whenever the system is selected on"
    }
   ],
   "correctOptionId": "D",
@@ -305,16 +305,16 @@
   "stem": "The numbers marked on a magneto distributor block represent",
   "options": [
    {
-    "id": "A",
-    "text": "The magneto sparking order; electrode 1 goes to the No. 1 cylinder and electrode 2 to the second cylinder to be fired"
-   },
-   {
     "id": "B",
     "text": "The engine cylinder numbers in all cases, whether the engine is running or being cranked"
    },
    {
     "id": "C",
     "text": "The firing order of the opposite magneto only, during every phase of engine operation"
+   },
+   {
+    "id": "A",
+    "text": "The magneto sparking order; electrode 1 goes to the No. 1 cylinder and electrode 2 to the second cylinder to be fired"
    },
    {
     "id": "D",
@@ -380,16 +380,16 @@
     "text": "Both breaker points are movable and insulated from the housing, whether the engine is running or being cranked"
    },
    {
-    "id": "B",
-    "text": "The movable point, on a leaf spring, is insulated from the housing and connected to the primary coil; the stationary point is grounded to the housing"
-   },
-   {
     "id": "C",
     "text": "The movable point is grounded to the housing and the stationary point is connected to the primary coil, during every phase of engine operation"
    },
    {
     "id": "D",
     "text": "The points are opened by a pushrod from the engine camshaft, at any point in the operating cycle"
+   },
+   {
+    "id": "B",
+    "text": "The movable point, on a leaf spring, is insulated from the housing and connected to the primary coil; the stationary point is grounded to the housing"
    }
   ],
   "correctOptionId": "B",
@@ -447,16 +447,16 @@
   "stem": "A compensated breaker cam, used on most large radial engines, has its lobes machine-ground at unequal intervals in order to",
   "options": [
    {
+    "id": "C",
+    "text": "Compensate for the elliptical path of the articulated connecting rods, which makes piston top dead centre position vary from cylinder to cylinder"
+   },
+   {
     "id": "A",
     "text": "Reduce wear on the cam follower felt pad, under all normal operating conditions"
    },
    {
     "id": "B",
     "text": "Allow one cam to serve engines with different numbers of cylinders, whether the engine is running or being cranked"
-   },
-   {
-    "id": "C",
-    "text": "Compensate for the elliptical path of the articulated connecting rods, which makes piston top dead centre position vary from cylinder to cylinder"
    },
    {
     "id": "D",
@@ -589,10 +589,6 @@
   "stem": "Why does the low-tension system virtually eliminate flashover in the distributor and harness?",
   "options": [
    {
-    "id": "A",
-    "text": "Because the distributor air gaps are eliminated by a brush-type distributor, and high voltage exists only in the short leads between each transformer and its spark plug"
-   },
-   {
     "id": "B",
     "text": "Because its magneto and distributor are hermetically sealed against moisture and pressure changes, so no flashover path can ever form inside the unit at any altitude or temperature"
    },
@@ -603,6 +599,10 @@
    {
     "id": "D",
     "text": "Because the whole harness is pressurised with engine bleed air and the distributor is filled with insulating oil, under all normal operating conditions and at all engine speeds and loads"
+   },
+   {
+    "id": "A",
+    "text": "Because the distributor air gaps are eliminated by a brush-type distributor, and high voltage exists only in the short leads between each transformer and its spark plug"
    }
   ],
   "correctOptionId": "A",
@@ -660,12 +660,12 @@
   "stem": "Low-tension ignition systems have limited use in modern aircraft mainly because",
   "options": [
    {
-    "id": "A",
-    "text": "They cannot be shielded against radio interference and their leads radiate so much interference that radio-equipped aircraft cannot use them, in both starting and normal running operation"
-   },
-   {
     "id": "B",
     "text": "Modern materials and shielding made good high-tension leads practical, while the low-tension system adds the cost of a separate coil for each spark plug"
+   },
+   {
+    "id": "A",
+    "text": "They cannot be shielded against radio interference and their leads radiate so much interference that radio-equipped aircraft cannot use them, in both starting and normal running operation"
    },
    {
     "id": "C",
@@ -739,12 +739,12 @@
     "text": "The ignition switch P-lead, which is ungrounded during starting, in both starting and normal running operation"
    },
    {
-    "id": "C",
-    "text": "A separate auxiliary (trailing) electrode in the distributor rotor, which retards the spark during the starting period"
-   },
-   {
     "id": "D",
     "text": "The low-tension transformer coils at each spark plug, whenever the system is selected on"
+   },
+   {
+    "id": "C",
+    "text": "A separate auxiliary (trailing) electrode in the distributor rotor, which retards the spark during the starting period"
    }
   ],
   "correctOptionId": "C",
@@ -806,16 +806,16 @@
     "text": "Produces the high ignition voltage inside its own secondary winding, in both starting and normal running operation"
    },
    {
+    "id": "D",
+    "text": "Does not produce high voltage itself; it changes battery DC into pulsating DC and delivers it to the primary coil of the magneto"
+   },
+   {
     "id": "B",
     "text": "Is driven mechanically by the magneto camshaft, whenever the system is selected on"
    },
    {
     "id": "C",
     "text": "Works only on low-tension systems, during every phase of engine operation"
-   },
-   {
-    "id": "D",
-    "text": "Does not produce high voltage itself; it changes battery DC into pulsating DC and delivers it to the primary coil of the magneto"
    }
   ],
   "correctOptionId": "D",
@@ -873,16 +873,16 @@
   "stem": "An impulse coupling produces no starting spark. A cause given in the handbook is that",
   "options": [
    {
-    "id": "A",
-    "text": "The flyweights have become magnetised, or congealed oil or sludge on the flyweights in cold weather prevents them engaging the stop pins"
-   },
-   {
     "id": "B",
     "text": "The distributor rotor has slipped one electrode out of sequence, whenever the system is selected on"
    },
    {
     "id": "C",
     "text": "The condenser across the breaker points has too much capacity, during every phase of engine operation"
+   },
+   {
+    "id": "A",
+    "text": "The flyweights have become magnetised, or congealed oil or sludge on the flyweights in cold weather prevents them engaging the stop pins"
    },
    {
     "id": "D",
@@ -1019,12 +1019,12 @@
     "text": "Have a lower melting point and corrode more easily, but cost less, at any point in the operating cycle"
    },
    {
-    "id": "B",
-    "text": "Cannot be used with a larger spark gap, under all normal operating conditions"
-   },
-   {
     "id": "C",
     "text": "Have a very high melting point and longer service life; the fine wire also allows a larger gap and a more intense spark, at higher cost"
+   },
+   {
+    "id": "B",
+    "text": "Cannot be used with a larger spark gap, under all normal operating conditions"
    },
    {
     "id": "D",
@@ -1090,16 +1090,16 @@
     "text": "A white, powdery deposit on the distributor block, under all normal operating conditions"
    },
    {
+    "id": "D",
+    "text": "A fine pencil-like line across the unit; the spark keeps following this carbon path to ground, so the cylinder does not fire"
+   },
+   {
     "id": "B",
     "text": "A blue discoloration of the breaker points only, at all engine speeds and loads"
    },
    {
     "id": "C",
     "text": "Cracks radiating from the distributor rotor finger, at any point in the operating cycle"
-   },
-   {
-    "id": "D",
-    "text": "A fine pencil-like line across the unit; the spark keeps following this carbon path to ground, so the cylinder does not fire"
    }
   ],
   "correctOptionId": "D",

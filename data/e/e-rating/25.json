@@ -25,16 +25,16 @@
     "text": "They generate the navigation signals used by the flight management system."
    },
    {
-    "id": "B",
-    "text": "They convert the electrical commands from the autopilot computer into mechanical movement of the flight controls."
-   },
-   {
     "id": "C",
     "text": "They sense the aircraft attitude and send it to the flight director."
    },
    {
     "id": "D",
     "text": "They display the autopilot modes on the flight mode annunciator."
+   },
+   {
+    "id": "B",
+    "text": "They convert the electrical commands from the autopilot computer into mechanical movement of the flight controls."
    }
   ],
   "correctOptionId": "B",
@@ -167,12 +167,12 @@
     "text": "the actual position of the autopilot servos."
    },
    {
-    "id": "B",
-    "text": "the steering commands to be followed manually to satisfy the selected flight director modes."
-   },
-   {
     "id": "C",
     "text": "the deviation of the aircraft from the localizer only."
+   },
+   {
+    "id": "B",
+    "text": "the steering commands to be followed manually to satisfy the selected flight director modes."
    },
    {
     "id": "D",
@@ -234,16 +234,16 @@
   "stem": "An autopilot engaged in altitude hold begins to \"hunt\": the aircraft slowly porpoises above and below the selected altitude. Which fault area is most likely?",
   "options": [
    {
+    "id": "C",
+    "text": "The altitude feedback signal or the pitch servo loop, causing the autopilot to overcorrect."
+   },
+   {
     "id": "A",
     "text": "The roll servo, causing the aircraft to bank around the selected heading."
    },
    {
     "id": "B",
     "text": "The yaw damper, causing Dutch roll in the pitch axis."
-   },
-   {
-    "id": "C",
-    "text": "The altitude feedback signal or the pitch servo loop, causing the autopilot to overcorrect."
    },
    {
     "id": "D",
@@ -376,16 +376,16 @@
     "text": "Every 7 days, at each weekly crew change."
    },
    {
+    "id": "D",
+    "text": "Every 28 days, in accordance with the AIRAC cycle."
+   },
+   {
     "id": "B",
     "text": "Every 90 days, at each quarterly inspection."
    },
    {
     "id": "C",
     "text": "Once a year, at the annual inspection."
-   },
-   {
-    "id": "D",
-    "text": "Every 28 days, in accordance with the AIRAC cycle."
    }
   ],
   "correctOptionId": "D",
@@ -439,16 +439,16 @@
   "stem": "What is the primary pilot interface with the flight management system?",
   "options": [
    {
+    "id": "C",
+    "text": "The control display unit (CDU/MCDU), with its screen and keyboard."
+   },
+   {
     "id": "A",
     "text": "The flight mode annunciator panel."
    },
    {
     "id": "B",
     "text": "The standby attitude indicator."
-   },
-   {
-    "id": "C",
-    "text": "The control display unit (CDU/MCDU), with its screen and keyboard."
    },
    {
     "id": "D",
@@ -510,12 +510,12 @@
   "stem": "How does a flight management computer determine the aircraft position in normal operation?",
   "options": [
    {
-    "id": "A",
-    "text": "It uses the position calculated by ATC radar and transmitted by datalink."
-   },
-   {
     "id": "B",
     "text": "It blends and compares data from several sources, typically IRS, GPS and radio navigation aids such as DME and VOR."
+   },
+   {
+    "id": "A",
+    "text": "It uses the position calculated by ATC radar and transmitted by datalink."
    },
    {
     "id": "C",
@@ -581,16 +581,16 @@
     "text": "It moves the control columns directly through the control display unit."
    },
    {
+    "id": "D",
+    "text": "It generates lateral (LNAV) and vertical (VNAV) steering commands that are sent to the flight guidance system (autopilot and flight director)."
+   },
+   {
     "id": "B",
     "text": "It sends the route to ATC, which then steers the aircraft by radar vectors."
    },
    {
     "id": "C",
     "text": "It controls only the engines, leaving all steering to the pilots."
-   },
-   {
-    "id": "D",
-    "text": "It generates lateral (LNAV) and vertical (VNAV) steering commands that are sent to the flight guidance system (autopilot and flight director)."
    }
   ],
   "correctOptionId": "D",
@@ -644,10 +644,6 @@
   "stem": "What is the function of an autothrottle system?",
   "options": [
    {
-    "id": "A",
-    "text": "To automatically position the thrust levers (through servos) to achieve and hold a selected thrust setting or airspeed."
-   },
-   {
     "id": "B",
     "text": "To automatically feather a propeller after an engine failure."
    },
@@ -658,6 +654,10 @@
    {
     "id": "D",
     "text": "To synchronize the propellers of a multi-engine aircraft."
+   },
+   {
+    "id": "A",
+    "text": "To automatically position the thrust levers (through servos) to achieve and hold a selected thrust setting or airspeed."
    }
   ],
   "correctOptionId": "A",
@@ -723,12 +723,12 @@
     "text": "It disconnects, because flap selection is not permitted with the autothrottle engaged."
    },
    {
-    "id": "C",
-    "text": "It increases thrust as required to maintain the selected airspeed."
-   },
-   {
     "id": "D",
     "text": "It holds the thrust levers fixed and lets the airspeed decrease."
+   },
+   {
+    "id": "C",
+    "text": "It increases thrust as required to maintain the selected airspeed."
    }
   ],
   "correctOptionId": "C",
@@ -853,16 +853,16 @@
     "text": "barometric altitude, measured by the altimeter."
    },
    {
-    "id": "B",
-    "text": "radio altitude, measured by the radio altimeter."
-   },
-   {
     "id": "C",
     "text": "GPS altitude, measured by the navigation receiver."
    },
    {
     "id": "D",
     "text": "the glideslope deviation signal alone."
+   },
+   {
+    "id": "B",
+    "text": "radio altitude, measured by the radio altimeter."
    }
   ],
   "correctOptionId": "B",
@@ -916,12 +916,12 @@
   "stem": "What is the difference between a fail-passive and a fail-operational automatic landing system?",
   "options": [
    {
-    "id": "A",
-    "text": "After a failure, a fail-passive system disengages without significant deviation and the pilot takes over; a fail-operational system continues the automatic landing."
-   },
-   {
     "id": "B",
     "text": "A fail-passive system can land in any weather, and a fail-operational system cannot land automatically."
+   },
+   {
+    "id": "A",
+    "text": "After a failure, a fail-passive system disengages without significant deviation and the pilot takes over; a fail-operational system continues the automatic landing."
    },
    {
     "id": "C",
@@ -987,12 +987,12 @@
   "stem": "After touchdown during an autoland rollout, how is the aircraft kept on the runway centreline?",
   "options": [
    {
-    "id": "A",
-    "text": "The flight management system steers the aircraft using the GPS taxi route."
-   },
-   {
     "id": "B",
     "text": "The guidance system uses the localizer signal to steer the aircraft through the rudder and nose wheel steering (rollout guidance)."
+   },
+   {
+    "id": "A",
+    "text": "The flight management system steers the aircraft using the GPS taxi route."
    },
    {
     "id": "C",
@@ -1192,16 +1192,16 @@
     "text": "Indicated airspeed from the standby airspeed indicator."
    },
    {
+    "id": "D",
+    "text": "Mach number computed by the air data computer."
+   },
+   {
     "id": "B",
     "text": "Angle of attack from the stall warning vane."
    },
    {
     "id": "C",
     "text": "Altitude from the radio altimeter."
-   },
-   {
-    "id": "D",
-    "text": "Mach number computed by the air data computer."
    }
   ],
   "correctOptionId": "D",
@@ -1255,16 +1255,16 @@
   "stem": "What is the basis for autopilot system operation?",
   "options": [
    {
-    "id": "A",
-    "text": "Error correction: when the aircraft fails to meet the conditions selected, an error has occurred and the system automatically corrects it"
-   },
-   {
     "id": "B",
     "text": "Continuous manual trimming by the pilot through the autopilot control panel, checked against the standby compass throughout the flight"
    },
    {
     "id": "C",
     "text": "Comparison of two independent GPS positions, with any correction applied only after landing, during the post-flight download"
+   },
+   {
+    "id": "A",
+    "text": "Error correction: when the aircraft fails to meet the conditions selected, an error has occurred and the system automatically corrects it"
    },
    {
     "id": "D",
@@ -1330,16 +1330,16 @@
     "text": "A gyroscope, a vacuum pump, a servo tab and a trim wheel, plus a standby battery for emergency operation"
    },
    {
-    "id": "B",
-    "text": "Sensing, computing, output and command elements, plus feedback (follow-up) in advanced systems"
-   },
-   {
     "id": "C",
     "text": "A transponder, an altitude encoder, an antenna and a test panel, plus a warning horn for failure alerts"
    },
    {
     "id": "D",
     "text": "An accelerometer, a laser gyro, a data bus and a display unit, plus a printer for fault messages"
+   },
+   {
+    "id": "B",
+    "text": "Sensing, computing, output and command elements, plus feedback (follow-up) in advanced systems"
    }
   ],
   "correctOptionId": "B",
@@ -1401,12 +1401,12 @@
     "text": "All autopilot servos are pneumatic, regardless of the type of flight control system fitted to the aircraft"
    },
    {
-    "id": "B",
-    "text": "Hydraulically actuated flight controls use cable-and-pulley servos driven by the aircraft vacuum system"
-   },
-   {
     "id": "C",
     "text": "Cable-actuated systems use electric or electro-pneumatic servos; hydraulically actuated systems use electro-hydraulic servos"
+   },
+   {
+    "id": "B",
+    "text": "Hydraulically actuated flight controls use cable-and-pulley servos driven by the aircraft vacuum system"
    },
    {
     "id": "D",
@@ -1472,16 +1472,16 @@
     "text": "From the magnetic compass; Dutch roll is counteracted by aileron movement only, with the rudder remaining streamlined"
    },
    {
+    "id": "D",
+    "text": "From the turn coordinator rate gyro; oscillating yaw is counteracted automatically by rudder movement from the rudder servo(s)"
+   },
+   {
     "id": "B",
     "text": "From the GPS receiver; Dutch roll is counteracted by automatically varying engine thrust on each side of the aircraft"
    },
    {
     "id": "C",
     "text": "From the radio altimeter; Dutch roll is counteracted by automatically extending the speed brakes in proportion to yaw rate"
-   },
-   {
-    "id": "D",
-    "text": "From the turn coordinator rate gyro; oscillating yaw is counteracted automatically by rudder movement from the rudder servo(s)"
    }
   ],
   "correctOptionId": "D",
@@ -1539,12 +1539,12 @@
   "stem": "Which capability of the flight management computer (FMC), arising from its integration with the NAV-COM aids, is described in the handbook?",
   "options": [
    {
-    "id": "A",
-    "text": "The FMC can reprogram the transponder codes of other aircraft operating in the same area of airspace when requested by air traffic control"
-   },
-   {
     "id": "B",
     "text": "The FMS can change radio frequencies as the flight plan progresses, drawing on the hundreds of stored flight plans in its database"
+   },
+   {
+    "id": "A",
+    "text": "The FMC can reprogram the transponder codes of other aircraft operating in the same area of airspace when requested by air traffic control"
    },
    {
     "id": "C",
@@ -1610,10 +1610,6 @@
   "stem": "How is an inertial navigation system (INS) used together with the flight management system on a large aircraft?",
   "options": [
    {
-    "id": "A",
-    "text": "The INS is integrated into the FMS and automatic flight control system, guiding the aircraft to each entered waypoint in succession"
-   },
-   {
     "id": "B",
     "text": "The INS is used only as a standby compass reference and is never connected to the flight management system"
    },
@@ -1624,6 +1620,10 @@
    {
     "id": "D",
     "text": "The INS replaces the FMS entirely in flight, so waypoints cannot be entered, stored or changed by the crew"
+   },
+   {
+    "id": "A",
+    "text": "The INS is integrated into the FMS and automatic flight control system, guiding the aircraft to each entered waypoint in succession"
    }
   ],
   "correctOptionId": "A",
@@ -1689,12 +1689,12 @@
     "text": "It replaces the flight director entirely and displays its thrust commands on the transponder control panel"
    },
    {
-    "id": "C",
-    "text": "It is integrated only with the weather radar system, to set penetration thrust when turbulence is detected ahead"
-   },
-   {
     "id": "D",
     "text": "It is integrated into the flight director and autopilot systems, with glideslope modes, so automatic landings are possible"
+   },
+   {
+    "id": "C",
+    "text": "It is integrated only with the weather radar system, to set penetration thrust when turbulence is detected ahead"
    }
   ],
   "correctOptionId": "D",
@@ -1760,12 +1760,12 @@
     "text": "Autoland is engaged automatically by the radio altimeter at 2,500 feet, with no crew selection possible or required"
    },
    {
-    "id": "C",
-    "text": "Mode selections for the integrated systems - flight directors, autopilots, autothrottles, autoland and navigational aids - are made from this single AFCS panel"
-   },
-   {
     "id": "D",
     "text": "Autoland modes and approach categories are selected on the weather radar control panel below the glareshield"
+   },
+   {
+    "id": "C",
+    "text": "Mode selections for the integrated systems - flight directors, autopilots, autothrottles, autoland and navigational aids - are made from this single AFCS panel"
    }
   ],
   "correctOptionId": "C",
@@ -1827,12 +1827,12 @@
     "text": "Directly from the GPS receiver, bypassing the FMS."
    },
    {
-    "id": "C",
-    "text": "From the air data computer's route memory."
-   },
-   {
     "id": "D",
     "text": "From the flight management system, which supplies the active flight plan legs and waypoints that the symbol generator draws on the ND."
+   },
+   {
+    "id": "C",
+    "text": "From the air data computer's route memory."
    },
    {
     "id": "A",
@@ -1895,12 +1895,12 @@
     "text": "Data recorded by the cockpit voice recorder during the previous flight sectors of the aircraft."
    },
    {
-    "id": "A",
-    "text": "Actual fuel quantity and gross weight, plus air data received over the buses (wind, temperature, altitude and speed) and engine performance data."
-   },
-   {
     "id": "B",
     "text": "Only the distances between the waypoints stored in the navigation database, with no other data used."
+   },
+   {
+    "id": "A",
+    "text": "Actual fuel quantity and gross weight, plus air data received over the buses (wind, temperature, altitude and speed) and engine performance data."
    },
    {
     "id": "C",
@@ -1963,12 +1963,12 @@
     "text": "Consistency between the two plans is checked only during maintenance, when the aircraft is on the ground."
    },
    {
-    "id": "A",
-    "text": "They exchange data over a cross-talk bus: normally one FMC is master and the other synchronizes with it, and the second can take over if the master fails."
-   },
-   {
     "id": "B",
     "text": "They never exchange data; each pilot works with a fully independent plan, entered separately on each side of the flight deck."
+   },
+   {
+    "id": "A",
+    "text": "They exchange data over a cross-talk bus: normally one FMC is master and the other synchronizes with it, and the second can take over if the master fails."
    },
    {
     "id": "C",
@@ -2035,12 +2035,12 @@
     "text": "The maximum speed the aircraft structure allows at the current weight, entered so the FMC never plans a faster climb or cruise than that."
    },
    {
-    "id": "B",
-    "text": "How to balance time-related costs against fuel cost when it computes the ECON speed schedule: a high cost index gives faster speeds and higher fuel burn, a low one gives slower, more economical speeds."
-   },
-   {
     "id": "C",
     "text": "The price of the navigation database subscription, used by the FMC to plan the cheapest route for the flight."
+   },
+   {
+    "id": "B",
+    "text": "How to balance time-related costs against fuel cost when it computes the ECON speed schedule: a high cost index gives faster speeds and higher fuel burn, a low one gives slower, more economical speeds."
    }
   ],
   "correctOptionId": "B",
@@ -2095,6 +2095,10 @@
   "stem": "Besides the navigation database, which other database does a typical FMC carry, and what is in it?",
   "options": [
    {
+    "id": "C",
+    "text": "Performance data stored in the FMC's nonvolatile memory — takeoff, climb, cruise and descent parameters — held together with the navigation data and the operating programs."
+   },
+   {
     "id": "D",
     "text": "A database of crew licence expiry dates and training records for all pilots of the operator's fleet worldwide."
    },
@@ -2105,10 +2109,6 @@
    {
     "id": "B",
     "text": "A database of weather charts for the whole world, updated by satellite link before every flight departure from base."
-   },
-   {
-    "id": "C",
-    "text": "Performance data stored in the FMC's nonvolatile memory — takeoff, climb, cruise and descent parameters — held together with the navigation data and the operating programs."
    }
   ],
   "correctOptionId": "C",
@@ -2170,12 +2170,12 @@
     "text": "The automatic tuning of the navigation radios along the route, selecting each VOR and ILS frequency as the aircraft progresses toward destination."
    },
    {
-    "id": "C",
-    "text": "The vertical profile of the flight — climb and descent paths, top of climb and top of descent, altitude constraints at waypoints, and the speed and thrust targets needed to fly that profile."
-   },
-   {
     "id": "D",
     "text": "The sequence and timing for extending the landing gear and the flaps during the approach, based on the aircraft's speed and configuration schedule."
+   },
+   {
+    "id": "C",
+    "text": "The vertical profile of the flight — climb and descent paths, top of climb and top of descent, altitude constraints at waypoints, and the speed and thrust targets needed to fly that profile."
    },
    {
     "id": "A",
@@ -2241,16 +2241,16 @@
     "text": "Because the FMC cannot accept or store any other data at all until a weight figure has been typed into it by the crew."
    },
    {
+    "id": "A",
+    "text": "Because the FMC needs the aircraft weight to compute takeoff and climb speeds, performance predictions and VNAV targets; a wrong weight produces wrong speeds and predictions."
+   },
+   {
     "id": "C",
     "text": "Because the aircraft's weight has to be printed on the passenger tickets and on the load documentation carried in the cockpit."
    },
    {
     "id": "D",
     "text": "Because the engines cannot be started until the FMC has received a valid weight entry from the crew during the pre-flight procedure."
-   },
-   {
-    "id": "A",
-    "text": "Because the FMC needs the aircraft weight to compute takeoff and climb speeds, performance predictions and VNAV targets; a wrong weight produces wrong speeds and predictions."
    }
   ],
   "correctOptionId": "A",
@@ -2312,12 +2312,12 @@
     "text": "The air data computer measures the actual speeds during the takeoff roll and presents them to the crew on the display afterwards."
    },
    {
-    "id": "C",
-    "text": "It computes them from the entered weight, flap setting, runway and environmental data using its performance database, for the crew to verify and select."
-   },
-   {
     "id": "D",
     "text": "The takeoff speeds are always copied unchanged from the previous flight's performance calculation, whatever the conditions."
+   },
+   {
+    "id": "C",
+    "text": "It computes them from the entered weight, flap setting, runway and environmental data using its performance database, for the crew to verify and select."
    },
    {
     "id": "A",
@@ -2379,16 +2379,16 @@
   "stem": "If the only (or master) flight management computer fails in flight, what is the operational effect?",
   "options": [
    {
-    "id": "B",
-    "text": "FMS guidance is lost; the crew reverts to standby navigation, tuning the VOR, ILS and DME receivers directly on the radio management panel and flying raw navigation data until the FMS is restored."
-   },
-   {
     "id": "C",
     "text": "The engines stop being controlled electronically and have to be shut down, because engine control is driven by the flight management computer."
    },
    {
     "id": "D",
     "text": "Nothing of operational significance changes, because the FMS plays no real part in navigating the aircraft and the autopilot does everything."
+   },
+   {
+    "id": "B",
+    "text": "FMS guidance is lost; the crew reverts to standby navigation, tuning the VOR, ILS and DME receivers directly on the radio management panel and flying raw navigation data until the FMS is restored."
    },
    {
     "id": "A",

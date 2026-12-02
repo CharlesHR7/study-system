@@ -21,6 +21,10 @@
   "stem": "On the Piper Seneca data used in the weight and balance chapter, the CG range is (+80.7 in) to (+94.6 in) at 2,780 lb and (+86.4 in) to (+94.6 in) at 4,000 lb. As loaded weight increases toward maximum, the CG range changes because",
   "options": [
    {
+    "id": "D",
+    "text": "the forward limit moves aft while the aft limit stays in the same place"
+   },
+   {
     "id": "A",
     "text": "the aft limit moves forward while the forward limit stays fixed at every weight"
    },
@@ -31,10 +35,6 @@
    {
     "id": "C",
     "text": "the forward limit moves forward toward the nose, so the range gets larger"
-   },
-   {
-    "id": "D",
-    "text": "the forward limit moves aft while the aft limit stays in the same place"
    }
   ],
   "correctOptionId": "D",
@@ -92,12 +92,12 @@
   "stem": "A retractable-gear airplane's data states 'moment change due to gear retracting: -32 in-lb'. At a loaded weight of 3,500 lb, retracting the gear moves the CG by",
   "options": [
    {
-    "id": "A",
-    "text": "0.009 in forward"
-   },
-   {
     "id": "B",
     "text": "0.09 in forward"
+   },
+   {
+    "id": "A",
+    "text": "0.009 in forward"
    },
    {
     "id": "C",
@@ -167,12 +167,12 @@
     "text": "take no further action, because an EWCG range of 'None' means the manufacturer has certified that any loading is acceptable"
    },
    {
-    "id": "B",
-    "text": "perform a check to determine whether any combination of legal loading can move the CG outside its forward or aft limits"
-   },
-   {
     "id": "C",
     "text": "only reweigh the airplane; loading checks are never required when no EWCG range is published in the TCDS"
+   },
+   {
+    "id": "B",
+    "text": "perform a check to determine whether any combination of legal loading can move the CG outside its forward or aft limits"
    },
    {
     "id": "D",
@@ -305,10 +305,6 @@
   "stem": "An aircraft is loaded to its maximum zero fuel weight. Any additional weight loaded above that value must be",
   "options": [
    {
-    "id": "A",
-    "text": "fuel in the fuel tanks"
-   },
-   {
     "id": "B",
     "text": "baggage in the aft compartment"
    },
@@ -319,6 +315,10 @@
    {
     "id": "D",
     "text": "cargo secured over the wing centre section"
+   },
+   {
+    "id": "A",
+    "text": "fuel in the fuel tanks"
    }
   ],
   "correctOptionId": "A",
@@ -380,16 +380,16 @@
     "text": "850 lb normal and 850 lb utility"
    },
    {
+    "id": "D",
+    "text": "850 lb normal and 600 lb utility"
+   },
+   {
     "id": "B",
     "text": "600 lb normal and 850 lb utility"
    },
    {
     "id": "C",
     "text": "3,950 lb normal and 3,700 lb utility"
-   },
-   {
-    "id": "D",
-    "text": "850 lb normal and 600 lb utility"
    }
   ],
   "correctOptionId": "D",
@@ -451,12 +451,12 @@
     "text": "leave the tank completely empty, like every other item behind the limit"
    },
    {
-    "id": "B",
-    "text": "show minimum fuel in the tank, because the aircraft cannot fly without fuel"
-   },
-   {
     "id": "C",
     "text": "fill the tank to capacity so the check is conservative"
+   },
+   {
+    "id": "B",
+    "text": "show minimum fuel in the tank, because the aircraft cannot fly without fuel"
    },
    {
     "id": "D",
@@ -526,12 +526,12 @@
     "text": "the pilot included, seated at the 82 in (forward) position"
    },
    {
-    "id": "C",
-    "text": "the pilot included, seated at the 88 in (aft) position"
-   },
-   {
     "id": "D",
     "text": "two pilots included, one at 82 in and one at 88 in"
+   },
+   {
+    "id": "C",
+    "text": "the pilot included, seated at the 88 in (aft) position"
    }
   ],
   "correctOptionId": "C",
@@ -668,12 +668,12 @@
     "text": "40 lb"
    },
    {
-    "id": "C",
-    "text": "240 lb"
-   },
-   {
     "id": "D",
     "text": "120 lb"
+   },
+   {
+    "id": "C",
+    "text": "240 lb"
    }
   ],
   "correctOptionId": "D",
@@ -731,12 +731,12 @@
   "stem": "An 8 lb unit mounted forward of the datum at an arm of -40 in is removed from an aircraft. The change in total moment caused by the removal is",
   "options": [
    {
-    "id": "A",
-    "text": "-320 in-lb"
-   },
-   {
     "id": "B",
     "text": "+320 in-lb"
+   },
+   {
+    "id": "A",
+    "text": "-320 in-lb"
    },
    {
     "id": "C",
@@ -802,10 +802,6 @@
   "stem": "A nosewheel airplane has its datum 128 in forward of the main-wheel weighing points (D = 128). The nosewheel reaction is 340 lb (F), the wheelbase is 78 in (L) and the total weight is 2,006 lb (W). Using CG = D - (F x L) / W, the EWCG is at",
   "options": [
    {
-    "id": "A",
-    "text": "114.8 in"
-   },
-   {
     "id": "B",
     "text": "13.2 in"
    },
@@ -816,6 +812,10 @@
    {
     "id": "D",
     "text": "141.2 in"
+   },
+   {
+    "id": "A",
+    "text": "114.8 in"
    }
   ],
   "correctOptionId": "A",
@@ -877,12 +877,12 @@
     "text": "Tanks partially full, with the quantity estimated from the fuel gauges in the cockpit"
    },
    {
-    "id": "B",
-    "text": "Tanks at one-half capacity, provided the same amount is in each tank"
-   },
-   {
     "id": "C",
     "text": "Tanks completely full, with the weight of the usable fuel mathematically subtracted afterwards"
+   },
+   {
+    "id": "B",
+    "text": "Tanks at one-half capacity, provided the same amount is in each tank"
    },
    {
     "id": "D",
@@ -1015,12 +1015,12 @@
   "stem": "An older aircraft certificated under CAR part 3, whose empty weight does not include engine lubricating oil, is to be weighed. Draining the oil is impractical. The correct procedure is to",
   "options": [
    {
-    "id": "A",
-    "text": "weigh it with whatever oil happens to be aboard and make no correction, since oil is negligible in the empty weight"
-   },
-   {
     "id": "B",
     "text": "fill the reservoir to the specified level, compute the oil weight at 7.5 lb/gal and subtract it, then add back the undrainable oil from NOTE 1 of the TCDS"
+   },
+   {
+    "id": "A",
+    "text": "weigh it with whatever oil happens to be aboard and make no correction, since oil is negligible in the empty weight"
    },
    {
     "id": "C",
@@ -1090,12 +1090,12 @@
     "text": "weigh the helicopter three times, repositioning it on the scales each time, and average the results"
    },
    {
-    "id": "B",
-    "text": "use the midpoint of the skid's contact length as the arm and note the assumption on the report"
-   },
-   {
     "id": "C",
     "text": "place a piece of pipe between the skid and the scale, so the centre of the pipe is the known transfer point"
+   },
+   {
+    "id": "B",
+    "text": "use the midpoint of the skid's contact length as the arm and note the assumption on the report"
    },
    {
     "id": "D",

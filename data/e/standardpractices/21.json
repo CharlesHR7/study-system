@@ -25,16 +25,16 @@
     "text": "About 6 inches in all areas, regardless of bundle size."
    },
    {
+    "id": "A",
+    "text": "About 24 inches, with closer spacing where the bundle is subject to vibration or movement."
+   },
+   {
     "id": "C",
     "text": "About 48 inches, provided the bundle is laced."
    },
    {
     "id": "D",
     "text": "Supports are not required if the bundle is wrapped in tape."
-   },
-   {
-    "id": "A",
-    "text": "About 24 inches, with closer spacing where the bundle is subject to vibration or movement."
    }
   ],
   "correctOptionId": "A",
@@ -89,6 +89,10 @@
   "stem": "Why are splices in a wire run required to be staggered when several wires in the same bundle are spliced?",
   "options": [
    {
+    "id": "A",
+    "text": "To avoid a bulky, stiff section in the bundle and to keep splices from chafing against each other at one point."
+   },
+   {
     "id": "B",
     "text": "To make the splices easier to count during inspection."
    },
@@ -99,10 +103,6 @@
    {
     "id": "D",
     "text": "To allow all splices to be covered by one piece of heat-shrink."
-   },
-   {
-    "id": "A",
-    "text": "To avoid a bulky, stiff section in the bundle and to keep splices from chafing against each other at one point."
    }
   ],
   "correctOptionId": "A",
@@ -165,12 +165,12 @@
     "text": "Because fluid lines must always be installed as the lowest item in the airframe, so that any leakage drains downward and away from the structure."
    },
    {
-    "id": "B",
-    "text": "A leaking fluid line could drip onto the wiring, damaging insulation and creating a fire or failure hazard; wiring is routed above fluid lines where practical."
-   },
-   {
     "id": "C",
     "text": "Because wires routed below fluid lines become magnetized by the flow of fluid and attract metal debris into the bundle."
+   },
+   {
+    "id": "B",
+    "text": "A leaking fluid line could drip onto the wiring, damaging insulation and creating a fire or failure hazard; wiring is routed above fluid lines where practical."
    }
   ],
   "correctOptionId": "B",
@@ -365,16 +365,16 @@
     "text": "About 1 times the bundle diameter, measured at the tightest point of the turn in the run."
    },
    {
-    "id": "B",
-    "text": "About 10 times the outside diameter of the bundle, unless the wire specification allows a smaller radius."
-   },
-   {
     "id": "C",
     "text": "About 3 times the bundle diameter, applied as one standard value for all wire bundles regardless of their size."
    },
    {
     "id": "D",
     "text": "Bend radius does not matter for insulated wire, provided the bundle is laced tightly before it is bent into place."
+   },
+   {
+    "id": "B",
+    "text": "About 10 times the outside diameter of the bundle, unless the wire specification allows a smaller radius."
    }
   ],
   "correctOptionId": "B",
@@ -437,12 +437,12 @@
     "text": "To increase the electrical resistance of the run to a safe value by making the wire longer."
    },
    {
-    "id": "B",
-    "text": "To allow the spare length of wire to serve as a bonding jumper between the equipment case and the airframe."
-   },
-   {
     "id": "C",
     "text": "To allow the equipment to be removed and reinstalled, and to absorb vibration and movement without putting tension on the connector pins."
+   },
+   {
+    "id": "B",
+    "text": "To allow the spare length of wire to serve as a bonding jumper between the equipment case and the airframe."
    }
   ],
   "correctOptionId": "C",
@@ -497,16 +497,16 @@
   "stem": "A wire must be routed near a hot exhaust component. Which protection is appropriate?",
   "options": [
    {
-    "id": "D",
-    "text": "Use wire with high-temperature insulation and, where required, a heat-reflective or fire-resistant sleeve, maintaining the specified clearance from the hot part."
-   },
-   {
     "id": "A",
     "text": "Use standard PVC-insulated wire wrapped in ordinary plastic tape, provided the tape is renewed at every inspection."
    },
    {
     "id": "B",
     "text": "Route the wire in direct contact with the hot component so that it stays warm, dry and flexible throughout the flight."
+   },
+   {
+    "id": "D",
+    "text": "Use wire with high-temperature insulation and, where required, a heat-reflective or fire-resistant sleeve, maintaining the specified clearance from the hot part."
    },
    {
     "id": "C",
@@ -633,16 +633,16 @@
   "stem": "During an EWIS zonal inspection, a bundle is found contaminated with hydraulic fluid and metal shavings. What is the correct action?",
   "options": [
    {
+    "id": "B",
+    "text": "Clean the bundle, inspect the insulation for swelling or damage, repair or replace damaged wires, and eliminate the source of contamination."
+   },
+   {
     "id": "D",
     "text": "Ignore it; hydraulic fluid and metal shavings do not affect aircraft wiring and require no action."
    },
    {
     "id": "A",
     "text": "Wipe the outside of the bundle only and return the aircraft to service, since contamination inside the bundle is not a concern."
-   },
-   {
-    "id": "B",
-    "text": "Clean the bundle, inspect the insulation for swelling or damage, repair or replace damaged wires, and eliminate the source of contamination."
    },
    {
     "id": "C",
@@ -709,12 +709,12 @@
     "text": "They are identical terms with no practical difference, and either word may be used in maintenance documents, wiring diagrams and inspection records."
    },
    {
-    "id": "B",
-    "text": "Grounding is used only for discharging static electricity, while bonding is used only to provide the path for lightning current through the structure."
-   },
-   {
     "id": "C",
     "text": "Grounding connects a component to the primary structure as the current return/reference path; bonding electrically connects conductive parts together to equalize potential and provide paths for current and static."
+   },
+   {
+    "id": "B",
+    "text": "Grounding is used only for discharging static electricity, while bonding is used only to provide the path for lightning current through the structure."
    }
   ],
   "correctOptionId": "C",
@@ -913,12 +913,12 @@
     "text": "Radio-frequency bonding only, using long thin straps routed around the structure to the aerial earthing point."
    },
    {
-    "id": "B",
-    "text": "Lightning bonding requires low-impedance paths sized to carry very high currents across structure and joints without sparking or excessive heating."
-   },
-   {
     "id": "C",
     "text": "Static bonding only, using deliberately high-resistance paths so the lightning charge discharges slowly and safely."
+   },
+   {
+    "id": "B",
+    "text": "Lightning bonding requires low-impedance paths sized to carry very high currents across structure and joints without sparking or excessive heating."
    }
   ],
   "correctOptionId": "B",
@@ -977,16 +977,16 @@
     "text": "To increase the resistance of the joint up to a standard specified value for that bond."
    },
    {
+    "id": "C",
+    "text": "To prevent corrosion at the joint, which would raise the bond resistance over time and defeat the bond."
+   },
+   {
     "id": "A",
     "text": "To insulate the finished joint electrically so that no current can pass through the connection."
    },
    {
     "id": "B",
     "text": "To make the joint invisible to inspectors so that it is not disturbed at later checks."
-   },
-   {
-    "id": "C",
-    "text": "To prevent corrosion at the joint, which would raise the bond resistance over time and defeat the bond."
    }
   ],
   "correctOptionId": "C",
@@ -1113,16 +1113,16 @@
     "text": "No flux of any kind is ever used in aircraft soldering; all joints are made completely dry."
    },
    {
-    "id": "A",
-    "text": "Rosin-based (non-corrosive) flux only; acid fluxes are prohibited because their residues corrode the joint and wiring."
-   },
-   {
     "id": "B",
     "text": "Acid flux, because it cleans the joint faster and produces a stronger, longer-lasting connection."
    },
    {
     "id": "C",
     "text": "Any flux may be used, provided the finished joint is painted over afterwards to seal in the residue."
+   },
+   {
+    "id": "A",
+    "text": "Rosin-based (non-corrosive) flux only; acid fluxes are prohibited because their residues corrode the joint and wiring."
    }
   ],
   "correctOptionId": "A",
@@ -1177,16 +1177,16 @@
   "stem": "What is a 'cold' solder joint, and how is it recognized?",
   "options": [
    {
+    "id": "B",
+    "text": "A joint made with insufficient heat, recognized by a dull, grainy or lumpy appearance; it has high resistance and poor mechanical strength and must be remade."
+   },
+   {
     "id": "D",
     "text": "A joint made with too much solder applied, recognized by its smooth, bright and shiny convex surface."
    },
    {
     "id": "A",
     "text": "A joint made in a cold hangar, recognized by a layer of frost that forms on the solder surface as it cools."
-   },
-   {
-    "id": "B",
-    "text": "A joint made with insufficient heat, recognized by a dull, grainy or lumpy appearance; it has high resistance and poor mechanical strength and must be remade."
    },
    {
     "id": "C",
@@ -1253,12 +1253,12 @@
     "text": "Because solder is far stronger than the crimped barrel and would damage the wire where it enters the terminal under vibration."
    },
    {
-    "id": "B",
-    "text": "Because solder conducts electricity too well and would overload the circuit that the terminal connects."
-   },
-   {
     "id": "C",
     "text": "Solder alone has low mechanical strength and can creep or melt; the wire must be mechanically secured (for example by crimping or wrapping) with solder providing the electrical connection."
+   },
+   {
+    "id": "B",
+    "text": "Because solder conducts electricity too well and would overload the circuit that the terminal connects."
    }
   ],
   "correctOptionId": "C",
@@ -1313,16 +1313,16 @@
   "stem": "When soldering a connector pin, why must the wire insulation not be allowed to melt or char?",
   "options": [
    {
-    "id": "D",
-    "text": "Melted insulation indicates overheating, which wicks solder up the conductor, embrittles it, and leaves the wire stiff and prone to fatigue failure at the joint."
-   },
-   {
     "id": "A",
     "text": "Charring changes the wire's colour code, so the wire can no longer be identified in the bundle at inspection."
    },
    {
     "id": "B",
     "text": "Heat on the insulation increases the wire's current-carrying rating well beyond its design value."
+   },
+   {
+    "id": "D",
+    "text": "Melted insulation indicates overheating, which wicks solder up the conductor, embrittles it, and leaves the wire stiff and prone to fatigue failure at the joint."
    },
    {
     "id": "C",
@@ -1385,12 +1385,12 @@
     "text": "Aluminium welding rod, used because it matches the material of the airframe."
    },
    {
-    "id": "A",
-    "text": "Tin-lead solder, commonly 60/40 or 63/37 (tin/lead), chosen for its melting range and wetting properties."
-   },
-   {
     "id": "B",
     "text": "Pure lead solder, melted and applied with no tin content in the alloy at all."
+   },
+   {
+    "id": "A",
+    "text": "Tin-lead solder, commonly 60/40 or 63/37 (tin/lead), chosen for its melting range and wetting properties."
    },
    {
     "id": "C",
@@ -1453,12 +1453,12 @@
     "text": "Wash it off with plain water and leave the unit to dry out in normal service use."
    },
    {
-    "id": "A",
-    "text": "Leave it; flux residue forms a protective coating that guards the board against moisture in service."
-   },
-   {
     "id": "B",
     "text": "Clean the residue off with the approved solvent, because leftover flux attracts moisture and contamination and can cause leakage paths and corrosion."
+   },
+   {
+    "id": "A",
+    "text": "Leave it; flux residue forms a protective coating that guards the board against moisture in service."
    },
    {
     "id": "C",
