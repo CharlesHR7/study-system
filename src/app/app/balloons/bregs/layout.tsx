@@ -39,11 +39,11 @@ export default function BalloonsBregsLayout({
             asChild
             variant="outline"
             size="sm"
-            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+            className="btn-outline-light"
           >
             <Link href={ROUTES.balloonsHub} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
-              Back
+              Back to Balloons
             </Link>
           </Button>
         </div>

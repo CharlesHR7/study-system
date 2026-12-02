@@ -143,7 +143,7 @@ export default function StudyChooserPage() {
         licenseId: 'regs',
         name: `REGS (${t('prGlobal')})`,
         desc: t('apRegsDesc'),
-        href: ROUTES.regs,
+        href: `${ROUTES.regs}?from=hub`,
         statusKeys: ['regs.core'],
         badgeText: t('prGlobal'),
       },

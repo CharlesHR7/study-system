@@ -15,7 +15,7 @@ import {
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
-import { useSessionBackHref } from '@/lib/useSessionBackHref';
+import { useSessionBack } from '@/lib/useSessionBackHref';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
@@ -37,7 +37,7 @@ function Badge({ children }: { children: React.ReactNode }) {
 
 export default function BecomeAMEPage() {
   const { t } = useLang();
-  const backHref = useSessionBackHref();
+  const { href: backHref, toLobby } = useSessionBack();
 
   return (
     <div className="min-h-[100dvh] flex flex-col">
@@ -48,7 +48,7 @@ export default function BecomeAMEPage() {
           <Button asChild variant="outline" className="btn-outline-light">
             <Link href={backHref} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
-              <span>{t('stBack')}</span>
+              <span>{toLobby ? t('libBack') : t('pgBackHome')}</span>
             </Link>
           </Button>
 

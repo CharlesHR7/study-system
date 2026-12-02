@@ -24,7 +24,7 @@ export default function AppShell({
   title,
   subtitle,
   backHref = "/app",
-  backLabel = "Back to Home",
+  backLabel = "Back to the Lobby",
   maxWidthClass = "max-w-6xl",
   children,
 }: AppShellProps) {

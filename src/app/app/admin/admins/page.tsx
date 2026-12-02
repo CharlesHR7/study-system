@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 import { redirect } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 
@@ -22,9 +23,11 @@ export default async function AdminAdminsPage() {
   if (!isAdminEmail(user.email)) {
     return (
       <div className="mx-auto max-w-4xl space-y-4">
-        <Link href="/app/admin" className="inline-flex items-center gap-2 text-sm font-medium text-[#0d213f] hover:underline">
-          <ArrowLeft className="h-4 w-4" /> Admin panel
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href="/app/admin">
+            <ArrowLeft className="h-4 w-4" /> Back to Admin panel
+          </Link>
+        </Button>
         <div className="p-2 text-[#334155]">
           Admin access is managed by the site owner only.
         </div>
@@ -34,9 +37,11 @@ export default async function AdminAdminsPage() {
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">
-      <Link href="/app/admin" className="inline-flex items-center gap-2 text-sm font-medium text-[#0d213f] hover:underline">
-        <ArrowLeft className="h-4 w-4" /> Admin panel
-      </Link>
+      <Button asChild variant="outline" className="btn-outline-light">
+        <Link href="/app/admin">
+          <ArrowLeft className="h-4 w-4" /> Back to Admin panel
+        </Link>
+      </Button>
       <div>
         <h1 className="text-xl font-bold text-[#0d213f]">Admin access</h1>
         <p className="text-sm text-[#64748b]">

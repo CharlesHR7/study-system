@@ -106,6 +106,7 @@ export default function FamTestPage() {
           moduleDescription={`${t('fmTestDescA')} ${mod.id}${t('fmTestDescB')}`}
           sections={sections}
           backHref={ROUTES.famCourse(course.slug)}
+          backLabel={t('fmBackToCourse')}
           enableCredits={false}
           examCost={0}
           defaultTestQuestionCount={questions.length}

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 import { notFound, redirect } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 
@@ -40,12 +41,11 @@ export default async function HubNewPostPage({
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-2">
-        <Link
-          href={`/app/hub-one/${aircraft}`}
-          className="inline-flex items-center gap-1 text-xs font-medium text-[#64748b] hover:text-[#0d213f]"
-        >
-          <ArrowLeft className="h-3 w-3" /> {meta.name}
-        </Link>
+        <Button asChild variant="outline" size="sm" className="btn-outline-light">
+          <Link href={`/app/hub-one/${aircraft}`}>
+            <ArrowLeft className="h-4 w-4" /> <T k="hbBackToAircraft" vars={{ name: meta.name }} />
+          </Link>
+        </Button>
         <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">
           {isQuestion ? <T k="hbAskQuestion" /> : isSolution ? <T k="hbShareFix" /> : <T k="hbShareHub" />}
         </h1>

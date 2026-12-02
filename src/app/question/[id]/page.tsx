@@ -4,6 +4,7 @@ import { headers } from 'next/headers';
 import { ArrowLeft } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { Button } from '@/components/ui/button';
 
 type Q = {
   qid: string;
@@ -61,9 +62,11 @@ export default async function QuestionPage({
       <div className="min-h-screen p-6">
         <div className="max-w-3xl mx-auto">
           <div className="mb-4">
-            <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-              <ArrowLeft className="h-4 w-4" /> Back to the lobby
-            </Link>
+            <Button asChild variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.appHome}>
+                <ArrowLeft className="h-4 w-4" /> Back to the Lobby
+              </Link>
+            </Button>
           </div>
           <h1 className="text-xl font-semibold">Questão não encontrada</h1>
           <p className="mt-2 text-muted-foreground">
@@ -78,9 +81,11 @@ export default async function QuestionPage({
     <div className="min-h-screen bg-gradient-to-br from-primary/5 via-background to-secondary/5 p-4 py-8">
       <div className="max-w-3xl mx-auto space-y-4">
         <div>
-          <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-            <ArrowLeft className="h-4 w-4" /> Back to the lobby
-          </Link>
+          <Button asChild variant="outline" className="btn-outline-light">
+            <Link href={ROUTES.appHome}>
+              <ArrowLeft className="h-4 w-4" /> Back to the Lobby
+            </Link>
+          </Button>
         </div>
         <div className="rounded-2xl border bg-card p-5 shadow-sm space-y-4">
           <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">

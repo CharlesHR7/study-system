@@ -12,6 +12,7 @@ import {
 } from '@/lib/library';
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
+import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
 
@@ -35,9 +36,11 @@ export default async function LibraryPage() {
   return (
     <div className="mx-auto max-w-4xl space-y-8">
       <div>
-        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.appHome}>
+            <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
+          </Link>
+        </Button>
         <div className="mt-3 flex items-center gap-3">
           <Image
             src="/emblems/library.png"

@@ -179,13 +179,12 @@ function CheckoutReview() {
 
   return (
     <div className="mx-auto w-full max-w-2xl space-y-4 px-4 py-6">
-      <Link
-        href={ROUTES.pricing}
-        className="inline-flex items-center gap-2 rounded-xl border border-[#d7dee8] bg-white px-3 py-2 text-sm text-[#0d213f] hover:bg-[#f7f8fa]"
-      >
-        <ArrowLeft className="h-4 w-4" />
-        {t('coBackToPricing')}
-      </Link>
+      <Button asChild variant="outline" className="btn-outline-light">
+        <Link href={ROUTES.pricing}>
+          <ArrowLeft className="h-4 w-4" />
+          {t('coBackToPricing')}
+        </Link>
+      </Button>
 
       <Card className="rounded-[30px] border-[#d7dee8] bg-white">
         <CardHeader className="px-5 pb-2 pt-4">

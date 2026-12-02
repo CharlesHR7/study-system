@@ -2,6 +2,7 @@
 
 import React, { Suspense, useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -90,9 +91,11 @@ function SpecialistsAdmin() {
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">
-      <Link href="/app/admin" className="inline-flex items-center gap-2 text-sm font-medium text-[#0d213f] hover:underline">
-        <ArrowLeft className="h-4 w-4" /> Admin panel
-      </Link>
+      <Button asChild variant="outline" className="btn-outline-light">
+        <Link href="/app/admin">
+          <ArrowLeft className="h-4 w-4" /> Back to Admin panel
+        </Link>
+      </Button>
       <div>
         <h1 className="text-xl font-bold text-[#0d213f]">Hub Specialists — designations</h1>
         <p className="text-sm text-[#64748b]">

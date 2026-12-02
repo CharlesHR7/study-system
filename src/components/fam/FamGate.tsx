@@ -162,7 +162,7 @@ function LockedCard({
             <Button
               asChild
               variant="outline"
-              className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+              className="btn-outline-light"
             >
               <Link href={ROUTES.famCourse(course.slug)}>
                 <ArrowLeft className="h-4 w-4 mr-2" />

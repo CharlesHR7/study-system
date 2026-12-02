@@ -2,6 +2,7 @@
 
 import React, { Suspense, useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
 
 type Person = { username: string | null; accountCreatedAt: string; lastLoginAt: string | null };
@@ -147,13 +148,12 @@ function ReviewersAdmin() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      <Link
-        href="/app/admin"
-        className="inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
-      >
-        <ArrowLeft className="h-4 w-4" />
-        <span className="text-sm">Admin panel</span>
-      </Link>
+      <Button asChild variant="outline" className="btn-outline-light">
+        <Link href="/app/admin">
+          <ArrowLeft className="h-4 w-4" />
+          <span className="text-sm">Back to Admin panel</span>
+        </Link>
+      </Button>
 
       <div>
         <h1 className="text-xl font-bold text-[#0d213f]">Access grants</h1>

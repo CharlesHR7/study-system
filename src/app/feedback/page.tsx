@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
-import { useSessionBackHref } from '@/lib/useSessionBackHref';
+import { useSessionBack } from '@/lib/useSessionBackHref';
 
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -24,7 +24,7 @@ import {
 } from '@/components/ui/card';
 
 export default function ExamFeedbackPage() {
-  const backHref = useSessionBackHref();
+  const { href: backHref, toLobby } = useSessionBack();
   const [examType, setExamType] = useState('');
   const [difficulty, setDifficulty] = useState('');
   const [comments, setComments] = useState('');
@@ -62,7 +62,7 @@ export default function ExamFeedbackPage() {
           >
             <Link href={backHref}>
               <ArrowLeft className="h-4 w-4 mr-2" />
-              Back
+              {toLobby ? 'Back to the Lobby' : 'Back to Home'}
             </Link>
           </Button>
 

@@ -17,8 +17,9 @@ import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 const LAST_UPDATED = '2026-01-01';
 
 export default async function TermsPage() {
-  // Retorno consciente da sessão: logado → lobby; deslogado → landing.
-  const backHref = (await getSessionUser()) ? ROUTES.appHome : ROUTES.landing;
+  // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).
+  const user = await getSessionUser();
+  const backHref = user ? ROUTES.appHome : ROUTES.landing;
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -29,7 +30,7 @@ export default async function TermsPage() {
           <Button asChild variant="outline" className="btn-outline-light">
             <Link href={backHref} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
-              <T k="pgBackHome" />
+              <T k={user ? 'libBack' : 'pgBackHome'} />
             </Link>
           </Button>
 

@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
 import Image from 'next/image';
 
 import { ROUTES } from '@/lib/routes';
@@ -33,8 +34,11 @@ export default function ForgotPasswordPage() {
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
-          <Button asChild className="btn-amber w-full">
-            <Link href={ROUTES.login}>{t('auBackSignIn')}</Link>
+          <Button asChild variant="outline" className="btn-outline-light w-full">
+            <Link href={ROUTES.login}>
+              <ArrowLeft className="h-4 w-4" />
+              {t('auBackSignIn')}
+            </Link>
           </Button>
         </CardContent>
       </Card>

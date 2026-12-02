@@ -81,7 +81,7 @@ export default function MHubPage() {
       id: 'regs',
       name: 'REGS – Regulatory Requirements',
       desc: 'CARs & Standards for AME licensing.',
-      href: ROUTES.regs,
+      href: `${ROUTES.regs}?from=m`,
       moduleKey: 'regs.core',
     },
     {

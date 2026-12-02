@@ -1,15 +1,33 @@
 // src/lib/ModuleGate.tsx
 import React from 'react';
+import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
 
 import type { LicenseId } from '@/lib/routes';
 import { getEffectiveFlag } from '@/lib/moduleFlags';
+import { Button } from '@/components/ui/button';
 
 type Props = {
   licenseId: LicenseId;
   moduleId?: any; // opcional (home pode não ter)
   title: string;
   backHref?: string;
+  backLabel?: string;
   children: React.ReactNode;
+};
+
+// Rótulo do retorno derivado do destino (padrão da casa, 2026-12-01):
+// o dizer nomeia SEMPRE o destino real do href — nunca mente.
+const BACK_LABEL_BY_HREF: Record<string, string> = {
+  '/app': 'Back to the Lobby',
+  '/app/hub': 'Back to Study Hub',
+  '/app/m': 'Back to M',
+  '/app/e': 'Back to Avionics',
+  '/app/s': 'Back to Structures',
+  '/app/balloons': 'Back to Balloons',
+  '/app/balloons/hub': 'Back to Balloons',
+  '/app/faa': 'Back to FAA One',
+  '/app/anac': 'Voltar ao ANAC One',
 };
 
 export default function ModuleGate({
@@ -17,6 +35,7 @@ export default function ModuleGate({
   moduleId,
   title,
   backHref,
+  backLabel,
   children,
 }: Props) {
   const flag = getEffectiveFlag(licenseId as any, moduleId as any);
@@ -39,12 +58,12 @@ export default function ModuleGate({
 
         {backHref ? (
           <div className="mt-5">
-            <a
-              href={backHref}
-              className="inline-flex items-center rounded-xl border border-[#d7dee8] bg-white px-4 py-2 text-sm font-medium text-[#0d213f] hover:bg-[#f7f8fa]"
-            >
-              Back
-            </a>
+            <Button asChild variant="outline" className="btn-outline-light">
+              <Link href={backHref}>
+                <ArrowLeft className="h-4 w-4" />
+                {backLabel ?? BACK_LABEL_BY_HREF[backHref] ?? 'Back to the Lobby'}
+              </Link>
+            </Button>
           </div>
         ) : null}
       </div>

@@ -3,6 +3,9 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { ArrowLeft } from 'lucide-react';
+
+import { Button } from '@/components/ui/button';
 
 type AppShellHeaderProps = {
   title?: string;
@@ -50,13 +53,12 @@ export default function AppShellHeader({
 
   return (
     <div className="flex items-center justify-between gap-3">
-      <Link
-        href={backHref}
-        className="inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-      >
-        <span className="text-sm">←</span>
-        <span className="text-sm">{backLabel}</span>
-      </Link>
+      <Button asChild variant="outline" className="btn-outline-light">
+        <Link href={backHref}>
+          <ArrowLeft className="h-4 w-4" />
+          {backLabel}
+        </Link>
+      </Button>
 
       {showTitle && (
         <div className="text-right">

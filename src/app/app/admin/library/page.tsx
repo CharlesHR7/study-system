@@ -2,6 +2,7 @@
 
 import React, { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
 import { upload } from '@vercel/blob/client';
 
@@ -294,9 +295,11 @@ function LibraryAdmin() {
   return (
     <div className="mx-auto max-w-4xl space-y-6">
       <div>
-        <Link href="/app/admin" className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> Admin panel
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href="/app/admin">
+            <ArrowLeft className="h-4 w-4" /> Back to Admin panel
+          </Link>
+        </Button>
         <h1 className="mt-2 text-xl font-bold text-[#0d213f]">Reference Library — documents</h1>
         <p className="text-sm text-[#64748b]">
           Public reference documents for download — hosted on the site, or linked straight

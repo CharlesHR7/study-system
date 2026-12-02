@@ -130,7 +130,7 @@ export default function MMenuPage() {
           <ModuleShortcutCard
             title="Regulatory Requirements (CARs / REGS)"
             description="Regulations & standards relevant to AME licensing and maintenance."
-            href={ROUTES.regs}
+            href={`${ROUTES.regs}?from=m`}
             moduleKey="regs.core"
             icon={<ShieldCheck className="h-4 w-4 text-[#0d213f]" />}
           />

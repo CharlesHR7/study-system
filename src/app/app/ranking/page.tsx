@@ -18,6 +18,7 @@ import { MeritMedals, meritBreakdownText, meritEventsText } from '@/components/m
 import { RankingVisibilityToggle } from '@/components/merit/RankingVisibilityToggle';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 
 // Ranking por licença (Charles, 29/nov/2026; no ar 30/nov/2026):
 // Top 10 de MÉRITO por mundo — só os eventos que concedem a badge
@@ -85,9 +86,11 @@ export default function RankingPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
-        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> {t('libBack')}
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.appHome}>
+            <ArrowLeft className="h-4 w-4" /> {t('libBack')}
+          </Link>
+        </Button>
       </div>
 
       <div>

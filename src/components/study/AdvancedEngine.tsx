@@ -174,6 +174,7 @@ interface AdvancedEngineProps {
     | 'anac-gmp'
     | 'anac-avi';
   backHref?: string;
+  backLabel?: string;
 
   // Legacy (kept for compatibility; should remain false in AME ONE pages)
   enableCredits?: boolean;
@@ -591,6 +592,7 @@ function AdvancedEngine({
   sections,
   licenseId,
   backHref,
+  backLabel,
   enableCredits = true,
   examCost = 1,
   defaultTestQuestionCount = 50,
@@ -1876,10 +1878,10 @@ function AdvancedEngine({
           </GlassCard>
 
           <div className="flex justify-between items-center gap-3 text-xs text-[#64748b]">
-            <Button asChild variant="outline" size="sm" className={outlineBtn}>
+            <Button asChild variant="outline" size="sm" className="btn-outline-light">
               <Link href={backHref ?? ROUTES.appHub} className="flex items-center">
                 <ArrowLeft className="mr-2 h-4 w-4" />
-                {t('stBack')}
+                {backLabel ?? t('bkBackToStudyHub')}
               </Link>
             </Button>
             <span className="truncate">{deckLabel}</span>

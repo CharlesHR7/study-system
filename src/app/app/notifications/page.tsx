@@ -5,6 +5,7 @@ import { Bell, ArrowLeft } from 'lucide-react';
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
 import { Card, CardContent } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 import { NotificationList, type NotificationRow } from '@/components/notifications/NotificationList';
 import { getHubUser } from '@/lib/hub/server';
 import { listNotifications } from '@/lib/notifications';
@@ -42,9 +43,11 @@ export default async function NotificationsPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
-        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.appHome}>
+            <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
+          </Link>
+        </Button>
       </div>
       <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
         <Bell className="h-6 w-6 text-[#f59e0b]" />

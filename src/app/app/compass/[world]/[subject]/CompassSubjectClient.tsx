@@ -89,13 +89,12 @@ export default function CompassSubjectClient({
 
   const header = (
     <div>
-      <Link
-        href={backHref}
-        className="inline-flex items-center gap-1.5 text-sm font-medium text-[#64748b] hover:text-[#0d213f]"
-      >
-        <ArrowLeft className="h-4 w-4" />
-        {t('cpBackToCompass')}
-      </Link>
+      <Button asChild variant="outline" className="btn-outline-light">
+        <Link href={backHref}>
+          <ArrowLeft className="h-4 w-4" />
+          {t('cpBackToCompass')}
+        </Link>
+      </Button>
       <h1 className="mt-2 flex items-center gap-2 text-2xl font-semibold text-[#0d213f]">
         <Compass className="h-6 w-6 text-[#d97706]" />
         {title}

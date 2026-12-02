@@ -12,6 +12,7 @@ import {
   CardDescription,
   CardContent,
 } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import ForcePtBr from '@/components/anac/ForcePtBr';
@@ -29,13 +30,15 @@ export default function AnacHomePage() {
     <div className="space-y-6">
       <ForcePtBr />
 
-      {/* Voltar ao saguão — o MESMO padrão das páginas editoriais
+      {/* Voltar para o Lobby — o MESMO padrão das páginas editoriais
           (News/History/Library): um link só, acima do cabeçalho.
           Rótulo PT = o valor de libBack (a área ANAC é PT-BR fixa). */}
       <div>
-        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> Voltar ao saguão
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.appHome}>
+            <ArrowLeft className="h-4 w-4" /> Voltar para o Lobby
+          </Link>
+        </Button>
       </div>
 
       {/* Header */}

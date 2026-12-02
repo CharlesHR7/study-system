@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import {
+import { ArrowLeft,
   ArrowRight,
   ShieldCheck,
   Plane,
@@ -909,9 +909,12 @@ export default function PricingPage() {
         <SupportBlock />
 
         <div className="flex items-center justify-between text-sm text-[#64748b]">
-          <Link className="hover:text-[#0d213f]" href={ROUTES.landing}>
-            {t('prBack')}
-          </Link>
+          <Button asChild variant="outline" size="sm" className="btn-outline-light">
+            <Link href={ROUTES.landing}>
+              <ArrowLeft className="h-4 w-4" />
+              {t('prBack')}
+            </Link>
+          </Button>
           <div className="flex items-center gap-4">
             <Link className="hover:text-[#0d213f]" href={ROUTES.terms}>{t('prTerms')}</Link>
             <Link className="hover:text-[#0d213f]" href={ROUTES.privacy}>{t('prPrivacy')}</Link>

@@ -24,8 +24,9 @@ import {
 } from '@/components/ui/card';
 
 export default async function AboutPage() {
-  // Retorno consciente da sessão: logado → lobby; deslogado → landing.
-  const backHref = (await getSessionUser()) ? ROUTES.appHome : ROUTES.landing;
+  // Retorno consciente da sessão: logado → Lobby; deslogado → Home (landing).
+  const user = await getSessionUser();
+  const backHref = user ? ROUTES.appHome : ROUTES.landing;
 
   return (
     <div className="min-h-[100dvh] flex flex-col">
@@ -36,7 +37,7 @@ export default async function AboutPage() {
           <Button asChild variant="outline" className="btn-outline-light">
             <Link href={backHref}>
               <ArrowLeft className="h-4 w-4 mr-2" />
-              <T k="stBack" />
+              <T k={user ? 'libBack' : 'pgBackHome'} />
             </Link>
           </Button>
 

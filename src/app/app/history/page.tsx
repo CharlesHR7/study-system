@@ -5,6 +5,7 @@ import { ArrowLeft, Landmark } from 'lucide-react';
 import { getHubUser } from '@/lib/hub/server';
 import { getHistoryTimeline } from '@/lib/editorial';
 import { ROUTES } from '@/lib/routes';
+import { Button } from '@/components/ui/button';
 
 export const dynamic = 'force-dynamic';
 
@@ -30,9 +31,11 @@ export default async function HistoryOfAviationPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
-        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> Back to the lobby
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.appHome}>
+            <ArrowLeft className="h-4 w-4" /> Back to the Lobby
+          </Link>
+        </Button>
         <div className="mt-3 flex items-center gap-3">
           <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0b1e3a]">
             <Landmark className="h-5 w-5 text-[#f59e0b]" />

@@ -10,7 +10,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       title="S Rating — Structures"
       subtitle="Standard Practices, Structures Rating, Logbook"
       backHref={ROUTES.appHome}
-      backLabel="Back to App Home"
+      backLabel="Back to the Lobby"
     >
       <ModuleGate
         licenseId="s"

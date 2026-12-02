@@ -2,6 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
 
 import { ROUTES, licenceUnlockHref } from '@/lib/routes';
 import {
@@ -188,9 +189,12 @@ export default function EntitlementGuard({
               <Button
                 asChild
                 variant="outline"
-                className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+                className="btn-outline-light"
               >
-                <Link href={backHref ?? ROUTES.appHome}>{backLabel ?? 'Back'}</Link>
+                <Link href={backHref ?? ROUTES.appHome}>
+                  <ArrowLeft className="h-4 w-4" />
+                  {backLabel ?? 'Back to the Lobby'}
+                </Link>
               </Button>
             </div>
           </CardContent>
@@ -241,9 +245,12 @@ export default function EntitlementGuard({
               <Button
                 asChild
                 variant="outline"
-                className="border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
+                className="btn-outline-light"
               >
-                <Link href={backHref ?? ROUTES.appHome}>{backLabel ?? 'Back'}</Link>
+                <Link href={backHref ?? ROUTES.appHome}>
+                  <ArrowLeft className="h-4 w-4" />
+                  {backLabel ?? 'Back to the Lobby'}
+                </Link>
               </Button>
             </div>
           </CardContent>

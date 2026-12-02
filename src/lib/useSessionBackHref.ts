@@ -11,15 +11,15 @@ import { ROUTES } from '@/lib/routes';
 // logged out → back to the landing (/). Detection mirrors the app shell's
 // own session check (/api/auth/me) and is fail-soft: any failure keeps
 // the landing target.
-export function useSessionBackHref(): string {
-  const [backHref, setBackHref] = React.useState<string>(ROUTES.landing);
+export function useSessionBack(): { href: string; toLobby: boolean } {
+  const [toLobby, setToLobby] = React.useState(false);
 
   React.useEffect(() => {
     let alive = true;
     (async () => {
       try {
         const res = await fetch('/api/auth/me', { cache: 'no-store' });
-        if (alive && res.ok) setBackHref(ROUTES.appHome);
+        if (alive && res.ok) setToLobby(true);
       } catch {
         // fail-soft — keep the landing target
       }
@@ -29,5 +29,9 @@ export function useSessionBackHref(): string {
     };
   }, []);
 
-  return backHref;
+  return { href: toLobby ? ROUTES.appHome : ROUTES.landing, toLobby };
+}
+
+export function useSessionBackHref(): string {
+  return useSessionBack().href;
 }

@@ -97,12 +97,11 @@ export default async function HubAircraftPage({
   return (
     <div className="space-y-6">
       <div className="space-y-2">
-        <Link
-          href="/app/hub-one"
-          className="inline-flex items-center gap-1 text-xs font-medium text-[#64748b] hover:text-[#0d213f]"
-        >
-          <ArrowLeft className="h-3 w-3" /> <T k="hbAllAircraft" />
-        </Link>
+        <Button asChild variant="outline" size="sm" className="btn-outline-light">
+          <Link href="/app/hub-one">
+            <ArrowLeft className="h-4 w-4" /> <T k="hbBackToHubOne" />
+          </Link>
+        </Button>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h1 className="flex flex-wrap items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
             {meta.name}

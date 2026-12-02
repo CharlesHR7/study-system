@@ -14,6 +14,7 @@ import {
 import { ROUTES } from '@/lib/routes';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 
 // Bússola da CASA (Charles, 30/nov/2026): o resumão por cima dos mundos.
 // O conhecimento técnico é comum a todas as agências — só o nome muda —
@@ -44,12 +45,14 @@ export default function CompassHouseClient() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      {/* Voltar ao saguão — o MESMO padrão das páginas editoriais
+      {/* Voltar para o Lobby — o MESMO padrão das páginas editoriais
           (News/History/Library): um link só, acima do título. */}
       <div>
-        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> {t('libBack')}
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.appHome}>
+            <ArrowLeft className="h-4 w-4" /> {t('libBack')}
+          </Link>
+        </Button>
       </div>
 
       <div>

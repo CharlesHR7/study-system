@@ -2,6 +2,7 @@
 
 import React, { Suspense, useState } from 'react';
 import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
 import Image from 'next/image';
 import { useRouter, useSearchParams } from 'next/navigation';
 
@@ -145,12 +146,12 @@ function RegisterPageForm() {
                 {t('auHaveAccount')}
               </Link>
 
-              <Link
-                className="text-[#1d4ed8] hover:underline underline-offset-4"
-                href={ROUTES.landing}
-              >
-                {t('auBackLanding')}
-              </Link>
+              <Button asChild variant="outline" size="sm" className="btn-outline-light">
+                <Link href={ROUTES.landing}>
+                  <ArrowLeft className="h-4 w-4" />
+                  {t('auBackLanding')}
+                </Link>
+              </Button>
             </div>
           </form>
         </CardContent>

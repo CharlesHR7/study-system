@@ -1,18 +1,22 @@
 // src/components/ModuleBlocked.tsx
 import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import type { ModuleStatus } from "@/lib/moduleFlags";
 import ModuleStatusBadge from "@/components/ModuleStatusBadge";
+import { Button } from "@/components/ui/button";
 
 export default function ModuleBlocked({
   title,
   status,
   message,
   backHref = "/app",
+  backLabel = "Back to the Lobby",
 }: {
   title: string;
   status: ModuleStatus;
   message?: string;
   backHref?: string;
+  backLabel?: string;
 }) {
   return (
     <div className="min-h-screen bg-gradient-to-br from-primary/10 via-background to-secondary/10 p-4 py-10">
@@ -29,12 +33,12 @@ export default function ModuleBlocked({
           </p>
 
           <div className="mt-6">
-            <Link
-              href={backHref}
-              className="inline-flex items-center justify-center rounded-xl border border-[#d7dee8] bg-[#f7f8fa] px-4 py-2 text-sm font-medium text-[#0d213f] hover:bg-[#e6ebf1] active:scale-[0.99]"
-            >
-              Back
-            </Link>
+            <Button asChild variant="outline" className="btn-outline-light">
+              <Link href={backHref}>
+                <ArrowLeft className="h-4 w-4" />
+                {backLabel}
+              </Link>
+            </Button>
           </div>
         </div>
       </div>

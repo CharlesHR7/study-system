@@ -1,9 +1,10 @@
 import React from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Compass, ShieldCheck } from 'lucide-react';
+import { Compass, ShieldCheck } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { ROUTES } from '@/lib/routes';
+import RegsBackButton from './RegsBackButton';
 
 export default function RegsLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -27,18 +28,7 @@ export default function RegsLayout({ children }: { children: React.ReactNode }) 
         </div>
 
         <div className="flex shrink-0 gap-2">
-          <Button
-            asChild
-            variant="outline"
-            size="sm"
-            className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
-          >
-            {/* volta pro hub M (ou pro hub geral se você preferir) */}
-            <Link href={ROUTES.m} className="flex items-center gap-2">
-              <ArrowLeft className="h-4 w-4" />
-              Back to M
-            </Link>
-          </Button>
+          <RegsBackButton />
 
           {/* Bússola / Compass — entrada única do mundo REGS */}
           <Button

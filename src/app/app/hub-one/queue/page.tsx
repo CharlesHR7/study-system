@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 import { redirect } from 'next/navigation';
 import { ArrowLeft, BadgeCheck, HelpCircle, ShieldCheck } from 'lucide-react';
 
@@ -52,12 +53,11 @@ export default async function HubValidationQueuePage({
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-2">
-        <Link
-          href={ROUTES.hubOne}
-          className="inline-flex items-center gap-1 text-xs font-medium text-[#64748b] hover:text-[#0d213f]"
-        >
-          <ArrowLeft className="h-3 w-3" /> Hub One
-        </Link>
+        <Button asChild variant="outline" size="sm" className="btn-outline-light">
+          <Link href={ROUTES.hubOne}>
+            <ArrowLeft className="h-4 w-4" /> <T k="hbBackToHubOne" />
+          </Link>
+        </Button>
         <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
           <ShieldCheck className="h-6 w-6 text-[#15803d]" />
           <T k="hbQueueTitle" />

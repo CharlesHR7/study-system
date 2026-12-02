@@ -10,6 +10,7 @@ import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
 import { ROUTES } from '@/lib/routes';
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 
 // Bússola do mundo (Charles, 30/nov/2026): PRIMEIRO a proposta (o que é
 // a Bússola + o princípio de que ela não substitui o original), DEPOIS o
@@ -43,9 +44,11 @@ export default function CompassWorldClient({ worldKey }: { worldKey: string }) {
       {/* Voltar à casa da Bússola — o MESMO padrão das páginas
           editoriais: um link só, acima do título. */}
       <div>
-        <Link href={ROUTES.compass} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> {t('cpBackToCompass')}
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.compass}>
+            <ArrowLeft className="h-4 w-4" /> {t('cpBackToCompass')}
+          </Link>
+        </Button>
       </div>
 
       <div>

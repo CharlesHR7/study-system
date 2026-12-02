@@ -2,6 +2,7 @@
 
 import React, { Suspense, useState } from 'react';
 import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
 import { useSearchParams } from 'next/navigation';
 import { useLang } from '@/lib/i18n';
@@ -72,13 +73,12 @@ function FeedbackForm() {
           <p className="text-sm text-[#64748b]">
             {t('fbThanksBody')}
           </p>
-          <Link
-            href={ROUTES.appHome}
-            className="inline-flex items-center gap-2 text-sm font-medium text-[#0d213f] hover:underline"
-          >
-            <ArrowLeft className="h-4 w-4" />
-            Back
-          </Link>
+          <Button asChild variant="outline" className="btn-outline-light">
+            <Link href={ROUTES.appHome}>
+              <ArrowLeft className="h-4 w-4" />
+              {t('libBack')}
+            </Link>
+          </Button>
         </div>
       </div>
     );
@@ -90,13 +90,14 @@ function FeedbackForm() {
 
   return (
     <div className="max-w-xl mx-auto p-6">
-      <Link
-        href={ROUTES.appHome}
-        className="mb-4 inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-[#d7dee8] bg-white text-[#0d213f] hover:bg-[#f7f8fa]"
-      >
-        <ArrowLeft className="h-4 w-4" />
-        <span className="text-sm">Back</span>
-      </Link>
+      <div className="mb-4">
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.appHome}>
+            <ArrowLeft className="h-4 w-4" />
+            <span className="text-sm">{t('libBack')}</span>
+          </Link>
+        </Button>
+      </div>
 
       <div className="rounded-[30px] border border-[#d7dee8] bg-white shadow-sm p-6 space-y-5">
       <div>

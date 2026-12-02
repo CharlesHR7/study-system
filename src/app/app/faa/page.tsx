@@ -12,6 +12,7 @@ import {
   CardDescription,
   CardContent,
 } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 
 import ModuleShortcutCard from '@/components/ModuleShortcutCard';
 import { ROUTES } from '@/lib/routes';
@@ -25,12 +26,14 @@ import { ROUTES } from '@/lib/routes';
 export default function FaaHomePage() {
   return (
     <div className="space-y-6">
-      {/* Voltar ao saguão — o MESMO padrão das páginas editoriais
+      {/* Voltar para o Lobby — o MESMO padrão das páginas editoriais
           (News/History/Library): um link só, acima do cabeçalho. */}
       <div>
-        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
-          <ArrowLeft className="h-4 w-4" /> Back to the lobby
-        </Link>
+        <Button asChild variant="outline" className="btn-outline-light">
+          <Link href={ROUTES.appHome}>
+            <ArrowLeft className="h-4 w-4" /> Back to the Lobby
+          </Link>
+        </Button>
       </div>
 
       {/* Header */}

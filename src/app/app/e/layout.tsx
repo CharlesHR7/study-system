@@ -10,7 +10,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       title="Avionics"
       subtitle="Prepare for Transport Canada exams — Avionics"
       backHref="/app"
-      backLabel="Back to Home"
+      backLabel="Back to the Lobby"
       maxWidthClass="max-w-6xl"
     >
       <ModuleGate licenseId="e" title="Avionics" backHref={ROUTES.e}>

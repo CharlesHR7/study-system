@@ -295,11 +295,11 @@ export default function MyAccountPage() {
           asChild
           variant="outline"
           size="sm"
-          className="border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f] hover:bg-[#e6ebf1]"
+          className="btn-outline-light"
         >
           <Link href={ROUTES.appHome} className="flex items-center gap-2">
             <ArrowLeft className="h-4 w-4" />
-            {t('stBack')}
+            {t('libBack')}
           </Link>
         </Button>
 

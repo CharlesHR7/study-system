@@ -110,10 +110,10 @@ function ResetPasswordForm() {
             </form>
           )}
 
-          <Button asChild variant="ghost" className="w-full">
+          <Button asChild variant="outline" className="btn-outline-light w-full">
             <Link href={ROUTES.login} className="flex items-center justify-center gap-2">
               <ArrowLeft className="h-4 w-4" />
-              Back to login
+              Back to sign in
             </Link>
           </Button>
         </CardContent>

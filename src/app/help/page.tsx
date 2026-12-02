@@ -14,7 +14,7 @@ import {
 
 import { ROUTES } from '@/lib/routes';
 import { useLang, type DictKey } from '@/lib/i18n';
-import { useSessionBackHref } from '@/lib/useSessionBackHref';
+import { useSessionBack } from '@/lib/useSessionBackHref';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 import { Button } from '@/components/ui/button';
@@ -43,7 +43,7 @@ const MODULES: { value: string; labelKey: DictKey }[] = [
 
 export default function HelpPage() {
   const { t } = useLang();
-  const backHref = useSessionBackHref();
+  const { href: backHref, toLobby } = useSessionBack();
   const supportEmail = 'support@ameone.app';
 
   const [subject, setSubject] = useState('');
@@ -81,7 +81,7 @@ export default function HelpPage() {
           <Button asChild variant="outline" className="btn-outline-light">
             <Link href={backHref}>
               <ArrowLeft className="h-4 w-4 mr-2" />
-              {t('stBack')}
+              {toLobby ? t('libBack') : t('pgBackHome')}
             </Link>
           </Button>
 
