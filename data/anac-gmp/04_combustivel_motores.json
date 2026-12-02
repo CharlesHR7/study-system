@@ -3150,7 +3150,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Aumento de 500 RPM sustentado"
+    "text": "Uma leve subida de rotação (cerca de 10 a 20 RPM) antes da queda, indicando ajuste correto"
    },
    {
     "id": "B",
@@ -3158,7 +3158,7 @@
    },
    {
     "id": "C",
-    "text": "Uma leve subida de rotação (cerca de 10 a 50 RPM) antes da queda, indicando ajuste correto"
+    "text": "Uma leve subida de rotação (cerca de 25 a 50 RPM) antes da queda, indicando ajuste correto"
    },
    {
     "id": "D",
@@ -3180,17 +3180,27 @@
     "topic": "Sistema de combustível — inspeção e registros",
     "locator": "Disposições aplicáveis a Detecção de falhas e ajustes",
     "note": "Regras de execução e registro das intervenções no sistema de combustível."
+   },
+   {
+    "doc": "FAA-H-8083-32B",
+    "area": "Mecânico de Manutenção Aeronáutica — disciplina GMP, seção GMP.04",
+    "topic": "Ajuste da mistura de marcha lenta",
+    "locator": "FAA-H-8083-32B, Chapter 2 — Engine Fuel and Fuel Metering Systems, section “Adjusting Idle Mixtures”, paragraph on RSA fuel-injection engines",
+    "note": "Lastro do valor-chave: “A rise of 25–50 rpm as the mixture control is moved to the idle cutoff position usually satisfies both of these conditions.” A chave anterior unia este registo ao da verificação operacional do Capítulo 10 (10 a 20 RPM) numa banda-síntese que não corresponde a nenhum dos dois procedimentos; dossiê D-ANAC02-C1 — decisão do dono de 1/dez/2026 pela opção (a): vale o registo do procedimento de ajuste, que é o que o enunciado descreve."
    }
   ],
   "explanation": {
-   "correct": "A pequena subida antes de cair mostra que a mistura de marcha lenta estava ligeiramente rica, como prescrito; subida grande indica rica demais e queda direta, pobre demais.",
+   "correct": "No procedimento de ajuste da mistura de marcha lenta (FAA-H-8083-32B, Capítulo 2 — “Adjusting Idle Mixtures”), ao levar o controle de mistura ao corte, o ajuste correto produz uma subida de 25 a 50 RPM antes da queda: a mistura fica rica o bastante para uma aceleração satisfatória e pobre o bastante para não carbonizar as velas. Queda direta, sem subida, indica mistura pobre demais; subida acima da banda, rica demais.",
    "whyOthersAreWrong": {
-    "A": "Essa alternativa descreve “Aumento de 500 RPM sustentado”, o que não atende ao enunciado: A pequena subida antes de cair mostra que a mistura de marcha lenta estava ligeiramente rica, como prescrito; subida grande indica rica demais e queda direta, pobre demais.",
-    "B": "Essa alternativa descreve “Nenhuma variação de rotação em qualquer caso”, o que não atende ao enunciado: A pequena subida antes de cair mostra que a mistura de marcha lenta estava ligeiramente rica, como prescrito; subida grande indica rica demais e queda direta, pobre demais.",
-    "D": "Essa alternativa descreve “Elevação contínua até a potência máxima”, o que não atende ao enunciado: A pequena subida antes de cair mostra que a mistura de marcha lenta estava ligeiramente rica, como prescrito; subida grande indica rica demais e queda direta, pobre demais."
+    "A": "Os 10 a 20 RPM são o registo da verificação operacional (FAA-H-8083-32B, Capítulo 10), não o do procedimento de ajuste que o enunciado descreve; no ajuste (Capítulo 2), a banda esperada é de 25 a 50 RPM.",
+    "B": "Alguma variação sempre ocorre ao empobrecer até o corte: a subida momentânea de 25 a 50 RPM é justamente o sinal do ajuste correto. Sem subida alguma antes da queda, a mistura está pobre demais.",
+    "D": "A rotação não sobe até a potência máxima: após a breve subida de 25 a 50 RPM, ela cai à medida que a mistura empobrece até o corte do motor."
    }
   },
   "difficulty": 1,
+  "sheetIds": [
+   "D-ANAC02"
+  ],
   "tags": [],
   "status": "draft",
   "version": 1
