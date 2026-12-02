@@ -235,7 +235,7 @@
   "options": [
    {
     "id": "A",
-    "text": "It compares pitot pressure with static pressure."
+    "text": "It compares pitot pressure with static pressure in the case and lines."
    },
    {
     "id": "D",
@@ -243,11 +243,11 @@
    },
    {
     "id": "B",
-    "text": "A gyroscope senses pitch changes and drives the needle."
+    "text": "A gyroscope senses pitch changes and drives the needle and dial."
    },
    {
     "id": "C",
-    "text": "It measures the temperature lapse rate outside the aircraft."
+    "text": "It measures the temperature lapse rate outside the aircraft, in flight, on the ground, and in the climb."
    }
   ],
   "correctOptionId": "D",
@@ -303,15 +303,15 @@
   "options": [
    {
     "id": "B",
-    "text": "Cabin pressure and static pressure."
+    "text": "Cabin pressure and static pressure in the fuselage."
    },
    {
     "id": "C",
-    "text": "Static pressure and vacuum pump pressure."
+    "text": "Static pressure and vacuum pump pressure from the pump."
    },
    {
     "id": "D",
-    "text": "Manifold pressure and pitot pressure."
+    "text": "Manifold pressure and pitot pressure from the engine."
    },
    {
     "id": "A",
@@ -516,11 +516,11 @@
   "options": [
    {
     "id": "A",
-    "text": "It will act like an altimeter, rising in a climb."
+    "text": "It will act like an altimeter, rising in a climb and falling in descent."
    },
    {
     "id": "B",
-    "text": "It will continue to read correctly using static pressure alone."
+    "text": "It will continue to read correctly using static pressure alone in flight."
    },
    {
     "id": "D",
@@ -528,7 +528,7 @@
    },
    {
     "id": "C",
-    "text": "It will peg at the maximum of the scale."
+    "text": "It will peg at the maximum of the scale at once."
    }
   ],
   "correctOptionId": "D",
@@ -587,15 +587,15 @@
   "options": [
    {
     "id": "B",
-    "text": "Only the altimeter; the others use pitot pressure."
+    "text": "Only the altimeter; the others use pitot pressure alone."
    },
    {
     "id": "C",
-    "text": "Only the gyroscopic instruments, which lose their vacuum source."
+    "text": "Only the gyroscopic instruments, which lose their vacuum source and drive."
    },
    {
     "id": "D",
-    "text": "The altimeter and VSI freeze, but the airspeed indicator stays accurate."
+    "text": "The altimeter and VSI freeze, but the airspeed indicator stays accurate at all altitudes in flight."
    },
    {
     "id": "A",
@@ -658,11 +658,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Covers improve the accuracy of the instruments during ground checks."
+    "text": "Covers improve the accuracy of the instruments during ground checks and runs."
    },
    {
     "id": "B",
-    "text": "Paint inside the static ports is harmless if the layer is thin."
+    "text": "Paint inside the static ports is harmless if the layer is thin and smooth."
    },
    {
     "id": "C",
@@ -729,11 +729,11 @@
   "options": [
    {
     "id": "A",
-    "text": "True altitude corrected for temperature."
+    "text": "True altitude corrected for temperature and pressure."
    },
    {
     "id": "C",
-    "text": "Density altitude."
+    "text": "Density altitude, corrected for humidity."
    },
    {
     "id": "B",
@@ -741,7 +741,7 @@
    },
    {
     "id": "D",
-    "text": "Absolute altitude above the terrain."
+    "text": "Absolute altitude above the terrain below the aircraft in flight."
    }
   ],
   "correctOptionId": "B",
@@ -871,15 +871,15 @@
   "options": [
    {
     "id": "A",
-    "text": "The rotor becomes physically stiffer as speed increases."
+    "text": "The rotor becomes physically stiffer as speed increases with RPM."
    },
    {
     "id": "B",
-    "text": "The gyro case is rigidly mounted to the airframe."
+    "text": "The gyro case is rigidly mounted to the airframe and panel."
    },
    {
     "id": "D",
-    "text": "The rotor stops precessing at high RPM."
+    "text": "The rotor stops precessing at high RPM in flight."
    },
    {
     "id": "C",
@@ -942,11 +942,11 @@
   "options": [
    {
     "id": "A",
-    "text": "The gyro slowly drifts because of bearing friction."
+    "text": "The gyro slowly drifts in heading because of bearing friction, wear, and imperfect balance."
    },
    {
     "id": "B",
-    "text": "The rotor speeds up when the aircraft turns."
+    "text": "The rotor speeds up when the aircraft turns, climbs, or descends in flight."
    },
    {
     "id": "D",
@@ -954,7 +954,7 @@
    },
    {
     "id": "C",
-    "text": "The gyro tumbles whenever the aircraft banks."
+    "text": "The gyro tumbles whenever the aircraft banks, turns, or maneuvers."
    }
   ],
   "correctOptionId": "D",
@@ -1159,15 +1159,15 @@
    },
    {
     "id": "A",
-    "text": "It is purely electrical and needs no gyro."
+    "text": "It is purely electrical and needs no gyro at all inside."
    },
    {
     "id": "B",
-    "text": "It displays turn rate using static pressure."
+    "text": "It displays turn rate using static pressure from the ports."
    },
    {
     "id": "D",
-    "text": "It replaces the inclinometer ball with a liquid level sensor."
+    "text": "It replaces the inclinometer ball with a liquid level sensor and tube."
    }
   ],
   "correctOptionId": "C",
@@ -1230,15 +1230,15 @@
    },
    {
     "id": "A",
-    "text": "The rate of turn in degrees per second."
+    "text": "The rate of turn, in degrees per second, of the aircraft in the turn."
    },
    {
     "id": "B",
-    "text": "The angle of bank in degrees."
+    "text": "The angle of bank, in degrees, of the aircraft in the turn."
    },
    {
     "id": "C",
-    "text": "The pitch attitude during the turn."
+    "text": "The pitch attitude during the turn and climb."
    }
   ],
   "correctOptionId": "D",
@@ -1368,7 +1368,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Excess vacuum spinning the rotor too fast."
+    "text": "Excess vacuum spinning the rotor too fast and wearing its bearings in flight."
    },
    {
     "id": "C",
@@ -1376,11 +1376,11 @@
    },
    {
     "id": "B",
-    "text": "The magnetic compass deviating nearby."
+    "text": "The magnetic compass deviating nearby, on the panel above it."
    },
    {
     "id": "D",
-    "text": "Static port blockage."
+    "text": "Static port blockage on the fuselage side."
    }
   ],
   "correctOptionId": "C",
@@ -1439,7 +1439,7 @@
   "options": [
    {
     "id": "A",
-    "text": "The rotor will demagnetize and stop working."
+    "text": "The rotor will demagnetize and stop working at once."
    },
    {
     "id": "B",
@@ -1447,11 +1447,11 @@
    },
    {
     "id": "C",
-    "text": "Shock will change the calibrated leak setting."
+    "text": "Shock will change the calibrated leak setting of the gyro."
    },
    {
     "id": "D",
-    "text": "Dropping resets the heading reference permanently."
+    "text": "Dropping resets the heading reference permanently and fully."
    }
   ],
   "correctOptionId": "B",
@@ -1510,7 +1510,7 @@
   "options": [
    {
     "id": "A",
-    "text": "The gyro instantly snaps back with no period of error."
+    "text": "The gyro instantly snaps back with no period of error or unreliability at all."
    },
    {
     "id": "D",
@@ -1518,11 +1518,11 @@
    },
    {
     "id": "B",
-    "text": "Tumbling permanently destroys the instrument in all cases."
+    "text": "Tumbling permanently destroys the instrument in all cases, on all units and types."
    },
    {
     "id": "C",
-    "text": "The vacuum system reverses to spin the rotor backward."
+    "text": "The vacuum system reverses to spin the rotor backward at once."
    }
   ],
   "correctOptionId": "D",
@@ -1723,11 +1723,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Error caused by latitude; minimized by adding balance weights only."
+    "text": "Error caused by latitude; minimized by adding balance weights only to the compass bowl, card, and housing."
    },
    {
     "id": "B",
-    "text": "The same as variation; corrected from the chart."
+    "text": "The same as variation; corrected from the chart and maps."
    },
    {
     "id": "C",
@@ -1735,7 +1735,7 @@
    },
    {
     "id": "D",
-    "text": "Error from a weak battery; corrected by charging the battery."
+    "text": "Error from a weak battery; corrected by charging the battery fully."
    }
   ],
   "correctOptionId": "C",
@@ -1794,15 +1794,15 @@
   "options": [
    {
     "id": "B",
-    "text": "Because the gyro inside the compass precesses."
+    "text": "Because the gyro inside the compass precesses, drifts, and tumbles in turns, climbs, and descents."
    },
    {
     "id": "C",
-    "text": "Because pitot pressure changes rotate the card."
+    "text": "Because pitot and static pressure changes rotate the card in its bowl during flight."
    },
    {
     "id": "D",
-    "text": "Because the pilot reads the wrong side of the card."
+    "text": "Because the pilot reads the wrong side of the card, in turns and in acceleration."
    },
    {
     "id": "A",
@@ -2001,11 +2001,11 @@
   "options": [
    {
     "id": "B",
-    "text": "Zero oil pressure is normal until the oil warms up and may be ignored indefinitely."
+    "text": "Zero oil pressure is normal until the oil warms up and may be ignored indefinitely, in flight or on the ground, at any time."
    },
    {
     "id": "C",
-    "text": "The gauge must be broken because cold oil always reads low."
+    "text": "The gauge must be broken because cold oil always reads low after start."
    },
    {
     "id": "A",
@@ -2013,7 +2013,7 @@
    },
    {
     "id": "D",
-    "text": "Adding extra oil above the full mark will restore the reading."
+    "text": "Adding extra oil above the full mark will restore the reading at once."
    }
   ],
   "correctOptionId": "A",
@@ -2069,7 +2069,7 @@
   "options": [
    {
     "id": "A",
-    "text": "They measure the same thing at different locations and are interchangeable."
+    "text": "They measure the same thing at different locations and are fully interchangeable in use."
    },
    {
     "id": "C",
@@ -2077,11 +2077,11 @@
    },
    {
     "id": "B",
-    "text": "EGT measures oil temperature and CHT measures fuel temperature."
+    "text": "EGT measures oil temperature and CHT measures fuel temperature in the engine."
    },
    {
     "id": "D",
-    "text": "CHT is used for leaning and EGT only for starting."
+    "text": "CHT is used for leaning and EGT only for starting the engine."
    }
   ],
   "correctOptionId": "C",
@@ -2137,15 +2137,15 @@
   "options": [
    {
     "id": "A",
-    "text": "A stuck EGT probe."
+    "text": "A stuck, failed, or shorted EGT probe in the exhaust stack."
    },
    {
     "id": "B",
-    "text": "High oil temperature thinning the fuel."
+    "text": "High oil temperature thinning the fuel in the supply and feed lines."
    },
    {
     "id": "C",
-    "text": "A compass deviation error."
+    "text": "A compass deviation error on the panel."
    },
    {
     "id": "D",
@@ -2205,15 +2205,15 @@
   "options": [
    {
     "id": "A",
-    "text": "It replaces the pitot tube as the source of airspeed."
+    "text": "It replaces the pitot tube as the source of airspeed data."
    },
    {
     "id": "C",
-    "text": "It generates electrical power for the instrument bus."
+    "text": "It generates electrical power for the instrument bus, the panel, and the displays."
    },
    {
     "id": "D",
-    "text": "It mechanically drives the standby gyro."
+    "text": "It mechanically drives the standby gyro in the panel."
    },
    {
     "id": "B",
@@ -2273,11 +2273,11 @@
   "options": [
    {
     "id": "B",
-    "text": "Gyroscopic attitude references."
+    "text": "Gyroscopic attitude references for the panel."
    },
    {
     "id": "C",
-    "text": "Magnetic heading from the flux valve only."
+    "text": "Magnetic heading from the flux valve and compass only, in degrees magnetic."
    },
    {
     "id": "A",
@@ -2285,7 +2285,7 @@
    },
    {
     "id": "D",
-    "text": "Engine torque and RPM signals."
+    "text": "Engine torque, RPM, and temperature signals."
    }
   ],
   "correctOptionId": "A",
@@ -2344,15 +2344,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Airspeed and altitude from static pressure."
+    "text": "Airspeed, altitude, and vertical speed from static pressure alone."
    },
    {
     "id": "B",
-    "text": "Refrigerant control for the air conditioning."
+    "text": "Refrigerant control for the air conditioning and pressurization systems on board."
    },
    {
     "id": "D",
-    "text": "Fuel quantity computation."
+    "text": "Fuel quantity computation for the gauges."
    },
    {
     "id": "C",
@@ -2412,11 +2412,11 @@
   "options": [
    {
     "id": "A",
-    "text": "To replace all circuit breakers with touch-screen switches."
+    "text": "To replace all circuit breakers with touch-screen switches, controls, and displays."
    },
    {
     "id": "B",
-    "text": "To record flight data for accident investigation."
+    "text": "To record flight data for accident investigation after a crash."
    },
    {
     "id": "D",
@@ -2424,7 +2424,7 @@
    },
    {
     "id": "C",
-    "text": "To provide passenger entertainment content."
+    "text": "To provide passenger entertainment content in the cabin."
    }
   ],
   "correctOptionId": "D",
@@ -2480,7 +2480,7 @@
   "options": [
    {
     "id": "B",
-    "text": "All alerts are the same color; only the text differs."
+    "text": "All alerts are shown in the same color and place; only the text and wording differ on the screen."
    },
    {
     "id": "A",
@@ -2488,11 +2488,11 @@
    },
    {
     "id": "C",
-    "text": "Blue messages are the most urgent."
+    "text": "Blue messages are the most urgent of all the colors shown."
    },
    {
     "id": "D",
-    "text": "Warnings are shown only after landing."
+    "text": "Warnings are shown only after landing, shutdown, and parking."
    }
   ],
   "correctOptionId": "A",
@@ -2552,15 +2552,15 @@
    },
    {
     "id": "A",
-    "text": "Airspeed falling below a fixed value set on the ASI."
+    "text": "Airspeed falling below a fixed value set on the ASI dial for that aircraft, weight, and configuration."
    },
    {
     "id": "B",
-    "text": "The landing gear being retracted at low altitude."
+    "text": "The landing gear being retracted at low altitude, soon after takeoff, with flaps up."
    },
    {
     "id": "D",
-    "text": "Manifold pressure dropping below a set value."
+    "text": "Manifold pressure dropping below a set value in the climb."
    }
   ],
   "correctOptionId": "C",
@@ -2684,7 +2684,7 @@
   "options": [
    {
     "id": "A",
-    "text": "To move the component to the selected position."
+    "text": "To move the component to the selected position when ordered by the crew."
    },
    {
     "id": "D",
@@ -2692,11 +2692,11 @@
    },
    {
     "id": "B",
-    "text": "To record maintenance actions in the logbook."
+    "text": "To record maintenance actions in the logbook for the aircraft."
    },
    {
     "id": "C",
-    "text": "To increase hydraulic pressure when a component stalls."
+    "text": "To increase hydraulic pressure automatically when a component stalls or jams in its travel."
    }
   ],
   "correctOptionId": "D",
@@ -2752,11 +2752,11 @@
   "options": [
    {
     "id": "B",
-    "text": "The range in which the instrument itself is calibrated to be accurate."
+    "text": "The range in which the instrument itself is calibrated to be accurate and true in service."
    },
    {
     "id": "C",
-    "text": "The range used only during engine run-up checks."
+    "text": "The range used only during engine run-up checks on the ground."
    },
    {
     "id": "A",
@@ -2764,7 +2764,7 @@
    },
    {
     "id": "D",
-    "text": "A decorative standard required on all round gauges."
+    "text": "A decorative standard required on all round gauges and dials."
    }
   ],
   "correctOptionId": "A",

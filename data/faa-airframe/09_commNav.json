@@ -1436,11 +1436,11 @@
   "options": [
    {
     "id": "A",
-    "text": "A full three-dimensional position including altitude."
+    "text": "A full three-dimensional position including altitude and time."
    },
    {
     "id": "C",
-    "text": "No position at all until at least six satellites are received."
+    "text": "No position at all until at least six satellites are received in view."
    },
    {
     "id": "D",
@@ -1649,7 +1649,7 @@
   "options": [
    {
     "id": "A",
-    "text": "A ground station network that rebroadcasts corrected GPS signals to aircraft."
+    "text": "A ground station network that rebroadcasts corrected GPS signals to aircraft in flight."
    },
    {
     "id": "C",
@@ -1661,7 +1661,7 @@
    },
    {
     "id": "D",
-    "text": "A battery backup that keeps the GPS receiver running after an electrical failure."
+    "text": "A battery backup that keeps the GPS receiver running after an electrical failure in flight."
    }
   ],
   "correctOptionId": "C",
@@ -1788,15 +1788,15 @@
   "options": [
    {
     "id": "A",
-    "text": "The aircraft's indicated airspeed and heading."
+    "text": "The aircraft's indicated airspeed and heading from the instruments."
    },
    {
     "id": "B",
-    "text": "The flight plan route stored in the FMS."
+    "text": "The flight plan route stored in the FMS and GPS."
    },
    {
     "id": "C",
-    "text": "The number of occupants on board."
+    "text": "The number of occupants on board the aircraft."
    },
    {
     "id": "D",
@@ -1859,7 +1859,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Radar reflections for the ground primary radar to process."
+    "text": "Radar reflections for the ground primary radar to process and display."
    },
    {
     "id": "B",
@@ -2072,11 +2072,11 @@
   "options": [
    {
     "id": "B",
-    "text": "TCAS I commands evasive maneuvers and TCAS II only displays traffic."
+    "text": "TCAS I commands evasive maneuvers and TCAS II only displays traffic information."
    },
    {
     "id": "C",
-    "text": "A resolution advisory is issued by ATC, not by the TCAS computer."
+    "text": "A resolution advisory is issued by ATC, not by the TCAS computer on board."
    },
    {
     "id": "A",
@@ -2084,7 +2084,7 @@
    },
    {
     "id": "D",
-    "text": "Both systems issue identical advisories; only the display size differs."
+    "text": "Both systems issue identical advisories; only the display size and color differ."
    }
   ],
   "correctOptionId": "A",
@@ -2147,11 +2147,11 @@
    },
    {
     "id": "A",
-    "text": "The intruder aircraft's flight plan amendments filed with ATC."
+    "text": "The intruder aircraft's flight plan amendments filed with ATC and the FMS."
    },
    {
     "id": "C",
-    "text": "Direct voice communication with the intruder aircraft."
+    "text": "Direct voice communication with the intruder aircraft by radio."
    },
    {
     "id": "D",
@@ -2218,7 +2218,7 @@
    },
    {
     "id": "A",
-    "text": "A dipole antenna is a quarter-wave antenna fed at its base through the skin."
+    "text": "A dipole antenna is a quarter-wave antenna fed at its base through the aircraft skin."
    },
    {
     "id": "B",
@@ -2226,7 +2226,7 @@
    },
    {
     "id": "C",
-    "text": "A Marconi antenna must be mounted horizontally to match its polarization."
+    "text": "A Marconi antenna must be mounted horizontally to match its horizontal polarization."
    }
   ],
   "correctOptionId": "D",
@@ -2427,15 +2427,15 @@
   "options": [
    {
     "id": "B",
-    "text": "The radar may be tested at full power during refueling as long as the fuel caps are closed."
+    "text": "The radar may be tested at full power during refueling as long as the fuel caps are closed and the truck is bonded."
    },
    {
     "id": "C",
-    "text": "Any exterior paint may be used on the radome if it is applied thinly."
+    "text": "Any exterior paint may be used on the radome if it is applied thinly and evenly."
    },
    {
     "id": "D",
-    "text": "Radar radiation is harmless to personnel at any distance."
+    "text": "Radar radiation is harmless to personnel at any distance from the antenna."
    },
    {
     "id": "A",
