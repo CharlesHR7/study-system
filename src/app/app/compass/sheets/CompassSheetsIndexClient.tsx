@@ -11,14 +11,15 @@ import { ROUTES } from '@/lib/routes';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
-// Índice das FICHAS DE ESTUDO da Bússola (integração em lote, 1/dez/2026):
-// as 70 fichas produzidas na listagem v2, organizadas pela arquitetura da
-// própria listagem — Camada 1 nas quatro áreas universais, Camada 2
-// extensões de profundidade, Camada 3 mapas de avaliação, Camada 4
-// regulação por agência. Os corpos das fichas são EN (língua de produção);
-// o chrome da página segue o idioma da interface. As três fichas da EASA
-// (D-EASA01, D-EASA02, R-EASA01) NÃO entram — bloqueadas na importação do
-// Appendix I do Part-66.
+// Índice das FICHAS DE ESTUDO da Bússola (integração em lote, 1/dez/2026;
+// mini-lote EASA na mesma data): as 74 fichas produzidas (listagem v2
+// 73/73 + extensão R-EASA02), organizadas pela arquitetura da própria
+// listagem — Camada 1 nas quatro áreas universais, Camada 2 extensões de
+// profundidade, Camada 3 mapas de avaliação, Camada 4 regulação por
+// agência. Os corpos das fichas são EN (língua de produção); o chrome da
+// página segue o idioma da interface. As quatro fichas da EASA
+// (D-EASA01, D-EASA02, R-EASA01, R-EASA02) entraram no mini-lote depois
+// da importação do Appendix I do Part-66.
 const LAYER_KEYS: Record<number, DictKey> = {
   1: 'cpSheetsLayer1',
   2: 'cpSheetsLayer2',
