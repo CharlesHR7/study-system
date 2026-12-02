@@ -1,0 +1,2274 @@
+[
+ {
+  "id": "AV-SP-050-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the Piper Seneca data used in the weight and balance chapter, the CG range is (+80.7 in) to (+94.6 in) at 2,780 lb and (+86.4 in) to (+94.6 in) at 4,000 lb. As loaded weight increases toward maximum, the CG range changes because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aft limit moves forward while the forward limit stays fixed at every weight"
+   },
+   {
+    "id": "B",
+    "text": "both limits move aft by the same amount, so the range width is unchanged"
+   },
+   {
+    "id": "C",
+    "text": "the forward limit moves forward toward the nose, so the range gets larger"
+   },
+   {
+    "id": "D",
+    "text": "the forward limit moves aft while the aft limit stays in the same place"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "FAA-H-8083-30B, Chapter 6 — CG Range",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The chapter states that as the loaded weight increases the forward CG limit moves aft (80.7 in at 2,780 lb rising to 86.4 in at 4,000 lb) while the aft limit stays at 94.6 in: 'The range gets smaller because of the forward limit moving back, while the aft limit stays in the same place.' The limits between the quoted weights vary in a straight line.",
+   "whyOthersAreWrong": {
+    "A": "The aft limit is 94.6 in at both weights; it does not move.",
+    "B": "The two limits do not move together — only the forward limit changes, so the width shrinks from 13.9 in to 8.2 in.",
+    "C": "The forward limit moves aft, not forward, and the range narrows rather than growing."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A retractable-gear airplane's data states 'moment change due to gear retracting: -32 in-lb'. At a loaded weight of 3,500 lb, retracting the gear moves the CG by",
+  "options": [
+   {
+    "id": "A",
+    "text": "0.009 in forward"
+   },
+   {
+    "id": "B",
+    "text": "0.09 in forward"
+   },
+   {
+    "id": "C",
+    "text": "0.009 in aft"
+   },
+   {
+    "id": "D",
+    "text": "0.9 in aft"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "FAA-H-8083-30B, Chapter 6 — CG Range",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "CG shift = moment change ÷ loaded weight = 32 in-lb ÷ 3,500 lb = 0.0091 in, rounded to 0.009 in in the chapter's own worked example. The moment change is negative (a reduction in total moment), so the CG moves forward.",
+   "whyOthersAreWrong": {
+    "B": "0.09 in is ten times too large; 32 ÷ 3,500 = 0.0091, not 0.091.",
+    "C": "The size is right but the direction is wrong: a negative moment change moves the CG forward, not aft.",
+    "D": "Both the size (100 times too large) and the direction are wrong."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A TCDS lists the empty weight CG range as 'None' for an airplane. After a repair that changes weight and balance, the mechanic must",
+  "options": [
+   {
+    "id": "A",
+    "text": "take no further action, because an EWCG range of 'None' means the manufacturer has certified that any loading is acceptable"
+   },
+   {
+    "id": "B",
+    "text": "perform a check to determine whether any combination of legal loading can move the CG outside its forward or aft limits"
+   },
+   {
+    "id": "C",
+    "text": "only reweigh the airplane; loading checks are never required when no EWCG range is published in the TCDS"
+   },
+   {
+    "id": "D",
+    "text": "restrict the airplane to flights with minimum fuel and no passengers until the next annual inspection"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Empty Weight Center of Gravity (EWCG) Range",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The chapter explains that if the EWCG falls within a published EWCG range, no fore-and-aft adverse-loading check is needed because legal loading cannot put the CG out of limits. But 'if the TCDS lists the EWCG range as None (and most of them do), a check must be made to determine whether it is possible by any combination of legal loading to cause the aircraft CG to move outside of either its forward or aft limits.'",
+   "whyOthersAreWrong": {
+    "A": "'None' means no range is published, not that limits are waived — the operating CG limits still apply.",
+    "C": "Reweighing alone does not discharge the duty; the adverse-loading check is exactly what is required in this case.",
+    "D": "No such restriction appears in the chapter; the required action is the loading check."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A large airplane's CG is at station 218.0 in. The leading edge of the mean aerodynamic chord (LEMAC) is at station 190.0 in and the MAC is 80.0 in long. The CG expressed in percent MAC is",
+  "options": [
+   {
+    "id": "A",
+    "text": "12.8 % MAC"
+   },
+   {
+    "id": "B",
+    "text": "28.0 % MAC"
+   },
+   {
+    "id": "C",
+    "text": "35.0 % MAC"
+   },
+   {
+    "id": "D",
+    "text": "114.7 % MAC"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Weight & Balance for Large Airplanes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "% MAC = (CG − LEMAC) ÷ MAC × 100. Distance of the CG behind LEMAC = 218.0 − 190.0 = 28.0 in. Then 28.0 ÷ 80.0 = 0.35, so the CG is at 35.0 % MAC — the chapter's stated conversion procedure: identify the CG in inches, identify LEMAC, subtract, and divide by the MAC length.",
+   "whyOthersAreWrong": {
+    "A": "12.8% comes from dividing 28 by the CG station (218) instead of by the MAC length.",
+    "B": "28.0 is the distance behind LEMAC in inches, not a percentage — it still must be divided by the 80 in MAC.",
+    "D": "114.7% comes from dividing the CG station by LEMAC (218 ÷ 190) instead of subtracting LEMAC and dividing by the MAC length; a CG inside the chord must fall between 0% and 100% MAC."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is loaded to its maximum zero fuel weight. Any additional weight loaded above that value must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "fuel in the fuel tanks"
+   },
+   {
+    "id": "B",
+    "text": "baggage in the aft compartment"
+   },
+   {
+    "id": "C",
+    "text": "passengers, provided the CG stays in range"
+   },
+   {
+    "id": "D",
+    "text": "cargo secured over the wing centre section"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Weight & Balance Terminology",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Maximum zero fuel weight is 'the heaviest weight an aircraft can be loaded to without having any usable fuel in the fuel tanks. Any weight loaded above this value must be in the form of fuel.'",
+   "whyOthersAreWrong": {
+    "B": "Baggage is part of the zero-fuel load; adding it would exceed the maximum zero fuel weight.",
+    "C": "Passengers are also part of the zero-fuel load and cannot be added above the limit.",
+    "D": "Cargo weight counts toward zero fuel weight regardless of where it is secured."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft with an empty weight of 3,100 lb is certificated with a maximum weight of 3,950 lb in the normal category and 3,700 lb in the utility category. Its useful loads are",
+  "options": [
+   {
+    "id": "A",
+    "text": "850 lb normal and 850 lb utility"
+   },
+   {
+    "id": "B",
+    "text": "600 lb normal and 850 lb utility"
+   },
+   {
+    "id": "C",
+    "text": "3,950 lb normal and 3,700 lb utility"
+   },
+   {
+    "id": "D",
+    "text": "850 lb normal and 600 lb utility"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Weight & Balance Terminology",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Useful load = maximum allowable gross weight − empty weight. Normal: 3,950 − 3,100 = 850 lb. Utility: 3,700 − 3,100 = 600 lb. These are the chapter's own figures, illustrating that an aircraft certificated in both categories can have two useful loads.",
+   "whyOthersAreWrong": {
+    "A": "The utility useful load is reduced because the utility maximum weight is lower; it is 600 lb, not 850 lb.",
+    "B": "The two results are reversed: the higher maximum weight (normal) gives the higher useful load.",
+    "C": "Those are the maximum weights themselves, not useful loads — the empty weight must be subtracted."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a forward adverse-loaded CG check, the fuel tank is located behind the forward CG limit. The correct treatment of the fuel is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "leave the tank completely empty, like every other item behind the limit"
+   },
+   {
+    "id": "B",
+    "text": "show minimum fuel in the tank, because the aircraft cannot fly without fuel"
+   },
+   {
+    "id": "C",
+    "text": "fill the tank to capacity so the check is conservative"
+   },
+   {
+    "id": "D",
+    "text": "show the fuel at the standard passenger weight of 170 lb"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Adverse-Loaded CG Checks",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In a forward check all useful load in front of the forward limit is loaded and everything behind it is left empty — with one exception: 'If the fuel tank is located behind the forward CG limit, it cannot be left empty because the aircraft cannot fly without fuel. In this case, an amount of fuel is accounted for, which is known as minimum fuel.'",
+   "whyOthersAreWrong": {
+    "A": "The empty-tank rule applies to seats and baggage behind the limit, but fuel is the stated exception.",
+    "C": "Full fuel behind the limit would defeat the purpose of the forward check, which seeks the most forward CG any legal loading can produce.",
+    "D": "170 lb is the standard crew/passenger weight, not a fuel quantity; minimum fuel is computed from engine METO horsepower for piston aircraft."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "C of G design limits and range - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.1",
+    "title": "C of G design limits and range - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an aft adverse-loaded CG check, the pilot's seat is in front of the aft CG limit, and the front seats are adjustable from 82 in to 88 in. The check must be run with",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pilot's seat left empty, like all other items in front of the aft limit"
+   },
+   {
+    "id": "B",
+    "text": "the pilot included, seated at the 82 in (forward) position"
+   },
+   {
+    "id": "C",
+    "text": "the pilot included, seated at the 88 in (aft) position"
+   },
+   {
+    "id": "D",
+    "text": "two pilots included, one at 82 in and one at 88 in"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "TP 14038E SPE 5.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.1",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Adverse-Loaded CG Checks",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The chapter states that in the aft check all items behind the aft limit are loaded and items in front are left empty, but 'even though the pilot's seat will be in front of the aft CG limit, the pilot's seat cannot be left empty' — an aircraft cannot fly without a pilot. Adjustable seats are shown at their worst-case position for the check being run: the chapter's example uses 82 in for the forward check and 88 in for the aft check.",
+   "whyOthersAreWrong": {
+    "A": "The pilot is the stated exception to leaving forward items empty.",
+    "B": "82 in is the position used for the forward check; the aft check uses the aft-most position, 88 in.",
+    "D": "Only one pilot is required, placed at the aft position for this check."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Three weights rest on a plank whose datum is at the left end: 40 lb at 20 in, 60 lb at 50 in and 100 lb at 80 in. The CG of the arrangement is at",
+  "options": [
+   {
+    "id": "A",
+    "text": "59.0 in"
+   },
+   {
+    "id": "B",
+    "text": "50.0 in"
+   },
+   {
+    "id": "C",
+    "text": "63.3 in"
+   },
+   {
+    "id": "D",
+    "text": "118.0 in"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Procedures for Weighing an Aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Moments: 40 × 20 = 800 in-lb; 60 × 50 = 3,000 in-lb; 100 × 80 = 8,000 in-lb. Total moment = 11,800 in-lb. Total weight = 200 lb. CG = total moment ÷ total weight = 11,800 ÷ 200 = 59.0 in from the datum.",
+   "whyOthersAreWrong": {
+    "B": "50.0 in is the simple average of the three arms, which ignores that the weights differ.",
+    "C": "63.3 in results from an arithmetic slip in the moment sum; the correct total moment is 11,800 in-lb.",
+    "D": "118.0 in comes from dividing the total moment by 100 lb instead of the 200 lb total weight."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A forward adverse-loaded CG check is being performed on a piston-engine aircraft whose engine has a METO rating of 240 hp. The minimum fuel to be shown for the check is",
+  "options": [
+   {
+    "id": "A",
+    "text": "20 lb"
+   },
+   {
+    "id": "B",
+    "text": "40 lb"
+   },
+   {
+    "id": "C",
+    "text": "240 lb"
+   },
+   {
+    "id": "D",
+    "text": "120 lb"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Minimum Fuel",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For weight and balance purposes, minimum fuel is no more than the quantity needed for one-half hour at rated maximum continuous power. The chapter's shortcut: 'determine the number of pounds of the minimum fuel by dividing the METO hp by 2.' So 240 ÷ 2 = 120 lb. (Check by volume: 1/12 gal per METO hp = 20 gal × 6 lb/gal = 120 lb.)",
+   "whyOthersAreWrong": {
+    "A": "20 is the minimum fuel in gallons (240 ÷ 12), not in pounds — at 6 lb/gal it weighs 120 lb.",
+    "B": "40 lb would correspond to a 80 hp engine under the METO ÷ 2 rule.",
+    "C": "240 lb is the un-divided METO figure; the half-hour rule requires dividing by 2."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An 8 lb unit mounted forward of the datum at an arm of -40 in is removed from an aircraft. The change in total moment caused by the removal is",
+  "options": [
+   {
+    "id": "A",
+    "text": "-320 in-lb"
+   },
+   {
+    "id": "B",
+    "text": "+320 in-lb"
+   },
+   {
+    "id": "C",
+    "text": "-48 in-lb"
+   },
+   {
+    "id": "D",
+    "text": "+48 in-lb"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Weight & Balance Terminology",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Moment change = weight change × arm. Removal is a negative weight change (-8 lb) and the arm is negative (-40 in): (-8) × (-40) = +320 in-lb. The chapter's sign rules state it directly: 'Weight being removed forward of the datum produces a positive moment (-weight, -arm)' — the product of two like (negative) signs is positive.",
+   "whyOthersAreWrong": {
+    "A": "-320 in-lb would be the moment change for installing (+8 lb) the unit forward of the datum, not removing it.",
+    "C": "-48 in-lb comes from subtracting the arm from the weight instead of multiplying.",
+    "D": "+48 in-lb has the right sign idea but comes from adding 40 + 8 rather than multiplying weight by arm."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A nosewheel airplane has its datum 128 in forward of the main-wheel weighing points (D = 128). The nosewheel reaction is 340 lb (F), the wheelbase is 78 in (L) and the total weight is 2,006 lb (W). Using CG = D - (F x L) / W, the EWCG is at",
+  "options": [
+   {
+    "id": "A",
+    "text": "114.8 in"
+   },
+   {
+    "id": "B",
+    "text": "13.2 in"
+   },
+   {
+    "id": "C",
+    "text": "101.6 in"
+   },
+   {
+    "id": "D",
+    "text": "141.2 in"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "FAA-H-8083-30B, Chapter 6 — EWCG Formulas",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "This is Formula 1, for nosewheel airplanes with the datum forward of the main wheels. (F × L) ÷ W = (340 × 78) ÷ 2,006 = 26,520 ÷ 2,006 = 13.2 in. CG = D − 13.2 = 128 − 13.2 = 114.8 in aft of the datum — the chapter's worked result, which also places the CG 13.2 in forward of the main wheels.",
+   "whyOthersAreWrong": {
+    "B": "13.2 in is only the (F × L) ÷ W term; it must still be subtracted from D = 128 in.",
+    "C": "101.6 in results from subtracting the term twice (128 − 13.2 − 13.2).",
+    "D": "141.2 in comes from adding the term to D instead of subtracting it, as Formula 1 requires."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which of the following is an acceptable fuel condition in which to weigh an aircraft to determine its empty weight?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tanks partially full, with the quantity estimated from the fuel gauges in the cockpit"
+   },
+   {
+    "id": "B",
+    "text": "Tanks at one-half capacity, provided the same amount is in each tank"
+   },
+   {
+    "id": "C",
+    "text": "Tanks completely full, with the weight of the usable fuel mathematically subtracted afterwards"
+   },
+   {
+    "id": "D",
+    "text": "Whatever fuel happens to be aboard, provided the amount is noted on the weighing form"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Preparing an Aircraft for Weighing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The chapter lists three acceptable conditions: no fuel at all (residual fuel then added mathematically), fuel drained in the manufacturer's manner so only unusable fuel remains, or tanks completely full with the usable fuel weight subtracted mathematically. It warns: 'Never weigh an aircraft with fuel tanks partially full, because it will be impossible to determine exactly how much fuel to account for.'",
+   "whyOthersAreWrong": {
+    "A": "A partial quantity read from gauges cannot be determined exactly, which is why the chapter prohibits it.",
+    "B": "Half-full tanks are still partially full; symmetry between tanks does not make the quantity exactly known.",
+    "D": "Empty weight by definition includes only residual (unusable) fuel, so arbitrary fuel aboard invalidates the weighing."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is weighed with 100 gal of avgas in the tanks. A hydrometer check shows the fuel actually weighs 5.9 lb/gal, but the technician accounts for it at the standard 6.0 lb/gal. The resulting error in the computed empty weight is",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 lb"
+   },
+   {
+    "id": "B",
+    "text": "59 lb"
+   },
+   {
+    "id": "C",
+    "text": "100 lb"
+   },
+   {
+    "id": "D",
+    "text": "10 lb"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Hydrometer",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Actual fuel weight = 100 × 5.9 = 590 lb. Weight subtracted at the standard value = 100 × 6.0 = 600 lb. The technician subtracts 10 lb too much, so the computed empty weight is in error by 10 lb. The chapter gives this exact scenario: on a hot day avgas may weigh 5.85-5.9 lb/gal, and 'if 100 gallons of fuel were involved' the standard weight cannot be assumed.",
+   "whyOthersAreWrong": {
+    "A": "1 lb would be the error for only 10 gal; the per-gallon error of 0.1 lb applies to all 100 gal.",
+    "B": "59 lb confuses the per-gallon weight (5.9) with the total error.",
+    "C": "100 lb would require a full 1 lb/gal error, ten times the actual 0.1 lb/gal difference."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An older aircraft certificated under CAR part 3, whose empty weight does not include engine lubricating oil, is to be weighed. Draining the oil is impractical. The correct procedure is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "weigh it with whatever oil happens to be aboard and make no correction, since oil is negligible in the empty weight"
+   },
+   {
+    "id": "B",
+    "text": "fill the reservoir to the specified level, compute the oil weight at 7.5 lb/gal and subtract it, then add back the undrainable oil from NOTE 1 of the TCDS"
+   },
+   {
+    "id": "C",
+    "text": "compute the oil at 6.7 lb/gal, the standard weight of turbine fuel, and add it to the scale readings"
+   },
+   {
+    "id": "D",
+    "text": "remove the oil filter and sump plug, drain the oil overnight and treat whatever remains in the engine as usable fuel"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Preparing an Aircraft for Weighing",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The chapter states: 'If it is impractical to drain the oil, the reservoir can be filled to the specified level and the weight of the oil computed at 7.5 lb/gal. Then its weight and moment are subtracted from the weight and moment of the aircraft as weighed. The amount and arm of the undrainable oil are found in NOTE 1 of the TCDS, and this must be added to the empty weight.'",
+   "whyOthersAreWrong": {
+    "A": "Because this aircraft's empty weight excludes oil, leaving it uncorrected would overstate the empty weight.",
+    "C": "6.7 lb/gal is the standard weight of turbine fuel, not oil (7.5 lb/gal), and the oil must be subtracted, not added.",
+    "D": "The undrainable remainder is part of empty weight, but it is accounted for from TCDS NOTE 1 — it has nothing to do with fuel."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-050-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "WEIGHT AND BALANCE",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Weighing procedures and calculations - Knowledge and application",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "WEIGHT AND BALANCE"
+   },
+   {
+    "code": "5.2",
+    "title": "Weighing procedures and calculations - Knowledge and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A skid-equipped helicopter is to be weighed on floor scales, but with the skids resting directly on the scales it is impossible to know exactly where the weight transfers to the scale. The chapter's solution is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "weigh the helicopter three times, repositioning it on the scales each time, and average the results"
+   },
+   {
+    "id": "B",
+    "text": "use the midpoint of the skid's contact length as the arm and note the assumption on the report"
+   },
+   {
+    "id": "C",
+    "text": "place a piece of pipe between the skid and the scale, so the centre of the pipe is the known transfer point"
+   },
+   {
+    "id": "D",
+    "text": "lift the helicopter by its rotor head and hang it from a single load cell over the scale"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "TP 14038E SPE 5.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "5.2",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Weighing Points",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Under 'Weighing Points' the chapter explains that weight normally transfers through the centre of an axle or jack pad, but a skid contacts the whole top of the scale. 'In such a case, place a piece of pipe between the skid and the scale, and the center of the pipe will now be the known point of weight transfer.'",
+   "whyOthersAreWrong": {
+    "A": "Averaging repeated readings does not fix an unknown transfer point; every reading carries the same arm error.",
+    "B": "The chapter does not sanction an assumed midpoint — it prescribes the pipe so the point is actually known.",
+    "D": "Suspending the aircraft is the unrealistic two-hook method the chapter rejects for finding the CG."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In some light single-engine aircraft, a truss fuselage frame is not welded steel tubing. The chapter describes these frames as",
+  "options": [
+   {
+    "id": "A",
+    "text": "magnesium alloy castings joined together by friction stir welding along the longerons"
+   },
+   {
+    "id": "B",
+    "text": "aluminum alloy, riveted or bolted into one piece, with cross-bracing by solid rods or tubes"
+   },
+   {
+    "id": "C",
+    "text": "wooden longerons and formers covered with a plywood stressed skin"
+   },
+   {
+    "id": "D",
+    "text": "carbon fibre tubes bonded together into a single shell structure"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Truss-Type",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "While the truss-framed fuselage is 'usually constructed of steel tubing welded together', the chapter adds: 'In some aircraft, principally the light, single-engine models, truss fuselage frames may be constructed of aluminum alloy and may be riveted or bolted into one piece, with cross-bracing achieved by using solid rods or tubes.' The truss itself is generally covered with fabric.",
+   "whyOthersAreWrong": {
+    "A": "Friction stir welding is mentioned in the chapter for semimonocoque assembly, not for light-aircraft truss frames.",
+    "C": "Wood-and-plywood describes early or Mosquito-type construction, not the aluminum truss variant described here.",
+    "D": "A bonded single shell describes monocoque composite construction, not a truss frame."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In true monocoque construction, the heaviest formers and bulkheads are located",
+  "options": [
+   {
+    "id": "A",
+    "text": "evenly spaced along the fuselage at equal intervals, regardless of the loads carried at each station"
+   },
+   {
+    "id": "B",
+    "text": "only at the nose and tail sections, where the fuselage sections are joined together"
+   },
+   {
+    "id": "C",
+    "text": "wherever the skin is thinnest, to make up locally for its lower strength"
+   },
+   {
+    "id": "D",
+    "text": "at intervals where concentrated loads are carried and where fittings attach other units such as wings, powerplants and stabilizers"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Monocoque Type",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The chapter states that formers, frame assemblies and bulkheads give the monocoque fuselage its shape, and 'the heaviest of these structural members are located at intervals to carry concentrated loads and at points where fittings are used to attach other units such as wings, powerplants, and stabilizers.' With no other bracing present, the skin must carry the primary stresses.",
+   "whyOthersAreWrong": {
+    "A": "Spacing follows load, not a uniform interval — the heaviest members go where concentrated loads enter the structure.",
+    "B": "Wing, powerplant and stabilizer attachments occur along the fuselage, not only at its ends.",
+    "C": "Member size is set by concentrated loads and attachment points, not by local skin thickness."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A key structural advantage of the semimonocoque fuselage, stated in the chapter, is that",
+  "options": [
+   {
+    "id": "A",
+    "text": "loads are spread among the internal members and the skin, so no single piece is failure critical and the fuselage can withstand considerable damage and still hold together"
+   },
+   {
+    "id": "B",
+    "text": "the skin carries no load at all, so damage to the skin is never structural and needs no repair"
+   },
+   {
+    "id": "C",
+    "text": "it needs no periodic inspection in service because a structure of this type cannot fatigue"
+   },
+   {
+    "id": "D",
+    "text": "any one longeron can be removed in service without any effect on the strength of the remaining structure"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Semimonocoque Type",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'Spreading loads among these structures and the skin means no single piece is failure critical. This means that a semimonocoque fuselage, because of its stressed-skin construction, may withstand considerable damage and still be strong enough to hold together.' Individually none of the components is strong enough; combined, with the skin carrying part of the load, they form a strong, rigid framework.",
+   "whyOthersAreWrong": {
+    "B": "The chapter is explicit that 'the metal skin or covering carries part of the load' in semimonocoque construction.",
+    "C": "Pressurized semimonocoque fuselages in particular undergo extensive periodic inspections for fatigue damage.",
+    "D": "Load sharing is not a licence to remove structure; longerons help the skin support primary bending loads."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Regarding fuselage construction in sections, the chapter states that",
+  "options": [
+   {
+    "id": "A",
+    "text": "all fuselages are built as a single section, because joints between sections would weaken the structure"
+   },
+   {
+    "id": "B",
+    "text": "large aircraft use fewer sections than small aircraft because their thicker skins need fewer joints"
+   },
+   {
+    "id": "C",
+    "text": "small aircraft fuselages are generally made in two or three sections, while larger aircraft may have six sections or more"
+   },
+   {
+    "id": "D",
+    "text": "sections are used only on truss fuselages and are never used on semimonocoque fuselages"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Semimonocoque Type",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'Fuselages are generally constructed in two or more sections. On small aircraft, they are generally made in two or three sections, while larger aircraft may be made up of as many as six sections or more before being assembled.'",
+   "whyOthersAreWrong": {
+    "A": "The chapter says fuselages are generally built in two or more sections, not one.",
+    "B": "The count runs the other way: larger aircraft use more sections, up to six or more.",
+    "D": "The statement appears in the semimonocoque discussion and applies to fuselages generally."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pressurization affects fuselage structure design and inspection mainly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin air is heavier than the outside air at altitude and adds significantly to the gross weight"
+   },
+   {
+    "id": "B",
+    "text": "the pressure differential carries the bending loads, removing the need for longerons and stringers"
+   },
+   {
+    "id": "C",
+    "text": "pressurized aircraft are therefore built as pure monocoque structures with no longitudinal members"
+   },
+   {
+    "id": "D",
+    "text": "pressure cycling on each flight causes metal fatigue, so pressurized fuselages undergo extensive periodic inspections"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Pressurization",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'In addition to withstanding the difference in pressure between the air inside and outside the cabin, cycling from unpressurized to pressurized and back again on each flight causes metal fatigue.' For this reason 'pressurized fuselage structures undergo extensive periodic inspections', and nearly all pressurized aircraft are semimonocoque in design. Rounded window and door openings were also developed to avoid weak areas where cracks could form.",
+   "whyOthersAreWrong": {
+    "A": "The structural issue is the pressure differential and its cycling, not the weight of the cabin air.",
+    "B": "Pressurization adds stress and design complexity; it does not remove the longitudinal members.",
+    "C": "The chapter says nearly all pressurized aircraft are semimonocoque, not pure monocoque."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wing construction is based on three fundamental designs: monospar, multispar and box beam. The chapter notes that air transport category aircraft often utilize",
+  "options": [
+   {
+    "id": "A",
+    "text": "the box beam design"
+   },
+   {
+    "id": "B",
+    "text": "the monospar design"
+   },
+   {
+    "id": "C",
+    "text": "a wire-braced biplane arrangement"
+   },
+   {
+    "id": "D",
+    "text": "a wooden truss spar design"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Wing Structure",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "After listing the three fundamental designs — monospar, multispar and box beam — the chapter states: 'Air transport category aircraft often utilize box beam wing construction.' The box beam is illustrated in Figure 1-24.",
+   "whyOthersAreWrong": {
+    "B": "The strict monospar wing, with only one main longitudinal member, is described as not common.",
+    "C": "Wire bracing belongs to early externally braced wings, not to transport-category box beam construction.",
+    "D": "Wooden spars are shown as historical/light-aircraft examples, not the transport-category practice cited."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an I-beam wing spar, the caps and the web are",
+  "options": [
+   {
+    "id": "A",
+    "text": "the caps are the vertical section and the web is the part that joins the spar to each rib"
+   },
+   {
+    "id": "B",
+    "text": "both caps are on the same (upper) side of the web, so the section resists torsion only"
+   },
+   {
+    "id": "C",
+    "text": "the top and bottom are the caps and the vertical section is the web, which forms the principal depth portion of the spar"
+   },
+   {
+    "id": "D",
+    "text": "the web is a diagonal brace member between the ribs and the caps run chordwise"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Wing Spars",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'In an I-beam spar, the top and bottom of the I-beam are called the caps and the vertical section is called the web. The entire spar can be extruded from one piece of metal but often it is built up from multiple extrusions or formed angles. The web forms the principal depth portion of the spar.'",
+   "whyOthersAreWrong": {
+    "A": "The caps are horizontal (top and bottom); the web is the vertical section — the statement reverses them.",
+    "B": "The caps are on opposite sides of the web, top and bottom, forming the I section.",
+    "D": "Spar members run spanwise, not chordwise, and the web is the vertical plate, not a diagonal."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Jury struts are the short, nearly vertical supports found on wing struts that attach to the wing a great distance from the fuselage. Their purpose is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "carry the main landing gear loads from the wing into the fuselage structure"
+   },
+   {
+    "id": "B",
+    "text": "subdue strut movement and oscillation caused by the air flowing around the strut in flight"
+   },
+   {
+    "id": "C",
+    "text": "provide an extra vent path for fuel vapour along the outside of the strut"
+   },
+   {
+    "id": "D",
+    "text": "allow the wing to be folded back for hangar storage on small aircraft"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Wing Structure",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'Short, nearly vertical supports called jury struts are found on struts that attach to the wings a great distance from the fuselage. This serves to subdue strut movement and oscillation caused by the air flowing around the strut in flight.' Struts and their attach fittings often have fairings to reduce drag.",
+   "whyOthersAreWrong": {
+    "A": "Landing loads are carried by the wing spar structure and landing gear, not by jury struts.",
+    "C": "Jury struts are structural supports on the strut; they have no fuel-system function.",
+    "D": "Nothing in the chapter connects jury struts with wing folding."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Of the three most common types of wooden wing ribs — plywood web, lightened plywood web and truss type — the chapter identifies the truss type as",
+  "options": [
+   {
+    "id": "A",
+    "text": "the weakest of the three, used only in lightly loaded nose ribs where loads are negligible"
+   },
+   {
+    "id": "B",
+    "text": "the simplest to construct and therefore the most common on metal-spar aircraft"
+   },
+   {
+    "id": "C",
+    "text": "obsolete, and no longer permitted on any certificated aircraft still in service"
+   },
+   {
+    "id": "D",
+    "text": "the most efficient because it is strong and lightweight, but also the most complex to construct"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Wing Ribs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'The three most common types of wooden ribs are the plywood web, the lightened plywood web, and the truss types. Of these three, the truss type is the most efficient because it is strong and lightweight, but it is also the most complex to construct.' Wood ribs are usually made from spruce and carry a rib cap (cap strip) around the perimeter.",
+   "whyOthersAreWrong": {
+    "A": "The truss rib is praised for strength with light weight — the opposite of weakest.",
+    "B": "It is the most complex to construct, not the simplest.",
+    "C": "The chapter presents it as a current, efficient type, not an obsolete or prohibited one."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a conventional empennage, the fixed and movable surfaces are",
+  "options": [
+   {
+    "id": "A",
+    "text": "fixed: horizontal and vertical stabilizers; movable: a rudder at the aft edge of the vertical stabilizer and an elevator at the aft edge of the horizontal stabilizer"
+   },
+   {
+    "id": "B",
+    "text": "fixed: rudder and elevator; movable: the horizontal and vertical stabilizers, which are hinged as complete surfaces"
+   },
+   {
+    "id": "C",
+    "text": "fixed: vertical stabilizer only; movable: rudder, elevator and the complete horizontal stabilizer"
+   },
+   {
+    "id": "D",
+    "text": "fixed: horizontal stabilizer only; movable: rudder together with the complete vertical stabilizer"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Empennage",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'The fixed surfaces are the horizontal stabilizer and vertical stabilizer. The movable surfaces are usually a rudder located at the aft edge of the vertical stabilizer and an elevator located at the aft edge of the horizontal stabilizer.' Stabilizer structure is very similar to wing construction, using spars, ribs, stringers and skin performing the same functions.",
+   "whyOthersAreWrong": {
+    "B": "This reverses the two groups: the stabilizers are the fixed surfaces.",
+    "C": "The horizontal stabilizer is also a fixed surface, and neither stabilizer is movable.",
+    "D": "The vertical stabilizer is fixed; only the rudder hinged to it moves."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Aircraft structures - Fixed wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.1",
+    "title": "Aircraft structures - Fixed wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A nacelle on a multiengine aircraft may be located",
+  "options": [
+   {
+    "id": "A",
+    "text": "only in the nose of the aircraft, ahead of the flight deck"
+   },
+   {
+    "id": "B",
+    "text": "only underneath the fuselage centre section, between the wings"
+   },
+   {
+    "id": "C",
+    "text": "built into the wings or attached to the fuselage at the empennage"
+   },
+   {
+    "id": "D",
+    "text": "only inside the wing root, within the fuel tank structure"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "TP 14038E SPE 8.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.1",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Nacelles",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Nacelles are streamlined enclosures used primarily to house the engine and its components, presenting a round or elliptical profile to the wind to reduce aerodynamic drag. 'On most single-engine aircraft, the engine and nacelle are at the forward end of the fuselage. On multiengine aircraft, engine nacelles are built into the wings or attached to the fuselage at the empennage (tail section).'",
+   "whyOthersAreWrong": {
+    "A": "The nose location describes most single-engine aircraft, not the multiengine locations asked for.",
+    "B": "An underslung centre-section position is not one of the locations the chapter gives.",
+    "D": "A nacelle houses an engine and its components; it is not located inside a fuel tank."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Helicopter fuselages and tail booms are often of which construction, and what material are firewalls and engine decks usually made of?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pure monocoque wooden shells; firewalls and engine decks are usually made of magnesium alloy"
+   },
+   {
+    "id": "B",
+    "text": "Truss-type or semimonocoque stressed-skin structures; firewalls and engine decks are usually stainless steel"
+   },
+   {
+    "id": "C",
+    "text": "Fabric-covered steel tube only; firewalls and engine decks are usually plywood"
+   },
+   {
+    "id": "D",
+    "text": "Box beam structures throughout; firewalls and engine decks are usually aluminum honeycomb"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Helicopter Structures",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'As with fixed-wing aircraft, helicopter fuselages and tail booms are often truss-type or semimonocoque structures of stress-skin design. Steel and aluminum tubing, formed aluminum, and aluminum skin are commonly used... Firewalls and engine decks are usually stainless steel.' Modern designs also make increasing use of advanced composites.",
+   "whyOthersAreWrong": {
+    "A": "Wood monocoque shells and magnesium firewalls are not what the chapter describes; the heat-exposed decks are stainless steel.",
+    "C": "Fabric-covered tube is only one historical form; the chapter gives truss or semimonocoque stressed-skin as the common construction.",
+    "D": "Box beam is a wing construction design in this chapter, not the stated helicopter fuselage form."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which statement about helicopter airframes is correct according to the chapter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The helicopter airframe consists of the fuselage, wings, stabilizers, flight control surfaces and landing gear, the same five units as a fixed-wing airframe"
+   },
+   {
+    "id": "B",
+    "text": "Helicopter rotors are considered part of the engine installation, in the same way as an airplane propeller is"
+   },
+   {
+    "id": "C",
+    "text": "The tail rotor forms part of the airframe only on helicopters fitted with two main rotors, and is otherwise part of the drive system"
+   },
+   {
+    "id": "D",
+    "text": "The helicopter airframe consists of the fuselage, main rotor and related gearbox, tail rotor (on single-main-rotor helicopters) and landing gear — and the rotors are part of the airframe because they are rotating wings"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "FAA-H-8083-31B, Chapter 1 — General",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'Helicopter airframes consist of the fuselage, main rotor and related gearbox, tail rotor (on helicopters with a single main rotor), and the landing gear.' And: 'the rotors of a helicopter are considered part of the airframe since they are actually rotating wings. By contrast, propellers and rotating airfoils of an engine on an airplane are not considered part of the airframe.'",
+   "whyOthersAreWrong": {
+    "A": "That five-unit list is the fixed-wing airframe; the helicopter list is fuselage, main rotor and gearbox, tail rotor and landing gear.",
+    "B": "The chapter draws the opposite contrast: helicopter rotors are airframe, airplane propellers are not.",
+    "C": "The tail rotor belongs to the airframe of single-main-rotor helicopters, which are the ones that have a tail rotor."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Regarding helicopter landing gear, the chapter states that",
+  "options": [
+   {
+    "id": "A",
+    "text": "a helicopter's landing gear can be a set of tubular metal skids, although many helicopters have wheeled gear, some of it retractable"
+   },
+   {
+    "id": "B",
+    "text": "all helicopters use retractable wheeled landing gear, and skid gear is no longer used"
+   },
+   {
+    "id": "C",
+    "text": "skid gear is found only on helicopters that operate from water or snow"
+   },
+   {
+    "id": "D",
+    "text": "wheeled gear on helicopters is always fixed in place and can never be made retractable"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Landing Gear or Skids",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'As mentioned, a helicopter's landing gear can be simply a set of tubular metal skids. Many helicopters do have landing gear with wheels, some retractable.'",
+   "whyOthersAreWrong": {
+    "B": "Skid gear is common, so retractable wheels are not universal.",
+    "C": "Skids are a general landing-gear form, not a water-operation specialty.",
+    "D": "The chapter expressly notes that some wheeled helicopter gear is retractable."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a rigid rotor system, the rotor blades",
+  "options": [
+   {
+    "id": "A",
+    "text": "are attached by a teetering hinge at the blade attach point so that one blade flaps up as the other flaps down"
+   },
+   {
+    "id": "B",
+    "text": "are free to drag and flap on separate hinges, with dampers fitted to each hinge, as in a fully articulated system"
+   },
+   {
+    "id": "C",
+    "text": "are rigidly attached to the hub and are not free to drag or flap; those forces are absorbed by the flexibility of the blade, while pitch is changed through the feathering hinges"
+   },
+   {
+    "id": "D",
+    "text": "fold automatically back against the tail boom whenever the rotor stops, to reduce the parked footprint of the helicopter"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Rigid Rotor System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'The simplest is the rigid rotor system. In this system, the rotor blades are rigidly attached to the main rotor hub and are not free to slide back and forth (drag) or move up and down (flap). The forces tending to make the rotor blades do so are absorbed by the flexible properties of the blade. The pitch of the blades, however, can be adjusted by rotation about the spanwise axis via the feathering hinges.'",
+   "whyOthersAreWrong": {
+    "A": "A teetering hinge defines the semirigid system, not the rigid system.",
+    "B": "Free drag and flap motion on hinges describes the fully articulated system.",
+    "D": "Blade folding is a shipboard/storage feature unrelated to the rigid system's definition."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-080-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "8.0",
+  "tcSectionTitle": "STRUCTURES",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Aircraft structures - Rotary wing aircraft",
+  "topicPath": [
+   {
+    "code": "8.0",
+    "title": "STRUCTURES"
+   },
+   {
+    "code": "8.2",
+    "title": "Aircraft structures - Rotary wing aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A semirigid rotor system makes use of a teetering hinge at the blade attach point. The effect of this hinge is that",
+  "options": [
+   {
+    "id": "A",
+    "text": "each blade flaps independently of the other on its own horizontal hinge"
+   },
+   {
+    "id": "B",
+    "text": "when one blade flaps up, the other blade flaps down"
+   },
+   {
+    "id": "C",
+    "text": "the blades cannot flap at all, and all flapping forces go into the mast"
+   },
+   {
+    "id": "D",
+    "text": "the blades lead and lag freely in the plane of rotation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "TP 14038E SPE 8.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "8.2",
+    "locator": "FAA-H-8083-31B, Chapter 1 — Semirigid Rotor System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "'The semirigid rotor system makes use of a teetering hinge at the blade attach point. While held in check from sliding back and forth, the teetering hinge does allow the blades to flap up and down. With this hinge, when one blade flaps up, the other flaps down.' Flapping itself is caused by dissymmetry of lift in forward flight.",
+   "whyOthersAreWrong": {
+    "A": "Independent flapping on separate horizontal hinges is a feature of the fully articulated system.",
+    "C": "The teetering hinge exists precisely to allow flapping; a no-flap hub is the rigid system.",
+    "D": "Leading and lagging (dragging) is motion in the plane of rotation about a vertical drag hinge — the semirigid blades are held in check from sliding back and forth."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]
