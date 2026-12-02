@@ -85,8 +85,36 @@ export default function CompassHouseClient() {
         </CardContent>
       </Card>
 
-      {/* 2) AS QUATRO ÁREAS UNIVERSAIS — cada uma aponta pro guia
-          canônico que já existe no mundo dono do assunto. */}
+      {/* 2) AS FICHAS DE ESTUDO — A ENTRADA PRINCIPAL da casa
+          (inversão decidida pelo Charles, 1/dez/2026 ~23:29: "Inverter:
+          Study Sheets em destaque, guias embaixo" — depois da integração
+          em lote, as 70 fichas viraram a substância da Bússola; os guias
+          das quatro áreas descem pra camada de apoio, sem nada
+          removido). */}
+      <div>
+        <h2 className="mb-3 text-sm font-semibold tracking-tight text-[#0d213f]">
+          {t('cpSheetsTitle')}
+        </h2>
+        <Link href={ROUTES.compassSheets} className="block">
+          <Card className="rounded-[30px] border-amber-300 bg-white shadow-md transition-all hover:bg-[#f7f8fa] hover:shadow-lg cursor-pointer">
+            <CardContent className="flex items-center gap-3 py-5">
+              <FileText className="h-7 w-7 shrink-0 text-[#d97706]" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-base font-semibold text-[#0d213f]">
+                  {t('cpTitle')} — {t('cpSheetsTitle')}
+                </span>
+                <span className="block text-xs leading-relaxed text-[#64748b]">
+                  {t('cpSheetsCardText')}
+                </span>
+              </span>
+            </CardContent>
+          </Card>
+        </Link>
+      </div>
+
+      {/* 3) AS QUATRO ÁREAS UNIVERSAIS — camada de apoio (guias): cada
+          uma aponta pro guia canônico que já existe no mundo dono do
+          assunto. */}
       <div>
         <h2 className="mb-3 text-sm font-semibold tracking-tight text-[#0d213f]">
           {t('cpHouseAreasTitle')}
@@ -142,28 +170,6 @@ export default function CompassHouseClient() {
         <p className="mt-6 text-xs leading-relaxed text-[#64748b]">{t('cpHouseRegsNote')}</p>
       </div>
 
-      {/* 3) AS FICHAS DE ESTUDO — integração em lote (1/dez/2026): as 70
-          fichas produzidas, uma entrada só pra prateleira delas. */}
-      <div>
-        <h2 className="mb-3 text-sm font-semibold tracking-tight text-[#0d213f]">
-          {t('cpSheetsTitle')}
-        </h2>
-        <Link href={ROUTES.compassSheets} className="block">
-          <Card className="rounded-[30px] border-[#d7dee8] bg-white transition-all hover:bg-[#f7f8fa] hover:shadow-md cursor-pointer">
-            <CardContent className="flex items-center gap-3 py-4">
-              <FileText className="h-6 w-6 shrink-0 text-[#d97706]" />
-              <span className="min-w-0 flex-1">
-                <span className="block text-sm font-semibold text-[#0d213f]">
-                  {t('cpTitle')} — {t('cpSheetsTitle')}
-                </span>
-                <span className="block text-xs leading-relaxed text-[#64748b]">
-                  {t('cpSheetsCardText')}
-                </span>
-              </span>
-            </CardContent>
-          </Card>
-        </Link>
-      </div>
     </div>
   );
 }
