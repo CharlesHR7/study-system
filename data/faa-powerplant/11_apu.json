@@ -553,7 +553,7 @@
       }
     ],
     "explanation": {
-      "correct": "From the metering valve, fuel normally flows out of the FCU through the solenoid shutoff valve to the atomizer — initially through the primary nozzle tip only, with the flow divider opening at higher pressure to add the secondary path.",
+      "correct": "At shutdown, fuel flow is stopped by the shutoff valve, but the differential pressure valve cannot bypass the full pump capacity, so pressure rises to the set pressure and the ultimate relief valve bypasses the excess fuel back to the pump inlet — this relief event occurs at every shutdown, by design.",
       "whyOthersAreWrong": {
         "A": "At shutdown flow is stopped by the shutoff valve; the relief event is a pressure-capacity problem, not a metering-valve command.",
         "B": "Filter bypass concerns inlet contamination during operation, not the shutdown pressure rise.",
