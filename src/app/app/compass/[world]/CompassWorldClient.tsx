@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Compass, BookOpen } from 'lucide-react';
+import { Compass, BookOpen, ArrowLeft } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import { compassWorld, type CompassSubject } from '@/lib/compass';
@@ -40,6 +40,14 @@ export default function CompassWorldClient({ worldKey }: { worldKey: string }) {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
+      {/* Voltar à casa da Bússola — o MESMO padrão das páginas
+          editoriais: um link só, acima do título. */}
+      <div>
+        <Link href={ROUTES.compass} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
+          <ArrowLeft className="h-4 w-4" /> {t('cpBackToCompass')}
+        </Link>
+      </div>
+
       <div>
         <h1 className="flex items-center gap-2 text-2xl font-semibold text-[#0d213f]">
           <Compass className="h-6 w-6 text-[#d97706]" />

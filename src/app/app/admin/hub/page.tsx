@@ -1,4 +1,6 @@
+import Link from 'next/link';
 import { redirect } from 'next/navigation';
+import { ArrowLeft } from 'lucide-react';
 
 import { getHubUser } from '@/lib/hub/server';
 import { isSiteAdmin } from '@/lib/siteAdmin';
@@ -17,6 +19,9 @@ export default async function AdminHubPage() {
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">
+      <Link href="/app/admin" className="inline-flex items-center gap-2 text-sm font-medium text-[#0d213f] hover:underline">
+        <ArrowLeft className="h-4 w-4" /> Admin panel
+      </Link>
       <div>
         <h1 className="text-xl font-bold text-[#0d213f]">Hub One — admin</h1>
         <p className="text-sm text-[#64748b]">

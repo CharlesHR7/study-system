@@ -1,9 +1,11 @@
 'use client';
 
 import React, { useCallback, useEffect, useState } from 'react';
-import { Trophy } from 'lucide-react';
+import Link from 'next/link';
+import { Trophy, ArrowLeft } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
+import { ROUTES } from '@/lib/routes';
 import {
   MERIT_WORLDS,
   MERIT_WORLD_NAME_KEYS,
@@ -82,6 +84,12 @@ export default function RankingPage() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
+      <div>
+        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
+          <ArrowLeft className="h-4 w-4" /> {t('libBack')}
+        </Link>
+      </div>
+
       <div>
         <h1 className="flex items-center gap-2 text-2xl font-semibold text-[#0d213f]">
           <Trophy className="h-6 w-6 text-[#d97706]" />

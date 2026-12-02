@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { useSessionBackHref } from '@/lib/useSessionBackHref';
 
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -23,6 +24,7 @@ import {
 } from '@/components/ui/card';
 
 export default function ExamFeedbackPage() {
+  const backHref = useSessionBackHref();
   const [examType, setExamType] = useState('');
   const [difficulty, setDifficulty] = useState('');
   const [comments, setComments] = useState('');
@@ -58,7 +60,7 @@ export default function ExamFeedbackPage() {
             variant="outline"
             className="border-[#d7dee8] bg-[#f7f8fa] hover:bg-[#f7f8fa]"
           >
-            <Link href={ROUTES.landing}>
+            <Link href={backHref}>
               <ArrowLeft className="h-4 w-4 mr-2" />
               Back
             </Link>

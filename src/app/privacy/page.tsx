@@ -10,12 +10,16 @@ import {
 } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ROUTES } from '@/lib/routes';
+import { getSessionUser } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
 const LAST_UPDATED = '2026-01-01';
 
-export default function PrivacyPage() {
+export default async function PrivacyPage() {
+  // Retorno consciente da sessão: logado → lobby; deslogado → landing.
+  const backHref = (await getSessionUser()) ? ROUTES.appHome : ROUTES.landing;
+
   return (
     <div className="min-h-screen flex flex-col">
       <SiteHeader />
@@ -23,7 +27,7 @@ export default function PrivacyPage() {
         {/* Top bar */}
         <div className="page-topbar">
           <Button asChild variant="outline" className="btn-outline-light">
-            <Link href={ROUTES.landing} className="flex items-center gap-2">
+            <Link href={backHref} className="flex items-center gap-2">
               <ArrowLeft className="h-4 w-4" />
               <T k="pgBackHome" />
             </Link>

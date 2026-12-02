@@ -141,6 +141,12 @@ function LoginPageForm() {
               >
                 {t('prCreate')}
               </Link>
+              <Link
+                className="text-[#1d4ed8] hover:underline underline-offset-4"
+                href={ROUTES.landing}
+              >
+                {t('auBackLanding')}
+              </Link>
             </div>
           </form>
 

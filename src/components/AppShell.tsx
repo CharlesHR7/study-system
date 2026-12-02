@@ -23,7 +23,7 @@ type AppShellProps = {
 export default function AppShell({
   title,
   subtitle,
-  backHref = "/",
+  backHref = "/app",
   backLabel = "Back to Home",
   maxWidthClass = "max-w-6xl",
   children,

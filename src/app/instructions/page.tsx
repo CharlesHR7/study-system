@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
+import { getSessionUser } from '@/lib/serverAuth';
 import { T } from '@/lib/i18n';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
@@ -34,7 +35,10 @@ function Bullet({ children }: { children: React.ReactNode }) {
   );
 }
 
-export default function InstructionsPage() {
+export default async function InstructionsPage() {
+  // Retorno consciente da sessão: logado → lobby; deslogado → landing.
+  const backHref = (await getSessionUser()) ? ROUTES.appHome : ROUTES.landing;
+
   return (
     <div className="min-h-[100dvh] flex flex-col">
       <SiteHeader />
@@ -42,7 +46,7 @@ export default function InstructionsPage() {
         {/* Top bar */}
         <div className="page-topbar">
           <Button asChild variant="outline" className="btn-outline-light">
-            <Link href={ROUTES.landing}>
+            <Link href={backHref}>
               <ArrowLeft className="h-4 w-4 mr-2" />
               <T k="stBack" />
             </Link>

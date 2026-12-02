@@ -13,7 +13,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       backLabel="Back to Home"
       maxWidthClass="max-w-6xl"
     >
-      <ModuleGate licenseId="balloons" title="Balloons" backHref={ROUTES.landing}>
+      <ModuleGate licenseId="balloons" title="Balloons" backHref={ROUTES.appHome}>
         {children}
       </ModuleGate>
     </AppShell>

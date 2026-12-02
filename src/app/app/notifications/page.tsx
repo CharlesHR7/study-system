@@ -1,5 +1,6 @@
+import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { Bell } from 'lucide-react';
+import { Bell, ArrowLeft } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { T } from '@/lib/i18n';
@@ -40,6 +41,11 @@ export default async function NotificationsPage() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
+      <div>
+        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
+          <ArrowLeft className="h-4 w-4" /> <T k="libBack" />
+        </Link>
+      </div>
       <h1 className="flex items-center gap-2 text-2xl md:text-3xl font-bold tracking-tight text-[#0d213f]">
         <Bell className="h-6 w-6 text-[#f59e0b]" />
         <T k="ntTitle" />

@@ -7,7 +7,7 @@ export default function ModuleBlocked({
   title,
   status,
   message,
-  backHref = "/",
+  backHref = "/app",
 }: {
   title: string;
   status: ModuleStatus;

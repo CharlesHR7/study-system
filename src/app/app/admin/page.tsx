@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
+import { ArrowLeft } from 'lucide-react';
 
 import { getHubUser } from '@/lib/hub/server';
 import { isAdminEmail } from '@/lib/adminAuth';
@@ -89,6 +90,11 @@ export default async function AdminPanelPage() {
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">
+      <div>
+        <Link href={ROUTES.appHome} className="inline-flex items-center gap-1 text-sm text-[#64748b] hover:text-[#0d213f]">
+          <ArrowLeft className="h-4 w-4" /> Back to the lobby
+        </Link>
+      </div>
       <div>
         <h1 className="text-xl font-bold text-[#0d213f]">Admin panel</h1>
         <p className="text-sm text-[#64748b]">
