@@ -1,0 +1,2132 @@
+[
+ {
+  "id": "AV-SP-090-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A balance tab on a primary control surface is designed to move in which direction relative to that surface, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the same direction, so the tab increases the surface's total area and lift"
+   },
+   {
+    "id": "B",
+    "text": "In the opposite direction, so aerodynamic force on the tab assists in moving the surface"
+   },
+   {
+    "id": "C",
+    "text": "In the opposite direction, so the tab cancels all hinge moment and locks the surface rigidly in its streamlined position"
+   },
+   {
+    "id": "D",
+    "text": "In the same direction, so the tab doubles the pilot's control effectiveness"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Trim Controls",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Balance tabs are designed to move in the opposite direction of the primary flight control, so the aerodynamic forces acting on the tab assist in moving the primary control surface.",
+   "whyOthersAreWrong": {
+    "A": "Moving with the surface is not the balance-tab principle; the tab must oppose the surface so its aerodynamic force helps deflect it.",
+    "C": "The tab assists movement; it neither cancels all hinge moment nor locks the surface in position.",
+    "D": "The tab does not add area to double effectiveness; it uses airflow force to reduce the effort needed to move the surface."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is the cable system the most widely used mechanical control system in aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cables are the lightest of all control linkages in every installation, including on large transport aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Cables never require tension adjustment after initial installation"
+   },
+   {
+    "id": "C",
+    "text": "Cables eliminate the need for pulleys, guides and fairleads in the run"
+   },
+   {
+    "id": "D",
+    "text": "Deflections of the structure to which it is attached do not affect its operation"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Control Systems for Large Aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The mechanical system can include cables, push-pull tubes and torque tubes; the cable system is the most widely used because deflections of the structure to which it is attached do not affect its operation.",
+   "whyOthersAreWrong": {
+    "A": "The handbook gives structural-deflection immunity, not weight, as the reason for the cable system's wide use.",
+    "B": "Cable tension must be set and checked in rigging; cables do require adjustment.",
+    "C": "Cable runs are supported and routed by cable guides, pulleys and fairleads; they are part of the system."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a fly-by-wire control system, what can the flight control computers be programmed to do beyond transmitting the pilot's inputs?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Re-rig the control cables automatically as they stretch in service"
+   },
+   {
+    "id": "B",
+    "text": "Prevent undesirable and dangerous characteristics such as stalling and spinning"
+   },
+   {
+    "id": "C",
+    "text": "Replace the hydraulic actuators with direct cable drives in an emergency if the flight control computers fail"
+   },
+   {
+    "id": "D",
+    "text": "Measure cable tension and display it on the flight deck"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Control Systems for Large Aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Electronic fly-by-wire systems can respond to changing aerodynamic conditions so aircraft response is consistent, and the computers can be programmed to prevent undesirable and dangerous characteristics, such as stalling and spinning.",
+   "whyOthersAreWrong": {
+    "A": "Fly-by-wire replaces the mechanical cable path with electrical signals; there are no control cables to re-rig.",
+    "C": "FBW transmits signals through a computer to actuators; it does not revert to cable drives.",
+    "D": "Cable tension measurement with a tensiometer is a maintenance task on mechanical systems, not an FBW computer function."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a ground spoiler differ from a flight spoiler in operation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The ground spoiler extends only on the ground, to assist braking; the flight spoiler rises with the up-going aileron, for lateral control"
+   },
+   {
+    "id": "B",
+    "text": "The ground spoiler works only in flight as a speed brake, while the flight spoiler extends on the ground to dump lift after touchdown and assist the wheel brakes"
+   },
+   {
+    "id": "C",
+    "text": "The ground spoiler is a lift-augmenting device used at low speed, while the flight spoiler increases the effective wing area in flight"
+   },
+   {
+    "id": "D",
+    "text": "Both spoiler types are interconnected and always extend together on both wings whenever either one is selected by the pilot"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Auxiliary Lift Devices",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ground spoiler is extended only after the aircraft is on the ground, assisting the braking action; the flight spoiler assists in lateral control by being extended whenever the aileron on that wing is rotated up.",
+   "whyOthersAreWrong": {
+    "B": "This reverses the two: the ground spoiler is a ground device and the flight spoiler operates in flight.",
+    "C": "Spoilers are lift-decreasing devices; neither increases wing area or augments lift.",
+    "D": "The two types have different triggers — weight on the ground for one, aileron movement for the other."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the aerodynamic benefit of the slot formed when a leading-edge slat is extended at low airspeed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases lift and improves handling, allowing control at airspeeds below the normal landing speed"
+   },
+   {
+    "id": "B",
+    "text": "It reduces the wing's effective area so the aircraft can make a steeper descent approach to landing without the slat being extended"
+   },
+   {
+    "id": "C",
+    "text": "It dumps lift from one wing at a time to assist the ailerons in roll control at low airspeeds"
+   },
+   {
+    "id": "D",
+    "text": "It seals the leading edge against the wing so as to reduce cruising drag at high airspeeds"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Auxiliary Lift Devices",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the slat is extended forward, a slot is created between the slat and the wing leading edge; at low airspeeds this increases lift and improves handling characteristics, allowing the aircraft to be controlled at airspeeds below the normal landing speed.",
+   "whyOthersAreWrong": {
+    "B": "The slot is a lift-augmenting feature; reducing area and steepening descent is not its purpose.",
+    "C": "Lift dumping for roll is the spoiler's role, not the slat/slot's.",
+    "D": "In cruise the slat is retracted and forms the leading edge; the open slot exists at low speed, not for cruise drag reduction."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What does the nylon coating on a nylon-coated corrosion-resistant steel (CRES) control cable do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It increases the rated breaking strength of the cable by roughly 25 percent over uncoated cable of the same diameter and construction"
+   },
+   {
+    "id": "B",
+    "text": "It makes the cable stiff enough to be used without pulleys, guides or fairleads in the run"
+   },
+   {
+    "id": "C",
+    "text": "It allows the cable ends to be soldered into their terminals without any risk of fraying"
+   },
+   {
+    "id": "D",
+    "text": "It protects strands from friction wear, keeps out dirt and grit, and dampens work-hardening vibration"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Extruding a flexible nylon coating over CRES cable increases service life by protecting the cable strands from friction wear, keeping dirt and grit out, and dampening vibration which can work-harden the wires in long runs of cable.",
+   "whyOthersAreWrong": {
+    "A": "The coating is a protective measure for service life; it is not credited with raising breaking strength.",
+    "B": "Coated cable still runs over pulleys and through fairleads like any control cable.",
+    "C": "Soldering cable ends is expressly warned against in swaging practice because solder increases the tendency of the cable to pull out of the terminal."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 7 x 7 control cable, described as being of medium flexibility, is typically used for which applications?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primary flight control runs with frequent operation over pulleys"
+   },
+   {
+    "id": "B",
+    "text": "Cargo hoist and winch cables on large aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Bonding jumpers between airframe components"
+   },
+   {
+    "id": "D",
+    "text": "Trim tab controls, engine controls and indicator controls"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The 7 x 7 cable consists of seven strands of seven wires each and is of medium flexibility; it is used for trim tab controls, engine controls, and indicator controls.",
+   "whyOthersAreWrong": {
+    "A": "Frequent operation over pulleys in primary control systems is the application of the very flexible 7 x 19 cable.",
+    "B": "The handbook assigns 7 x 7 to trim, engine and indicator controls, not hoisting.",
+    "C": "Bonding is an electrical function performed with bonding straps/jumpers, not with 7 x 7 control cable."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A hand-woven 5-tuck splice is made in an aircraft control cable. What strength does the splice develop, and where is it still seen?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The full rated strength of the cable; it is standard practice on most modern primary control runs in service today"
+   },
+   {
+    "id": "B",
+    "text": "About 90 percent of cable strength; it is used mainly on trim tab control cables"
+   },
+   {
+    "id": "C",
+    "text": "About 75 percent of the original cable strength; it is rarely used except on some antique aircraft"
+   },
+   {
+    "id": "D",
+    "text": "About 50 percent of cable strength; it is used only on non-structural ground handling cables"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The woven splice is a hand-woven 5-tuck splice; the process is very time consuming and produces only about 75 percent of the original cable strength, and it is rarely used except on some antique aircraft where parts are kept in their original configuration.",
+   "whyOthersAreWrong": {
+    "A": "Full rated strength is achieved by swage-type terminals and by the Nicopress process on a thimble loop, not by the woven splice.",
+    "B": "90 percent is not the figure given; the splice develops about 75 percent.",
+    "D": "50 percent understates the splice, and the handbook ties its remaining use to antique aircraft, not ground cables."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the Nicopress process is used with copper sleeves on a cable looped around a thimble, what strength may be developed, and on what cable sizes may it replace the 5-tuck splice?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Up to the full rated strength of the cable; on cables up to and including 3/8-inch diameter"
+   },
+   {
+    "id": "B",
+    "text": "About 75 percent of cable strength; on cables of any diameter"
+   },
+   {
+    "id": "C",
+    "text": "Up to the full rated strength; only on cables larger than 3/8-inch diameter as approved by the sleeve manufacturer"
+   },
+   {
+    "id": "D",
+    "text": "About 60 percent of cable strength; on cables up to 1/8-inch diameter only"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The Nicopress process uses copper sleeves and may be used up to the full rated strength of the cable when the cable is looped around a thimble; it may also be used in place of the 5-tuck splice on cables up to and including 3/8-inch diameter.",
+   "whyOthersAreWrong": {
+    "B": "75 percent is the woven 5-tuck splice figure; Nicopress on a thimble loop can reach full rated strength.",
+    "C": "The splice-replacement limit is up to and including 3/8 inch, not above it.",
+    "D": "Neither the 60 percent figure nor the 1/8-inch limit appears in the Nicopress description."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which areas of a control cable run are defined as critical fatigue areas requiring close inspection?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the cable sections routed inside the fuselage centre section and the wing centre section and the sections inside the empennage cone"
+   },
+   {
+    "id": "B",
+    "text": "Any section of cable that is painted or coated with corrosion-preventive compound"
+   },
+   {
+    "id": "C",
+    "text": "Anywhere the cable passes a pulley, sleeve or fairlead, is flexed or rubbed, or lies within 1 foot of a swaged-on fitting"
+   },
+   {
+    "id": "D",
+    "text": "Only the first 6 inches of cable measured from each turnbuckle barrel in the run"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Critical fatigue areas are anywhere the cable runs over, under, or around a pulley, sleeve, or through a fairlead; any section where the cable is flexed or rubbed; or within 1 foot of a swaged-on fitting. Close inspection there can be done by rubbing a rag along the cable — broken strands snag the rag.",
+   "whyOthersAreWrong": {
+    "A": "The definition is based on flexing, rubbing and fittings, not on one fuselage region.",
+    "B": "Coating alone does not make an area critical; the listed mechanical contact/flexing points do.",
+    "D": "The distance criterion in the handbook is 1 foot from a swaged-on fitting, not 6 inches at a turnbuckle."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Per AC 43.13-1B, when adjusting the tension of a long control cable section, how should the temperature used for the tension value be obtained?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use the outside air temperature reported by the nearest weather station for the airport of departure"
+   },
+   {
+    "id": "B",
+    "text": "Use a single reading taken at the tensiometer dial"
+   },
+   {
+    "id": "C",
+    "text": "Temperature is not considered for cable sections of any length"
+   },
+   {
+    "id": "D",
+    "text": "Use the average of two or three temperature readings taken in the immediate area"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "AC 43.13-1B, Chapter 7 — Inspection and Repair of Control Cables and Turnbuckles, ¶7-153",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13-1B ¶7-153 directs that cable tension be adjusted per the airframe manufacturer's recommendations, that on large aircraft the temperature of the immediate area be taken into consideration, and that for long cable sections the average of two or three temperature readings be used to obtain accurate tension values.",
+   "whyOthersAreWrong": {
+    "A": "The AC calls for readings in the immediate area of the aircraft, not a remote weather report.",
+    "B": "A single reading is exactly what the averaging instruction replaces for long sections.",
+    "C": "The AC expressly requires temperature consideration, including compensation for extreme surface temperature variations."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A technician cannot see the tensiometer dial while it is on the cable in the aircraft. What is the correct use of the pointer lock?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Push it in to hold the pointer, remove the tensiometer and read the dial; then pull it out so the pointer returns to zero"
+   },
+   {
+    "id": "B",
+    "text": "Push it in before clamping the cable, so the dial starts the measurement from a locked zero position on every cable checked during the inspection"
+   },
+   {
+    "id": "C",
+    "text": "Leave it engaged between checks so the last tension reading is preserved for the next inspection"
+   },
+   {
+    "id": "D",
+    "text": "Use it to hold the riser pressed against the cable while the turnbuckle is being adjusted"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Cable Tension",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Because the dial may be difficult to see in the aircraft, a pointer lock is built into the tensiometer: push it in to lock the pointer, remove the tensiometer from the cable and observe the reading; after observing, pull the lock out and the pointer returns to zero.",
+   "whyOthersAreWrong": {
+    "B": "The lock is used after the reading is taken, to preserve it while the instrument is removed — not to set the zero beforehand.",
+    "C": "The procedure ends by releasing the lock so the pointer returns to zero; it is not left engaged.",
+    "D": "The lock acts on the dial pointer only; it does not hold the riser or cable during adjustment."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the three general steps, in order, for rigging a control system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Adjust the control stops first; then set the cable tension; then lock the surfaces in the neutral position and only then measure the surface travel with a protractor"
+   },
+   {
+    "id": "B",
+    "text": "Lock the controls, bellcranks and surfaces in neutral; adjust cable tension with the surfaces neutral; then adjust the stops to the specified travel"
+   },
+   {
+    "id": "C",
+    "text": "Set the cable tension first; then measure the surface travel; then safety all of the turnbuckles"
+   },
+   {
+    "id": "D",
+    "text": "Measure the travel with a protractor; then adjust the control stops; then set the cable tension"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Control Surface Travel",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The three general rigging steps are: (1) lock the flight deck control, bellcranks, and the control surfaces in the neutral position; (2) adjust the cable tension, maintaining the surfaces in the neutral position; (3) adjust the control stops to limit the control surface travel to the dimensions given for the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Stops are adjusted last, after tension is set with the system locked in neutral — not first.",
+    "C": "Tension is not set before the system is locked in neutral; the locked neutral position comes first.",
+    "D": "Travel measurement verifies the rigging; the prescribed sequence begins with locking the system in neutral, not with the protractor."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is 'spring-back' in a properly rigged cable control system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The tendency of a control surface to return to its neutral position by itself when released in flight under its own aerodynamic loads"
+   },
+   {
+    "id": "B",
+    "text": "The elastic stretch measured in a long cable run when it is loaded to its maximum rigging tension"
+   },
+   {
+    "id": "C",
+    "text": "The small extra push needed for the flight deck control to reach its stop after the surface has hit its stops at both extremes"
+   },
+   {
+    "id": "D",
+    "text": "The centring force of the return spring fitted at the bellcrank of a cable control system"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Spring-Back",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With a control cable properly rigged, the flight control should hit its stops at both extremes prior to the flight deck control; the spring-back is the small extra push that is needed for the flight deck control to hit its mechanical stop.",
+   "whyOthersAreWrong": {
+    "A": "Return to neutral in flight is an aerodynamic/stability behaviour, not the rigging term spring-back.",
+    "B": "Spring-back is defined by the sequence in which surface stops and cockpit stops are reached, not by cable stretch.",
+    "D": "No centring spring is involved; the term describes the extra cockpit-control movement after the surface reaches its stop."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-090-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "9.0",
+  "tcSectionTitle": "Flight Controls and Rigging",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Flight control systems - Theory, types and application",
+  "topicPath": [
+   {
+    "code": "9.0",
+    "title": "Flight Controls and Rigging"
+   },
+   {
+    "code": "9.1",
+    "title": "Flight control systems - Theory, types and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why should control rods be installed with the flange of the rod end interposed between the ball race and the anchored end of the attaching pin or bolt?",
+  "options": [
+   {
+    "id": "A",
+    "text": "So that the checknut can be fully torqued without holding the rod end with a second wrench"
+   },
+   {
+    "id": "B",
+    "text": "So that if the peening retaining the ball race fails, the flange keeps the rod on the bolt instead of disconnecting"
+   },
+   {
+    "id": "C",
+    "text": "So that the rod end bearing runs preloaded against the flange throughout its normal operation"
+   },
+   {
+    "id": "D",
+    "text": "So that the rod can be removed and refitted without disturbing the checknut adjustment"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "9.1",
+    "locator": "TP 14038E SPE 9.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "9.1",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Push Rods (Control Rods)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Control rods fitted with bearings can become disconnected if the peening that retains the ball races in the rod end fails; installing the rod so the flange of the rod end is interposed between the ball race and the anchored end of the attaching pin or bolt retains the rod if that failure occurs (a washer larger than the flange hole under the retaining nut is the alternative).",
+   "whyOthersAreWrong": {
+    "A": "The checknut's role is to prevent the rod end or clevis from loosening; the flange arrangement is a retention safeguard, not a torquing aid.",
+    "C": "The flange is not a preload device; it is positioned to catch the rod end after a bearing-retention failure.",
+    "D": "Removal convenience is not the stated purpose; the arrangement exists to prevent disconnection after peening failure."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A07"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a hazardous-material risk diamond, what do the four coloured segments represent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Red = health, yellow = flammability, blue = reactivity, white = special hazard in every case"
+   },
+   {
+    "id": "B",
+    "text": "Red = flammability, yellow = reactivity, blue = health, white = special hazard"
+   },
+   {
+    "id": "C",
+    "text": "Red = reactivity, yellow = health, blue = flammability, white = storage class"
+   },
+   {
+    "id": "D",
+    "text": "Red = special hazard, yellow = health, blue = flammability, white = reactivity"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.1",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.1",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Safety Around Hazardous Materials",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The risk diamond on the Safety Data Sheet label is a four-colour segmented diamond representing flammability (red), reactivity (yellow), health (blue), and special hazard (white); the flammability, reactivity and health blocks carry a number from 0 (little or no hazard) to 4 (very hazardous).",
+   "whyOthersAreWrong": {
+    "A": "This shifts the meanings: red is flammability and blue is health, not the reverse assignment shown here.",
+    "C": "Yellow is reactivity and blue is health; the white segment is special hazard, not a storage class.",
+    "D": "White, not red, is the special-hazard segment, and red is flammability."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When welding must be performed in a hangar, which distance and fire-equipment conditions apply?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No aircraft within 25 feet of the operation; a single 10B rated extinguisher in the area is sufficient"
+   },
+   {
+    "id": "B",
+    "text": "No aircraft within 50 feet of the operation; only a trained fire watch is required on site and no rated extinguishing equipment need be present"
+   },
+   {
+    "id": "C",
+    "text": "Aircraft may remain alongside the operation provided their fuel tanks are full and sealed"
+   },
+   {
+    "id": "D",
+    "text": "No aircraft within 35 feet; at least 20B extinguishing equipment in the immediate area with 80B backup, and trained fire watches present"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.1",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.1",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Shop Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The hangar welding precautions include: no aircraft within 35 feet of the welding operation, no flammable material in the area, the area roped off and placarded, fire extinguishing equipment of a minimum rating of 20B in the immediate area with 80B rated equipment as a backup, and trained fire watches present.",
+   "whyOthersAreWrong": {
+    "A": "The specified separation is 35 feet and the minimum immediate rating is 20B with an 80B backup, not 25 feet and 10B.",
+    "B": "50 feet is not the figure given, and rated extinguishing equipment is expressly required in addition to fire watches.",
+    "C": "Aircraft must be kept at least 35 feet away; welding near aircraft with fuel aboard is not permitted by these precautions, and open fuel tanks and fuel-system work are prohibited during welding."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Shop safety - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.1",
+    "title": "Shop safety - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before using a bench grinder, what size relationship should be checked between the wheel flanges/compression washer and the grinding wheel?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The flanges and compression washer should be one-half the diameter of the wheel in all cases"
+   },
+   {
+    "id": "B",
+    "text": "The flanges and compression washer should be one-third the diameter of the wheel"
+   },
+   {
+    "id": "C",
+    "text": "The flanges and compression washer should equal the diameter of the wheel"
+   },
+   {
+    "id": "D",
+    "text": "The flanges should be as small as possible so more wheel is exposed"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.1",
+    "locator": "TP 14038E SPE 11.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.1",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Safety Around Machine Tools",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Grinder precautions include wearing eye protection even if the grinder has a shield, inspecting the wheel for defects before use, and checking the wheel flanges and compression washer — they should be one-third the diameter of the wheel. The operator should also not stand in the arc of the wheel in case it explodes.",
+   "whyOthersAreWrong": {
+    "A": "One-half is not the proportion stated; the handbook specifies one-third of the wheel diameter.",
+    "C": "Full-diameter flanges would cover the wheel; the specified size is one-third.",
+    "D": "Undersized flanges are a hazard, not a goal; the check verifies the one-third proportion."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection - Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection - Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which extinguishing agent is a liquefied gas with a UL toxicity rating of 5 that is colourless, noncorrosive, and evaporates rapidly leaving no residue?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carbon tetrachloride (Halon 104)"
+   },
+   {
+    "id": "B",
+    "text": "Methyl bromide (Halon 1001)"
+   },
+   {
+    "id": "C",
+    "text": "Dry powder"
+   },
+   {
+    "id": "D",
+    "text": "Bromochlorodifluoromethane (Halon 1211)"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.2",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.2",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Fire Protection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bromochlorodifluoromethane (Halon 1211), chemical formula CBrClF2, is a liquefied gas with a UL toxicity rating of 5; it is colourless, noncorrosive, and evaporates rapidly leaving no residue, and halogenated hydrocarbon extinguishers are most effective on Class B and C fires.",
+   "whyOthersAreWrong": {
+    "A": "Halon 104 (carbon tetrachloride) has a UL toxicity rating of 3, is extremely toxic, and is not approved for any fire extinguishing use.",
+    "B": "Halon 1001 (methyl bromide) has a rating of 2, is very toxic and corrosive to aluminium alloys, magnesium and zinc, and is not recommended for aircraft use.",
+    "C": "Dry powder is a solid agent, is best for Class D metal fires, and its residues can damage electronic or delicate equipment; it does not match the liquefied-gas, no-residue description."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection - Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection - Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must a water-type extinguisher never be used on a Class D (flammable metal) fire?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Water conducts electricity from the burning metal back to the operator through the stream whenever it is used on any burning metal"
+   },
+   {
+    "id": "B",
+    "text": "Water reacts with the soda-acid charge inside the extinguisher and stops the discharge"
+   },
+   {
+    "id": "C",
+    "text": "The burning metal floats on the water and is carried away, spreading the fire further"
+   },
+   {
+    "id": "D",
+    "text": "Water's cooling effect causes an explosive expansion of the metal, because metals burn at extremely high temperatures"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.2",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.2",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Fire Protection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Water-type extinguishers are never to be used on Class D fires: the cooling effect of water causes an explosive expansion of the metal, because metals burn at extremely high temperatures. Dry powder extinguishers are the type best suited to Class D fires.",
+   "whyOthersAreWrong": {
+    "A": "Electrical conduction is the caution for Class C fires with water; the Class D prohibition rests on explosive expansion of the hot metal.",
+    "B": "The soda-acid reaction is how some water extinguishers generate pressure; it is not the reason water is barred from metal fires.",
+    "C": "Floating and spreading describes why water is not recommended on Class B petroleum fires, whose products float on water — a different hazard from Class D."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Fire protection - Types, prevention and extinguishing",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.2",
+    "title": "Fire protection - Types, prevention and extinguishing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the correct technique for using a hand fire extinguisher on a fire?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stand as close as possible and aim at the top of the flames so the agent falls through them and discharge the agent in one continuous burst"
+   },
+   {
+    "id": "B",
+    "text": "Stand back 8 feet, aim at the base of the fire, squeeze the lever and sweep side to side until the fire is out"
+   },
+   {
+    "id": "C",
+    "text": "Aim at the centre of the flames from 2 feet away and discharge in short bursts only"
+   },
+   {
+    "id": "D",
+    "text": "Sweep the agent over the whole area from 20 feet away before approaching"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.2",
+    "locator": "TP 14038E SPE 11.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.2",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Fire Protection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When using a fire extinguisher, use the correct type for the fire, pull the pin that allows the handle to activate the agent, stand back 8 feet, aim at the base of the fire or flames, squeeze the lever and sweep side to side until the fire is extinguished.",
+   "whyOthersAreWrong": {
+    "A": "Aiming at the top of the flames wastes agent; the technique aims at the base from 8 feet back.",
+    "C": "Two feet is too close and the aim point is the base of the fire, not the centre of the flames.",
+    "D": "Twenty feet exceeds the specified 8-foot stand-back distance and the agent is applied at the base in a side-to-side sweep."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line - Foreign Object Damage (FOD) and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line - Foreign Object Damage (FOD) and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "While working on the ramp near a taxiing aircraft, what must a technician assume and do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Assume the pilot can see everyone on the ramp and work anywhere convenient at all times while working on the ramp"
+   },
+   {
+    "id": "B",
+    "text": "Stand directly in front of the aircraft so the pilot is forced to stop"
+   },
+   {
+    "id": "C",
+    "text": "Not assume the pilot can see them, and stay within the pilot's view while on the ramp area"
+   },
+   {
+    "id": "D",
+    "text": "Rely on hearing protection to warn of an approaching aircraft"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.3",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.3",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Flight Line Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Technicians cannot assume the pilot of a taxiing aircraft can see them and must stay within the pilot's view while on the ramp area; turbine intakes and exhausts are also hazardous areas, and support equipment must be secured so it cannot roll into the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "The rule is the opposite: never assume the pilot can see you.",
+    "B": "Standing in the aircraft's path is dangerous and is not the prescribed behaviour; stay in the pilot's view, clear of the path.",
+    "D": "Hearing protection protects hearing; it provides no warning function and does not replace staying visible."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line - Foreign Object Damage (FOD) and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line - Foreign Object Damage (FOD) and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During night taxi operations, a flashing red light signal from the tower means the aircraft must",
+  "options": [
+   {
+    "id": "A",
+    "text": "stop where it is and hold position"
+   },
+   {
+    "id": "B",
+    "text": "return to its starting point on the ramp"
+   },
+   {
+    "id": "C",
+    "text": "taxi clear of the runway in use"
+   },
+   {
+    "id": "D",
+    "text": "exercise extreme caution while continuing"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.3",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.3",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Flight Line Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The standard taxi light signals are: flashing green — cleared to taxi; steady red — stop; flashing red — taxi clear of runway in use; flashing white — return to starting point; alternating red and green — exercise extreme caution.",
+   "whyOthersAreWrong": {
+    "A": "Stop is the steady red signal, not flashing red.",
+    "B": "Return to starting point is flashing white.",
+    "D": "Exercise extreme caution is the alternating red and green signal."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-010",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Safety on the flight line - Foreign Object Damage (FOD) and hazardous areas",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.3",
+    "title": "Safety on the flight line - Foreign Object Damage (FOD) and hazardous areas"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When securing a light aircraft with rope tie-downs, why must rope never be tied to a lift strut?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The rope would chafe through against the strut's sharp edges"
+   },
+   {
+    "id": "B",
+    "text": "Lift struts are not strong enough to hold the aircraft in any wind"
+   },
+   {
+    "id": "C",
+    "text": "If the rope slips to a point where there is no slack, it can bend the strut"
+   },
+   {
+    "id": "D",
+    "text": "Rope tied to a strut prevents the control locks from being installed before the next flight"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.3",
+    "locator": "TP 14038E SPE 11.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.3",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Flight Line Safety",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Light aircraft are secured with ropes tied only at the tie-down rings provided; rope is never to be tied to a lift strut, since this practice can bend a strut if the rope slips to a point where there is no slack. Manila rope also shrinks when wet, so about 1 inch of slack is provided for movement.",
+   "whyOthersAreWrong": {
+    "A": "Chafing is not the reason given; the hazard is bending the strut when the rope slips to a no-slack point.",
+    "B": "Struts carry flight loads; the prohibition is about the bending damage a slipped, tight rope can cause, not general weakness.",
+    "D": "Control locks are a separate securing step and are unrelated to the lift-strut prohibition."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft with spring steel landing gear is jacked at the wheel for weighing. What happens as the weight comes off the tire, and what must be guarded against?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The gear spreads outward; the scales must be re-zeroed"
+   },
+   {
+    "id": "B",
+    "text": "The gear locks in the down position; the safety collar must be removed once the weight is off the tire"
+   },
+   {
+    "id": "C",
+    "text": "The landing gear slides inward, and care must be taken to prevent the jack from tipping over"
+   },
+   {
+    "id": "D",
+    "text": "Nothing changes; spring gear behaves like an oleo strut under jacking"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.4",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.4",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Jacking the Aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When an aircraft with spring steel landing gear is jacked at the wheel, the landing gear will slide inward as the weight is taken off the tire, and care must be taken to prevent the jack from tipping over.",
+   "whyOthersAreWrong": {
+    "A": "The movement is inward, not outward, as the spring gear unloads.",
+    "B": "No down-lock or collar removal is involved; the stated hazard is the jack tipping as the gear slides inward.",
+    "D": "Spring steel gear does change geometry when unloaded — that is precisely why the caution exists."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a large aircraft leveled by the grid method, when is the aircraft considered level?",
+  "options": [
+   {
+    "id": "A",
+    "text": "When the plumb bob suspended from its predetermined position hangs over the centre point of the grid plate"
+   },
+   {
+    "id": "B",
+    "text": "When a spirit level across the cabin floor or door sill reads centred in both directions"
+   },
+   {
+    "id": "C",
+    "text": "When all of the jacks show equal load readings on their gauges and equal ram extension at every jacking point"
+   },
+   {
+    "id": "D",
+    "text": "When the dihedral boards fitted at both wing tips read zero on their inclinometers"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.4",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "11.4",
+    "locator": "FAA-H-8083-31B, Chapter 2 — Rigging Checks",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In the grid method, a plumb bob is suspended from a predetermined position in the ceiling of the aircraft over the grid plate, and the adjustments to the jacks needed to level the aircraft are indicated on the grid scale; the aircraft is level when the plumb bob is suspended over the centre point of the grid.",
+   "whyOthersAreWrong": {
+    "B": "A spirit level across fixed pegs or blocks is the small-aircraft method described in the same section, not the grid method.",
+    "C": "Equal jack loads are not the leveling criterion; the plumb bob's position over the grid defines level.",
+    "D": "Dihedral boards check wing dihedral after leveling; they do not establish the level condition itself."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Jacking, hoisting and leveling - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.4",
+    "title": "Jacking, hoisting and leveling - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before an aircraft is raised with wing jacks, what may the manufacturer require to be installed, and why?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Wheel chocks on all gears, to keep the aircraft from rolling off the jacks during the weighing"
+   },
+   {
+    "id": "B",
+    "text": "Control surface battens, to stop the surfaces moving as the aircraft rises"
+   },
+   {
+    "id": "C",
+    "text": "Stress panels or plates at the jack points, to distribute the weight over the jack pad"
+   },
+   {
+    "id": "D",
+    "text": "A tail stand, to prevent the aircraft tipping onto its nose"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.4",
+    "locator": "TP 14038E SPE 11.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.4",
+    "locator": "FAA-H-8083-30B, Chapter 6 — Jacking the Aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For some aircraft, stress panels or plates must be installed before they are raised with wing jacks to distribute the weight over the jack pad, and the manufacturer's recommendations must be followed in detail any time an aircraft is jacked; the safety considerations list likewise requires stress plates under the jack pads if the manufacturer specifies them.",
+   "whyOthersAreWrong": {
+    "A": "Chocking is a parking/tie-down measure; it does not distribute jack loads into the wing structure.",
+    "B": "Battens protect control surfaces in high winds during tie-down; they are not part of wing-jack preparation.",
+    "D": "A tail stand addresses a different balance concern; the jacking passage specifies stress panels/plates to spread the load over the jack pad."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How must an electric ground power unit be parked in relation to the aircraft it is servicing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "As close to the aircraft as possible, with the spare service cable coiled neatly beside the unit to keep it out of the way of other traffic on the ramp"
+   },
+   {
+    "id": "B",
+    "text": "So the service cable is extended to near its full length away from the aircraft, without being stretched or stressing the aircraft receptacle"
+   },
+   {
+    "id": "C",
+    "text": "With the service cable pulled fully taut between unit and aircraft so nobody trips over slack"
+   },
+   {
+    "id": "D",
+    "text": "At any convenient distance from the aircraft, provided the unit's parking brakes are set"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.5",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.5",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Ground Support Equipment",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The unit must be positioned to prevent collision with the aircraft if its brakes fail, and parked so the service cable is extended to near its full length away from the aircraft being serviced, but not so far that the cable is stretched or undue stress is placed on the aircraft electrical receptacle; a power unit must never be moved while service cables are attached or the generator is engaged.",
+   "whyOthersAreWrong": {
+    "A": "Parking close with coiled cable contradicts the near-full-length extension requirement.",
+    "C": "A taut, stretched cable is expressly to be avoided because it stresses the aircraft receptacle.",
+    "D": "Brake setting alone does not satisfy the positioning and cable-extension rules."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A portable hydraulic test unit (hydraulic mule) can typically deliver variable fluid volume from zero to approximately what flow, at variable pressures up to what value?",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 gallons per minute at up to 1,000 psi"
+   },
+   {
+    "id": "B",
+    "text": "50 gallons per minute at up to 5,000 psi on the largest aircraft types"
+   },
+   {
+    "id": "C",
+    "text": "24 gallons per minute at up to 300 psi"
+   },
+   {
+    "id": "D",
+    "text": "24 gallons per minute at up to 3,000 psi"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.5",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.5",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Ground Support Equipment",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The electrically powered portable hydraulic test unit uses a hydraulic system capable of delivering a variable volume of fluid from zero to approximately 24 gallons per minute at variable pressures up to 3,000 psi; at 3,000 psi a small stream from a leak can cut like a sharp knife, so lines must be inspected for cuts and frays and kept free of kinks and twists.",
+   "whyOthersAreWrong": {
+    "A": "Both figures are far below the unit's described capability of about 24 gpm and 3,000 psi.",
+    "B": "50 gpm and 5,000 psi exceed the values given for this type of portable unit.",
+    "C": "The flow figure is right but the pressure is understated by a factor of ten; the unit reaches 3,000 psi, which is why leak streams are so dangerous."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-110-016",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "General Handling and Servicing",
+  "tcTopicCode": "11.5",
+  "tcTopicTitle": "Ground servicing equipment - Theory and application",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "General Handling and Servicing"
+   },
+   {
+    "code": "11.5",
+    "title": "Ground servicing equipment - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What personnel arrangement is required when servicing an aircraft with gaseous oxygen?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two people: one at the servicing equipment's control valves and one observing the aircraft system pressure, in communication with each other"
+   },
+   {
+    "id": "B",
+    "text": "One person may complete the servicing alone, provided it is carried out outdoors in daylight"
+   },
+   {
+    "id": "C",
+    "text": "Two people, both stationed together at the aircraft servicing panel so both can watch the pressure gauge"
+   },
+   {
+    "id": "D",
+    "text": "Three people: one at the valves, one at the aircraft panel, and a third standing by with a fire extinguisher ready at all times during the servicing"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "11.5",
+    "locator": "TP 14038E SPE 11.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "11.5",
+    "locator": "FAA-H-8083-30B, Chapter 1 — Ground Support Equipment",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Two personnel are required to service an aircraft with gaseous oxygen: one person is stationed at the control valves of the servicing equipment and one person is stationed where they can observe the pressure in the aircraft system, and communication between the two is required in the event of an emergency. Oxygen servicing must not be done during fueling, defueling, or other work that could provide a source of ignition.",
+   "whyOthersAreWrong": {
+    "B": "The two-person requirement is not waived outdoors; it applies to gaseous oxygen servicing generally.",
+    "C": "The two stations are split — valves and aircraft pressure observation — not both at the panel.",
+    "D": "No third fire-extinguisher attendant is specified; the requirement is the two stationed, communicating people."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "C11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]
