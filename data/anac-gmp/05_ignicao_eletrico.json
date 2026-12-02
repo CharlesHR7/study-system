@@ -21,10 +21,6 @@
   "stem": "O magneto de um motor alternativo gera a corrente de ignição de forma:",
   "options": [
    {
-    "id": "A",
-    "text": "Autônoma, por indução eletromagnética, sem depender da bateria da aeronave"
-   },
-   {
     "id": "B",
     "text": "Dependendo sempre da bateria e do alternador"
    },
@@ -35,6 +31,10 @@
    {
     "id": "D",
     "text": "Somente com alimentação externa de solo"
+   },
+   {
+    "id": "A",
+    "text": "Autônoma, por indução eletromagnética, sem depender da bateria da aeronave"
    }
   ],
   "correctOptionId": "A",
@@ -234,6 +234,10 @@
   "stem": "O distribuidor do magneto tem a função de:",
   "options": [
    {
+    "id": "D",
+    "text": "Encaminhar a alta tensão, na ordem de ignição, para o cabo e a vela de cada cilindro"
+   },
+   {
     "id": "A",
     "text": "Gerar a alta tensão"
    },
@@ -244,10 +248,6 @@
    {
     "id": "C",
     "text": "Regular a rotação do motor"
-   },
-   {
-    "id": "D",
-    "text": "Encaminhar a alta tensão, na ordem de ignição, para o cabo e a vela de cada cilindro"
    }
   ],
   "correctOptionId": "D",
@@ -305,10 +305,6 @@
   "stem": "A posição 'E-gap' (ponto de eficiência) do magneto refere-se a:",
   "options": [
    {
-    "id": "A",
-    "text": "Posição angular do ímã em que a abertura dos contatos produz a faísca mais intensa"
-   },
-   {
     "id": "B",
     "text": "Folga entre os eletrodos da vela"
    },
@@ -319,6 +315,10 @@
    {
     "id": "D",
     "text": "Espaço livre no chicote de ignição"
+   },
+   {
+    "id": "A",
+    "text": "Posição angular do ímã em que a abertura dos contatos produz a faísca mais intensa"
    }
   ],
   "correctOptionId": "A",
@@ -380,12 +380,12 @@
     "text": "Avançar a faísca em cruzeiro"
    },
    {
-    "id": "B",
-    "text": "Retardar e intensificar a faísca durante a partida, em baixa rotação de acionamento"
-   },
-   {
     "id": "C",
     "text": "Desligar o magneto em voo"
+   },
+   {
+    "id": "B",
+    "text": "Retardar e intensificar a faísca durante a partida, em baixa rotação de acionamento"
    },
    {
     "id": "D",
@@ -451,12 +451,12 @@
     "text": "O motor para imediatamente"
    },
    {
-    "id": "B",
-    "text": "A faísca fica mais forte em cruzeiro"
-   },
-   {
     "id": "C",
     "text": "O magneto fica permanentemente 'quente', sem poder ser desligado pela chave de ignição"
+   },
+   {
+    "id": "B",
+    "text": "A faísca fica mais forte em cruzeiro"
    },
    {
     "id": "D",
@@ -522,16 +522,16 @@
     "text": "A abertura do circuito da bateria apenas"
    },
    {
+    "id": "D",
+    "text": "O aterramento do circuito primário dos dois magnetos, impedindo a faísca"
+   },
+   {
     "id": "B",
     "text": "O fechamento da válvula de combustível"
    },
    {
     "id": "C",
     "text": "A desconexão do alternador"
-   },
-   {
-    "id": "D",
-    "text": "O aterramento do circuito primário dos dois magnetos, impedindo a faísca"
    }
   ],
   "correctOptionId": "D",
@@ -589,12 +589,12 @@
   "stem": "O avanço de ignição nos magnetos de avanço fixo é obtido por:",
   "options": [
    {
-    "id": "A",
-    "text": "Posicionamento (timing) do magneto em relação ao eixo de manivelas, definido na instalação e na sincronização interna"
-   },
-   {
     "id": "B",
     "text": "Um contrapeso centrífugo presente em todos os modelos básicos"
+   },
+   {
+    "id": "A",
+    "text": "Posicionamento (timing) do magneto em relação ao eixo de manivelas, definido na instalação e na sincronização interna"
    },
    {
     "id": "C",
@@ -660,12 +660,12 @@
   "stem": "Desgaste excessivo do bloco de fricção (cam follower) do platinado tende a:",
   "options": [
    {
-    "id": "A",
-    "text": "Aumentar a folga das velas"
-   },
-   {
     "id": "B",
     "text": "Alterar a abertura dos contatos e deslocar o ponto de ignição do magneto"
+   },
+   {
+    "id": "A",
+    "text": "Aumentar a folga das velas"
    },
    {
     "id": "C",
@@ -735,12 +735,12 @@
     "text": "A tensão que a vela suporta"
    },
    {
-    "id": "B",
-    "text": "O torque de instalação da vela"
-   },
-   {
     "id": "C",
     "text": "A capacidade da vela de dissipar calor da ponta isolante para o cabeçote"
+   },
+   {
+    "id": "B",
+    "text": "O torque de instalação da vela"
    },
    {
     "id": "D",
@@ -810,12 +810,12 @@
     "text": "Avanço de ignição excessivo"
    },
    {
-    "id": "C",
-    "text": "Combustível com octanagem alta demais"
-   },
-   {
     "id": "D",
     "text": "Desgaste de anéis/guias de válvula ou excesso de óleo passando para a câmara de combustão"
+   },
+   {
+    "id": "C",
+    "text": "Combustível com octanagem alta demais"
    }
   ],
   "correctOptionId": "D",
@@ -873,16 +873,16 @@
   "stem": "A folga dos eletrodos da vela aumenta com o uso devido a:",
   "options": [
    {
-    "id": "A",
-    "text": "Erosão dos eletrodos a cada faísca, exigindo verificação e ajuste/troca periódica"
-   },
-   {
     "id": "B",
     "text": "Expansão térmica permanente do isolante"
    },
    {
     "id": "C",
     "text": "Aumento da pressão do coletor"
+   },
+   {
+    "id": "A",
+    "text": "Erosão dos eletrodos a cada faísca, exigindo verificação e ajuste/troca periódica"
    },
    {
     "id": "D",
@@ -944,12 +944,12 @@
   "stem": "Fio de ignição (cabo de alta tensão) com isolamento trincado pode causar:",
   "options": [
    {
-    "id": "A",
-    "text": "Aumento da compressão do cilindro"
-   },
-   {
     "id": "B",
     "text": "Fuga da alta tensão para a massa, com falha de ignição naquele cilindro, pior em ambiente úmido"
+   },
+   {
+    "id": "A",
+    "text": "Aumento da compressão do cilindro"
    },
    {
     "id": "C",
@@ -1015,16 +1015,16 @@
   "stem": "A rotação (rodízio) das velas entre cilindros e posições é praticada porque:",
   "options": [
    {
+    "id": "C",
+    "text": "Os desgastes diferem entre vela superior/inferior e entre cilindros, e o rodízio equaliza a vida útil"
+   },
+   {
     "id": "A",
     "text": "Serve apenas para identificar as velas"
    },
    {
     "id": "B",
     "text": "Substitui a limpeza das velas"
-   },
-   {
-    "id": "C",
-    "text": "Os desgastes diferem entre vela superior/inferior e entre cilindros, e o rodízio equaliza a vida útil"
    },
    {
     "id": "D",
@@ -1157,16 +1157,16 @@
   "stem": "O torque correto na instalação da vela é crítico porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Garante o contato térmico com o cabeçote e a vedação, sem danificar roscas nem o isolante"
-   },
-   {
     "id": "B",
     "text": "Determina a folga dos eletrodos"
    },
    {
     "id": "C",
     "text": "Regula a ordem de ignição"
+   },
+   {
+    "id": "A",
+    "text": "Garante o contato térmico com o cabeçote e a vedação, sem danificar roscas nem o isolante"
    },
    {
     "id": "D",
@@ -1371,16 +1371,16 @@
     "text": "Reinstalada se a faísca parecer normal"
    },
    {
+    "id": "D",
+    "text": "Rejeitada e substituída, pois a trinca permite fuga de tensão e entrada de contaminantes"
+   },
+   {
     "id": "B",
     "text": "Lixada na ponta e reutilizada"
    },
    {
     "id": "C",
     "text": "Instalada apenas no cilindro traseiro"
-   },
-   {
-    "id": "D",
-    "text": "Rejeitada e substituída, pois a trinca permite fuga de tensão e entrada de contaminantes"
    }
   ],
   "correctOptionId": "D",
@@ -1659,12 +1659,12 @@
     "text": "Alimentar os dois tanques de combustível"
    },
    {
-    "id": "C",
-    "text": "Substituir o sistema de partida"
-   },
-   {
     "id": "D",
     "text": "Redundância e alternância de uso, garantindo ignição disponível na partida e em religamento"
+   },
+   {
+    "id": "C",
+    "text": "Substituir o sistema de partida"
    }
   ],
   "correctOptionId": "D",
@@ -1722,10 +1722,6 @@
   "stem": "Durante uma partida normal de turbina, a ignição é desligada automaticamente quando:",
   "options": [
    {
-    "id": "A",
-    "text": "O motor acelera e sustenta a combustão, tipicamente ao atingir a faixa de rotação programada"
-   },
-   {
     "id": "B",
     "text": "O motor de partida é acionado"
    },
@@ -1736,6 +1732,10 @@
    {
     "id": "D",
     "text": "A EGT começa a subir levemente"
+   },
+   {
+    "id": "A",
+    "text": "O motor acelera e sustenta a combustão, tipicamente ao atingir a faixa de rotação programada"
    }
   ],
   "correctOptionId": "A",
@@ -1797,16 +1797,16 @@
     "text": "Aumento de empuxo em decolagem"
    },
    {
-    "id": "B",
-    "text": "Partidas difíceis ou falha de acendimento (no light-off), especialmente a frio"
-   },
-   {
     "id": "C",
     "text": "Redução do consumo específico"
    },
    {
     "id": "D",
     "text": "Elevação da pressão de óleo"
+   },
+   {
+    "id": "B",
+    "text": "Partidas difíceis ou falha de acendimento (no light-off), especialmente a frio"
    }
   ],
   "correctOptionId": "B",
@@ -1872,12 +1872,12 @@
     "text": "Táxi prolongado em dia seco"
    },
    {
-    "id": "C",
-    "text": "Decolagem com chuva forte, turbulência severa ou pista contaminada, para evitar apagamento"
-   },
-   {
     "id": "D",
     "text": "Estacionamento com motor desligado"
+   },
+   {
+    "id": "C",
+    "text": "Decolagem com chuva forte, turbulência severa ou pista contaminada, para evitar apagamento"
    }
   ],
   "correctOptionId": "C",
@@ -2006,16 +2006,16 @@
   "stem": "O ciclo de trabalho dos ignitores e excitadores é relevante porque:",
   "options": [
    {
-    "id": "A",
-    "text": "São componentes de serviço intermitente; operação contínua fora do previsto superaquece e reduz sua vida"
-   },
-   {
     "id": "B",
     "text": "Eles funcionam melhor congelados"
    },
    {
     "id": "C",
     "text": "O calor aumenta a energia da faísca indefinidamente"
+   },
+   {
+    "id": "A",
+    "text": "São componentes de serviço intermitente; operação contínua fora do previsto superaquece e reduz sua vida"
    },
    {
     "id": "D",
@@ -2077,12 +2077,12 @@
   "stem": "No religamento em voo, o papel da ignição é:",
   "options": [
    {
-    "id": "A",
-    "text": "Substituir a necessidade de combustível"
-   },
-   {
     "id": "B",
     "text": "Fornecer faísca enquanto o fluxo de ar (ou o motor de partida) gira o motor dentro do envelope de reacendimento"
+   },
+   {
+    "id": "A",
+    "text": "Substituir a necessidade de combustível"
    },
    {
     "id": "C",
@@ -2148,16 +2148,16 @@
   "stem": "A sincronização interna (internal timing) de um magneto consiste em ajustar:",
   "options": [
    {
+    "id": "C",
+    "text": "A abertura dos contatos exatamente no E-gap, com o rotor do distribuidor apontando para o terminal nº 1"
+   },
+   {
     "id": "A",
     "text": "A folga das velas do cilindro nº 1"
    },
    {
     "id": "B",
     "text": "O batente de marcha lenta do carburador"
-   },
-   {
-    "id": "C",
-    "text": "A abertura dos contatos exatamente no E-gap, com o rotor do distribuidor apontando para o terminal nº 1"
    },
    {
     "id": "D",
@@ -2219,6 +2219,10 @@
   "stem": "Para sincronizar o magneto ao motor (engine timing), o pistão do cilindro nº 1 deve estar:",
   "options": [
    {
+    "id": "D",
+    "text": "No curso de compressão, no ângulo de avanço especificado antes do PMS"
+   },
+   {
     "id": "A",
     "text": "No PMS do curso de escape"
    },
@@ -2229,10 +2233,6 @@
    {
     "id": "C",
     "text": "Em qualquer posição, pois o magneto se ajusta sozinho"
-   },
-   {
-    "id": "D",
-    "text": "No curso de compressão, no ângulo de avanço especificado antes do PMS"
    }
   ],
   "correctOptionId": "D",
@@ -2290,10 +2290,6 @@
   "stem": "O instrumento usado para detectar o instante de abertura dos contatos durante a sincronização é:",
   "options": [
    {
-    "id": "A",
-    "text": "A caixa de sincronização (timing light/buzz box) ligada ao terminal P do magneto"
-   },
-   {
     "id": "B",
     "text": "O torquímetro"
    },
@@ -2304,6 +2300,10 @@
    {
     "id": "D",
     "text": "O tacômetro de hélice apenas"
+   },
+   {
+    "id": "A",
+    "text": "A caixa de sincronização (timing light/buzz box) ligada ao terminal P do magneto"
    }
   ],
   "correctOptionId": "A",
@@ -2365,16 +2365,16 @@
     "text": "Funcionamento perfeitamente normal em qualquer valor"
    },
    {
-    "id": "B",
-    "text": "Problema naquele sistema de ignição (velas, cabos ou o próprio magneto) a ser investigado antes do voo"
-   },
-   {
     "id": "C",
     "text": "Necessidade de ajustar a mistura de cruzeiro"
    },
    {
     "id": "D",
     "text": "Falha do sistema de combustível, com certeza"
+   },
+   {
+    "id": "B",
+    "text": "Problema naquele sistema de ignição (velas, cabos ou o próprio magneto) a ser investigado antes do voo"
    }
   ],
   "correctOptionId": "B",
@@ -2574,12 +2574,12 @@
   "stem": "Diferença de sincronização entre os dois magnetos acima do permitido provoca:",
   "options": [
    {
-    "id": "A",
-    "text": "Combustão irregular entre os jogos de velas, com aspereza e perda de potência"
-   },
-   {
     "id": "B",
     "text": "Melhora do consumo específico"
+   },
+   {
+    "id": "A",
+    "text": "Combustão irregular entre os jogos de velas, com aspereza e perda de potência"
    },
    {
     "id": "C",
@@ -2713,16 +2713,16 @@
   "stem": "Um magneto apresenta faísca fraca apenas em alta rotação. Causa provável:",
   "options": [
    {
+    "id": "C",
+    "text": "Condensador defeituoso ou contatos desgastados/picados, que prejudicam o colapso do campo"
+   },
+   {
     "id": "A",
     "text": "Boia do carburador desregulada"
    },
    {
     "id": "B",
     "text": "Filtro de ar obstruído"
-   },
-   {
-    "id": "C",
-    "text": "Condensador defeituoso ou contatos desgastados/picados, que prejudicam o colapso do campo"
    },
    {
     "id": "D",
@@ -2788,16 +2788,16 @@
     "text": "Apenas economia de combustível"
    },
    {
+    "id": "D",
+    "text": "Detonação, superaquecimento e dificuldade de partida com contragolpe (kickback)"
+   },
+   {
     "id": "B",
     "text": "Marcha lenta mais suave em qualquer condição"
    },
    {
     "id": "C",
     "text": "Redução da temperatura dos cilindros"
-   },
-   {
-    "id": "D",
-    "text": "Detonação, superaquecimento e dificuldade de partida com contragolpe (kickback)"
    }
   ],
   "correctOptionId": "D",
@@ -2855,10 +2855,6 @@
   "stem": "O alternador acionado pelo motor difere do gerador (dínamo) clássico porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Produz corrente alternada retificada por diodos, gerando bem já em baixas rotações"
-   },
-   {
     "id": "B",
     "text": "Não precisa de regulador de tensão"
    },
@@ -2869,6 +2865,10 @@
    {
     "id": "D",
     "text": "Gera somente com o motor desligado"
+   },
+   {
+    "id": "A",
+    "text": "Produz corrente alternada retificada por diodos, gerando bem já em baixas rotações"
    }
   ],
   "correctOptionId": "A",
@@ -2927,16 +2927,16 @@
     "text": "Pressostato de óleo"
    },
    {
-    "id": "B",
-    "text": "Termopar, que gera milivoltagem proporcional à diferença de temperatura"
-   },
-   {
     "id": "C",
     "text": "Resistor variável de combustível"
    },
    {
     "id": "D",
     "text": "Célula fotoelétrica"
+   },
+   {
+    "id": "B",
+    "text": "Termopar, que gera milivoltagem proporcional à diferença de temperatura"
    }
   ],
   "correctOptionId": "B",
@@ -2991,16 +2991,16 @@
   "stem": "O tacômetro elétrico de um motor alternativo pode ser acionado por:",
   "options": [
    {
+    "id": "C",
+    "text": "Sinal de frequência do alternador/magneto ou gerador tacômetro dedicado, proporcional à rotação"
+   },
+   {
     "id": "A",
     "text": "Pressão do coletor de admissão"
    },
    {
     "id": "B",
     "text": "Nível do tanque de combustível"
-   },
-   {
-    "id": "C",
-    "text": "Sinal de frequência do alternador/magneto ou gerador tacômetro dedicado, proporcional à rotação"
    },
    {
     "id": "D",
@@ -3067,12 +3067,12 @@
     "text": "Um termopar de alta temperatura"
    },
    {
-    "id": "C",
-    "text": "Uma boia no tanque de óleo"
-   },
-   {
     "id": "D",
     "text": "Uma sonda magnética que conta passagens de dentes/pás, gerando pulsos proporcionais à rotação"
+   },
+   {
+    "id": "C",
+    "text": "Uma boia no tanque de óleo"
    }
   ],
   "correctOptionId": "D",
@@ -3127,12 +3127,12 @@
   "stem": "Uma leitura de EGT anormalmente alta em um único cilindro de motor alternativo orienta investigar:",
   "options": [
    {
-    "id": "A",
-    "text": "Mistura pobre naquele cilindro (bico/vazamento de admissão) ou ignição defeituosa local"
-   },
-   {
     "id": "B",
     "text": "O alternador da aeronave"
+   },
+   {
+    "id": "A",
+    "text": "Mistura pobre naquele cilindro (bico/vazamento de admissão) ou ignição defeituosa local"
    },
    {
     "id": "C",
@@ -3195,12 +3195,12 @@
   "stem": "O regulador de tensão do alternador tem a função de:",
   "options": [
    {
-    "id": "A",
-    "text": "Aumentar a rotação do motor"
-   },
-   {
     "id": "B",
     "text": "Manter a tensão do barramento dentro da faixa, controlando a corrente de campo do alternador"
+   },
+   {
+    "id": "A",
+    "text": "Aumentar a rotação do motor"
    },
    {
     "id": "C",
@@ -3267,12 +3267,12 @@
     "text": "O motor a pistão depende da bateria para faísca"
    },
    {
-    "id": "B",
-    "text": "O alternador também aciona a bomba de óleo"
-   },
-   {
     "id": "C",
     "text": "A ignição por magnetos é independente do sistema elétrico da aeronave"
+   },
+   {
+    "id": "B",
+    "text": "O alternador também aciona a bomba de óleo"
    },
    {
     "id": "D",
@@ -3334,6 +3334,10 @@
   "stem": "O sensor de pressão de admissão (MAP) defeituoso, indicando valor fixo, prejudica principalmente:",
   "options": [
    {
+    "id": "D",
+    "text": "A avaliação de potência e, em sistemas controlados, a dosagem/proteções baseadas em pressão"
+   },
+   {
     "id": "A",
     "text": "A leitura do nível de óleo"
    },
@@ -3344,10 +3348,6 @@
    {
     "id": "C",
     "text": "A frenagem das conexões"
-   },
-   {
-    "id": "D",
-    "text": "A avaliação de potência e, em sistemas controlados, a dosagem/proteções baseadas em pressão"
    }
   ],
   "correctOptionId": "D",
@@ -3402,16 +3402,16 @@
   "stem": "O conjunto de termopares de EGT de turbina usa vários pontos de medição porque:",
   "options": [
    {
-    "id": "A",
-    "text": "A média dos termopares representa melhor a temperatura dos gases na descarga da turbina"
-   },
-   {
     "id": "B",
     "text": "Um único termopar seria caro demais"
    },
    {
     "id": "C",
     "text": "Serve para medir também a pressão de óleo"
+   },
+   {
+    "id": "A",
+    "text": "A média dos termopares representa melhor a temperatura dos gases na descarga da turbina"
    },
    {
     "id": "D",
@@ -3470,12 +3470,12 @@
   "stem": "Ao substituir um sensor do motor, a conduta correta inclui:",
   "options": [
    {
-    "id": "A",
-    "text": "Instalar qualquer sensor fisicamente semelhante"
-   },
-   {
     "id": "B",
     "text": "Conferir número de peça e calibração aplicáveis, instalar ao torque e testar a indicação em funcionamento"
+   },
+   {
+    "id": "A",
+    "text": "Instalar qualquer sensor fisicamente semelhante"
    },
    {
     "id": "C",

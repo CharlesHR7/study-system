@@ -21,16 +21,16 @@
   "stem": "No contexto do programa de manutenção aprovado (RBAC nº 91), uma inspeção programada de motor é aquela:",
   "options": [
    {
-    "id": "A",
-    "text": "Prevista no programa de manutenção aprovado, executada em intervalos definidos de tempo, horas ou ciclos"
-   },
-   {
     "id": "B",
     "text": "Feita apenas quando o piloto reclama"
    },
    {
     "id": "C",
     "text": "Executada somente após um acidente"
+   },
+   {
+    "id": "A",
+    "text": "Prevista no programa de manutenção aprovado, executada em intervalos definidos de tempo, horas ou ciclos"
    },
    {
     "id": "D",
@@ -100,12 +100,12 @@
     "text": "Uma troca rotineira de óleo"
    },
    {
-    "id": "B",
-    "text": "Superaquecimento severo, parada brusca da hélice (sudden stoppage) ou ingestão de objeto estranho"
-   },
-   {
     "id": "C",
     "text": "Um voo normal sem ocorrências"
+   },
+   {
+    "id": "B",
+    "text": "Superaquecimento severo, parada brusca da hélice (sudden stoppage) ou ingestão de objeto estranho"
    },
    {
     "id": "D",
@@ -171,12 +171,12 @@
     "text": "Apenas a data e o nome da oficina"
    },
    {
-    "id": "B",
-    "text": "Somente o valor cobrado pelo serviço"
-   },
-   {
     "id": "C",
     "text": "Descrição do serviço, data, dados técnicos usados e identificação/assinatura de quem executou e aprovou"
+   },
+   {
+    "id": "B",
+    "text": "Somente o valor cobrado pelo serviço"
    },
    {
     "id": "D",
@@ -239,16 +239,16 @@
     "text": "Ser qualquer mecânico presente no hangar"
    },
    {
+    "id": "D",
+    "text": "Ser pessoa habilitada e autorizada para essa função dentro do sistema de manutenção aplicável"
+   },
+   {
     "id": "B",
     "text": "Ser necessariamente o proprietário"
    },
    {
     "id": "C",
     "text": "Poder delegar verbalmente a qualquer ajudante"
-   },
-   {
-    "id": "D",
-    "text": "Ser pessoa habilitada e autorizada para essa função dentro do sistema de manutenção aplicável"
    }
   ],
   "correctOptionId": "D",
@@ -303,12 +303,12 @@
   "stem": "Se durante uma inspeção for encontrada uma condição que torne o motor não aeronavegável, deve-se:",
   "options": [
    {
-    "id": "A",
-    "text": "Registrar a discrepância, informar ao operador/proprietário e não aprovar o retorno até a correção"
-   },
-   {
     "id": "B",
     "text": "Apagar o item da ficha para não atrasar a entrega"
+   },
+   {
+    "id": "A",
+    "text": "Registrar a discrepância, informar ao operador/proprietário e não aprovar o retorno até a correção"
    },
    {
     "id": "C",
@@ -371,12 +371,12 @@
   "stem": "O uso de dados técnicos atualizados nas inspeções é importante porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Manuais antigos são sempre mais simples"
-   },
-   {
     "id": "B",
     "text": "Procedimentos e limites mudam com revisões do fabricante e diretrizes da autoridade"
+   },
+   {
+    "id": "A",
+    "text": "Manuais antigos são sempre mais simples"
    },
    {
     "id": "C",
@@ -450,12 +450,12 @@
     "text": "Ao local onde a aeronave é estacionada"
    },
    {
-    "id": "C",
-    "text": "Ao intervalo e às exigências de quem pode executá-las e aprová-las, conforme a regulamentação aplicável"
-   },
-   {
     "id": "D",
     "text": "Ao tipo de combustível abastecido"
+   },
+   {
+    "id": "C",
+    "text": "Ao intervalo e às exigências de quem pode executá-las e aprová-las, conforme a regulamentação aplicável"
    }
   ],
   "correctOptionId": "C",
@@ -581,10 +581,6 @@
   "stem": "Itens de inspeção obrigatória exigem, em organizações aplicáveis:",
   "options": [
    {
-    "id": "A",
-    "text": "Inspeção por pessoa especificamente designada e distinta do executante, conforme o sistema de qualidade"
-   },
-   {
     "id": "B",
     "text": "Apenas a assinatura do próprio executante"
    },
@@ -595,6 +591,10 @@
    {
     "id": "D",
     "text": "Dispensa de registro quando o serviço é simples"
+   },
+   {
+    "id": "A",
+    "text": "Inspeção por pessoa especificamente designada e distinta do executante, conforme o sistema de qualidade"
    }
   ],
   "correctOptionId": "A",
@@ -653,12 +653,12 @@
     "text": "Um bilhete verbal ao piloto"
    },
    {
-    "id": "B",
-    "text": "O registro de manutenção com a aprovação para retorno ao serviço, assinado por pessoa autorizada"
-   },
-   {
     "id": "C",
     "text": "Apenas a fatura do serviço"
+   },
+   {
+    "id": "B",
+    "text": "O registro de manutenção com a aprovação para retorno ao serviço, assinado por pessoa autorizada"
    },
    {
     "id": "D",
@@ -721,12 +721,12 @@
     "text": "A pressão máxima do óleo em marcha lenta"
    },
    {
-    "id": "B",
-    "text": "A potência total do motor no freio"
-   },
-   {
     "id": "C",
     "text": "A capacidade de cada cilindro de reter a pressão aplicada, comparando pressão fornecida e pressão mantida"
+   },
+   {
+    "id": "B",
+    "text": "A potência total do motor no freio"
    },
    {
     "id": "D",
@@ -796,12 +796,12 @@
     "text": "Anéis do pistão gastos"
    },
    {
-    "id": "C",
-    "text": "Respiro do cárter obstruído"
-   },
-   {
     "id": "D",
     "text": "Válvula de escape mal vedada"
+   },
+   {
+    "id": "C",
+    "text": "Respiro do cárter obstruído"
    }
   ],
   "correctOptionId": "D",
@@ -930,12 +930,12 @@
   "stem": "Um sopro ouvido na admissão durante o teste de compressão sugere:",
   "options": [
    {
-    "id": "A",
-    "text": "Anéis gastos"
-   },
-   {
     "id": "B",
     "text": "Válvula de admissão com vedação deficiente"
+   },
+   {
+    "id": "A",
+    "text": "Anéis gastos"
    },
    {
     "id": "C",
@@ -1001,16 +1001,16 @@
   "stem": "A inspeção com boroscópio (borescope) em um cilindro permite:",
   "options": [
    {
+    "id": "C",
+    "text": "Visualizar internamente paredes, pistão e válvulas sem desmontagem maior"
+   },
+   {
     "id": "A",
     "text": "Medir o torque dos parafusos do cabeçote"
    },
    {
     "id": "B",
     "text": "Substituir o teste de compressão em todos os casos"
-   },
-   {
-    "id": "C",
-    "text": "Visualizar internamente paredes, pistão e válvulas sem desmontagem maior"
    },
    {
     "id": "D",
@@ -1073,16 +1073,16 @@
     "text": "Totalmente frio após uma semana parado"
    },
    {
+    "id": "D",
+    "text": "Na temperatura normal de operação, conforme recomendação usual do fabricante"
+   },
+   {
     "id": "B",
     "text": "Sem óleo no cárter"
    },
    {
     "id": "C",
     "text": "Com a hélice retirada do eixo"
-   },
-   {
-    "id": "D",
-    "text": "Na temperatura normal de operação, conforme recomendação usual do fabricante"
    }
   ],
   "correctOptionId": "D",
@@ -1140,12 +1140,12 @@
   "stem": "Um cilindro com compressão muito abaixo dos demais e dos limites do manual exige:",
   "options": [
    {
-    "id": "A",
-    "text": "Investigação da causa e ação corretiva prevista, não apenas repetição indefinida do teste"
-   },
-   {
     "id": "B",
     "text": "Apenas anotar e liberar o motor"
+   },
+   {
+    "id": "A",
+    "text": "Investigação da causa e ação corretiva prevista, não apenas repetição indefinida do teste"
    },
    {
     "id": "C",
@@ -1215,16 +1215,16 @@
     "text": "Desgaste normal que dispensa registro"
    },
    {
-    "id": "B",
-    "text": "Possível ingestão de objeto (FOD) e necessidade de avaliação conforme o manual"
-   },
-   {
     "id": "C",
     "text": "Necessidade apenas de lavagem do compressor"
    },
    {
     "id": "D",
     "text": "Troca imediata de todo o motor sem análise"
+   },
+   {
+    "id": "B",
+    "text": "Possível ingestão de objeto (FOD) e necessidade de avaliação conforme o manual"
    }
   ],
   "correctOptionId": "B",
@@ -1282,16 +1282,16 @@
   "stem": "Durante o teste de compressão, a hélice deve ser movimentada com extremo cuidado porque:",
   "options": [
    {
+    "id": "C",
+    "text": "O cilindro sob pressão pode movimentar o pistão e girar a hélice bruscamente se o ponto não for controlado"
+   },
+   {
     "id": "A",
     "text": "A hélice pode se soltar do eixo"
    },
    {
     "id": "B",
     "text": "O equipamento danifica o magneto"
-   },
-   {
-    "id": "C",
-    "text": "O cilindro sob pressão pode movimentar o pistão e girar a hélice bruscamente se o ponto não for controlado"
    },
    {
     "id": "D",
@@ -1424,16 +1424,16 @@
   "stem": "Antes de um run-up (ensaio em solo), a aeronave deve estar:",
   "options": [
    {
-    "id": "A",
-    "text": "Em área apropriada, calçada/freiada conforme o caso, com hélice livre de pessoas e objetos e vento considerado"
-   },
-   {
     "id": "B",
     "text": "Em qualquer ponto do pátio, sem calços"
    },
    {
     "id": "C",
     "text": "Com pessoas próximas para observar melhor"
+   },
+   {
+    "id": "A",
+    "text": "Em área apropriada, calçada/freiada conforme o caso, com hélice livre de pessoas e objetos e vento considerado"
    },
    {
     "id": "D",
@@ -1499,12 +1499,12 @@
     "text": "São os únicos parâmetros que importam"
    },
    {
-    "id": "B",
-    "text": "Indicam se a lubrificação está adequada antes de aplicar potência maior"
-   },
-   {
     "id": "C",
     "text": "Substituem a verificação de combustível"
+   },
+   {
+    "id": "B",
+    "text": "Indicam se a lubrificação está adequada antes de aplicar potência maior"
    },
    {
     "id": "D",
@@ -1570,12 +1570,12 @@
     "text": "Excesso de potência disponível"
    },
    {
-    "id": "B",
-    "text": "Apenas erro de leitura em todos os casos"
-   },
-   {
     "id": "C",
     "text": "Problema de ajuste de governador, admissão, ignição ou condição interna do motor, a ser investigado"
+   },
+   {
+    "id": "B",
+    "text": "Apenas erro de leitura em todos os casos"
    },
    {
     "id": "D",
@@ -1708,10 +1708,6 @@
   "stem": "O teste do sistema de passo da hélice (cycling) no run-up verifica:",
   "options": [
    {
-    "id": "A",
-    "text": "Se o governador e o mecanismo de passo respondem, com variação de RPM ao ciclar o comando"
-   },
-   {
     "id": "B",
     "text": "A compressão dos cilindros"
    },
@@ -1722,6 +1718,10 @@
    {
     "id": "D",
     "text": "A carga da bateria"
+   },
+   {
+    "id": "A",
+    "text": "Se o governador e o mecanismo de passo respondem, com variação de RPM ao ciclar o comando"
    }
   ],
   "correctOptionId": "A",
@@ -1854,12 +1854,12 @@
     "text": "Qualquer pessoa que saiba dar partida em aeronave a pistão"
    },
    {
-    "id": "B",
-    "text": "O proprietário, sem treinamento específico"
-   },
-   {
     "id": "C",
     "text": "Pessoal qualificado e autorizado para operação desse motor em solo, seguindo o procedimento do fabricante"
+   },
+   {
+    "id": "B",
+    "text": "O proprietário, sem treinamento específico"
    },
    {
     "id": "D",
@@ -1989,10 +1989,6 @@
   "stem": "O registro de um ensaio em solo deve incluir:",
   "options": [
    {
-    "id": "A",
-    "text": "Parâmetros observados, discrepâncias e resultado, integrando o histórico de manutenção quando aplicável"
-   },
-   {
     "id": "B",
     "text": "Apenas a assinatura do operador"
    },
@@ -2003,6 +1999,10 @@
    {
     "id": "D",
     "text": "Nenhum dado, pois ensaio não é manutenção"
+   },
+   {
+    "id": "A",
+    "text": "Parâmetros observados, discrepâncias e resultado, integrando o histórico de manutenção quando aplicável"
    }
   ],
   "correctOptionId": "A",
@@ -2061,12 +2061,12 @@
     "text": "Continuar o ensaio para confirmar o ruído"
    },
    {
-    "id": "B",
-    "text": "Corte imediato do motor e investigação antes de qualquer novo giro"
-   },
-   {
     "id": "C",
     "text": "Aumentar a rotação para lubrificar melhor"
+   },
+   {
+    "id": "B",
+    "text": "Corte imediato do motor e investigação antes de qualquer novo giro"
    },
    {
     "id": "D",
@@ -2341,12 +2341,12 @@
   "stem": "Motor alternativo com perda de potência e detonação sob carga pode estar relacionado a:",
   "options": [
    {
-    "id": "A",
-    "text": "Uso de combustível correto e motor frio"
-   },
-   {
     "id": "B",
     "text": "Combustível de octanagem inadequada, superaquecimento ou ponto de ignição muito adiantado"
+   },
+   {
+    "id": "A",
+    "text": "Uso de combustível correto e motor frio"
    },
    {
     "id": "C",
@@ -2483,6 +2483,10 @@
   "stem": "Consumo excessivo de óleo sem vazamento externo visível orienta a investigar:",
   "options": [
    {
+    "id": "D",
+    "text": "Passagem interna de óleo para a combustão ou para o escape, como anéis e guias de válvula"
+   },
+   {
     "id": "A",
     "text": "Apenas o nível do reservatório da aeronave"
    },
@@ -2493,10 +2497,6 @@
    {
     "id": "C",
     "text": "A cor do óleo novo utilizado"
-   },
-   {
-    "id": "D",
-    "text": "Passagem interna de óleo para a combustão ou para o escape, como anéis e guias de válvula"
    }
   ],
   "correctOptionId": "D",
@@ -2554,10 +2554,6 @@
   "stem": "Um cilindro frio em relação aos demais, identificado após o giro, sugere naquele cilindro:",
   "options": [
    {
-    "id": "A",
-    "text": "Falha de combustão por ignição, alimentação ou compressão deficiente"
-   },
-   {
     "id": "B",
     "text": "Funcionamento perfeito, pois frio é ideal"
    },
@@ -2568,6 +2564,10 @@
    {
     "id": "D",
     "text": "Problema exclusivo do instrumento da cabine em todos os casos"
+   },
+   {
+    "id": "A",
+    "text": "Falha de combustão por ignição, alimentação ou compressão deficiente"
    }
   ],
   "correctOptionId": "A",
@@ -2700,12 +2700,12 @@
     "text": "Apenas a cor da aeronave"
    },
    {
-    "id": "B",
-    "text": "Somente o peso dos passageiros"
-   },
-   {
     "id": "C",
     "text": "Mistura não compensada, sistema de admissão ou turboalimentador com deficiência, conforme a instalação"
+   },
+   {
+    "id": "B",
+    "text": "Somente o peso dos passageiros"
    },
    {
     "id": "D",
@@ -2772,12 +2772,12 @@
     "text": "Desmontar o motor inteiro de imediato"
    },
    {
-    "id": "C",
-    "text": "Confiar apenas na experiência sem consultar o manual"
-   },
-   {
     "id": "D",
     "text": "Partir dos sintomas e dos sistemas mais prováveis e simples, testando uma hipótese por vez e registrando os resultados"
+   },
+   {
+    "id": "C",
+    "text": "Confiar apenas na experiência sem consultar o manual"
    }
   ],
   "correctOptionId": "D",
@@ -2835,12 +2835,12 @@
   "stem": "Em motor a reação, uma EGT elevada para uma dada N1 em cruzeiro, comparada ao histórico, pode indicar:",
   "options": [
    {
-    "id": "A",
-    "text": "Perda de eficiência do motor, sujeira ou dano no compressor ou desgaste da seção quente"
-   },
-   {
     "id": "B",
     "text": "Melhora de desempenho do motor"
+   },
+   {
+    "id": "A",
+    "text": "Perda de eficiência do motor, sujeira ou dano no compressor ou desgaste da seção quente"
    },
    {
     "id": "C",
@@ -2910,12 +2910,12 @@
     "text": "Apenas turbulência atmosférica"
    },
    {
-    "id": "B",
-    "text": "Desbalanceamento do rotor, dano em palheta ou rolamento com problema"
-   },
-   {
     "id": "C",
     "text": "Somente o tipo de combustível"
+   },
+   {
+    "id": "B",
+    "text": "Desbalanceamento do rotor, dano em palheta ou rolamento com problema"
    },
    {
     "id": "D",
@@ -2985,12 +2985,12 @@
     "text": "Necessidade de avançar a manete"
    },
    {
-    "id": "C",
-    "text": "Partida quente ou hung start, exigindo corte e avaliação conforme o procedimento"
-   },
-   {
     "id": "D",
     "text": "Apenas bateria fraca sem consequências"
+   },
+   {
+    "id": "C",
+    "text": "Partida quente ou hung start, exigindo corte e avaliação conforme o procedimento"
    }
   ],
   "correctOptionId": "C",
@@ -3052,16 +3052,16 @@
     "text": "Apenas voar em altitude de cruzeiro normal"
    },
    {
+    "id": "D",
+    "text": "Interrupção de combustível, ingestão severa de água/gelo ou dano interno grave"
+   },
+   {
     "id": "B",
     "text": "Somente o uso do ar condicionado"
    },
    {
     "id": "C",
     "text": "Exclusivamente a troca de frequência do rádio"
-   },
-   {
-    "id": "D",
-    "text": "Interrupção de combustível, ingestão severa de água/gelo ou dano interno grave"
    }
   ],
   "correctOptionId": "D",
@@ -3116,10 +3116,6 @@
   "stem": "Surge/stall do compressor, com estouros e perda de empuxo, pode ser provocado por:",
   "options": [
    {
-    "id": "A",
-    "text": "Fluxo de ar perturbado, dano em palhetas, sangria (bleed) com mau funcionamento ou FOD"
-   },
-   {
     "id": "B",
     "text": "Óleo do motor acima do nível mínimo apenas"
    },
@@ -3130,6 +3126,10 @@
    {
     "id": "D",
     "text": "Uso normal dos freios aerodinâmicos"
+   },
+   {
+    "id": "A",
+    "text": "Fluxo de ar perturbado, dano em palhetas, sangria (bleed) com mau funcionamento ou FOD"
    }
   ],
   "correctOptionId": "A",
@@ -3188,12 +3188,12 @@
     "text": "Ignorar se o empuxo estiver normal"
    },
    {
-    "id": "B",
-    "text": "Tratar como possível falha de rolamentos ou de lubrificação, seguindo o procedimento e inspecionando filtros e detectores de limalha"
-   },
-   {
     "id": "C",
     "text": "Apenas completar o óleo e liberar"
+   },
+   {
+    "id": "B",
+    "text": "Tratar como possível falha de rolamentos ou de lubrificação, seguindo o procedimento e inspecionando filtros e detectores de limalha"
    },
    {
     "id": "D",
@@ -3334,12 +3334,12 @@
     "text": "Somente no sistema de oxigênio"
    },
    {
-    "id": "C",
-    "text": "Exclusivamente nos freios da aeronave"
-   },
-   {
     "id": "D",
     "text": "Controle de combustível (FCU), sensoriamento ou dano mecânico do rotor"
+   },
+   {
+    "id": "C",
+    "text": "Exclusivamente nos freios da aeronave"
    }
   ],
   "correctOptionId": "D",
@@ -3397,12 +3397,12 @@
   "stem": "Dano por FOD em motor a reação é confirmado e avaliado principalmente por:",
   "options": [
    {
-    "id": "A",
-    "text": "Inspeção visual e boroscópica da entrada, compressor e seções acessíveis, comparando com limites do manual"
-   },
-   {
     "id": "B",
     "text": "Apenas pela opinião da tripulação"
+   },
+   {
+    "id": "A",
+    "text": "Inspeção visual e boroscópica da entrada, compressor e seções acessíveis, comparando com limites do manual"
    },
    {
     "id": "C",
@@ -3468,12 +3468,12 @@
   "stem": "Consumo específico piorado e margem de EGT reduzida, sem defeito pontual, costumam indicar:",
   "options": [
    {
-    "id": "A",
-    "text": "Necessidade imediata de remover o motor em todos os casos"
-   },
-   {
     "id": "B",
     "text": "Deterioração gradual do motor, a ser acompanhada por tendência (trend monitoring) e lavagem de compressor quando prevista"
+   },
+   {
+    "id": "A",
+    "text": "Necessidade imediata de remover o motor em todos os casos"
    },
    {
     "id": "C",
@@ -3543,12 +3543,12 @@
     "text": "Apenas o olfato da tripulação"
    },
    {
-    "id": "B",
-    "text": "Somente câmeras externas"
-   },
-   {
     "id": "C",
     "text": "Sensores ou elementos detectores ao redor do motor que alertam a tripulação em caso de temperatura anormal/fogo"
+   },
+   {
+    "id": "B",
+    "text": "Somente câmeras externas"
    },
    {
     "id": "D",
@@ -3607,6 +3607,10 @@
   "stem": "O sistema de extinção de fogo do motor, quando acionado, em geral:",
   "options": [
    {
+    "id": "D",
+    "text": "Descarga o agente extintor no compartimento do motor após o corte de combustível e demais ações do procedimento"
+   },
+   {
     "id": "A",
     "text": "Abre as carenagens em voo"
    },
@@ -3617,10 +3621,6 @@
    {
     "id": "C",
     "text": "Desliga apenas o rádio"
-   },
-   {
-    "id": "D",
-    "text": "Descarga o agente extintor no compartimento do motor após o corte de combustível e demais ações do procedimento"
    }
   ],
   "correctOptionId": "D",
@@ -3675,10 +3675,6 @@
   "stem": "Um teste do sistema de detecção de fogo (fire test) verifica:",
   "options": [
    {
-    "id": "A",
-    "text": "A continuidade/operacionalidade do circuito detector e o alerta correspondente na cabine"
-   },
-   {
     "id": "B",
     "text": "A quantidade de agente extintor por pesagem em todos os testes"
    },
@@ -3689,6 +3685,10 @@
    {
     "id": "D",
     "text": "A potência máxima do motor"
+   },
+   {
+    "id": "A",
+    "text": "A continuidade/operacionalidade do circuito detector e o alerta correspondente na cabine"
    }
   ],
   "correctOptionId": "A",
@@ -3743,12 +3743,12 @@
   "stem": "A parede de fogo (firewall) tem a função de:",
   "options": [
    {
-    "id": "A",
-    "text": "Aumentar o empuxo do motor"
-   },
-   {
     "id": "B",
     "text": "Isolar termicamente o compartimento do motor do restante da aeronave por tempo suficiente às ações de emergência"
+   },
+   {
+    "id": "A",
+    "text": "Aumentar o empuxo do motor"
    },
    {
     "id": "C",
@@ -3882,6 +3882,10 @@
   "stem": "Selagem de passagens na parede de fogo (cabos, linhas e comandos) é necessária para:",
   "options": [
    {
+    "id": "D",
+    "text": "Impedir a propagação de chamas e gases quentes pelas aberturas entre compartimentos"
+   },
+   {
     "id": "A",
     "text": "Facilitar futuras manutenções sem registro"
    },
@@ -3892,10 +3896,6 @@
    {
     "id": "C",
     "text": "Reduzir o ruído na cabine apenas"
-   },
-   {
-    "id": "D",
-    "text": "Impedir a propagação de chamas e gases quentes pelas aberturas entre compartimentos"
    }
   ],
   "correctOptionId": "D",
@@ -4021,12 +4021,12 @@
   "stem": "Indicação de fogo falsa ou intermitente pode ser causada por:",
   "options": [
    {
-    "id": "A",
-    "text": "Apenas excesso de treinamento da tripulação"
-   },
-   {
     "id": "B",
     "text": "Detector danificado, umidade, atrito de chicote ou contaminação no compartimento"
+   },
+   {
+    "id": "A",
+    "text": "Apenas excesso de treinamento da tripulação"
    },
    {
     "id": "C",
@@ -4097,12 +4097,12 @@
     "text": "Ser apagados após o reparo"
    },
    {
-    "id": "C",
-    "text": "Descrever o evento, as ações tomadas, inspeções executadas e a liberação, integrando o histórico da aeronave/motor"
-   },
-   {
     "id": "D",
     "text": "Conter somente o valor das peças trocadas"
+   },
+   {
+    "id": "C",
+    "text": "Descrever o evento, as ações tomadas, inspeções executadas e a liberação, integrando o histórico da aeronave/motor"
    }
   ],
   "correctOptionId": "C",
@@ -4157,6 +4157,10 @@
   "stem": "Após uma ocorrência real de fogo no compartimento do motor, antes do retorno ao serviço é indispensável:",
   "options": [
    {
+    "id": "D",
+    "text": "Inspeção completa da área afetada, dos sistemas e da estrutura, com reparos conforme dados aprovados"
+   },
+   {
     "id": "A",
     "text": "Apenas lavar o compartimento e trocar o extintor"
    },
@@ -4167,10 +4171,6 @@
    {
     "id": "C",
     "text": "Pintar as carenagens danificadas"
-   },
-   {
-    "id": "D",
-    "text": "Inspeção completa da área afetada, dos sistemas e da estrutura, com reparos conforme dados aprovados"
    }
   ],
   "correctOptionId": "D",

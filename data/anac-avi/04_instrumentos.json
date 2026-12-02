@@ -21,16 +21,16 @@
   "stem": "Em um altímetro barométrico de cápsula aneroide, o que ocorre com as cápsulas quando a aeronave sobe e a pressão estática diminui?",
   "options": [
    {
-    "id": "A",
-    "text": "As cápsulas se expandem, e o movimento é transmitido ao ponteiro por mecanismo de alavancas e engrenagens"
-   },
-   {
     "id": "B",
     "text": "As cápsulas se contraem, comprimindo o ar de referência interna"
    },
    {
     "id": "C",
     "text": "As cápsulas giram em torno do eixo vertical por efeito giroscópico"
+   },
+   {
+    "id": "A",
+    "text": "As cápsulas se expandem, e o movimento é transmitido ao ponteiro por mecanismo de alavancas e engrenagens"
    },
    {
     "id": "D",
@@ -96,12 +96,12 @@
     "text": "Da diferença entre a pressão estática e a pressão da cabine"
    },
    {
-    "id": "B",
-    "text": "Da diferença entre a pressão total (pitot) e a pressão estática"
-   },
-   {
     "id": "C",
     "text": "Da temperatura total menos a temperatura estática"
+   },
+   {
+    "id": "B",
+    "text": "Da diferença entre a pressão total (pitot) e a pressão estática"
    },
    {
     "id": "D",
@@ -171,12 +171,12 @@
     "text": "Um tubo de Pitot aquecido voltado para baixo"
    },
    {
-    "id": "C",
-    "text": "Um diafragma ligado à pressão estática, com vazamento calibrado para a cápsula, criando defasagem de pressão"
-   },
-   {
     "id": "D",
     "text": "Um termopar que mede a variação térmica da subida"
+   },
+   {
+    "id": "C",
+    "text": "Um diafragma ligado à pressão estática, com vazamento calibrado para a cápsula, criando defasagem de pressão"
    }
   ],
   "correctOptionId": "C",
@@ -305,12 +305,12 @@
   "stem": "Ao voar de uma região quente para uma região muito fria, sem corrigir a indicação, o altímetro tende a:",
   "options": [
    {
-    "id": "A",
-    "text": "Indicar altitude maior que a real, deixando a aeronave mais baixa que o indicado"
-   },
-   {
     "id": "B",
     "text": "Indicar altitude menor que a real, deixando a aeronave mais alta"
+   },
+   {
+    "id": "A",
+    "text": "Indicar altitude maior que a real, deixando a aeronave mais baixa que o indicado"
    },
    {
     "id": "C",
@@ -376,12 +376,12 @@
   "stem": "Se a entrada do tubo de Pitot ficar totalmente obstruída (dreno inclusive) em voo, mantida a tomada estática livre, o velocímetro se comportará como:",
   "options": [
    {
-    "id": "A",
-    "text": "Um variômetro, oscilando em torno de zero"
-   },
-   {
     "id": "B",
     "text": "Um altímetro: a indicação aumenta na subida e diminui na descida, sem responder à velocidade real"
+   },
+   {
+    "id": "A",
+    "text": "Um variômetro, oscilando em torno de zero"
    },
    {
     "id": "C",
@@ -447,16 +447,16 @@
   "stem": "Com as tomadas estáticas obstruídas e o pitot livre, durante uma descida o altímetro e o variômetro tenderão a:",
   "options": [
    {
+    "id": "C",
+    "text": "Altímetro travado na altitude do bloqueio e variômetro indicando zero após a estabilização"
+   },
+   {
     "id": "A",
     "text": "Altímetro indicando normalmente e variômetro dobrando a razão real"
    },
    {
     "id": "B",
     "text": "Ambos indicando valores crescentes de forma contínua"
-   },
-   {
-    "id": "C",
-    "text": "Altímetro travado na altitude do bloqueio e variômetro indicando zero após a estabilização"
    },
    {
     "id": "D",
@@ -522,16 +522,16 @@
     "text": "Elevar a temperatura do ar para corrigir a densidade no velocímetro"
    },
    {
+    "id": "D",
+    "text": "Impedir a formação de gelo que obstrua as tomadas de pressão total"
+   },
+   {
     "id": "B",
     "text": "Evitar condensação no interior dos altímetros do painel"
    },
    {
     "id": "C",
     "text": "Aquecer o fluido das linhas estáticas em dias frios"
-   },
-   {
-    "id": "D",
-    "text": "Impedir a formação de gelo que obstrua as tomadas de pressão total"
    }
   ],
   "correctOptionId": "D",
@@ -589,10 +589,6 @@
   "stem": "Um vazamento na linha de pressão estática para dentro de uma cabine pressurizada tende a fazer o altímetro:",
   "options": [
    {
-    "id": "A",
-    "text": "Indicar altitude inferior à real, pois passa a 'sentir' a pressão maior da cabine"
-   },
-   {
     "id": "B",
     "text": "Indicar altitude superior à real em todas as fases do voo"
    },
@@ -603,6 +599,10 @@
    {
     "id": "D",
     "text": "Não ser afetado, pois a linha estática é selada de fábrica"
+   },
+   {
+    "id": "A",
+    "text": "Indicar altitude inferior à real, pois passa a 'sentir' a pressão maior da cabine"
    }
   ],
   "correctOptionId": "A",
@@ -664,12 +664,12 @@
     "text": "Indicar exatamente os mesmos valores da fonte principal"
    },
    {
-    "id": "B",
-    "text": "Indicar ligeiramente acima e o velocímetro ligeiramente acima do real, exigindo consulta à tabela de correção"
-   },
-   {
     "id": "C",
     "text": "Travar todos os instrumentos giroscópicos a vácuo"
+   },
+   {
+    "id": "B",
+    "text": "Indicar ligeiramente acima e o velocímetro ligeiramente acima do real, exigindo consulta à tabela de correção"
    },
    {
     "id": "D",
@@ -739,12 +739,12 @@
     "text": "Desconectar o giroscópio direcional antes de qualquer ensaio pneumático"
    },
    {
-    "id": "C",
-    "text": "Nunca aplicar pressão ou sucção além dos limites e das taxas previstas, para não danificar cápsulas e diafragmas"
-   },
-   {
     "id": "D",
     "text": "Aquecer o tubo de Pitot durante todo o ensaio em bancada"
+   },
+   {
+    "id": "C",
+    "text": "Nunca aplicar pressão ou sucção além dos limites e das taxas previstas, para não danificar cápsulas e diafragmas"
    }
   ],
   "correctOptionId": "C",
@@ -810,12 +810,12 @@
     "text": "Somente após a passagem para o regime supersônico"
    },
    {
-    "id": "C",
-    "text": "Apenas durante táxi com vento de proa forte"
-   },
-   {
     "id": "D",
     "text": "Em altas velocidades subsônicas e grandes altitudes, quando a compressão no pitot deixa de ser desprezível"
+   },
+   {
+    "id": "C",
+    "text": "Apenas durante táxi com vento de proa forte"
    }
   ],
   "correctOptionId": "D",
@@ -873,10 +873,6 @@
   "stem": "A propriedade giroscópica que mantém o eixo do horizonte artificial estável no espaço é chamada de:",
   "options": [
    {
-    "id": "A",
-    "text": "Rigidez no espaço (rigidez giroscópica)"
-   },
-   {
     "id": "B",
     "text": "Precessão aparente por rotação da Terra"
    },
@@ -887,6 +883,10 @@
    {
     "id": "D",
     "text": "Inércia térmica do rolamento"
+   },
+   {
+    "id": "A",
+    "text": "Rigidez no espaço (rigidez giroscópica)"
    }
   ],
   "correctOptionId": "A",
@@ -948,16 +948,16 @@
     "text": "O rotor perde velocidade progressivamente por atrito"
    },
    {
-    "id": "B",
-    "text": "Uma força aplicada ao rotor produz deslocamento angular defasado de 90° no sentido de rotação"
-   },
-   {
     "id": "C",
     "text": "O eixo do giroscópio alinha-se sozinho com o norte magnético"
    },
    {
     "id": "D",
     "text": "A sucção do sistema de vácuo oscila em curvas"
+   },
+   {
+    "id": "B",
+    "text": "Uma força aplicada ao rotor produz deslocamento angular defasado de 90° no sentido de rotação"
    }
   ],
   "correctOptionId": "B",
@@ -1023,12 +1023,12 @@
     "text": "A pressão de sucção disponível no sistema de vácuo"
    },
    {
-    "id": "C",
-    "text": "A qualidade da curva quanto à derrapagem ou deslizamento, pela ação combinada de gravidade e força centrífuga"
-   },
-   {
     "id": "D",
     "text": "O desvio magnético residual da bússola"
+   },
+   {
+    "id": "C",
+    "text": "A qualidade da curva quanto à derrapagem ou deslizamento, pela ação combinada de gravidade e força centrífuga"
    }
   ],
   "correctOptionId": "C",
@@ -1090,16 +1090,16 @@
     "text": "Troca do rotor a cada voo longo"
    },
    {
+    "id": "D",
+    "text": "Recalagens periódicas do rumo com a bússola magnética em voo reto e nivelado"
+   },
+   {
     "id": "B",
     "text": "Desligamento do instrumento em cruzeiro"
    },
    {
     "id": "C",
     "text": "Ajuste da pressão barométrica no mostrador do instrumento"
-   },
-   {
-    "id": "D",
-    "text": "Recalagens periódicas do rumo com a bússola magnética em voo reto e nivelado"
    }
   ],
   "correctOptionId": "D",
@@ -1157,12 +1157,12 @@
   "stem": "Em caso de falha total do sistema de vácuo em aeronave com instrumentos pneumáticos, os instrumentos perdidos são tipicamente:",
   "options": [
    {
-    "id": "A",
-    "text": "Horizonte artificial e giroscópio direcional alimentados a vácuo"
-   },
-   {
     "id": "B",
     "text": "Velocímetro e altímetro barométrico"
+   },
+   {
+    "id": "A",
+    "text": "Horizonte artificial e giroscópio direcional alimentados a vácuo"
    },
    {
     "id": "C",
@@ -1232,12 +1232,12 @@
     "text": "Indique momentaneamente uma curva para o sul"
    },
    {
-    "id": "B",
-    "text": "Indique momentaneamente uma curva para o norte"
-   },
-   {
     "id": "C",
     "text": "Trave o cartão até o fim da aceleração"
+   },
+   {
+    "id": "B",
+    "text": "Indique momentaneamente uma curva para o norte"
    },
    {
     "id": "D",
@@ -1307,12 +1307,12 @@
     "text": "A declinação magnética da região sobrevoada"
    },
    {
-    "id": "C",
-    "text": "O erro de desvio causado pelos campos magnéticos da própria aeronave"
-   },
-   {
     "id": "D",
     "text": "A deriva do giroscópio direcional"
+   },
+   {
+    "id": "C",
+    "text": "O erro de desvio causado pelos campos magnéticos da própria aeronave"
    }
   ],
   "correctOptionId": "C",
@@ -1378,12 +1378,12 @@
     "text": "No certificado de calibração do altímetro"
    },
    {
-    "id": "C",
-    "text": "Na plaqueta do tubo de Pitot"
-   },
-   {
     "id": "D",
     "text": "No cartão de correção/compensação afixado junto à bússola, por rumo magnético"
+   },
+   {
+    "id": "C",
+    "text": "Na plaqueta do tubo de Pitot"
    }
   ],
   "correctOptionId": "D",
@@ -1441,12 +1441,12 @@
   "stem": "O erro de curva da bússola (erro de inclinação em curva a partir do norte) decorre principalmente de:",
   "options": [
    {
-    "id": "A",
-    "text": "Inclinação das linhas do campo magnético terrestre, que inclinam o cartão da bússola nas curvas a partir de rumos norte/sul"
-   },
-   {
     "id": "B",
     "text": "Aquecimento do líquido amortecedor da bússola"
+   },
+   {
+    "id": "A",
+    "text": "Inclinação das linhas do campo magnético terrestre, que inclinam o cartão da bússola nas curvas a partir de rumos norte/sul"
    },
    {
     "id": "C",
@@ -1583,16 +1583,16 @@
   "stem": "O horizonte artificial convencional possui limites de tombamento; ultrapassá-los pode causar:",
   "options": [
    {
+    "id": "C",
+    "text": "Tombamento do giroscópio (toppling), com indicação de atitude errônea até a re-ereção"
+   },
+   {
     "id": "A",
     "text": "Queima imediata da lâmpada do painel"
    },
    {
     "id": "B",
     "text": "Bloqueio definitivo do tubo de Pitot"
-   },
-   {
-    "id": "C",
-    "text": "Tombamento do giroscópio (toppling), com indicação de atitude errônea até a re-ereção"
    },
    {
     "id": "D",
@@ -1662,12 +1662,12 @@
     "text": "Misturar ar quente ao fluxo para evitar gelo nos rotores"
    },
    {
-    "id": "C",
-    "text": "Converter sucção em pressão para o velocímetro"
-   },
-   {
     "id": "D",
     "text": "Manter a depressão dentro da faixa que garante a rotação adequada dos rotores"
+   },
+   {
+    "id": "C",
+    "text": "Converter sucção em pressão para o velocímetro"
    }
   ],
   "correctOptionId": "D",
@@ -1725,16 +1725,16 @@
   "stem": "O tacômetro de um motor a pistão indica, em geral:",
   "options": [
    {
-    "id": "A",
-    "text": "A rotação do eixo de manivelas (virabrequim) em rpm, ou percentual dela em alguns projetos"
-   },
-   {
     "id": "B",
     "text": "A rotação apenas da hélice, já reduzida pela caixa de redução em todos os motores"
    },
    {
     "id": "C",
     "text": "A velocidade de rotação das magnetos isoladamente"
+   },
+   {
+    "id": "A",
+    "text": "A rotação do eixo de manivelas (virabrequim) em rpm, ou percentual dela em alguns projetos"
    },
    {
     "id": "D",
@@ -2065,12 +2065,12 @@
   "stem": "Pressão de óleo caindo associada a temperatura do óleo subindo em voo sugere:",
   "options": [
    {
-    "id": "A",
-    "text": "Funcionamento normal em regime de cruzeiro econômico"
-   },
-   {
     "id": "B",
     "text": "Perda de lubrificação/refrigeração do motor, condição anormal que exige ação conforme o manual de voo"
+   },
+   {
+    "id": "A",
+    "text": "Funcionamento normal em regime de cruzeiro econômico"
    },
    {
     "id": "C",
@@ -2133,16 +2133,16 @@
   "stem": "O indicador de temperatura do óleo com bulbo de resistência funciona porque:",
   "options": [
    {
+    "id": "C",
+    "text": "A resistência elétrica do elemento sensor varia de forma conhecida com a temperatura"
+   },
+   {
     "id": "A",
     "text": "O óleo expande e move mecanicamente um ponteiro por capilar em todos os modelos elétricos"
    },
    {
     "id": "B",
     "text": "Um termopar gera corrente alternada proporcional à viscosidade"
-   },
-   {
-    "id": "C",
-    "text": "A resistência elétrica do elemento sensor varia de forma conhecida com a temperatura"
    },
    {
     "id": "D",
@@ -2201,6 +2201,10 @@
   "stem": "Indicadores de quantidade de combustível do tipo capacitivo têm como vantagem:",
   "options": [
    {
+    "id": "D",
+    "text": "Medir por variação de capacitância das sondas, com melhor compensação e sem partes móveis no tanque"
+   },
+   {
     "id": "A",
     "text": "Dispensar totalmente energia elétrica da aeronave"
    },
@@ -2211,10 +2215,6 @@
    {
     "id": "C",
     "text": "Eliminar a necessidade de calibração por atitude"
-   },
-   {
-    "id": "D",
-    "text": "Medir por variação de capacitância das sondas, com melhor compensação e sem partes móveis no tanque"
    }
   ],
   "correctOptionId": "D",
@@ -2409,12 +2409,12 @@
     "text": "Que o alternador está sobrecarregando a bateria"
    },
    {
-    "id": "B",
-    "text": "Que o barramento está necessariamente em curto total"
-   },
-   {
     "id": "C",
     "text": "Que a bateria está suprindo cargas sem reposição adequada pelo sistema de geração"
+   },
+   {
+    "id": "B",
+    "text": "Que o barramento está necessariamente em curto total"
    },
    {
     "id": "D",
@@ -2541,16 +2541,16 @@
   "stem": "A função central de um computador de dados de ar (ADC) é:",
   "options": [
    {
-    "id": "A",
-    "text": "Receber pressões pitot e estática, temperatura e outras entradas, e calcular altitude, velocidades, Mach e razão vertical para os sistemas da aeronave"
-   },
-   {
     "id": "B",
     "text": "Substituir o piloto automático no controle das superfícies de voo"
    },
    {
     "id": "C",
     "text": "Gerar energia elétrica de emergência para os displays"
+   },
+   {
+    "id": "A",
+    "text": "Receber pressões pitot e estática, temperatura e outras entradas, e calcular altitude, velocidades, Mach e razão vertical para os sistemas da aeronave"
    },
    {
     "id": "D",
@@ -2616,12 +2616,12 @@
     "text": "Apenas o sinal de GPS e a proa magnética"
    },
    {
-    "id": "B",
-    "text": "Pressão total, pressão estática e temperatura total do ar (TAT), além de sinais discretos de configuração"
-   },
-   {
     "id": "C",
     "text": "Pressão de óleo e temperatura dos gases de escape"
+   },
+   {
+    "id": "B",
+    "text": "Pressão total, pressão estática e temperatura total do ar (TAT), além de sinais discretos de configuração"
    },
    {
     "id": "D",
@@ -2683,16 +2683,16 @@
   "stem": "A temperatura total (TAT) difere da temperatura estática (SAT) porque:",
   "options": [
    {
+    "id": "C",
+    "text": "A TAT inclui o aquecimento por compressão/impacto do ar na sonda, crescente com a velocidade"
+   },
+   {
     "id": "A",
     "text": "A TAT é medida dentro da cabine e a SAT no tanque de combustível"
    },
    {
     "id": "B",
     "text": "A TAT é sempre menor que a SAT em voo de cruzeiro"
-   },
-   {
-    "id": "C",
-    "text": "A TAT inclui o aquecimento por compressão/impacto do ar na sonda, crescente com a velocidade"
    },
    {
     "id": "D",
@@ -2754,6 +2754,10 @@
   "stem": "O número de Mach indicado por um Machímetro/ADC corresponde à razão entre:",
   "options": [
    {
+    "id": "D",
+    "text": "A velocidade verdadeira da aeronave e a velocidade do som nas condições locais"
+   },
+   {
     "id": "A",
     "text": "A velocidade indicada e a velocidade de estol"
    },
@@ -2764,10 +2768,6 @@
    {
     "id": "C",
     "text": "A altitude de cruzeiro e a altitude de transição"
-   },
-   {
-    "id": "D",
-    "text": "A velocidade verdadeira da aeronave e a velocidade do som nas condições locais"
    }
   ],
   "correctOptionId": "D",
@@ -2825,12 +2825,12 @@
   "stem": "Uma aeronave voa a Mach 0,80 onde a velocidade do som local é de 575 kt. Sua velocidade verdadeira é de aproximadamente:",
   "options": [
    {
-    "id": "A",
-    "text": "460 kt"
-   },
-   {
     "id": "B",
     "text": "575 kt"
+   },
+   {
+    "id": "A",
+    "text": "460 kt"
    },
    {
     "id": "C",
@@ -2900,16 +2900,16 @@
     "text": "Apenas pelo indicador de quantidade de combustível"
    },
    {
-    "id": "B",
-    "text": "Sistemas de aviso de estol (stick shaker/pusher) e proteções de envelope"
-   },
-   {
     "id": "C",
     "text": "Exclusivamente pelo radar meteorológico"
    },
    {
     "id": "D",
     "text": "Somente pelo sistema de iluminação externa"
+   },
+   {
+    "id": "B",
+    "text": "Sistemas de aviso de estol (stick shaker/pusher) e proteções de envelope"
    }
   ],
   "correctOptionId": "B",
@@ -2972,12 +2972,12 @@
     "text": "Desligamento de ambos os pilotos automáticos sem alerta"
    },
    {
-    "id": "C",
-    "text": "Alerta de discordância/monitoração e procedimentos de isolamento da fonte errônea previstos no manual"
-   },
-   {
     "id": "D",
     "text": "Nenhuma ação, pois divergências são sempre desprezíveis"
+   },
+   {
+    "id": "C",
+    "text": "Alerta de discordância/monitoração e procedimentos de isolamento da fonte errônea previstos no manual"
    }
   ],
   "correctOptionId": "C",
@@ -3039,16 +3039,16 @@
     "text": "Apenas da potência dos transmissores VHF instalados"
    },
    {
+    "id": "D",
+    "text": "Cadeia de dados de ar íntegra: tomadas estáticas, ADC e altímetros dentro das tolerâncias aprovadas"
+   },
+   {
     "id": "B",
     "text": "Somente da experiência da tripulação em rotas oceânicas"
    },
    {
     "id": "C",
     "text": "Da quantidade de combustível nos tanques centrais"
-   },
-   {
-    "id": "D",
-    "text": "Cadeia de dados de ar íntegra: tomadas estáticas, ADC e altímetros dentro das tolerâncias aprovadas"
    }
   ],
   "correctOptionId": "D",
@@ -3242,16 +3242,16 @@
   "stem": "O autoteste incorporado (BITE) de um ADC serve para:",
   "options": [
    {
+    "id": "C",
+    "text": "Detectar e registrar falhas internas e de interfaces, orientando a manutenção corretiva"
+   },
+   {
     "id": "A",
     "text": "Calibrar manualmente a escala barométrica em voo"
    },
    {
     "id": "B",
     "text": "Substituir os ensaios periódicos de vazamento do sistema estático"
-   },
-   {
-    "id": "C",
-    "text": "Detectar e registrar falhas internas e de interfaces, orientando a manutenção corretiva"
    },
    {
     "id": "D",
@@ -3378,12 +3378,12 @@
   "stem": "No display de navegação (ND), o modo ARC difere do modo ROSE principalmente por:",
   "options": [
    {
-    "id": "A",
-    "text": "Apresentar um setor frontal ampliado da rosa dos ventos, com maior espaço para o plano de voo à frente"
-   },
-   {
     "id": "B",
     "text": "Mostrar apenas texto, sem simbologia gráfica"
+   },
+   {
+    "id": "A",
+    "text": "Apresentar um setor frontal ampliado da rosa dos ventos, com maior espaço para o plano de voo à frente"
    },
    {
     "id": "C",
@@ -3446,12 +3446,12 @@
   "stem": "Em sistemas EICAS/ECAM, mensagens de nível WARNING são normalmente apresentadas na cor:",
   "options": [
    {
-    "id": "A",
-    "text": "Azul, apenas como informação de rotina"
-   },
-   {
     "id": "B",
     "text": "Vermelha, exigindo ação imediata da tripulação"
+   },
+   {
+    "id": "A",
+    "text": "Azul, apenas como informação de rotina"
    },
    {
     "id": "C",
@@ -3582,6 +3582,10 @@
   "stem": "Se um display eletrônico falha em voo, o conceito de reversão (reversion) permite:",
   "options": [
    {
+    "id": "D",
+    "text": "Transferir automaticamente ou por seleção as informações essenciais para os displays remanescentes"
+   },
+   {
     "id": "A",
     "text": "Desligar todos os displays para proteger o barramento"
    },
@@ -3592,10 +3596,6 @@
    {
     "id": "C",
     "text": "Apagar as mensagens EICAS até o pouso"
-   },
-   {
-    "id": "D",
-    "text": "Transferir automaticamente ou por seleção as informações essenciais para os displays remanescentes"
    }
   ],
   "correctOptionId": "D",
@@ -3650,16 +3650,16 @@
   "stem": "O gerador de símbolos (symbol generator/display computer) tem a função de:",
   "options": [
    {
-    "id": "A",
-    "text": "Processar dados dos sensores e compor a simbologia apresentada nos displays"
-   },
-   {
     "id": "B",
     "text": "Gerar energia CA para os tubos de raios catódicos antigos e atuais sem exceção"
    },
    {
     "id": "C",
     "text": "Controlar mecanicamente os ponteiros dos instrumentos de reserva"
+   },
+   {
+    "id": "A",
+    "text": "Processar dados dos sensores e compor a simbologia apresentada nos displays"
    },
    {
     "id": "D",
@@ -3722,12 +3722,12 @@
     "text": "Apenas bússola e relógio de bordo"
    },
    {
-    "id": "B",
-    "text": "Atitude, velocidade, altitude e proa, com alimentação e sensores independentes dos sistemas principais"
-   },
-   {
     "id": "C",
     "text": "Somente pressão de óleo e tacômetro"
+   },
+   {
+    "id": "B",
+    "text": "Atitude, velocidade, altitude e proa, com alimentação e sensores independentes dos sistemas principais"
    },
    {
     "id": "D",
@@ -3794,12 +3794,12 @@
     "text": "Exclusivamente na tela central de manutenção"
    },
    {
-    "id": "C",
-    "text": "No campo visual frontal do piloto, permitindo olhar para fora mantendo dados primários"
-   },
-   {
     "id": "D",
     "text": "Somente com a aeronave no solo, durante testes"
+   },
+   {
+    "id": "C",
+    "text": "No campo visual frontal do piloto, permitindo olhar para fora mantendo dados primários"
    }
   ],
   "correctOptionId": "C",
@@ -3862,12 +3862,12 @@
     "text": "Exibir entretenimento aos passageiros em voo"
    },
    {
-    "id": "C",
-    "text": "Registrar horas de voo para a manutenção programada"
-   },
-   {
     "id": "D",
     "text": "Mostrar esquematicamente o estado de um sistema (elétrico, hidráulico, pneumático) para avaliação da tripulação"
+   },
+   {
+    "id": "C",
+    "text": "Registrar horas de voo para a manutenção programada"
    }
   ],
   "correctOptionId": "D",
@@ -3994,12 +3994,12 @@
     "text": "Um deles substituir o PFD e o outro o radar"
    },
    {
-    "id": "B",
-    "text": "A filosofia de apresentação e de procedimentos associados às mensagens, embora ambos monitorem motores e sistemas e alertem a tripulação"
-   },
-   {
     "id": "C",
     "text": "Um operar sem energia elétrica e o outro com bateria"
+   },
+   {
+    "id": "B",
+    "text": "A filosofia de apresentação e de procedimentos associados às mensagens, embora ambos monitorem motores e sistemas e alertem a tripulação"
    },
    {
     "id": "D",
@@ -4066,12 +4066,12 @@
     "text": "Seguir automaticamente todos os waypoints do FMS sem seleção"
    },
    {
-    "id": "C",
-    "text": "Manter ou capturar a proa selecionada no painel de modos"
-   },
-   {
     "id": "D",
     "text": "Controlar apenas o compensador do profundor em solo"
+   },
+   {
+    "id": "C",
+    "text": "Manter ou capturar a proa selecionada no painel de modos"
    }
   ],
   "correctOptionId": "C",
@@ -4130,16 +4130,16 @@
     "text": "O diretor move os comandos e o piloto automático só mostra barras"
    },
    {
+    "id": "D",
+    "text": "O diretor apenas apresenta comandos visuais (barras/cue) para o piloto seguir manualmente, sem mover os comandos; o piloto automático atua nos comandos"
+   },
+   {
     "id": "B",
     "text": "Ambos são idênticos e sempre engajam juntos"
    },
    {
     "id": "C",
     "text": "O diretor funciona só no solo e o piloto automático só acima do FL200"
-   },
-   {
-    "id": "D",
-    "text": "O diretor apenas apresenta comandos visuais (barras/cue) para o piloto seguir manualmente, sem mover os comandos; o piloto automático atua nos comandos"
    }
   ],
   "correctOptionId": "D",
@@ -4194,16 +4194,16 @@
   "stem": "O modo vertical ALT HOLD do piloto automático comanda:",
   "options": [
    {
-    "id": "A",
-    "text": "Manter a altitude barométrica existente no momento da captura/seleção, conforme o projeto"
-   },
-   {
     "id": "B",
     "text": "Subir continuamente a 500 ft/min até o teto de serviço"
    },
    {
     "id": "C",
     "text": "Descer até a altitude mínima de setor sem intervenção"
+   },
+   {
+    "id": "A",
+    "text": "Manter a altitude barométrica existente no momento da captura/seleção, conforme o projeto"
    },
    {
     "id": "D",
@@ -4330,16 +4330,16 @@
   "stem": "O amortecedor de guinada (yaw damper) tem por função principal:",
   "options": [
    {
+    "id": "C",
+    "text": "Amortecer a tendência ao dutch roll e melhorar a coordenação, atuando limitadamente no leme"
+   },
+   {
     "id": "A",
     "text": "Substituir o piloto automático em todo o voo de cruzeiro"
    },
    {
     "id": "B",
     "text": "Controlar a razão de subida em aproximações ILS"
-   },
-   {
-    "id": "C",
-    "text": "Amortecer a tendência ao dutch roll e melhorar a coordenação, atuando limitadamente no leme"
    },
    {
     "id": "D",
@@ -4402,16 +4402,16 @@
     "text": "Antes de qualquer sintonia de frequência, por estimativa inercial"
    },
    {
+    "id": "D",
+    "text": "Após (ou conforme a lógica do sistema) a captura do localizador, seguindo a rampa eletrônica de descida"
+   },
+   {
     "id": "B",
     "text": "Somente com o trem de pouso já tocando a pista"
    },
    {
     "id": "C",
     "text": "Independentemente dos sinais de solo, usando só GPS"
-   },
-   {
-    "id": "D",
-    "text": "Após (ou conforme a lógica do sistema) a captura do localizador, seguindo a rampa eletrônica de descida"
    }
   ],
   "correctOptionId": "D",
@@ -4466,12 +4466,12 @@
   "stem": "O autothrottle (A/T) controla automaticamente:",
   "options": [
    {
-    "id": "A",
-    "text": "A potência/empuxo dos motores para manter velocidade ou empuxo selecionado, conforme o modo"
-   },
-   {
     "id": "B",
     "text": "A deflexão dos flapes em função da altitude"
+   },
+   {
+    "id": "A",
+    "text": "A potência/empuxo dos motores para manter velocidade ou empuxo selecionado, conforme o modo"
    },
    {
     "id": "C",
@@ -4538,12 +4538,12 @@
     "text": "Silêncio total, para não distrair a tripulação"
    },
    {
-    "id": "B",
-    "text": "Alerta visual e/ou sonoro à tripulação, para garantir consciência da transferência de controle"
-   },
-   {
     "id": "C",
     "text": "Desligamento simultâneo de todos os displays"
+   },
+   {
+    "id": "B",
+    "text": "Alerta visual e/ou sonoro à tripulação, para garantir consciência da transferência de controle"
    },
    {
     "id": "D",
@@ -4602,16 +4602,16 @@
   "stem": "No modo CWS (control wheel steering), presente em alguns sistemas, o piloto:",
   "options": [
    {
+    "id": "C",
+    "text": "Manobra a aeronave pelos comandos manuais enquanto o AP mantém, ao soltar, a nova atitude/referência dentro de limites"
+   },
+   {
     "id": "A",
     "text": "Desliga definitivamente todos os servos até o pouso"
    },
    {
     "id": "B",
     "text": "Programa waypoints diretamente no manche"
-   },
-   {
-    "id": "C",
-    "text": "Manobra a aeronave pelos comandos manuais enquanto o AP mantém, ao soltar, a nova atitude/referência dentro de limites"
    },
    {
     "id": "D",
@@ -4810,16 +4810,16 @@
     "text": "A faixa de operação com flape totalmente estendido"
    },
    {
-    "id": "B",
-    "text": "A faixa de velocidade de operação normal"
-   },
-   {
     "id": "C",
     "text": "A velocidade nunca a exceder (VNE)"
    },
    {
     "id": "D",
     "text": "A faixa de precaução com turbulência severa"
+   },
+   {
+    "id": "B",
+    "text": "A faixa de velocidade de operação normal"
    }
   ],
   "correctOptionId": "B",
@@ -4877,16 +4877,16 @@
   "stem": "A linha radial vermelha no velocímetro representa:",
   "options": [
    {
+    "id": "C",
+    "text": "A velocidade nunca a exceder (VNE)"
+   },
+   {
     "id": "A",
     "text": "A velocidade de estol sem flape (VS1)"
    },
    {
     "id": "B",
     "text": "A velocidade máxima com trem baixado (VLE)"
-   },
-   {
-    "id": "C",
-    "text": "A velocidade nunca a exceder (VNE)"
    },
    {
     "id": "D",
@@ -4956,12 +4956,12 @@
     "text": "Região exclusiva para testes em bancada"
    },
    {
-    "id": "C",
-    "text": "Indicação de que o motor está desligado"
-   },
-   {
     "id": "D",
     "text": "Faixa de operação a evitar ou de uso restrito, conforme o manual do motor/aeronave"
+   },
+   {
+    "id": "C",
+    "text": "Indicação de que o motor está desligado"
    }
   ],
   "correctOptionId": "D",
@@ -5019,16 +5019,16 @@
   "stem": "A janela de Kollsman do altímetro serve para:",
   "options": [
    {
-    "id": "A",
-    "text": "Ajustar a referência barométrica (QNH/QNE) na subescala do instrumento"
-   },
-   {
     "id": "B",
     "text": "Ler diretamente a temperatura externa corrigida"
    },
    {
     "id": "C",
     "text": "Selecionar a fonte alternada de pressão estática"
+   },
+   {
+    "id": "A",
+    "text": "Ajustar a referência barométrica (QNH/QNE) na subescala do instrumento"
    },
    {
     "id": "D",
@@ -5094,16 +5094,16 @@
     "text": "Altitude verdadeira corrigida de temperatura"
    },
    {
-    "id": "B",
-    "text": "Altitude-pressão (nível de voo, quando em rota conforme o procedimento)"
-   },
-   {
     "id": "C",
     "text": "Altura acima do solo (AGL) em qualquer terreno"
    },
    {
     "id": "D",
     "text": "Altitude densidade para cálculo de performance"
+   },
+   {
+    "id": "B",
+    "text": "Altitude-pressão (nível de voo, quando em rota conforme o procedimento)"
    }
   ],
   "correctOptionId": "B",
@@ -5169,12 +5169,12 @@
     "text": "Remover as etiquetas de calibração para limpeza"
    },
    {
-    "id": "C",
-    "text": "Verificar part number, faixa, marcações e certificado/rastreabilidade exigidos para a posição"
-   },
-   {
     "id": "D",
     "text": "Testar o instrumento com pressão acima da faixa para 'amaciar'"
+   },
+   {
+    "id": "C",
+    "text": "Verificar part number, faixa, marcações e certificado/rastreabilidade exigidos para a posição"
    }
   ],
   "correctOptionId": "C",
@@ -5236,16 +5236,16 @@
     "text": "Deixadas abertas para ventilar o sistema"
    },
    {
+    "id": "D",
+    "text": "Protegidas com tampões/caps apropriados, evitando contaminação e umidade no sistema"
+   },
+   {
     "id": "B",
     "text": "Ligadas diretamente uma à outra com fita adesiva comum"
    },
    {
     "id": "C",
     "text": "Preenchidas com óleo para conservar os diafragmas"
-   },
-   {
-    "id": "D",
-    "text": "Protegidas com tampões/caps apropriados, evitando contaminação e umidade no sistema"
    }
   ],
   "correctOptionId": "D",
@@ -5303,10 +5303,6 @@
   "stem": "Montagens antivibratórias (amortecedores) do painel de instrumentos servem para:",
   "options": [
    {
-    "id": "A",
-    "text": "Reduzir a transmissão de vibração da estrutura aos instrumentos, preservando precisão e vida útil"
-   },
-   {
     "id": "B",
     "text": "Aumentar artificialmente a leitura dos tacômetros"
    },
@@ -5317,6 +5313,10 @@
    {
     "id": "D",
     "text": "Substituir os parafusos de fixação em definitivo"
+   },
+   {
+    "id": "A",
+    "text": "Reduzir a transmissão de vibração da estrutura aos instrumentos, preservando precisão e vida útil"
    }
   ],
   "correctOptionId": "A",
@@ -5374,12 +5374,12 @@
   "stem": "A iluminação integral de instrumentos difere da iluminação por poste (post lighting) porque:",
   "options": [
    {
-    "id": "A",
-    "text": "A integral usa apenas luz natural da cabine"
-   },
-   {
     "id": "B",
     "text": "Na integral, a luz é distribuída dentro do próprio instrumento/mostrador; na de poste, pequenas luminárias externas projetam luz sobre o mostrador"
+   },
+   {
+    "id": "A",
+    "text": "A integral usa apenas luz natural da cabine"
    },
    {
     "id": "C",
@@ -5446,12 +5446,12 @@
     "text": "Compensado pelo piloto somando o erro mentalmente em todos os voos"
    },
    {
-    "id": "B",
-    "text": "Aquecido para retornar à tolerância"
-   },
-   {
     "id": "C",
     "text": "Removido para reparo/calibração em organização aprovada, não 'ajustado' informalmente no painel"
+   },
+   {
+    "id": "B",
+    "text": "Aquecido para retornar à tolerância"
    },
    {
     "id": "D",
@@ -5517,16 +5517,16 @@
     "text": "Aos valores médios observados pela oficina em outras aeronaves"
    },
    {
+    "id": "D",
+    "text": "Às limitações aprovadas no manual de voo e nos dados de certificação da aeronave/motor"
+   },
+   {
     "id": "B",
     "text": "À preferência do operador para operações especiais não aprovadas"
    },
    {
     "id": "C",
     "text": "A adesivos genéricos de prateleira, sem conferência"
-   },
-   {
-    "id": "D",
-    "text": "Às limitações aprovadas no manual de voo e nos dados de certificação da aeronave/motor"
    }
   ],
   "correctOptionId": "D",

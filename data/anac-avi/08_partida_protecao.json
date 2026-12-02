@@ -21,12 +21,12 @@
   "stem": "Em um motor a pistão com partida elétrica, o solenoide/contator de partida tem a função de:",
   "options": [
    {
-    "id": "A",
-    "text": "Chavear a alta corrente do motor de partida a partir de um comando de baixa corrente da chave de partida"
-   },
-   {
     "id": "B",
     "text": "Gerar a centelha nas velas de ignição"
+   },
+   {
+    "id": "A",
+    "text": "Chavear a alta corrente do motor de partida a partir de um comando de baixa corrente da chave de partida"
    },
    {
     "id": "C",
@@ -96,16 +96,16 @@
     "text": "Dependem diretamente da bateria para funcionar"
    },
    {
-    "id": "B",
-    "text": "Geram a alta tensão das velas de forma independente do sistema elétrico da aeronave"
-   },
-   {
     "id": "C",
     "text": "Substituem o motor de partida na rotação do motor"
    },
    {
     "id": "D",
     "text": "Alimentam os barramentos de aviônicos"
+   },
+   {
+    "id": "B",
+    "text": "Geram a alta tensão das velas de forma independente do sistema elétrico da aeronave"
    }
   ],
   "correctOptionId": "B",
@@ -163,16 +163,16 @@
   "stem": "A verificação 'mag check' durante o run-up avalia:",
   "options": [
    {
+    "id": "C",
+    "text": "A queda de rotação ao operar com cada magneto isoladamente, evidenciando o estado de cada circuito de ignição"
+   },
+   {
     "id": "A",
     "text": "A pressão do óleo em marcha lenta"
    },
    {
     "id": "B",
     "text": "A capacidade total da bateria"
-   },
-   {
-    "id": "C",
-    "text": "A queda de rotação ao operar com cada magneto isoladamente, evidenciando o estado de cada circuito de ignição"
    },
    {
     "id": "D",
@@ -305,12 +305,12 @@
   "stem": "O motor de partida de um motor a turbina (starter) pode ser, conforme o projeto:",
   "options": [
    {
-    "id": "A",
-    "text": "Elétrico ou pneumático (a ar), acoplado à caixa de acessórios do motor"
-   },
-   {
     "id": "B",
     "text": "Exclusivamente manual, por manivela"
+   },
+   {
+    "id": "A",
+    "text": "Elétrico ou pneumático (a ar), acoplado à caixa de acessórios do motor"
    },
    {
     "id": "C",
@@ -526,12 +526,12 @@
     "text": "A bateria e o alternador estão desligados"
    },
    {
-    "id": "C",
-    "text": "O motor de partida gira continuamente"
-   },
-   {
     "id": "D",
     "text": "Os dois magnetos estão ativos, alimentando os dois conjuntos de velas de cada cilindro"
+   },
+   {
+    "id": "C",
+    "text": "O motor de partida gira continuamente"
    }
   ],
   "correctOptionId": "D",
@@ -589,16 +589,16 @@
   "stem": "Um sintoma clássico de vela de ignição suja (fouled) em motor a pistão é:",
   "options": [
    {
-    "id": "A",
-    "text": "Aspereza do motor e queda de rotação anormal no teste de um dos magnetos"
-   },
-   {
     "id": "B",
     "text": "Aumento da tensão do barramento de aviônicos"
    },
    {
     "id": "C",
     "text": "Falha do transponder em Modo C"
+   },
+   {
+    "id": "A",
+    "text": "Aspereza do motor e queda de rotação anormal no teste de um dos magnetos"
    },
    {
     "id": "D",
@@ -664,12 +664,12 @@
     "text": "Apenas a indicação de combustível"
    },
    {
-    "id": "B",
-    "text": "Acionamento do starter, ignição no momento previsto, indicação de rotação e de temperatura dentro dos limites"
-   },
-   {
     "id": "C",
     "text": "O teste completo do transponder antes de cada partida"
+   },
+   {
+    "id": "B",
+    "text": "Acionamento do starter, ignição no momento previsto, indicação de rotação e de temperatura dentro dos limites"
    },
    {
     "id": "D",
@@ -735,12 +735,12 @@
     "text": "Aquecer o combustível antes da admissão"
    },
    {
-    "id": "B",
-    "text": "Degelar as pás da hélice"
-   },
-   {
     "id": "C",
     "text": "Impedir que gelo bloqueie a tomada de pressão total, preservando as indicações de velocidade"
+   },
+   {
+    "id": "B",
+    "text": "Degelar as pás da hélice"
    },
    {
     "id": "D",
@@ -867,10 +867,6 @@
   "stem": "Limpadores de para-brisa (wipers) e sistemas repelentes de chuva atuam para:",
   "options": [
    {
-    "id": "A",
-    "text": "Manter visibilidade adequada da tripulação durante precipitação em fases críticas do voo"
-   },
-   {
     "id": "B",
     "text": "Substituir o sistema antigelo das asas"
    },
@@ -881,6 +877,10 @@
    {
     "id": "D",
     "text": "Remover gelo acumulado no bordo de ataque"
+   },
+   {
+    "id": "A",
+    "text": "Manter visibilidade adequada da tripulação durante precipitação em fases críticas do voo"
    }
   ],
   "correctOptionId": "A",
@@ -939,12 +939,12 @@
     "text": "Apenas fumaça dentro da cabine de passageiros"
    },
    {
-    "id": "B",
-    "text": "Elevação de temperatura ao longo do laço sensor instalado ao redor da área protegida"
-   },
-   {
     "id": "C",
     "text": "A presença de combustível no tanque"
+   },
+   {
+    "id": "B",
+    "text": "Elevação de temperatura ao longo do laço sensor instalado ao redor da área protegida"
    },
    {
     "id": "D",
@@ -1006,16 +1006,16 @@
   "stem": "Um teste do sistema de detecção de fogo verifica, em geral:",
   "options": [
    {
+    "id": "C",
+    "text": "A continuidade/integridade do laço detector e o acionamento dos avisos luminosos/sonoros correspondentes"
+   },
+   {
     "id": "A",
     "text": "A extinção real com descarga de agente em cada teste rotineiro"
    },
    {
     "id": "B",
     "text": "A pressão dos pneus"
-   },
-   {
-    "id": "C",
-    "text": "A continuidade/integridade do laço detector e o acionamento dos avisos luminosos/sonoros correspondentes"
    },
    {
     "id": "D",
@@ -1216,12 +1216,12 @@
   "stem": "Botas de degelo pneumáticas e sistemas elétricos de antigelo de hélice diferem porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Ambos funcionam apenas com a aeronave em solo"
-   },
-   {
     "id": "B",
     "text": "As botas quebram o gelo já formado nas bordas de ataque, enquanto o antigelo elétrico de hélice impede/reduz a formação nas pás"
+   },
+   {
+    "id": "A",
+    "text": "Ambos funcionam apenas com a aeronave em solo"
    },
    {
     "id": "C",
@@ -1284,16 +1284,16 @@
   "stem": "Um elemento de aquecimento de para-brisa com falha (circuito aberto) pode ser detectado por:",
   "options": [
    {
+    "id": "C",
+    "text": "Ausência de consumo de corrente do circuito e/ou falha indicada pelo controlador/BITE"
+   },
+   {
     "id": "A",
     "text": "Aumento da potência do radar meteorológico"
    },
    {
     "id": "B",
     "text": "Queda da pressão de óleo do motor"
-   },
-   {
-    "id": "C",
-    "text": "Ausência de consumo de corrente do circuito e/ou falha indicada pelo controlador/BITE"
    },
    {
     "id": "D",
@@ -1356,16 +1356,16 @@
     "text": "Esses sistemas não consomem energia elétrica em nenhum projeto"
    },
    {
+    "id": "D",
+    "text": "Aquecedores (Pitot, para-brisa, hélices, sondas) representam cargas elevadas que entram no balanço de carga (load analysis) da aeronave"
+   },
+   {
     "id": "B",
     "text": "Eles são alimentados exclusivamente pela bateria com o motor parado"
    },
    {
     "id": "C",
     "text": "Sua carga é desprezível em qualquer aeronave"
-   },
-   {
-    "id": "D",
-    "text": "Aquecedores (Pitot, para-brisa, hélices, sondas) representam cargas elevadas que entram no balanço de carga (load analysis) da aeronave"
    }
   ],
   "correctOptionId": "D",

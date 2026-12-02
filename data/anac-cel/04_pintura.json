@@ -21,16 +21,16 @@
   "stem": "A preparação correta de uma superfície de alumínio antes da pintura inclui, na ordem lógica:",
   "options": [
    {
-    "id": "A",
-    "text": "Limpeza/desengraxe, remoção de corrosão e tinta degradada, tratamento de conversão quando especificado, primer e acabamento"
-   },
-   {
     "id": "B",
     "text": "Aplicação direta do acabamento sobre a sujeira"
    },
    {
     "id": "C",
     "text": "Lixamento com lixa grossa e pintura imediata sem limpeza"
+   },
+   {
+    "id": "A",
+    "text": "Limpeza/desengraxe, remoção de corrosão e tinta degradada, tratamento de conversão quando especificado, primer e acabamento"
    },
    {
     "id": "D",
@@ -96,12 +96,12 @@
     "text": "Dar a cor final da aeronave"
    },
    {
-    "id": "B",
-    "text": "Promover aderência do acabamento e oferecer proteção anticorrosiva à superfície"
-   },
-   {
     "id": "C",
     "text": "Aumentar o peso estrutural"
+   },
+   {
+    "id": "B",
+    "text": "Promover aderência do acabamento e oferecer proteção anticorrosiva à superfície"
    },
    {
     "id": "D",
@@ -167,12 +167,12 @@
     "text": "Dispensa qualquer limpeza prévia"
    },
    {
-    "id": "B",
-    "text": "Pode ser aplicado sobre ferrugem solta"
-   },
-   {
     "id": "C",
     "text": "Inibe a corrosão do alumínio e adere bem a superfícies tratadas, servindo de base durável"
+   },
+   {
+    "id": "B",
+    "text": "Pode ser aplicado sobre ferrugem solta"
    },
    {
     "id": "D",
@@ -238,16 +238,16 @@
     "text": "Ser apenas coberta com primer espesso"
    },
    {
+    "id": "D",
+    "text": "Ter a corrosão removida até o metal são, dentro dos limites de perda de material do manual, e ser tratada antes do primer"
+   },
+   {
     "id": "B",
     "text": "Ser pintada diretamente para esconder o dano"
    },
    {
     "id": "C",
     "text": "Ser lixada superficialmente e liberada sem avaliação"
-   },
-   {
-    "id": "D",
-    "text": "Ter a corrosão removida até o metal são, dentro dos limites de perda de material do manual, e ser tratada antes do primer"
    }
   ],
   "correctOptionId": "D",
@@ -305,10 +305,6 @@
   "stem": "O desengraxe antes da pintura é necessário porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Óleo, graxa e silicone impedem a aderência e causam defeitos como crateras e descascamento"
-   },
-   {
     "id": "B",
     "text": "A tinta não seca sobre metal limpo"
    },
@@ -319,6 +315,10 @@
    {
     "id": "D",
     "text": "A graxa melhora o brilho final"
+   },
+   {
+    "id": "A",
+    "text": "Óleo, graxa e silicone impedem a aderência e causam defeitos como crateras e descascamento"
    }
   ],
   "correctOptionId": "A",
@@ -380,12 +380,12 @@
     "text": "Remover todo o clad do alumínio"
    },
    {
-    "id": "B",
-    "text": "Criar perfil de aderência mecânica para o primer, sem danificar nem reduzir indevidamente a espessura da chapa"
-   },
-   {
     "id": "C",
     "text": "Afinar a chapa para reduzir peso"
+   },
+   {
+    "id": "B",
+    "text": "Criar perfil de aderência mecânica para o primer, sem danificar nem reduzir indevidamente a espessura da chapa"
    },
    {
     "id": "D",
@@ -455,12 +455,12 @@
     "text": "Aplicação sem nenhum EPI"
    },
    {
-    "id": "C",
-    "text": "Alta resistência química, a combustíveis e à intempérie, com boa retenção de brilho e cor"
-   },
-   {
     "id": "D",
     "text": "Reparo impossível de ser feito"
+   },
+   {
+    "id": "C",
+    "text": "Alta resistência química, a combustíveis e à intempérie, com boa retenção de brilho e cor"
    }
   ],
   "correctOptionId": "C",
@@ -518,6 +518,10 @@
   "stem": "A viscosidade da tinta para aplicação a pistola deve ser:",
   "options": [
    {
+    "id": "D",
+    "text": "Ajustada conforme ficha do fabricante, verificada com copo de viscosidade, considerando temperatura"
+   },
+   {
     "id": "A",
     "text": "A mais alta possível para cobrir em uma demão"
    },
@@ -528,10 +532,6 @@
    {
     "id": "C",
     "text": "Corrigida com qualquer solvente disponível"
-   },
-   {
-    "id": "D",
-    "text": "Ajustada conforme ficha do fabricante, verificada com copo de viscosidade, considerando temperatura"
    }
   ],
   "correctOptionId": "D",
@@ -589,10 +589,6 @@
   "stem": "Na pintura a pistola, distância e velocidade de passada inadequadas causam, respectivamente, defeitos como:",
   "options": [
    {
-    "id": "A",
-    "text": "Muito perto/escorrimento e muito longe/pulverização seca e áspera"
-   },
-   {
     "id": "B",
     "text": "Apenas mudança de cor da tinta"
    },
@@ -603,6 +599,10 @@
    {
     "id": "D",
     "text": "Nenhum defeito visível"
+   },
+   {
+    "id": "A",
+    "text": "Muito perto/escorrimento e muito longe/pulverização seca e áspera"
    }
   ],
   "correctOptionId": "A",
@@ -660,12 +660,12 @@
   "stem": "O tempo de indução (sweat-in) de uma tinta bicomponente é:",
   "options": [
    {
-    "id": "A",
-    "text": "O tempo de secagem ao toque"
-   },
-   {
     "id": "B",
     "text": "O tempo de espera após misturar base e catalisador, antes da aplicação, para iniciar a reação conforme o fabricante"
+   },
+   {
+    "id": "A",
+    "text": "O tempo de secagem ao toque"
    },
    {
     "id": "C",
@@ -735,12 +735,12 @@
     "text": "Prazo de validade da lata fechada"
    },
    {
-    "id": "B",
-    "text": "Tempo de cura total antes do voo"
-   },
-   {
     "id": "C",
     "text": "Tempo útil de aplicação após a mistura, após o qual a tinta não deve mais ser usada"
+   },
+   {
+    "id": "B",
+    "text": "Tempo de cura total antes do voo"
    },
    {
     "id": "D",
@@ -799,6 +799,10 @@
   "stem": "A aplicação por pulverização eletrostática se caracteriza por:",
   "options": [
    {
+    "id": "D",
+    "text": "Atrair partículas de tinta carregadas eletricamente para a peça aterrada, reduzindo desperdício e melhorando cobertura de bordas"
+   },
+   {
     "id": "A",
     "text": "Usar apenas tinta em pó sem solvente em aeronaves"
    },
@@ -809,10 +813,6 @@
    {
     "id": "C",
     "text": "Ser proibida em qualquer oficina"
-   },
-   {
-    "id": "D",
-    "text": "Atrair partículas de tinta carregadas eletricamente para a peça aterrada, reduzindo desperdício e melhorando cobertura de bordas"
    }
   ],
   "correctOptionId": "D",
@@ -867,16 +867,16 @@
   "stem": "A espessura do filme seco de pintura deve ser controlada porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Excesso adiciona peso e pode trincar/descascar; falta reduz proteção e cobertura, ambos fora da especificação"
-   },
-   {
     "id": "B",
     "text": "Espessura maior é sempre melhor"
    },
    {
     "id": "C",
     "text": "A espessura não afeta o peso da aeronave"
+   },
+   {
+    "id": "A",
+    "text": "Excesso adiciona peso e pode trincar/descascar; falta reduz proteção e cobertura, ambos fora da especificação"
    },
    {
     "id": "D",
@@ -942,16 +942,16 @@
     "text": "Ser pintadas em qualquer fonte e tamanho"
    },
    {
-    "id": "B",
-    "text": "Seguir tamanho, posição e contraste regulamentares, permanecendo legíveis após a pintura"
-   },
-   {
     "id": "C",
     "text": "Ser cobertas se atrapalharem o esquema de cores"
    },
    {
     "id": "D",
     "text": "Ser aplicadas apenas no interior da cabine"
+   },
+   {
+    "id": "B",
+    "text": "Seguir tamanho, posição e contraste regulamentares, permanecendo legíveis após a pintura"
    }
   ],
   "correctOptionId": "B",
@@ -1009,16 +1009,16 @@
   "stem": "Antes de pintar superfícies de comando, é essencial considerar que:",
   "options": [
    {
+    "id": "C",
+    "text": "O acúmulo de tinta pode alterar o balanceamento da superfície, que deve ser verificado após pintura/reparo conforme o manual"
+   },
+   {
     "id": "A",
     "text": "Pintura nunca afeta comandos"
    },
    {
     "id": "B",
     "text": "Comandos devem receber camadas extras de tinta"
-   },
-   {
-    "id": "C",
-    "text": "O acúmulo de tinta pode alterar o balanceamento da superfície, que deve ser verificado após pintura/reparo conforme o manual"
    },
    {
     "id": "D",
@@ -1084,16 +1084,16 @@
     "text": "Ser descartados se estiverem legíveis"
    },
    {
+    "id": "D",
+    "text": "Ser reinstalados ou refeitos exatamente como exigido, pois transmitem limites e instruções operacionais"
+   },
+   {
     "id": "B",
     "text": "Ser substituídos por avisos manuscritos"
    },
    {
     "id": "C",
     "text": "Ser instalados em local diferente e mais visível"
-   },
-   {
-    "id": "D",
-    "text": "Ser reinstalados ou refeitos exatamente como exigido, pois transmitem limites e instruções operacionais"
    }
   ],
   "correctOptionId": "D",
@@ -1151,10 +1151,6 @@
   "stem": "O mascaramento antes da pintura serve para proteger:",
   "options": [
    {
-    "id": "A",
-    "text": "Para-brisas, antenas, tubos de pitot/estática, respiros, rolamentos e áreas que não devem receber tinta"
-   },
-   {
     "id": "B",
     "text": "Apenas as janelas dos passageiros"
    },
@@ -1165,6 +1161,10 @@
    {
     "id": "D",
     "text": "Nenhuma área sensível"
+   },
+   {
+    "id": "A",
+    "text": "Para-brisas, antenas, tubos de pitot/estática, respiros, rolamentos e áreas que não devem receber tinta"
    }
   ],
   "correctOptionId": "A",
@@ -1368,16 +1368,16 @@
     "text": "Excesso de aderência do primer"
    },
    {
+    "id": "D",
+    "text": "Ar ou solvente retido que escapa durante a secagem/cura, por aplicação espessa, secagem rápida superficial ou contaminação"
+   },
+   {
     "id": "B",
     "text": "Cura perfeita do poliuretano"
    },
    {
     "id": "C",
     "text": "Falta de pigmento na tinta"
-   },
-   {
-    "id": "D",
-    "text": "Ar ou solvente retido que escapa durante a secagem/cura, por aplicação espessa, secagem rápida superficial ou contaminação"
    }
   ],
   "correctOptionId": "D",
@@ -1435,12 +1435,12 @@
   "stem": "Descascamento (peeling) da tinta pouco após a aplicação aponta, como causa mais provável:",
   "options": [
    {
-    "id": "A",
-    "text": "Falha de aderência por preparação inadequada, contaminação ou incompatibilidade entre camadas"
-   },
-   {
     "id": "B",
     "text": "Excesso de limpeza da superfície"
+   },
+   {
+    "id": "A",
+    "text": "Falha de aderência por preparação inadequada, contaminação ou incompatibilidade entre camadas"
    },
    {
     "id": "C",
@@ -1510,16 +1510,16 @@
     "text": "Colorir o alumínio de forma decorativa"
    },
    {
-    "id": "B",
-    "text": "Formar camada protetora que melhora resistência à corrosão e aderência do primer"
-   },
-   {
     "id": "C",
     "text": "Substituir completamente o primer em áreas externas"
    },
    {
     "id": "D",
     "text": "Remover rebites oxidados"
+   },
+   {
+    "id": "B",
+    "text": "Formar camada protetora que melhora resistência à corrosão e aderência do primer"
    }
   ],
   "correctOptionId": "B",
@@ -1719,12 +1719,12 @@
   "stem": "Ao pintar com pistola convencional, a pressão de ar excessiva tende a causar:",
   "options": [
    {
-    "id": "A",
-    "text": "Atomização exagerada, névoa (overspray), perda de material e acabamento seco/áspero"
-   },
-   {
     "id": "B",
     "text": "Maior espessura útil por demão"
+   },
+   {
+    "id": "A",
+    "text": "Atomização exagerada, névoa (overspray), perda de material e acabamento seco/áspero"
    },
    {
     "id": "C",
@@ -1790,12 +1790,12 @@
   "stem": "A cor e o lote da tinta de retoque devem ser conferidos porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Qualquer tinta branca é igual às demais"
-   },
-   {
     "id": "B",
     "text": "Diferenças de lote, envelhecimento e exposição alteram a tonalidade, exigindo teste de cor antes do retoque definitivo"
+   },
+   {
+    "id": "A",
+    "text": "Qualquer tinta branca é igual às demais"
    },
    {
     "id": "C",
@@ -1929,6 +1929,10 @@
   "stem": "Após a pintura completa, antes de liberar a aeronave, deve-se verificar:",
   "options": [
    {
+    "id": "D",
+    "text": "Remoção de mascaramentos, desobstrução de drenos/respiros/tomadas, funcionamento de comandos e peso/balanceamento quando aplicável"
+   },
+   {
     "id": "A",
     "text": "Apenas o brilho sob luz forte"
    },
@@ -1939,10 +1943,6 @@
    {
     "id": "C",
     "text": "Exclusivamente a nota fiscal da tinta"
-   },
-   {
-    "id": "D",
-    "text": "Remoção de mascaramentos, desobstrução de drenos/respiros/tomadas, funcionamento de comandos e peso/balanceamento quando aplicável"
    }
   ],
   "correctOptionId": "D",
@@ -1997,16 +1997,16 @@
   "stem": "Resíduos de tinta, solventes e panos contaminados devem:",
   "options": [
    {
-    "id": "A",
-    "text": "Ser armazenados e descartados como resíduos perigosos, em recipientes adequados, longe de fontes de ignição"
-   },
-   {
     "id": "B",
     "text": "Ser queimados no pátio da oficina"
    },
    {
     "id": "C",
     "text": "Ser jogados no lixo comum molhados de solvente"
+   },
+   {
+    "id": "A",
+    "text": "Ser armazenados e descartados como resíduos perigosos, em recipientes adequados, longe de fontes de ignição"
    },
    {
     "id": "D",
@@ -2139,16 +2139,16 @@
   "stem": "Em áreas de aço de alta resistência, a remoção de tinta por jateamento abrasivo agressivo deve ser evitada/controlada porque:",
   "options": [
    {
+    "id": "C",
+    "text": "Pode danificar a superfície, remover material e introduzir tensões/danos que afetam a peça"
+   },
+   {
     "id": "A",
     "text": "O aço não pode ser pintado"
    },
    {
     "id": "B",
     "text": "Jateamento sempre melhora a fadiga"
-   },
-   {
-    "id": "C",
-    "text": "Pode danificar a superfície, remover material e introduzir tensões/danos que afetam a peça"
    },
    {
     "id": "D",
@@ -2215,12 +2215,12 @@
     "text": "Apenas primer decorativo"
    },
    {
-    "id": "C",
-    "text": "Nenhum produto, metal nu é suficiente"
-   },
-   {
     "id": "D",
     "text": "Sistema específico resistente ao fluido contido e procedimento aprovado, nunca tinta comum de acabamento externo"
+   },
+   {
+    "id": "C",
+    "text": "Nenhum produto, metal nu é suficiente"
    }
   ],
   "correctOptionId": "D",
@@ -2350,16 +2350,16 @@
     "text": "São inofensivos após a mistura"
    },
    {
-    "id": "B",
-    "text": "Isocianatos são sensibilizantes respiratórios potentes, exigindo respirador com suprimento de ar ou adequado, luvas e ventilação"
-   },
-   {
     "id": "C",
     "text": "Apenas irritam a pele levemente"
    },
    {
     "id": "D",
     "text": "O risco desaparece ao ar livre em qualquer condição"
+   },
+   {
+    "id": "B",
+    "text": "Isocianatos são sensibilizantes respiratórios potentes, exigindo respirador com suprimento de ar ou adequado, luvas e ventilação"
    }
   ],
   "correctOptionId": "B",
@@ -2417,16 +2417,16 @@
   "stem": "A umidade relativa muito alta durante a pintura pode causar:",
   "options": [
    {
+    "id": "C",
+    "text": "Condensação sobre a superfície, esbranquiçamento e perda de aderência/brilho do filme"
+   },
+   {
     "id": "A",
     "text": "Secagem perfeita e brilho máximo"
    },
    {
     "id": "B",
     "text": "Aumento automático da espessura"
-   },
-   {
-    "id": "C",
-    "text": "Condensação sobre a superfície, esbranquiçamento e perda de aderência/brilho do filme"
    },
    {
     "id": "D",

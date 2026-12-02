@@ -21,16 +21,16 @@
   "stem": "Em uma aeronave leve, qual é a função principal da bateria durante a partida do motor?",
   "options": [
    {
-    "id": "A",
-    "text": "Alimentar o motor de arranque (starter) até o motor entrar em funcionamento"
-   },
-   {
     "id": "B",
     "text": "Regular a tensão do alternador em voo de cruzeiro"
    },
    {
     "id": "C",
     "text": "Substituir o alternador durante todo o voo"
+   },
+   {
+    "id": "A",
+    "text": "Alimentar o motor de arranque (starter) até o motor entrar em funcionamento"
    },
    {
     "id": "D",
@@ -305,10 +305,6 @@
   "stem": "Qual é a função do regulador de tensão em um sistema de geração de corrente contínua?",
   "options": [
    {
-    "id": "A",
-    "text": "Manter a tensão de saída do gerador dentro dos limites especificados, variando a corrente de campo"
-   },
-   {
     "id": "B",
     "text": "Converter corrente contínua em corrente alternada"
    },
@@ -319,6 +315,10 @@
    {
     "id": "D",
     "text": "Inverter a polaridade do barramento em caso de curto-circuito"
+   },
+   {
+    "id": "A",
+    "text": "Manter a tensão de saída do gerador dentro dos limites especificados, variando a corrente de campo"
    }
   ],
   "correctOptionId": "A",
@@ -380,12 +380,12 @@
     "text": "Converter corrente alternada em contínua para carregar a bateria"
    },
    {
-    "id": "B",
-    "text": "Converter corrente contínua do barramento em corrente alternada para alimentar instrumentos e equipamentos que exigem CA"
-   },
-   {
     "id": "C",
     "text": "Aumentar a capacidade em ampères-hora da bateria"
+   },
+   {
+    "id": "B",
+    "text": "Converter corrente contínua do barramento em corrente alternada para alimentar instrumentos e equipamentos que exigem CA"
    },
    {
     "id": "D",
@@ -447,16 +447,16 @@
   "stem": "O que faz uma unidade TRU (Transformer Rectifier Unit) em aeronaves de maior porte?",
   "options": [
    {
+    "id": "C",
+    "text": "Converte a corrente alternada gerada pelos alternadores em corrente contínua para os barramentos CC"
+   },
+   {
     "id": "A",
     "text": "Converte corrente contínua em alternada de 400 Hz"
    },
    {
     "id": "B",
     "text": "Transforma 28 V CC em 14 V CC para alimentar os rádios"
-   },
-   {
-    "id": "C",
-    "text": "Converte a corrente alternada gerada pelos alternadores em corrente contínua para os barramentos CC"
    },
    {
     "id": "D",
@@ -589,12 +589,12 @@
   "stem": "Uma bateria de 24 V e 40 Ah alimenta uma carga constante de 20 A. Desconsiderando perdas, por quanto tempo ela sustenta essa carga até a descarga completa?",
   "options": [
    {
-    "id": "A",
-    "text": "Aproximadamente 2 horas"
-   },
-   {
     "id": "B",
     "text": "Aproximadamente 30 minutos"
+   },
+   {
+    "id": "A",
+    "text": "Aproximadamente 2 horas"
    },
    {
     "id": "C",
@@ -731,16 +731,16 @@
   "stem": "Qual é a função principal de um disjuntor (circuit breaker) em um circuito de aeronave?",
   "options": [
    {
+    "id": "C",
+    "text": "Abrir o circuito em caso de sobrecorrente, protegendo a fiação e o equipamento"
+   },
+   {
     "id": "A",
     "text": "Manter a tensão do circuito constante"
    },
    {
     "id": "B",
     "text": "Converter a corrente do circuito em corrente alternada"
-   },
-   {
-    "id": "C",
-    "text": "Abrir o circuito em caso de sobrecorrente, protegendo a fiação e o equipamento"
    },
    {
     "id": "D",
@@ -806,16 +806,16 @@
     "text": "O fusível pode ser rearmado várias vezes e o disjuntor, não"
    },
    {
+    "id": "D",
+    "text": "O fusível, após atuar, deve ser substituído; o disjuntor pode ser rearmado após a correção da falha"
+   },
+   {
     "id": "B",
     "text": "O fusível protege contra sobretensão e o disjuntor, contra subtensão"
    },
    {
     "id": "C",
     "text": "Não há diferença: ambos são componentes descartáveis"
-   },
-   {
-    "id": "D",
-    "text": "O fusível, após atuar, deve ser substituído; o disjuntor pode ser rearmado após a correção da falha"
    }
   ],
   "correctOptionId": "D",
@@ -873,10 +873,6 @@
   "stem": "Por que conectores elétricos em áreas expostas da aeronave utilizam vedação ambiental (environmental sealing)?",
   "options": [
    {
-    "id": "A",
-    "text": "Para impedir a entrada de umidade e contaminantes que causariam corrosão e mau contato"
-   },
-   {
     "id": "B",
     "text": "Para aumentar a corrente máxima do conector"
    },
@@ -887,6 +883,10 @@
    {
     "id": "D",
     "text": "Para reduzir o peso total do conector"
+   },
+   {
+    "id": "A",
+    "text": "Para impedir a entrada de umidade e contaminantes que causariam corrosão e mau contato"
    }
   ],
   "correctOptionId": "A",
@@ -948,12 +948,12 @@
     "text": "Torcer os fios e cobrir com fita isolante comum"
    },
    {
-    "id": "B",
-    "text": "Usar terminal/emenda aprovada para a bitola e garantir crimpagem correta com ferramenta calibrada"
-   },
-   {
     "id": "C",
     "text": "Soldar sempre com solda de alta temperatura, sem terminal"
+   },
+   {
+    "id": "B",
+    "text": "Usar terminal/emenda aprovada para a bitola e garantir crimpagem correta com ferramenta calibrada"
    },
    {
     "id": "D",
@@ -1019,12 +1019,12 @@
     "text": "0,05 V"
    },
    {
-    "id": "B",
-    "text": "20 V"
-   },
-   {
     "id": "C",
     "text": "5 V"
+   },
+   {
+    "id": "B",
+    "text": "20 V"
    },
    {
     "id": "D",
@@ -1086,6 +1086,10 @@
   "stem": "Qual é a finalidade da blindagem (shield) trançada em cabos de sinais sensíveis?",
   "options": [
    {
+    "id": "D",
+    "text": "Reduzir interferência eletromagnética sobre o sinal, quando devidamente aterrada"
+   },
+   {
     "id": "A",
     "text": "Aumentar a resistência mecânica do cabo contra tração"
    },
@@ -1096,10 +1100,6 @@
    {
     "id": "C",
     "text": "Impermeabilizar o cabo contra vazamento de combustível"
-   },
-   {
-    "id": "D",
-    "text": "Reduzir interferência eletromagnética sobre o sinal, quando devidamente aterrada"
    }
   ],
   "correctOptionId": "D",
@@ -1157,16 +1157,16 @@
   "stem": "Como é feita, em geral, a identificação dos fios em uma aeronave?",
   "options": [
    {
-    "id": "A",
-    "text": "Por código impresso ao longo do isolamento, que indica sistema, circuito e bitola conforme o manual de fiação"
-   },
-   {
     "id": "B",
     "text": "Apenas pela cor do isolamento, igual em todas as aeronaves"
    },
    {
     "id": "C",
     "text": "Por etiquetas de papel coladas nas extremidades"
+   },
+   {
+    "id": "A",
+    "text": "Por código impresso ao longo do isolamento, que indica sistema, circuito e bitola conforme o manual de fiação"
    },
    {
     "id": "D",
@@ -1307,12 +1307,12 @@
     "text": "Porque giram sempre em velocidade constante"
    },
    {
-    "id": "C",
-    "text": "Porque produzem torque elevado na partida, quando a rotação ainda é baixa"
-   },
-   {
     "id": "D",
     "text": "Porque não utilizam escovas nem comutador"
+   },
+   {
+    "id": "C",
+    "text": "Porque produzem torque elevado na partida, quando a rotação ainda é baixa"
    }
   ],
   "correctOptionId": "C",
@@ -1435,12 +1435,12 @@
   "stem": "Em um motor de indução de corrente alternada usado em aeronaves, o que determina sua velocidade de operação?",
   "options": [
    {
-    "id": "A",
-    "text": "Principalmente a frequência da alimentação e o número de polos"
-   },
-   {
     "id": "B",
     "text": "A tensão da bateria de bordo"
+   },
+   {
+    "id": "A",
+    "text": "Principalmente a frequência da alimentação e o número de polos"
    },
    {
     "id": "C",
@@ -1507,12 +1507,12 @@
     "text": "Condição normal que dispensa qualquer ação"
    },
    {
-    "id": "B",
-    "text": "Necessidade de substituição das escovas e de reparo/revisão do motor conforme o manual"
-   },
-   {
     "id": "C",
     "text": "Que o motor deve operar sem escovas a partir de então"
+   },
+   {
+    "id": "B",
+    "text": "Necessidade de substituição das escovas e de reparo/revisão do motor conforme o manual"
    },
    {
     "id": "D",
@@ -1579,12 +1579,12 @@
     "text": "É um motor sem qualquer controle eletrônico"
    },
    {
-    "id": "C",
-    "text": "É um motor controlado por sinal de comando que posiciona uma superfície ou eixo com precisão e realimentação"
-   },
-   {
     "id": "D",
     "text": "É um motor usado apenas para partida do motor principal"
+   },
+   {
+    "id": "C",
+    "text": "É um motor controlado por sinal de comando que posiciona uma superfície ou eixo com precisão e realimentação"
    }
   ],
   "correctOptionId": "C",
@@ -1639,6 +1639,10 @@
   "stem": "Bomba de combustível elétrica de reforço (boost pump): qual é sua função típica?",
   "options": [
    {
+    "id": "D",
+    "text": "Garantir pressão positiva de combustível para a bomba acionada pelo motor, na partida e em fases críticas"
+   },
+   {
     "id": "A",
     "text": "Substituir permanentemente a bomba mecânica em todos os regimes"
    },
@@ -1649,10 +1653,6 @@
    {
     "id": "C",
     "text": "Bombear óleo lubrificante para os mancais do motor"
-   },
-   {
-    "id": "D",
-    "text": "Garantir pressão positiva de combustível para a bomba acionada pelo motor, na partida e em fases críticas"
    }
   ],
   "correctOptionId": "D",
@@ -1707,10 +1707,6 @@
   "stem": "O que é um starter-generator encontrado em alguns motores a turbina?",
   "options": [
    {
-    "id": "A",
-    "text": "Uma única unidade que funciona como motor de arranque na partida e como gerador após o motor entrar em operação"
-   },
-   {
     "id": "B",
     "text": "Um gerador reserva que nunca participa da partida"
    },
@@ -1721,6 +1717,10 @@
    {
     "id": "D",
     "text": "Uma bateria com gerador incorporado"
+   },
+   {
+    "id": "A",
+    "text": "Uma única unidade que funciona como motor de arranque na partida e como gerador após o motor entrar em operação"
    }
   ],
   "correctOptionId": "A",
@@ -1779,16 +1779,16 @@
     "text": "Aumentando a tensão de alimentação"
    },
    {
-    "id": "B",
-    "text": "Invertendo a polaridade da alimentação (ou do campo, conforme o tipo de motor)"
-   },
-   {
     "id": "C",
     "text": "Trocando o disjuntor por um de maior capacidade"
    },
    {
     "id": "D",
     "text": "Reduzindo a carga mecânica do atuador"
+   },
+   {
+    "id": "B",
+    "text": "Invertendo a polaridade da alimentação (ou do campo, conforme o tipo de motor)"
    }
   ],
   "correctOptionId": "B",
@@ -1843,16 +1843,16 @@
   "stem": "Um motor elétrico de 28 V consome 15 A em operação. Qual é sua potência elétrica de entrada?",
   "options": [
    {
+    "id": "C",
+    "text": "420 W"
+   },
+   {
     "id": "A",
     "text": "43 W"
    },
    {
     "id": "B",
     "text": "280 W"
-   },
-   {
-    "id": "C",
-    "text": "420 W"
    },
    {
     "id": "D",
@@ -1914,6 +1914,10 @@
   "stem": "Quais são as cores padrão das luzes de navegação (posição) de uma aeronave?",
   "options": [
    {
+    "id": "D",
+    "text": "Vermelha na ponta da asa esquerda, verde na ponta da asa direita e branca na cauda"
+   },
+   {
     "id": "A",
     "text": "Verde na esquerda, vermelha na direita e azul na cauda"
    },
@@ -1924,10 +1928,6 @@
    {
     "id": "C",
     "text": "Vermelha nas duas pontas de asa e verde na cauda"
-   },
-   {
-    "id": "D",
-    "text": "Vermelha na ponta da asa esquerda, verde na ponta da asa direita e branca na cauda"
    }
   ],
   "correctOptionId": "D",
@@ -1985,12 +1985,12 @@
   "stem": "Qual é a característica das luzes estroboscópicas (strobe lights) instaladas nas pontas das asas?",
   "options": [
    {
-    "id": "A",
-    "text": "Emitem flashes intensos de luz branca para aumentar a visibilidade da aeronave"
-   },
-   {
     "id": "B",
     "text": "Emitem luz vermelha contínua para indicar a cauda"
+   },
+   {
+    "id": "A",
+    "text": "Emitem flashes intensos de luz branca para aumentar a visibilidade da aeronave"
    },
    {
     "id": "C",
@@ -2056,12 +2056,12 @@
   "stem": "Para que serve a luz de pouso (landing light)?",
   "options": [
    {
-    "id": "A",
-    "text": "Indicar a posição da aeronave para outras aeronaves"
-   },
-   {
     "id": "B",
     "text": "Iluminar a pista à frente da aeronave durante a aproximação, o pouso e, em alguns casos, a decolagem"
+   },
+   {
+    "id": "A",
+    "text": "Indicar a posição da aeronave para outras aeronaves"
    },
    {
     "id": "C",
@@ -2127,16 +2127,16 @@
   "stem": "O que indica o acendimento da luz 'MASTER CAUTION' (ou equivalente) no painel?",
   "options": [
    {
+    "id": "C",
+    "text": "Que um sistema monitorado entrou em condição anormal que exige a atenção da tripulação"
+   },
+   {
     "id": "A",
     "text": "Que todos os sistemas estão normais"
    },
    {
     "id": "B",
     "text": "Que a aeronave entrou em modo de manutenção"
-   },
-   {
-    "id": "C",
-    "text": "Que um sistema monitorado entrou em condição anormal que exige a atenção da tripulação"
    },
    {
     "id": "D",
@@ -2206,12 +2206,12 @@
     "text": "Indicar a direção do vento no aeródromo"
    },
    {
-    "id": "C",
-    "text": "Substituir o transponder em áreas controladas"
-   },
-   {
     "id": "D",
     "text": "Sinalizar que os motores estão funcionando ou prestes a funcionar, alertando o pessoal de solo"
+   },
+   {
+    "id": "C",
+    "text": "Substituir o transponder em áreas controladas"
    }
   ],
   "correctOptionId": "D",
@@ -2269,12 +2269,12 @@
   "stem": "Qual é o requisito essencial do sistema de iluminação de emergência de uma aeronave de transporte?",
   "options": [
    {
-    "id": "A",
-    "text": "Funcionar com fonte de energia independente da geração principal, para permitir a evacuação em caso de falha elétrica"
-   },
-   {
     "id": "B",
     "text": "Funcionar apenas com os dois geradores operando"
+   },
+   {
+    "id": "A",
+    "text": "Funcionar com fonte de energia independente da geração principal, para permitir a evacuação em caso de falha elétrica"
    },
    {
     "id": "C",
@@ -2340,12 +2340,12 @@
   "stem": "Para que serve a função de teste das luzes anunciadoras (annunciator test / lamp test)?",
   "options": [
    {
-    "id": "A",
-    "text": "Testar a intensidade das luzes externas de navegação"
-   },
-   {
     "id": "B",
     "text": "Verificar se todas as lâmpadas/LEDs do painel de advertência estão operantes antes que um alerta real ocorra"
+   },
+   {
+    "id": "A",
+    "text": "Testar a intensidade das luzes externas de navegação"
    },
    {
     "id": "C",
@@ -2486,16 +2486,16 @@
     "text": "Liberar a aeronave, pois luz de posição não é item de segurança"
    },
    {
+    "id": "D",
+    "text": "Pesquisar a causa no circuito (alimentação, massa e conector) seguindo o manual de fiação, antes de liberar a aeronave"
+   },
+   {
     "id": "B",
     "text": "Trocar a lâmpada verde por uma vermelha para 'compensar' a falha"
    },
    {
     "id": "C",
     "text": "Desativar também a luz vermelha para manter a simetria"
-   },
-   {
-    "id": "D",
-    "text": "Pesquisar a causa no circuito (alimentação, massa e conector) seguindo o manual de fiação, antes de liberar a aeronave"
    }
   ],
   "correctOptionId": "D",
@@ -2703,12 +2703,12 @@
     "text": "Substituição imediata de toda a fiação da aeronave"
    },
    {
-    "id": "C",
-    "text": "Limpeza dos terminais com método aprovado, inspeção dos cabos e reaplicação de proteção, verificando o aperto"
-   },
-   {
     "id": "D",
     "text": "Apenas completar o eletrólito e liberar a aeronave"
+   },
+   {
+    "id": "C",
+    "text": "Limpeza dos terminais com método aprovado, inspeção dos cabos e reaplicação de proteção, verificando o aperto"
    }
   ],
   "correctOptionId": "C",
@@ -2774,12 +2774,12 @@
     "text": "Se a tensão da bateria está acima de 28 V"
    },
    {
-    "id": "C",
-    "text": "Se o equipamento possui etiqueta de calibração válida"
-   },
-   {
     "id": "D",
     "text": "Se a resistência elétrica do caminho de ligação está abaixo do limite especificado, garantindo retorno de corrente e descarga de estática"
+   },
+   {
+    "id": "C",
+    "text": "Se o equipamento possui etiqueta de calibração válida"
    }
   ],
   "correctOptionId": "D",
@@ -2837,16 +2837,16 @@
   "stem": "Durante inspeção de um chicote elétrico, encontra-se um fio com isolamento roçado (chafing) encostando em uma aresta metálica. Qual é o risco principal e a ação correta?",
   "options": [
    {
-    "id": "A",
-    "text": "Risco de curto-circuito e arco elétrico; deve-se reparar/substituir o trecho e corrigir a causa do atrito (proteção e roteamento)"
-   },
-   {
     "id": "B",
     "text": "Risco apenas estético; basta registrar e acompanhar na próxima revisão anual"
    },
    {
     "id": "C",
     "text": "Risco de perda de pressão de cabine; deve-se vedar a fuselagem"
+   },
+   {
+    "id": "A",
+    "text": "Risco de curto-circuito e arco elétrico; deve-se reparar/substituir o trecho e corrigir a causa do atrito (proteção e roteamento)"
    },
    {
     "id": "D",
@@ -2912,12 +2912,12 @@
     "text": "Medir apenas a tensão em circuito aberto"
    },
    {
-    "id": "B",
-    "text": "Verificar se ela entrega a capacidade mínima especificada em uma descarga controlada, definindo sua condição de uso"
-   },
-   {
     "id": "C",
     "text": "Determinar a cor correta dos cabos de ligação"
+   },
+   {
+    "id": "B",
+    "text": "Verificar se ela entrega a capacidade mínima especificada em uma descarga controlada, definindo sua condição de uso"
    },
    {
     "id": "D",
@@ -2979,16 +2979,16 @@
   "stem": "Ondulação excessiva (ripple) na saída de um alternador retificado geralmente indica:",
   "options": [
    {
+    "id": "C",
+    "text": "Falha em diodo(s) do retificador ou problema no enrolamento, exigindo teste e reparo da unidade"
+   },
+   {
     "id": "A",
     "text": "Bateria com carga completa"
    },
    {
     "id": "B",
     "text": "Disjuntor do campo desarmado por manutenção"
-   },
-   {
-    "id": "C",
-    "text": "Falha em diodo(s) do retificador ou problema no enrolamento, exigindo teste e reparo da unidade"
    },
    {
     "id": "D",

@@ -21,10 +21,6 @@
   "stem": "Segundo o princípio de Pascal, a pressão aplicada a um fluido confinado em um recipiente fechado é:",
   "options": [
    {
-    "id": "A",
-    "text": "Transmitida igualmente, sem diminuição, a todas as partes do fluido e às paredes do recipiente"
-   },
-   {
     "id": "B",
     "text": "Transmitida apenas na direção da força aplicada"
    },
@@ -35,6 +31,10 @@
    {
     "id": "D",
     "text": "Convertida integralmente em calor no interior do recipiente"
+   },
+   {
+    "id": "A",
+    "text": "Transmitida igualmente, sem diminuição, a todas as partes do fluido e às paredes do recipiente"
    }
   ],
   "correctOptionId": "A",
@@ -92,12 +92,12 @@
   "stem": "Qual é a principal função do fluido em um sistema hidráulico de aeronave?",
   "options": [
    {
-    "id": "A",
-    "text": "Resfriar exclusivamente os freios durante o pouso"
-   },
-   {
     "id": "B",
     "text": "Transmitir força e movimento entre a bomba e os atuadores"
+   },
+   {
+    "id": "A",
+    "text": "Resfriar exclusivamente os freios durante o pouso"
    },
    {
     "id": "C",
@@ -238,16 +238,16 @@
     "text": "10 kPa, pois P = F/A = 200 / 0,02 = 10.000 Pa"
    },
    {
+    "id": "D",
+    "text": "100 kPa, pois P = F/A = 200 / 0,002 = 100.000 Pa"
+   },
+   {
     "id": "B",
     "text": "1 MPa, pois P = F × A = 200 × 0,002 = 0,4"
    },
    {
     "id": "C",
     "text": "400 kPa, pois P = A/F = 0,002 / 200"
-   },
-   {
-    "id": "D",
-    "text": "100 kPa, pois P = F/A = 200 / 0,002 = 100.000 Pa"
    }
   ],
   "correctOptionId": "D",
@@ -305,16 +305,16 @@
   "stem": "A viscosidade de um fluido hidráulico expressa:",
   "options": [
    {
-    "id": "A",
-    "text": "A resistência interna do fluido ao escoamento"
-   },
-   {
     "id": "B",
     "text": "A capacidade do fluido de suportar pressão sem vazar"
    },
    {
     "id": "C",
     "text": "A quantidade de ar dissolvido no fluido"
+   },
+   {
+    "id": "A",
+    "text": "A resistência interna do fluido ao escoamento"
    },
    {
     "id": "D",
@@ -376,12 +376,12 @@
   "stem": "Um atuador recebe pressão de 10 MPa sobre um êmbolo de área 0,0012 m². Desprezando perdas, a força desenvolvida é:",
   "options": [
    {
-    "id": "A",
-    "text": "1.200 N, pois F = P/A = 10.000.000 / 0,0012"
-   },
-   {
     "id": "B",
     "text": "12.000 N, pois F = P × A = 10.000.000 × 0,0012"
+   },
+   {
+    "id": "A",
+    "text": "1.200 N, pois F = P/A = 10.000.000 / 0,0012"
    },
    {
     "id": "C",
@@ -518,6 +518,10 @@
   "stem": "Para levantar uma carga de 9.000 N com pressão disponível de 3 MPa, a área mínima do êmbolo do atuador deve ser:",
   "options": [
    {
+    "id": "D",
+    "text": "0,003 m² (30 cm²), pois A = F/P = 9.000 / 3.000.000"
+   },
+   {
     "id": "A",
     "text": "0,0003 m² (3 cm²), pois A = F/P = 900 / 3.000.000"
    },
@@ -528,10 +532,6 @@
    {
     "id": "C",
     "text": "27 cm², pois A = F × P = 9.000 × 3"
-   },
-   {
-    "id": "D",
-    "text": "0,003 m² (30 cm²), pois A = F/P = 9.000 / 3.000.000"
    }
   ],
   "correctOptionId": "D",
@@ -589,12 +589,12 @@
   "stem": "Em um sistema hidráulico, a presença de ar aprisionado nas tubulações tende a causar:",
   "options": [
    {
-    "id": "A",
-    "text": "Funcionamento esponjoso e irregular dos atuadores, pois o ar é compressível"
-   },
-   {
     "id": "B",
     "text": "Aumento da força máxima dos atuadores acima do projeto"
+   },
+   {
+    "id": "A",
+    "text": "Funcionamento esponjoso e irregular dos atuadores, pois o ar é compressível"
    },
    {
     "id": "C",
@@ -664,16 +664,16 @@
     "text": "Filtrar o fluido antes de ele retornar ao reservatório"
    },
    {
-    "id": "B",
-    "text": "Armazenar fluido sob pressão para atender picos de demanda, amortecer pulsações e servir como fonte de emergência"
-   },
-   {
     "id": "C",
     "text": "Converter pressão hidráulica em energia elétrica"
    },
    {
     "id": "D",
     "text": "Resfriar o fluido por expansão no retorno"
+   },
+   {
+    "id": "B",
+    "text": "Armazenar fluido sob pressão para atender picos de demanda, amortecer pulsações e servir como fonte de emergência"
    }
   ],
   "correctOptionId": "B",
@@ -731,16 +731,16 @@
   "stem": "A válvula de alívio (relief valve) de um sistema hidráulico serve para:",
   "options": [
    {
+    "id": "C",
+    "text": "Limitar a pressão máxima, abrindo uma passagem de retorno quando o ajuste é excedido"
+   },
+   {
     "id": "A",
     "text": "Impedir qualquer retorno de fluido ao reservatório"
    },
    {
     "id": "B",
     "text": "Aumentar a pressão do sistema acima do valor da bomba"
-   },
-   {
-    "id": "C",
-    "text": "Limitar a pressão máxima, abrindo uma passagem de retorno quando o ajuste é excedido"
    },
    {
     "id": "D",
@@ -802,6 +802,10 @@
   "stem": "Uma válvula de retenção (check valve) instalada em uma linha hidráulica permite:",
   "options": [
    {
+    "id": "D",
+    "text": "Escoamento do fluido em um único sentido, bloqueando o fluxo reverso"
+   },
+   {
     "id": "A",
     "text": "Escoamento livre nos dois sentidos com perda mínima"
    },
@@ -812,10 +816,6 @@
    {
     "id": "C",
     "text": "Descarga do acumulador diretamente para a atmosfera"
-   },
-   {
-    "id": "D",
-    "text": "Escoamento do fluido em um único sentido, bloqueando o fluxo reverso"
    }
   ],
   "correctOptionId": "D",
@@ -873,10 +873,6 @@
   "stem": "Bombas hidráulicas de deslocamento variável com compensador de pressão têm como característica:",
   "options": [
    {
-    "id": "A",
-    "text": "Reduzir a vazão quando a pressão atinge o valor ajustado, mantendo a pressão do sistema com menor consumo de potência"
-   },
-   {
     "id": "B",
     "text": "Manter vazão máxima constante em qualquer condição de pressão"
    },
@@ -887,6 +883,10 @@
    {
     "id": "D",
     "text": "Eliminar a necessidade de válvula de alívio no sistema"
+   },
+   {
+    "id": "A",
+    "text": "Reduzir a vazão quando a pressão atinge o valor ajustado, mantendo a pressão do sistema com menor consumo de potência"
    }
   ],
   "correctOptionId": "A",
@@ -1023,12 +1023,12 @@
     "text": "Trabalha sem nenhuma vedação interna no êmbolo"
    },
    {
-    "id": "C",
-    "text": "Recebe pressão nos dois lados do êmbolo, produzindo força na extensão e na retração"
-   },
-   {
     "id": "D",
     "text": "Retorna exclusivamente pela ação de uma mola externa"
+   },
+   {
+    "id": "C",
+    "text": "Recebe pressão nos dois lados do êmbolo, produzindo força na extensão e na retração"
    }
   ],
   "correctOptionId": "C",
@@ -1157,10 +1157,6 @@
   "stem": "A válvula seletora (direcional) de um sistema de trem de pouso retrátil tem a função de:",
   "options": [
    {
-    "id": "A",
-    "text": "Direcionar o fluido pressurizado para o lado de extensão ou de retração dos atuadores, conforme o comando"
-   },
-   {
     "id": "B",
     "text": "Limitar a pressão máxima do sistema em caso de falha da bomba"
    },
@@ -1171,6 +1167,10 @@
    {
     "id": "D",
     "text": "Separar o ar do fluido no retorno ao reservatório"
+   },
+   {
+    "id": "A",
+    "text": "Direcionar o fluido pressurizado para o lado de extensão ou de retração dos atuadores, conforme o comando"
    }
   ],
   "correctOptionId": "A",
@@ -1299,16 +1299,16 @@
   "stem": "A principal vantagem do trem de pouso triciclo em relação ao convencional (bequilha) é:",
   "options": [
    {
+    "id": "C",
+    "text": "Maior estabilidade direcional no solo e melhor visibilidade do piloto durante o táxi e a decolagem"
+   },
+   {
     "id": "A",
     "text": "Menor arrasto aerodinâmico em qualquer configuração de voo"
    },
    {
     "id": "B",
     "text": "Capacidade de pousar em pistas de grama sem nenhum cuidado"
-   },
-   {
-    "id": "C",
-    "text": "Maior estabilidade direcional no solo e melhor visibilidade do piloto durante o táxi e a decolagem"
    },
    {
     "id": "D",
@@ -1370,6 +1370,10 @@
   "stem": "Nos amortecedores óleo-pneumáticos (oleo struts), a absorção do impacto do pouso é feita principalmente por:",
   "options": [
    {
+    "id": "D",
+    "text": "Compressão do gás (nitrogênio ou ar seco) na câmara superior, enquanto o óleo controla o curso de retorno"
+   },
+   {
     "id": "A",
     "text": "Deformação permanente da haste cromada do pistão"
    },
@@ -1380,10 +1384,6 @@
    {
     "id": "C",
     "text": "Compressão de uma mola helicoidal de aço no interior do cilindro"
-   },
-   {
-    "id": "D",
-    "text": "Compressão do gás (nitrogênio ou ar seco) na câmara superior, enquanto o óleo controla o curso de retorno"
    }
   ],
   "correctOptionId": "D",
@@ -1441,16 +1441,16 @@
   "stem": "As tesouras de torque (torque links) de um trem de pouso servem para:",
   "options": [
    {
-    "id": "A",
-    "text": "Manter o alinhamento da roda e impedir a rotação do pistão interno em relação ao cilindro externo"
-   },
-   {
     "id": "B",
     "text": "Transmitir o torque de frenagem das rodas para a estrutura"
    },
    {
     "id": "C",
     "text": "Regular a pressão do gás do amortecedor conforme a carga"
+   },
+   {
+    "id": "A",
+    "text": "Manter o alinhamento da roda e impedir a rotação do pistão interno em relação ao cilindro externo"
    },
    {
     "id": "D",
@@ -1512,12 +1512,12 @@
   "stem": "O interruptor de peso no trem (squat switch / weight on wheels) é usado para:",
   "options": [
    {
-    "id": "A",
-    "text": "Medir o peso total da aeronave para cálculo de decolagem"
-   },
-   {
     "id": "B",
     "text": "Informar aos sistemas se a aeronave está no solo ou em voo, inibindo funções como o recolhimento do trem em terra"
+   },
+   {
+    "id": "A",
+    "text": "Medir o peso total da aeronave para cálculo de decolagem"
    },
    {
     "id": "C",
@@ -1658,16 +1658,16 @@
     "text": "Porque o nitrogênio é mais leve e reduz o peso do trem"
    },
    {
+    "id": "D",
+    "text": "Porque é inerte e isento de umidade, evitando corrosão interna e riscos de combustão sob alta pressão"
+   },
+   {
     "id": "B",
     "text": "Porque o ar comum não pode ser comprimido acima de 100 psi"
    },
    {
     "id": "C",
     "text": "Porque o nitrogênio aumenta a viscosidade do óleo do amortecedor"
-   },
-   {
-    "id": "D",
-    "text": "Porque é inerte e isento de umidade, evitando corrosão interna e riscos de combustão sob alta pressão"
    }
   ],
   "correctOptionId": "D",
@@ -1722,10 +1722,6 @@
   "stem": "Em um trem retrátil, as travas de posição (uplocks e downlocks) têm a função de:",
   "options": [
    {
-    "id": "A",
-    "text": "Manter mecanicamente o trem recolhido ou baixado, sem depender continuamente da pressão hidráulica"
-   },
-   {
     "id": "B",
     "text": "Substituir os atuadores hidráulicos na movimentação do trem"
    },
@@ -1736,6 +1732,10 @@
    {
     "id": "D",
     "text": "Amortecer o impacto do trem contra os batentes do alojamento"
+   },
+   {
+    "id": "A",
+    "text": "Manter mecanicamente o trem recolhido ou baixado, sem depender continuamente da pressão hidráulica"
    }
   ],
   "correctOptionId": "A",
@@ -1797,16 +1797,16 @@
     "text": "Excesso de nitrogênio na câmara do amortecedor"
    },
    {
-    "id": "B",
-    "text": "Perda de carga de gás (e/ou de óleo), exigindo verificação de vazamentos e recarga conforme o manual"
-   },
-   {
     "id": "C",
     "text": "Pneus com pressão acima da especificada"
    },
    {
     "id": "D",
     "text": "Tesouras de torque instaladas de forma invertida"
+   },
+   {
+    "id": "B",
+    "text": "Perda de carga de gás (e/ou de óleo), exigindo verificação de vazamentos e recarga conforme o manual"
    }
   ],
   "correctOptionId": "B",
@@ -1868,12 +1868,12 @@
     "text": "Esvaziar completamente os amortecedores para aliviar o peso"
    },
    {
-    "id": "B",
-    "text": "Remover as rodas para reduzir a carga sobre os macacos"
-   },
-   {
     "id": "C",
     "text": "Confirmar área livre nos alojamentos, remover pinos de segurança do trem, ligar fonte hidráulica adequada e manter pessoal afastado das trajetórias"
+   },
+   {
+    "id": "B",
+    "text": "Remover as rodas para reduzir a carga sobre os macacos"
    },
    {
     "id": "D",
@@ -1943,12 +1943,12 @@
     "text": "Frear automaticamente a aeronave assim que o trem toca a pista"
    },
    {
-    "id": "C",
-    "text": "Substituir os freios das rodas por freio aerodinâmico"
-   },
-   {
     "id": "D",
     "text": "Detectar a iminência de travamento da roda e aliviar a pressão de freio, mantendo a frenagem próxima do atrito máximo"
+   },
+   {
+    "id": "C",
+    "text": "Substituir os freios das rodas por freio aerodinâmico"
    }
   ],
   "correctOptionId": "D",
@@ -2006,12 +2006,12 @@
   "stem": "Um pneu aeronáutico operado cronicamente com pressão abaixo da especificada tende a apresentar:",
   "options": [
    {
-    "id": "A",
-    "text": "Desgaste acentuado nos ombros e aquecimento excessivo das laterais, com risco de falha"
-   },
-   {
     "id": "B",
     "text": "Desgaste concentrado apenas no centro da banda de rodagem"
+   },
+   {
+    "id": "A",
+    "text": "Desgaste acentuado nos ombros e aquecimento excessivo das laterais, com risco de falha"
    },
    {
     "id": "C",
@@ -2152,12 +2152,12 @@
     "text": "Energia elétrica armazenada em baterias"
    },
    {
-    "id": "B",
-    "text": "Pressão hidráulica devolvida ao acumulador"
-   },
-   {
     "id": "C",
     "text": "Calor, dissipado pelo pacote de discos (estatores e rotores)"
+   },
+   {
+    "id": "B",
+    "text": "Pressão hidráulica devolvida ao acumulador"
    },
    {
     "id": "D",
@@ -2290,16 +2290,16 @@
   "stem": "A hidroplanagem dinâmica de um pneu aeronáutico ocorre quando:",
   "options": [
    {
-    "id": "A",
-    "text": "Uma lâmina de água separa totalmente o pneu do pavimento, anulando atrito e frenagem"
-   },
-   {
     "id": "B",
     "text": "O pneu gira mais rápido que a velocidade da aeronave no pouso"
    },
    {
     "id": "C",
     "text": "A pressão do pneu cai a zero durante a corrida de decolagem"
+   },
+   {
+    "id": "A",
+    "text": "Uma lâmina de água separa totalmente o pneu do pavimento, anulando atrito e frenagem"
    },
    {
     "id": "D",
@@ -2361,12 +2361,12 @@
   "stem": "Durante a inspeção de um pneu, a presença de uma área plana (flat spot) com cordonéis visíveis indica que:",
   "options": [
    {
-    "id": "A",
-    "text": "O pneu pode voar até o desgaste atingir os sulcos laterais"
-   },
-   {
     "id": "B",
     "text": "O pneu deve ser removido de serviço, pois a estrutura foi comprometida"
+   },
+   {
+    "id": "A",
+    "text": "O pneu pode voar até o desgaste atingir os sulcos laterais"
    },
    {
     "id": "C",
@@ -2432,16 +2432,16 @@
   "stem": "Após uma frenagem de alta energia (decolagem interrompida), antes de nova decolagem é obrigatório:",
   "options": [
    {
+    "id": "C",
+    "text": "Respeitar o tempo de resfriamento dos freios e inspecionar rodas, pneus e plugues fusíveis conforme o manual"
+   },
+   {
     "id": "A",
     "text": "Apenas verificar a pressão dos pneus e liberar a aeronave"
    },
    {
     "id": "B",
     "text": "Substituir obrigatoriamente todos os discos de freio"
-   },
-   {
-    "id": "C",
-    "text": "Respeitar o tempo de resfriamento dos freios e inspecionar rodas, pneus e plugues fusíveis conforme o manual"
    },
    {
     "id": "D",
@@ -2507,16 +2507,16 @@
     "text": "Operação prolongada com pressão abaixo da especificada"
    },
    {
+    "id": "D",
+    "text": "Operação prolongada com pressão acima da especificada"
+   },
+   {
     "id": "B",
     "text": "Falha do sistema antiskid em todas as frenagens"
    },
    {
     "id": "C",
     "text": "Amortecedor do trem com carga de gás elevada"
-   },
-   {
-    "id": "D",
-    "text": "Operação prolongada com pressão acima da especificada"
    }
   ],
   "correctOptionId": "D",
@@ -2574,16 +2574,16 @@
   "stem": "Antes de rebocar uma aeronave com trem do nariz dirigível, o pino de desvio (bypass pin) do sistema de direção serve para:",
   "options": [
    {
-    "id": "A",
-    "text": "Despressurizar/neutralizar o atuador de direção, permitindo que a roda gire livremente com a barra de reboque"
-   },
-   {
     "id": "B",
     "text": "Travar a roda do nariz perfeitamente alinhada durante todo o reboque"
    },
    {
     "id": "C",
     "text": "Aumentar o ângulo máximo de direção para manobras fechadas"
+   },
+   {
+    "id": "A",
+    "text": "Despressurizar/neutralizar o atuador de direção, permitindo que a roda gire livremente com a barra de reboque"
    },
    {
     "id": "D",
@@ -2649,16 +2649,16 @@
     "text": "Removidos apenas quando o trem apresentar vazamento"
    },
    {
-    "id": "B",
-    "text": "Instalados sempre que houver manutenção ou permanência no solo e removidos antes do voo, com conferência registrada"
-   },
-   {
     "id": "C",
     "text": "Mantidos instalados durante voos curtos de teste"
    },
    {
     "id": "D",
     "text": "Instalados somente em aeronaves de trem fixo"
+   },
+   {
+    "id": "B",
+    "text": "Instalados sempre que houver manutenção ou permanência no solo e removidos antes do voo, com conferência registrada"
    }
   ],
   "correctOptionId": "B",
@@ -2716,16 +2716,16 @@
   "stem": "A sangria (bleeding) dos freios após a substituição de um componente serve para:",
   "options": [
    {
+    "id": "C",
+    "text": "Remover o ar do circuito hidráulico dos freios, restaurando pedal firme e frenagem eficiente"
+   },
+   {
     "id": "A",
     "text": "Aumentar a pressão máxima do sistema de freios"
    },
    {
     "id": "B",
     "text": "Trocar integralmente o fluido por fluido de outra especificação"
-   },
-   {
-    "id": "C",
-    "text": "Remover o ar do circuito hidráulico dos freios, restaurando pedal firme e frenagem eficiente"
    },
    {
     "id": "D",
@@ -2795,12 +2795,12 @@
     "text": "Levantar primeiro um lado e depois o outro, sem nivelamento"
    },
    {
-    "id": "C",
-    "text": "Manter os motores ligados para aliviar o peso sobre os macacos"
-   },
-   {
     "id": "D",
     "text": "Usar os pontos de apoio previstos, macacos com capacidade adequada, nivelar e calçar, seguindo o manual de manutenção"
+   },
+   {
+    "id": "C",
+    "text": "Manter os motores ligados para aliviar o peso sobre os macacos"
    }
   ],
   "correctOptionId": "D",
@@ -2930,12 +2930,12 @@
     "text": "Apenas mudança de cor do fluido, sem efeitos práticos"
    },
    {
-    "id": "B",
-    "text": "Deterioração das vedações, entupimentos e perda das propriedades do fluido, comprometendo o sistema"
-   },
-   {
     "id": "C",
     "text": "Aumento seguro da pressão de trabalho do sistema"
+   },
+   {
+    "id": "B",
+    "text": "Deterioração das vedações, entupimentos e perda das propriedades do fluido, comprometendo o sistema"
    },
    {
     "id": "D",
@@ -3005,12 +3005,12 @@
     "text": "Bloqueio permanente da válvula seletora do trem"
    },
    {
-    "id": "C",
-    "text": "Shimmy, desgaste irregular do pneu e dificuldade de manter a trajetória no táxi"
-   },
-   {
     "id": "D",
     "text": "Redução do curso útil do amortecedor principal"
+   },
+   {
+    "id": "C",
+    "text": "Shimmy, desgaste irregular do pneu e dificuldade de manter a trajetória no táxi"
    }
   ],
   "correctOptionId": "C",
@@ -3072,16 +3072,16 @@
     "text": "Liberar a aeronave, pois o travamento superior é apenas indicativo"
    },
    {
+    "id": "D",
+    "text": "Não liberar a aeronave; investigar travas, sensores e sequência hidráulica até o travamento correto, repetindo o teste"
+   },
+   {
     "id": "B",
     "text": "Ajustar a pressão do sistema para o dobro do valor nominal"
    },
    {
     "id": "C",
     "text": "Voar com os pinos de segurança instalados até a próxima revisão"
-   },
-   {
-    "id": "D",
-    "text": "Não liberar a aeronave; investigar travas, sensores e sequência hidráulica até o travamento correto, repetindo o teste"
    }
   ],
   "correctOptionId": "D",
@@ -3139,16 +3139,16 @@
   "stem": "Na verificação de alinhamento das rodas do trem principal, convergência (toe) e cambagem fora dos limites causam principalmente:",
   "options": [
    {
-    "id": "A",
-    "text": "Desgaste anormal dos pneus e tendência direcional da aeronave durante o rolamento"
-   },
-   {
     "id": "B",
     "text": "Perda de pressão hidráulica nos atuadores do trem"
    },
    {
     "id": "C",
     "text": "Travamento dos freios em altas velocidades"
+   },
+   {
+    "id": "A",
+    "text": "Desgaste anormal dos pneus e tendência direcional da aeronave durante o rolamento"
    },
    {
     "id": "D",

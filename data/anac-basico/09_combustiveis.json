@@ -21,16 +21,16 @@
   "stem": "O AVGAS 100LL é identificado, para fins de reconhecimento rápido, pela cor:",
   "options": [
    {
-    "id": "A",
-    "text": "Azul."
-   },
-   {
     "id": "B",
     "text": "Vermelha."
    },
    {
     "id": "C",
     "text": "Verde-escura de querosene."
+   },
+   {
+    "id": "A",
+    "text": "Azul."
    },
    {
     "id": "D",
@@ -92,12 +92,12 @@
   "stem": "O que significa o 'LL' na designação AVGAS 100LL?",
   "options": [
    {
-    "id": "A",
-    "text": "Longa autonomia garantida."
-   },
-   {
     "id": "B",
     "text": "Low Lead — baixo teor de chumbo tetraetila em relação ao AVGAS 100 original."
+   },
+   {
+    "id": "A",
+    "text": "Longa autonomia garantida."
    },
    {
     "id": "C",
@@ -163,16 +163,16 @@
   "stem": "Motores a turbina usam querosene de aviação (ex.: Jet A-1) em vez de AVGAS principalmente porque:",
   "options": [
    {
+    "id": "C",
+    "text": "O ciclo da turbina e suas exigências de lubrificação, volatilidade e disponibilidade favorecem o querosene, de faixa de destilação mais ampla."
+   },
+   {
     "id": "A",
     "text": "Querosene tem octanagem maior que o AVGAS."
    },
    {
     "id": "B",
     "text": "Turbina não queima nenhum combustível líquido."
-   },
-   {
-    "id": "C",
-    "text": "O ciclo da turbina e suas exigências de lubrificação, volatilidade e disponibilidade favorecem o querosene, de faixa de destilação mais ampla."
    },
    {
     "id": "D",
@@ -235,16 +235,16 @@
     "text": "Nenhum efeito, pois são intercambiáveis."
    },
    {
+    "id": "D",
+    "text": "Falha grave do motor: o querosene não vaporiza/queima adequadamente no motor a pistão e o AVGAS danifica turbinas e vedações previstas para querosene."
+   },
+   {
     "id": "B",
     "text": "Apenas uma leve economia de combustível."
    },
    {
     "id": "C",
     "text": "Aumento automático da potência."
-   },
-   {
-    "id": "D",
-    "text": "Falha grave do motor: o querosene não vaporiza/queima adequadamente no motor a pistão e o AVGAS danifica turbinas e vedações previstas para querosene."
    }
   ],
   "correctOptionId": "D",
@@ -302,16 +302,16 @@
   "stem": "A volatilidade excessiva de um combustível em altitude pode provocar:",
   "options": [
    {
-    "id": "A",
-    "text": "Tamponamento por vapor (vapor lock), interrompendo o fluxo para o motor."
-   },
-   {
     "id": "B",
     "text": "Aumento da octanagem efetiva."
    },
    {
     "id": "C",
     "text": "Congelamento imediato dos tanques."
+   },
+   {
+    "id": "A",
+    "text": "Tamponamento por vapor (vapor lock), interrompendo o fluxo para o motor."
    },
    {
     "id": "D",
@@ -442,12 +442,12 @@
     "text": "Porque o querosene se transforma em AVGAS no frio."
    },
    {
-    "id": "B",
-    "text": "Porque a água aumenta a potência da turbina."
-   },
-   {
     "id": "C",
     "text": "Porque a água dissolvida/suspensa pode congelar e obstruir filtros e telas do sistema."
+   },
+   {
+    "id": "B",
+    "text": "Porque a água aumenta a potência da turbina."
    },
    {
     "id": "D",
@@ -513,16 +513,16 @@
     "text": "Substituir os tanques de combustível."
    },
    {
+    "id": "D",
+    "text": "Garantir pressão e fluxo na partida, decolagem e como reserva em caso de falha da bomba mecânica, além de suprimir vapor."
+   },
+   {
     "id": "B",
     "text": "Filtrar o combustível antes dos bicos."
    },
    {
     "id": "C",
     "text": "Medir a quantidade de combustível."
-   },
-   {
-    "id": "D",
-    "text": "Garantir pressão e fluxo na partida, decolagem e como reserva em caso de falha da bomba mecânica, além de suprimir vapor."
    }
   ],
   "correctOptionId": "D",
@@ -580,10 +580,6 @@
   "stem": "Para que serve a válvula seletora de combustível na cabine?",
   "options": [
    {
-    "id": "A",
-    "text": "Permitir ao piloto selecionar o tanque que alimenta o motor e, conforme o sistema, fechar o fluxo (posição OFF)."
-   },
-   {
     "id": "B",
     "text": "Regular a mistura ar-combustível."
    },
@@ -594,6 +590,10 @@
    {
     "id": "D",
     "text": "Selecionar a magneto esquerda ou direita."
+   },
+   {
+    "id": "A",
+    "text": "Permitir ao piloto selecionar o tanque que alimenta o motor e, conforme o sistema, fechar o fluxo (posição OFF)."
    }
   ],
   "correctOptionId": "A",
@@ -655,16 +655,16 @@
     "text": "Dentro do cilindro do motor."
    },
    {
-    "id": "B",
-    "text": "No ponto mais baixo do sistema, entre os tanques e a bomba/carburador, muitas vezes combinado ao dreno rápido (gascolator)."
-   },
-   {
     "id": "C",
     "text": "Na ponta da asa, junto ao farol."
    },
    {
     "id": "D",
     "text": "Dentro do tanque, soldado à parede."
+   },
+   {
+    "id": "B",
+    "text": "No ponto mais baixo do sistema, entre os tanques e a bomba/carburador, muitas vezes combinado ao dreno rápido (gascolator)."
    }
   ],
   "correctOptionId": "B",
@@ -730,12 +730,12 @@
     "text": "Servir como indicador de quantidade."
    },
    {
-    "id": "C",
-    "text": "Reter partículas grossas antes que entrem nas linhas, sem substituir a filtragem fina do sistema."
-   },
-   {
     "id": "D",
     "text": "Vedar o tanque contra vazamentos externos."
+   },
+   {
+    "id": "C",
+    "text": "Reter partículas grossas antes que entrem nas linhas, sem substituir a filtragem fina do sistema."
    }
   ],
   "correctOptionId": "C",
@@ -793,6 +793,10 @@
   "stem": "Por que os tanques possuem respiro (vent)?",
   "options": [
    {
+    "id": "D",
+    "text": "Para equalizar a pressão interna com a atmosfera, permitindo a saída do combustível e evitando colapso ou pressurização do tanque."
+   },
+   {
     "id": "A",
     "text": "Para abastecer o tanque em voo."
    },
@@ -803,10 +807,6 @@
    {
     "id": "C",
     "text": "Para medir a quantidade restante."
-   },
-   {
-    "id": "D",
-    "text": "Para equalizar a pressão interna com a atmosfera, permitindo a saída do combustível e evitando colapso ou pressurização do tanque."
    }
   ],
   "correctOptionId": "D",
@@ -864,10 +864,6 @@
   "stem": "Em aeronaves de asa alta com alimentação por gravidade, o que pode dispensar a bomba de alimentação em voo normal?",
   "options": [
    {
-    "id": "A",
-    "text": "A altura dos tanques em relação ao carburador, que fornece pressão por gravidade suficiente."
-   },
-   {
     "id": "B",
     "text": "A bomba de vácuo dos instrumentos."
    },
@@ -878,6 +874,10 @@
    {
     "id": "D",
     "text": "O sistema de degelo das asas."
+   },
+   {
+    "id": "A",
+    "text": "A altura dos tanques em relação ao carburador, que fornece pressão por gravidade suficiente."
    }
   ],
   "correctOptionId": "A",
@@ -939,12 +939,12 @@
     "text": "Para carregar a bateria da aeronave."
    },
    {
-    "id": "B",
-    "text": "Para igualar os potenciais elétricos e evitar faíscas de eletricidade estática que inflamem os vapores."
-   },
-   {
     "id": "C",
     "text": "Para medir a quantidade de combustível."
+   },
+   {
+    "id": "B",
+    "text": "Para igualar os potenciais elétricos e evitar faíscas de eletricidade estática que inflamem os vapores."
    },
    {
     "id": "D",
@@ -1014,12 +1014,12 @@
     "text": "O chumbo tetraetila do AVGAS."
    },
    {
-    "id": "C",
-    "text": "Condensação de umidade nas paredes internas de tanques parcialmente cheios, além de ingresso por bocais e respiros."
-   },
-   {
     "id": "D",
     "text": "A cor azul do AVGAS 100LL."
+   },
+   {
+    "id": "C",
+    "text": "Condensação de umidade nas paredes internas de tanques parcialmente cheios, além de ingresso por bocais e respiros."
    }
   ],
   "correctOptionId": "C",
@@ -1082,12 +1082,12 @@
     "text": "Permitir fumar a uma distância de poucos metros."
    },
    {
-    "id": "C",
-    "text": "Usar lanternas comuns dentro do tanque aberto."
-   },
-   {
     "id": "D",
     "text": "Não abastecer nessas condições: seguir os procedimentos de segurança, sem chamas, sem operar equipamentos proibidos e com extintor acessível."
+   },
+   {
+    "id": "C",
+    "text": "Usar lanternas comuns dentro do tanque aberto."
    }
   ],
   "correctOptionId": "D",
@@ -1145,16 +1145,16 @@
   "stem": "Ao drenar uma amostra de AVGAS 100LL, o que indica contaminação por água ou sujeira?",
   "options": [
    {
-    "id": "A",
-    "text": "Presença de gotas/fase separada no fundo, partículas visíveis ou cor diferente da azul esperada."
-   },
-   {
     "id": "B",
     "text": "Amostra límpida, azul e sem partículas."
    },
    {
     "id": "C",
     "text": "Cheiro característico de gasolina."
+   },
+   {
+    "id": "A",
+    "text": "Presença de gotas/fase separada no fundo, partículas visíveis ou cor diferente da azul esperada."
    },
    {
     "id": "D",
@@ -1220,12 +1220,12 @@
     "text": "Para o combustível ficar mais azul."
    },
    {
-    "id": "B",
-    "text": "Para dar tempo de a água e as partículas agitadas se assentarem nos pontos baixos de drenagem."
-   },
-   {
     "id": "C",
     "text": "Para a bateria carregar completamente."
+   },
+   {
+    "id": "B",
+    "text": "Para dar tempo de a água e as partículas agitadas se assentarem nos pontos baixos de drenagem."
    },
    {
     "id": "D",
@@ -1291,12 +1291,12 @@
     "text": "Voar assim mesmo, pois o filtro resolverá tudo."
    },
    {
-    "id": "B",
-    "text": "Adicionar mais combustível para diluir as partículas."
-   },
-   {
     "id": "C",
     "text": "Não liberar a aeronave para voo; investigar a origem (degradação de revestimento, borracha ou contaminação) e limpar/filtrar o sistema conforme o manual."
+   },
+   {
+    "id": "B",
+    "text": "Adicionar mais combustível para diluir as partículas."
    },
    {
     "id": "D",
@@ -1358,6 +1358,10 @@
   "stem": "Por que os indicadores elétricos de quantidade de combustível podem apresentar erros?",
   "options": [
    {
+    "id": "D",
+    "text": "Porque dependem de sensor, fiação e calibração, e são afetados pela atitude da aeronave e pela movimentação do líquido."
+   },
+   {
     "id": "A",
     "text": "Porque medem também a pressão do óleo."
    },
@@ -1368,10 +1372,6 @@
    {
     "id": "C",
     "text": "Porque indicam sempre o dobro do real por projeto."
-   },
-   {
-    "id": "D",
-    "text": "Porque dependem de sensor, fiação e calibração, e são afetados pela atitude da aeronave e pela movimentação do líquido."
    }
   ],
   "correctOptionId": "D",
@@ -1429,12 +1429,12 @@
   "stem": "Onde ficam os drenos de combustível destinados à retirada de água e sedimentos?",
   "options": [
    {
-    "id": "A",
-    "text": "Nos pontos mais baixos de cada tanque e do sistema (incluindo o gascolator/filtro)."
-   },
-   {
     "id": "B",
     "text": "Nos pontos mais altos dos tanques."
+   },
+   {
+    "id": "A",
+    "text": "Nos pontos mais baixos de cada tanque e do sistema (incluindo o gascolator/filtro)."
    },
    {
     "id": "C",
@@ -1504,16 +1504,16 @@
     "text": "Apenas no tanque que será usado por último."
    },
    {
-    "id": "B",
-    "text": "Em todos os pontos previstos no checklist, coletando amostra em copo transparente até sair combustível limpo e sem água."
-   },
-   {
     "id": "C",
     "text": "Somente quando houver suspeita visual de vazamento."
    },
    {
     "id": "D",
     "text": "Uma vez por ano, na inspeção anual."
+   },
+   {
+    "id": "B",
+    "text": "Em todos os pontos previstos no checklist, coletando amostra em copo transparente até sair combustível limpo e sem água."
    }
   ],
   "correctOptionId": "B",
@@ -1571,16 +1571,16 @@
   "stem": "O que deve ser feito com o combustível drenado nas verificações?",
   "options": [
    {
+    "id": "C",
+    "text": "Descartá-lo de forma segura e ambientalmente correta, sem devolvê-lo ao tanque, salvo se coletado em recipiente limpo e comprovadamente sem contaminação conforme procedimento aprovado."
+   },
+   {
     "id": "A",
     "text": "Devolvê-lo sempre ao tanque para não desperdiçar."
    },
    {
     "id": "B",
     "text": "Jogá-lo no solo ao lado da aeronave."
-   },
-   {
-    "id": "C",
-    "text": "Descartá-lo de forma segura e ambientalmente correta, sem devolvê-lo ao tanque, salvo se coletado em recipiente limpo e comprovadamente sem contaminação conforme procedimento aprovado."
    },
    {
     "id": "D",
@@ -1642,6 +1642,10 @@
   "stem": "Uma aeronave ficou semanas parada com tanques quase vazios. Antes do voo, o cuidado prioritário com o combustível é:",
   "options": [
    {
+    "id": "D",
+    "text": "Drenar generosamente todos os pontos, verificando água de condensação acumulada, e conferir a quantidade real."
+   },
+   {
     "id": "A",
     "text": "Confiar apenas no indicador elétrico do painel."
    },
@@ -1652,10 +1656,6 @@
    {
     "id": "C",
     "text": "Abastecer com querosene para 'limpar' o sistema."
-   },
-   {
-    "id": "D",
-    "text": "Drenar generosamente todos os pontos, verificando água de condensação acumulada, e conferir a quantidade real."
    }
   ],
   "correctOptionId": "D",

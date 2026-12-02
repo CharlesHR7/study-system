@@ -21,10 +21,6 @@
   "stem": "No peso e balanceamento, o datum (plano de referência) é:",
   "options": [
    {
-    "id": "A",
-    "text": "um plano vertical imaginário, definido pelo fabricante, a partir do qual são medidas todas as distâncias horizontais (braços)"
-   },
-   {
     "id": "B",
     "text": "o ponto exato onde fica o centro de gravidade da aeronave"
    },
@@ -35,6 +31,10 @@
    {
     "id": "D",
     "text": "o eixo das rodas do trem de pouso principal"
+   },
+   {
+    "id": "A",
+    "text": "um plano vertical imaginário, definido pelo fabricante, a partir do qual são medidas todas as distâncias horizontais (braços)"
    }
   ],
   "correctOptionId": "A",
@@ -167,12 +167,12 @@
     "text": "momento = peso ÷ braço"
    },
    {
-    "id": "B",
-    "text": "momento = peso + braço"
-   },
-   {
     "id": "C",
     "text": "momento = peso × braço"
+   },
+   {
+    "id": "B",
+    "text": "momento = peso + braço"
    },
    {
     "id": "D",
@@ -242,12 +242,12 @@
     "text": "a aeronave com tripulação, passageiros e carga"
    },
    {
-    "id": "C",
-    "text": "a aeronave com todo o combustível utilizável cheio"
-   },
-   {
     "id": "D",
     "text": "a aeronave completa com os equipamentos fixos, fluidos não utilizáveis e itens definidos pelo fabricante/manual"
+   },
+   {
+    "id": "C",
+    "text": "a aeronave com todo o combustível utilizável cheio"
    }
   ],
   "correctOptionId": "D",
@@ -305,10 +305,6 @@
   "stem": "Peso máximo de decolagem (MTOW) é:",
   "options": [
    {
-    "id": "A",
-    "text": "o peso máximo autorizado para o início da corrida de decolagem, definido na certificação da aeronave"
-   },
-   {
     "id": "B",
     "text": "o peso que a aeronave apresenta vazia na pesagem"
    },
@@ -319,6 +315,10 @@
    {
     "id": "D",
     "text": "um valor que pode ser excedido em voos curtos, a critério do piloto"
+   },
+   {
+    "id": "A",
+    "text": "o peso máximo autorizado para o início da corrida de decolagem, definido na certificação da aeronave"
    }
   ],
   "correctOptionId": "A",
@@ -522,16 +522,16 @@
     "text": "140 lb·pol"
    },
    {
+    "id": "D",
+    "text": "4.000 lb·pol"
+   },
+   {
     "id": "B",
     "text": "2,5 lb·pol"
    },
    {
     "id": "C",
     "text": "40.000 lb·pol"
-   },
-   {
-    "id": "D",
-    "text": "4.000 lb·pol"
    }
   ],
   "correctOptionId": "D",
@@ -664,16 +664,16 @@
     "text": "deslocar o CG para frente"
    },
    {
-    "id": "B",
-    "text": "deslocar o CG para trás"
-   },
-   {
     "id": "C",
     "text": "não alterar o CG"
    },
    {
     "id": "D",
     "text": "deslocar o CG para cima"
+   },
+   {
+    "id": "B",
+    "text": "deslocar o CG para trás"
    }
   ],
   "correctOptionId": "B",
@@ -731,16 +731,16 @@
   "stem": "Um CG à frente do limite dianteiro (forward limit) tende a tornar a aeronave:",
   "options": [
    {
+    "id": "C",
+    "text": "pesada de nariz, com maior esforço no profundor para levantar o nariz e possível dificuldade na arredondada (flare)"
+   },
+   {
     "id": "A",
     "text": "pesada de cauda, com tendência a estolar o nariz para cima sozinha"
    },
    {
     "id": "B",
     "text": "sem qualquer efeito no controle longitudinal"
-   },
-   {
-    "id": "C",
-    "text": "pesada de nariz, com maior esforço no profundor para levantar o nariz e possível dificuldade na arredondada (flare)"
    },
    {
     "id": "D",
@@ -806,16 +806,16 @@
     "text": "adicionar lastro até o nariz parecer pesado, sem cálculo"
    },
    {
+    "id": "D",
+    "text": "calcular a quantidade de lastro e seu efeito no momento total, verificando peso e CG resultantes nos limites"
+   },
+   {
     "id": "B",
     "text": "remover combustível do tanque traseiro em voo"
    },
    {
     "id": "C",
     "text": "mover passageiros para o nariz apenas na decolagem"
-   },
-   {
-    "id": "D",
-    "text": "calcular a quantidade de lastro e seu efeito no momento total, verificando peso e CG resultantes nos limites"
    }
   ],
   "correctOptionId": "D",
@@ -873,16 +873,16 @@
   "stem": "Na soma para a condição de decolagem, o peso total é obtido:",
   "options": [
    {
-    "id": "A",
-    "text": "somando peso vazio, tripulação, passageiros, carga, combustível utilizável e demais itens a bordo"
-   },
-   {
     "id": "B",
     "text": "considerando apenas o peso vazio e o combustível"
    },
    {
     "id": "C",
     "text": "somando apenas os itens pagantes (passageiros e carga)"
+   },
+   {
+    "id": "A",
+    "text": "somando peso vazio, tripulação, passageiros, carga, combustível utilizável e demais itens a bordo"
    },
    {
     "id": "D",
@@ -944,12 +944,12 @@
   "stem": "A verificação final de um carregamento exige conferir:",
   "options": [
    {
-    "id": "A",
-    "text": "apenas o peso total, pois o CG se ajusta sozinho em voo"
-   },
-   {
     "id": "B",
     "text": "peso total dentro do máximo autorizado e CG dentro do envelope (limites dianteiro e traseiro) para a condição considerada"
+   },
+   {
+    "id": "A",
+    "text": "apenas o peso total, pois o CG se ajusta sozinho em voo"
    },
    {
     "id": "C",
@@ -1015,16 +1015,16 @@
   "stem": "Antes de pesar uma aeronave, a preparação correta inclui:",
   "options": [
    {
+    "id": "C",
+    "text": "pesar em local abrigado do vento, com a aeronave limpa, itens soltos removidos e fluidos nas condições previstas no manual"
+   },
+   {
     "id": "A",
     "text": "pesar ao ar livre em dia de vento para ventilar a aeronave"
    },
    {
     "id": "B",
     "text": "manter ferramentas e equipamentos soltos espalhados na cabine"
-   },
-   {
-    "id": "C",
-    "text": "pesar em local abrigado do vento, com a aeronave limpa, itens soltos removidos e fluidos nas condições previstas no manual"
    },
    {
     "id": "D",
@@ -1086,6 +1086,10 @@
   "stem": "O nivelamento da aeronave durante a pesagem serve para:",
   "options": [
    {
+    "id": "D",
+    "text": "garantir que as reações medidas correspondam à atitude de referência, permitindo localizar o CG corretamente"
+   },
+   {
     "id": "A",
     "text": "aumentar o peso indicado nas balanças"
    },
@@ -1096,10 +1100,6 @@
    {
     "id": "C",
     "text": "alinhar a aeronave com o vento predominante"
-   },
-   {
-    "id": "D",
-    "text": "garantir que as reações medidas correspondam à atitude de referência, permitindo localizar o CG corretamente"
    }
   ],
   "correctOptionId": "D",
@@ -1157,10 +1157,6 @@
   "stem": "A tara, no processo de pesagem, refere-se a:",
   "options": [
    {
-    "id": "A",
-    "text": "o peso de calços, macacos, traves e demais itens apoiados nas balanças junto com a aeronave, que deve ser subtraído das leituras"
-   },
-   {
     "id": "B",
     "text": "o peso total da aeronave vazia"
    },
@@ -1171,6 +1167,10 @@
    {
     "id": "D",
     "text": "o desconto comercial dado pelo fabricante da balança"
+   },
+   {
+    "id": "A",
+    "text": "o peso de calços, macacos, traves e demais itens apoiados nas balanças junto com a aeronave, que deve ser subtraído das leituras"
    }
   ],
   "correctOptionId": "A",
@@ -1232,12 +1232,12 @@
     "text": "qualquer ponto da fuselagem serve como apoio do macaco"
    },
    {
-    "id": "B",
-    "text": "devem ser usados os pontos de apoio previstos pelo fabricante, com pessoal afastado da área de risco e comunicação coordenada"
-   },
-   {
     "id": "C",
     "text": "é permitido permanecer sob a aeronave suspensa sem escoras"
+   },
+   {
+    "id": "B",
+    "text": "devem ser usados os pontos de apoio previstos pelo fabricante, com pessoal afastado da área de risco e comunicação coordenada"
    },
    {
     "id": "D",
@@ -1307,12 +1307,12 @@
     "text": "descartados se o CG ficar fora do limite, sem ação corretiva"
    },
    {
-    "id": "C",
-    "text": "registrados nos documentos da aeronave (ficha de peso e balanceamento), atualizando peso vazio e CG vazio"
-   },
-   {
     "id": "D",
     "text": "mantidos em sigilo, sem atualizar os registros"
+   },
+   {
+    "id": "C",
+    "text": "registrados nos documentos da aeronave (ficha de peso e balanceamento), atualizando peso vazio e CG vazio"
    }
   ],
   "correctOptionId": "C",
@@ -1378,12 +1378,12 @@
     "text": "apenas uma anotação verbal ao operador"
    },
    {
-    "id": "C",
-    "text": "nova pintura da aeronave"
-   },
-   {
     "id": "D",
     "text": "atualização da ficha de peso e balanceamento por cálculo ou por nova pesagem, conforme o caso"
+   },
+   {
+    "id": "C",
+    "text": "nova pintura da aeronave"
    }
   ],
   "correctOptionId": "D",

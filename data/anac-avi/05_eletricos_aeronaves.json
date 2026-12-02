@@ -21,16 +21,16 @@
   "stem": "Em uma aeronave com sistema de 28 V CC, a função principal do alternador acionado pelo motor é:",
   "options": [
    {
-    "id": "A",
-    "text": "Gerar energia elétrica para alimentar as cargas e recarregar a bateria"
-   },
-   {
     "id": "B",
     "text": "Converter 28 V CC em 115 V CA para todos os circuitos"
    },
    {
     "id": "C",
     "text": "Substituir a bateria durante a partida"
+   },
+   {
+    "id": "A",
+    "text": "Gerar energia elétrica para alimentar as cargas e recarregar a bateria"
    },
    {
     "id": "D",
@@ -96,16 +96,16 @@
     "text": "Converter CC em CA de alta frequência"
    },
    {
-    "id": "B",
-    "text": "Converter energia CA em CC para os barramentos de corrente contínua"
-   },
-   {
     "id": "C",
     "text": "Elevar a tensão da bateria para a partida"
    },
    {
     "id": "D",
     "text": "Controlar a rotação do motor elétrico de flap"
+   },
+   {
+    "id": "B",
+    "text": "Converter energia CA em CC para os barramentos de corrente contínua"
    }
   ],
   "correctOptionId": "B",
@@ -167,12 +167,12 @@
     "text": "Permitir que apenas um gerador trabalhe por voo"
    },
    {
-    "id": "B",
-    "text": "Elevar a tensão do sistema acima do nominal"
-   },
-   {
     "id": "C",
     "text": "Dividir a corrente total de forma equilibrada entre os geradores"
+   },
+   {
+    "id": "B",
+    "text": "Elevar a tensão do sistema acima do nominal"
    },
    {
     "id": "D",
@@ -242,12 +242,12 @@
     "text": "Ser desenergizado em qualquer falha de gerador"
    },
    {
-    "id": "C",
-    "text": "Não possuir qualquer proteção de circuito"
-   },
-   {
     "id": "D",
     "text": "Alimentar cargas indispensáveis à segurança de voo, com fontes alternativas em emergência"
+   },
+   {
+    "id": "C",
+    "text": "Não possuir qualquer proteção de circuito"
    }
   ],
   "correctOptionId": "D",
@@ -447,16 +447,16 @@
   "stem": "Em aeronaves maiores, a geração principal em CA costuma operar em:",
   "options": [
    {
+    "id": "C",
+    "text": "115 V CA, 400 Hz"
+   },
+   {
     "id": "A",
     "text": "28 V CA, 60 Hz"
    },
    {
     "id": "B",
     "text": "220 V CA, 50 Hz"
-   },
-   {
-    "id": "C",
-    "text": "115 V CA, 400 Hz"
    },
    {
     "id": "D",
@@ -589,12 +589,12 @@
   "stem": "O contato externo de força (GPU/external power), ao ser conectado, normalmente:",
   "options": [
    {
-    "id": "A",
-    "text": "Alimenta os barramentos em solo sem usar a bateria, por meio de um receptáculo e de proteções próprias"
-   },
-   {
     "id": "B",
     "text": "Substitui definitivamente os geradores em voo"
+   },
+   {
+    "id": "A",
+    "text": "Alimenta os barramentos em solo sem usar a bateria, por meio de um receptáculo e de proteções próprias"
    },
    {
     "id": "C",
@@ -664,16 +664,16 @@
     "text": "Alimentar todas as cargas da aeronave indefinidamente"
    },
    {
-    "id": "B",
-    "text": "Alimentar as cargas essenciais por um tempo mínimo especificado no projeto"
-   },
-   {
     "id": "C",
     "text": "Dar partida nos motores em voo por tempo ilimitado"
    },
    {
     "id": "D",
     "text": "Manter o ar-condicionado em plena carga"
+   },
+   {
+    "id": "B",
+    "text": "Alimentar as cargas essenciais por um tempo mínimo especificado no projeto"
    }
   ],
   "correctOptionId": "B",
@@ -731,16 +731,16 @@
   "stem": "A capacidade de uma bateria, expressa em ampère-hora (Ah), indica:",
   "options": [
    {
+    "id": "C",
+    "text": "A quantidade de carga elétrica que ela pode fornecer ao longo do tempo"
+   },
+   {
     "id": "A",
     "text": "A tensão máxima nos terminais"
    },
    {
     "id": "B",
     "text": "O peso total do eletrólito"
-   },
-   {
-    "id": "C",
-    "text": "A quantidade de carga elétrica que ela pode fornecer ao longo do tempo"
    },
    {
     "id": "D",
@@ -810,12 +810,12 @@
     "text": "6 elementos de 4 V em série"
    },
    {
-    "id": "C",
-    "text": "2 elementos de 12 V em paralelo"
-   },
-   {
     "id": "D",
     "text": "12 elementos de aproximadamente 2 V ligados em série"
+   },
+   {
+    "id": "C",
+    "text": "2 elementos de 12 V em paralelo"
    }
   ],
   "correctOptionId": "D",
@@ -873,16 +873,16 @@
   "stem": "Duas baterias idênticas de 12 V e 20 Ah ligadas em série resultam em um conjunto de:",
   "options": [
    {
-    "id": "A",
-    "text": "24 V e 20 Ah"
-   },
-   {
     "id": "B",
     "text": "12 V e 40 Ah"
    },
    {
     "id": "C",
     "text": "24 V e 40 Ah"
+   },
+   {
+    "id": "A",
+    "text": "24 V e 20 Ah"
    },
    {
     "id": "D",
@@ -944,12 +944,12 @@
   "stem": "Nas baterias de níquel-cádmio (NiCd) aeronáuticas, um cuidado importante de manutenção é:",
   "options": [
    {
-    "id": "A",
-    "text": "Adicionar água ácida aos elementos periodicamente"
-   },
-   {
     "id": "B",
     "text": "Controlar o desbalanceamento entre elementos e o risco de aquecimento excessivo (thermal runaway) conforme o manual"
+   },
+   {
+    "id": "A",
+    "text": "Adicionar água ácida aos elementos periodicamente"
    },
    {
     "id": "C",
@@ -1083,6 +1083,10 @@
   "stem": "Uma bateria de 40 Ah alimentando uma carga constante de 8 A terá autonomia teórica aproximada de:",
   "options": [
    {
+    "id": "D",
+    "text": "5 horas"
+   },
+   {
     "id": "A",
     "text": "0,2 hora"
    },
@@ -1093,10 +1097,6 @@
    {
     "id": "C",
     "text": "320 horas"
-   },
-   {
-    "id": "D",
-    "text": "5 horas"
    }
   ],
   "correctOptionId": "D",
@@ -1225,12 +1225,12 @@
   "stem": "O estado de carga de uma bateria de chumbo-ácido pode ser avaliado em manutenção por:",
   "options": [
    {
-    "id": "A",
-    "text": "Cor da caixa externa da bateria"
-   },
-   {
     "id": "B",
     "text": "Medição da densidade do eletrólito e/ou da tensão sob condições especificadas"
+   },
+   {
+    "id": "A",
+    "text": "Cor da caixa externa da bateria"
    },
    {
     "id": "C",
@@ -1371,16 +1371,16 @@
     "text": "Oxigênio puro sob alta pressão"
    },
    {
+    "id": "D",
+    "text": "Hidrogênio, gás inflamável"
+   },
+   {
     "id": "B",
     "text": "Vapor de combustível"
    },
    {
     "id": "C",
     "text": "Gás do sistema de ar-condicionado"
-   },
-   {
-    "id": "D",
-    "text": "Hidrogênio, gás inflamável"
    }
   ],
   "correctOptionId": "D",
@@ -1438,10 +1438,6 @@
   "stem": "Na designação de condutores aeronáuticos, uma bitola AWG de número maior corresponde a:",
   "options": [
    {
-    "id": "A",
-    "text": "Um condutor de menor seção (mais fino)"
-   },
-   {
     "id": "B",
     "text": "Um condutor de maior seção (mais grosso)"
    },
@@ -1452,6 +1448,10 @@
    {
     "id": "D",
     "text": "Um cabo sempre blindado"
+   },
+   {
+    "id": "A",
+    "text": "Um condutor de menor seção (mais fino)"
    }
   ],
   "correctOptionId": "A",
@@ -1513,12 +1513,12 @@
     "text": "Aumentar a corrente máxima do condutor"
    },
    {
-    "id": "B",
-    "text": "Reduzir interferência eletromagnética sobre o sinal e/ou irradiada pelo cabo"
-   },
-   {
     "id": "C",
     "text": "Substituir o isolamento do fio"
+   },
+   {
+    "id": "B",
+    "text": "Reduzir interferência eletromagnética sobre o sinal e/ou irradiada pelo cabo"
    },
    {
     "id": "D",
@@ -1584,12 +1584,12 @@
     "text": "Isolar eletricamente a unidade da estrutura"
    },
    {
-    "id": "B",
-    "text": "Aumentar a resistência do circuito de massa"
-   },
-   {
     "id": "C",
     "text": "Garantir caminho de baixa resistência para retorno de corrente, descargas estáticas e proteção contra raios"
+   },
+   {
+    "id": "B",
+    "text": "Aumentar a resistência do circuito de massa"
    },
    {
     "id": "D",
@@ -1722,12 +1722,12 @@
   "stem": "Um conector circular com pinos danificados por arco (arcing) indica, mais provavelmente:",
   "options": [
    {
-    "id": "A",
-    "text": "Mau contato, contaminação ou umidade que provocou faiscamento entre contatos"
-   },
-   {
     "id": "B",
     "text": "Excesso de torque nos parafusos da bandeja"
+   },
+   {
+    "id": "A",
+    "text": "Mau contato, contaminação ou umidade que provocou faiscamento entre contatos"
    },
    {
     "id": "C",
@@ -1872,12 +1872,12 @@
     "text": "50 V"
    },
    {
-    "id": "C",
-    "text": "5 V"
-   },
-   {
     "id": "D",
     "text": "15 V"
+   },
+   {
+    "id": "C",
+    "text": "5 V"
    }
   ],
   "correctOptionId": "C",
@@ -1935,6 +1935,10 @@
   "stem": "As abraçadeiras e suportes (clamps) da fiação devem ser instalados de modo a:",
   "options": [
    {
+    "id": "D",
+    "text": "Sustentar o chicote sem atrito com estruturas e sem tensão excessiva nas curvas e conectores"
+   },
+   {
     "id": "A",
     "text": "Prender o chicote firmemente contra bordas cortantes"
    },
@@ -1945,10 +1949,6 @@
    {
     "id": "C",
     "text": "Agrupar sempre fios de potência e de sinal sensível no mesmo feixe apertado"
-   },
-   {
-    "id": "D",
-    "text": "Sustentar o chicote sem atrito com estruturas e sem tensão excessiva nas curvas e conectores"
    }
   ],
   "correctOptionId": "D",
@@ -2006,16 +2006,16 @@
   "stem": "Terminais prensados (crimped) devem ser inspecionados quanto a:",
   "options": [
    {
-    "id": "A",
-    "text": "Qualidade da prensagem, ausência de fios cortados/soltos e isolamento íntegro até próximo ao terminal"
-   },
-   {
     "id": "B",
     "text": "Cor da tinta de identificação do circuito"
    },
    {
     "id": "C",
     "text": "Comprimento total do chicote"
+   },
+   {
+    "id": "A",
+    "text": "Qualidade da prensagem, ausência de fios cortados/soltos e isolamento íntegro até próximo ao terminal"
    },
    {
     "id": "D",
@@ -2223,16 +2223,16 @@
     "text": "Que o disjuntor deve ser mantido forçado fechado"
    },
    {
+    "id": "D",
+    "text": "Uma falha persistente no circuito (sobrecarga ou curto) que deve ser investigada, e não apenas rearmada"
+   },
+   {
     "id": "B",
     "text": "Que a bateria está totalmente carregada"
    },
    {
     "id": "C",
     "text": "Funcionamento normal do sistema"
-   },
-   {
-    "id": "D",
-    "text": "Uma falha persistente no circuito (sobrecarga ou curto) que deve ser investigada, e não apenas rearmada"
    }
   ],
   "correctOptionId": "D",
@@ -2290,16 +2290,16 @@
   "stem": "A diferença básica entre um fusível e um disjuntor rearmável é que o fusível:",
   "options": [
    {
-    "id": "A",
-    "text": "Abre o circuito fundindo seu elemento e precisa ser substituído após atuar"
-   },
-   {
     "id": "B",
     "text": "Pode ser rearmado indefinidamente sem substituição"
    },
    {
     "id": "C",
     "text": "Regula a tensão do circuito"
+   },
+   {
+    "id": "A",
+    "text": "Abre o circuito fundindo seu elemento e precisa ser substituído após atuar"
    },
    {
     "id": "D",
@@ -2365,16 +2365,16 @@
     "text": "Não possuir bobina de acionamento"
    },
    {
-    "id": "B",
-    "text": "Ser dimensionado, em geral, para correntes menores de comando, enquanto o contator chaveia correntes maiores de potência"
-   },
-   {
     "id": "C",
     "text": "Funcionar somente em CA de 400 Hz"
    },
    {
     "id": "D",
     "text": "Não possuir contatos móveis"
+   },
+   {
+    "id": "B",
+    "text": "Ser dimensionado, em geral, para correntes menores de comando, enquanto o contator chaveia correntes maiores de potência"
    }
   ],
   "correctOptionId": "B",
@@ -2432,16 +2432,16 @@
   "stem": "A proteção contra sobretensão (overvoltage) em um sistema CC serve para:",
   "options": [
    {
+    "id": "C",
+    "text": "Desexcitar/desconectar o gerador se a tensão subir além do limite, protegendo cargas e bateria"
+   },
+   {
     "id": "A",
     "text": "Elevar a tensão para carregar mais rápido a bateria"
    },
    {
     "id": "B",
     "text": "Desligar apenas as luzes de cabine"
-   },
-   {
-    "id": "C",
-    "text": "Desexcitar/desconectar o gerador se a tensão subir além do limite, protegendo cargas e bateria"
    },
    {
     "id": "D",
@@ -2574,12 +2574,12 @@
   "stem": "O dispositivo 'current limiter' (limitador de corrente) usado em barramentos tem a função de:",
   "options": [
    {
-    "id": "A",
-    "text": "Abrir o circuito em correntes muito elevadas, protegendo alimentadores de grande capacidade"
-   },
-   {
     "id": "B",
     "text": "Limitar a corrente normal de operação a 1 A"
+   },
+   {
+    "id": "A",
+    "text": "Abrir o circuito em correntes muito elevadas, protegendo alimentadores de grande capacidade"
    },
    {
     "id": "C",
@@ -2649,16 +2649,16 @@
     "text": "Ele nunca pode desarmar"
    },
    {
-    "id": "B",
-    "text": "Ele desarma por falha mesmo se o botão for mantido forçado fechado"
-   },
-   {
     "id": "C",
     "text": "Ele dispensa fiação de proteção"
    },
    {
     "id": "D",
     "text": "Ele funciona sem qualquer elemento de disparo"
+   },
+   {
+    "id": "B",
+    "text": "Ele desarma por falha mesmo se o botão for mantido forçado fechado"
    }
   ],
   "correctOptionId": "B",
@@ -2724,12 +2724,12 @@
     "text": "Somente as luzes de navegação"
    },
    {
-    "id": "C",
-    "text": "O relé/contator da bateria (e, conforme o projeto, o campo dos alternadores)"
-   },
-   {
     "id": "D",
     "text": "A bomba elétrica de combustível em todos os modelos"
+   },
+   {
+    "id": "C",
+    "text": "O relé/contator da bateria (e, conforme o projeto, o campo dos alternadores)"
    }
   ],
   "correctOptionId": "C",
@@ -2787,6 +2787,10 @@
   "stem": "Um diodo instalado em paralelo com a bobina de um relé tem a finalidade de:",
   "options": [
    {
+    "id": "D",
+    "text": "Absorver o pico de tensão (transiente) gerado ao desenergizar a bobina"
+   },
+   {
     "id": "A",
     "text": "Aumentar a corrente dos contatos do relé"
    },
@@ -2797,10 +2801,6 @@
    {
     "id": "C",
     "text": "Servir como fusível do circuito"
-   },
-   {
-    "id": "D",
-    "text": "Absorver o pico de tensão (transiente) gerado ao desenergizar a bobina"
    }
   ],
   "correctOptionId": "D",
@@ -2858,10 +2858,6 @@
   "stem": "Motores elétricos de flap e de trim em aeronaves são, em geral, motores CC com:",
   "options": [
    {
-    "id": "A",
-    "text": "Limites de curso por interruptores (limit switches) e proteção contra sobrecarga"
-   },
-   {
     "id": "B",
     "text": "Operação contínua sem limites de curso"
    },
@@ -2872,6 +2868,10 @@
    {
     "id": "D",
     "text": "Escovas substituídas a cada voo"
+   },
+   {
+    "id": "A",
+    "text": "Limites de curso por interruptores (limit switches) e proteção contra sobrecarga"
    }
   ],
   "correctOptionId": "A",
@@ -2998,12 +2998,12 @@
     "text": "Verde na esquerda e vermelha na direita"
    },
    {
-    "id": "B",
-    "text": "Duas brancas nas pontas das asas"
-   },
-   {
     "id": "C",
     "text": "Vermelha na ponta da asa esquerda, verde na direita e branca na cauda"
+   },
+   {
+    "id": "B",
+    "text": "Duas brancas nas pontas das asas"
    },
    {
     "id": "D",
@@ -3069,16 +3069,16 @@
     "text": "Iluminar a pista durante o pouso"
    },
    {
+    "id": "D",
+    "text": "Aumentar a visibilidade da aeronave para reduzir risco de colisão"
+   },
+   {
     "id": "B",
     "text": "Indicar a quantidade de combustível"
    },
    {
     "id": "C",
     "text": "Substituir as luzes de navegação durante o dia"
-   },
-   {
-    "id": "D",
-    "text": "Aumentar a visibilidade da aeronave para reduzir risco de colisão"
    }
   ],
   "correctOptionId": "D",
@@ -3208,12 +3208,12 @@
     "text": "48 W"
    },
    {
-    "id": "B",
-    "text": "560 W"
-   },
-   {
     "id": "C",
     "text": "1,4 W"
+   },
+   {
+    "id": "B",
+    "text": "560 W"
    },
    {
     "id": "D",
@@ -3279,12 +3279,12 @@
     "text": "Maior consumo e vida útil menor"
    },
    {
-    "id": "B",
-    "text": "Impossibilidade de dimerização em qualquer caso"
-   },
-   {
     "id": "C",
     "text": "Menor consumo, maior vida útil e menor aquecimento"
+   },
+   {
+    "id": "B",
+    "text": "Impossibilidade de dimerização em qualquer caso"
    },
    {
     "id": "D",
@@ -3346,6 +3346,10 @@
   "stem": "Um motor de bomba elétrica de combustível que não gira, com tensão presente nos terminais, sugere investigação de:",
   "options": [
    {
+    "id": "D",
+    "text": "Circuito aberto interno (escovas, enrolamento) ou travamento mecânico do motor/bomba"
+   },
+   {
     "id": "A",
     "text": "Excesso de tensão no barramento"
    },
@@ -3356,10 +3360,6 @@
    {
     "id": "C",
     "text": "Blindagem do cabo de antena"
-   },
-   {
-    "id": "D",
-    "text": "Circuito aberto interno (escovas, enrolamento) ou travamento mecânico do motor/bomba"
    }
   ],
   "correctOptionId": "D",
@@ -3414,12 +3414,12 @@
   "stem": "O controle de velocidade de um motor CC de ventilador pode ser feito por:",
   "options": [
    {
-    "id": "A",
-    "text": "Variação da tensão aplicada (resistores, chaveamento ou controle eletrônico)"
-   },
-   {
     "id": "B",
     "text": "Troca da polaridade da bateria da aeronave"
+   },
+   {
+    "id": "A",
+    "text": "Variação da tensão aplicada (resistores, chaveamento ou controle eletrônico)"
    },
    {
     "id": "C",
@@ -3486,12 +3486,12 @@
     "text": "Sinalizar a posição da aeronave para o tráfego"
    },
    {
-    "id": "B",
-    "text": "Permitir à tripulação observar acúmulo de gelo nas superfícies durante voo noturno"
-   },
-   {
     "id": "C",
     "text": "Iluminar o compartimento de bagagem"
+   },
+   {
+    "id": "B",
+    "text": "Permitir à tripulação observar acúmulo de gelo nas superfícies durante voo noturno"
    },
    {
     "id": "D",
@@ -3561,12 +3561,12 @@
     "text": "Em paralelo, na função de resistência"
    },
    {
-    "id": "C",
-    "text": "Em paralelo com o ponto de medição, na escala/função adequada"
-   },
-   {
     "id": "D",
     "text": "Com as pontas curto-circuitadas para zerar o circuito"
+   },
+   {
+    "id": "C",
+    "text": "Em paralelo com o ponto de medição, na escala/função adequada"
    }
   ],
   "correctOptionId": "C",
@@ -3689,10 +3689,6 @@
   "stem": "Um teste de continuidade que indica resistência muito alta em um cabo que deveria ser contínuo sugere:",
   "options": [
    {
-    "id": "A",
-    "text": "Conexão deficiente, terminal oxidado ou condutor parcialmente partido"
-   },
-   {
     "id": "B",
     "text": "Funcionamento normal do cabo"
    },
@@ -3703,6 +3699,10 @@
    {
     "id": "D",
     "text": "Bateria com sobrecarga"
+   },
+   {
+    "id": "A",
+    "text": "Conexão deficiente, terminal oxidado ou condutor parcialmente partido"
    }
   ],
   "correctOptionId": "A",
@@ -3760,12 +3760,12 @@
   "stem": "O megôhmetro (megger) é empregado em manutenção elétrica para:",
   "options": [
    {
-    "id": "A",
-    "text": "Medir a corrente de partida do motor"
-   },
-   {
     "id": "B",
     "text": "Medir resistência de isolamento de enrolamentos e cabos aplicando tensão de ensaio especificada"
+   },
+   {
+    "id": "A",
+    "text": "Medir a corrente de partida do motor"
    },
    {
     "id": "C",
@@ -3839,12 +3839,12 @@
     "text": "Elevar a tensão de ensaio ao máximo do instrumento"
    },
    {
-    "id": "C",
-    "text": "Desconectar/isolar as unidades eletrônicas conforme o manual, pois a tensão de ensaio pode danificá-las"
-   },
-   {
     "id": "D",
     "text": "Conectar o megôhmetro ao barramento energizado"
+   },
+   {
+    "id": "C",
+    "text": "Desconectar/isolar as unidades eletrônicas conforme o manual, pois a tensão de ensaio pode danificá-las"
    }
   ],
   "correctOptionId": "C",
@@ -3910,12 +3910,12 @@
     "text": "Que o condutor está aberto"
    },
    {
-    "id": "C",
-    "text": "Que a bateria está carregada"
-   },
-   {
     "id": "D",
     "text": "Provável curto-circuito para a massa que deve ser localizado antes de energizar"
+   },
+   {
+    "id": "C",
+    "text": "Que a bateria está carregada"
    }
   ],
   "correctOptionId": "D",
@@ -4045,12 +4045,12 @@
     "text": "Apenas o funcionamento das luzes de cabine"
    },
    {
-    "id": "B",
-    "text": "Tensão regulada dentro dos limites, corrente de carga adequada e ausência de avisos de falha"
-   },
-   {
     "id": "C",
     "text": "A pintura da carcaça do gerador"
+   },
+   {
+    "id": "B",
+    "text": "Tensão regulada dentro dos limites, corrente de carga adequada e ausência de avisos de falha"
    },
    {
     "id": "D",
@@ -4180,6 +4180,10 @@
   "stem": "Um registro adequado de um teste elétrico executado deve incluir:",
   "options": [
    {
+    "id": "D",
+    "text": "Valores medidos, limites do manual, instrumento utilizado e identificação do executante"
+   },
+   {
     "id": "A",
     "text": "Apenas a assinatura do piloto"
    },
@@ -4190,10 +4194,6 @@
    {
     "id": "C",
     "text": "O número de passageiros do último voo"
-   },
-   {
-    "id": "D",
-    "text": "Valores medidos, limites do manual, instrumento utilizado e identificação do executante"
    }
   ],
   "correctOptionId": "D",

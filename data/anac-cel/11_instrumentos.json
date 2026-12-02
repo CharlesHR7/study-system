@@ -21,16 +21,16 @@
   "stem": "Qual instrumento utiliza as pressões do tubo de Pitot e das tomadas estáticas para indicar a velocidade da aeronave em relação ao ar?",
   "options": [
    {
-    "id": "A",
-    "text": "O velocímetro (indicador de velocidade aerodinâmica)"
-   },
-   {
     "id": "B",
     "text": "O altímetro"
    },
    {
     "id": "C",
     "text": "O variômetro"
+   },
+   {
+    "id": "A",
+    "text": "O velocímetro (indicador de velocidade aerodinâmica)"
    },
    {
     "id": "D",
@@ -96,12 +96,12 @@
     "text": "A pressão total do tubo de Pitot"
    },
    {
-    "id": "B",
-    "text": "A pressão estática do ar, comparada ao ajuste (QNH/QNE) selecionado pelo piloto"
-   },
-   {
     "id": "C",
     "text": "O sinal de GPS da aeronave"
+   },
+   {
+    "id": "B",
+    "text": "A pressão estática do ar, comparada ao ajuste (QNH/QNE) selecionado pelo piloto"
    },
    {
     "id": "D",
@@ -171,12 +171,12 @@
     "text": "A altitude em relação ao nível do mar"
    },
    {
-    "id": "C",
-    "text": "A razão de subida ou de descida da aeronave, normalmente em pés por minuto"
-   },
-   {
     "id": "D",
     "text": "A inclinação lateral (bank) da aeronave"
+   },
+   {
+    "id": "C",
+    "text": "A razão de subida ou de descida da aeronave, normalmente em pés por minuto"
    }
   ],
   "correctOptionId": "C",
@@ -234,6 +234,10 @@
   "stem": "Qual instrumento giroscópico apresenta ao piloto a atitude da aeronave em arfagem e rolamento por meio de um horizonte de referência?",
   "options": [
    {
+    "id": "D",
+    "text": "O horizonte artificial (indicador de atitude)"
+   },
+   {
     "id": "A",
     "text": "O giro direcional"
    },
@@ -244,10 +248,6 @@
    {
     "id": "C",
     "text": "A bússola magnética"
-   },
-   {
-    "id": "D",
-    "text": "O horizonte artificial (indicador de atitude)"
    }
   ],
   "correctOptionId": "D",
@@ -455,12 +455,12 @@
     "text": "Descongelar o para-brisa da cabine"
    },
    {
-    "id": "C",
-    "text": "Evitar a obstrução do tubo por gelo, que causaria indicações erradas de velocidade"
-   },
-   {
     "id": "D",
     "text": "Aumentar a pressão dinâmica em altitude"
+   },
+   {
+    "id": "C",
+    "text": "Evitar a obstrução do tubo por gelo, que causaria indicações erradas de velocidade"
    }
   ],
   "correctOptionId": "C",
@@ -522,16 +522,16 @@
     "text": "Maior que a real, com a aeronave mais baixa do que indica"
    },
    {
+    "id": "D",
+    "text": "Menor que a real: o altímetro 'atrasará', indicando que a aeronave está mais baixa do que está"
+   },
+   {
     "id": "B",
     "text": "Exatamente igual à real, pois o ajuste não afeta a leitura"
    },
    {
     "id": "C",
     "text": "Sempre igual à altitude GPS"
-   },
-   {
-    "id": "D",
-    "text": "Menor que a real: o altímetro 'atrasará', indicando que a aeronave está mais baixa do que está"
    }
   ],
   "correctOptionId": "D",
@@ -589,12 +589,12 @@
   "stem": "Com o tubo de Pitot totalmente obstruído (e o dreno também) durante a subida, mantida a tomada estática livre, o velocímetro tende a se comportar como:",
   "options": [
    {
-    "id": "A",
-    "text": "Um altímetro: a velocidade indicada aumenta na subida e diminui na descida, sem relação com a velocidade real"
-   },
-   {
     "id": "B",
     "text": "Um variômetro preciso"
+   },
+   {
+    "id": "A",
+    "text": "Um altímetro: a velocidade indicada aumenta na subida e diminui na descida, sem relação com a velocidade real"
    },
    {
     "id": "C",
@@ -739,12 +739,12 @@
     "text": "A pressão do óleo lubrificante"
    },
    {
-    "id": "C",
-    "text": "A rotação do motor, normalmente em RPM (e, em alguns painéis, em porcentagem)"
-   },
-   {
     "id": "D",
     "text": "O fluxo de combustível por hora"
+   },
+   {
+    "id": "C",
+    "text": "A rotação do motor, normalmente em RPM (e, em alguns painéis, em porcentagem)"
    }
   ],
   "correctOptionId": "C",
@@ -935,12 +935,12 @@
   "stem": "O fluxômetro (fuel flow) de uma aeronave com motor a pistão indica tipicamente:",
   "options": [
    {
-    "id": "A",
-    "text": "A quantidade total de combustível nos tanques"
-   },
-   {
     "id": "B",
     "text": "O consumo instantâneo de combustível, em galões ou litros por hora (ou pressão de combustível em sistemas simples)"
+   },
+   {
+    "id": "A",
+    "text": "A quantidade total de combustível nos tanques"
    },
    {
     "id": "C",
@@ -1011,12 +1011,12 @@
     "text": "A pressão atmosférica do aeródromo"
    },
    {
-    "id": "C",
-    "text": "A pressão absoluta no coletor de admissão, usada junto com o tacômetro para ajustar a potência"
-   },
-   {
     "id": "D",
     "text": "A pressão de combustível na linha do carburador"
+   },
+   {
+    "id": "C",
+    "text": "A pressão absoluta no coletor de admissão, usada junto com o tacômetro para ajustar a potência"
    }
   ],
   "correctOptionId": "C",
@@ -1075,16 +1075,16 @@
     "text": "A temperatura de entrada da turbina"
    },
    {
+    "id": "D",
+    "text": "A rotação do eixo/fan de baixa pressão, expressa em porcentagem da rotação de referência"
+   },
+   {
     "id": "B",
     "text": "O número de estágios do compressor"
    },
    {
     "id": "C",
     "text": "A pressão de descarga da bomba de combustível"
-   },
-   {
-    "id": "D",
-    "text": "A rotação do eixo/fan de baixa pressão, expressa em porcentagem da rotação de referência"
    }
   ],
   "correctOptionId": "D",
@@ -1139,12 +1139,12 @@
   "stem": "O torquímetro (torque) em um turboélice indica:",
   "options": [
    {
-    "id": "A",
-    "text": "A potência efetivamente entregue à hélice, em porcentagem de torque ou em unidades de torque"
-   },
-   {
     "id": "B",
     "text": "O torque de aperto dos parafusos do cubo da hélice"
+   },
+   {
+    "id": "A",
+    "text": "A potência efetivamente entregue à hélice, em porcentagem de torque ou em unidades de torque"
    },
    {
     "id": "C",
@@ -1211,16 +1211,16 @@
     "text": "Operação perfeitamente normal em cruzeiro"
    },
    {
-    "id": "B",
-    "text": "Que a geração não está suprindo as cargas e a bateria está sendo consumida — possível falha do alternador ou de seu regulador"
-   },
-   {
     "id": "C",
     "text": "Que a bateria está sendo sobrecarregada"
    },
    {
     "id": "D",
     "text": "Que o motor está com excesso de potência"
+   },
+   {
+    "id": "B",
+    "text": "Que a geração não está suprindo as cargas e a bateria está sendo consumida — possível falha do alternador ou de seu regulador"
    }
   ],
   "correctOptionId": "B",
@@ -1343,6 +1343,10 @@
   "stem": "Um motor apresenta EGT de um cilindro muito acima dos demais, com funcionamento áspero. A interpretação técnica mais provável é:",
   "options": [
    {
+    "id": "D",
+    "text": "Problema localizado naquele cilindro (injeção/bico, ignição ou válvula), e não um ajuste geral de mistura"
+   },
+   {
     "id": "A",
     "text": "Mistura geral excessivamente pobre para todos os cilindros"
    },
@@ -1353,10 +1357,6 @@
    {
     "id": "C",
     "text": "Indicação normal em qualquer regime de potência"
-   },
-   {
-    "id": "D",
-    "text": "Problema localizado naquele cilindro (injeção/bico, ignição ou válvula), e não um ajuste geral de mistura"
    }
   ],
   "correctOptionId": "D",
@@ -1411,16 +1411,16 @@
   "stem": "A bússola magnética da aeronave indica direção em relação a:",
   "options": [
    {
-    "id": "A",
-    "text": "O norte magnético da Terra"
-   },
-   {
     "id": "B",
     "text": "O norte verdadeiro (geográfico)"
    },
    {
     "id": "C",
     "text": "A proa verdadeira corrigida pelo GPS"
+   },
+   {
+    "id": "A",
+    "text": "O norte magnético da Terra"
    },
    {
     "id": "D",
@@ -1482,12 +1482,12 @@
   "stem": "O erro de desvio (deviation) da bússola é causado por:",
   "options": [
    {
-    "id": "A",
-    "text": "A inclinação do eixo da Terra"
-   },
-   {
     "id": "B",
     "text": "Campos magnéticos da própria aeronave (equipamentos elétricos, massas ferrosas), corrigido pela compensação e pela tabela de desvios"
+   },
+   {
+    "id": "A",
+    "text": "A inclinação do eixo da Terra"
    },
    {
     "id": "C",
@@ -1561,12 +1561,12 @@
     "text": "Indicar sempre o sul verdadeiro"
    },
    {
-    "id": "C",
-    "text": "Indicar uma curva para o norte ao acelerar e para o sul ao desacelerar (no hemisfério norte)"
-   },
-   {
     "id": "D",
     "text": "Perder totalmente o magnetismo"
+   },
+   {
+    "id": "C",
+    "text": "Indicar uma curva para o norte ao acelerar e para o sul ao desacelerar (no hemisfério norte)"
    }
   ],
   "correctOptionId": "C",
@@ -1628,16 +1628,16 @@
     "text": "Apenas a velocidade e a altitude"
    },
    {
+    "id": "D",
+    "text": "Proa (giro direcional), desvio de curso VOR/LOC, barra de planeio (glide slope) e informações de rumo em um único instrumento"
+   },
+   {
     "id": "B",
     "text": "Somente a temperatura e a pressão do óleo"
    },
    {
     "id": "C",
     "text": "A quantidade de combustível e o fluxo"
-   },
-   {
-    "id": "D",
-    "text": "Proa (giro direcional), desvio de curso VOR/LOC, barra de planeio (glide slope) e informações de rumo em um único instrumento"
    }
   ],
   "correctOptionId": "D",
@@ -1692,12 +1692,12 @@
   "stem": "O RMI (Radio Magnetic Indicator) combina bússola com ponteiros que apontam para:",
   "options": [
    {
-    "id": "A",
-    "text": "Estações VOR e NDB (ADF) selecionadas, mostrando marcações magnéticas diretamente"
-   },
-   {
     "id": "B",
     "text": "A posição do sol e da lua"
+   },
+   {
+    "id": "A",
+    "text": "Estações VOR e NDB (ADF) selecionadas, mostrando marcações magnéticas diretamente"
    },
    {
     "id": "C",
@@ -1760,12 +1760,12 @@
   "stem": "Em painéis modernos (glass cockpit/EFIS), qual é a vantagem de segurança ao se manter instrumentos standby (reserva)?",
   "options": [
    {
-    "id": "A",
-    "text": "Eliminar a necessidade de bússola magnética"
-   },
-   {
     "id": "B",
     "text": "Manter atitude, velocidade e altitude disponíveis mesmo com falha dos displays principais ou de sua alimentação"
+   },
+   {
+    "id": "A",
+    "text": "Eliminar a necessidade de bússola magnética"
    },
    {
     "id": "C",
@@ -1839,12 +1839,12 @@
     "text": "A velocidade de subida em pés por minuto"
    },
    {
-    "id": "C",
-    "text": "A aceleração da aeronave em múltiplos da gravidade (g), relevante em manobras e turbulência"
-   },
-   {
     "id": "D",
     "text": "A carga elétrica total do barramento"
+   },
+   {
+    "id": "C",
+    "text": "A aceleração da aeronave em múltiplos da gravidade (g), relevante em manobras e turbulência"
    }
   ],
   "correctOptionId": "C",
@@ -1902,6 +1902,10 @@
   "stem": "Qual informação o indicador de temperatura do ar externo (OAT) fornece ao voo e à manutenção?",
   "options": [
    {
+    "id": "D",
+    "text": "A temperatura do ar fora da aeronave, usada em cálculos de desempenho, densidade e risco de gelo"
+   },
+   {
     "id": "A",
     "text": "A temperatura da cabine de passageiros"
    },
@@ -1912,10 +1916,6 @@
    {
     "id": "C",
     "text": "A temperatura dos gases de escapamento"
-   },
-   {
-    "id": "D",
-    "text": "A temperatura do ar fora da aeronave, usada em cálculos de desempenho, densidade e risco de gelo"
    }
   ],
   "correctOptionId": "D",
@@ -1973,16 +1973,16 @@
   "stem": "Após um pouso brusco com suspeita de fator de carga excessivo, qual registro de instrumento orienta a inspeção estrutural?",
   "options": [
    {
-    "id": "A",
-    "text": "Os ponteiros de máxima/mínima do acelerômetro (g-meter), quando instalado, comparados aos limites do manual"
-   },
-   {
     "id": "B",
     "text": "A leitura máxima do fluxômetro"
    },
    {
     "id": "C",
     "text": "O totalizador do horímetro"
+   },
+   {
+    "id": "A",
+    "text": "Os ponteiros de máxima/mínima do acelerômetro (g-meter), quando instalado, comparados aos limites do manual"
    },
    {
     "id": "D",
@@ -2112,16 +2112,16 @@
   "stem": "No mostrador de um instrumento de motor, o arco verde representa:",
   "options": [
    {
+    "id": "C",
+    "text": "A faixa normal de operação do parâmetro"
+   },
+   {
     "id": "A",
     "text": "A faixa de operação proibida"
    },
    {
     "id": "B",
     "text": "A faixa de precaução temporária"
-   },
-   {
-    "id": "C",
-    "text": "A faixa normal de operação do parâmetro"
    },
    {
     "id": "D",
@@ -2191,12 +2191,12 @@
     "text": "A velocidade normal de cruzeiro econômico"
    },
    {
-    "id": "C",
-    "text": "A velocidade mínima de controle com um motor inoperante"
-   },
-   {
     "id": "D",
     "text": "A velocidade que nunca deve ser excedida (VNE)"
+   },
+   {
+    "id": "C",
+    "text": "A velocidade mínima de controle com um motor inoperante"
    }
   ],
   "correctOptionId": "D",
@@ -2254,16 +2254,16 @@
   "stem": "O arco amarelo em um instrumento indica:",
   "options": [
    {
-    "id": "A",
-    "text": "Faixa de precaução: operação permitida apenas com cautela e, em alguns casos, por tempo limitado ou em ar calmo"
-   },
-   {
     "id": "B",
     "text": "Faixa normal de operação contínua"
    },
    {
     "id": "C",
     "text": "Faixa proibida em qualquer circunstância"
+   },
+   {
+    "id": "A",
+    "text": "Faixa de precaução: operação permitida apenas com cautela e, em alguns casos, por tempo limitado ou em ar calmo"
    },
    {
     "id": "D",
@@ -2329,12 +2329,12 @@
     "text": "Calibrar a bússola magnética"
    },
    {
-    "id": "B",
-    "text": "Verificar se não há vazamentos que causem erros de indicação em altímetro, velocímetro e variômetro"
-   },
-   {
     "id": "C",
     "text": "Testar a pressão dos pneus do trem"
+   },
+   {
+    "id": "B",
+    "text": "Verificar se não há vazamentos que causem erros de indicação em altímetro, velocímetro e variômetro"
    },
    {
     "id": "D",
@@ -2404,12 +2404,12 @@
     "text": "Pintar a nova escala com as cores do instrumento antigo"
    },
    {
-    "id": "C",
-    "text": "Executar teste de vazamento do sistema estático e verificação funcional/calibração conforme o manual, registrando o serviço"
-   },
-   {
     "id": "D",
     "text": "Dispensar registros por se tratar de peça nova"
+   },
+   {
+    "id": "C",
+    "text": "Executar teste de vazamento do sistema estático e verificação funcional/calibração conforme o manual, registrando o serviço"
    }
   ],
   "correctOptionId": "C",
@@ -2471,16 +2471,16 @@
     "text": "O ponteiro está descalibrado internamente"
    },
    {
+    "id": "D",
+    "text": "O observador lê o ponteiro de um ângulo lateral, deslocando a leitura aparente"
+   },
+   {
     "id": "B",
     "text": "A iluminação do painel está apagada"
    },
    {
     "id": "C",
     "text": "O instrumento está instalado de cabeça para baixo"
-   },
-   {
-    "id": "D",
-    "text": "O observador lê o ponteiro de um ângulo lateral, deslocando a leitura aparente"
    }
   ],
   "correctOptionId": "D",
@@ -2610,12 +2610,12 @@
     "text": "Aumentar o magnetismo da agulha"
    },
    {
-    "id": "B",
-    "text": "Medir e minimizar os desvios magnéticos, gerando/atualizando o cartão de correções da bússola"
-   },
-   {
     "id": "C",
     "text": "Alinhar a bússola com o norte verdadeiro sem correções"
+   },
+   {
+    "id": "B",
+    "text": "Medir e minimizar os desvios magnéticos, gerando/atualizando o cartão de correções da bússola"
    },
    {
     "id": "D",

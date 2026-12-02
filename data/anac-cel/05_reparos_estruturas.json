@@ -21,10 +21,6 @@
   "stem": "Como se classifica um dano que pode ser reparado com remendo simples, sem cálculo estrutural complexo e sem afetar limites de operação, conforme o manual estrutural?",
   "options": [
    {
-    "id": "A",
-    "text": "Dano reparável como reparo menor: reparo simples, executado por procedimento do SRM, cujo efeito não altera limites de operação nem qualidades de aeronavegabilidade"
-   },
-   {
     "id": "B",
     "text": "Dano maior, que sempre exige projeto aprovado pela autoridade"
    },
@@ -35,6 +31,10 @@
    {
     "id": "D",
     "text": "Dano que obriga a retirada definitiva da aeronave de serviço"
+   },
+   {
+    "id": "A",
+    "text": "Dano reparável como reparo menor: reparo simples, executado por procedimento do SRM, cujo efeito não altera limites de operação nem qualidades de aeronavegabilidade"
    }
   ],
   "correctOptionId": "A",
@@ -164,12 +164,12 @@
     "text": "Apenas a cor da pintura sobre o amassado"
    },
    {
-    "id": "B",
-    "text": "Somente o comprimento, ignorando a profundidade"
-   },
-   {
     "id": "C",
     "text": "Profundidade, largura/comprimento e a relação entre profundidade e largura, além da distância a reforços e fixadores"
+   },
+   {
+    "id": "B",
+    "text": "Somente o comprimento, ignorando a profundidade"
    },
    {
     "id": "D",
@@ -239,12 +239,12 @@
     "text": "Risco superficial apenas no primer"
    },
    {
-    "id": "C",
-    "text": "Poeira acumulada sobre a área danificada"
-   },
-   {
     "id": "D",
     "text": "Presença de trinca no fundo do amassado ou vinco agudo (sharp crease) no material"
+   },
+   {
+    "id": "C",
+    "text": "Poeira acumulada sobre a área danificada"
    }
   ],
   "correctOptionId": "D",
@@ -302,12 +302,12 @@
   "stem": "Por que a corrosão intergranular (exfoliação) é considerada mais grave que a corrosão superficial?",
   "options": [
    {
-    "id": "A",
-    "text": "Porque ela avança entre os grãos e levanta camadas do material, destruindo a seção resistente por dentro, às vezes com pouco sinal externo"
-   },
-   {
     "id": "B",
     "text": "Porque ela só altera a cor da chapa"
+   },
+   {
+    "id": "A",
+    "text": "Porque ela avança entre os grãos e levanta camadas do material, destruindo a seção resistente por dentro, às vezes com pouco sinal externo"
    },
    {
     "id": "C",
@@ -373,12 +373,12 @@
   "stem": "Após remover corrosão por lixamento, o que determina se a peça pode continuar em serviço?",
   "options": [
    {
-    "id": "A",
-    "text": "A aparência brilhante da superfície lixada"
-   },
-   {
     "id": "B",
     "text": "A espessura remanescente medida, comparada ao limite mínimo permitido pelo manual para aquela área"
+   },
+   {
+    "id": "A",
+    "text": "A aparência brilhante da superfície lixada"
    },
    {
     "id": "C",
@@ -515,6 +515,10 @@
   "stem": "Um dano ultrapassa todos os limites de dano permitido do SRM em uma longarina. Qual é a conduta correta?",
   "options": [
    {
+    "id": "D",
+    "text": "Substituir o componente ou executar reparo com dados técnicos aprovados (engenharia/autoridade), nunca improvisar um remendo"
+   },
+   {
     "id": "A",
     "text": "Aplicar um remendo qualquer e liberar a aeronave"
    },
@@ -525,10 +529,6 @@
    {
     "id": "C",
     "text": "Reduzir apenas o peso da aeronave e continuar voando"
-   },
-   {
-    "id": "D",
-    "text": "Substituir o componente ou executar reparo com dados técnicos aprovados (engenharia/autoridade), nunca improvisar um remendo"
    }
   ],
   "correctOptionId": "D",
@@ -657,12 +657,12 @@
   "stem": "Qual instrumento é adequado para medir a profundidade de um amassado ou de uma depressão de corrosão?",
   "options": [
    {
-    "id": "A",
-    "text": "Torquímetro de estalo"
-   },
-   {
     "id": "B",
     "text": "Medidor de profundidade (depth gauge) ou relógio comparador com base de apoio"
+   },
+   {
+    "id": "A",
+    "text": "Torquímetro de estalo"
    },
    {
     "id": "C",
@@ -725,16 +725,16 @@
   "stem": "Antes de classificar um dano, por que a área deve ser limpa e, se necessário, ter a pintura removida localmente?",
   "options": [
    {
+    "id": "C",
+    "text": "Porque sujeira e pintura escondem trincas, corrosão e a real extensão do dano, levando a classificação errada"
+   },
+   {
     "id": "A",
     "text": "Apenas para o reparo ficar mais bonito"
    },
    {
     "id": "B",
     "text": "Porque a pintura impede o uso de rebites novos"
-   },
-   {
-    "id": "C",
-    "text": "Porque sujeira e pintura escondem trincas, corrosão e a real extensão do dano, levando a classificação errada"
    },
    {
     "id": "D",
@@ -800,16 +800,16 @@
     "text": "Dano sempre negligenciável, pois é só um risco"
    },
    {
+    "id": "D",
+    "text": "Dano potencialmente crítico: o risco é um concentrador de tensões e deve ser avaliado pelos limites do manual, podendo exigir reparo"
+   },
+   {
     "id": "B",
     "text": "Problema exclusivamente cosmético"
    },
    {
     "id": "C",
     "text": "Defeito que se resolve com polimento agressivo sem medir nada"
-   },
-   {
-    "id": "D",
-    "text": "Dano potencialmente crítico: o risco é um concentrador de tensões e deve ser avaliado pelos limites do manual, podendo exigir reparo"
    }
   ],
   "correctOptionId": "D",
@@ -867,12 +867,12 @@
   "stem": "Qual é a distância mínima de borda usual para rebites em chapa de aeronave (distância do centro do furo à borda)?",
   "options": [
    {
-    "id": "A",
-    "text": "2 vezes o diâmetro do rebite (2D)"
-   },
-   {
     "id": "B",
     "text": "0,5 vez o diâmetro do rebite"
+   },
+   {
+    "id": "A",
+    "text": "2 vezes o diâmetro do rebite (2D)"
    },
    {
     "id": "C",
@@ -1017,12 +1017,12 @@
     "text": "Ser sempre de aço inoxidável temperado"
    },
    {
-    "id": "C",
-    "text": "Cabeça arredondada universal, usada onde não é exigida superfície flush (aerodinâmica)"
-   },
-   {
     "id": "D",
     "text": "Não possuir cabeça formada em fábrica"
+   },
+   {
+    "id": "C",
+    "text": "Cabeça arredondada universal, usada onde não é exigida superfície flush (aerodinâmica)"
    }
   ],
   "correctOptionId": "C",
@@ -1151,10 +1151,6 @@
   "stem": "Qual ferramenta apoia a cauda do rebite durante a cravação manual/pneumática, absorvendo o impacto do martelete?",
   "options": [
    {
-    "id": "A",
-    "text": "A barra de reação (bucking bar), de massa e formato adequados ao acesso"
-   },
-   {
     "id": "B",
     "text": "O alicate de cravação de terminais"
    },
@@ -1165,6 +1161,10 @@
    {
     "id": "D",
     "text": "O sargento de fixação das chapas"
+   },
+   {
+    "id": "A",
+    "text": "A barra de reação (bucking bar), de massa e formato adequados ao acesso"
    }
   ],
   "correctOptionId": "A",
@@ -1226,16 +1226,16 @@
     "text": "Diâmetro de 3D e altura de 2D"
    },
    {
-    "id": "B",
-    "text": "Diâmetro de aproximadamente 1,5D e altura de aproximadamente 0,5D"
-   },
-   {
     "id": "C",
     "text": "Diâmetro igual ao da cabeça de fábrica e altura zero"
    },
    {
     "id": "D",
     "text": "Diâmetro de 0,5D e altura de 1,5D"
+   },
+   {
+    "id": "B",
+    "text": "Diâmetro de aproximadamente 1,5D e altura de aproximadamente 0,5D"
    }
   ],
   "correctOptionId": "B",
@@ -1435,12 +1435,12 @@
   "stem": "Por que furos para rebites flush (escareados) em chapas finas usam 'dimple' (estampagem) em vez de escareação por corte?",
   "options": [
    {
-    "id": "A",
-    "text": "Porque a chapa fina não tem espessura para o corte do escareado sem enfraquecer a seção; o dimple forma o alojamento sem remover material"
-   },
-   {
     "id": "B",
     "text": "Porque o dimple é apenas decorativo"
+   },
+   {
+    "id": "A",
+    "text": "Porque a chapa fina não tem espessura para o corte do escareado sem enfraquecer a seção; o dimple forma o alojamento sem remover material"
    },
    {
     "id": "C",
@@ -1510,12 +1510,12 @@
     "text": "Aumento da resistência da junta"
    },
    {
-    "id": "B",
-    "text": "Marca em meia-lua ('smiley') na chapa ao redor da cabeça, com dano ao revestimento"
-   },
-   {
     "id": "C",
     "text": "Selagem automática do furo"
+   },
+   {
+    "id": "B",
+    "text": "Marca em meia-lua ('smiley') na chapa ao redor da cabeça, com dano ao revestimento"
    },
    {
     "id": "D",
@@ -1648,6 +1648,10 @@
   "stem": "Qual é a função das pinças de chapa (clecos) durante a montagem de um remendo?",
   "options": [
    {
+    "id": "D",
+    "text": "Manter as chapas alinhadas e firmes, ocupando temporariamente os furos enquanto os demais são furados e depois rebitados"
+   },
+   {
     "id": "A",
     "text": "Substituir definitivamente os rebites em áreas pouco carregadas"
    },
@@ -1658,10 +1662,6 @@
    {
     "id": "C",
     "text": "Cortar o excesso da cauda dos rebites"
-   },
-   {
-    "id": "D",
-    "text": "Manter as chapas alinhadas e firmes, ocupando temporariamente os furos enquanto os demais são furados e depois rebitados"
    }
   ],
   "correctOptionId": "D",
@@ -1794,16 +1794,16 @@
     "text": "Apenas para facilitar o corte com tesoura de chapa"
    },
    {
-    "id": "B",
-    "text": "Para evitar concentração de tensões nos cantos vivos, que iniciariam trincas de fadiga"
-   },
-   {
     "id": "C",
     "text": "Para reduzir o peso do remendo"
    },
    {
     "id": "D",
     "text": "Porque cantos vivos são proibidos por estética"
+   },
+   {
+    "id": "B",
+    "text": "Para evitar concentração de tensões nos cantos vivos, que iniciariam trincas de fadiga"
    }
   ],
   "correctOptionId": "B",
@@ -1861,16 +1861,16 @@
   "stem": "Em um remendo sobreposto (lap patch) simples em área não pressurizada, a chapa do remendo deve ter espessura:",
   "options": [
    {
+    "id": "C",
+    "text": "Igual ou uma bitola (gauge) acima da chapa original, conforme o manual"
+   },
+   {
     "id": "A",
     "text": "Sempre a metade da chapa original"
    },
    {
     "id": "B",
     "text": "Qualquer espessura disponível na oficina"
-   },
-   {
-    "id": "C",
-    "text": "Igual ou uma bitola (gauge) acima da chapa original, conforme o manual"
    },
    {
     "id": "D",
@@ -1936,16 +1936,16 @@
     "text": "Recorte quadrado com cantos bem vivos, mais fácil de medir"
    },
    {
+    "id": "D",
+    "text": "Recorte circular ou oval com bordas lisas, porque distribui as tensões sem cantos concentradores"
+   },
+   {
     "id": "B",
     "text": "Recorte triangular apontando para a área de maior tensão"
    },
    {
     "id": "C",
     "text": "Manter o dano e cobrir sem recortar"
-   },
-   {
-    "id": "D",
-    "text": "Recorte circular ou oval com bordas lisas, porque distribui as tensões sem cantos concentradores"
    }
   ],
   "correctOptionId": "D",
@@ -2003,16 +2003,16 @@
   "stem": "Um remendo retangular externo terá 120 mm × 80 mm. Qual é sua área e por que esse valor interessa ao cálculo do reparo?",
   "options": [
    {
-    "id": "A",
-    "text": "9.600 mm² (120 × 80) — a área define o material a cortar e entra na verificação de seção resistente e do número de fixadores do perímetro"
-   },
-   {
     "id": "B",
     "text": "9.600 cm², sem utilidade prática no reparo"
    },
    {
     "id": "C",
     "text": "960 mm², resultado de somar os lados"
+   },
+   {
+    "id": "A",
+    "text": "9.600 mm² (120 × 80) — a área define o material a cortar e entra na verificação de seção resistente e do número de fixadores do perímetro"
    },
    {
     "id": "D",
@@ -2142,16 +2142,16 @@
   "stem": "O que é um doubler em um reparo estrutural?",
   "options": [
    {
+    "id": "C",
+    "text": "Uma chapa de reforço adicionada sobre (ou sob) a chapa original para restaurar ou aumentar a seção resistente local"
+   },
+   {
     "id": "A",
     "text": "Um segundo piloto a bordo durante o teste do reparo"
    },
    {
     "id": "B",
     "text": "Uma ferramenta de dobra dupla"
-   },
-   {
-    "id": "C",
-    "text": "Uma chapa de reforço adicionada sobre (ou sob) a chapa original para restaurar ou aumentar a seção resistente local"
    },
    {
     "id": "D",
@@ -2284,12 +2284,12 @@
   "stem": "Qual é a função do selante (sealant) aplicado entre o remendo e a chapa original?",
   "options": [
    {
-    "id": "A",
-    "text": "Impedir a entrada de umidade na junta (proteção contra corrosão) e, em áreas pressurizadas/tanques, garantir a vedação"
-   },
-   {
     "id": "B",
     "text": "Substituir os rebites na resistência da junta"
+   },
+   {
+    "id": "A",
+    "text": "Impedir a entrada de umidade na junta (proteção contra corrosão) e, em áreas pressurizadas/tanques, garantir a vedação"
    },
    {
     "id": "C",
@@ -2359,16 +2359,16 @@
     "text": "Apenas por adesivo estrutural caseiro"
    },
    {
-    "id": "B",
-    "text": "Por uma chapa de apoio (splice/doubler interno) que une o remendo ao revestimento ao redor, rebitada a ambos"
-   },
-   {
     "id": "C",
     "text": "Por pressão do ar em voo, sem fixadores"
    },
    {
     "id": "D",
     "text": "Soldada diretamente nas bordas do recorte em alumínio tratado"
+   },
+   {
+    "id": "B",
+    "text": "Por uma chapa de apoio (splice/doubler interno) que une o remendo ao revestimento ao redor, rebitada a ambos"
    }
   ],
   "correctOptionId": "B",
@@ -2501,16 +2501,16 @@
     "text": "Medir apenas o peso do remendo pronto"
    },
    {
+    "id": "D",
+    "text": "Conferir se a seção líquida do remendo (descontados os furos) é pelo menos igual à seção original removida"
+   },
+   {
     "id": "B",
     "text": "Comparar a cor do remendo com a da fuselagem"
    },
    {
     "id": "C",
     "text": "Contar os rebites sem considerar o diâmetro"
-   },
-   {
-    "id": "D",
-    "text": "Conferir se a seção líquida do remendo (descontados os furos) é pelo menos igual à seção original removida"
    }
   ],
   "correctOptionId": "D",
@@ -2568,16 +2568,16 @@
   "stem": "Por que existe um raio mínimo de dobra para cada liga e espessura de chapa?",
   "options": [
    {
-    "id": "A",
-    "text": "Porque dobrar abaixo desse raio estica demais as fibras externas e trinca o material na dobra"
-   },
-   {
     "id": "B",
     "text": "Porque raios menores deixam a peça mais leve"
    },
    {
     "id": "C",
     "text": "Porque a dobradeira não consegue fazer raios pequenos"
+   },
+   {
+    "id": "A",
+    "text": "Porque dobrar abaixo desse raio estica demais as fibras externas e trinca o material na dobra"
    },
    {
     "id": "D",
@@ -2639,12 +2639,12 @@
   "stem": "O que é o retorno elástico (springback) na conformação de chapas?",
   "options": [
    {
-    "id": "A",
-    "text": "A quebra da chapa durante a dobra"
-   },
-   {
     "id": "B",
     "text": "A tendência de a chapa abrir parcialmente o ângulo após a dobra, por recuperação elástica do material"
+   },
+   {
+    "id": "A",
+    "text": "A quebra da chapa durante a dobra"
    },
    {
     "id": "C",
@@ -2781,6 +2781,10 @@
   "stem": "O que é a tolerância de dobra (bend allowance)?",
   "options": [
    {
+    "id": "D",
+    "text": "O comprimento de material consumido na região curva da dobra, usado para calcular o comprimento plano da peça"
+   },
+   {
     "id": "A",
     "text": "A folga entre a chapa e a ferramenta da dobradeira"
    },
@@ -2791,10 +2795,6 @@
    {
     "id": "C",
     "text": "A espessura extra deixada para lixamento"
-   },
-   {
-    "id": "D",
-    "text": "O comprimento de material consumido na região curva da dobra, usado para calcular o comprimento plano da peça"
    }
   ],
   "correctOptionId": "D",
@@ -2852,16 +2852,16 @@
   "stem": "Uma chapa será dobrada a 90° com raio interno de 5 mm e espessura de 1,6 mm. Usando fator K = 0,5 (eixo neutro no meio da espessura), qual é, aproximadamente, o bend allowance? Considere π/2 ≈ 1,57.",
   "options": [
    {
-    "id": "A",
-    "text": "Cerca de 9,1 mm — cálculo: raio neutro = 5 + 0,5 × 1,6 = 5,8 mm; BA = 1,57 × 5,8 ≈ 9,1 mm"
-   },
-   {
     "id": "B",
     "text": "Cerca de 2,5 mm — usando apenas a espessura no cálculo"
    },
    {
     "id": "C",
     "text": "Cerca de 25 mm — somando raio e ângulo sem converter"
+   },
+   {
+    "id": "A",
+    "text": "Cerca de 9,1 mm — cálculo: raio neutro = 5 + 0,5 × 1,6 = 5,8 mm; BA = 1,57 × 5,8 ≈ 9,1 mm"
    },
    {
     "id": "D",
@@ -2927,16 +2927,16 @@
     "text": "Endurecer a chapa ao máximo antes de dobrar"
    },
    {
-    "id": "B",
-    "text": "Amolecer temporariamente o material (têmpera O), aumentando a ductilidade para a conformação, com tratamento posterior quando exigido"
-   },
-   {
     "id": "C",
     "text": "Remover a pintura da superfície"
    },
    {
     "id": "D",
     "text": "Aumentar a resistência à corrosão de forma permanente"
+   },
+   {
+    "id": "B",
+    "text": "Amolecer temporariamente o material (têmpera O), aumentando a ductilidade para a conformação, com tratamento posterior quando exigido"
    }
   ],
   "correctOptionId": "B",
@@ -3069,16 +3069,16 @@
     "text": "Estirar o máximo possível em um único golpe"
    },
    {
+    "id": "D",
+    "text": "Controlar o alongamento dentro do limite da liga e lubrificar/apoiar corretamente a chapa sobre a forma"
+   },
+   {
     "id": "B",
     "text": "Aquecer a chapa até o ponto de fusão"
    },
    {
     "id": "C",
     "text": "Usar sempre chapas mais finas que o especificado"
-   },
-   {
-    "id": "D",
-    "text": "Controlar o alongamento dentro do limite da liga e lubrificar/apoiar corretamente a chapa sobre a forma"
    }
   ],
   "correctOptionId": "D",
@@ -3286,12 +3286,12 @@
     "text": "A folga deixada entre duas chapas sobrepostas"
    },
    {
-    "id": "C",
-    "text": "A distância do ponto de tangência da dobra à linha de moldura (interseção dos planos das abas), igual a raio interno + espessura para 90°"
-   },
-   {
     "id": "D",
     "text": "O nome da ferramenta de dobra manual"
+   },
+   {
+    "id": "C",
+    "text": "A distância do ponto de tangência da dobra à linha de moldura (interseção dos planos das abas), igual a raio interno + espessura para 90°"
    }
   ],
   "correctOptionId": "C",
@@ -3357,12 +3357,12 @@
     "text": "São parafusos comuns de fenda usados em painéis internos"
    },
    {
-    "id": "C",
-    "text": "São fixadores adesivos sem parte metálica"
-   },
-   {
     "id": "D",
     "text": "São pinos de tolerância estreita instalados com colar (collar) que se rompe no torque correto, garantindo aperto controlado sem torquímetro"
+   },
+   {
+    "id": "C",
+    "text": "São fixadores adesivos sem parte metálica"
    }
   ],
   "correctOptionId": "D",
@@ -3495,12 +3495,12 @@
     "text": "Porque elas enferrujam em contato com alumínio"
    },
    {
-    "id": "B",
-    "text": "Porque o elemento de travamento perde eficiência após o uso e há limite de temperatura para o nylon, proibindo seu uso em áreas quentes"
-   },
-   {
     "id": "C",
     "text": "Porque só podem ser usadas uma única vez em toda a história da aeronave, sem exceção prevista"
+   },
+   {
+    "id": "B",
+    "text": "Porque o elemento de travamento perde eficiência após o uso e há limite de temperatura para o nylon, proibindo seu uso em áreas quentes"
    },
    {
     "id": "D",
@@ -3559,16 +3559,16 @@
   "stem": "Qual é a identificação de um parafuso estrutural de aço de alta resistência pela cabeça?",
   "options": [
    {
+    "id": "C",
+    "text": "Marcações em relevo na cabeça (ex.: triângulo ou códigos do fabricante/especificação), diferentes da cabeça lisa do parafuso comum"
+   },
+   {
     "id": "A",
     "text": "A cabeça é sempre pintada de vermelho"
    },
    {
     "id": "B",
     "text": "Não há nenhuma marcação em parafusos aeronáuticos"
-   },
-   {
-    "id": "C",
-    "text": "Marcações em relevo na cabeça (ex.: triângulo ou códigos do fabricante/especificação), diferentes da cabeça lisa do parafuso comum"
    },
    {
     "id": "D",
@@ -3631,16 +3631,16 @@
     "text": "A rosca deve ficar dentro do furo das chapas para travar melhor"
    },
    {
+    "id": "D",
+    "text": "A parte lisa (sem rosca) deve atravessar as peças unidas, com a rosca atuando só na porca, e sobra de 1 a 2 fios além da porca após o aperto"
+   },
+   {
     "id": "B",
     "text": "O parafuso deve sobrar pelo menos 10 mm além da porca"
    },
    {
     "id": "C",
     "text": "O comprimento não importa, desde que a porca rosqueie"
-   },
-   {
-    "id": "D",
-    "text": "A parte lisa (sem rosca) deve atravessar as peças unidas, com a rosca atuando só na porca, e sobra de 1 a 2 fios além da porca após o aperto"
    }
   ],
   "correctOptionId": "D",
@@ -3698,16 +3698,16 @@
   "stem": "Qual é a função da arruela (washer) sob a porca em uma junta parafusada?",
   "options": [
    {
-    "id": "A",
-    "text": "Distribuir a carga de aperto, proteger a superfície e, quando aplicável, dar a espessura de ajuste do grip"
-   },
-   {
     "id": "B",
     "text": "Substituir a porca em juntas pouco carregadas"
    },
    {
     "id": "C",
     "text": "Aumentar o torque aplicado sem limite"
+   },
+   {
+    "id": "A",
+    "text": "Distribuir a carga de aperto, proteger a superfície e, quando aplicável, dar a espessura de ajuste do grip"
    },
    {
     "id": "D",
@@ -3766,12 +3766,12 @@
   "stem": "Por que parafusos de tolerância estreita (close tolerance) são exigidos em certos encaixes estruturais?",
   "options": [
    {
-    "id": "A",
-    "text": "Porque são mais baratos que os parafusos comuns"
-   },
-   {
     "id": "B",
     "text": "Porque o ajuste quase sem folga no furo distribui a carga uniformemente e evita movimento da junta sob carga cíclica"
+   },
+   {
+    "id": "A",
+    "text": "Porque são mais baratos que os parafusos comuns"
    },
    {
     "id": "C",
@@ -3845,12 +3845,12 @@
     "text": "Somente parafusos de motor, nunca os de estrutura"
    },
    {
-    "id": "C",
-    "text": "A exigência do manual para aquele fixador, sempre que a perda do aperto comprometeria a segurança ou a função da junta"
-   },
-   {
     "id": "D",
     "text": "Nenhum parafuso aeronáutico precisa de travamento"
+   },
+   {
+    "id": "C",
+    "text": "A exigência do manual para aquele fixador, sempre que a perda do aperto comprometeria a segurança ou a função da junta"
    }
   ],
   "correctOptionId": "C",
@@ -3976,10 +3976,6 @@
   "stem": "Qual cuidado é essencial ao apertar fixadores em chapa de alumínio com torquímetro?",
   "options": [
    {
-    "id": "A",
-    "text": "Respeitar o torque especificado: torque excessivo esmaga a chapa e deforma o furo; torque insuficiente deixa a junta trabalhar e fadigar"
-   },
-   {
     "id": "B",
     "text": "Apertar sempre no máximo que a ferramenta alcança"
    },
@@ -3990,6 +3986,10 @@
    {
     "id": "D",
     "text": "Dispensar o torquímetro em juntas estruturais"
+   },
+   {
+    "id": "A",
+    "text": "Respeitar o torque especificado: torque excessivo esmaga a chapa e deforma o furo; torque insuficiente deixa a junta trabalhar e fadigar"
    }
   ],
   "correctOptionId": "A",
@@ -4115,16 +4115,16 @@
   "stem": "Qual é o primeiro critério de aceitação de um reparo estrutural concluído?",
   "options": [
    {
+    "id": "C",
+    "text": "Conformidade com os dados técnicos aprovados (manual/projeto): materiais, espessuras, fixadores, passo e distâncias conforme especificados"
+   },
+   {
     "id": "A",
     "text": "A aparência da pintura aplicada sobre o reparo"
    },
    {
     "id": "B",
     "text": "O tempo recorde em que o reparo foi executado"
-   },
-   {
-    "id": "C",
-    "text": "Conformidade com os dados técnicos aprovados (manual/projeto): materiais, espessuras, fixadores, passo e distâncias conforme especificados"
    },
    {
     "id": "D",
@@ -4194,12 +4194,12 @@
     "text": "Rebite alinhado com os demais da fileira"
    },
    {
-    "id": "C",
-    "text": "Cabeça com diâmetro próximo de 1,5D"
-   },
-   {
     "id": "D",
     "text": "Cabeça formada fora das dimensões de referência (muito baixa, muito alta, inclinada ou com a chapa marcada)"
+   },
+   {
+    "id": "C",
+    "text": "Cabeça com diâmetro próximo de 1,5D"
    }
   ],
   "correctOptionId": "D",
@@ -4257,12 +4257,12 @@
   "stem": "Por que o reparo deve ser inspecionado também pelo lado interno (quando acessível) e não só pelo externo?",
   "options": [
    {
-    "id": "A",
-    "text": "Porque defeitos como cabeça malformada, chapa trincada e corrosão sem proteção aparecem no lado de dentro da junta"
-   },
-   {
     "id": "B",
     "text": "Porque a pintura interna é mais importante que a externa"
+   },
+   {
+    "id": "A",
+    "text": "Porque defeitos como cabeça malformada, chapa trincada e corrosão sem proteção aparecem no lado de dentro da junta"
    },
    {
     "id": "C",
@@ -4332,16 +4332,16 @@
     "text": "Apenas uma demão de tinta decorativa da cor da aeronave"
    },
    {
-    "id": "B",
-    "text": "Aplicação de primer/proteção anticorrosiva e selante nas interfaces, conforme especificado"
-   },
-   {
     "id": "C",
     "text": "Cera automotiva comum em toda a estrutura"
    },
    {
     "id": "D",
     "text": "Nenhuma proteção é necessária em reparos internos"
+   },
+   {
+    "id": "B",
+    "text": "Aplicação de primer/proteção anticorrosiva e selante nas interfaces, conforme especificado"
    }
   ],
   "correctOptionId": "B",
@@ -4399,16 +4399,16 @@
   "stem": "Após reparar uma superfície de comando (ex.: remendo no revestimento do profundor), qual verificação adicional é obrigatória?",
   "options": [
    {
+    "id": "C",
+    "text": "Conferir o balanceamento da superfície e a liberdade/deflexão do comando, pois massa adicionada altera o CG da superfície"
+   },
+   {
     "id": "A",
     "text": "Apenas pesar a aeronave completa"
    },
    {
     "id": "B",
     "text": "Somente testar o rádio de comunicação"
-   },
-   {
-    "id": "C",
-    "text": "Conferir o balanceamento da superfície e a liberdade/deflexão do comando, pois massa adicionada altera o CG da superfície"
    },
    {
     "id": "D",
@@ -4474,16 +4474,16 @@
     "text": "Apenas uma anotação verbal ao próximo turno"
    },
    {
+    "id": "D",
+    "text": "Registro completo no histórico da aeronave: descrição do dano, dados aprovados usados, materiais e execução, com assinatura do responsável habilitado"
+   },
+   {
     "id": "B",
     "text": "Somente a nota fiscal das chapas compradas"
    },
    {
     "id": "C",
     "text": "Nenhum registro, se o reparo ficou bem feito"
-   },
-   {
-    "id": "D",
-    "text": "Registro completo no histórico da aeronave: descrição do dano, dados aprovados usados, materiais e execução, com assinatura do responsável habilitado"
    }
   ],
   "correctOptionId": "D",
@@ -4541,16 +4541,16 @@
   "stem": "Em reparo de área pressurizada, qual teste pode ser exigido após a conclusão?",
   "options": [
    {
-    "id": "A",
-    "text": "Teste de vazamento/pressurização da cabine para comprovar a vedação do reparo"
-   },
-   {
     "id": "B",
     "text": "Teste de voo em altitude máxima com passageiros"
    },
    {
     "id": "C",
     "text": "Teste de frenagem em pista molhada"
+   },
+   {
+    "id": "A",
+    "text": "Teste de vazamento/pressurização da cabine para comprovar a vedação do reparo"
    },
    {
     "id": "D",
@@ -4613,12 +4613,12 @@
     "text": "Que o remendo fique propositalmente 5 mm acima da superfície"
    },
    {
-    "id": "B",
-    "text": "Nivelamento com o revestimento ao redor (sem degrau que perturbe o escoamento) e integridade do acabamento"
-   },
-   {
     "id": "C",
     "text": "Apenas que a cor seja idêntica à da fuselagem"
+   },
+   {
+    "id": "B",
+    "text": "Nivelamento com o revestimento ao redor (sem degrau que perturbe o escoamento) e integridade do acabamento"
    },
    {
     "id": "D",
@@ -4680,16 +4680,16 @@
   "stem": "Durante a inspeção pós-reparo, encontra-se um rebite com a cabeça cravada inclinada e a chapa marcada ao lado. Qual é a disposição correta?",
   "options": [
    {
+    "id": "C",
+    "text": "Remover o rebite defeituoso com técnica que não danifique o furo, inspecionar o furo e instalar rebite novo (oversize se o furo tiver sido comprometido)"
+   },
+   {
     "id": "A",
     "text": "Aceitar, pois um único rebite não faz diferença"
    },
    {
     "id": "B",
     "text": "Cobrir com selante e liberar"
-   },
-   {
-    "id": "C",
-    "text": "Remover o rebite defeituoso com técnica que não danifique o furo, inspecionar o furo e instalar rebite novo (oversize se o furo tiver sido comprometido)"
    },
    {
     "id": "D",
@@ -4755,16 +4755,16 @@
     "text": "Radiografia industrial obrigatória em todo remendo pequeno"
    },
    {
+    "id": "D",
+    "text": "Inspeção por líquido penetrante (dye penetrant), após limpeza adequada da área"
+   },
+   {
     "id": "B",
     "text": "Teste de dureza Brinell na chapa pintada"
    },
    {
     "id": "C",
     "text": "Inspeção apenas tátil, com a mão sobre a pintura"
-   },
-   {
-    "id": "D",
-    "text": "Inspeção por líquido penetrante (dye penetrant), após limpeza adequada da área"
    }
   ],
   "correctOptionId": "D",
@@ -4822,10 +4822,6 @@
   "stem": "Antes de liberar a aeronave, o inspetor confere o passo e a distância de borda do remendo e encontra valores abaixo do mínimo do projeto. Qual é a consequência?",
   "options": [
    {
-    "id": "A",
-    "text": "O reparo é reprovado: deve ser refeito conforme o dado aprovado, pois passo e borda menores reduzem a resistência da junta ao rasgamento e ao cisalhamento"
-   },
-   {
     "id": "B",
     "text": "Aprovar com ressalva verbal, sem registro"
    },
@@ -4836,6 +4832,10 @@
    {
     "id": "D",
     "text": "Aceitar, porque mais rebites sempre compensam borda menor"
+   },
+   {
+    "id": "A",
+    "text": "O reparo é reprovado: deve ser refeito conforme o dado aprovado, pois passo e borda menores reduzem a resistência da junta ao rasgamento e ao cisalhamento"
    }
   ],
   "correctOptionId": "A",
@@ -4897,16 +4897,16 @@
     "text": "Porque é proibido inspecionar somente a área do reparo"
    },
    {
-    "id": "B",
-    "text": "Porque impactos e sobrecargas que danificaram a área reparada frequentemente causam danos secundários ocultos nas peças vizinhas (cavernas, reforçadores, fixações)"
-   },
-   {
     "id": "C",
     "text": "Apenas para aumentar o tempo de hangar faturado"
    },
    {
     "id": "D",
     "text": "Porque as peças vizinhas sempre precisam ser trocadas"
+   },
+   {
+    "id": "B",
+    "text": "Porque impactos e sobrecargas que danificaram a área reparada frequentemente causam danos secundários ocultos nas peças vizinhas (cavernas, reforçadores, fixações)"
    }
   ],
   "correctOptionId": "B",

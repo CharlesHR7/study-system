@@ -21,12 +21,12 @@
   "stem": "Em desenho técnico, a projeção ortográfica representa o objeto por meio de:",
   "options": [
    {
-    "id": "A",
-    "text": "Vistas planas (frontal, superior, lateral) projetadas em planos perpendiculares"
-   },
-   {
     "id": "B",
     "text": "Uma única vista em perspectiva com profundidade artística"
+   },
+   {
+    "id": "A",
+    "text": "Vistas planas (frontal, superior, lateral) projetadas em planos perpendiculares"
    },
    {
     "id": "C",
@@ -96,16 +96,16 @@
     "text": "De frente"
    },
    {
-    "id": "B",
-    "text": "De cima para baixo"
-   },
-   {
     "id": "C",
     "text": "De lado"
    },
    {
     "id": "D",
     "text": "Em corte diagonal"
+   },
+   {
+    "id": "B",
+    "text": "De cima para baixo"
    }
   ],
   "correctOptionId": "B",
@@ -163,16 +163,16 @@
   "stem": "Quando uma vista lateral é necessária para definir completamente uma peça, isso indica que:",
   "options": [
    {
+    "id": "C",
+    "text": "Duas vistas não bastam para representar todos os detalhes da peça"
+   },
+   {
     "id": "A",
     "text": "As vistas frontal e superior já mostram todas as formas e medidas"
    },
    {
     "id": "B",
     "text": "O desenho está necessariamente errado"
-   },
-   {
-    "id": "C",
-    "text": "Duas vistas não bastam para representar todos os detalhes da peça"
    },
    {
     "id": "D",
@@ -238,16 +238,16 @@
     "text": "Linha contínua grossa"
    },
    {
+    "id": "D",
+    "text": "Linha tracejada (invisível)"
+   },
+   {
     "id": "B",
     "text": "Linha de centro"
    },
    {
     "id": "C",
     "text": "Ausência total de representação em qualquer vista"
-   },
-   {
-    "id": "D",
-    "text": "Linha tracejada (invisível)"
    }
   ],
   "correctOptionId": "D",
@@ -305,16 +305,16 @@
   "stem": "A finalidade de uma vista em corte (seção) é:",
   "options": [
    {
-    "id": "A",
-    "text": "Revelar detalhes internos que ficariam ocultos nas vistas comuns"
-   },
-   {
     "id": "B",
     "text": "Mostrar o exterior com mais detalhes de acabamento"
    },
    {
     "id": "C",
     "text": "Substituir todas as cotas do desenho"
+   },
+   {
+    "id": "A",
+    "text": "Revelar detalhes internos que ficariam ocultos nas vistas comuns"
    },
    {
     "id": "D",
@@ -380,12 +380,12 @@
     "text": "A opinião do desenhista sobre a peça"
    },
    {
-    "id": "B",
-    "text": "Uma medida que deve ser obedecida na fabricação ou inspeção"
-   },
-   {
     "id": "C",
     "text": "Apenas uma estimativa sem compromisso"
+   },
+   {
+    "id": "B",
+    "text": "Uma medida que deve ser obedecida na fabricação ou inspeção"
    },
    {
     "id": "D",
@@ -455,12 +455,12 @@
     "text": "O desenho é duas vezes maior que a peça"
    },
    {
-    "id": "C",
-    "text": "Cada 1 unidade no desenho corresponde a 2 unidades na peça real (redução)"
-   },
-   {
     "id": "D",
     "text": "As cotas devem ser multiplicadas por dois antes da leitura"
+   },
+   {
+    "id": "C",
+    "text": "Cada 1 unidade no desenho corresponde a 2 unidades na peça real (redução)"
    }
   ],
   "correctOptionId": "C",
@@ -518,6 +518,10 @@
   "stem": "A linha de centro (traço-ponto fino) em um desenho é usada para indicar:",
   "options": [
    {
+    "id": "D",
+    "text": "Eixos de simetria e centros de furos e círculos"
+   },
+   {
     "id": "A",
     "text": "Contornos visíveis da peça"
    },
@@ -528,10 +532,6 @@
    {
     "id": "C",
     "text": "Trajetória de ferramentas"
-   },
-   {
-    "id": "D",
-    "text": "Eixos de simetria e centros de furos e círculos"
    }
   ],
   "correctOptionId": "D",
@@ -589,16 +589,16 @@
   "stem": "Se uma cota indica Ø 10 mm em um furo, isso significa que o furo tem:",
   "options": [
    {
-    "id": "A",
-    "text": "Diâmetro de 10 mm"
-   },
-   {
     "id": "B",
     "text": "Raio de 10 mm"
    },
    {
     "id": "C",
     "text": "Profundidade de 10 mm"
+   },
+   {
+    "id": "A",
+    "text": "Diâmetro de 10 mm"
    },
    {
     "id": "D",
@@ -664,16 +664,16 @@
     "text": "A cor permitida da peça"
    },
    {
-    "id": "B",
-    "text": "A variação admissível de uma medida em torno do valor nominal"
-   },
-   {
     "id": "C",
     "text": "O prazo de entrega da peça"
    },
    {
     "id": "D",
     "text": "A quantidade mínima de peças do lote"
+   },
+   {
+    "id": "B",
+    "text": "A variação admissível de uma medida em torno do valor nominal"
    }
   ],
   "correctOptionId": "B",
@@ -739,12 +739,12 @@
     "text": "As cores reais das peças do painel"
    },
    {
-    "id": "C",
-    "text": "As ligações funcionais entre componentes, fios e proteções, para análise e manutenção"
-   },
-   {
     "id": "D",
     "text": "A rota física exata de cada parafuso"
+   },
+   {
+    "id": "C",
+    "text": "As ligações funcionais entre componentes, fios e proteções, para análise e manutenção"
    }
   ],
   "correctOptionId": "C",
@@ -806,16 +806,16 @@
     "text": "O local de um vazamento conhecido"
    },
    {
+    "id": "D",
+    "text": "O sentido do fluxo do fluido naquela linha"
+   },
+   {
     "id": "B",
     "text": "A direção de aperto do conector"
    },
    {
     "id": "C",
     "text": "O norte magnético da aeronave"
-   },
-   {
-    "id": "D",
-    "text": "O sentido do fluxo do fluido naquela linha"
    }
   ],
   "correctOptionId": "D",
@@ -944,12 +944,12 @@
   "stem": "Em diagramas de fiação, a identificação impressa ao longo de um fio (wire code) serve para:",
   "options": [
    {
-    "id": "A",
-    "text": "Indicar apenas a cor da isolação por estética"
-   },
-   {
     "id": "B",
     "text": "Permitir rastrear o fio entre páginas e conectores, indicando circuito, calibre e segmento"
+   },
+   {
+    "id": "A",
+    "text": "Indicar apenas a cor da isolação por estética"
    },
    {
     "id": "C",
@@ -1090,16 +1090,16 @@
     "text": "Apenas o nome do desenhista"
    },
    {
+    "id": "D",
+    "text": "Número do desenho, título, escala, revisão e aprovação"
+   },
+   {
     "id": "B",
     "text": "A lista de passageiros da aeronave"
    },
    {
     "id": "C",
     "text": "O histórico de voos da peça"
-   },
-   {
-    "id": "D",
-    "text": "Número do desenho, título, escala, revisão e aprovação"
    }
   ],
   "correctOptionId": "D",
@@ -1157,12 +1157,12 @@
   "stem": "Se um desenho foi atualizado, a versão válida para executar um serviço é:",
   "options": [
    {
-    "id": "A",
-    "text": "A de revisão mais recente aprovada, conforme controle de revisões"
-   },
-   {
     "id": "B",
     "text": "A mais antiga arquivada, por ser a original"
+   },
+   {
+    "id": "A",
+    "text": "A de revisão mais recente aprovada, conforme controle de revisões"
    },
    {
     "id": "C",
@@ -1232,12 +1232,12 @@
     "text": "Numerar os assentos dos passageiros"
    },
    {
-    "id": "B",
-    "text": "Localizar pontos ao longo da aeronave em relação a um datum de referência"
-   },
-   {
     "id": "C",
     "text": "Indicar aeroportos de escala da rota"
+   },
+   {
+    "id": "B",
+    "text": "Localizar pontos ao longo da aeronave em relação a um datum de referência"
    },
    {
     "id": "D",
@@ -1299,16 +1299,16 @@
   "stem": "Ao interpretar um símbolo de acabamento ou uma nota geral em um desenho, o mecânico deve:",
   "options": [
    {
+    "id": "C",
+    "text": "Ler todas as notas e símbolos antes de executar o trabalho, pois eles fazem parte das instruções do desenho"
+   },
+   {
     "id": "A",
     "text": "Ignorar notas, pois só as vistas importam"
    },
    {
     "id": "B",
     "text": "Seguir apenas a prática habitual da oficina, mesmo contra a nota"
-   },
-   {
-    "id": "C",
-    "text": "Ler todas as notas e símbolos antes de executar o trabalho, pois eles fazem parte das instruções do desenho"
    },
    {
     "id": "D",

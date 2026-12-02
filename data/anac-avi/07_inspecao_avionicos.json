@@ -21,10 +21,6 @@
   "stem": "O teste periódico do transponder, previsto conceitualmente no Apêndice F do RBAC nº 43, verifica, em linhas gerais:",
   "options": [
    {
-    "id": "A",
-    "text": "A resposta do equipamento às interrogações, a potência/frequência de transmissão e a correlação dos modos de operação"
-   },
-   {
     "id": "B",
     "text": "Apenas a cor da luz de reply do painel"
    },
@@ -35,6 +31,10 @@
    {
     "id": "D",
     "text": "O consumo de combustível associado ao equipamento"
+   },
+   {
+    "id": "A",
+    "text": "A resposta do equipamento às interrogações, a potência/frequência de transmissão e a correlação dos modos de operação"
    }
   ],
   "correctOptionId": "A",
@@ -96,12 +96,12 @@
     "text": "A potência do transmissor de VHF"
    },
    {
-    "id": "B",
-    "text": "A correspondência entre a altitude indicada e a pressão aplicada, bem como a estanqueidade do sistema estático"
-   },
-   {
     "id": "C",
     "text": "A calibração do indicador de velocidade vertical apenas em voo"
+   },
+   {
+    "id": "B",
+    "text": "A correspondência entre a altitude indicada e a pressão aplicada, bem como a estanqueidade do sistema estático"
    },
    {
     "id": "D",
@@ -163,16 +163,16 @@
   "stem": "Um vazamento excessivo no sistema de pressão estática pode provocar:",
   "options": [
    {
+    "id": "C",
+    "text": "Erros nas indicações de altitude, velocidade vertical e velocidade indicada"
+   },
+   {
     "id": "A",
     "text": "Aumento da potência do transponder"
    },
    {
     "id": "B",
     "text": "Falha do sistema de iluminação externa"
-   },
-   {
-    "id": "C",
-    "text": "Erros nas indicações de altitude, velocidade vertical e velocidade indicada"
    },
    {
     "id": "D",
@@ -235,16 +235,16 @@
     "text": "Em qualquer horário, por 30 minutos contínuos na frequência de emergência"
    },
    {
+    "id": "D",
+    "text": "Nos horários/procedimentos autorizados, com equipamento e duração controlados para não gerar alerta falso às autoridades de busca"
+   },
+   {
     "id": "B",
     "text": "Somente em voo real de emergência"
    },
    {
     "id": "C",
     "text": "Sem qualquer registro em caderneta"
-   },
-   {
-    "id": "D",
-    "text": "Nos horários/procedimentos autorizados, com equipamento e duração controlados para não gerar alerta falso às autoridades de busca"
    }
   ],
   "correctOptionId": "D",
@@ -299,10 +299,6 @@
   "stem": "A inspeção de uma antena aviônica deve verificar, entre outros itens:",
   "options": [
    {
-    "id": "A",
-    "text": "Fixação, estado do radome/vedação, corrosão, condição do cabo coaxial e do conector"
-   },
-   {
     "id": "B",
     "text": "Apenas a cor da pintura externa"
    },
@@ -313,6 +309,10 @@
    {
     "id": "D",
     "text": "A pressão dos pneus"
+   },
+   {
+    "id": "A",
+    "text": "Fixação, estado do radome/vedação, corrosão, condição do cabo coaxial e do conector"
    }
   ],
   "correctOptionId": "A",
@@ -374,16 +374,16 @@
     "text": "Apenas ligar o painel e observar se a luz acende"
    },
    {
-    "id": "B",
-    "text": "Teste de vazamento do sistema estático e conferência da indicação frente a uma referência conhecida"
-   },
-   {
     "id": "C",
     "text": "Pintar a escala do instrumento"
    },
    {
     "id": "D",
     "text": "Trocar também o indicador de velocidade em todos os casos"
+   },
+   {
+    "id": "B",
+    "text": "Teste de vazamento do sistema estático e conferência da indicação frente a uma referência conhecida"
    }
   ],
   "correctOptionId": "B",
@@ -449,12 +449,12 @@
     "text": "Ajustar a pressão dos pneus do trem de pouso"
    },
    {
-    "id": "C",
-    "text": "Determinar e registrar os desvios da bússola causados pelos campos magnéticos da própria aeronave"
-   },
-   {
     "id": "D",
     "text": "Medir a potência do motor em decolagem"
+   },
+   {
+    "id": "C",
+    "text": "Determinar e registrar os desvios da bússola causados pelos campos magnéticos da própria aeronave"
    }
   ],
   "correctOptionId": "C",
@@ -509,6 +509,10 @@
   "stem": "Um teste de áudio/interfone com ruído intenso ao transmitir sugere investigar:",
   "options": [
    {
+    "id": "D",
+    "text": "Conexões de massa/bonding, blindagem de cabos de microfone e pontos de corrosão em conectores"
+   },
+   {
     "id": "A",
     "text": "O nível de combustível dos tanques"
    },
@@ -519,10 +523,6 @@
    {
     "id": "C",
     "text": "A pressão estática do altímetro"
-   },
-   {
-    "id": "D",
-    "text": "Conexões de massa/bonding, blindagem de cabos de microfone e pontos de corrosão em conectores"
    }
   ],
   "correctOptionId": "D",
@@ -580,16 +580,16 @@
   "stem": "O teste incorporado (built-in) (BITE/self-test) de uma LRU aviônica serve para:",
   "options": [
    {
-    "id": "A",
-    "text": "Executar autodiagnóstico interno e apresentar falhas detectadas à manutenção ou à tripulação"
-   },
-   {
     "id": "B",
     "text": "Substituir todas as inspeções programadas do manual"
    },
    {
     "id": "C",
     "text": "Garantir que a unidade nunca apresentará falhas"
+   },
+   {
+    "id": "A",
+    "text": "Executar autodiagnóstico interno e apresentar falhas detectadas à manutenção ou à tripulação"
    },
    {
     "id": "D",
@@ -648,12 +648,12 @@
   "stem": "Antes de um teste em solo que exija energizar diversos sistemas aviônicos, o mecânico deve:",
   "options": [
    {
-    "id": "A",
-    "text": "Energizar tudo de uma vez sem verificar a configuração"
-   },
-   {
     "id": "B",
     "text": "Confirmar fonte de energia adequada (bateria/GPU), área segura e configuração da aeronave conforme o procedimento"
+   },
+   {
+    "id": "A",
+    "text": "Energizar tudo de uma vez sem verificar a configuração"
    },
    {
     "id": "C",
@@ -787,6 +787,10 @@
   "stem": "Uma LRU removida da aeronave e aguardando envio à oficina deve ser:",
   "options": [
    {
+    "id": "D",
+    "text": "Identificada com etiqueta de removida/não serviceável, protegida (tampas, embalagem antiestática quando aplicável) e acompanhada da documentação da discrepância"
+   },
+   {
     "id": "A",
     "text": "Deixada sem identificação sobre a bancada"
    },
@@ -797,10 +801,6 @@
    {
     "id": "C",
     "text": "Limpa com jato de ar de alta pressão nos conectores"
-   },
-   {
-    "id": "D",
-    "text": "Identificada com etiqueta de removida/não serviceável, protegida (tampas, embalagem antiestática quando aplicável) e acompanhada da documentação da discrepância"
    }
   ],
   "correctOptionId": "D",
@@ -855,12 +855,12 @@
   "stem": "Ao instalar uma LRU em sua bandeja (rack), um cuidado essencial é:",
   "options": [
    {
-    "id": "A",
-    "text": "Verificar alinhamento dos conectores traseiros e assentar a unidade sem forçar, travando-a com o mecanismo próprio"
-   },
-   {
     "id": "B",
     "text": "Empurrar a unidade com força até ouvir um estalo, mesmo desalinhada"
+   },
+   {
+    "id": "A",
+    "text": "Verificar alinhamento dos conectores traseiros e assentar a unidade sem forçar, travando-a com o mecanismo próprio"
    },
    {
     "id": "C",
@@ -1066,16 +1066,16 @@
     "text": "Pelos componentes maiores, para ter firmeza"
    },
    {
+    "id": "D",
+    "text": "Pelas bordas, evitando tocar trilhas, componentes e contatos dourados"
+   },
+   {
     "id": "B",
     "text": "Pelos contatos dourados, para limpar a oxidação"
    },
    {
     "id": "C",
     "text": "Com as mãos molhadas, para reduzir estática"
-   },
-   {
-    "id": "D",
-    "text": "Pelas bordas, evitando tocar trilhas, componentes e contatos dourados"
    }
   ],
   "correctOptionId": "D",
@@ -1130,12 +1130,12 @@
   "stem": "Embalagens com marcação de sensibilidade à umidade (para certos componentes) exigem:",
   "options": [
    {
-    "id": "A",
-    "text": "Controle de tempo de exposição e, quando previsto, armazenamento selado com dessecante"
-   },
-   {
     "id": "B",
     "text": "Abertura permanente em ambiente úmido"
+   },
+   {
+    "id": "A",
+    "text": "Controle de tempo de exposição e, quando previsto, armazenamento selado com dessecante"
    },
    {
     "id": "C",
@@ -1266,16 +1266,16 @@
   "stem": "Uma unidade eletrostaticamente sensível é identificada, em geral, por:",
   "options": [
    {
+    "id": "C",
+    "text": "Símbolo/etiqueta de advertência ESD na unidade e na embalagem"
+   },
+   {
     "id": "A",
     "text": "Uma faixa vermelha pintada na carcaça"
    },
    {
     "id": "B",
     "text": "A ausência total de etiquetas"
-   },
-   {
-    "id": "C",
-    "text": "Símbolo/etiqueta de advertência ESD na unidade e na embalagem"
    },
    {
     "id": "D",
@@ -1474,12 +1474,12 @@
     "text": "Apenas que o arquivo coube na mídia"
    },
    {
-    "id": "B",
-    "text": "Part number/versão do software aprovado para aquela configuração de aeronave e LRU"
-   },
-   {
     "id": "C",
     "text": "Que a versão é a mais recente encontrada em fóruns"
+   },
+   {
+    "id": "B",
+    "text": "Part number/versão do software aprovado para aquela configuração de aeronave e LRU"
    },
    {
     "id": "D",
@@ -1542,12 +1542,12 @@
     "text": "Apenas o nome do proprietário"
    },
    {
-    "id": "B",
-    "text": "A cor da aeronave"
-   },
-   {
     "id": "C",
     "text": "O serviço executado, a referência do manual, o executante/inspecionador e a data"
+   },
+   {
+    "id": "B",
+    "text": "A cor da aeronave"
    },
    {
     "id": "D",
@@ -1609,6 +1609,10 @@
   "stem": "Uma discrepância encontrada em inspeção e não corrigida de imediato deve ser:",
   "options": [
    {
+    "id": "D",
+    "text": "Registrada e tratada conforme o procedimento aplicável (diferida apenas se permitido, com controle e prazo)"
+   },
+   {
     "id": "A",
     "text": "Apagada do relatório para não atrasar o voo"
    },
@@ -1619,10 +1623,6 @@
    {
     "id": "C",
     "text": "Ignorada se o sistema tiver redundância, em qualquer caso"
-   },
-   {
-    "id": "D",
-    "text": "Registrada e tratada conforme o procedimento aplicável (diferida apenas se permitido, com controle e prazo)"
    }
   ],
   "correctOptionId": "D",
@@ -1680,16 +1680,16 @@
   "stem": "A etiqueta de uma LRU serviceável liberada de oficina deve indicar, entre outros dados:",
   "options": [
    {
-    "id": "A",
-    "text": "Identificação da unidade (part/serial number), serviço executado e a organização/executante responsável pela liberação"
-   },
-   {
     "id": "B",
     "text": "Apenas a palavra 'OK' sem identificação"
    },
    {
     "id": "C",
     "text": "O preço do reparo como único dado"
+   },
+   {
+    "id": "A",
+    "text": "Identificação da unidade (part/serial number), serviço executado e a organização/executante responsável pela liberação"
    },
    {
     "id": "D",
@@ -1748,12 +1748,12 @@
   "stem": "Antes de instalar uma LRU de estoque, deve-se verificar:",
   "options": [
    {
-    "id": "A",
-    "text": "Somente se o tamanho encaixa na bandeja"
-   },
-   {
     "id": "B",
     "text": "Compatibilidade de part number/mod status com a posição, documentação de liberação e prazo de validade quando aplicável"
+   },
+   {
+    "id": "A",
+    "text": "Somente se o tamanho encaixa na bandeja"
    },
    {
     "id": "C",
@@ -1820,12 +1820,12 @@
     "text": "Em qualquer revisão antiga arquivada"
    },
    {
-    "id": "B",
-    "text": "Somente em anotações pessoais do mecânico"
-   },
-   {
     "id": "C",
     "text": "Atualizados (revisão vigente) e ser dados aprovados/aceitáveis para aquele serviço"
+   },
+   {
+    "id": "B",
+    "text": "Somente em anotações pessoais do mecânico"
    },
    {
     "id": "D",
@@ -1955,10 +1955,6 @@
   "stem": "O histórico de uma falha repetitiva (repetitive defect) deve ser usado pela manutenção para:",
   "options": [
    {
-    "id": "A",
-    "text": "Escalar a investigação além da simples troca repetida da mesma LRU, buscando a causa raiz"
-   },
-   {
     "id": "B",
     "text": "Continuar trocando a mesma LRU indefinidamente"
    },
@@ -1969,6 +1965,10 @@
    {
     "id": "D",
     "text": "Proibir o uso do sistema em qualquer circunstância"
+   },
+   {
+    "id": "A",
+    "text": "Escalar a investigação além da simples troca repetida da mesma LRU, buscando a causa raiz"
    }
   ],
   "correctOptionId": "A",
@@ -2027,12 +2027,12 @@
     "text": "A pintura de marcas de nacionalidade"
    },
    {
-    "id": "B",
-    "text": "Os exames teóricos para concessão de licenças, habilitações e certificados (procedimentos de inscrição, realização e recursos)"
-   },
-   {
     "id": "C",
     "text": "A formação de pilotos comerciais"
+   },
+   {
+    "id": "B",
+    "text": "Os exames teóricos para concessão de licenças, habilitações e certificados (procedimentos de inscrição, realização e recursos)"
    },
    {
     "id": "D",

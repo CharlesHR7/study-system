@@ -21,12 +21,12 @@
   "stem": "A função principal do sistema de admissão de um motor alternativo é:",
   "options": [
    {
-    "id": "A",
-    "text": "Conduzir ar filtrado, na quantidade adequada, até os cilindros (passando pelo carburador ou corpo de borboleta)"
-   },
-   {
     "id": "B",
     "text": "Conduzir os gases queimados para fora da aeronave"
+   },
+   {
+    "id": "A",
+    "text": "Conduzir ar filtrado, na quantidade adequada, até os cilindros (passando pelo carburador ou corpo de borboleta)"
    },
    {
     "id": "C",
@@ -96,16 +96,16 @@
     "text": "Aumentar a pressão do ar admitido acima da ambiente"
    },
    {
-    "id": "B",
-    "text": "Reter poeira e partículas que causariam desgaste abrasivo nos cilindros e contaminariam o óleo"
-   },
-   {
     "id": "C",
     "text": "Misturar o combustível ao ar antes dos cilindros"
    },
    {
     "id": "D",
     "text": "Silenciar completamente o ruído do escapamento"
+   },
+   {
+    "id": "B",
+    "text": "Reter poeira e partículas que causariam desgaste abrasivo nos cilindros e contaminariam o óleo"
    }
   ],
   "correctOptionId": "B",
@@ -167,12 +167,12 @@
     "text": "O piloto deseja aumentar a octanagem do combustível"
    },
    {
-    "id": "B",
-    "text": "O motor opera apenas em marcha lenta no solo"
-   },
-   {
     "id": "C",
     "text": "A entrada principal ou o filtro ficam obstruídos (ex.: gelo ou impacto), permitindo admitir ar de outra fonte, geralmente de dentro do capô"
+   },
+   {
+    "id": "B",
+    "text": "O motor opera apenas em marcha lenta no solo"
    },
    {
     "id": "D",
@@ -238,16 +238,16 @@
     "text": "Diminuir sempre a potência, pois ar frio não queima"
    },
    {
+    "id": "D",
+    "text": "Aumentar a massa de ar admitida e a potência disponível, exigindo atenção à mistura para não empobrecer"
+   },
+   {
     "id": "B",
     "text": "Não alterar em nada o funcionamento do motor"
    },
    {
     "id": "C",
     "text": "Provocar obrigatoriamente gelo no carburador"
-   },
-   {
-    "id": "D",
-    "text": "Aumentar a massa de ar admitida e a potência disponível, exigindo atenção à mistura para não empobrecer"
    }
   ],
   "correctOptionId": "D",
@@ -305,12 +305,12 @@
   "stem": "Perdas de carga excessivas na admissão (filtro sujo, duto amassado) provocam:",
   "options": [
    {
-    "id": "A",
-    "text": "Redução do enchimento dos cilindros e perda de potência, sobretudo em alta demanda de ar"
-   },
-   {
     "id": "B",
     "text": "Aumento automático da taxa de compressão"
+   },
+   {
+    "id": "A",
+    "text": "Redução do enchimento dos cilindros e perda de potência, sobretudo em alta demanda de ar"
    },
    {
     "id": "C",
@@ -380,12 +380,12 @@
     "text": "Apenas combustível líquido, sem ar"
    },
    {
-    "id": "B",
-    "text": "A mistura ar–combustível já formada no carburador"
-   },
-   {
     "id": "C",
     "text": "Gases de escapamento recirculados em grande proporção"
+   },
+   {
+    "id": "B",
+    "text": "A mistura ar–combustível já formada no carburador"
    },
    {
     "id": "D",
@@ -518,6 +518,10 @@
   "stem": "Por que dutos de admissão de motores aeronáuticos devem ser inspecionados quanto a vazamentos entre o carburador e os cilindros?",
   "options": [
    {
+    "id": "D",
+    "text": "Porque entrada falsa de ar empobrece a mistura, causa marcha lenta irregular e pode provocar parada do motor em baixa rotação"
+   },
+   {
     "id": "A",
     "text": "Porque vazamento de ar aumenta a potência máxima"
    },
@@ -528,10 +532,6 @@
    {
     "id": "C",
     "text": "Porque vazamentos só afetam o sistema de escapamento"
-   },
-   {
-    "id": "D",
-    "text": "Porque entrada falsa de ar empobrece a mistura, causa marcha lenta irregular e pode provocar parada do motor em baixa rotação"
    }
   ],
   "correctOptionId": "D",
@@ -664,16 +664,16 @@
     "text": "O turbo só funciona em motores Diesel e o supercharger só em turbinas a gás"
    },
    {
-    "id": "B",
-    "text": "A fonte de energia do compressor: gases de escapamento (turbina) no turbo e acionamento mecânico pelo motor no supercharger"
-   },
-   {
     "id": "C",
     "text": "O supercharger não comprime o ar, apenas o acelera"
    },
    {
     "id": "D",
     "text": "O turbo dispensa compressor, usando só a turbina"
+   },
+   {
+    "id": "B",
+    "text": "A fonte de energia do compressor: gases de escapamento (turbina) no turbo e acionamento mecânico pelo motor no supercharger"
    }
   ],
   "correctOptionId": "B",
@@ -806,16 +806,16 @@
     "text": "Desviar o ar de admissão diretamente para os cilindros sem passar pelo compressor"
    },
    {
+    "id": "D",
+    "text": "Controlar a quantidade de gases de escapamento que passa pela turbina, regulando assim a pressão de sobrealimentação"
+   },
+   {
     "id": "B",
     "text": "Fechar a borboleta em caso de emergência"
    },
    {
     "id": "C",
     "text": "Drenar o óleo do turbocompressor após o corte"
-   },
-   {
-    "id": "D",
-    "text": "Controlar a quantidade de gases de escapamento que passa pela turbina, regulando assim a pressão de sobrealimentação"
    }
   ],
   "correctOptionId": "D",
@@ -873,16 +873,16 @@
   "stem": "Sobrealimentar excessivamente um motor a pistão (overboost) pode causar:",
   "options": [
    {
-    "id": "A",
-    "text": "Detonação, superaquecimento e esforços mecânicos acima do projeto, com risco de dano grave ao motor"
-   },
-   {
     "id": "B",
     "text": "Apenas economia de combustível, sem riscos"
    },
    {
     "id": "C",
     "text": "Redução automática da pressão de admissão"
+   },
+   {
+    "id": "A",
+    "text": "Detonação, superaquecimento e esforços mecânicos acima do projeto, com risco de dano grave ao motor"
    },
    {
     "id": "D",
@@ -944,12 +944,12 @@
   "stem": "A 'altitude crítica' de um motor sobrealimentado é a altitude até a qual:",
   "options": [
    {
-    "id": "A",
-    "text": "O motor pode voar sem qualquer consumo de combustível"
-   },
-   {
     "id": "B",
     "text": "O sistema consegue manter a pressão de admissão (potência) máxima especificada; acima dela, a potência começa a cair"
+   },
+   {
+    "id": "A",
+    "text": "O motor pode voar sem qualquer consumo de combustível"
    },
    {
     "id": "C",
@@ -1015,16 +1015,16 @@
   "stem": "Em um supercharger de dois estágios, o objetivo do segundo estágio é:",
   "options": [
    {
+    "id": "C",
+    "text": "Comprimir ainda mais o ar, sustentando a pressão de admissão em altitudes maiores"
+   },
+   {
     "id": "A",
     "text": "Resfriar os gases de escapamento"
    },
    {
     "id": "B",
     "text": "Acionar uma segunda hélice independente"
-   },
-   {
-    "id": "C",
-    "text": "Comprimir ainda mais o ar, sustentando a pressão de admissão em altitudes maiores"
    },
    {
     "id": "D",
@@ -1087,16 +1087,16 @@
     "text": "Porque o turbo é lubrificado pelo combustível"
    },
    {
+    "id": "D",
+    "text": "Porque seu eixo gira em altíssima rotação apoiado em mancais alimentados pelo óleo do motor, e o calor da turbina pode carbonizar o óleo se o motor for cortado de imediato"
+   },
+   {
     "id": "B",
     "text": "Porque a wastegate precisa ser drenada manualmente"
    },
    {
     "id": "C",
     "text": "Porque o compressor consome a graxa dos rolamentos da hélice"
-   },
-   {
-    "id": "D",
-    "text": "Porque seu eixo gira em altíssima rotação apoiado em mancais alimentados pelo óleo do motor, e o calor da turbina pode carbonizar o óleo se o motor for cortado de imediato"
    }
   ],
   "correctOptionId": "D",
@@ -1151,12 +1151,12 @@
   "stem": "Um controlador automático de pressão de admissão em um motor turboalimentado atua principalmente sobre:",
   "options": [
    {
-    "id": "A",
-    "text": "A posição da wastegate, mantendo a MAP programada conforme a posição da manete"
-   },
-   {
     "id": "B",
     "text": "A mistura do carburador, substituindo o controle do piloto"
+   },
+   {
+    "id": "A",
+    "text": "A posição da wastegate, mantendo a MAP programada conforme a posição da manete"
    },
    {
     "id": "C",
@@ -1301,12 +1301,12 @@
     "text": "Aumentar a pressão dentro dos cilindros após a combustão"
    },
    {
-    "id": "C",
-    "text": "Conduzir os gases queimados para fora do motor e da aeronave, com segurança, mínima contrapressão e, quando aplicável, aproveitando o calor para aquecimento e degelo do carburador"
-   },
-   {
     "id": "D",
     "text": "Filtrar o combustível antes da queima"
+   },
+   {
+    "id": "C",
+    "text": "Conduzir os gases queimados para fora do motor e da aeronave, com segurança, mínima contrapressão e, quando aplicável, aproveitando o calor para aquecimento e degelo do carburador"
    }
   ],
   "correctOptionId": "C",
@@ -1435,16 +1435,16 @@
   "stem": "Trincas no sistema de escapamento representam risco grave principalmente porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Podem liberar monóxido de carbono e gases quentes na região do capô e da cabine, com risco de intoxicação e incêndio"
-   },
-   {
     "id": "B",
     "text": "Apenas aumentam o ruído do motor"
    },
    {
     "id": "C",
     "text": "Reduzem a octanagem do combustível"
+   },
+   {
+    "id": "A",
+    "text": "Podem liberar monóxido de carbono e gases quentes na região do capô e da cabine, com risco de intoxicação e incêndio"
    },
    {
     "id": "D",
@@ -1506,12 +1506,12 @@
   "stem": "O calor do escapamento é aproveitado em muitos aviões leves para:",
   "options": [
    {
-    "id": "A",
-    "text": "Resfriar o óleo do motor"
-   },
-   {
     "id": "B",
     "text": "Aquecer o ar da cabine e fornecer ar quente ao carburador (carb heat), por meio de uma camisa (mufa) ao redor do tubo de escape"
+   },
+   {
+    "id": "A",
+    "text": "Resfriar o óleo do motor"
    },
    {
     "id": "C",
@@ -1716,12 +1716,12 @@
   "stem": "A coloração e os depósitos na saída do escapamento podem indicar, de forma preliminar:",
   "options": [
    {
-    "id": "A",
-    "text": "A condição da mistura e da queima (ex.: depósitos excessivos ou coloração anormal sugerem mistura rica, consumo de óleo ou problema de combustão)"
-   },
-   {
     "id": "B",
     "text": "A pressão dos pneus do trem de pouso"
+   },
+   {
+    "id": "A",
+    "text": "A condição da mistura e da queima (ex.: depósitos excessivos ou coloração anormal sugerem mistura rica, consumo de óleo ou problema de combustão)"
    },
    {
     "id": "C",
@@ -1788,16 +1788,16 @@
     "text": "O escapamento não vibra nem aquece em operação"
    },
    {
-    "id": "B",
-    "text": "O sistema sofre ciclos térmicos intensos, vibração e dilatação, que afrouxam fixações e geram trincas por fadiga"
-   },
-   {
     "id": "C",
     "text": "São peças decorativas sem função de vedação"
    },
    {
     "id": "D",
     "text": "Devem ser apertadas além do torque para nunca mais afrouxar"
+   },
+   {
+    "id": "B",
+    "text": "O sistema sofre ciclos térmicos intensos, vibração e dilatação, que afrouxam fixações e geram trincas por fadiga"
    }
   ],
   "correctOptionId": "B",
@@ -2068,12 +2068,12 @@
   "stem": "O primeiro sintoma de gelo no carburador em um avião com hélice de passo fixo costuma ser:",
   "options": [
    {
-    "id": "A",
-    "text": "Aumento imediato da rotação máxima"
-   },
-   {
     "id": "B",
     "text": "Queda gradual de rotação (rpm) sem alteração da manete, podendo evoluir para funcionamento áspero e perda de potência"
+   },
+   {
+    "id": "A",
+    "text": "Aumento imediato da rotação máxima"
    },
    {
     "id": "C",
@@ -2207,6 +2207,10 @@
   "stem": "Por que o uso prolongado de carb heat em potência de cruzeiro não é recomendado como rotina?",
   "options": [
    {
+    "id": "D",
+    "text": "Porque o ar quente não é filtrado e é menos denso, reduzindo a potência e podendo enriquecer demais a mistura"
+   },
+   {
     "id": "A",
     "text": "Porque o ar quente congela o venturi"
    },
@@ -2217,10 +2221,6 @@
    {
     "id": "C",
     "text": "Porque aumenta a pressão de admissão acima do limite estrutural"
-   },
-   {
-    "id": "D",
-    "text": "Porque o ar quente não é filtrado e é menos denso, reduzindo a potência e podendo enriquecer demais a mistura"
    }
   ],
   "correctOptionId": "D",
@@ -2353,12 +2353,12 @@
     "text": "O motor passa a consumir mais combustível em marcha lenta"
    },
    {
-    "id": "B",
-    "text": "Com a borboleta quase fechada, a queda de pressão e de temperatura na passagem estreita é maior e há menos calor do motor para compensar"
-   },
-   {
     "id": "C",
     "text": "A velocidade do avião resfria o carburador por fora"
+   },
+   {
+    "id": "B",
+    "text": "Com a borboleta quase fechada, a queda de pressão e de temperatura na passagem estreita é maior e há menos calor do motor para compensar"
    },
    {
     "id": "D",
@@ -2428,12 +2428,12 @@
     "text": "Apenas gelo no escapamento"
    },
    {
-    "id": "C",
-    "text": "Gelo de impacto na entrada de ar/filtro e, em alguns sistemas, gelo na região da borboleta do corpo de injeção"
-   },
-   {
     "id": "D",
     "text": "Somente gelo no tanque de combustível"
+   },
+   {
+    "id": "C",
+    "text": "Gelo de impacto na entrada de ar/filtro e, em alguns sistemas, gelo na região da borboleta do corpo de injeção"
    }
   ],
   "correctOptionId": "C",

@@ -25,16 +25,16 @@
     "text": "Fluido hidráulico pressurizado por bombas de engrenagem"
    },
    {
-    "id": "B",
-    "text": "Ar comprimido (ou gás) armazenado ou fornecido por compressores e sangria de motores"
-   },
-   {
     "id": "C",
     "text": "Vapor de água gerado por caldeiras de bordo"
    },
    {
     "id": "D",
     "text": "Combustível vaporizado retirado dos tanques"
+   },
+   {
+    "id": "B",
+    "text": "Ar comprimido (ou gás) armazenado ou fornecido por compressores e sangria de motores"
    }
   ],
   "correctOptionId": "B",
@@ -96,12 +96,12 @@
     "text": "Forças muito maiores para o mesmo tamanho de atuador"
    },
    {
-    "id": "B",
-    "text": "Impossibilidade de operar em qualquer altitude"
-   },
-   {
     "id": "C",
     "text": "Resposta mais 'elástica' dos atuadores, porque o ar é compressível"
+   },
+   {
+    "id": "B",
+    "text": "Impossibilidade de operar em qualquer altitude"
    },
    {
     "id": "D",
@@ -163,6 +163,10 @@
   "stem": "A garrafa de ar comprimido de emergência de muitas aeronaves serve para:",
   "options": [
    {
+    "id": "D",
+    "text": "Baixar o trem de pouso e/ou aplicar os freios quando o sistema principal falha"
+   },
+   {
     "id": "A",
     "text": "Substituir o oxigênio da tripulação em caso de despressurização"
    },
@@ -173,10 +177,6 @@
    {
     "id": "C",
     "text": "Pressurizar a cabine durante o voo de cruzeiro"
-   },
-   {
-    "id": "D",
-    "text": "Baixar o trem de pouso e/ou aplicar os freios quando o sistema principal falha"
    }
   ],
   "correctOptionId": "D",
@@ -234,10 +234,6 @@
   "stem": "A umidade presente no ar de um sistema pneumático pode causar problemas porque:",
   "options": [
    {
-    "id": "A",
-    "text": "Pode congelar em válvulas e restrições em altitude, além de corroer componentes internos"
-   },
-   {
     "id": "B",
     "text": "Aumenta a pressão do sistema acima do limite das garrafas"
    },
@@ -248,6 +244,10 @@
    {
     "id": "D",
     "text": "Impede completamente a partida dos motores a ar"
+   },
+   {
+    "id": "A",
+    "text": "Pode congelar em válvulas e restrições em altitude, além de corroer componentes internos"
    }
   ],
   "correctOptionId": "A",
@@ -305,12 +305,12 @@
   "stem": "A válvula reguladora de pressão em um sistema pneumático de sangria de motor tem a função de:",
   "options": [
    {
-    "id": "A",
-    "text": "Aumentar a pressão do ar acima da pressão do compressor"
-   },
-   {
     "id": "B",
     "text": "Reduzir e estabilizar a pressão do ar sangrado antes de distribuí-lo aos sistemas consumidores"
+   },
+   {
+    "id": "A",
+    "text": "Aumentar a pressão do ar acima da pressão do compressor"
    },
    {
     "id": "C",
@@ -373,16 +373,16 @@
   "stem": "Um atuador pneumático e um hidráulico têm o mesmo diâmetro de êmbolo. O sistema hidráulico trabalha a 3.000 psi e o pneumático a 300 psi. A força do atuador pneumático será, aproximadamente:",
   "options": [
    {
+    "id": "C",
+    "text": "Um décimo da força do hidráulico, pois F = P × A e a área é igual"
+   },
+   {
     "id": "A",
     "text": "Igual à do hidráulico, pois a força depende só da área"
    },
    {
     "id": "B",
     "text": "Dez vezes a força do hidráulico, pela compressibilidade do ar"
-   },
-   {
-    "id": "C",
-    "text": "Um décimo da força do hidráulico, pois F = P × A e a área é igual"
    },
    {
     "id": "D",
@@ -444,6 +444,10 @@
   "stem": "A pressurização da cabine é necessária em voos em grandes altitudes porque:",
   "options": [
    {
+    "id": "D",
+    "text": "A pressão atmosférica externa é baixa demais para a respiração e o conforto dos ocupantes"
+   },
+   {
     "id": "A",
     "text": "O ar externo fica excessivamente quente em altitude"
    },
@@ -454,10 +458,6 @@
    {
     "id": "C",
     "text": "Os motores só funcionam com a cabine pressurizada"
-   },
-   {
-    "id": "D",
-    "text": "A pressão atmosférica externa é baixa demais para a respiração e o conforto dos ocupantes"
    }
   ],
   "correctOptionId": "D",
@@ -515,16 +515,16 @@
   "stem": "O diferencial de pressão da cabine é definido como:",
   "options": [
    {
-    "id": "A",
-    "text": "A diferença entre a pressão interna da cabine e a pressão atmosférica externa"
-   },
-   {
     "id": "B",
     "text": "A soma das pressões interna e externa da fuselagem"
    },
    {
     "id": "C",
     "text": "A pressão exercida apenas pelo sistema de ar-condicionado"
+   },
+   {
+    "id": "A",
+    "text": "A diferença entre a pressão interna da cabine e a pressão atmosférica externa"
    },
    {
     "id": "D",
@@ -590,12 +590,12 @@
     "text": "Válvula de sangria (bleed valve) do motor"
    },
    {
-    "id": "B",
-    "text": "Válvula de descarga (outflow valve)"
-   },
-   {
     "id": "C",
     "text": "Válvula de segurança positiva de alívio"
+   },
+   {
+    "id": "B",
+    "text": "Válvula de descarga (outflow valve)"
    },
    {
     "id": "D",
@@ -665,12 +665,12 @@
     "text": "3 kPa, pois ΔP = 75 / 25"
    },
    {
-    "id": "C",
-    "text": "50 kPa, pois ΔP = 75 − 25"
-   },
-   {
     "id": "D",
     "text": "25 kPa, pois o diferencial é sempre igual à pressão externa"
+   },
+   {
+    "id": "C",
+    "text": "50 kPa, pois ΔP = 75 − 25"
    }
   ],
   "correctOptionId": "C",
@@ -732,16 +732,16 @@
     "text": "Controlar a altitude de cabine durante o cruzeiro normal"
    },
    {
+    "id": "D",
+    "text": "Aliviar a cabine se o diferencial positivo (ou negativo) exceder limites seguros, protegendo a estrutura"
+   },
+   {
     "id": "B",
     "text": "Bombear ar adicional para dentro da cabine na decolagem"
    },
    {
     "id": "C",
     "text": "Selecionar o motor que fornecerá a sangria de ar"
-   },
-   {
-    "id": "D",
-    "text": "Aliviar a cabine se o diferencial positivo (ou negativo) exceder limites seguros, protegendo a estrutura"
    }
   ],
   "correctOptionId": "D",
@@ -799,16 +799,16 @@
   "stem": "'Altitude de cabine' significa:",
   "options": [
    {
-    "id": "A",
-    "text": "A altitude correspondente, na atmosfera padrão, à pressão existente dentro da cabine"
-   },
-   {
     "id": "B",
     "text": "A altitude real da aeronave indicada pelo altímetro barométrico"
    },
    {
     "id": "C",
     "text": "A altitude máxima certificada da aeronave"
+   },
+   {
+    "id": "A",
+    "text": "A altitude correspondente, na atmosfera padrão, à pressão existente dentro da cabine"
    },
    {
     "id": "D",
@@ -874,12 +874,12 @@
     "text": "Aumentam permanentemente a espessura da chapa da fuselagem"
    },
    {
-    "id": "B",
-    "text": "Geram fadiga estrutural progressiva, exigindo inspeções programadas em reparos, remendos e regiões de concentração de tensão"
-   },
-   {
     "id": "C",
     "text": "Eliminam a necessidade de inspeção de trincas em janelas e portas"
+   },
+   {
+    "id": "B",
+    "text": "Geram fadiga estrutural progressiva, exigindo inspeções programadas em reparos, remendos e regiões de concentração de tensão"
    },
    {
     "id": "D",
@@ -941,16 +941,16 @@
   "stem": "No sistema de ar-condicionado por ciclo de ar (air cycle), o resfriamento principal ocorre quando:",
   "options": [
    {
+    "id": "C",
+    "text": "O ar comprimido se expande na turbina da ACM, perdendo energia e temperatura"
+   },
+   {
     "id": "A",
     "text": "O ar é aquecido no trocador de calor primário"
    },
    {
     "id": "B",
     "text": "O ar passa pelo filtro de recirculação da cabine"
-   },
-   {
-    "id": "C",
-    "text": "O ar comprimido se expande na turbina da ACM, perdendo energia e temperatura"
    },
    {
     "id": "D",
@@ -1016,16 +1016,16 @@
     "text": "Ar captado por ventiladores elétricos nas asas"
    },
    {
+    "id": "D",
+    "text": "Ar sangrado (bleed air) dos estágios do compressor dos motores"
+   },
+   {
     "id": "B",
     "text": "Ar comprimido gerado exclusivamente pela APU em voo"
    },
    {
     "id": "C",
     "text": "Gás armazenado em garrafas de alta pressão"
-   },
-   {
-    "id": "D",
-    "text": "Ar sangrado (bleed air) dos estágios do compressor dos motores"
    }
   ],
   "correctOptionId": "D",
@@ -1083,12 +1083,12 @@
   "stem": "Os trocadores de calor do sistema de ar-condicionado removem calor do ar sangrado utilizando, em voo, principalmente:",
   "options": [
    {
-    "id": "A",
-    "text": "Ar externo (ram air) que atravessa o trocador e é descartado"
-   },
-   {
     "id": "B",
     "text": "Combustível dos tanques como fluido refrigerante exclusivo"
+   },
+   {
+    "id": "A",
+    "text": "Ar externo (ram air) que atravessa o trocador e é descartado"
    },
    {
     "id": "C",
@@ -1154,12 +1154,12 @@
   "stem": "Sistemas de ar-condicionado por ciclo de vapor (como o de aeronaves leves) funcionam de forma semelhante a um refrigerador doméstico, utilizando:",
   "options": [
    {
-    "id": "A",
-    "text": "Apenas ar sangrado expandido em turbina"
-   },
-   {
     "id": "B",
     "text": "Um fluido refrigerante que evapora e condensa em circuito fechado com compressor, condensador e evaporador"
+   },
+   {
+    "id": "A",
+    "text": "Apenas ar sangrado expandido em turbina"
    },
    {
     "id": "C",
@@ -1233,12 +1233,12 @@
     "text": "Derretem os dutos de distribuição em operação normal"
    },
    {
-    "id": "C",
-    "text": "Uma trinca no trocador pode permitir a entrada de gases de escape, incluindo monóxido de carbono, no ar da cabine"
-   },
-   {
     "id": "D",
     "text": "Pressurizam a cabine além do diferencial máximo permitido"
+   },
+   {
+    "id": "C",
+    "text": "Uma trinca no trocador pode permitir a entrada de gases de escape, incluindo monóxido de carbono, no ar da cabine"
    }
   ],
   "correctOptionId": "C",
@@ -1304,12 +1304,12 @@
     "text": "Abertura das janelas de ventilação da cabine em voo"
    },
    {
-    "id": "C",
-    "text": "Redução da pressão de cabine para resfriar o ar"
-   },
-   {
     "id": "D",
     "text": "Mistura de ar quente de sangria com o ar frio produzido pelas ACMs, comandada por válvulas de mistura (trim air)"
+   },
+   {
+    "id": "C",
+    "text": "Redução da pressão de cabine para resfriar o ar"
    }
   ],
   "correctOptionId": "D",
@@ -1442,16 +1442,16 @@
     "text": "Lubrificar todas as roscas com graxa comum antes da montagem"
    },
    {
-    "id": "B",
-    "text": "Manter ferramentas, mãos e conexões absolutamente livres de óleo e graxa, que podem inflamar em contato com oxigênio sob pressão"
-   },
-   {
     "id": "C",
     "text": "Testar vazamentos com chama de isqueiro junto às conexões"
    },
    {
     "id": "D",
     "text": "Usar apenas ferramentas de aço carbono sem limpeza prévia"
+   },
+   {
+    "id": "B",
+    "text": "Manter ferramentas, mãos e conexões absolutamente livres de óleo e graxa, que podem inflamar em contato com oxigênio sob pressão"
    }
   ],
   "correctOptionId": "B",
@@ -1584,16 +1584,16 @@
     "text": "Troca obrigatória do gás a cada voo realizado"
    },
    {
+    "id": "D",
+    "text": "Teste hidrostático e inspeção visual, com data marcada no próprio cilindro"
+   },
+   {
     "id": "B",
     "text": "Pintura interna com tinta anticorrosiva comum"
    },
    {
     "id": "C",
     "text": "Despressurização permanente após o primeiro ano de uso"
-   },
-   {
-    "id": "D",
-    "text": "Teste hidrostático e inspeção visual, com data marcada no próprio cilindro"
    }
   ],
   "correctOptionId": "D",
@@ -1651,10 +1651,6 @@
   "stem": "Em uma despressurização rápida em grande altitude, a primeira ação da tripulação com o sistema de oxigênio é:",
   "options": [
    {
-    "id": "A",
-    "text": "Colocar imediatamente as próprias máscaras de oxigênio antes de auxiliar os demais"
-   },
-   {
     "id": "B",
     "text": "Aguardar a descida da aeronave até altitude segura sem usar máscaras"
    },
@@ -1665,6 +1661,10 @@
    {
     "id": "D",
     "text": "Abrir as portas de emergência para equalizar a pressão"
+   },
+   {
+    "id": "A",
+    "text": "Colocar imediatamente as próprias máscaras de oxigênio antes de auxiliar os demais"
    }
   ],
   "correctOptionId": "A",
