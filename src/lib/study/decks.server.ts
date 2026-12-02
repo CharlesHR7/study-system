@@ -181,7 +181,9 @@ async function buildEStandardPractices(): Promise<DeckPayload> {
   const dir = 'e/standardpractices';
   // [id, title, shortTitle, subtitle, file] — files 1–9 are the original
   // house subjects; files 10–20 carry the TP 14038E SPE sections wired in
-  // Dec 2026 (E expansion, owner authorization 2026-12-02).
+  // Dec 2026 (E expansion, owner authorization 2026-12-02); files 21–23
+  // carry the TP sections certified from the November E drafts in the
+  // same cycle (2026-12-02).
   const meta: [string, string, string, string, string][] = [
     ['sp01', '01 – Science & Math', 'Science/Math', 'Basic physics and math for avionics standard practices.', '1.json'],
     ['sp02', '02 – Wiring Practices', 'Wiring', 'Wiring installation, routing, protection and terminations.', '2.json'],
@@ -203,6 +205,9 @@ async function buildEStandardPractices(): Promise<DeckPayload> {
     ['sp18', '18.0 – Ignition Systems', 'Ignition', 'Low-tension and high-tension ignition systems — theory and application.', '18.json'],
     ['sp19', '21.0 – Starting Systems', 'Starting', 'Electrical starters, starter-generators and turbine engine starters — theory, inspection and servicing.', '19.json'],
     ['sp20', '22.0 – Ice & Rain Protection', 'Ice & Rain', 'Anti-ice, de-ice and ice detection systems, and rain repellent.', '20.json'],
+    ['sp21', '1.0 – Standard Practices', 'Standard Practices', 'Aircraft electrical wiring — supports, routing and installation practices.', '21.json'],
+    ['sp22', '3.0 – Aircraft Hardware', 'Hardware', 'Connectors and wiring hardware for avionics installations.', '22.json'],
+    ['sp23', '23.0 – Electricity and Electronics', 'Electricity/Electronics', 'Basic electricity, batteries, semiconductors and logic for avionics.', '23.json'],
   ];
 
   const sections: DeckSection[] = [];

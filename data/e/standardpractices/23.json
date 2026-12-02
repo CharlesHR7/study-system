@@ -1,0 +1,1158 @@
+[
+ {
+  "id": "AV-SP-06-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a series circuit of three resistors, the supply is 28 volts and the total resistance is 14 ohms. What is the current, and is it the same through each resistor?",
+  "options": [
+   {
+    "id": "B",
+    "text": "0.5 amperes, the same through each."
+   },
+   {
+    "id": "C",
+    "text": "2 amperes, and yes — in a series circuit the same current flows through every component."
+   },
+   {
+    "id": "D",
+    "text": "6 amperes, largest through the smallest resistor."
+   },
+   {
+    "id": "A",
+    "text": "2 amperes, divided equally among the resistors."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "I = V/R = 28/14 = 2 A. A series path has only one route, so the current is identical everywhere in the loop.",
+   "whyOthersAreWrong": {
+    "A": "Series current is not divided; division happens in parallel branches.",
+    "B": "0.5 A is R/V, the inverted Ohm's law calculation.",
+    "D": "6 A does not follow from the given values."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-017",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "According to Kirchhoff's voltage law, what is true around any closed loop in a DC circuit?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The currents at every point in the loop are equal to the supply voltage."
+   },
+   {
+    "id": "C",
+    "text": "The resistances around the loop always add to zero."
+   },
+   {
+    "id": "D",
+    "text": "The sum of the voltages is equal to the largest resistor."
+   },
+   {
+    "id": "A",
+    "text": "The algebraic sum of the voltage rises and drops around the loop is zero."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Kirchhoff's voltage law states that energy gained from sources equals energy dropped across loads around a closed loop — the sum is zero.",
+   "whyOthersAreWrong": {
+    "B": "Current and voltage are different quantities; the law concerns voltages.",
+    "C": "Resistances are positive and cannot sum to zero.",
+    "D": "The loop sum relates all rises and drops, not a single component."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-018",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.5",
+  "tcTopicTitle": "DC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.5",
+    "title": "DC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A conductor has a resistance of 2 ohms at a reference temperature. Its resistance is measured higher after the equipment has run hot. Why?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The resistance of a metal conductor increases with temperature (positive temperature coefficient)."
+   },
+   {
+    "id": "C",
+    "text": "The conductor has become shorter while hot."
+   },
+   {
+    "id": "D",
+    "text": "Temperature has no effect on conductor resistance."
+   },
+   {
+    "id": "A",
+    "text": "Resistance of metals decreases as temperature rises."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.5",
+    "locator": "TP 14038E SPE 23.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.5",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Copper and most conductor metals have a positive temperature coefficient: hotter conductor, higher resistance, more voltage drop.",
+   "whyOthersAreWrong": {
+    "A": "For metals the relationship is the opposite — resistance rises with temperature.",
+    "C": "Thermal expansion is negligible here and would not explain the measured change as stated.",
+    "D": "Temperature effect on resistance is a basic conductor property."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-024",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a purely inductive AC circuit, how do voltage and current relate in phase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The current leads the voltage by 90 degrees."
+   },
+   {
+    "id": "B",
+    "text": "They are exactly in phase."
+   },
+   {
+    "id": "C",
+    "text": "They are 180 degrees out of phase."
+   },
+   {
+    "id": "D",
+    "text": "The current lags the voltage by 90 degrees."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Inductance opposes changes in current, so current reaches its peak a quarter-cycle after the voltage in a pure inductor.",
+   "whyOthersAreWrong": {
+    "A": "Leading current is the behaviour of a pure capacitor.",
+    "B": "In-phase is the behaviour of a pure resistor.",
+    "C": "180 degrees would mean complete opposition, not the 90-degree inductive shift."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-026",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is inductive reactance, and how does it change with frequency?",
+  "options": [
+   {
+    "id": "B",
+    "text": "It is the opposition an inductor offers to AC, X_L = 2πfL, and it increases as frequency increases."
+   },
+   {
+    "id": "C",
+    "text": "It is measured in farads and does not depend on frequency."
+   },
+   {
+    "id": "D",
+    "text": "It is the same as the DC resistance of the coil."
+   },
+   {
+    "id": "A",
+    "text": "It decreases as frequency increases."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Reactance of an inductor rises in direct proportion to frequency and inductance: X_L = 2πfL.",
+   "whyOthersAreWrong": {
+    "A": "The relationship is direct, not inverse — that describes capacitive reactance.",
+    "C": "Reactance is measured in ohms.",
+    "D": "DC resistance is only the wire's ohmic part; reactance is the frequency-dependent opposition."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-030",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.6",
+  "tcTopicTitle": "AC theory – Application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.6",
+    "title": "AC theory – Application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An AC voltmeter reads 115 volts on an aircraft bus. What type of value is it indicating?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The peak value."
+   },
+   {
+    "id": "B",
+    "text": "The RMS (effective) value of the voltage."
+   },
+   {
+    "id": "C",
+    "text": "The peak-to-peak value."
+   },
+   {
+    "id": "D",
+    "text": "The average value over a half cycle only, uncorrected."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.6",
+    "locator": "TP 14038E SPE 23.6",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.6",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC measuring instruments are calibrated in RMS values, the effective value equivalent to the same heating effect in DC.",
+   "whyOthersAreWrong": {
+    "A": "Peak would be about 163 V for this bus.",
+    "C": "Peak-to-peak would be about 326 V.",
+    "D": "Meters are scaled to read RMS, not a raw half-cycle average."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-031",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.4",
+  "tcTopicTitle": "Magnetism/electromagnetism – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.4",
+    "title": "Magnetism/electromagnetism – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What happens when a conductor is moved through a magnetic field so that it cuts the lines of flux?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The magnetic field is destroyed."
+   },
+   {
+    "id": "C",
+    "text": "An EMF is induced in the conductor; this is the basic principle of the generator."
+   },
+   {
+    "id": "D",
+    "text": "A current flows only if the conductor is stationary."
+   },
+   {
+    "id": "A",
+    "text": "The conductor becomes permanently magnetized."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.4",
+    "locator": "TP 14038E SPE 23.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.4",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Relative motion between conductor and flux induces a voltage (electromagnetic induction) — the basis of generators and alternators.",
+   "whyOthersAreWrong": {
+    "A": "Induction does not permanently magnetize the conductor.",
+    "B": "The field is not destroyed by inducing a voltage.",
+    "D": "Motion (or changing flux) is required; a stationary conductor in a steady field has no induced EMF."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-033",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.4",
+  "tcTopicTitle": "Magnetism/electromagnetism – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.4",
+    "title": "Magnetism/electromagnetism – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is magnetic flux density, and in what unit is it measured?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The amount of magnetic flux per unit area, measured in teslas."
+   },
+   {
+    "id": "B",
+    "text": "The total flux in a circuit, measured in webers per metre only."
+   },
+   {
+    "id": "C",
+    "text": "The force on a conductor, measured in newtons per volt."
+   },
+   {
+    "id": "D",
+    "text": "The reluctance of a material, measured in ohms."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.4",
+    "locator": "TP 14038E SPE 23.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.4",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Flux density B is flux per unit area (webers per square metre), and its SI unit is the tesla.",
+   "whyOthersAreWrong": {
+    "B": "Total flux itself is measured in webers; density adds the per-area element.",
+    "C": "Force on a current-carrying conductor depends on B but is not B itself.",
+    "D": "Reluctance is a different magnetic-circuit quantity."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-034",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.4",
+  "tcTopicTitle": "Magnetism/electromagnetism – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.4",
+    "title": "Magnetism/electromagnetism – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are transformer cores made of thin laminated soft-iron sheets insulated from each other?",
+  "options": [
+   {
+    "id": "B",
+    "text": "To reduce eddy-current losses in the core while providing a low-reluctance path for the flux."
+   },
+   {
+    "id": "C",
+    "text": "To make the core heavier and more rigid."
+   },
+   {
+    "id": "D",
+    "text": "To allow the core to store electric charge."
+   },
+   {
+    "id": "A",
+    "text": "To increase the core's electrical resistance to the primary current."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.4",
+    "locator": "TP 14038E SPE 23.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.4",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Laminations break up the paths of eddy currents induced in the core, cutting heating losses, while soft iron carries the flux efficiently.",
+   "whyOthersAreWrong": {
+    "A": "The primary current flows in the winding, not through the core.",
+    "C": "Weight/rigidity are not the purpose of laminating.",
+    "D": "Charge storage is a capacitor function, not a core function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-035",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.4",
+  "tcTopicTitle": "Magnetism/electromagnetism – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.4",
+    "title": "Magnetism/electromagnetism – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is hysteresis loss in a magnetic core?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Loss due to the resistance of the winding wire."
+   },
+   {
+    "id": "C",
+    "text": "Energy lost as heat each time the core's magnetization is reversed, because the magnetic domains resist realignment."
+   },
+   {
+    "id": "D",
+    "text": "Loss from the core becoming permanently magnetized to saturation permanently."
+   },
+   {
+    "id": "A",
+    "text": "Loss caused by current leaking through the insulation."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.4",
+    "locator": "TP 14038E SPE 23.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.4",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Repeated reversal of flux wastes energy overcoming domain friction — hysteresis loss, reduced by using soft magnetic materials.",
+   "whyOthersAreWrong": {
+    "A": "Insulation leakage is a different fault/loss.",
+    "B": "Winding resistance causes copper (I²R) loss, not hysteresis.",
+    "D": "Cores are designed to avoid permanent saturation; the loss occurs during normal cycling."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-036",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.4",
+  "tcTopicTitle": "Magnetism/electromagnetism – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.4",
+    "title": "Magnetism/electromagnetism – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two bar magnets are brought together with their north poles facing. What happens, and what rule does it show?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Nothing happens until they touch."
+   },
+   {
+    "id": "C",
+    "text": "They both lose their magnetism immediately."
+   },
+   {
+    "id": "D",
+    "text": "They repel each other; like poles repel and unlike poles attract."
+   },
+   {
+    "id": "A",
+    "text": "They attract each other strongly."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.4",
+    "locator": "TP 14038E SPE 23.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.4",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The fundamental pole rule: like poles repel, unlike poles attract — acting even before contact.",
+   "whyOthersAreWrong": {
+    "A": "North-north is a like-pole pairing, which repels.",
+    "B": "Magnetic force acts at a distance; contact is not required.",
+    "C": "Proximity of like poles does not demagnetize the magnets."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-06-052",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.14",
+  "tcTopicTitle": "Fuses and circuit breakers – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.14",
+    "title": "Fuses and circuit breakers – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How does a thermal circuit breaker operate?",
+  "options": [
+   {
+    "id": "B",
+    "text": "It melts a wire element like a fuse."
+   },
+   {
+    "id": "C",
+    "text": "It senses voltage rather than current."
+   },
+   {
+    "id": "D",
+    "text": "Heat from the load current bends a bimetallic element, which opens the contacts when the current exceeds the rating for long enough."
+   },
+   {
+    "id": "A",
+    "text": "A magnetic coil pulls the contacts open instantly at any overload."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.14",
+    "locator": "TP 14038E SPE 23.14",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "23.14",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Thermal breakers use I²R heating of a bimetal strip, giving an inverse time-current response suited to wire protection.",
+   "whyOthersAreWrong": {
+    "A": "Instant magnetic tripping describes magnetic breakers, not thermal ones.",
+    "B": "A melting element is a fuse; a breaker is resettable.",
+    "C": "The sensed quantity is current (via its heating effect)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-012",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What are the majority charge carriers in N-type and P-type material?",
+  "options": [
+   {
+    "id": "A",
+    "text": "N-type: holes; P-type: electrons."
+   },
+   {
+    "id": "B",
+    "text": "N-type: electrons; P-type: holes."
+   },
+   {
+    "id": "C",
+    "text": "Both types carry charge only by protons."
+   },
+   {
+    "id": "D",
+    "text": "N-type: holes; P-type: holes."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Donor doping gives free electrons (N), acceptor doping gives holes (P) as the majority carriers.",
+   "whyOthersAreWrong": {
+    "A": "That option reverses the two types.",
+    "C": "Protons are fixed in the nuclei and do not carry current in a semiconductor.",
+    "D": "P-type majority carriers are holes, but N-type majority carriers are electrons."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For a silicon diode, approximately what forward voltage must be reached before it conducts significantly (the barrier/knee voltage)?",
+  "options": [
+   {
+    "id": "B",
+    "text": "About 5 volts."
+   },
+   {
+    "id": "C",
+    "text": "About 0.7 volts (about 0.3 volts for germanium)."
+   },
+   {
+    "id": "D",
+    "text": "About 28 volts."
+   },
+   {
+    "id": "A",
+    "text": "About 0.1 volts for all diodes."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Silicon's barrier potential is roughly 0.7 V; below it only a tiny current flows, above it conduction rises rapidly.",
+   "whyOthersAreWrong": {
+    "A": "0.1 V is below the knee of either common material.",
+    "B": "5 V would be a zener breakdown region value for some devices, not the forward knee.",
+    "D": "28 V is a bus voltage, unrelated to diode barrier potential."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-014",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.10",
+  "tcTopicTitle": "Solid-state devices – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.10",
+    "title": "Solid-state devices – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a bipolar transistor used as an amplifier, which current controls which?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The emitter current controls the supply voltage."
+   },
+   {
+    "id": "C",
+    "text": "No current controls another; the transistor is passive."
+   },
+   {
+    "id": "D",
+    "text": "A small base current controls a much larger collector current."
+   },
+   {
+    "id": "A",
+    "text": "A small collector current controls a large base current."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.10",
+    "locator": "TP 14038E SPE 23.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.10",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The transistor is an active device: base current variation produces a proportionally larger collector current variation — current gain.",
+   "whyOthersAreWrong": {
+    "A": "The control relationship runs from base to collector, not the reverse.",
+    "B": "Emitter current is the sum of base and collector currents, not a voltage control.",
+    "C": "A transistor requires power and provides gain; it is not passive."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-022",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.16",
+  "tcTopicTitle": "Decimal, binary, hexadecimal and octal number systems – Computation and conversion",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.16",
+    "title": "Decimal, binary, hexadecimal and octal number systems – Computation and conversion"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An avionics data byte is completely filled, holding the largest value one byte can store (decimal 255). How is that value written in hexadecimal?",
+  "options": [
+   {
+    "id": "A",
+    "text": "F0."
+   },
+   {
+    "id": "B",
+    "text": "FF."
+   },
+   {
+    "id": "C",
+    "text": "99."
+   },
+   {
+    "id": "D",
+    "text": "255 in hex is also written 255."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.16",
+    "locator": "TP 14038E SPE 23.16",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.16",
+    "locator": "FAA-H-8083-30B – Mathematics for Aviation Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "255 = 15 × 16 + 15, and 15 in hex is F, so 255 = FF₁₆ — the maximum value of one byte.",
+   "whyOthersAreWrong": {
+    "A": "F0 is 240 in decimal.",
+    "C": "99₁₆ is 153 in decimal.",
+    "D": "Hex 255 would equal 597 decimal; digits beyond 9 are written A–F."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-07-024",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "23.0",
+  "tcSectionTitle": "Electricity and Electronics",
+  "tcTopicCode": "23.18",
+  "tcTopicTitle": "Boolean expressions, logic gates and truth tables – Theory and application",
+  "topicPath": [
+   {
+    "code": "23.0",
+    "title": "Electricity and Electronics"
+   },
+   {
+    "code": "23.18",
+    "title": "Boolean expressions, logic gates and truth tables – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the output of a two-input OR gate when both inputs are LOW (0)?",
+  "options": [
+   {
+    "id": "B",
+    "text": "It depends on the supply voltage."
+   },
+   {
+    "id": "C",
+    "text": "The output is undefined."
+   },
+   {
+    "id": "D",
+    "text": "LOW (0); an OR gate output is HIGH when any input is HIGH."
+   },
+   {
+    "id": "A",
+    "text": "HIGH (1)."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "23.18",
+    "locator": "TP 14038E SPE 23.18",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-30B",
+    "area": "Standard Practices",
+    "topic": "23.18",
+    "locator": "FAA-H-8083-30B – Basic Electricity",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "OR truth table: the only LOW output occurs when all inputs are LOW.",
+   "whyOthersAreWrong": {
+    "A": "With no HIGH input, an OR gate cannot produce a HIGH output.",
+    "B": "Logic levels are defined by the gate logic, not supply value.",
+    "C": "The truth table defines the output for every input combination."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1796,5 +1796,73 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-252-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "25.0",
+  "tcSectionTitle": "Autoflight Systems",
+  "tcTopicCode": "25.2",
+  "tcTopicTitle": "Flight Management Computer System – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "25.0",
+    "title": "Autoflight Systems"
+   },
+   {
+    "code": "25.2",
+    "title": "Flight Management Computer System – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The route drawn on the navigation display in MAP mode comes from which system's data?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Directly from the GPS receiver, bypassing the FMS."
+   },
+   {
+    "id": "C",
+    "text": "From the air data computer's route memory."
+   },
+   {
+    "id": "D",
+    "text": "From the flight management system, which supplies the active flight plan legs and waypoints that the symbol generator draws on the ND."
+   },
+   {
+    "id": "A",
+    "text": "From the weather radar computer, which draws the route as it scans."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "TP 14038E AV 25.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "25.2",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The ND map is an FMS product: the FMS owns the flight plan, and the display system only renders what the FMS sends it.",
+   "whyOthersAreWrong": {
+    "A": "The radar adds weather echoes to the ND; it does not create the route.",
+    "B": "GPS supplies position to the FMS; the displayed route is the FMS flight plan.",
+    "C": "The ADC supplies air data and has no route function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

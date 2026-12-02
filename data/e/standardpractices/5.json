@@ -4392,5 +4392,73 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-SP-05-017",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes – Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A static port is found partially obstructed by paint after the aircraft was repainted. What is the likely in-flight effect?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Only the radio altimeter will be affected."
+   },
+   {
+    "id": "C",
+    "text": "Static pressure will lag or be trapped, causing altimeter and VSI errors (and airspeed errors), especially in climbs and descents."
+   },
+   {
+    "id": "D",
+    "text": "The compass will deviate."
+   },
+   {
+    "id": "A",
+    "text": "No effect, because the alternate port takes over instantly in all aircraft."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B – Instrument Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Even partial static blockage distorts the reference pressure for the whole pitot-static group; ports must be kept clear and unpainted per the maintenance data.",
+   "whyOthersAreWrong": {
+    "A": "Not all aircraft have dual cross-fed ports, and a common blockage still corrupts the source.",
+    "B": "The radio altimeter is a radar system, independent of static ports.",
+    "D": "Compass deviation is a magnetic phenomenon."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

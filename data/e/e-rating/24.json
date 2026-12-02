@@ -1927,5 +1927,413 @@
   "tags": [],
   "status": "draft",
   "version": 1
+ },
+ {
+  "id": "AV-241-012",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an amplitude-modulated (AM) transmission, how is the voice information carried?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The amplitude of the carrier wave is varied in step with the voice signal, while the carrier frequency stays constant."
+   },
+   {
+    "id": "C",
+    "text": "The phase of the carrier is reversed for each syllable."
+   },
+   {
+    "id": "D",
+    "text": "The carrier is switched fully off between words."
+   },
+   {
+    "id": "A",
+    "text": "The frequency of the carrier is varied while its amplitude stays constant."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AM impresses the audio onto the carrier by changing its strength; the receiver recovers the audio from those amplitude changes. VHF airband voice uses AM.",
+   "whyOthersAreWrong": {
+    "A": "Varying the frequency with constant amplitude describes FM.",
+    "C": "Phase reversal describes a digital/phase modulation scheme, not AM voice.",
+    "D": "Switching the carrier off between words describes keyed (CW) operation, not voice AM."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-019",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which propagation path carries an HF signal to a point far beyond the horizon?",
+  "options": [
+   {
+    "id": "B",
+    "text": "The ground wave, which follows the Earth's surface for thousands of miles."
+   },
+   {
+    "id": "C",
+    "text": "The direct (space) wave between the two antennas."
+   },
+   {
+    "id": "D",
+    "text": "Diffraction around the edge of the Earth at HF only."
+   },
+   {
+    "id": "A",
+    "text": "The sky wave: the signal travels up to the ionosphere and is refracted back down to Earth at a distant point."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "HF sky-wave (skip) propagation is what makes intercontinental aeronautical HF communication possible; the region between ground-wave limit and first sky-wave return is the skip zone.",
+   "whyOthersAreWrong": {
+    "B": "Ground wave is useful at lower frequencies over modest distances, not intercontinental ranges.",
+    "C": "A direct wave needs line of sight between the antennas.",
+    "D": "Diffraction plays only a minor role at these frequencies and ranges."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-241-020",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.1",
+  "tcTopicTitle": "Radio waves and radio signals – Theory and application",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.1",
+    "title": "Radio waves and radio signals – Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Two VHF stations transmit on the same frequency at the same time and both are received. What will the crew usually hear?",
+  "options": [
+   {
+    "id": "B",
+    "text": "A garbled mixture of both transmissions, often with a squeal or beat note, so neither message is reliably understood."
+   },
+   {
+    "id": "C",
+    "text": "Perfect reception of both, one in each headset ear."
+   },
+   {
+    "id": "D",
+    "text": "An automatic priority given to the station that started first."
+   },
+   {
+    "id": "A",
+    "text": "Only the weaker station, clearly."
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "TP 14038E AV 24.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.1",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With AM airband radios, simultaneous transmissions heterodyne and mix; the stronger may partly capture the receiver but the result is normally unreadable, which is why disciplined transmissions matter.",
+   "whyOthersAreWrong": {
+    "A": "The weaker station is not selected; both signals are present together.",
+    "C": "There is no stereo separation of two stations on one channel.",
+    "D": "No automatic priority exists between two aircraft transmitters."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-243-002",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.3",
+  "tcTopicTitle": "Communication – FM, VHF, HF systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.3",
+    "title": "Communication – FM, VHF, HF systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the purpose of the 8.33 kHz channel spacing used in congested VHF airspace?",
+  "options": [
+   {
+    "id": "B",
+    "text": "It allows two aircraft to use one frequency without interference in all cases."
+   },
+   {
+    "id": "C",
+    "text": "It divides each 25 kHz channel into three narrower channels, creating more assignable frequencies in the same band."
+   },
+   {
+    "id": "D",
+    "text": "It is a spacing used only for emergency frequencies."
+   },
+   {
+    "id": "A",
+    "text": "It increases transmitter range by narrowing the signal."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "TP 14038E AV 24.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.3",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Spectrum congestion, not range, drove 8.33 kHz spacing: more channels fit into 118–137 MHz, at the cost of tighter frequency stability and filtering requirements.",
+   "whyOthersAreWrong": {
+    "A": "Narrower spacing does not extend propagation range.",
+    "B": "Sharing one frequency simultaneously still causes interference.",
+    "D": "Emergency frequencies use the standard channel plan; 8.33 is a general airspace measure."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-244-018",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.4",
+  "tcTopicTitle": "Radio-Navigation systems – Theory, components and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.4",
+    "title": "Radio-Navigation systems – Theory, components and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On which frequency does the GPS L1 signal used by civil aviation receivers operate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "121.5 MHz, shared with emergency beacons."
+   },
+   {
+    "id": "B",
+    "text": "108.10 MHz, shared with localizers."
+   },
+   {
+    "id": "C",
+    "text": "978 MHz, shared with UAT data link."
+   },
+   {
+    "id": "D",
+    "text": "1575.42 MHz, in the L-band."
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "TP 14038E AV 24.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-6",
+    "area": "Avionics",
+    "topic": "24.4",
+    "locator": "FAA-H-8083-6 – Advanced Avionics",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Civil GPS uses the L1 carrier at 1575.42 MHz; GNSS antennas and receivers are built for this protected radionavigation band.",
+   "whyOthersAreWrong": {
+    "A": "121.5 MHz is the VHF emergency frequency.",
+    "B": "108.10 MHz is in the VOR/localizer band.",
+    "C": "978 MHz is the UAT ADS-B link in some airspace, not GPS."
+   }
+  },
+  "difficulty": 3,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-2410-004",
+  "ratingCode": "E",
+  "examCode": "AV",
+  "tcSectionCode": "24.0",
+  "tcSectionTitle": "Navigation and Communication Systems",
+  "tcTopicCode": "24.10",
+  "tcTopicTitle": "TCAS – Theory, construction and inspection",
+  "topicPath": [
+   {
+    "code": "24.0",
+    "title": "Navigation and Communication Systems"
+   },
+   {
+    "code": "24.10",
+    "title": "TCAS – Theory, construction and inspection"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pilot is told of a radio failure and must set the transponder without further radio contact. Which code is selected, and what do 7500 and 7700 mean?",
+  "options": [
+   {
+    "id": "B",
+    "text": "7700 for radio failure; 7500 weather avoidance; 7600 training flights."
+   },
+   {
+    "id": "C",
+    "text": "7600 for radio communication failure; 7500 means unlawful interference (hijack) and 7700 is the general emergency code."
+   },
+   {
+    "id": "D",
+    "text": "All three codes mean the same thing."
+   },
+   {
+    "id": "A",
+    "text": "7500 for radio failure; 7600 hijack; 7700 routine flight."
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "TP 14038E AV 24.10",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Avionics",
+    "topic": "24.10",
+    "locator": "FAA-H-8083-31B – Communication and Navigation Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The three special codes are standardized worldwide: 7500 hijack, 7600 radio failure, 7700 emergency — selecting the wrong one creates a serious false alarm.",
+   "whyOthersAreWrong": {
+    "A": "That option permutes the meanings of all three codes.",
+    "B": "Weather and training have no special transponder codes.",
+    "D": "Each code has a distinct, specific meaning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
  }
 ]

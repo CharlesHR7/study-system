@@ -1,0 +1,138 @@
+[
+ {
+  "id": "AV-SP-02-011",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "What is the maximum recommended distance between supports (clamps) on a wire bundle run in a general area of the airframe?",
+  "options": [
+   {
+    "id": "B",
+    "text": "About 6 inches in all areas, regardless of bundle size."
+   },
+   {
+    "id": "C",
+    "text": "About 48 inches, provided the bundle is laced."
+   },
+   {
+    "id": "D",
+    "text": "Supports are not required if the bundle is wrapped in tape."
+   },
+   {
+    "id": "A",
+    "text": "About 24 inches, with closer spacing where the bundle is subject to vibration or movement."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "AC 43.13 practice supports wire bundles at intervals of about 24 inches or less so the bundle cannot sag, chafe or flex excessively.",
+   "whyOthersAreWrong": {
+    "B": "Six inches everywhere is unnecessarily close and is not the standard general interval.",
+    "C": "Lacing holds wires together but does not replace structural support of the bundle.",
+    "D": "Tape is not a support method; unsupported bundles chafe and fail."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-02-015",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "1.0",
+  "tcSectionTitle": "Standard Practices",
+  "tcTopicCode": "1.11",
+  "tcTopicTitle": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing",
+  "topicPath": [
+   {
+    "code": "1.0",
+    "title": "Standard Practices"
+   },
+   {
+    "code": "1.11",
+    "title": "Aircraft electrical wiring – Lacing, clamping, crimping, splicing and routing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are splices in a wire run required to be staggered when several wires in the same bundle are spliced?",
+  "options": [
+   {
+    "id": "B",
+    "text": "To make the splices easier to count during inspection."
+   },
+   {
+    "id": "C",
+    "text": "To increase the resistance of the bundle evenly."
+   },
+   {
+    "id": "D",
+    "text": "To allow all splices to be covered by one piece of heat-shrink."
+   },
+   {
+    "id": "A",
+    "text": "To avoid a bulky, stiff section in the bundle and to keep splices from chafing against each other at one point."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "1.11",
+    "locator": "TP 14038E SPE 1.11",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "1.11",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Staggering distributes the splice bulk along the run, preserving bundle flexibility and preventing splice-to-splice abrasion.",
+   "whyOthersAreWrong": {
+    "B": "Counting convenience is not the reason for staggering.",
+    "C": "Splices should add minimal resistance; staggering is a mechanical practice.",
+    "D": "Each splice needs its own insulation/sealing; one cover for all is not the aim."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]

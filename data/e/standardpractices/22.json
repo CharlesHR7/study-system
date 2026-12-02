@@ -1,0 +1,138 @@
+[
+ {
+  "id": "AV-SP-03-013",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "Electrical hardware – Terminals, splices, connectors, switches, protective devices",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.2",
+    "title": "Electrical hardware – Terminals, splices, connectors, switches, protective devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why are connector contacts often gold-plated in avionics signal applications?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Gold increases the current-carrying capacity of small contacts."
+   },
+   {
+    "id": "C",
+    "text": "Gold makes the contact magnetic for retention."
+   },
+   {
+    "id": "D",
+    "text": "Gold is used because it is cheaper than tin."
+   },
+   {
+    "id": "A",
+    "text": "Gold resists oxidation and corrosion, keeping contact resistance low and stable for low-level signals over long service life."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.2",
+    "locator": "TP 14038E SPE 3.2",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.2",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Gold does not tarnish, so signal contacts keep a clean, low-resistance interface; current capacity is set by contact size, not plating.",
+   "whyOthersAreWrong": {
+    "B": "Plating does not raise the contact's current rating.",
+    "C": "Gold is non-magnetic and plays no retention role.",
+    "D": "Gold plating is chosen for performance despite its cost."
+   }
+  },
+  "difficulty": 2,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-03-017",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "3.0",
+  "tcSectionTitle": "Aircraft Hardware",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "Aircraft electrical wiring – Types, characteristics, wire sizes",
+  "topicPath": [
+   {
+    "code": "3.0",
+    "title": "Aircraft Hardware"
+   },
+   {
+    "code": "3.3",
+    "title": "Aircraft electrical wiring – Types, characteristics, wire sizes"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why is aircraft primary wire usually stranded rather than solid conductor?",
+  "options": [
+   {
+    "id": "B",
+    "text": "Stranded wire has lower resistance than solid wire of the same size."
+   },
+   {
+    "id": "C",
+    "text": "Solid wire cannot carry direct current."
+   },
+   {
+    "id": "D",
+    "text": "Stranded wire is used only because it is lighter."
+   },
+   {
+    "id": "A",
+    "text": "Stranded conductors flex without breaking, giving the fatigue resistance needed in an airframe subject to vibration and movement."
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "3.3",
+    "locator": "TP 14038E SPE 3.3",
+    "note": ""
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Standard Practices",
+    "topic": "3.3",
+    "locator": "AC 43.13-1B, Chapter 11 – Aircraft Electrical Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Flexibility and vibration endurance are the reasons for stranding; a solid conductor would work-harden and fracture in service.",
+   "whyOthersAreWrong": {
+    "B": "For the same gauge, resistance is essentially the same.",
+    "C": "Solid wire carries DC perfectly well — it fails mechanically, not electrically.",
+    "D": "Weight is not the deciding factor; durability in flexing is."
+   }
+  },
+  "difficulty": 1,
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]
