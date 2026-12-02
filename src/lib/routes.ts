@@ -122,6 +122,8 @@ export const ROUTES = {
   compassWorld: (world: string) => `/app/compass/${world}` as const,
   compassSubject: (world: string, subject: string) =>
     `/app/compass/${world}/${subject}` as const,
+  compassSheets: '/app/compass/sheets',
+  compassSheet: (sheet: string) => `/app/compass/sheets/${sheet}` as const,
   // "Meus Planos" mora DENTRO de Minha Conta (a seção PlansSection tem
   // id="plans" na página da conta). Links antigos pra /app/hub#plans são
   // redirecionados pela própria página do hub.

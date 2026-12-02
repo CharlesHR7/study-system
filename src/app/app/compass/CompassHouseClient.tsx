@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Compass, BookOpen, ArrowLeft } from 'lucide-react';
+import { Compass, BookOpen, ArrowLeft, FileText } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import {
@@ -140,6 +140,29 @@ export default function CompassHouseClient() {
           ))}
         </div>
         <p className="mt-6 text-xs leading-relaxed text-[#64748b]">{t('cpHouseRegsNote')}</p>
+      </div>
+
+      {/* 3) AS FICHAS DE ESTUDO — integração em lote (1/dez/2026): as 70
+          fichas produzidas, uma entrada só pra prateleira delas. */}
+      <div>
+        <h2 className="mb-3 text-sm font-semibold tracking-tight text-[#0d213f]">
+          {t('cpSheetsTitle')}
+        </h2>
+        <Link href={ROUTES.compassSheets} className="block">
+          <Card className="rounded-[30px] border-[#d7dee8] bg-white transition-all hover:bg-[#f7f8fa] hover:shadow-md cursor-pointer">
+            <CardContent className="flex items-center gap-3 py-4">
+              <FileText className="h-6 w-6 shrink-0 text-[#d97706]" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm font-semibold text-[#0d213f]">
+                  {t('cpTitle')} — {t('cpSheetsTitle')}
+                </span>
+                <span className="block text-xs leading-relaxed text-[#64748b]">
+                  {t('cpSheetsCardText')}
+                </span>
+              </span>
+            </CardContent>
+          </Card>
+        </Link>
       </div>
     </div>
   );
