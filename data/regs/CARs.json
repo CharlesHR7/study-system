@@ -418,7 +418,7 @@
   "status": "draft",
   "version": 1,
   "id": "REGS-110-007",
-  "stem": "A repair that, if improperly done, would affect the structural strength of the product is a:",
+  "stem": "Under CAR 101.01, a repair that causes an aeronautical product to deviate from its type design, where the deviation has other than a negligible effect on structural strength, performance or other qualities affecting airworthiness, is a:",
   "options": [
    {
     "id": "A",
@@ -439,10 +439,10 @@
   ],
   "correctOptionId": "C",
   "explanation": {
-   "correct": "Repairs that affect structural integrity or performance are classified as major repairs.",
+   "correct": "Under the current CAR 101.01 definition, a major repair is a repair that causes the product to deviate from its type design, where the deviation has other than a negligible effect on weight and centre-of-gravity limits, structural strength, performance and other qualities affecting airworthiness.",
    "whyOthersAreWrong": {
     "A": "A major modification is a change to the type design; this stem describes a repair.",
-    "B": "Specialized maintenance is a category of work; it is not defined by the effect of an improperly done repair on structural strength.",
+    "B": "Specialized maintenance is a category of work; it is not the CAR 101.01 repair classification defined by deviation from the type design.",
     "D": "\"Primary structure repair\" is not the CAR 101.01 defined term; the definition given is for a major repair."
    }
   }
@@ -482,7 +482,7 @@
   "status": "draft",
   "version": 1,
   "id": "REGS-110-008",
-  "stem": "A non-aeronautical part, listed in the IPC and approved by the type certificate holder, is a:",
+  "stem": "A part that is not designed or produced exclusively for use as an aeronautical product, that is made in conformity with the manufacturer's specification or catalogue and identified under the manufacturer's marking scheme, and whose failure does not adversely affect continued safe flight, take-off and landing, is a:",
   "options": [
    {
     "id": "A",
@@ -503,11 +503,11 @@
   ],
   "correctOptionId": "B",
   "explanation": {
-   "correct": "Commercial parts are off-the-shelf industrial parts accepted by the manufacturer for use on the aircraft.",
+   "correct": "A commercial part (CAR 101.01) is a part that is not designed or produced exclusively for aeronautical use, is made in conformity with the manufacturer's specification or catalogue and identified under the manufacturer's marking scheme, and whose failure does not adversely affect continued safe flight, take-off and landing. Being listed in the IPC or approved by the type certificate holder is not the definition.",
    "whyOthersAreWrong": {
-    "A": "A standard part is made to a published consensus specification, not approved for the aircraft by the type certificate holder.",
+    "A": "A standard part is manufactured in accordance with a published consensus specification; the stem describes a part made to the manufacturer's own specification or catalogue, under the manufacturer's marking scheme.",
     "C": "\"Equivalent part\" is not the CAR 101.01 term for this kind of part.",
-    "D": "CAR 101.01 has no such defined term for a non-aeronautical part listed in the IPC."
+    "D": "CAR 101.01 has no such defined term for this kind of part."
    }
   }
  },
@@ -3993,8 +3993,8 @@
     "doc": "CARs",
     "area": "Regulations",
     "topic": "5.0",
-    "locator": "Standard 625 — ELT testing",
-    "note": "ELT performance test interval: 12 months."
+    "locator": "Standard 625, Appendix C, item 12 — ELT operational test (406 MHz)",
+    "note": "406/121.5 MHz ELT, non-water-activated battery: operational test at intervals not exceeding 12 months; performance test at intervals not exceeding 24 months (Standard 625, Appendix C, item 12(b), effective 2019/08/01; tests in accordance with Appendix G of Standard 571)."
    }
   ],
   "difficulty": 1,
@@ -4002,7 +4002,7 @@
    "R-TC01"
   ],
   "id": "REGS-510-004",
-  "stem": "An emergency locator transmitter (ELT) must be performance-tested at intervals not exceeding",
+  "stem": "An emergency locator transmitter (ELT) capable of transmitting on 406 and 121.5 MHz, powered by a non-water-activated battery, must be operational-tested at intervals not exceeding",
   "options": [
    {
     "id": "A",
@@ -4023,10 +4023,10 @@
   ],
   "correctOptionId": "D",
   "explanation": {
-   "correct": "ELTs are checked annually: the performance test interval is 12 months.",
+   "correct": "For a 406/121.5 MHz ELT powered by a non-water-activated battery, Standard 625, Appendix C, item 12(b) prescribes the operational test at intervals not exceeding 12 months, in accordance with Appendix G of Standard 571. (The performance test interval for the same ELT is 24 months.)",
    "whyOthersAreWrong": {
-    "A": "24 months is the interval for altimeter and transponder system tests, not the ELT.",
-    "B": "6 months is shorter than the prescribed ELT interval.",
+    "A": "24 months is the performance test interval for this ELT; the stem asks for the operational test.",
+    "B": "6 months is not a prescribed ELT test interval.",
     "C": "The ELT interval is calendar-based, not flight-hour-based."
    }
   }
@@ -5329,7 +5329,7 @@
     "area": "Regulations",
     "topic": "3.0",
     "locator": "CARs Part IV, Subpart 403 — AME Licences and Ratings",
-    "note": "AME licence categories: M1, M2, E and S."
+    "note": "AME licence categories: M1, M2, E, S and Balloons."
    }
   ],
   "difficulty": 1,
@@ -5344,7 +5344,7 @@
   "options": [
    {
     "id": "A",
-    "text": "M1, M2, E and S"
+    "text": "M1, M2, E, S and Balloons"
    },
    {
     "id": "B",
@@ -5361,7 +5361,7 @@
   ],
   "correctOptionId": "A",
   "explanation": {
-   "correct": "Transport Canada issues AME licences in the M1 and M2 (maintenance), E (avionics/electronics) and S (structures) categories.",
+   "correct": "Transport Canada issues AME licences in the M1 and M2 (maintenance), E (avionics/electronics), S (structures) and Balloons rating categories.",
    "whyOthersAreWrong": {
     "B": "The M rating is split into M1 and M2; a single undifferentiated M category is not issued.",
     "C": "A, B1, B2 and C are EASA Part-66 licence categories, not Transport Canada AME ratings.",
@@ -5548,16 +5548,16 @@
    },
    {
     "id": "D",
-    "text": "Powered glider"
+    "text": "Commuter"
    }
   ],
   "correctOptionId": "C",
   "explanation": {
-   "correct": "Type certificate categories describe the aircraft's approved use and limitations (normal, utility, aerobatic, commuter, transport, and classes such as powered gliders). 'Turbine' describes a powerplant type, not a certification category.",
+   "correct": "Type certificate categories describe the aircraft's approved use and limitations: normal, utility, aerobatic, commuter and transport. 'Turbine' describes a powerplant type, not a certification category.",
    "whyOthersAreWrong": {
     "A": "Utility is a genuine type certificate category.",
     "B": "Aerobatic is a genuine type certificate category.",
-    "D": "Powered gliders form a recognized class for type certification purposes."
+    "D": "Commuter is a genuine type certificate category."
    }
   }
  },
@@ -6416,8 +6416,8 @@
     "doc": "CARs",
     "area": "Regulations",
     "topic": "5.0",
-    "locator": "Standard 571, Appendix G — ELT Performance Testing",
-    "note": "ELTs (other than water-activated battery types) must be checked every 12 months per Appendix G of Standard 571."
+    "locator": "Standard 625, Appendix C, item 12 / Standard 571, Appendix G — ELT performance test (406 MHz)",
+    "note": "406/121.5 MHz ELT (non-water-activated battery): performance test at intervals not exceeding 24 months, per Standard 625, Appendix C, item 12(b) (effective 2019/08/01), performed in accordance with Appendix G of Standard 571; operational test at intervals not exceeding 12 months."
    }
   ],
   "difficulty": 1,
@@ -6428,7 +6428,7 @@
   "status": "draft",
   "version": 1,
   "id": "REGS-510-203",
-  "stem": "Except where equipped with water-activated batteries, an ELT must be performance-tested in accordance with Appendix G of Standard 571 at intervals not exceeding",
+  "stem": "Except where equipped with water-activated batteries, an ELT capable of transmitting on 406 and 121.5 MHz must be performance-tested in accordance with Appendix G of Standard 571 at intervals not exceeding",
   "options": [
    {
     "id": "A",
@@ -6447,11 +6447,11 @@
     "text": "6 months."
    }
   ],
-  "correctOptionId": "A",
+  "correctOptionId": "B",
   "explanation": {
-   "correct": "The standard ELT performance test interval is 12 months under Appendix G of Standard 571.",
+   "correct": "For a 406/121.5 MHz ELT, Standard 625, Appendix C, item 12(b) prescribes the performance test — performed in accordance with Appendix G of Standard 571 — at intervals not exceeding 24 months. The 12-month figure is the operational test interval for the same ELT.",
    "whyOthersAreWrong": {
-    "B": "Twenty-four months is the transponder and pitot-static interval, not the ELT test interval.",
+    "A": "12 months is the operational test interval for a 406/121.5 MHz ELT, not the performance test interval.",
     "C": "Five years is the interval that applies to ELTs with water-activated batteries — the exception stated in the stem.",
     "D": "Six months is not an ELT interval in the standards."
    }
@@ -6480,8 +6480,8 @@
     "doc": "CARs",
     "area": "Regulations",
     "topic": "5.0",
-    "locator": "Standard 571, Appendix G — ELT Performance Testing",
-    "note": "ELTs with water-activated batteries must be re-certified every 5 years."
+    "locator": "Standard 625, Appendix C, item 12 — ELT interval, water-activated battery",
+    "note": "The 5-year interval for ELTs powered by water-activated batteries is prescribed by Standard 625, Appendix C, item 12(a)(ii)/(b)(ii); the performance test itself is performed in accordance with Appendix G of Standard 571."
    }
   ],
   "difficulty": 2,
