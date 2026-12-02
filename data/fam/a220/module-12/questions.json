@@ -150,11 +150,11 @@
     "options": [
       {
         "id": "A",
-        "text": "The indication is not checked there; only the radome is"
+        "text": "The indication is not checked there at all; only the radome is checked at that station on the walk"
       },
       {
         "id": "B",
-        "text": "The indicator must be red; the oxygen service door may be open"
+        "text": "The indicator must be red; the oxygen service door may be open, and the probes are not checked there"
       },
       {
         "id": "C",
@@ -162,7 +162,7 @@
       },
       {
         "id": "D",
-        "text": "The indicator must be green, and the refuel panel must be open"
+        "text": "The indicator must be green, and the refuel panel must be open, with the probes checked on the right side"
       }
     ],
     "correctOptionId": "C",
@@ -215,15 +215,15 @@
     "options": [
       {
         "id": "A",
-        "text": "Only the chocks"
+        "text": "Only the chocks, placed at the nose wheels, with nothing else inspected at the gear itself during transit"
       },
       {
         "id": "C",
-        "text": "The fan blades and the thrust reverser"
+        "text": "The fan blades and the thrust reverser, checked from in front of the nose gear position on the stand"
       },
       {
         "id": "D",
-        "text": "The fuel drain valve and the surge tank inlet"
+        "text": "The fuel drain valve and the surge tank inlet, both checked from the nose gear station during the walk"
       },
       {
         "id": "B",
@@ -279,11 +279,11 @@
     "options": [
       {
         "id": "A",
-        "text": "Cowls open, fan locked, reverser deployed"
+        "text": "Cowls open, fan locked, reverser deployed, so the engine interior can be inspected in detail at transit"
       },
       {
         "id": "C",
-        "text": "Oil access door open, pressure relief door open"
+        "text": "Oil access door open, pressure relief door open, both left open for the departure checks that follow"
       },
       {
         "id": "B",
@@ -291,7 +291,7 @@
       },
       {
         "id": "D",
-        "text": "Only the inlet is checked; the rest is a hangar task"
+        "text": "Only the inlet is checked at transit; the rest of the engine station is a hangar task done weekly"
       }
     ],
     "correctOptionId": "B",
@@ -486,15 +486,15 @@
     "options": [
       {
         "id": "A",
-        "text": "Ignore it — drains are supposed to drip"
+        "text": "Ignore it completely — drains are supposed to drip, and fluid under the aircraft is never a defect on transit"
       },
       {
         "id": "C",
-        "text": "Wipe it up so the next checker is not confused"
+        "text": "Wipe it up so the next checker is not confused, and carry on with the walk-around without reporting it to anyone"
       },
       {
         "id": "D",
-        "text": "Note it only if it is still there at the next transit"
+        "text": "Note it only if it is still there at the next transit, and take no action about it until that later check is done"
       },
       {
         "id": "B",
@@ -743,15 +743,15 @@
     "options": [
       {
         "id": "A",
-        "text": "To repeat the full transit check from zero"
+        "text": "To repeat the full transit check from zero, item by item, exactly as it was done on arrival"
       },
       {
         "id": "C",
-        "text": "To check the passengers are seated"
+        "text": "To check the passengers are seated and belted, walking the fuselage to confirm the cabin is ready"
       },
       {
         "id": "D",
-        "text": "To measure the fuel again with the gauges"
+        "text": "To measure the fuel again with the gauges and compare it with the figures from the refuel panel"
       },
       {
         "id": "B",
@@ -811,15 +811,15 @@
       },
       {
         "id": "A",
-        "text": "Two wing tanks only; the left is the biggest"
+        "text": "Two wing tanks only, one in each wing; the left wing tank is the biggest of the two"
       },
       {
         "id": "C",
-        "text": "One center tank only"
+        "text": "One center tank only, in the center wing box, with no tanks in the wings at all"
       },
       {
         "id": "D",
-        "text": "Four tanks, including a tail tank"
+        "text": "Four tanks, including a tail tank in the rear fuselage for trimming the aircraft"
       }
     ],
     "correctOptionId": "B",
@@ -1129,11 +1129,11 @@
     "options": [
       {
         "id": "A",
-        "text": "A status message — no action ever required"
+        "text": "A status message — no action ever required, and it can be cleared and forgotten at once"
       },
       {
         "id": "B",
-        "text": "An advisory — information only"
+        "text": "An advisory — information only, requiring no action and no entry in the technical log at all"
       },
       {
         "id": "C",
@@ -1141,7 +1141,7 @@
       },
       {
         "id": "D",
-        "text": "A warning — the aircraft can never depart"
+        "text": "A warning — the aircraft can never depart again until the message has cleared itself in service"
       }
     ],
     "correctOptionId": "C",
@@ -1193,7 +1193,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Nothing — the OMS only stores fuel data"
+        "text": "Nothing useful — the OMS only stores fuel data and uplift figures for the operator"
       },
       {
         "id": "B",
@@ -1201,11 +1201,11 @@
       },
       {
         "id": "C",
-        "text": "A passenger load sheet"
+        "text": "A passenger load sheet showing the weights carried on the flight that has just landed"
       },
       {
         "id": "D",
-        "text": "The FMS flight plan for the next leg"
+        "text": "The FMS flight plan for the next leg, loaded and ready for the departing crew's briefing"
       }
     ],
     "correctOptionId": "B",
@@ -1261,15 +1261,15 @@
       },
       {
         "id": "A",
-        "text": "It is recorded, because the conversation happened on a recorded line"
+        "text": "It is recorded anyway, because the conversation happened on a recorded line and that recording is the legal record of the defect"
       },
       {
         "id": "C",
-        "text": "It becomes the next crew's problem automatically"
+        "text": "It becomes the next crew's problem automatically, transferring to them when they accept the aircraft for flight that day"
       },
       {
         "id": "D",
-        "text": "It is fine, as long as the mechanic remembers it"
+        "text": "It is fine as it stands, as long as the mechanic remembers it and mentions it again at the next transit check on the line"
       }
     ],
     "correctOptionId": "B",
@@ -1325,15 +1325,15 @@
       },
       {
         "id": "A",
-        "text": "Clear the message and let the aircraft go — cautions are advisory in nature"
+        "text": "Clear the message and let the aircraft go on time — cautions are advisory in nature and need no action or log entry before departure"
       },
       {
         "id": "B",
-        "text": "Ask the crew to accept it verbally and note nothing"
+        "text": "Ask the crew to accept it verbally and note nothing, the verbal acceptance replacing any entry in the technical log"
       },
       {
         "id": "D",
-        "text": "Pull the circuit breaker so the message disappears"
+        "text": "Pull the circuit breaker so the message disappears, and release the aircraft with the breaker left pulled for flight"
       }
     ],
     "correctOptionId": "C",
@@ -1386,7 +1386,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Ground the aircraft until the missing lines are found"
+        "text": "Ground the aircraft until the missing lines are found and refitted to the wheel brake units"
       },
       {
         "id": "B",
@@ -1394,11 +1394,11 @@
       },
       {
         "id": "C",
-        "text": "The lines are inside the tires"
+        "text": "The lines are inside the tires, hidden from view, and they are checked only when a tire is changed"
       },
       {
         "id": "D",
-        "text": "Top up the hydraulic reservoir and continue"
+        "text": "Top up the hydraulic reservoir and continue, treating the report as a low hydraulic quantity defect"
       }
     ],
     "correctOptionId": "B",
@@ -1514,15 +1514,15 @@
     "options": [
       {
         "id": "A",
-        "text": "Any extension is acceptable"
+        "text": "Any extension is acceptable for towing, the strut position making no difference to the tow"
       },
       {
         "id": "C",
-        "text": "Fully compressed, to lower the aircraft"
+        "text": "Fully compressed, to lower the aircraft and make the towbar connection easier to reach"
       },
       {
         "id": "D",
-        "text": "Between 20 cm and 25 cm only"
+        "text": "Between 20 cm and 25 cm only, that narrow band being the approved range for every tow"
       },
       {
         "id": "B",
@@ -1578,7 +1578,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Tow slowly — the driver has experience"
+        "text": "Tow slowly and carefully — the driver has experience of moving the aircraft in this state before, many times"
       },
       {
         "id": "B",
@@ -1586,11 +1586,11 @@
       },
       {
         "id": "C",
-        "text": "Tow, but only rearward"
+        "text": "Tow, but only rearward, keeping the speed low until the aircraft is clear of the stand area and parked"
       },
       {
         "id": "D",
-        "text": "Disconnect the light and tow"
+        "text": "Disconnect the light and tow as normal, reporting the unserviceable light after the tow is finished"
       }
     ],
     "correctOptionId": "B",

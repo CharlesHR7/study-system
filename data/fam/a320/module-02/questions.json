@@ -86,15 +86,15 @@
   "options": [
    {
     "id": "A",
-    "text": "IDG 1"
+    "text": "IDG 1, driven by engine 1"
    },
    {
     "id": "C",
-    "text": "The RAT"
+    "text": "The RAT, in-flight source"
    },
    {
     "id": "D",
-    "text": "Battery 1"
+    "text": "Battery 1, the main source"
    },
    {
     "id": "B",
@@ -154,15 +154,15 @@
    },
    {
     "id": "A",
-    "text": "AC BUS 2 and DC BUS 2 only"
+    "text": "AC BUS 2 and DC BUS 2 only, fed from generator 2 through TR2 on its own side of the network"
    },
    {
     "id": "B",
-    "text": "Only the ground service bus"
+    "text": "Only the ground service bus, supplying the limited loads needed for servicing on the ground"
    },
    {
     "id": "D",
-    "text": "The RAT bus"
+    "text": "The RAT bus, supplying the whole network from the emergency generator in normal flight"
    }
   ],
   "correctOptionId": "C",
@@ -407,15 +407,15 @@
    },
    {
     "id": "A",
-    "text": "The GPU"
+    "text": "The GPU, connected from outside the aircraft"
    },
    {
     "id": "B",
-    "text": "The APU generator only"
+    "text": "The APU generator only, started up automatically for this case"
    },
    {
     "id": "D",
-    "text": "TR2 alone"
+    "text": "TR2 alone, converting the remaining AC power for the DC buses"
    }
   ],
   "correctOptionId": "C",
@@ -597,15 +597,15 @@
    },
    {
     "id": "A",
-    "text": "Ram air only"
+    "text": "Ram air only, in flight"
    },
    {
     "id": "C",
-    "text": "Hydraulic fluid"
+    "text": "Hydraulic fluid in the lines"
    },
    {
     "id": "D",
-    "text": "Engine bleed air"
+    "text": "Engine bleed air, when hot"
    }
   ],
   "correctOptionId": "B",
@@ -657,7 +657,7 @@
   "options": [
    {
     "id": "A",
-    "text": "A red ECAM warning only"
+    "text": "A red ECAM warning only, with no local indication at the IDG itself"
    },
    {
     "id": "C",
@@ -665,11 +665,11 @@
    },
    {
     "id": "B",
-    "text": "The IDG shutting down immediately"
+    "text": "The IDG shutting down immediately when it clogs"
    },
    {
     "id": "D",
-    "text": "A smell in the cabin"
+    "text": "A smell in the cabin, noticed by the crew and the passengers"
    }
   ],
   "correctOptionId": "C",
@@ -721,15 +721,15 @@
   "options": [
    {
     "id": "A",
-    "text": "The GPU is connected"
+    "text": "The GPU is connected, transferring the network to ground power"
    },
    {
     "id": "B",
-    "text": "The DPI pops"
+    "text": "The DPI pops, showing the filter is clogged"
    },
    {
     "id": "C",
-    "text": "The aircraft lands"
+    "text": "The aircraft lands, at the end of every flight"
    },
    {
     "id": "D",
@@ -789,15 +789,15 @@
    },
    {
     "id": "B",
-    "text": "The IDGs only"
+    "text": "The IDGs only, on both sides of the aircraft"
    },
    {
     "id": "C",
-    "text": "The batteries only"
+    "text": "The batteries only, and their charge limiters"
    },
    {
     "id": "D",
-    "text": "The RAT deployment"
+    "text": "The RAT deployment, in an emergency only"
    }
   ],
   "correctOptionId": "A",
@@ -1038,11 +1038,11 @@
   "options": [
    {
     "id": "B",
-    "text": "The entire aircraft network"
+    "text": "The entire aircraft network, including all flight control loads"
    },
    {
     "id": "C",
-    "text": "Only the cargo lights battery"
+    "text": "Only the cargo lights battery, charged up for night stops"
    },
    {
     "id": "A",
@@ -1050,7 +1050,7 @@
    },
    {
     "id": "D",
-    "text": "The flight controls"
+    "text": "The flight controls, so they can be tested on the ground"
    }
   ],
   "correctOptionId": "A",
@@ -1101,7 +1101,7 @@
   "options": [
    {
     "id": "A",
-    "text": "The GAPCU"
+    "text": "The GAPCU, working through the ground power contactors"
    },
    {
     "id": "B",
@@ -1109,11 +1109,11 @@
    },
    {
     "id": "C",
-    "text": "The DPI"
+    "text": "The DPI, fitted on each IDG oil filter"
    },
    {
     "id": "D",
-    "text": "The static inverter"
+    "text": "The static inverter, converting DC into AC power"
    }
   ],
   "correctOptionId": "B",

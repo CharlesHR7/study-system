@@ -534,7 +534,7 @@
   "options": [
    {
     "id": "A",
-    "text": "The aircraft is without power until the crew restarts an engine"
+    "text": "The aircraft is without power until the crew restarts an engine, because no emergency electrical source is fitted to take over in flight at all"
    },
    {
     "id": "B",
@@ -542,11 +542,11 @@
    },
    {
     "id": "C",
-    "text": "External power is connected in flight through the receptacle"
+    "text": "External power is connected in flight through the receptacle, a ground power unit being brought alongside to supply the aircraft until landing"
    },
    {
     "id": "D",
-    "text": "The RAT deploys first and the batteries are only used after the RAT fails"
+    "text": "The RAT deploys first and the batteries are only used after the RAT fails, the batteries playing no part while the RAT is deploying and spinning up"
    }
   ],
   "correctOptionId": "B",
@@ -728,11 +728,11 @@
   "options": [
    {
     "id": "B",
-    "text": "Reset every circuit breaker on both flight deck panels"
+    "text": "Reset every circuit breaker on both flight deck panels, then see whether the system comes back to life"
    },
    {
     "id": "C",
-    "text": "Start the APU — all electrical faults are generation faults"
+    "text": "Start the APU — all electrical faults are generation faults, so restoring generation restores the system"
    },
    {
     "id": "A",
@@ -740,7 +740,7 @@
    },
    {
     "id": "D",
-    "text": "Replace the system's LRU first, then check the wiring"
+    "text": "Replace the system's LRU first with a serviceable unit, then check the wiring if the fault is still there"
    }
   ],
   "correctOptionId": "A",
@@ -856,11 +856,11 @@
   "options": [
    {
     "id": "A",
-    "text": "External power is already powering the aircraft"
+    "text": "External power is already powering the aircraft, with its contactors closed and buses fed"
    },
    {
     "id": "B",
-    "text": "The APU generator is available as a backup"
+    "text": "The APU generator is available as a backup and ready to take over the electrical network"
    },
    {
     "id": "C",
@@ -868,7 +868,7 @@
    },
    {
     "id": "D",
-    "text": "The GPU battery is fully charged"
+    "text": "The GPU battery is fully charged and the unit is ready to be towed to the aircraft"
    }
   ],
   "correctOptionId": "C",
@@ -920,11 +920,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Hold the EXT PWR pushbutton in for 30 seconds to force the contactors"
+    "text": "Hold the EXT PWR pushbutton in for 30 seconds to force the contactors closed and connect the supply anyway"
    },
    {
     "id": "B",
-    "text": "Start the engines to charge the receptacle, then try again"
+    "text": "Start the engines to charge the receptacle from the engine generators, then try selecting external power again"
    },
    {
     "id": "D",
@@ -932,7 +932,7 @@
    },
    {
     "id": "C",
-    "text": "Select EXT PWR anyway; the AVAIL light is only advisory"
+    "text": "Select EXT PWR anyway and use the power; the AVAIL light is only advisory and can safely be disregarded in service"
    }
   ],
   "correctOptionId": "D",
@@ -984,7 +984,7 @@
   "options": [
    {
     "id": "B",
-    "text": "Hydraulic power to retract the landing gear"
+    "text": "Hydraulic power to retract the landing gear while the aircraft is being positioned on the stand"
    },
    {
     "id": "A",
@@ -992,11 +992,11 @@
    },
    {
     "id": "C",
-    "text": "Power to start the APU from the nose panel"
+    "text": "Power to start the APU from the nose panel, using the panel's own APU start switch and controls"
    },
    {
     "id": "D",
-    "text": "Full aircraft power, identical to having the APU running"
+    "text": "Full aircraft power, identical to having the APU running, with every bus and system fully powered"
    }
   ],
   "correctOptionId": "A",
@@ -1112,15 +1112,15 @@
   "options": [
    {
     "id": "A",
-    "text": "The APU compartment door itself: opening it automatically shuts the APU down"
+    "text": "The APU compartment door itself: opening it automatically shuts the APU down, and the door carries the external power controls as well"
    },
    {
     "id": "B",
-    "text": "The refuel panel: its emergency stop also kills the APU"
+    "text": "The refuel panel on the right side of the fuselage: its emergency stop also kills the APU and stops the fuel pumps during servicing"
    },
    {
     "id": "D",
-    "text": "The ELECTRICAL panel on the overhead — the ground crew must enter the flight deck to use it"
+    "text": "The ELECTRICAL panel on the overhead — the ground crew must enter the flight deck to use it, since no external APU stop is provided"
    },
    {
     "id": "C",

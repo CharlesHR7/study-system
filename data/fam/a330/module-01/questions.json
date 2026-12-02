@@ -664,7 +664,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Only the DC BAT BUS"
+    "text": "Only the DC BAT BUS, with no essential bus supplied at all"
    },
    {
     "id": "B",
@@ -672,11 +672,11 @@
    },
    {
     "id": "C",
-    "text": "All AC and DC buses"
+    "text": "All AC and DC buses, as in the normal flight configuration"
    },
    {
     "id": "D",
-    "text": "Only the AC ESS BUS"
+    "text": "Only the AC ESS BUS, with neither of the DC buses supplied"
    }
   ],
   "correctOptionId": "B",
@@ -728,7 +728,7 @@
   "options": [
    {
     "id": "A",
-    "text": "A 30-minute ground power run"
+    "text": "A 30-minute ground power run with the aircraft electrically energized on the ramp"
    },
    {
     "id": "B",
@@ -736,11 +736,11 @@
    },
    {
     "id": "C",
-    "text": "Removing the oil filter"
+    "text": "Removing the oil filter and refitting it before the level is read on the sight glass"
    },
    {
     "id": "D",
-    "text": "A full-power engine run"
+    "text": "A full-power engine run carried out at takeoff thrust before the inspection begins"
    }
   ],
   "correctOptionId": "B",
@@ -1116,15 +1116,15 @@
    },
    {
     "id": "A",
-    "text": "Nothing — servicing ends at the IDG"
+    "text": "Nothing at all in the cockpit — the servicing task ends entirely at the IDG itself"
    },
    {
     "id": "C",
-    "text": "Select both generators OFF"
+    "text": "Select both generators OFF on the overhead panel and leave them off after servicing"
    },
    {
     "id": "D",
-    "text": "Reset the IDG oil filter DPI three times"
+    "text": "Reset the IDG oil filter DPI three times in succession as the final servicing step"
    }
   ],
   "correctOptionId": "B",
@@ -1180,15 +1180,15 @@
    },
    {
     "id": "A",
-    "text": "Push it back in and make no entry"
+    "text": "Push it back in by hand and make no entry anywhere, since the indication is not recorded"
    },
    {
     "id": "C",
-    "text": "Replace the IDG immediately in all cases"
+    "text": "Replace the IDG immediately in all cases, because no reset alternative exists in the TSM"
    },
    {
     "id": "D",
-    "text": "Ignore it if the oil level is in the green band"
+    "text": "Ignore it whenever the oil level is in the green band, since the level cancels the DPI"
    }
   ],
   "correctOptionId": "B",

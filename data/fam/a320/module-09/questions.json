@@ -22,7 +22,7 @@
   "options": [
    {
     "id": "B",
-    "text": "In flight and on the ground"
+    "text": "In flight and on the ground, at any time"
    },
    {
     "id": "A",
@@ -30,11 +30,11 @@
    },
    {
     "id": "C",
-    "text": "Only in flight"
+    "text": "Only in flight, between take-off and landing"
    },
    {
     "id": "D",
-    "text": "Only in the hangar"
+    "text": "Only in the hangar, during maintenance visits"
    }
   ],
   "correctOptionId": "A",
@@ -90,15 +90,15 @@
    },
    {
     "id": "A",
-    "text": "Talks to one computer only"
+    "text": "Talks to one computer only, the single system selected by the crew on the MCDU menu page"
    },
    {
     "id": "C",
-    "text": "Runs BITE tests on demand"
+    "text": "Runs BITE tests on demand, whenever a system test is selected from the MCDU menu by the crew"
    },
    {
     "id": "D",
-    "text": "Prints reports automatically"
+    "text": "Prints reports automatically, sending the post-flight report to the printer at the end of every leg"
    }
   ],
   "correctOptionId": "B",
@@ -150,11 +150,11 @@
   "options": [
    {
     "id": "A",
-    "text": "In the CFDIU only"
+    "text": "In the CFDIU only, exactly as it does in flight"
    },
    {
     "id": "B",
-    "text": "Nowhere - memorisation stops"
+    "text": "Nowhere - memorisation stops on the ground"
    },
    {
     "id": "C",
@@ -162,7 +162,7 @@
    },
    {
     "id": "D",
-    "text": "In the printer buffer"
+    "text": "In the printer buffer, until the report is printed"
    }
   ],
   "correctOptionId": "C",
@@ -409,15 +409,15 @@
    },
    {
     "id": "A",
-    "text": "At engine shutdown"
+    "text": "At engine shutdown, at the end of the flight"
    },
    {
     "id": "B",
-    "text": "At gate arrival plus 3 minutes"
+    "text": "At gate arrival plus 3 minutes, after parking"
    },
    {
     "id": "D",
-    "text": "At the next take-off"
+    "text": "At the next take-off, on the following flight"
    }
   ],
   "correctOptionId": "C",
@@ -532,15 +532,15 @@
   "options": [
    {
     "id": "B",
-    "text": "A single discrete wire"
+    "text": "A single discrete wire carrying a status signal"
    },
    {
     "id": "C",
-    "text": "The printer bus"
+    "text": "The printer bus, shared with the flight deck printer"
    },
    {
     "id": "D",
-    "text": "Bluetooth"
+    "text": "Bluetooth, over a short-range wireless link"
    },
    {
     "id": "A",
@@ -659,11 +659,11 @@
   "options": [
    {
     "id": "A",
-    "text": "A 64-leg ARINC memory"
+    "text": "A 64-leg ARINC memory, storing the failure history of the last 64 flights for later download on the ground"
    },
    {
     "id": "B",
-    "text": "A printed report"
+    "text": "A printed report, produced on the flight deck printer at the end of each flight leg"
    },
    {
     "id": "C",
@@ -671,7 +671,7 @@
    },
    {
     "id": "D",
-    "text": "An ECAM page of its own"
+    "text": "An ECAM page of its own, dedicated to that system and shown on the lower display unit"
    }
   ],
   "correctOptionId": "C",
@@ -787,15 +787,15 @@
   "options": [
    {
     "id": "B",
-    "text": "A refuelling procedure"
+    "text": "A refuelling procedure done at the refuel panel"
    },
    {
     "id": "C",
-    "text": "A towing check"
+    "text": "A towing check, performed before moving the aircraft on the ground"
    },
    {
     "id": "D",
-    "text": "A fire bottle discharge"
+    "text": "A fire bottle discharge, firing the extinguisher bottle"
    },
    {
     "id": "A",
@@ -851,15 +851,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Scanning the ramp for FOD"
+    "text": "Scanning the ramp for FOD, walking the apron around the aircraft before departure"
    },
    {
     "id": "C",
-    "text": "A radar weather scan"
+    "text": "A radar weather scan, sweeping ahead of the aircraft to paint weather returns"
    },
    {
     "id": "D",
-    "text": "Scanning documents into the tech log"
+    "text": "Scanning documents into the tech log, digitising the paperwork for the flight"
    },
    {
     "id": "B",
@@ -915,7 +915,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Removing the most expensive box first"
+    "text": "Removing the most expensive box first, then working down the list of units by price"
    },
    {
     "id": "C",
@@ -923,11 +923,11 @@
    },
    {
     "id": "B",
-    "text": "Clearing all CFDS messages"
+    "text": "Clearing all CFDS messages, wiping the reports before starting any troubleshooting work"
    },
    {
     "id": "D",
-    "text": "Ordering a replacement unit"
+    "text": "Ordering a replacement unit, raising the requisition before any test has been carried out"
    }
   ],
   "correctOptionId": "C",
@@ -983,15 +983,15 @@
    },
    {
     "id": "A",
-    "text": "Replace first, test later"
+    "text": "Replace first, test later, as the first step"
    },
    {
     "id": "B",
-    "text": "Ignore class 3 messages entirely"
+    "text": "Ignore class 3 messages entirely during the transit"
    },
    {
     "id": "C",
-    "text": "Print the PFR and depart"
+    "text": "Print the PFR and depart without further checks"
    }
   ],
   "correctOptionId": "D",
@@ -1043,11 +1043,11 @@
   "options": [
    {
     "id": "B",
-    "text": "It does not interrupt anything"
+    "text": "It does not interrupt anything, and normal scanning continues in the background while the menu dialogue with the selected system goes on"
    },
    {
     "id": "C",
-    "text": "Because the printer is busy"
+    "text": "Because the printer is busy, printing the post-flight report for the previous leg while the menu is being used on the MCDU"
    },
    {
     "id": "A",
@@ -1055,7 +1055,7 @@
    },
    {
     "id": "D",
-    "text": "Because the BITEs shut down"
+    "text": "Because the BITEs shut down, stopping all built-in test equipment in the connected systems for the duration of the menu session"
    }
   ],
   "correctOptionId": "A",
@@ -1107,7 +1107,7 @@
   "options": [
    {
     "id": "A",
-    "text": "One of the reports is broken"
+    "text": "One of the reports is broken, and its contents cannot be trusted until the unit is replaced"
    },
    {
     "id": "B",
@@ -1115,11 +1115,11 @@
    },
    {
     "id": "C",
-    "text": "The message is a false recording"
+    "text": "The message is a false recording, generated in error by the system and safe to disregard completely"
    },
    {
     "id": "D",
-    "text": "The crew missed a warning"
+    "text": "The crew missed a warning, overlooking an ECAM message that was presented to them during the flight"
    }
   ],
   "correctOptionId": "B",

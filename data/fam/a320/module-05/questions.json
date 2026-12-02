@@ -153,15 +153,15 @@
    },
    {
     "id": "A",
-    "text": "Drive the rudder directly"
+    "text": "Drive the rudder directly, through its own hydraulic actuators"
    },
    {
     "id": "B",
-    "text": "Store the navigation database"
+    "text": "Store the navigation database for the FMGC"
    },
    {
     "id": "D",
-    "text": "Generate ECAM warnings"
+    "text": "Generate ECAM warnings for the crew when a system fails"
    }
   ],
   "correctOptionId": "C",
@@ -467,7 +467,7 @@
   "options": [
    {
     "id": "A",
-    "text": "One FMGC has failed completely"
+    "text": "One FMGC has failed completely, leaving the other in charge"
    },
    {
     "id": "D",
@@ -475,11 +475,11 @@
    },
    {
     "id": "B",
-    "text": "Both FMGCs have failed"
+    "text": "Both FMGCs have failed, leaving only the back-up mode available"
    },
    {
     "id": "C",
-    "text": "The autopilot is disconnected by design"
+    "text": "The autopilot is disconnected by design, as part of this mode"
    }
   ],
   "correctOptionId": "D",
@@ -595,11 +595,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Dual operation with a spare"
+    "text": "Dual operation with a spare, ready to take over at any time"
    },
    {
     "id": "C",
-    "text": "Independent operation"
+    "text": "Independent operation, with each FMGC working on its own"
    },
    {
     "id": "B",
@@ -607,7 +607,7 @@
    },
    {
     "id": "D",
-    "text": "Single operation"
+    "text": "Single operation, with one FMGC still fully working"
    }
   ],
   "correctOptionId": "B",
@@ -785,11 +785,11 @@
   "options": [
    {
     "id": "B",
-    "text": "'TERRAIN, TERRAIN'"
+    "text": "'TERRAIN, TERRAIN', repeated, with a PFD indication"
    },
    {
     "id": "C",
-    "text": "'WINDSHEAR'"
+    "text": "'WINDSHEAR', called out once, with PFD indication"
    },
    {
     "id": "A",
@@ -797,7 +797,7 @@
    },
    {
     "id": "D",
-    "text": "'TRAFFIC, TRAFFIC'"
+    "text": "'TRAFFIC, TRAFFIC', repeated, with PFD indication"
    }
   ],
   "correctOptionId": "A",
@@ -849,15 +849,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Fuel quantity"
+    "text": "Fuel quantity in all of the aircraft's tanks"
    },
    {
     "id": "C",
-    "text": "Bleed pressure"
+    "text": "Bleed pressure in the pneumatic system ducts"
    },
    {
     "id": "D",
-    "text": "Gear sequencing"
+    "text": "Gear sequencing during extension and retraction"
    },
    {
     "id": "B",
@@ -916,15 +916,15 @@
    },
    {
     "id": "A",
-    "text": "The radios and the speakers"
+    "text": "The radios and the speakers, carrying the audio signals"
    },
    {
     "id": "B",
-    "text": "The CFDIU and the printer"
+    "text": "The CFDIU and the printer, for the post flight report"
    },
    {
     "id": "D",
-    "text": "The gear and the brakes"
+    "text": "The gear and the brakes, during taxi and landing"
    }
   ],
   "correctOptionId": "C",
@@ -1039,15 +1039,15 @@
   "options": [
    {
     "id": "B",
-    "text": "Two extra ELACs"
+    "text": "Two extra ELACs, fitted as additional elevator and aileron computers in the avionics bay"
    },
    {
     "id": "C",
-    "text": "Two spare SECs kept powered off"
+    "text": "Two spare SECs kept powered off in the bay, ready to replace a failed unit at any time"
    },
    {
     "id": "D",
-    "text": "The two LGCIUs"
+    "text": "The two LGCIUs, fitted for the landing gear and counted with the flight controls"
    },
    {
     "id": "A",

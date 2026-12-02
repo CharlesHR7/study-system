@@ -90,15 +90,15 @@
    },
    {
     "id": "A",
-    "text": "To store reserve fuel for an ETOPS diversion"
+    "text": "To store a quantity of reserve fuel in each wing tank, set aside only for use during an ETOPS diversion"
    },
    {
     "id": "C",
-    "text": "To separate water from fuel before it reaches the pumps"
+    "text": "To separate the water from the fuel and collect it safely before the fuel reaches the engine feed pumps"
    },
    {
     "id": "D",
-    "text": "To vent the wing tank to the surge tank"
+    "text": "To vent the wing tank outboard to the surge tank whenever the pressure inside the tank rises in flight"
    }
   ],
   "correctOptionId": "B",
@@ -151,15 +151,15 @@
   "options": [
    {
     "id": "A",
-    "text": "To pressurize the tanks so the pumps do not need to run"
+    "text": "To pressurize the fuel tanks with bleed air, so that the engine feed pumps do not need to run in flight"
    },
    {
     "id": "B",
-    "text": "To feed nitrogen-enriched air into the tanks"
+    "text": "To feed nitrogen-enriched air from the inert gas system into the tanks, to replace the fuel as it is used"
    },
    {
     "id": "D",
-    "text": "To drain fuel vapour overboard during refuelling only"
+    "text": "To drain fuel vapour overboard during refuelling and defuelling operations, and at no other time"
    },
    {
     "id": "C",
@@ -409,7 +409,7 @@
   "options": [
    {
     "id": "A",
-    "text": "The normal quantity calculation performed by the CPIOM fuel applications"
+    "text": "The normal quantity calculation performed by the CPIOM fuel applications and shown on the cockpit fuel pages"
    },
    {
     "id": "C",
@@ -417,11 +417,11 @@
    },
    {
     "id": "B",
-    "text": "A cockpit display of fuel quantity in the standby instrument system"
+    "text": "A cockpit display of the fuel quantity, presented on the standby instrument system for use after a failure"
    },
    {
     "id": "D",
-    "text": "A mechanical sight gauge on each tank"
+    "text": "A mechanical sight gauge fitted on the outer skin of each tank, read directly by the refuelling operator"
    }
   ],
   "correctOptionId": "C",
@@ -539,7 +539,7 @@
   "options": [
    {
     "id": "B",
-    "text": "The last commanded position, locked by the actuator brake"
+    "text": "The last commanded position"
    },
    {
     "id": "C",
@@ -604,15 +604,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Opens the APU isolation valve wider to compensate"
+    "text": "Opens the APU isolation valve wider, to compensate for the damage that the open circuit indicates"
    },
    {
     "id": "C",
-    "text": "Switches the APU feed to the right side of the gallery"
+    "text": "Switches the APU fuel feed automatically over to the right-hand side of the refuel gallery instead"
    },
    {
     "id": "D",
-    "text": "Sends a maintenance message only, and APU feed continues"
+    "text": "Sends a maintenance message only, while the APU fuel feed continues to operate completely normally"
    },
    {
     "id": "B",
@@ -668,7 +668,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Under the center wing box"
+    "text": "Under the center wing box, behind an access panel in the lower fuselage skin"
    },
    {
     "id": "C",
@@ -676,11 +676,11 @@
    },
    {
     "id": "B",
-    "text": "On the left wing leading edge"
+    "text": "On the left wing leading edge only, with no coupling fitted anywhere on the right wing"
    },
    {
     "id": "D",
-    "text": "On the aft belly fairing, beside the refuel panel"
+    "text": "On the aft belly fairing, beside the Integrated Refuel Panel and its ground connectors"
    }
   ],
   "correctOptionId": "C",
@@ -732,7 +732,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Pressure defuel is available on battery power only"
+    "text": "Pressure defuel is available on battery power only, and not when any other electrical power source is in use"
    },
    {
     "id": "D",
@@ -740,11 +740,11 @@
    },
    {
     "id": "B",
-    "text": "During defuelling, the high-level protection stays active to protect the tanks"
+    "text": "During defuelling, the high-level protection stays fully active at all times, to protect the tanks against overfilling"
    },
    {
     "id": "C",
-    "text": "Suction defuel uses the aircraft pumps to push fuel out"
+    "text": "Suction defuel uses the aircraft's own fuel pumps to push the fuel out of the tanks and into the bowser"
    }
   ],
   "correctOptionId": "D",
@@ -796,11 +796,11 @@
   "options": [
    {
     "id": "B",
-    "text": "The center tank becomes empty"
+    "text": "The center tank becomes completely empty and both of its pumps stop during the jettison operation"
    },
    {
     "id": "C",
-    "text": "The crossfeed valves close"
+    "text": "The crossfeed valves close automatically at the end of the jettison sequence, in both wings together"
    },
    {
     "id": "A",
@@ -808,7 +808,7 @@
    },
    {
     "id": "D",
-    "text": "The landing gear is extended"
+    "text": "The landing gear is extended and locked down, in preparation for the landing that follows the jettison"
    }
   ],
   "correctOptionId": "A",
@@ -924,11 +924,11 @@
   "options": [
    {
     "id": "A",
-    "text": "The fibres filter water vapour out of the bleed air"
+    "text": "The hollow fibres filter the water vapour out of the incoming bleed air before it reaches the fuel tanks"
    },
    {
     "id": "B",
-    "text": "Nitrogen passes radially through the fibres and oxygen continues axially"
+    "text": "Nitrogen-enriched air passes radially through the fibres and oxygen-enriched air continues axially"
    },
    {
     "id": "C",
@@ -936,7 +936,7 @@
    },
    {
     "id": "D",
-    "text": "Both gases leave together and are separated in the distribution pipes"
+    "text": "Both gases leave the module together, still mixed, and are only separated later in the distribution pipes"
    }
   ],
   "correctOptionId": "C",

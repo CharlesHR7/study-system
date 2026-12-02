@@ -86,11 +86,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Only the ECAM warning texts"
+    "text": "Only the ECAM warning texts, with no fault messages, sources or references of any kind"
    },
    {
     "id": "C",
-    "text": "A list of parts to replace automatically"
+    "text": "A list of parts to replace automatically, without any troubleshooting being required"
    },
    {
     "id": "B",
@@ -98,7 +98,7 @@
    },
    {
     "id": "D",
-    "text": "The crew's duty roster"
+    "text": "The crew's duty roster for the flight, printed together with the technical messages"
    }
   ],
   "correctOptionId": "B",
@@ -215,11 +215,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Normal mode is ground only; interactive mode is in flight"
+    "text": "Normal mode is ground only, while interactive mode is the mode used during the flight"
    },
    {
     "id": "C",
-    "text": "They are the same mode with two names"
+    "text": "They are the same mode with two different names, performing exactly the same functions"
    },
    {
     "id": "B",
@@ -227,7 +227,7 @@
    },
    {
     "id": "D",
-    "text": "Interactive mode deletes all recorded faults"
+    "text": "Interactive mode deletes all recorded faults from memory as soon as it is entered"
    }
   ],
   "correctOptionId": "B",
@@ -279,15 +279,15 @@
   "options": [
    {
     "id": "A",
-    "text": "As soon as ground power is connected"
+    "text": "As soon as ground power is connected to the aircraft on arrival at the gate position"
    },
    {
     "id": "C",
-    "text": "When the parking brake is released"
+    "text": "When the parking brake is released for pushback at the start of the departure sequence"
    },
    {
     "id": "D",
-    "text": "At takeoff gear retraction"
+    "text": "At takeoff gear retraction, once the landing gear has been selected up after liftoff"
    },
    {
     "id": "B",
@@ -475,15 +475,15 @@
    },
    {
     "id": "A",
-    "text": "ARINC 429 input and output buses"
+    "text": "ARINC 429 input and output buses, in both directions"
    },
    {
     "id": "C",
-    "text": "Only two discrete signals"
+    "text": "Only two discrete signals, with no ARINC bus at all"
    },
    {
     "id": "D",
-    "text": "A direct video link"
+    "text": "A direct video link to the cockpit display units"
    }
   ],
   "correctOptionId": "B",
@@ -535,11 +535,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Sending a 48-character failure message"
+    "text": "Sending a 48-character failure message to the CMC, like a BITE-equipped system"
    },
    {
     "id": "C",
-    "text": "Storing 64 flights of history"
+    "text": "Storing 64 flights of failure history in its own memory for later consultation"
    },
    {
     "id": "B",
@@ -547,7 +547,7 @@
    },
    {
     "id": "D",
-    "text": "Printing a report"
+    "text": "Printing a report of its failures on the cockpit printer at the end of the flight"
    }
   ],
   "correctOptionId": "B",
@@ -727,11 +727,11 @@
   "options": [
    {
     "id": "A",
-    "text": "They are never identified anywhere"
+    "text": "They are never identified anywhere — neither by the crew nor by the maintenance team"
    },
    {
     "id": "C",
-    "text": "Only in the class 3 report"
+    "text": "Only in the class 3 report, which the crew consults on the ground after the flight"
    },
    {
     "id": "B",
@@ -739,7 +739,7 @@
    },
    {
     "id": "D",
-    "text": "On the MASTER WARN light"
+    "text": "On the MASTER WARN light, which comes on to announce every class 2 failure in flight"
    }
   ],
   "correctOptionId": "B",
@@ -855,7 +855,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Three independent faults must be repaired"
+    "text": "Three independent faults have occurred and each one must be repaired separately"
    },
    {
     "id": "B",
@@ -863,11 +863,11 @@
    },
    {
     "id": "C",
-    "text": "Y and Z failed first and caused X to fail"
+    "text": "Y and Z failed first, and their failures are what caused system X to fail afterwards"
    },
    {
     "id": "D",
-    "text": "The CMS is malfunctioning"
+    "text": "The CMS itself is malfunctioning and is generating messages that do not correspond"
    }
   ],
   "correctOptionId": "B",
@@ -987,15 +987,15 @@
    },
    {
     "id": "A",
-    "text": "A wiring failure"
+    "text": "A wiring failure in the LRU signal lines"
    },
    {
     "id": "C",
-    "text": "Three ambiguous suspects"
+    "text": "Three ambiguous suspects listed with '/' separators"
    },
    {
     "id": "D",
-    "text": "A multiple fault"
+    "text": "A multiple fault, with failures joined by '+'"
    }
   ],
   "correctOptionId": "B",
@@ -1051,15 +1051,15 @@
    },
    {
     "id": "A",
-    "text": "The parts are all faulty, in no order"
+    "text": "All the parts listed are faulty at the same time, and they appear in no particular order"
    },
    {
     "id": "C",
-    "text": "The message is corrupted"
+    "text": "The message is corrupted and its separators have no defined meaning for the mechanic"
    },
    {
     "id": "D",
-    "text": "Each part is a separate flight's fault"
+    "text": "Each part listed is a separate fault recorded on a different flight of the aircraft"
    }
   ],
   "correctOptionId": "B",

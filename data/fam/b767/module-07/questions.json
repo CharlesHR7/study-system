@@ -86,11 +86,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Cargo loading units"
+    "text": "Cargo loading units for moving freight in the holds"
    },
    {
     "id": "C",
-    "text": "External lighting controllers"
+    "text": "External lighting controllers for the exterior lights"
    },
    {
     "id": "B",
@@ -98,7 +98,7 @@
    },
    {
     "id": "D",
-    "text": "Emergency locator components"
+    "text": "Emergency locator components for search and rescue"
    }
   ],
   "correctOptionId": "B",
@@ -154,15 +154,15 @@
    },
    {
     "id": "A",
-    "text": "Immediate engine shutdown by the ramp crew"
+    "text": "Immediate engine shutdown by the ramp crew as soon as the value appears on the ramp"
    },
    {
     "id": "C",
-    "text": "Ignoring it completely, including no log entry"
+    "text": "Ignoring it completely, including no log entry, since the value carries no meaning"
    },
    {
     "id": "D",
-    "text": "A rejected take-off on the next flight automatically"
+    "text": "A rejected take-off on the next flight automatically, without any further assessment"
    }
   ],
   "correctOptionId": "B",
@@ -218,15 +218,15 @@
    },
    {
     "id": "A",
-    "text": "Generates a warning for any vibration"
+    "text": "Generates a warning for any vibration value, however small, as a crew alert message"
    },
    {
     "id": "C",
-    "text": "Is not fitted"
+    "text": "Is not fitted on this aircraft, so no vibration values are available anywhere"
    },
    {
     "id": "D",
-    "text": "Replaces all other engine indications"
+    "text": "Replaces all other engine indications, which are then no longer displayed at all"
    }
   ],
   "correctOptionId": "B",
@@ -278,15 +278,15 @@
   "options": [
    {
     "id": "B",
-    "text": "Only the reverser"
+    "text": "Only the reverser, as the section's single system"
    },
    {
     "id": "C",
-    "text": "Only the APU"
+    "text": "Only the APU, instead of the engines' own systems"
    },
    {
     "id": "D",
-    "text": "Water, waste and lavatories"
+    "text": "Water, waste and lavatories, as engine systems"
    },
    {
     "id": "A",
@@ -342,15 +342,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Thrust and lift"
+    "text": "Thrust and lift in flight"
    },
    {
     "id": "C",
-    "text": "Fuel and oil"
+    "text": "Fuel and oil supplies"
    },
    {
     "id": "D",
-    "text": "Cargo heat only"
+    "text": "Heat for the cargo hold"
    },
    {
     "id": "B",
@@ -410,15 +410,15 @@
    },
    {
     "id": "A",
-    "text": "Restart the entertainment system first"
+    "text": "Restart the entertainment system first, before any engine recovery is attempted"
    },
    {
     "id": "C",
-    "text": "Empty the centre fuel tank"
+    "text": "Empty the centre fuel tank completely to reduce the aircraft's weight"
    },
    {
     "id": "D",
-    "text": "Test the fire loops"
+    "text": "Test the fire loops throughout the aircraft before trying any relight"
    }
   ],
   "correctOptionId": "B",
@@ -470,15 +470,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Two bottles and no detection"
+    "text": "Two extinguisher bottles and no detection of any kind in the compartment"
    },
    {
     "id": "C",
-    "text": "A water sprinkler system"
+    "text": "A water sprinkler system fitted throughout the APU compartment and tailcone"
    },
    {
     "id": "D",
-    "text": "Passenger observation"
+    "text": "Passenger observation through cabin windows, reported to the flight deck crew"
    },
    {
     "id": "B",
@@ -534,11 +534,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Increase lift at touchdown"
+    "text": "Increase lift at touchdown so the aircraft settles gently"
    },
    {
     "id": "C",
-    "text": "Steer the aircraft on the runway"
+    "text": "Steer the aircraft on the runway during the roll-out"
    },
    {
     "id": "B",
@@ -546,7 +546,7 @@
    },
    {
     "id": "D",
-    "text": "Pressurize the cabin"
+    "text": "Pressurize the cabin during the landing roll"
    }
   ],
   "correctOptionId": "B",
@@ -662,7 +662,7 @@
   "options": [
    {
     "id": "A",
-    "text": "They appear on different coloured paper"
+    "text": "They appear on different coloured paper, and the colour alone sets the response"
    },
    {
     "id": "B",
@@ -670,11 +670,11 @@
    },
    {
     "id": "C",
-    "text": "Vibration is never real"
+    "text": "Vibration is never real, so its values can always be dismissed without recording"
    },
    {
     "id": "D",
-    "text": "Fire warnings are always false"
+    "text": "Fire warnings are always false, so they can be cancelled without any action"
    }
   ],
   "correctOptionId": "B",
@@ -726,7 +726,7 @@
   "options": [
    {
     "id": "A",
-    "text": "It is safe because it looks quiet"
+    "text": "It is safe because it looks quiet, with no need to check anything before approaching"
    },
    {
     "id": "B",
@@ -734,11 +734,11 @@
    },
    {
     "id": "C",
-    "text": "Only the left engine is dangerous"
+    "text": "Only the left engine is dangerous, so the right engine and APU areas are always safe"
    },
    {
     "id": "D",
-    "text": "APU exhaust is harmless"
+    "text": "APU exhaust is harmless, so standing in the tailpipe area presents no risk at all"
    }
   ],
   "correctOptionId": "B",
@@ -790,7 +790,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Better fuel economy"
+    "text": "Better fuel economy on every departure made with the control inoperative"
    },
    {
     "id": "B",
@@ -798,11 +798,11 @@
    },
    {
     "id": "C",
-    "text": "Faster starts"
+    "text": "Faster starts, with the engine reaching idle more quickly than normal"
    },
    {
     "id": "D",
-    "text": "Quieter operation"
+    "text": "Quieter operation during take-off, noticed by crews on affected flights"
    }
   ],
   "correctOptionId": "B",
@@ -854,7 +854,7 @@
   "options": [
    {
     "id": "A",
-    "text": "They use different coloured wires only"
+    "text": "They use different coloured wires only, which is the sole reason for telling them apart"
    },
    {
     "id": "B",
@@ -862,11 +862,11 @@
    },
    {
     "id": "C",
-    "text": "The APU generator is stronger than both engine generators"
+    "text": "The APU generator is stronger than both engine generators combined, so it must be used with care"
    },
    {
     "id": "D",
-    "text": "It makes no difference at all"
+    "text": "It makes no difference at all, and either source can be assumed at any point in the sequence"
    }
   ],
   "correctOptionId": "B",
@@ -922,15 +922,15 @@
    },
    {
     "id": "A",
-    "text": "Limits are suggestions for experienced crews"
+    "text": "Limits are suggestions for experienced crews, who may exceed them when they judge it necessary"
    },
    {
     "id": "C",
-    "text": "Limits only apply in flight"
+    "text": "Limits only apply in flight, so ground running and engine starts are entirely unrestricted"
    },
    {
     "id": "D",
-    "text": "Limits are set by the ramp crew"
+    "text": "Limits are set by the ramp crew on the day, according to the conditions they find"
    }
   ],
   "correctOptionId": "B",
@@ -982,11 +982,11 @@
   "options": [
    {
     "id": "A",
-    "text": "The ramp agent's schedule pressure"
+    "text": "The ramp agent's schedule pressure, since departure time is the deciding factor on a transit"
    },
    {
     "id": "C",
-    "text": "Ignoring it if the runway is long"
+    "text": "Ignoring it if the runway is long, since a long runway makes reverser state unimportant"
    },
    {
     "id": "B",
@@ -994,7 +994,7 @@
    },
    {
     "id": "D",
-    "text": "Locking it out with tape"
+    "text": "Locking it out with tape applied by the transit crew before the aircraft departs"
    }
   ],
   "correctOptionId": "B",
@@ -1046,11 +1046,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Values are remembered roughly"
+    "text": "Values are remembered roughly by the crew and passed on verbally when convenient"
    },
    {
     "id": "C",
-    "text": "The trend is checked once at overhaul"
+    "text": "The trend is checked once at overhaul, when the accumulated values are reviewed together"
    },
    {
     "id": "B",
@@ -1058,7 +1058,7 @@
    },
    {
     "id": "D",
-    "text": "Only warnings are ever recorded"
+    "text": "Only warnings are ever recorded, with all awareness and status values left out entirely"
    }
   ],
   "correctOptionId": "B",
@@ -1114,15 +1114,15 @@
    },
    {
     "id": "A",
-    "text": "Chock the nose gear"
+    "text": "Chock the nose gear securely before the start, then remain at the chocks throughout"
    },
    {
     "id": "C",
-    "text": "Refuel during the start"
+    "text": "Refuel during the start so that departure is not delayed once the engines are running"
    },
    {
     "id": "D",
-    "text": "Direct passengers"
+    "text": "Direct passengers across the ramp to the terminal while the start is in progress"
    }
   ],
   "correctOptionId": "B",

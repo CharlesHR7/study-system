@@ -22,7 +22,7 @@
   "options": [
    {
     "id": "A",
-    "text": "One central computer only"
+    "text": "One central computer only, with no system BITEs at all"
    },
    {
     "id": "B",
@@ -30,11 +30,11 @@
    },
    {
     "id": "C",
-    "text": "The ECAM displays only"
+    "text": "The ECAM displays only, presenting the fault information"
    },
    {
     "id": "D",
-    "text": "A ground computer at the airline base"
+    "text": "A ground computer at the airline base, off the aircraft"
    }
   ],
   "correctOptionId": "B",
@@ -150,11 +150,11 @@
   "options": [
    {
     "id": "A",
-    "text": "It prints the PFR automatically"
+    "text": "It prints the Post Flight Report automatically whenever it is selected on ground"
    },
    {
     "id": "C",
-    "text": "It erases the last leg report"
+    "text": "It erases the last leg report from memory so that a new report can be started"
    },
    {
     "id": "B",
@@ -162,7 +162,7 @@
    },
    {
     "id": "D",
-    "text": "It switches the CMS to flight mode"
+    "text": "It switches the CMS to flight mode as soon as the menu is opened by the operator"
    }
   ],
   "correctOptionId": "B",
@@ -218,15 +218,15 @@
    },
    {
     "id": "A",
-    "text": "The Last Leg Report alone"
+    "text": "The Last Leg Report alone, without its ECAM report half"
    },
    {
     "id": "C",
-    "text": "A report written by the crew"
+    "text": "A report written by the crew at the end of the flight leg"
    },
    {
     "id": "D",
-    "text": "The class 3 report"
+    "text": "The class 3 report produced on the ground through the MCDU"
    }
   ],
   "correctOptionId": "B",
@@ -470,11 +470,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Single computer"
+    "text": "Single computer — one subsystem only contained in the unit"
    },
    {
     "id": "C",
-    "text": "Type 3 system"
+    "text": "Type 3 system — no failure messages, discretes only"
    },
    {
     "id": "B",
@@ -482,7 +482,7 @@
    },
    {
     "id": "D",
-    "text": "A system with no BITE"
+    "text": "A system with no BITE and no connection to the CFDIU"
    }
   ],
   "correctOptionId": "B",
@@ -534,7 +534,7 @@
   "options": [
    {
     "id": "A",
-    "text": "A type 1 single computer"
+    "text": "A type 1 single computer, like the VHF transceiver example"
    },
    {
     "id": "B",
@@ -542,11 +542,11 @@
    },
    {
     "id": "C",
-    "text": "A type 3 system"
+    "text": "A type 3 system, linked to the CFDIU by two discretes"
    },
    {
     "id": "D",
-    "text": "An unmonitored system"
+    "text": "An unmonitored system that the CFDS does not interrogate"
    }
   ],
   "correctOptionId": "B",
@@ -603,15 +603,15 @@
    },
    {
     "id": "A",
-    "text": "Requires immediate action under the MEL"
+    "text": "Requires immediate action under the MEL before the aircraft can depart again"
    },
    {
     "id": "C",
-    "text": "Can wait until the next scheduled check"
+    "text": "Can wait until the next scheduled check, with no fixed repair limit in days"
    },
    {
     "id": "D",
-    "text": "Is never recorded"
+    "text": "Is never recorded anywhere in the system, so maintenance never learns of it"
    }
   ],
   "correctOptionId": "B",
@@ -663,15 +663,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Every system reports an internal failure"
+    "text": "Every system on the aircraft reports an internal failure of its own at the same time"
    },
    {
     "id": "C",
-    "text": "No system reports anything"
+    "text": "No system reports anything, because a sensor failure is not covered by the CFDS"
    },
    {
     "id": "D",
-    "text": "Only the CFDIU reports a failure"
+    "text": "Only the CFDIU reports a failure, and the air data system itself reports nothing"
    },
    {
     "id": "B",
@@ -727,15 +727,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Remove the unit, then test it on a bench"
+    "text": "Remove the unit first, then test it on a bench before reading any BITE result"
    },
    {
     "id": "C",
-    "text": "Run the engines at takeoff power for every test"
+    "text": "Run the engines at takeoff power for every test, whatever system is being tested"
    },
    {
     "id": "D",
-    "text": "Replace the unit if the menu cannot be opened"
+    "text": "Replace the unit straight away if its menu cannot be opened on the MCDU screen"
    },
    {
     "id": "B",
@@ -795,15 +795,15 @@
    },
    {
     "id": "A",
-    "text": "The test result is written from memory"
+    "text": "The test result is written from memory, without any job set-up, safety barriers or energizing procedure being done first"
    },
    {
     "id": "C",
-    "text": "The fuel tanks are drained"
+    "text": "The fuel tanks are drained completely and the landing gear safety locks are left off as part of this task's job set-up"
    },
    {
     "id": "D",
-    "text": "The unit under test is removed"
+    "text": "The unit under test is removed from the aircraft and sent away before any BITE test or status reading is carried out"
    }
   ],
   "correctOptionId": "B",
@@ -856,15 +856,15 @@
   "options": [
    {
     "id": "A",
-    "text": "A type 3 system being given a memory"
+    "text": "A type 3 system being given a memory by running the test through the CFDS menu"
    },
    {
     "id": "C",
-    "text": "A flight-crew-only function"
+    "text": "A flight-crew-only function that maintenance personnel are not allowed to use"
    },
    {
     "id": "D",
-    "text": "A test that can be run in flight in menu mode"
+    "text": "A test that can equally be run in flight in menu mode, like the recording function"
    },
    {
     "id": "B",
@@ -921,11 +921,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Nothing is memorized on the ground"
+    "text": "Nothing is memorized on the ground, in the BITEs or anywhere else on the aircraft"
    },
    {
     "id": "C",
-    "text": "The CFDIU memorizes everything and the BITEs nothing"
+    "text": "The CFDIU memorizes everything on the ground and the BITEs themselves memorize nothing"
    },
    {
     "id": "B",
@@ -933,7 +933,7 @@
    },
    {
     "id": "D",
-    "text": "Ground memorization is done by the printer"
+    "text": "Ground memorization is done by the printer, which stores the faults until readout"
    }
   ],
   "correctOptionId": "B",

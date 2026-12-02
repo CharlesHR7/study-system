@@ -22,11 +22,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Two wing tanks only"
+    "text": "Two wing tanks only, one in each wing and nothing in the centre section"
    },
    {
     "id": "C",
-    "text": "Five tanks including a tail tank"
+    "text": "Five tanks including a tail tank used for trimming in flight"
    },
    {
     "id": "B",
@@ -34,7 +34,7 @@
    },
    {
     "id": "D",
-    "text": "One centre tank only"
+    "text": "One centre tank only, feeding both engines on every flight"
    }
   ],
   "correctOptionId": "B",
@@ -150,7 +150,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Temperature only"
+    "text": "Temperature only, in the tanks"
    },
    {
     "id": "B",
@@ -158,11 +158,11 @@
    },
    {
     "id": "C",
-    "text": "Altitude"
+    "text": "Altitude above sea level"
    },
    {
     "id": "D",
-    "text": "Passenger load"
+    "text": "Passenger load on the flight"
    }
   ],
   "correctOptionId": "B",
@@ -282,15 +282,15 @@
    },
    {
     "id": "A",
-    "text": "Nothing — that is a normal cruise state"
+    "text": "Nothing — that is a normal cruise state and no message of any kind appears"
    },
    {
     "id": "C",
-    "text": "The centre pumps start automatically"
+    "text": "The centre pumps start automatically to make up the missing quantity"
    },
    {
     "id": "D",
-    "text": "Fuel is jettisoned"
+    "text": "Fuel is jettisoned automatically to restore the balance between the tanks"
    }
   ],
   "correctOptionId": "B",
@@ -474,15 +474,15 @@
    },
    {
     "id": "A",
-    "text": "The centre tank is smaller"
+    "text": "The centre tank is smaller, so it is emptied first to save the wing fuel"
    },
    {
     "id": "C",
-    "text": "The main pumps are switched off in flight"
+    "text": "The main pumps are switched off in flight and only run again for landing"
    },
    {
     "id": "D",
-    "text": "Fuel flows downhill from the centre tank"
+    "text": "Fuel flows downhill from the centre tank into the wings by gravity alone"
    }
   ],
   "correctOptionId": "B",
@@ -534,15 +534,15 @@
   "options": [
    {
     "id": "A",
-    "text": "They are unserviceable on the ground"
+    "text": "They are unserviceable on the ground and only become usable once airborne"
    },
    {
     "id": "C",
-    "text": "The fuelling panel is closed"
+    "text": "The fuelling panel is closed, which cuts electrical power to both centre pumps"
    },
    {
     "id": "D",
-    "text": "The APU is running"
+    "text": "The APU is running, and its electrical load blocks the centre pumps from starting"
    },
    {
     "id": "B",
@@ -662,7 +662,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Encouraged to restore the pump"
+    "text": "Encouraged to restore the pump whenever its light comes on"
    },
    {
     "id": "B",
@@ -670,11 +670,11 @@
    },
    {
     "id": "C",
-    "text": "Allowed once per flight"
+    "text": "Allowed once per flight, provided it is entered in the log"
    },
    {
     "id": "D",
-    "text": "Done from the fuelling panel"
+    "text": "Done from the fuelling panel by the refuelling operator"
    }
   ],
   "correctOptionId": "B",
@@ -726,7 +726,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Turn all pump switches off"
+    "text": "Turn all pump switches off and leave them off for the whole transfer"
    },
    {
     "id": "B",
@@ -734,11 +734,11 @@
    },
    {
     "id": "C",
-    "text": "Start the APU"
+    "text": "Start the APU and let it run until the transfer is finished"
    },
    {
     "id": "D",
-    "text": "Open both defuel valves"
+    "text": "Open both defuel valves at the panel before anything is done on the flight deck"
    }
   ],
   "correctOptionId": "B",
@@ -794,15 +794,15 @@
    },
    {
     "id": "A",
-    "text": "The sound of the pumps"
+    "text": "The sound of the pumps, which changes in pitch as the receiving tanks fill up"
    },
    {
     "id": "C",
-    "text": "The elapsed time since the panel was opened"
+    "text": "The elapsed time since the panel was opened, compared with the time the transfer usually takes"
    },
    {
     "id": "D",
-    "text": "The load sheet total only"
+    "text": "The load sheet total only, once the paperwork has been completed after departure"
    }
   ],
   "correctOptionId": "B",
@@ -854,11 +854,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Left open for the next crew"
+    "text": "Left open for the next crew to close when they arrive"
    },
    {
     "id": "C",
-    "text": "Removed from the panel"
+    "text": "Removed from the panel and carried in the flight deck"
    },
    {
     "id": "B",
@@ -866,7 +866,7 @@
    },
    {
     "id": "D",
-    "text": "Set to FUEL"
+    "text": "Set to FUEL and left guarded in that position"
    }
   ],
   "correctOptionId": "B",
@@ -918,7 +918,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Cooling the fuel below freezing"
+    "text": "Cooling the fuel below freezing so that no vapour can form above it"
    },
    {
     "id": "B",
@@ -926,11 +926,11 @@
    },
    {
     "id": "C",
-    "text": "Pressurizing the tanks with fuel vapour"
+    "text": "Pressurizing the tanks with fuel vapour until ignition becomes impossible"
    },
    {
     "id": "D",
-    "text": "Removing all fuel vapour from the tanks"
+    "text": "Removing all fuel vapour from the tanks so that only liquid fuel remains"
    }
   ],
   "correctOptionId": "B",
@@ -982,15 +982,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Wiping it and departing if it looks small"
+    "text": "Wiping it and departing if it looks small, mentioning it to nobody at the outstation"
    },
    {
     "id": "C",
-    "text": "Covering it with a cone only"
+    "text": "Covering it with a cone only, so that passengers and crew keep clear of the area"
    },
    {
     "id": "D",
-    "text": "Adding more fuel to dilute it"
+    "text": "Adding more fuel to dilute it until the dripping can no longer be seen on the concrete"
    },
    {
     "id": "B",

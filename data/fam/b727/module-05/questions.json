@@ -86,7 +86,7 @@
   "options": [
    {
     "id": "A",
-    "text": "It supplies 13th-stage air for anti-icing"
+    "text": "It supplies 13th-stage air for anti-icing, ducted to the wings and engine cowls"
    },
    {
     "id": "B",
@@ -94,11 +94,11 @@
    },
    {
     "id": "C",
-    "text": "It has a precooler but no air cleaner"
+    "text": "It has a precooler but no air cleaner, cooling its 8th-stage air before the manifold"
    },
    {
     "id": "D",
-    "text": "It supplies no bleed air at all"
+    "text": "It supplies no bleed air at all; the other two engines feed the whole manifold"
    }
   ],
   "correctOptionId": "B",
@@ -150,7 +150,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Never — it is only for starting"
+    "text": "Never — it is only for starting, feeding the starters during engine start"
    },
    {
     "id": "B",
@@ -158,11 +158,11 @@
    },
    {
     "id": "C",
-    "text": "Only on the ground"
+    "text": "Only on the ground, while the packs are running on APU or cart air"
    },
    {
     "id": "D",
-    "text": "Only above 35,000 ft"
+    "text": "Only above 35,000 ft, when the thinner air reduces 8th-stage output"
    }
   ],
   "correctOptionId": "B",
@@ -281,15 +281,15 @@
    },
    {
     "id": "A",
-    "text": "Overheating of the precooler"
+    "text": "Overheating of the precooler, by limiting fan air flow through it"
    },
    {
     "id": "C",
-    "text": "Cabin depressurization"
+    "text": "Cabin depressurization, by sealing the bleed ducts at the bulkhead"
    },
    {
     "id": "D",
-    "text": "Starter over-speed"
+    "text": "Starter over-speed, by cutting off air to the starter at the manifold"
    }
   ],
   "correctOptionId": "B",
@@ -405,11 +405,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Engine bleed air only"
+    "text": "Engine bleed air only, taken from the pneumatic manifold through the pack valves"
    },
    {
     "id": "C",
-    "text": "The APU only"
+    "text": "The APU only, running both packs through the flow multiplier on the ground"
    },
    {
     "id": "B",
@@ -417,7 +417,7 @@
    },
    {
     "id": "D",
-    "text": "Passenger cabin recirculation only"
+    "text": "Passenger cabin recirculation only, drawn back through the recirculation fans"
    }
   ],
   "correctOptionId": "B",
@@ -473,15 +473,15 @@
    },
    {
     "id": "A",
-    "text": "It pumps air into the cabin"
+    "text": "It pumps air into the cabin, adding inflow whenever cabin pressure falls below schedule"
    },
    {
     "id": "C",
-    "text": "It is always fully closed in flight"
+    "text": "It is always fully closed in flight, sealing the cabin so pressure can only rise"
    },
    {
     "id": "D",
-    "text": "It controls the pack temperature"
+    "text": "It controls the pack temperature, by metering how much air passes through the packs"
    }
   ],
   "correctOptionId": "B",
@@ -533,15 +533,15 @@
   "options": [
    {
     "id": "A",
-    "text": "To pressurize the cargo compartment separately"
+    "text": "To pressurize the cargo compartment separately, at a higher pressure than the passenger cabin"
    },
    {
     "id": "C",
-    "text": "To cool the electronics compartment"
+    "text": "To cool the electronics compartment, by drawing warm air out through the cargo area"
    },
    {
     "id": "D",
-    "text": "To vent fuel vapours"
+    "text": "To vent fuel vapours from the center tank vent system overboard through the fuselage skin"
    },
    {
     "id": "B",
@@ -597,15 +597,15 @@
   "options": [
    {
     "id": "A",
-    "text": "To increase cabin pressure on the ground"
+    "text": "To increase cabin pressure on the ground, by boosting the inflow from the packs at low altitude"
    },
    {
     "id": "C",
-    "text": "To multiply electrical power for the packs"
+    "text": "To multiply electrical power for the packs, raising the voltage supplied to the cooling fans"
    },
    {
     "id": "D",
-    "text": "To speed up engine starting"
+    "text": "To speed up engine starting, by increasing the air pressure delivered to the starters"
    },
    {
     "id": "B",
@@ -661,11 +661,11 @@
   "options": [
    {
     "id": "B",
-    "text": "To trip the packs off whenever the APU starts"
+    "text": "To trip the packs off whenever the APU starts, so the APU is never loaded by air conditioning"
    },
    {
     "id": "C",
-    "text": "To protect the packs from freezing on the ground"
+    "text": "To protect the packs from freezing on the ground, shutting them down in cold weather"
    },
    {
     "id": "A",
@@ -673,7 +673,7 @@
    },
    {
     "id": "D",
-    "text": "To switch packs during cruise"
+    "text": "To switch packs during cruise, alternating them to equalize running time and wear"
    }
   ],
   "correctOptionId": "A",
@@ -725,15 +725,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Both packs run at maximum cooling"
+    "text": "Both packs run at maximum cooling, with the mixing valves driven to full cold and the fans at high speed"
    },
    {
     "id": "C",
-    "text": "Only the cabin lights dim"
+    "text": "Only the cabin lights dim, as electrical load is shed to protect the remaining engine generator"
    },
    {
     "id": "D",
-    "text": "The outflow valve opens fully and stays open"
+    "text": "The outflow valve opens fully and stays open, depressurizing the cabin for the rest of the takeoff"
    },
    {
     "id": "B",
@@ -789,11 +789,11 @@
   "options": [
    {
     "id": "A",
-    "text": "They cannot; each needs a ground cart"
+    "text": "They cannot; each needs a ground cart, connected directly to its own starter air duct"
    },
    {
     "id": "C",
-    "text": "By the battery alone"
+    "text": "By the battery alone, turning each starter motor electrically until the engine lights off"
    },
    {
     "id": "B",
@@ -801,7 +801,7 @@
    },
    {
     "id": "D",
-    "text": "By hand cranking"
+    "text": "By hand cranking, using the manual crank stowed in the electronics compartment rack"
    }
   ],
   "correctOptionId": "B",
@@ -853,7 +853,7 @@
   "options": [
    {
     "id": "A",
-    "text": "1st or 5th stage"
+    "text": "1st or 5th stage, depending on engine power setting and demand"
    },
    {
     "id": "B",
@@ -861,11 +861,11 @@
    },
    {
     "id": "C",
-    "text": "13th stage only"
+    "text": "13th stage only, at all power settings and all levels of demand"
    },
    {
     "id": "D",
-    "text": "Fan discharge air"
+    "text": "Fan discharge air, tapped from the fan duct at all power settings"
    }
   ],
   "correctOptionId": "B",
@@ -985,15 +985,15 @@
    },
    {
     "id": "A",
-    "text": "A sealed cabin with no air exchange"
+    "text": "A sealed cabin with no air exchange, pressurized once on the ground before departure"
    },
    {
     "id": "C",
-    "text": "Pressure provided by the hydraulic systems"
+    "text": "Pressure provided by the hydraulic systems, pumped into the cabin through the outflow valve"
    },
    {
     "id": "D",
-    "text": "A vacuum pump drawing air out at altitude"
+    "text": "A vacuum pump drawing air out at altitude, holding the cabin below ambient pressure"
    }
   ],
   "correctOptionId": "B",

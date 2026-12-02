@@ -90,15 +90,15 @@
    },
    {
     "id": "A",
-    "text": "The SDAC"
+    "text": "The SDAC data concentrator unit"
    },
    {
     "id": "C",
-    "text": "The DMC"
+    "text": "The DMC display management unit"
    },
    {
     "id": "D",
-    "text": "The CMC"
+    "text": "The CMC maintenance computer unit"
    }
   ],
   "correctOptionId": "B",
@@ -471,11 +471,11 @@
   "options": [
    {
     "id": "A",
-    "text": "The status page is empty"
+    "text": "The status page is empty and has nothing to review"
    },
    {
     "id": "C",
-    "text": "A class 3 fault has occurred"
+    "text": "A class 3 fault is being shown to the crew in flight"
    },
    {
     "id": "B",
@@ -483,7 +483,7 @@
    },
    {
     "id": "D",
-    "text": "The SD has failed"
+    "text": "The SD has failed and its image has been transferred"
    }
   ],
   "correctOptionId": "B",
@@ -600,11 +600,11 @@
   "options": [
    {
     "id": "A",
-    "text": "An independent failure, unboxed"
+    "text": "An independent failure, displayed unboxed on the EWD in the normal text colour"
    },
    {
     "id": "C",
-    "text": "A secondary failure, marked with an asterisk"
+    "text": "A secondary failure, marked with an asterisk beside its title on the EWD page"
    },
    {
     "id": "B",
@@ -612,7 +612,7 @@
    },
    {
     "id": "D",
-    "text": "A level 1 advisory"
+    "text": "A level 1 advisory, presented to the crew as a simple memo on the EWD screen"
    }
   ],
   "correctOptionId": "B",
@@ -728,7 +728,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Nothing happens automatically; both images are lost"
+    "text": "Nothing happens automatically and both the PFD and ND images are lost together"
    },
    {
     "id": "B",
@@ -736,11 +736,11 @@
    },
    {
     "id": "C",
-    "text": "The ND image transfers to the PFD automatically"
+    "text": "The ND image transfers onto the PFD automatically, in the opposite direction"
    },
    {
     "id": "D",
-    "text": "The ISIS replaces both displays"
+    "text": "The ISIS replaces both displays and presents the PFD and ND images on its screen"
    }
   ],
   "correctOptionId": "B",
@@ -792,15 +792,15 @@
   "options": [
    {
     "id": "A",
-    "text": "The SD image has priority at all times"
+    "text": "The SD image has priority at all times and the EWD can only be called up manually"
    },
    {
     "id": "C",
-    "text": "No system page can ever be shown"
+    "text": "No system page can ever be shown while the aircraft is in this display configuration"
    },
    {
     "id": "D",
-    "text": "The ECAM moves to the ISIS"
+    "text": "The ECAM moves to the ISIS, which then presents both the EWD and the system pages"
    },
    {
     "id": "B",
@@ -857,7 +857,7 @@
   "options": [
    {
     "id": "A",
-    "text": "It cannot — ECAM is lost"
+    "text": "It cannot be displayed at all — with both ECAM units failed, ECAM is lost completely"
    },
    {
     "id": "B",
@@ -865,11 +865,11 @@
    },
    {
     "id": "C",
-    "text": "On the ISIS"
+    "text": "On the ISIS, which takes over the ECAM presentation when both display units fail"
    },
    {
     "id": "D",
-    "text": "On the MCDU scratchpad"
+    "text": "On the MCDU scratchpad, where the EWD image is presented in text form to the crew"
    }
   ],
   "correctOptionId": "B",
@@ -925,15 +925,15 @@
    },
    {
     "id": "A",
-    "text": "All six DUs show INVALID DATA; no recovery exists"
+    "text": "All six DUs show INVALID DATA at the same time and no switching recovery exists"
    },
    {
     "id": "C",
-    "text": "The displays go blank with no message"
+    "text": "The captain's displays go completely blank and show no message of any kind"
    },
    {
     "id": "D",
-    "text": "EFIS SINGLE SOURCE 2 on both PFDs"
+    "text": "EFIS SINGLE SOURCE 2 appears on both PFDs and DMC 2 drives all six displays"
    }
   ],
   "correctOptionId": "B",
@@ -986,11 +986,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Nothing automatic happens"
+    "text": "Nothing automatic happens at all — the ECAM displays simply remain without data and no other DMC takes over the ECAM function"
    },
    {
     "id": "C",
-    "text": "DMC 2 takes over and the crew does nothing"
+    "text": "DMC 2 takes over the ECAM displays automatically and immediately, and the crew has nothing to do and no selection to confirm"
    },
    {
     "id": "B",
@@ -998,7 +998,7 @@
    },
    {
     "id": "D",
-    "text": "All displays transfer to the NDs"
+    "text": "All the displays transfer automatically to the two NDs and stay there until DMC 3 has been replaced on the ground"
    }
   ],
   "correctOptionId": "B",
@@ -1115,7 +1115,7 @@
   "options": [
    {
     "id": "A",
-    "text": "The switching happens anyway"
+    "text": "The switching happens anyway, ignoring the amber message shown on the PFD screen"
    },
    {
     "id": "B",
@@ -1123,11 +1123,11 @@
    },
    {
     "id": "C",
-    "text": "The DMC shuts down"
+    "text": "The DMC shuts down completely as soon as the forbidden switching is attempted"
    },
    {
     "id": "D",
-    "text": "A MASTER WARN is triggered"
+    "text": "A MASTER WARN is triggered in the cockpit whenever such a switching is selected"
    }
   ],
   "correctOptionId": "B",

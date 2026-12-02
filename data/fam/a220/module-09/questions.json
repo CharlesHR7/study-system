@@ -342,15 +342,15 @@
     "options": [
       {
         "id": "B",
-        "text": "A printed report of the last flight's faults"
+        "text": "A printed report of the last flight's faults, produced automatically on the flight deck printer"
       },
       {
         "id": "C",
-        "text": "The list of red warning messages for the current flight"
+        "text": "The list of red warning messages for the current flight, shown instead of the primary page"
       },
       {
         "id": "D",
-        "text": "A page that only maintenance can open, on the ground only"
+        "text": "A page that only maintenance can open, on the ground only, using the maintenance panel"
       },
       {
         "id": "A",
@@ -732,15 +732,15 @@
       },
       {
         "id": "A",
-        "text": "It records flight deck audio"
+        "text": "It records flight deck audio continuously, storing the crew's conversations for later playback on the ground"
       },
       {
         "id": "C",
-        "text": "It selects which VHF radio transmits"
+        "text": "It selects which VHF radio transmits, switching the crew's microphone between the radios as required during flight"
       },
       {
         "id": "D",
-        "text": "It prints data link messages on the flight deck printer"
+        "text": "It prints data link messages on the flight deck printer whenever a message arrives from a ground station"
       }
     ],
     "correctOptionId": "B",
@@ -792,7 +792,7 @@
     "options": [
       {
         "id": "B",
-        "text": "It measures the aircraft's position from satellites"
+        "text": "It measures the aircraft's position from satellites and supplies that position to the navigation displays"
       },
       {
         "id": "A",
@@ -800,11 +800,11 @@
       },
       {
         "id": "C",
-        "text": "It measures height above the ground directly below the aircraft"
+        "text": "It measures height above the ground directly below the aircraft using a radio signal bounced off the terrain"
       },
       {
         "id": "D",
-        "text": "It measures distance to a ground beacon"
+        "text": "It measures distance to a ground beacon and bearing to the station for en-route navigation fixes"
       }
     ],
     "correctOptionId": "A",
@@ -920,15 +920,15 @@
     "options": [
       {
         "id": "A",
-        "text": "ADSP 1 feeds everything; the others are spares"
+        "text": "ADSP 1 feeds everything; the other probes are spares carried in case the first one fails"
       },
       {
         "id": "B",
-        "text": "ADSP 1 and 2 feed the standby instrument; ADSP 3 and 4 feed the PFDs"
+        "text": "ADSP 1 and 2 feed the standby instrument between them; ADSP 3 and 4 feed the captain's and first officer's PFDs"
       },
       {
         "id": "D",
-        "text": "All four probes are averaged into a single air data output"
+        "text": "All four probes are averaged into a single air data output that is then shared by every user system"
       },
       {
         "id": "C",
@@ -1048,15 +1048,15 @@
     "options": [
       {
         "id": "A",
-        "text": "In a dedicated FMS box under the flight deck floor"
+        "text": "In a dedicated FMS box under the flight deck floor, one separate computer unit for each pilot side"
       },
       {
         "id": "C",
-        "text": "Inside the display units"
+        "text": "Inside the display units themselves, each screen running its own copy of the flight plan"
       },
       {
         "id": "D",
-        "text": "In the aft equipment bay, next to the APU controller"
+        "text": "In the aft equipment bay, next to the APU controller, in a rack of its own at the rear"
       },
       {
         "id": "B",
@@ -1112,11 +1112,11 @@
     "options": [
       {
         "id": "B",
-        "text": "The utility functions menu"
+        "text": "The utility functions menu, where the stored flight data is first prepared for review"
       },
       {
         "id": "C",
-        "text": "The configuration page for LRU part numbers"
+        "text": "The configuration page for LRU part numbers, checked against the aircraft's records first"
       },
       {
         "id": "A",
@@ -1124,7 +1124,7 @@
       },
       {
         "id": "D",
-        "text": "The printer test page"
+        "text": "The printer test page, printed out before any fault history is looked at on the system"
       }
     ],
     "correctOptionId": "A",
@@ -1176,15 +1176,15 @@
     "options": [
       {
         "id": "A",
-        "text": "It deletes it once the aircraft departs"
+        "text": "It deletes it once the aircraft departs, clearing the record so the next flight starts empty"
       },
       {
         "id": "C",
-        "text": "It converts it into a passenger announcement"
+        "text": "It converts it into a passenger announcement, played in the cabin to inform the passengers of the fault"
       },
       {
         "id": "D",
-        "text": "It sends it only to the printer"
+        "text": "It sends it only to the printer, where a paper copy is produced for the technical log file on board"
       },
       {
         "id": "B",
@@ -1305,11 +1305,11 @@
     "options": [
       {
         "id": "A",
-        "text": "By satellite, automatically, whenever a new version exists"
+        "text": "By satellite, automatically, whenever a new version exists, without any maintenance action on the ground"
       },
       {
         "id": "C",
-        "text": "The crew types the data in on the FMS pages"
+        "text": "The crew types the data in on the FMS pages, entering the new database line by line before departure"
       },
       {
         "id": "B",
@@ -1317,7 +1317,7 @@
       },
       {
         "id": "D",
-        "text": "By swapping the aircraft personality module"
+        "text": "By swapping the aircraft personality module for a new one containing the updated software load"
       }
     ],
     "correctOptionId": "B",
@@ -1369,7 +1369,7 @@
     "options": [
       {
         "id": "A",
-        "text": "It tunes the navigation radios; reports come only from the printer"
+        "text": "It tunes the navigation radios automatically; its reports come only from the printer in the flight deck area"
       },
       {
         "id": "B",
@@ -1377,11 +1377,11 @@
       },
       {
         "id": "C",
-        "text": "It computes the flight plan; reports are shown on the PFD"
+        "text": "It computes the flight plan for the route; its reports are shown on the PFD in front of each pilot during flight"
       },
       {
         "id": "D",
-        "text": "It controls the maintenance mode switch for the whole aircraft"
+        "text": "It controls the maintenance mode switch for the whole aircraft, enabling and disabling maintenance access"
       }
     ],
     "correctOptionId": "B",

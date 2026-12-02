@@ -152,15 +152,15 @@
   "options": [
    {
     "id": "A",
-    "text": "Green supplies only the Yellow brake group and Yellow supplies only the Green group"
+    "text": "Green supplies only the normal and parking brakes of the Yellow brake group, and Yellow supplies only the normal and parking brakes of the Green group, each system feeding the other system's brakes"
    },
    {
     "id": "B",
-    "text": "Both systems supply the cargo doors and neither supplies steering"
+    "text": "Both systems together supply the cargo door actuation, and neither of the two systems supplies nose wheel steering or any part of the braking system"
    },
    {
     "id": "C",
-    "text": "Neither system supplies any brakes"
+    "text": "Neither system supplies any brakes at all; braking is provided entirely by a separate, third hydraulic system dedicated only to the wheel brakes"
    },
    {
     "id": "D",
@@ -221,15 +221,15 @@
    },
    {
     "id": "A",
-    "text": "It gives priority to the cargo doors over the flight controls"
+    "text": "It gives priority to the cargo door actuation over the primary flight controls whenever the hydraulic pressure begins to fall"
    },
    {
     "id": "B",
-    "text": "It pressurises the reservoir to 70 psi"
+    "text": "It pressurises the Green reservoir to 70 psi, so that the pumps cannot cavitate during periods of heavy user demand"
    },
    {
     "id": "D",
-    "text": "It filters the return flow before the reservoir"
+    "text": "It filters the return flow coming back from all of the users before that flow is allowed to reach the reservoir inlet"
    }
   ],
   "correctOptionId": "C",
@@ -286,15 +286,15 @@
    },
    {
     "id": "A",
-    "text": "By bleed air, to 20 psi"
+    "text": "By engine bleed air taken from the pneumatic system, to a pressure of 20 psi"
    },
    {
     "id": "C",
-    "text": "By the cross bleed valve, to 90 psi"
+    "text": "By the cross bleed valve, which holds the reservoir pressure steady at 90 psi"
    },
    {
     "id": "D",
-    "text": "It is not pressurised at all"
+    "text": "It is not pressurised at all; the pumps draw fluid freely from an open, vented reservoir"
    }
   ],
   "correctOptionId": "B",
@@ -350,15 +350,15 @@
    },
    {
     "id": "B",
-    "text": "There is one EDP in total, driven by the APU"
+    "text": "There is one EDP in total for the whole aircraft, driven by the APU through its own accessory gearbox whenever the APU is running on the ground or in flight"
    },
    {
     "id": "C",
-    "text": "The EDPs run only on the ground"
+    "text": "The EDPs run only on the ground, during maintenance operations, and are stopped automatically by the system as soon as the aircraft leaves the ground"
    },
    {
     "id": "D",
-    "text": "The EDPs are driven by the Ram Air Turbine"
+    "text": "The EDPs are driven by the Ram Air Turbine, which deploys whenever additional hydraulic power is required, either in flight or during ground operations"
    }
   ],
   "correctOptionId": "A",
@@ -410,15 +410,15 @@
   "options": [
    {
     "id": "A",
-    "text": "At any time, including in flight with the engines running"
+    "text": "At any time, including in flight with both engines running and supplying power through their own engine driven pumps"
    },
    {
     "id": "B",
-    "text": "Only when the Ram Air Turbine is deployed"
+    "text": "Only when the Ram Air Turbine is deployed and is supplying emergency electrical power to the electric motor pumps"
    },
    {
     "id": "C",
-    "text": "Only during take-off"
+    "text": "Only during take-off, to assist the engine driven pumps while the landing gear is being retracted after lift-off"
    },
    {
     "id": "D",
@@ -475,7 +475,7 @@
   "options": [
    {
     "id": "A",
-    "text": "A piston accumulator charged with nitrogen that must be serviced weekly"
+    "text": "A piston accumulator charged with nitrogen, which must be removed from the aircraft and serviced at weekly intervals throughout its service life"
    },
    {
     "id": "B",
@@ -483,11 +483,11 @@
    },
    {
     "id": "C",
-    "text": "A rubber bladder accumulator used only for braking"
+    "text": "A rubber bladder accumulator fitted in the brake lines and used only for the normal and parking braking of the main landing gear wheels"
    },
    {
     "id": "D",
-    "text": "There is no accumulator; the reservoir does all of this work"
+    "text": "There is no accumulator fitted in either system; the reservoir alone stores the energy and absorbs all of the pulsations from the pumps"
    }
   ],
   "correctOptionId": "B",
@@ -538,11 +538,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Filling is done only from the cockpit, by a switch"
+    "text": "Filling is done only from the cockpit, by a selector switch on the overhead panel, with the reservoir quantities shown continuously on the ECAM system display"
    },
    {
     "id": "B",
-    "text": "Filling is done through the pneumatic ground connectors"
+    "text": "Filling is done through the pneumatic ground connectors in the belly fairing, using air pressure from a ground cart to push the hydraulic fluid into the reservoirs"
    },
    {
     "id": "C",
@@ -550,7 +550,7 @@
    },
    {
     "id": "D",
-    "text": "Reservoirs can never be refilled on the line"
+    "text": "Reservoirs can never be refilled on the line; they can only be filled in the hangar, by maintenance personnel, during scheduled heavy maintenance visits"
    }
   ],
   "correctOptionId": "C",
@@ -603,15 +603,15 @@
   "options": [
    {
     "id": "B",
-    "text": "Nothing is monitored"
+    "text": "Nothing is monitored; reservoir pressure is not sensed by any sensor and no warning of any kind can appear in the cockpit"
    },
    {
     "id": "C",
-    "text": "A warning appears only above 5,000 psi"
+    "text": "A warning appears only when the system pressure rises above 5,000 psi, asking the crew to drain the reservoirs"
    },
    {
     "id": "D",
-    "text": "The reservoir automatically fills itself with pneumatic air"
+    "text": "The reservoir automatically fills itself with pneumatic air taken from the bleed system whenever its pressure falls low"
    },
    {
     "id": "A",
@@ -668,7 +668,7 @@
   "options": [
    {
     "id": "A",
-    "text": "They increase flow during a leak and reset automatically in flight"
+    "text": "They increase the flow through a leaking line in order to keep its user supplied, and they reset automatically in flight once the leak has stopped"
    },
    {
     "id": "B",
@@ -676,11 +676,11 @@
    },
    {
     "id": "C",
-    "text": "They filter the fluid and are reset by changing the filter"
+    "text": "They filter the hydraulic fluid as it passes through the line, and they are reset simply by changing the element of the system filter"
    },
    {
     "id": "D",
-    "text": "They pressurise the system to 5,000 psi"
+    "text": "They pressurise the hydraulic system to 5,000 psi whenever the pumps are not running, acting as a back-up source of pressure"
    }
   ],
   "correctOptionId": "B",
@@ -733,11 +733,11 @@
   "options": [
    {
     "id": "A",
-    "text": "The hydraulic reservoirs and the fuel tanks"
+    "text": "The hydraulic reservoirs and the fuel tanks, which together supply air under pressure to the pneumatic ducts"
    },
    {
     "id": "B",
-    "text": "Only the Ram Air Turbine"
+    "text": "Only the Ram Air Turbine, which supplies bleed air to the system whenever it is deployed, in flight or on the ground"
    },
    {
     "id": "D",
@@ -745,7 +745,7 @@
    },
    {
     "id": "C",
-    "text": "Only the APU, with no ground option"
+    "text": "Only the APU, as the single primary bleed source, with no contribution from the engines and no ground option at all"
    }
   ],
   "correctOptionId": "D",
@@ -798,11 +798,11 @@
   "options": [
    {
     "id": "A",
-    "text": "It drains the pneumatic ducts overboard and cannot be moved without power"
+    "text": "It drains the pneumatic ducts overboard through a drain valve in the belly fairing and cannot be moved at all when electrical power is not available to the aircraft"
    },
    {
     "id": "C",
-    "text": "It regulates engine bleed pressure to 90 psi"
+    "text": "It regulates the engine bleed pressure down to 90 psi on each side before the air is allowed to enter the pneumatic distribution ducts"
    },
    {
     "id": "B",
@@ -810,7 +810,7 @@
    },
    {
     "id": "D",
-    "text": "It cools the bleed air in the precooler"
+    "text": "It cools the hot bleed air in the precooler, by controlling the flow of fan air through the precooler heat exchanger matrix"
    }
   ],
   "correctOptionId": "B",
@@ -931,15 +931,15 @@
    },
    {
     "id": "A",
-    "text": "Only the cross bleed valve, limited to 20 psi"
+    "text": "Only the cross bleed valve, which connects the two bleed systems together and limits the downstream pressure to 20 psi in all conditions"
    },
    {
     "id": "C",
-    "text": "The fan air valve alone limits pressure to 70 psi"
+    "text": "The fan air valve alone, which limits the downstream bleed pressure to 70 psi by cooling the air as it passes through the precooler"
    },
    {
     "id": "D",
-    "text": "No overpressure protection is fitted"
+    "text": "No overpressure protection of any kind is fitted anywhere in the engine bleed air system of the aircraft, in flight or on the ground"
    }
   ],
   "correctOptionId": "B",
@@ -992,7 +992,7 @@
   "options": [
    {
     "id": "A",
-    "text": "With a single loop monitored by one unit, for indication only"
+    "text": "With a single detection loop monitored by one unit in each zone, and the result is used for cockpit indication only, with no isolation action requested and no leak location data provided"
    },
    {
     "id": "B",
@@ -1000,11 +1000,11 @@
    },
    {
     "id": "C",
-    "text": "With smoke detectors in the cargo compartments only"
+    "text": "With smoke detectors fitted in the cargo compartments only, which warn the flight crew when smoke coming from a hot air leak is detected in one of the cargo holds during flight"
    },
    {
     "id": "D",
-    "text": "By watching hydraulic fluid temperature"
+    "text": "By continuously watching the temperature of the hydraulic fluid in both hydraulic systems and warning the crew whenever that temperature rises above its normal operating limit"
    }
   ],
   "correctOptionId": "B",

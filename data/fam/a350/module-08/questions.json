@@ -86,7 +86,7 @@
   "options": [
    {
     "id": "B",
-    "text": "Only half of the aircraft can ever be powered"
+    "text": "Only half of the aircraft can ever be powered, one side of the network remaining unpowered"
    },
    {
     "id": "A",
@@ -94,11 +94,11 @@
    },
    {
     "id": "C",
-    "text": "The GPU must be rated at least 150 kVA"
+    "text": "The GPU must be rated at least 150 kVA, below which a GPU cannot be used at all"
    },
    {
     "id": "D",
-    "text": "The batteries are disconnected automatically"
+    "text": "The batteries are disconnected automatically, whenever a GPU is connected to the aircraft"
    }
   ],
   "correctOptionId": "A",
@@ -214,15 +214,15 @@
   "options": [
    {
     "id": "A",
-    "text": "It is a starter motor only; a separate generator is fitted"
+    "text": "It is a starter motor only; a separate generator is fitted, with a separate generator also fitted on the APU"
    },
    {
     "id": "B",
-    "text": "It generates 115 VAC variable frequency"
+    "text": "It generates 115 VAC variable frequency, at the same voltage and frequency type as a VFG output"
    },
    {
     "id": "D",
-    "text": "It is managed by a VFG Generator Control Unit"
+    "text": "It is managed by a VFG Generator Control Unit, by the same control unit type as the VFGs"
    },
    {
     "id": "C",
@@ -278,7 +278,7 @@
   "options": [
    {
     "id": "B",
-    "text": "Directly by the VFGs"
+    "text": "Directly by the VFGs, the generators outputting DC directly to the busbars"
    },
    {
     "id": "A",
@@ -286,11 +286,11 @@
    },
    {
     "id": "C",
-    "text": "By two batteries only"
+    "text": "By two batteries only, the batteries being the normal DC source in service"
    },
    {
     "id": "D",
-    "text": "By the static inverter"
+    "text": "By the static inverter, converting AC into DC for the normal DC busbars"
    }
   ],
   "correctOptionId": "A",
@@ -346,15 +346,15 @@
    },
    {
     "id": "A",
-    "text": "RAT deployment, wing anti-ice and galley power"
+    "text": "RAT deployment, wing anti-ice and galley power, together with RAT deployment power, wing anti-ice heating and the supply of the galley loads"
    },
    {
     "id": "C",
-    "text": "Engine starting, pack cooling and cargo loading"
+    "text": "Engine starting, pack cooling and cargo loading, together with engine starting, air conditioning pack cooling and cargo loading system power"
    },
    {
     "id": "D",
-    "text": "Only emergency lighting"
+    "text": "Only emergency lighting, the batteries serving no function beyond supplying the emergency lighting system"
    }
   ],
   "correctOptionId": "B",
@@ -470,11 +470,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Any single generator failure"
+    "text": "Any single generator failure, of any one engine or APU generator"
    },
    {
     "id": "B",
-    "text": "Loss of one DC busbar"
+    "text": "Loss of one DC busbar, whatever the state of the AC network"
    },
    {
     "id": "D",
@@ -482,7 +482,7 @@
    },
    {
     "id": "C",
-    "text": "APU failure only"
+    "text": "APU failure only, even with the engines running normally"
    }
   ],
   "correctOptionId": "D",
@@ -534,7 +534,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Nothing special; a stowed RAT is inert"
+    "text": "Nothing special; a stowed RAT is inert, a stowed RAT presenting no hazard to work around"
    },
    {
     "id": "B",
@@ -542,11 +542,11 @@
    },
    {
     "id": "C",
-    "text": "Both GPUs must be connected first"
+    "text": "Both GPUs must be connected first, both units having to be connected before work begins"
    },
    {
     "id": "D",
-    "text": "The APU must be running"
+    "text": "The APU must be running, the APU having to be running and supplying the network first"
    }
   ],
   "correctOptionId": "B",
@@ -598,11 +598,11 @@
   "options": [
    {
     "id": "A",
-    "text": "It converts 230 VAC into 28 VDC for the emergency buses"
+    "text": "It converts 230 VAC into 28 VDC for the emergency buses, that conversion supplying the emergency DC buses"
    },
    {
     "id": "B",
-    "text": "It charges emergency battery 1"
+    "text": "It charges emergency battery 1, its output being used to recharge emergency battery 1 in flight"
    },
    {
     "id": "D",
@@ -610,7 +610,7 @@
    },
    {
     "id": "C",
-    "text": "It deploys the RAT"
+    "text": "It deploys the RAT, the inverter itself sending the deployment command that releases the RAT into the airstream"
    }
   ],
   "correctOptionId": "D",
@@ -790,11 +790,11 @@
   "options": [
    {
     "id": "A",
-    "text": "Primary is AC only and secondary is DC only"
+    "text": "Primary is AC only and secondary is DC only, primary carrying AC loads and secondary carrying DC loads only"
    },
    {
     "id": "B",
-    "text": "Primary is on side 1 and secondary is on side 2"
+    "text": "Primary is on side 1 and secondary is on side 2, all primary distribution being on side 1 and all secondary on side 2"
    },
    {
     "id": "D",
@@ -802,7 +802,7 @@
    },
    {
     "id": "C",
-    "text": "There is no difference; the terms are interchangeable"
+    "text": "There is no difference; the terms are interchangeable, the two terms describing the same equipment and being interchangeable"
    }
   ],
   "correctOptionId": "D",
@@ -854,15 +854,15 @@
   "options": [
    {
     "id": "A",
-    "text": "With a dedicated C/B key for all three pages"
+    "text": "With a dedicated C/B key for all three pages, a single dedicated circuit-breaker key on the control panel giving direct access to all three pages"
    },
    {
     "id": "B",
-    "text": "Only through the maintenance terminal"
+    "text": "Only through the maintenance terminal, the three pages being available only on the maintenance terminal and never on the cockpit system display"
    },
    {
     "id": "D",
-    "text": "The pages cannot be selected manually"
+    "text": "The pages cannot be selected manually, none of the three pages being selectable by the crew, who must wait for them to appear automatically"
    },
    {
     "id": "C",
@@ -922,15 +922,15 @@
    },
    {
     "id": "A",
-    "text": "It can be used in flight"
+    "text": "It can be used in flight, the interface remaining fully available in flight so that protections can be reset by the crew at any time"
    },
    {
     "id": "C",
-    "text": "Plain circuit breakers are controlled and monitored through it"
+    "text": "Plain circuit breakers are controlled and monitored through it, plain circuit breakers being both controlled and monitored through it, exactly like the SSPCs and RCCBs"
    },
    {
     "id": "D",
-    "text": "It replaces the ELEC AC and DC pages"
+    "text": "It replaces the ELEC AC and DC pages, the interface taking over completely from the ECAM electrical pages, which are then no longer used"
    }
   ],
   "correctOptionId": "B",
@@ -986,15 +986,15 @@
    },
    {
     "id": "B",
-    "text": "There is no monitoring; the oil is checked at overhaul only"
+    "text": "There is no monitoring; the oil is checked at overhaul only, the oil quantity and filter condition being checked only when the generator is removed for overhaul"
    },
    {
     "id": "C",
-    "text": "The crew reads oil pressure in flight only"
+    "text": "The crew reads oil pressure in flight only, the crew monitoring oil pressure in flight as the only means of judging the generator oil condition"
    },
    {
     "id": "D",
-    "text": "Oil data goes only to the ELEC DC page"
+    "text": "Oil data goes only to the ELEC DC page, all oil level and filter signals being routed only to the ELEC DC page and nowhere else in the aircraft"
    }
   ],
   "correctOptionId": "A",
