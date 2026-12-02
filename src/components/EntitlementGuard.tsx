@@ -12,6 +12,7 @@ import {
   type StudentState,
 } from '@/lib/entitlementsClient';
 import { getEffectiveFlag, type ModuleStatus } from '@/lib/moduleFlags';
+import { useLang, type DictKey } from '@/lib/i18n';
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -62,18 +63,18 @@ function rankStatus(s: ModuleStatus) {
   return 1; // active
 }
 
-function statusTitle(s: ModuleStatus) {
-  if (s === 'maintenance') return 'Under maintenance';
-  if (s === 'coming_soon') return 'Coming soon';
-  return 'Active';
+function statusTitle(t: (k: DictKey) => string, s: ModuleStatus) {
+  if (s === 'maintenance') return t('egMaintenance');
+  if (s === 'coming_soon') return t('egComingSoon');
+  return t('egActive');
 }
 
-function statusBody(s: ModuleStatus) {
+function statusBody(t: (k: DictKey) => string, s: ModuleStatus) {
   if (s === 'maintenance') {
-    return 'This module is temporarily under maintenance. Please try again later.';
+    return t('egMaintenanceBody');
   }
   if (s === 'coming_soon') {
-    return 'This module is not available yet. It will be released soon.';
+    return t('egComingSoonBody');
   }
   return '';
 }
@@ -85,6 +86,7 @@ export default function EntitlementGuard({
   backHref,
   backLabel,
 }: EntitlementGuardProps) {
+  const { t } = useLang();
   const [ready, setReady] = useState(false);
   const [student, setStudent] = useState<StudentState | null>(null);
 
@@ -146,7 +148,7 @@ export default function EntitlementGuard({
           <CardHeader>
             <CardTitle className="text-[#0d213f]">{title}</CardTitle>
           </CardHeader>
-          <CardContent className="text-[#334155] text-sm">Loading…</CardContent>
+          <CardContent className="text-[#334155] text-sm">{t('fbLoading')}</CardContent>
         </Card>
       </div>
     );
@@ -162,14 +164,14 @@ export default function EntitlementGuard({
 
           <CardContent className="space-y-3 text-sm text-[#334155]">
             <div className="inline-flex w-fit items-center rounded-full border border-[#d7dee8] bg-[#f7f8fa] px-3 py-1 text-xs text-[#334155]">
-              {statusTitle(flagInfo.status)}
+              {statusTitle(t, flagInfo.status)}
             </div>
 
-            <p>{flagInfo.message ?? statusBody(flagInfo.status)}</p>
+            <p>{flagInfo.message ?? statusBody(t, flagInfo.status)}</p>
 
             {!!keys.length && (
               <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
-                <div className="text-xs text-[#334155] font-medium mb-1">Keys checked:</div>
+                <div className="text-xs text-[#334155] font-medium mb-1">{t('egKeysChecked')}</div>
                 <ul className="text-xs text-[#64748b] list-disc pl-4 space-y-1">
                   {keys.map((k) => (
                     <li key={k}>{k}</li>
@@ -183,7 +185,7 @@ export default function EntitlementGuard({
                 asChild
                 className="border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]"
               >
-                <Link href={ROUTES.plans}>Open My Plans</Link>
+                <Link href={ROUTES.plans}>{t('egOpenPlans')}</Link>
               </Button>
 
               <Button
@@ -193,7 +195,7 @@ export default function EntitlementGuard({
               >
                 <Link href={backHref ?? ROUTES.appHome}>
                   <ArrowLeft className="h-4 w-4" />
-                  {backLabel ?? 'Back to the Lobby'}
+                  {backLabel ?? t('libBack')}
                 </Link>
               </Button>
             </div>
@@ -212,11 +214,11 @@ export default function EntitlementGuard({
           </CardHeader>
 
           <CardContent className="space-y-3 text-sm text-[#334155]">
-            <p>This module is locked for your current plan.</p>
+            <p>{t('egLocked')}</p>
 
             {!!keys.length && (
               <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3">
-                <div className="text-xs text-[#334155] font-medium mb-1">Keys checked:</div>
+                <div className="text-xs text-[#334155] font-medium mb-1">{t('egKeysChecked')}</div>
                 <ul className="text-xs text-[#64748b] list-disc pl-4 space-y-1">
                   {keys.map((k) => (
                     <li key={k}>{k}</li>
@@ -236,7 +238,7 @@ export default function EntitlementGuard({
                 )}
                 className="font-semibold text-[#b45309] underline underline-offset-2 hover:text-[#92400e]"
               >
-                See the pass that unlocks this module
+                {t('egSeePass')}
               </Link>
             </p>
 
@@ -249,7 +251,7 @@ export default function EntitlementGuard({
               >
                 <Link href={backHref ?? ROUTES.appHome}>
                   <ArrowLeft className="h-4 w-4" />
-                  {backLabel ?? 'Back to the Lobby'}
+                  {backLabel ?? t('libBack')}
                 </Link>
               </Button>
             </div>

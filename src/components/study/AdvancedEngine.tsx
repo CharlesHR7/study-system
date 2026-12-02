@@ -302,6 +302,7 @@ function VerifyInBlock({
   references?: Question['references'];
   compact?: boolean;
 }) {
+  const { t } = useLang();
   const lines = (references ?? [])
     .map((r) => {
       const doc = r.doc?.trim();
@@ -325,7 +326,7 @@ function VerifyInBlock({
         }`}
       >
         <BookOpen className={compact ? 'h-3.5 w-3.5' : 'h-4 w-4'} />
-        Verify in:
+        {t('stVerifyIn')}
       </p>
       <ul className={`mt-1 space-y-0.5 text-[#1e40af] ${compact ? 'text-xs' : 'text-sm'}`}>
         {lines.map((line, i) => (
@@ -341,14 +342,13 @@ function VerifyInBlock({
 // wrong-answer review, so the rendering stays identical everywhere.
 // (Post-session / feedback contexts only — never mid-test in Test mode.)
 function WhyOthersIncorrect({ question }: { question: Question }) {
+  const { t } = useLang();
   const why = question.explanation?.whyOthersAreWrong;
   if (!why) return null;
 
   return (
     <div className="text-[#334155] text-xs space-y-1">
-      <p className="font-semibold text-[#0d213f]">
-        Why the other options are incorrect
-      </p>
+      <p className="font-semibold text-[#0d213f]">{t('stWhyOthers')}</p>
 
       {(['A', 'B', 'C', 'D'] as const)
         .filter((k) => k !== question.correctAnswer)
@@ -439,6 +439,7 @@ const primaryBtn =
   'border border-[#0b1e3a] bg-[#0b1e3a] text-white hover:bg-[#122e56]';
 
 function QuestionScoreIndicator({ score }: { score: number }) {
+  const { t } = useLang();
   const max = 5;
   const levels = Array.from({ length: max + 1 }, (_, i) => i);
 
@@ -447,7 +448,9 @@ function QuestionScoreIndicator({ score }: { score: number }) {
       translate="no"
       className="notranslate flex flex-col items-end gap-1 text-xs text-[#64748b]"
     >
-      <span className="font-medium text-[#334155]">Level {score}/5</span>
+      <span className="font-medium text-[#334155]">
+        {t('stLevel').replace('{score}', String(score))}
+      </span>
       <div className="flex gap-1">
         {levels.map((lvl) => (
           <div
@@ -738,16 +741,16 @@ function AdvancedEngine({
 
   const deckLabel = useMemo(() => {
     if (selectedSections.length === 0)
-      return `${moduleTitle} – No section selected`;
+      return `${moduleTitle} – ${t('stNoSectionSelected')}`;
     if (selectedSections.length === sectionIds.length) {
-      return `${moduleTitle} – All sections`;
+      return `${moduleTitle} – ${t('stAllSections')}`;
     }
     const names = selectedSections
       .map((id) => getSectionById(id))
       .filter(Boolean)
       .map((s) => s!.shortTitle || s!.title);
     return `${moduleTitle} – ${names.join(', ')}`;
-  }, [moduleTitle, selectedSections, sectionIds.length, sections]);
+  }, [moduleTitle, selectedSections, sectionIds.length, sections, t]);
 
   // ----------------------------------------------------
   // Construção do deck
@@ -1030,15 +1033,13 @@ function AdvancedEngine({
 
   const handleStartQuiz = (modeToUse: 'flashcard' | 'practice' | 'test') => {
     if (sections.length === 0) {
-      alert('This module has no sections configured yet.');
+      alert(t('stAlertNoSections'));
       return;
     }
 
     const deck = buildDeckForSections(selectedSections);
     if (deck.length === 0) {
-      alert(
-        'There are no questions in the selected sections. Please add questions to the JSON files.',
-      );
+      alert(t('stAlertNoQuestions'));
       return;
     }
 
@@ -1946,7 +1947,9 @@ function AdvancedEngine({
               </h1>
               <p className="text-sm text-[#64748b]">{deckLabel}</p>
               {topicBadge && (
-                <p className="text-xs text-[#64748b]">Topic: {topicBadge}</p>
+                <p className="text-xs text-[#64748b]">
+                  {t('stTopicLabel')} {topicBadge}
+                </p>
               )}
             </div>
 
@@ -1956,7 +1959,7 @@ function AdvancedEngine({
                   translate="no"
                   className="notranslate font-mono text-sm px-2 py-1 rounded border border-[#d7dee8] bg-[#f7f8fa] text-[#0d213f]"
                 >
-                  Time left: {formatTime(timeLeft)}
+                  {t('stTimeLeft')} {formatTime(timeLeft)}
                 </span>
               )}
 
@@ -1967,7 +1970,7 @@ function AdvancedEngine({
                 className={outlineBtn}
               >
                 <X className="w-4 h-4 mr-2" />
-                Exit
+                {t('stExit')}
               </Button>
             </div>
           </div>
@@ -1978,9 +1981,16 @@ function AdvancedEngine({
               className="notranslate flex items-center justify-between text-sm text-[#64748b]"
             >
               <span>
-                Question {currentQuestionIndex + 1} of {questions.length}
+                {t('stQuestionOf')
+                  .replace('{current}', String(currentQuestionIndex + 1))
+                  .replace('{total}', String(questions.length))}
               </span>
-              <span>{Math.round(progress)}% completed</span>
+              <span>
+                {t('stCompletedPct').replace(
+                  '{p}',
+                  String(Math.round(progress)),
+                )}
+              </span>
             </div>
             <div className="w-full bg-[#f7f8fa] rounded-full h-2 overflow-hidden border border-[#d7dee8]">
               <div
@@ -2019,7 +2029,7 @@ function AdvancedEngine({
                 <>
                   <div className="p-3 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-sm">
                     <p className="font-semibold mb-1 text-[#0d213f]">
-                      Correct answer
+                      {t('stCorrectAnswerHead')}
                     </p>
                     <p className="text-[#0d213f]">
                       <span translate="no" className="notranslate">
@@ -2033,7 +2043,7 @@ function AdvancedEngine({
                     currentQuestion.explanation?.whyOthersAreWrong) && (
                     <div className="p-3 rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-sm space-y-2">
                       <p className="font-semibold mb-1 text-[#0d213f]">
-                        Explanation
+                        {t('stExplanation')}
                       </p>
 
                       {currentQuestion.explanation?.correct && (
@@ -2063,7 +2073,7 @@ function AdvancedEngine({
                     {currentQuestion.tcTopicCode && (
                       <p>
                         <span className="font-semibold text-[#0d213f]">
-                          TC Topic:{' '}
+                          {t('stTcTopic')}{' '}
                         </span>
                         {currentQuestion.tcTopicCode}
                       </p>
@@ -2250,7 +2260,7 @@ function AdvancedEngine({
                       <span className="font-medium text-[#0d213f]">{unanswered}</span>
                     </li>
                     <li>
-                      • Correct:{' '}
+                      • {t('rsCorrect')}{' '}
                       <span className="font-medium text-[#0d213f]">{correct}</span>
                     </li>
                     <li>
@@ -2280,12 +2290,11 @@ function AdvancedEngine({
 
               <div className="border-t border-[#d7dee8] pt-4 space-y-3">
                 <h3 className="text-sm font-semibold text-[#0d213f]">
-                  Questions you missed
+                  {t('rsMissedTitle')}
                 </h3>
                 {incorrectDetails.length === 0 ? (
                   <p className="text-xs text-[#64748b]">
-                    You didn&apos;t miss any question in this practice. Great
-                    job!
+                    {t('rsMissedNone')}
                   </p>
                 ) : (
                   <div className="space-y-3 max-h-72 overflow-auto pr-1">
@@ -2305,7 +2314,7 @@ function AdvancedEngine({
                             />
                           </div>
                           <p className="mb-1 text-[#334155]">
-                            Your answer:{' '}
+                            {t('rsYourAnswer')}{' '}
                             <span className="font-semibold text-[#0d213f]">
                               {answer.selectedAnswer}.{' '}
                               {question.options[answer.selectedAnswer]}
@@ -2345,7 +2354,7 @@ function AdvancedEngine({
                   onClick={handleRestartCurrentMode}
                 >
                   <Brain className="w-4 h-4 mr-2" />
-                  Repeat practice with same configuration
+                  {t('rsRepeatSame')}
                 </Button>
 
                 <Button
@@ -2367,7 +2376,7 @@ function AdvancedEngine({
                   size="sm"
                 >
                   <BookOpen className="w-4 h-4 mr-2" />
-                  Back to module home
+                  {t('rsBackModule')}
                 </Button>
               </div>
             </CardFooter>
@@ -2394,8 +2403,15 @@ function AdvancedEngine({
 
     const focusText =
       focusTopics.length > 0
-        ? `You should focus on: ${focusTopics.join(', ')}`
-        : 'No weak topics detected in this test (keep practicing to confirm).';
+        ? t('rsFocusOn').replace('{topics}', focusTopics.join(', '))
+        : t('rsFocusNone');
+
+    const classLabel = (c: string) =>
+      c === 'Strong'
+        ? t('rsClassStrong')
+        : c === 'Borderline'
+          ? t('rsClassBorderline')
+          : t('rsClassNeedsStudy');
 
     const handleCopyFocus = async () => {
       try {
@@ -2418,7 +2434,7 @@ function AdvancedEngine({
                   {t('rsTestSummary')} – {moduleTitle}
                 </CardTitle>
                 <CardDescription className="text-base text-[#64748b]">
-                  Unofficial TC-style feedback (for study only).
+                  {t('rsUnofficialNote')}
                 </CardDescription>
               </div>
             </CardHeader>
@@ -2429,7 +2445,7 @@ function AdvancedEngine({
                   <p className="text-4xl font-bold tracking-tight text-[#0d213f]">
                     {percentage}%{' '}
                     <span className="text-base font-normal text-[#64748b]">
-                      score
+                      {t('rsScoreWord')}
                     </span>
                   </p>
 
@@ -2442,7 +2458,8 @@ function AdvancedEngine({
                           : 'bg-red-100 text-red-900 border-red-300',
                       ].join(' ')}
                     >
-                      {pass ? 'PASS' : 'FAIL'} (pass mark {passMark}%)
+                      {pass ? t('rsPass') : t('rsFail')}{' '}
+                      {t('rsPassMark').replace('{mark}', String(passMark))}
                     </span>
                     <span className="text-xs text-[#64748b]">
                       {t('rsUnansweredCount')}
@@ -2450,7 +2467,9 @@ function AdvancedEngine({
                   </div>
 
                   <p className="text-sm text-[#64748b]">
-                    {correct} of {total} questions correct
+                    {t('rsOfCorrect')
+                      .replace('{correct}', String(correct))
+                      .replace('{total}', String(total))}
                   </p>
                   <ul className="space-y-1 text-sm text-[#64748b]">
                     <li>
@@ -2498,7 +2517,7 @@ function AdvancedEngine({
                   <div className="flex items-start justify-between gap-3">
                     <div>
                       <p className="text-sm font-semibold text-[#0d213f]">
-                        Study focus
+                        {t('rsStudyFocus')}
                       </p>
                       <p className="text-xs text-[#64748b] mt-1">{focusText}</p>
                     </div>
@@ -2508,7 +2527,7 @@ function AdvancedEngine({
                       className={outlineBtn}
                       onClick={handleCopyFocus}
                     >
-                      Copy
+                      {t('rsCopy')}
                     </Button>
                   </div>
                 </div>
@@ -2517,10 +2536,10 @@ function AdvancedEngine({
               {hasTopicBreakdown && (
                 <div className="border-t border-[#d7dee8] pt-4 space-y-3">
                   <h3 className="text-sm font-semibold text-[#0d213f]">
-                    Topic breakdown (TC-style feedback)
+                    {t('rsTopicBreakdown')}
                   </h3>
                   <p className="text-xs text-[#64748b]">
-                    This helps you see which TC topics need more study.
+                    {t('rsTopicBreakdownSub')}
                   </p>
 
                   <div className="space-y-2 max-h-80 overflow-auto pr-1">
@@ -2537,7 +2556,7 @@ function AdvancedEngine({
                             </p>
                             {r.sectionCode && (
                               <p className="text-xs text-[#64748b]">
-                                Section {r.sectionCode}
+                                {t('rsSection').replace('{code}', r.sectionCode)}
                                 {r.sectionTitle ? ` – ${r.sectionTitle}` : ''}
                               </p>
                             )}
@@ -2548,7 +2567,7 @@ function AdvancedEngine({
                               {r.correct}/{r.total} · {r.percent}%
                             </p>
                             <p className="text-xs text-[#64748b]">
-                              {r.classification}
+                              {classLabel(r.classification)}
                             </p>
                           </div>
                         </div>
@@ -2566,7 +2585,7 @@ function AdvancedEngine({
                 size="lg"
               >
                 <Brain className="w-4 h-4 mr-2" />
-                Take another test
+                {t('rsTakeAnother')}
               </Button>
 
               <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
@@ -2577,7 +2596,7 @@ function AdvancedEngine({
                   size="lg"
                 >
                   <BookOpen className="w-4 h-4 mr-2" />
-                  Back to module home
+                  {t('rsBackModule')}
                 </Button>
 
                 <Button
@@ -2587,7 +2606,7 @@ function AdvancedEngine({
                   size="lg"
                 >
                   <RefreshCw className="w-4 h-4 mr-2" />
-                  Practice only incorrect questions
+                  {t('rsPracticeIncorrect')}
                 </Button>
               </div>
             </CardFooter>
