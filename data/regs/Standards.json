@@ -1698,7 +1698,7 @@
   "status": "draft",
   "version": 1,
   "id": "REGS-1810-302",
-  "stem": "A maintenance release for a Canadian-registered aircraft may be signed by a person who does not hold a Canadian AME licence only where",
+  "stem": "A maintenance release for a Canadian-registered aircraft may be signed by a person who does not hold a Canadian AME licence where",
   "options": [
    {
     "id": "A",
@@ -1706,7 +1706,7 @@
    },
    {
     "id": "B",
-    "text": "the maintenance was performed outside Canada and the person is authorized to certify under the laws of a state with which Canada has an applicable agreement."
+    "text": "the maintenance was performed outside Canada and the person is authorized to certify under the laws of a state with which Canada has an applicable agreement or, where no such agreement applies, holds qualifications that the Minister has determined to be equivalent."
    },
    {
     "id": "C",
@@ -1719,10 +1719,10 @@
   ],
   "correctOptionId": "B",
   "explanation": {
-   "correct": "CAR 571 provides a narrow exception: when maintenance is performed outside Canada, the release may be signed by a person authorized under the laws of the state where the work was done, where the applicable international agreement framework allows it. Inside Canada, certification belongs to appropriately rated AMEs and authorized AMO personnel.",
+   "correct": "CAR 571.11(2)(a) provides a narrow exception with two branches: when maintenance is performed outside Canada, the release may be signed by a person authorized under the laws of a state that is party to an applicable agreement or technical arrangement with Canada, or — where no such agreement applies — by a person who holds qualifications that the Minister has determined to be equivalent. Inside Canada, certification belongs to appropriately rated AMEs and authorized AMO personnel.",
    "whyOthersAreWrong": {
     "A": "Private operation does not create an exception to who may sign a maintenance release.",
-    "C": "A foreign licence alone is not enough; the exception is tied to work performed outside Canada under an applicable agreement.",
+    "C": "A foreign licence alone is not enough; the exception is tied to work performed outside Canada, under an applicable agreement or with qualifications the Minister has determined to be equivalent.",
     "D": "Elementary work is not certified by a maintenance release at all, in Canada or abroad."
    }
   }
@@ -3321,11 +3321,11 @@
   ],
   "correctOptionId": "B",
   "explanation": {
-   "correct": "The middle digit is the key to the CARs architecture: x0x is a regulation, x2x is a standard made under it, and x4x is advisory material. That is why the maintenance rules sit in CAR 571 while their detailed standards sit in Standard 571's companion, and equipment standards in 625 under CAR 605.",
+   "correct": "The middle digit is the key to the CARs architecture: x0x is a regulation, x2x is a standard, and x4x is advisory material. The standard that carries a regulation's detailed requirements bears the same number as the regulation itself — the maintenance rules sit in CAR 571 and their standards in Standard 571 — and Standard 625 likewise sets out the standards under CAR 605.",
    "whyOthersAreWrong": {
     "A": "Regulations carry '0' as the second digit, such as CAR 571 itself.",
     "C": "Exemptions are individual instruments, not a numbered document class in this convention.",
-    "D": "Airworthiness directives are issued under CAR 593; they are not identified by this numbering pattern."
+    "D": "Airworthiness directives are individual instruments (issued under CAR 521 and made mandatory under CAR 605.84); they are not a numbered document class in this convention."
    }
   }
  },
