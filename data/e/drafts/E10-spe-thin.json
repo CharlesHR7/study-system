@@ -1,0 +1,3694 @@
+[
+ {
+  "id": "AV-SP-060-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Types - Identification",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.1",
+    "title": "Types - Identification"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Inside a pitot tube, the incoming ram air first passes a baffled plate. What is the purpose of that plate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To heat the air before it reaches the airspeed indicator and prevent ice from forming inside the tube"
+   },
+   {
+    "id": "B",
+    "text": "To protect the system from moisture and dirt entering the tube"
+   },
+   {
+    "id": "C",
+    "text": "To convert ram pressure into static pressure"
+   },
+   {
+    "id": "D",
+    "text": "To drain accumulated water out of the static line"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.1",
+    "locator": "TP 14038E SPE 6.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.1",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Pitot Tubes & Static Vents",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The baffle plate sits below the pitot opening and protects the system from moisture and dirt entering the tube; a drain hole below it lets moisture escape.",
+   "whyOthersAreWrong": {
+    "A": "Heating is done by a separate electric heating element in the pitot head, not by the baffle.",
+    "C": "Ram and static pressures stay separate; the baffle does not convert one into the other.",
+    "D": "Moisture escapes through the drain hole below the baffle, not through the plate itself."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-060-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Types - Identification",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.1",
+    "title": "Types - Identification"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pitot-static tube is mounted on the outside of the aircraft in a position where the air is least likely to be turbulent, and it is pointed",
+  "options": [
+   {
+    "id": "A",
+    "text": "Forward, parallel to the aircraft's line of flight"
+   },
+   {
+    "id": "B",
+    "text": "Downward, perpendicular to the line of flight, so that it samples air from beneath the fuselage"
+   },
+   {
+    "id": "C",
+    "text": "Aft, facing away from the relative airflow"
+   },
+   {
+    "id": "D",
+    "text": "Upward, at 45 degrees to the line of flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.1",
+    "locator": "TP 14038E SPE 6.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.1",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Pitot Tubes & Static Vents",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The pitot-static tube is pointed in a forward direction parallel to the aircraft's line of flight, at a point where the air is least likely to be turbulent, so it captures a true sample of impact and static pressure.",
+   "whyOthersAreWrong": {
+    "B": "A downward-facing tube would not receive the full impact pressure of the forward motion.",
+    "C": "Facing aft would put the opening in disturbed, low-pressure air and give false readings.",
+    "D": "Any angle to the line of flight reduces and distorts the impact pressure sample."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-060-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Types - Identification",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.1",
+    "title": "Types - Identification"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On an aircraft with separate pitot and static sources, two primary static vents are fitted on opposite sides of the fuselage and connected with Y tubing to the instruments. Why is this arrangement used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To double the static pressure delivered to the altimeter, the vertical speed indicator and the airspeed indicator together"
+   },
+   {
+    "id": "B",
+    "text": "To allow one vent to be used for the pitot pressure line"
+   },
+   {
+    "id": "C",
+    "text": "To compensate for variations in static pressure at the vents caused by the aircraft's attitude"
+   },
+   {
+    "id": "D",
+    "text": "To provide heating current to both vents at the same time"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.1",
+    "locator": "TP 14038E SPE 6.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.1",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Pitot Tubes & Static Vents",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Connecting vents on opposite sides of the fuselage with Y tubing averages the samples and compensates for variations in static air pressure at the vents due to the aircraft's attitude.",
+   "whyOthersAreWrong": {
+    "A": "Joining two vents does not add their pressures together; the instruments still sense ambient static pressure.",
+    "B": "The static vents collect static pressure only; ram pressure comes from the separate pitot tube.",
+    "D": "Heating is a separate feature of the vents and is not the reason for the Y connection."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-060-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Types - Identification",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.1",
+    "title": "Types - Identification"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Why must cabin air NOT be used as the alternate static source on a pressurized aircraft?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cabin air is too warm and would melt the static line seals"
+   },
+   {
+    "id": "B",
+    "text": "Cabin air contains too much moisture for the instruments"
+   },
+   {
+    "id": "C",
+    "text": "Cabin air would overpressure the pitot line instead of the static line and damage the airspeed indicator capsule in flight"
+   },
+   {
+    "id": "D",
+    "text": "Cabin pressure may differ significantly from outside ambient pressure, making the indications grossly inaccurate"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.1",
+    "locator": "TP 14038E SPE 6.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.1",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Pitot Tubes & Static Vents",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "On pressurized aircraft, cabin air pressure may be significantly different than the outside ambient air pressure; if used as an alternate static source, instrument indications would be grossly inaccurate. Cabin air is an acceptable alternate only on low-flying unpressurized aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Temperature of the cabin air is not the problem; the pressure difference is.",
+    "B": "Moisture content does not make the alternate source unusable; the pressure error does.",
+    "C": "The alternate source feeds the static side, not the pitot line."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-060-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes - Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an analog vertical speed indicator, the diaphragm receives static pressure freely, while the air in the instrument case around the diaphragm can only change through a calibrated orifice. In a climb, the pointer moves because",
+  "options": [
+   {
+    "id": "A",
+    "text": "The case pressure rises above the diaphragm pressure as the aircraft climbs and the outside air becomes colder"
+   },
+   {
+    "id": "B",
+    "text": "The case pressure falls more slowly than the diaphragm pressure, so the diaphragm contracts"
+   },
+   {
+    "id": "C",
+    "text": "Pitot pressure is admitted to the case and pushes the diaphragm"
+   },
+   {
+    "id": "D",
+    "text": "The orifice closes completely and traps sea-level pressure in the case"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Vertical Speed Indicator",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "As the aircraft climbs, the unrestricted pressure in the diaphragm lowers quickly, while the case pressure lowers more slowly through the calibrated orifice. The resulting differential contracts the diaphragm and the pointer indicates a climb; the process reverses in a descent.",
+   "whyOthersAreWrong": {
+    "A": "In a climb both pressures fall; it is the slower fall of case pressure that creates the differential.",
+    "C": "The VSI is connected to the static system only; it receives no pitot pressure.",
+    "D": "The orifice is a fixed restriction, not a shutoff valve; case pressure does eventually equalize, which is why the indication is a rate, not a fixed offset."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-060-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes - Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A conventional vertical speed indicator lags six to nine seconds before it shows a stable rate of climb or descent. An instantaneous vertical speed indicator (IVSI) reduces this lag by using",
+  "options": [
+   {
+    "id": "A",
+    "text": "A small dashpot (accelerometer) pump that pumps air into or out of the diaphragm when a climb or descent begins"
+   },
+   {
+    "id": "B",
+    "text": "A larger calibrated orifice in the instrument case that lets the case pressure change almost as quickly as the diaphragm pressure"
+   },
+   {
+    "id": "C",
+    "text": "An electrical synchro driven by the altimeter"
+   },
+   {
+    "id": "D",
+    "text": "A second static port dedicated only to the VSI"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Vertical Speed Indicator",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The IVSI has a built-in dashpot, or piston, that reacts to the direction change of an abrupt climb or descent and pumps air into or out of the diaphragm, hastening the establishment of the pressure differential that produces the indication.",
+   "whyOthersAreWrong": {
+    "B": "A larger orifice would make the differential smaller and the instrument less sensitive, not faster in a useful way; the IVSI solution is the dashpot pump.",
+    "C": "The IVSI described is a pneumatic instrument; no synchro drive is involved.",
+    "D": "The lag is internal to the instrument mechanism, so an extra static port does not remove it."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-060-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes - Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After a long period of level flight, an altimeter responds slowly and lags when an abrupt altitude change is made. This temporary inaccuracy is caused by",
+  "options": [
+   {
+    "id": "A",
+    "text": "Position error at the static vent"
+   },
+   {
+    "id": "B",
+    "text": "Scale error in the pointer mechanism"
+   },
+   {
+    "id": "C",
+    "text": "Hysteresis of the aneroid diaphragm material"
+   },
+   {
+    "id": "D",
+    "text": "A leaking static system connection"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Altimeters & Altitude",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Hysteresis is the term for when the material from which the diaphragm is made takes a set during long periods of level flight. If followed by an abrupt altitude change, the indication lags or responds slowly while the diaphragm expands or contracts.",
+   "whyOthersAreWrong": {
+    "A": "Position error is caused by the location of the static vent in disturbed airflow, not by the diaphragm material.",
+    "B": "Scale error is a misalignment of the instrument scale so the pointers do not indicate correctly; it is not time-dependent.",
+    "D": "A leak produces a persistent erroneous input, not the temporary lag that follows long level flight."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-060-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes - Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Position (installation) error in an altimeter installation is dealt with during development and in modern aircraft by",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fitting a much larger static vent on the side of the fuselage and connecting both the pilot's and the copilot's instruments to that single vent"
+   },
+   {
+    "id": "B",
+    "text": "Setting 29.92 in the Kollsman window for all flights"
+   },
+   {
+    "id": "C",
+    "text": "Replacing the aneroid diaphragm with a bimetallic one"
+   },
+   {
+    "id": "D",
+    "text": "Adjusting the static vent location in test flights to minimize the error, and removing the remaining error in the air data computer"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Altimeters & Altitude",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The amount of air pressure collection error is measured in test flights, the location of the static vents is adjusted so the position error is minimal, and in modern aircraft position error can be removed by the ADC, so the pilot need not be concerned about the inaccuracy.",
+   "whyOthersAreWrong": {
+    "A": "Vent size does not correct an error caused by where the vent sits in the airflow.",
+    "B": "29.92 is the standard-pressure setting used above 18,000 feet; it does not correct installation error.",
+    "C": "Bimetallic devices in altimeters compensate for temperature effects on the diaphragm, not for static source position error."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-060-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "6.0",
+  "tcSectionTitle": "Pitot Static Systems",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Inspection processes - Theory and application",
+  "topicPath": [
+   {
+    "code": "6.0",
+    "title": "Pitot Static Systems"
+   },
+   {
+    "code": "6.2",
+    "title": "Inspection processes - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "How often must a static system leak check be performed, even if no discrepancy has been noticed?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Every 24 months"
+   },
+   {
+    "id": "B",
+    "text": "Every 12 months"
+   },
+   {
+    "id": "C",
+    "text": "Only after a static system component is replaced"
+   },
+   {
+    "id": "D",
+    "text": "At every 100-hour inspection"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "6.2",
+    "locator": "TP 14038E SPE 6.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "6.2",
+    "locator": "FAA-H-8083-31B, Chapter 10 — Altimeters & Altitude",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Static system leaks can affect the static air input to the altimeter or ADC, resulting in inaccurate indications. For this reason, static system maintenance includes leak checks every 24 months, regardless of whether any discrepancy has been noticed.",
+   "whyOthersAreWrong": {
+    "B": "The interval stated for the mandatory static leak check is 24 months, not 12.",
+    "C": "The check is calendar-based and is required even when no maintenance has disturbed the system.",
+    "D": "The 100-hour inspection is not the stated interval for this check."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "V01"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A bladder fuel tank (fuel cell) is being installed in a wing bay. After it is unfurled inside the bay, the installation is acceptable only if the cell",
+  "options": [
+   {
+    "id": "A",
+    "text": "Is left loosely folded in the bay so that it can expand and take the shape of the bay as fuel is added"
+   },
+   {
+    "id": "B",
+    "text": "Rests directly on the bay structure without any fastening"
+   },
+   {
+    "id": "C",
+    "text": "Lies smooth and unwrinkled, especially on the bottom, so contaminants are not blocked from settling into the sump"
+   },
+   {
+    "id": "D",
+    "text": "Is coated inside with engine oil before the first fueling and then filled with fuel within one hour of installation in the aircraft"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Bladder Fuel Tanks",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Bladder tanks must be attached to the structure with clips or other fastening devices and should lie smooth and unwrinkled in the bay. It is especially important that no wrinkles exist on the bottom surface so that fuel contaminants are not blocked from settling into the tank sump.",
+   "whyOthersAreWrong": {
+    "A": "A folded or wrinkled cell traps contaminants and does not conform to the bay as designed.",
+    "B": "The cell must be secured with clips or other fastening devices; it cannot simply rest in place.",
+    "D": "Coating with clean engine oil is a dry-storage preservation step for a cell stored without fuel, not an installation requirement."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft with integral wing fuel tanks is said to have a 'wet wing.' An integral tank is best described as",
+  "options": [
+   {
+    "id": "A",
+    "text": "Part of the wing or fuselage structure sealed with fuel-resistant sealant to form the tank, giving the highest volume at the lowest weight"
+   },
+   {
+    "id": "B",
+    "text": "A flexible bladder installed inside a sealed wing bay, rolled into place through an inspection opening and connected to the structure with padded straps and clips"
+   },
+   {
+    "id": "C",
+    "text": "A rigid metal tank strapped into the wing root"
+   },
+   {
+    "id": "D",
+    "text": "A tank carried inside the fuselage and plumbed to the wing"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Integral Fuel Tanks",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "On many aircraft, part of the structure of the wings or fuselage is sealed with a fuel-resistant two-part sealant to form a fuel tank. The sealed skin and structural members provide the highest volume of space available with the lowest weight; this is an integral fuel tank.",
+   "whyOthersAreWrong": {
+    "B": "That describes a bladder tank, which is a separate flexible cell placed in a structural bay.",
+    "C": "That describes a rigid removable tank, whose integrity does not depend on the airframe structure.",
+    "D": "An integral tank is the structure itself, not a separate tank installed elsewhere."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Baffle check (flapper) valves are fitted in the rib structure of an integral wing tank. Their function is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Prevent fuel from entering the tank during refueling"
+   },
+   {
+    "id": "B",
+    "text": "Vent the tank to the atmosphere during maneuvers"
+   },
+   {
+    "id": "C",
+    "text": "Stop fuel from reaching the boost pumps when the aircraft is parked"
+   },
+   {
+    "id": "D",
+    "text": "Let fuel move to the low, inboard sections of the tank but prevent it from moving outboard"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Integral Fuel Tanks",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Baffle check valves allow fuel to move to the low, inboard sections of the tank but prevent it from moving outboard. They ensure that the fuel boost pumps, located in the bottom of the tanks at the lowest points above the sumps, always have fuel to pump regardless of aircraft attitude.",
+   "whyOthersAreWrong": {
+    "A": "Refueling enters through the filler, not through the baffle check valves.",
+    "B": "Venting is a separate function of the tank vent system.",
+    "C": "The valves work in the opposite sense: they keep fuel at the pumps, not away from them."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a centrifugal boost pump, fuel is drawn in at the center of the impeller and is expelled outward as the impeller turns. What prevents fuel from flowing back through the pump when it is not running?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A flapper valve in the tank rib structure"
+   },
+   {
+    "id": "B",
+    "text": "An outlet check valve at the pump"
+   },
+   {
+    "id": "C",
+    "text": "The ejector venturi at the pump inlet"
+   },
+   {
+    "id": "D",
+    "text": "A bypass valve in the fuel feed line"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Centrifugal Boost Pumps",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A centrifugal boost pump takes in fuel at the center of an impeller and expels it to the outside as the impeller turns. An outlet check valve prevents fuel from flowing back through the pump.",
+   "whyOthersAreWrong": {
+    "A": "Flapper (baffle check) valves control fuel movement between tank bays, not backflow through the pump.",
+    "C": "The ejector uses a venturi to draw fuel toward the pump sump area; it is not the pump's backflow protection.",
+    "D": "The bypass valve lets the engine-driven pump pull fuel past an inoperative boost pump; backflow prevention is the outlet check valve's job."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An ejector pump keeps a positive head of fuel at the inlet of a boost pump by",
+  "options": [
+   {
+    "id": "A",
+    "text": "Directing a small flow of pump output through a venturi, where the low pressure formed draws fuel from outside the pump area into it"
+   },
+   {
+    "id": "B",
+    "text": "Pressurizing the whole fuel tank with engine bleed air so that fuel is pushed toward the boost pump inlet at all times and at every aircraft attitude"
+   },
+   {
+    "id": "C",
+    "text": "Heating the fuel so it expands toward the pump inlet"
+   },
+   {
+    "id": "D",
+    "text": "Using a float valve that opens the tank outlet at low level"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Ejector Pumps",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Some aircraft use ejector pumps to ensure liquid fuel is always at the inlet of the pump. Pump outflow is circulated back through a venturi; as the fuel rushes through, low pressure is formed, and an inlet from outside the tank pump area allows fuel to be drawn into the ejector assembly and pumped into the pump section.",
+   "whyOthersAreWrong": {
+    "B": "Tank pressurization with bleed air is not the ejector principle described.",
+    "C": "Fuel heating is for ice prevention in filters and lines, not for moving fuel to the pump inlet.",
+    "D": "No float valve is involved; the motive force is the venturi low pressure."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where separation between a fuel hose and electrical wiring cannot be maintained, the correct installation practice is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Clamp the wiring to the fuel line so they cannot chafe"
+   },
+   {
+    "id": "B",
+    "text": "Route the fuel line above the wiring so any leak is visible"
+   },
+   {
+    "id": "C",
+    "text": "Route the fuel line below the wiring, and never clamp wires to a fuel line"
+   },
+   {
+    "id": "D",
+    "text": "Wrap the wiring in fire sleeve and lay it on the fuel line"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Fuel Lines & Fittings",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Separation should be maintained between all fuel hoses and electrical wiring, and wires must never be clamped to a fuel line. When separation is not possible, the fuel line is always routed below any wiring, so that if a fuel leak develops it does not drip onto the wires.",
+   "whyOthersAreWrong": {
+    "A": "Clamping wires to a fuel line is expressly prohibited.",
+    "B": "Routing fuel above wiring would let leaking fuel drip onto the wires — the opposite of the required arrangement.",
+    "D": "Fire sleeving does not substitute for the required routing and separation."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fuel leak is wiped dry and, in 30 minutes, the collected fuel covers an area about 2 inches in diameter. Using the standard classification by collected area, this leak is a",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stain"
+   },
+   {
+    "id": "B",
+    "text": "Seep"
+   },
+   {
+    "id": "C",
+    "text": "Running leak"
+   },
+   {
+    "id": "D",
+    "text": "Heavy seep"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Fuel Leak Classification",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Four classifications describe fuel leaks by the surface area of fuel collected in 30 minutes: less than 3/4 inch in diameter is a stain; 3/4 to 1-1/2 inches is a seep; 1-1/2 to 4 inches is a heavy seep; running leaks pool and actually drip. A 2-inch area is therefore a heavy seep.",
+   "whyOthersAreWrong": {
+    "A": "A stain is limited to less than 3/4 inch in diameter in 30 minutes.",
+    "B": "A seep covers 3/4 to 1-1/2 inches; 2 inches exceeds that range.",
+    "C": "A running leak pools and drips from the aircraft; classification here is by the measured collected area."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A bladder fuel cell must be stored empty for an extended period. Because the flexible material must remain wet, the usual preservation is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fill the cell completely with water and seal it until it is returned to service at the next scheduled inspection"
+   },
+   {
+    "id": "B",
+    "text": "Wipe the inside of the tank with a coating of clean engine oil, following the manufacturer's dry-storage procedure"
+   },
+   {
+    "id": "C",
+    "text": "Leave the cell open to the air so it dries out completely"
+   },
+   {
+    "id": "D",
+    "text": "Coat the inside with fuel-system sealant"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Bladder Fuel Tanks",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The soft flexible nature of bladder fuel tanks requires that they remain wet. If a bladder tank must be stored without fuel for an extended period, it is common to wipe the inside of the tank with a coating of clean engine oil, following the manufacturer's instructions for dry storage of fuel cells.",
+   "whyOthersAreWrong": {
+    "A": "Water in the cell would promote contamination and is not the prescribed preservation.",
+    "C": "Drying out is exactly what must be avoided; the material cracks when stored dry.",
+    "D": "Sealant is a tank-construction/repair material, not a storage preservative for the cell."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-150-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "15.0",
+  "tcSectionTitle": "Fuel Systems",
+  "tcTopicCode": "15.1",
+  "tcTopicTitle": "Storage and Distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "15.0",
+    "title": "Fuel Systems"
+   },
+   {
+    "code": "15.1",
+    "title": "Storage and Distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before a technician enters an integral fuel tank to perform maintenance, which set of precautions is required?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Drain the fuel only; entry may begin as soon as the tank is empty and the access panels have been removed from the wing"
+   },
+   {
+    "id": "B",
+    "text": "Purge the vapors and post a spotter outside the tank only if the work inside the tank will take more than one hour to complete"
+   },
+   {
+    "id": "C",
+    "text": "Empty all fuel, purge the fuel vapors, use respiratory equipment, and position a full-time spotter just outside the tank"
+   },
+   {
+    "id": "D",
+    "text": "Remove the access panels and wait for the tank to air out naturally, with no other precautions"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "15.1",
+    "locator": "TP 14038E SPE 15.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "15.1",
+    "locator": "FAA-H-8083-31B, Chapter 14 — Integral Fuel Tanks",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When entering and performing maintenance on an integral fuel tank, all fuel must be emptied from the tank and strict safety procedures followed: fuel vapors must be purged, respiratory equipment must be used by the technician, and a full-time spotter must be positioned just outside the tank to assist if needed.",
+   "whyOthersAreWrong": {
+    "A": "An empty tank still contains hazardous vapors; draining alone is not sufficient.",
+    "B": "The spotter is full-time for the entry, not conditional on the duration of the work.",
+    "D": "Natural airing-out without purging, respiratory protection and a spotter does not meet the required precautions."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A11"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-160-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Sources and common application - Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.1",
+    "title": "Sources and common application - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A hydraulic fluid that is too thick (viscosity too high) for the system will cause problems because it",
+  "options": [
+   {
+    "id": "A",
+    "text": "Offers resistance to flow, leading to power loss, higher operating temperatures and excessive wear of parts"
+   },
+   {
+    "id": "B",
+    "text": "Leaks past the pump seals and the valve packings, steadily lowering the reservoir level until the pumps cavitate"
+   },
+   {
+    "id": "C",
+    "text": "Loses its ability to transmit pressure to the actuators"
+   },
+   {
+    "id": "D",
+    "text": "Becomes chemically unstable and forms acids immediately"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.1",
+    "locator": "TP 14038E SPE 16.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "16.1",
+    "locator": "FAA-H-8083-31B, Chapter 12 — Hydraulic Fluid",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Viscosity is the internal resistance to flow. A satisfactory fluid must have enough body to seal at pumps, valves and pistons, but must not be so thick that it offers resistance to flow, leading to power loss and higher operating temperatures, which add to the load and to excessive wear of parts. A fluid that is too thin leads instead to rapid wear of moving or heavily loaded parts.",
+   "whyOthersAreWrong": {
+    "B": "Excessive leakage past seals is associated with fluid that is too thin, not too thick.",
+    "C": "Even a thick fluid still transmits pressure; the penalty is flow resistance and heat, not loss of pressure transmission.",
+    "D": "Chemical breakdown is a long-term effect of oxidation and heat, not the immediate mechanical effect of high viscosity."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-160-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Sources and common application - Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.1",
+    "title": "Sources and common application - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a high-pressure pneumatic system, air is stored in metal bottles at 1,000 to 3,000 psi. Because the bottled supply cannot be recharged in flight, this type of system is reserved mainly for",
+  "options": [
+   {
+    "id": "A",
+    "text": "Continuous operation of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "Continuous operation of the wing deicing boots"
+   },
+   {
+    "id": "C",
+    "text": "Driving the air conditioning packs for the whole flight"
+   },
+   {
+    "id": "D",
+    "text": "Emergency operation of systems such as the landing gear or brakes"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.1",
+    "locator": "TP 14038E SPE 16.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "16.1",
+    "locator": "FAA-H-8083-31B, Chapter 12 — High-Pressure Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Although the high-pressure storage cylinder is light in weight, the system cannot be recharged during flight, so operation is limited by the small supply of bottled air. Such an arrangement cannot be used for continuous operation; the bottled air is reserved for emergency operation of systems such as the landing gear or brakes.",
+   "whyOthersAreWrong": {
+    "A": "Continuous flight-control operation would quickly exhaust the bottled supply.",
+    "B": "Deicing boots are normally supplied by low-pressure pumps or bleed air on a continuous basis, not from emergency bottles.",
+    "C": "Air conditioning uses engine bleed air through the pneumatic manifold, not stored emergency air."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-160-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "Operation and components - Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.2",
+    "title": "Operation and components - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A filter bypass valve in a hydraulic filter assembly opens when the filter element becomes clogged. The design philosophy behind the bypass is that",
+  "options": [
+   {
+    "id": "A",
+    "text": "Clean fluid under no pressure at all is better for the actuators than any flow of contaminated fluid could ever be"
+   },
+   {
+    "id": "B",
+    "text": "Dirty oil is preferred over no flow at all, so system operation can continue"
+   },
+   {
+    "id": "C",
+    "text": "The bypass routes fluid back to the reservoir until the filter is changed"
+   },
+   {
+    "id": "D",
+    "text": "The bypass shuts the system down to protect the actuators"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.2",
+    "locator": "TP 14038E SPE 16.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "16.2",
+    "locator": "FAA-H-8083-31B, Chapter 12 — Filter Bypass Valve",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Filter modules are often equipped with a bypass relief valve. The bypass valve opens if the filter clogs, permitting continued hydraulic flow and operation of aircraft systems. Dirty oil is preferred over no flow at all.",
+   "whyOthersAreWrong": {
+    "A": "The priority is continued flow; stopping flow to keep the fluid clean would disable the systems served.",
+    "C": "The bypass routes fluid from the filter inlet directly to the outlet, downstream to the system — not back to the reservoir.",
+    "D": "The bypass exists precisely to avoid a shutdown caused by a clogged element."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-160-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "Operation and components - Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.2",
+    "title": "Operation and components - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A power transfer unit (PTU) is installed between two independent hydraulic systems. Which statement about the PTU is correct?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It transfers hydraulic fluid from the fuller reservoir to the emptier one"
+   },
+   {
+    "id": "B",
+    "text": "It mixes fluid from both systems to equalize their pressures"
+   },
+   {
+    "id": "C",
+    "text": "It transfers hydraulic power, but not fluid, between the two systems"
+   },
+   {
+    "id": "D",
+    "text": "It transfers fluid only, and each system keeps its own power source"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.2",
+    "locator": "TP 14038E SPE 16.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "16.2",
+    "locator": "FAA-H-8083-31B, Chapter 12 — Power Transfer Unit (PTU)",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The transfer of hydraulic power (but not fluid) between independent hydraulic systems is accomplished with a nonreversible power transfer unit: a hydraulic motor in one system drives, through a shaft, a pump that draws fluid from the other system's reservoir. The PTU can only transfer power and cannot transfer fluid, so the systems remain separate.",
+   "whyOthersAreWrong": {
+    "A": "Fluid levels are not equalized; each system keeps its own fluid and reservoir.",
+    "B": "The fluids are never mixed — mixing would defeat the independence of the two systems.",
+    "D": "It is the opposite: power crosses between the systems, fluid does not."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-160-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Maintenance and service - Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.3",
+    "title": "Maintenance and service - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A hydraulic system is found to have been serviced with the wrong type of fluid (for example, petroleum-based and phosphate ester-based fluids mixed). The correct action is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Top up with the correct fluid at every servicing until the mixture in the system is mostly the correct fluid again"
+   },
+   {
+    "id": "B",
+    "text": "Operate the system until the next scheduled check and change the fluid then"
+   },
+   {
+    "id": "C",
+    "text": "Replace only the reservoir fluid and leave the rest of the system"
+   },
+   {
+    "id": "D",
+    "text": "Immediately drain and flush the system, and maintain the seals according to the manufacturer's specifications"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.3",
+    "locator": "TP 14038E SPE 16.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "16.3",
+    "locator": "FAA-H-8083-31B, Chapter 12 — Intermixing of Fluids",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Petroleum-based and phosphate ester-based fluids will not mix, and the seals for any one fluid are not usable with or tolerant of the other fluids. If a system is serviced with the wrong type of fluid, immediately drain and flush the system and maintain the seals according to the manufacturer's specifications.",
+   "whyOthersAreWrong": {
+    "A": "Diluting the wrong fluid does not restore compatibility; the seals are already exposed to a fluid they cannot tolerate.",
+    "B": "Continued operation spreads the incompatible fluid and attacks seals throughout the system.",
+    "C": "The wrong fluid is distributed through the whole system, not just the reservoir, so a partial change leaves the fault in place."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-160-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Maintenance and service - Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.3",
+    "title": "Maintenance and service - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A button-type differential pressure indicator on a hydraulic filter is found popped out. Before condemning the filter element, the indication must be verified because button indicators can be falsely triggered. The correct verification is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reset the indicator and operate the system at maximum flow demand with the fluid at near normal operating temperature, and see if it pops again"
+   },
+   {
+    "id": "B",
+    "text": "Reset the indicator and check it again after the next cold start of the system, when the fluid is cold and viscous and the system has been idle overnight"
+   },
+   {
+    "id": "C",
+    "text": "Replace the indicator itself and return the aircraft to service"
+   },
+   {
+    "id": "D",
+    "text": "Ignore the indication if the system pressure gauge reads normal"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.3",
+    "locator": "TP 14038E SPE 16.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "16.3",
+    "locator": "FAA-H-8083-31B, Chapter 12 — Filter Differential Pressure Indicators",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Indications of excessive differential pressure must never be disregarded, but button-type indicators may have been falsely triggered by mechanical shock, vibration, or a cold start. Verification is obtained by manually resetting the indicator and operating the system to create a maximum flow demand, ensuring the fluid is at near normal operating temperatures. Failure to replace a genuinely loaded element can result in system starvation or element collapse.",
+   "whyOthersAreWrong": {
+    "B": "A cold start produces high differential pressure from viscous fluid and can itself cause a false indication; verification must be done warm.",
+    "C": "Replacing the indicator without verifying the element's condition could leave a loaded filter in service.",
+    "D": "A normal system pressure reading does not prove the element is clean; the indication must be verified, not ignored."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-160-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.4",
+  "tcTopicTitle": "Storage and distribution - Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.4",
+    "title": "Storage and distribution - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a Boeing 737-type hydraulic installation, the engine-driven pump draws fluid through a standpipe in the reservoir, while the AC motor pump draws from the bottom of the reservoir. The purpose of the standpipe is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Increase the pressure of the fluid delivered to the engine-driven pump so that it can overcome leaks in its suction line"
+   },
+   {
+    "id": "B",
+    "text": "Prevent the loss of all hydraulic fluid if a leak develops in the engine-driven pump or its related lines"
+   },
+   {
+    "id": "C",
+    "text": "Filter the fluid before it reaches the engine-driven pump"
+   },
+   {
+    "id": "D",
+    "text": "Indicate the reservoir fluid quantity to the flight deck"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.4",
+    "locator": "TP 14038E SPE 16.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "16.4",
+    "locator": "FAA-H-8083-31B, Chapter 12 — Reservoirs",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The reservoirs have a standpipe that prevents the loss of all hydraulic fluid if a leak develops in the engine-driven pump or its related lines: the engine-driven pump can only draw down to the standpipe level, leaving fluid available for the AC motor pump drawing from the bottom.",
+   "whyOthersAreWrong": {
+    "A": "The standpipe is a suction arrangement, not a pressure-boosting device.",
+    "C": "Filtering is done by the filter modules in the pressure, case drain and return lines, not by the standpipe.",
+    "D": "Quantity indication is provided by separate sensors/indicators, not by the standpipe."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-160-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "16.0",
+  "tcSectionTitle": "Hydraulic and Pneumatic Systems",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Maintenance and service - Theory and application",
+  "topicPath": [
+   {
+    "code": "16.0",
+    "title": "Hydraulic and Pneumatic Systems"
+   },
+   {
+    "code": "16.3",
+    "title": "Maintenance and service - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A chemical drier is removed from a pneumatic system for inspection. Its cartridge should be blue in color. If the cartridge is any other color, it is to be considered",
+  "options": [
+   {
+    "id": "A",
+    "text": "Serviceable, because a gradual color change of the cartridge is normal throughout the life of a pneumatic system"
+   },
+   {
+    "id": "B",
+    "text": "Overheated, and the drier housing must be replaced"
+   },
+   {
+    "id": "C",
+    "text": "Contaminated with moisture, and the cartridge should be replaced"
+   },
+   {
+    "id": "D",
+    "text": "Charged with the wrong gas, and the system must be purged"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "16.3",
+    "locator": "TP 14038E SPE 16.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "16.3",
+    "locator": "FAA-H-8083-31B, Chapter 12 — Chemical Drier",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Chemical driers are incorporated in pneumatic systems to absorb moisture that may collect in the lines and components. Each drier contains a cartridge that should be blue in color; if otherwise noted, the cartridge is to be considered contaminated with moisture and should be replaced.",
+   "whyOthersAreWrong": {
+    "A": "A color other than blue is the indication of moisture contamination, not a normal serviceable state.",
+    "B": "The finding concerns moisture in the cartridge, not overheating of the housing.",
+    "D": "The drier absorbs moisture; its cartridge color says nothing about a gas charge."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A09"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a thermal switch fire detection system, several thermal switches are used to control one warning light. How are the switches wired, and how do they operate?",
+  "options": [
+   {
+    "id": "A",
+    "text": "In parallel with each other and in series with the indicator light; a switch closes when its temperature rises above a set value"
+   },
+   {
+    "id": "B",
+    "text": "In series with each other and in parallel with the indicator light; a switch opens when heated to break the circuit and drop out a holding relay"
+   },
+   {
+    "id": "C",
+    "text": "In series with each other; all switches must close together to give a warning"
+   },
+   {
+    "id": "D",
+    "text": "In parallel with the light; a switch opens to complete the circuit when heated"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Thermal Switch System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A thermal switch system has thermal switches that control operation of the light(s). The switches are heat-sensitive units that complete electrical circuits at a certain temperature. They are connected in parallel with each other but in series with the indicator lights, so if the temperature rises above a set value in any one section, that switch closes and completes the light circuit.",
+   "whyOthersAreWrong": {
+    "B": "The switches close on heating and are in parallel with each other, not in series.",
+    "C": "Because they are in parallel, any single switch closing gives the warning; they do not all need to operate.",
+    "D": "A thermal switch completes (closes) the circuit when heated; it does not open to give a warning."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A thermocouple fire warning system gives no warning when an engine slowly overheats, even though the temperature becomes abnormally high. This is because",
+  "options": [
+   {
+    "id": "A",
+    "text": "The thermocouples are disconnected whenever the engine is running slowly"
+   },
+   {
+    "id": "B",
+    "text": "The warning light circuit is disabled below a set engine speed"
+   },
+   {
+    "id": "C",
+    "text": "The reference junction is cooled by engine airflow at all times"
+   },
+   {
+    "id": "D",
+    "text": "Both the hot junction and the reference junction heat at the same rate, so no voltage is produced"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Thermocouple System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A thermocouple depends on the rate of temperature rise. If the temperature rises rapidly, the hot junction heats faster than the reference junction and a voltage is produced. In a gradual rise, both junctions heat at the same rate and no voltage results, so the system does not give a warning for a slow overheat or a short circuit developing.",
+   "whyOthersAreWrong": {
+    "A": "The system remains connected and functional; the limitation is in the sensing principle itself.",
+    "B": "There is no speed-based disabling of the warning circuit.",
+    "C": "The reference junction is enclosed in a dead air space between insulation blocks; the equal heating rate of the two junctions is the reason."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a Fenwal continuous-loop fire detection system, the sensing element is an Inconel tube packed with a thermally sensitive eutectic salt around a nickel wire center conductor. When an overheat occurs at any point along the element,",
+  "options": [
+   {
+    "id": "A",
+    "text": "The eutectic salt melts and opens the circuit to the control unit, which then sounds the alarm bell in the flight deck"
+   },
+   {
+    "id": "B",
+    "text": "The resistance of the eutectic salt drops sharply, and current flows between the outer sheath and the center conductor"
+   },
+   {
+    "id": "C",
+    "text": "The center conductor expands and touches the tube along its whole length"
+   },
+   {
+    "id": "D",
+    "text": "The salt generates a voltage that is sent directly to the warning light"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Fenwal System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The control unit impresses a small voltage on the sensing elements. When an overheat condition occurs at any point along the element, the resistance of the eutectic salt within the sensing element drops sharply, causing current to flow between the outer sheath and the center conductor. This current flow is sensed by the control unit, which actuates the output relay and activates the alarms; when the temperature falls below the set point, the system automatically returns to standby.",
+   "whyOthersAreWrong": {
+    "A": "The circuit is completed, not opened, when the salt's resistance drops.",
+    "C": "No mechanical contact is involved; the change is in the electrical resistance of the salt.",
+    "D": "The Fenwal element does not generate a voltage like a thermocouple; the control unit supplies the voltage and senses the current."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Kidde continuous-loop system uses two wires embedded in a thermistor core inside an Inconel tube. As the core temperature increases, its electrical resistance to ground decreases. This arrangement allows the same sensing element to provide",
+  "options": [
+   {
+    "id": "A",
+    "text": "A smoke warning first, and a fire warning only after the crew runs the system test from the flight deck panel"
+   },
+   {
+    "id": "B",
+    "text": "Only a fire warning, because the core has a single alarm set point"
+   },
+   {
+    "id": "C",
+    "text": "Two levels of response: an overheat indication at a lower set point and a fire warning at a higher set point"
+   },
+   {
+    "id": "D",
+    "text": "A carbon monoxide warning at low temperature and a fire warning at high temperature"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Kidde System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "If the resistance decreases to the overheat set point, an overheat indication occurs in the flight deck (typically with a 10-second time delay). If the resistance decreases more, to the fire set point, a fire warning occurs. When the condition is gone, the resistance increases to the reset point and the indications disappear.",
+   "whyOthersAreWrong": {
+    "A": "No smoke sensing or manual test is involved; the two levels come from two resistance set points.",
+    "B": "The system is specifically arranged for two set points, not one.",
+    "D": "The thermistor core responds to temperature only; it does not detect carbon monoxide."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fire breaks out involving burning magnesium (a Class D fire). Why must a Halon extinguisher NOT be used on it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Halon has no effect at all on any type of fire"
+   },
+   {
+    "id": "B",
+    "text": "Halon is electrically conductive and would spread the fire"
+   },
+   {
+    "id": "C",
+    "text": "Halon freezes the metal and makes it shatter"
+   },
+   {
+    "id": "D",
+    "text": "Halon agents may react vigorously with the burning metal"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Extinguishing Agents & Portable Fire Extinguishers",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Class A, B or C fires are appropriately controlled with Halons. However, Halon must not be used on a Class D fire (combustible metals such as magnesium and titanium): Halon agents may react vigorously with the burning metal. Class D fires require specialized dry powder, following the extinguisher manufacturer's recommendations.",
+   "whyOthersAreWrong": {
+    "A": "Halon is extremely effective on Class A, B and C fires; the prohibition is specific to burning metals.",
+    "B": "Halon is electrically nonconducting, which is one reason it is used on electrical (Class C) fires.",
+    "C": "Freezing and shattering is not the stated hazard; the chemical reaction with the burning metal is."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A chemical color-change carbon monoxide detector is normally tan in color. In the presence of carbon monoxide it darkens to grey or black. At a concentration of 50 parts per million, the indication becomes apparent within",
+  "options": [
+   {
+    "id": "A",
+    "text": "15 to 30 minutes"
+   },
+   {
+    "id": "B",
+    "text": "1 to 2 seconds"
+   },
+   {
+    "id": "C",
+    "text": "24 hours"
+   },
+   {
+    "id": "D",
+    "text": "2 to 5 minutes"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Carbon Monoxide Detectors",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "For chemical color-change CO detectors, the transition time is inversely related to the concentration present. At 50 parts per million, the indication is apparent within 15 to 30 minutes; at 100 parts per million the color changes in as little as 2 to 5 minutes.",
+   "whyOthersAreWrong": {
+    "B": "The chemical reaction is far too slow for a seconds-scale indication at this concentration.",
+    "C": "At 50 ppm the change appears within 15 to 30 minutes, not a full day.",
+    "D": "2 to 5 minutes is the transition time quoted for the higher concentration of 100 ppm, not 50 ppm."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A high-rate-discharge (HRD) fire extinguishing system differs from an older low-rate system in that it",
+  "options": [
+   {
+    "id": "A",
+    "text": "Meters the agent slowly into the compartment over about 180 minutes to keep the fire suppressed for the rest of the flight"
+   },
+   {
+    "id": "B",
+    "text": "Uses open-end tubes to deliver a quantity of extinguishing agent in 1 to 2 seconds"
+   },
+   {
+    "id": "C",
+    "text": "Discharges the agent only after the fire has been out for 10 seconds"
+   },
+   {
+    "id": "D",
+    "text": "Relies on the crew opening a manual valve on the bottle itself"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Halogenated Hydrocarbons Fire Extinguishing Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "High rate of discharge (HRD) systems use open-end tubes to deliver a quantity of extinguishing agent in 1 to 2 seconds, rapidly diluting the atmosphere in the protected zone with an inert agent that does not support combustion.",
+   "whyOthersAreWrong": {
+    "A": "Slow, metered discharge over a long period describes the cargo metered system that maintains agent concentration, not an HRD engine system.",
+    "C": "The HRD discharges immediately on activation, while the fire is present.",
+    "D": "Discharge is by an electrically fired cartridge (squib) and frangible disc valve from the flight deck, not a manual valve on the bottle."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A lavatory waste-compartment fire extinguisher discharges automatically when the temperature in the compartment reaches approximately 170 °F. How does it discharge, and how is its contents state normally determined?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A squib fires and breaks a diaphragm to release the agent into the waste compartment; the contents are shown on a small pressure gauge fitted to the bottle"
+   },
+   {
+    "id": "B",
+    "text": "A thermal switch opens a solenoid valve; contents are shown by a red disc"
+   },
+   {
+    "id": "C",
+    "text": "The solder sealing the nozzles melts and the Halon is discharged; weighing the bottle is often the only way to tell if it is empty or full"
+   },
+   {
+    "id": "D",
+    "text": "The flight attendant must pull a handle; contents are shown by a sight glass"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Lavatory Fire Extinguisher System",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The lavatory extinguisher is a bottle with two nozzles containing pressurized Halon 1301 or equivalent. When the temperature in the waste compartment reaches approximately 170 °F, the solder that seals the nozzles melts and the Halon is discharged. Weighing the bottle is often the only way to determine if the bottle is empty or full.",
+   "whyOthersAreWrong": {
+    "A": "Squib-and-diaphragm discharge describes installed engine/cargo bottles, not the lavatory waste-bin bottle.",
+    "B": "There is no solenoid valve or red disc on this simple automatic bottle.",
+    "D": "The unit is fully automatic; no crew action is needed to discharge it."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-170-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "17.0",
+  "tcSectionTitle": "Fire Protection",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Detection, and suppression - Theory and application",
+  "topicPath": [
+   {
+    "code": "17.0",
+    "title": "Fire Protection"
+   },
+   {
+    "code": "17.1",
+    "title": "Detection, and suppression - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During inspection of a continuous-loop sensing element, a dent is found that is within the manufacturer's acceptable limits. What is the correct action regarding the dent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Straighten it carefully with hand tools so that the tubing contour is perfectly smooth along its whole length again"
+   },
+   {
+    "id": "B",
+    "text": "Fill it with solder to restore the tube diameter"
+   },
+   {
+    "id": "C",
+    "text": "Replace the whole element, because any dent is cause for rejection"
+   },
+   {
+    "id": "D",
+    "text": "Do not attempt to straighten it, because the stresses set up could cause tubing failure"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "17.1",
+    "locator": "TP 14038E SPE 17.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "17.1",
+    "locator": "FAA-H-8083-31B, Chapter 17 — Fire Detection System Maintenance",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Limits on element diameter, acceptable dents and kinks, and smoothness of tubing contour are specified by manufacturers. No attempt should be made to straighten any acceptable dent or kink, since stresses may be set up that could cause tubing failure.",
+   "whyOthersAreWrong": {
+    "A": "Straightening is expressly prohibited for acceptable damage, for the reason given in the correct answer.",
+    "B": "Solder is not an approved repair material for a sensing element.",
+    "C": "Damage within the manufacturer's limits is acceptable as-is; replacement is required only beyond those limits."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A13"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-190-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.1",
+  "tcTopicTitle": "Pressurization - Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.1",
+    "title": "Pressurization - Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft is operated in the isobaric mode of pressurization control. In this mode, the system",
+  "options": [
+   {
+    "id": "A",
+    "text": "Maintains a constant pressure differential between the cabin and the outside air at every altitude flown"
+   },
+   {
+    "id": "B",
+    "text": "Maintains the cabin altitude at a single selected pressure despite the changing altitude of the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Holds the outflow valve fully open until the maximum differential is reached"
+   },
+   {
+    "id": "D",
+    "text": "Changes cabin altitude at a fixed 500 fpm for the whole flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.1",
+    "locator": "TP 14038E SPE 19.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.1",
+    "locator": "FAA-H-8083-31B, Chapter 16 — Pressurization Modes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "In the isobaric mode, the system works to maintain cabin altitude at a single pressure despite the changing altitude of the aircraft — for example, maintaining a cabin altitude of 8,000 feet (10.92 psi) as selected by the flight crew.",
+   "whyOthersAreWrong": {
+    "A": "That is the constant differential mode, which takes over when the selected cabin altitude would exceed the design differential.",
+    "C": "The outflow valve modulates to hold the selected cabin pressure; it is not held fully open.",
+    "D": "Cabin rate of change (typically 300 to 500 fpm) is a separate controlled parameter, not the definition of the isobaric mode."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A12"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-190-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.1",
+  "tcTopicTitle": "Pressurization - Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.1",
+    "title": "Pressurization - Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "While climbing in isobaric mode with a cabin altitude of 8,000 feet selected, the aircraft reaches an altitude where holding that cabin altitude would exceed the airframe's maximum differential pressure. What does the pressurization system do?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It opens the safety valve and depressurizes the cabin completely until the aircraft can descend to a lower altitude where the differential is acceptable again"
+   },
+   {
+    "id": "B",
+    "text": "It continues to hold 8,000 feet cabin altitude regardless of the differential"
+   },
+   {
+    "id": "C",
+    "text": "It automatically switches from isobaric to constant differential mode, before the maximum differential limit is reached"
+   },
+   {
+    "id": "D",
+    "text": "It closes the outflow valve fully and lets cabin pressure rise without limit"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.1",
+    "locator": "TP 14038E SPE 19.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.1",
+    "locator": "FAA-H-8083-31B, Chapter 16 — Pressurization Modes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "When the aircraft climbs beyond a certain altitude, maintaining the selected cabin altitude may result in a differential pressure above that for which the airframe is designed. The mode of pressurization automatically switches from isobaric to constant differential mode before the cabin's maximum differential pressure limit is reached, and a constant differential pressure is then maintained regardless of the selected cabin altitude.",
+   "whyOthersAreWrong": {
+    "A": "The safety valve is a last-resort relief device for loss of control, not the normal mode-change mechanism.",
+    "B": "Holding the selected cabin altitude is exactly what must stop, to protect the pressure vessel.",
+    "D": "A fully closed outflow valve would drive the differential still higher; the system instead holds the differential constant."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A12"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-190-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.2",
+  "tcTopicTitle": "Air conditioning - Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.2",
+    "title": "Air conditioning - Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an air cycle air conditioning system, bleed air is cooled in a primary heat exchanger, compressed in the air cycle machine, cooled again in a secondary heat exchanger, and then produces its greatest temperature drop when it",
+  "options": [
+   {
+    "id": "A",
+    "text": "Expands through the expansion turbine of the air cycle machine"
+   },
+   {
+    "id": "B",
+    "text": "Passes through the water separator fiberglass sock"
+   },
+   {
+    "id": "C",
+    "text": "Is mixed with bypassed bleed air at the mixing valve"
+   },
+   {
+    "id": "D",
+    "text": "Flows through the cabin distribution manifold"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.2",
+    "locator": "TP 14038E SPE 19.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.2",
+    "locator": "FAA-H-8083-31B, Chapter 16 — Air Cycle Air Conditioning",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The cooled bleed air flows back into the air cycle machine where it drives an expansion turbine and cools even further. Water is then removed, and the air is mixed with bypassed bleed air for final temperature adjustment before being sent to the cabin.",
+   "whyOthersAreWrong": {
+    "B": "The water separator removes moisture after the turbine; it does not produce the main temperature drop.",
+    "C": "Mixing with warm bypass air raises the temperature toward the selected value; it does not cool the air.",
+    "D": "The manifold only distributes air that has already been conditioned."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A12"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-190-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.2",
+  "tcTopicTitle": "Air conditioning - Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.2",
+    "title": "Air conditioning - Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the water separator of an air cycle system, moisture is removed from the cooled air because the air is",
+  "options": [
+   {
+    "id": "A",
+    "text": "Heated until the water evaporates out of the duct and is carried overboard with the ram air leaving the primary and secondary heat exchangers of the pack"
+   },
+   {
+    "id": "B",
+    "text": "Passed through a chemical drier cartridge"
+   },
+   {
+    "id": "C",
+    "text": "Filtered by the pack inlet filter screen"
+   },
+   {
+    "id": "D",
+    "text": "Forced through a fiberglass sock that condenses and coalesces the water, which collects on the sides of the separator and drains away"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.2",
+    "locator": "TP 14038E SPE 19.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.2",
+    "locator": "FAA-H-8083-31B, Chapter 16 — Water Separator",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "After expansion, the air holds far less water than when warm. In the water separator the air is forced through a fiberglass sock that condenses and coalesces the water; the water collects on the sides of the separator and drains down and away.",
+   "whyOthersAreWrong": {
+    "A": "Heating would keep the water in vapor form; removal depends on the air first being cooled so the water condenses.",
+    "B": "Chemical driers are used in pneumatic systems, not as the air cycle water separator.",
+    "C": "The pack filter screens debris; moisture removal is the coalescer sock's function."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A12"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-190-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.3",
+  "tcTopicTitle": "Ventilation - Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.3",
+    "title": "Ventilation - Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The gasper air system in an airliner cabin provides ventilation at each passenger station by",
+  "options": [
+   {
+    "id": "A",
+    "text": "Opening a small ram-air scoop above each seat whenever the aircraft is in flight, the cabin is pressurized and the passenger selects air with the nozzle"
+   },
+   {
+    "id": "B",
+    "text": "Ducting air from the cargo compartment up through the floor"
+   },
+   {
+    "id": "C",
+    "text": "Ducting air from the cold air manifold to an overhead adjustable delivery nozzle at each passenger station, with an inline fan supplying a steady stream"
+   },
+   {
+    "id": "D",
+    "text": "Recirculating cabin air through the lavatory exhaust fan"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.3",
+    "locator": "TP 14038E SPE 19.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.3",
+    "locator": "FAA-H-8083-31B, Chapter 16 — Air Distribution",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "The distribution system contains a gasper air system, ducted from the cold air manifold or duct to an overhead adjustable delivery nozzle at each passenger station. An inline fan controlled from the flight deck supplies a steady stream of gasper air that can be regulated or shut off with the delivery nozzles.",
+   "whyOthersAreWrong": {
+    "A": "Gasper air comes from the conditioned cold air manifold, not from individual ram scoops.",
+    "B": "Cargo air is not ducted to passenger stations.",
+    "D": "The gasper system is a fresh conditioned-air supply, not a lavatory exhaust recirculation."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A12"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-190-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.3",
+  "tcTopicTitle": "Ventilation - Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.3",
+    "title": "Ventilation - Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground, a hose from a ground source of conditioned air is connected to the aircraft's air distribution system so the engines and APU do not have to run. What prevents the ground-source air from flowing upstream into the air conditioning system?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pack valves, which are closed on the ground"
+   },
+   {
+    "id": "B",
+    "text": "A check valve in the distribution system"
+   },
+   {
+    "id": "C",
+    "text": "The water separator drain valve"
+   },
+   {
+    "id": "D",
+    "text": "The cabin outflow valve, held closed by the ground crew"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.3",
+    "locator": "TP 14038E SPE 19.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.3",
+    "locator": "FAA-H-8083-31B, Chapter 16 — Air Conditioning Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Most larger turbine aircraft have a receptacle in the air distribution system to which a ground source of conditioned air can be connected. A check valve is used to prevent ground source air from flowing upstream into the air conditioning system.",
+   "whyOthersAreWrong": {
+    "A": "The ground air is distributed through the aircraft's own ducting; protection against reverse flow is specifically the check valve's role.",
+    "C": "The water separator drain removes condensed water; it does not block reverse airflow.",
+    "D": "The outflow valve controls cabin pressurization outflow, not reverse flow into the packs."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A12"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-190-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.4",
+  "tcTopicTitle": "Oxygen - Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.4",
+    "title": "Oxygen - Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A sodium chlorate chemical oxygen generator (oxygen candle) has been activated to supply passenger oxygen. Midway through its use, the crew no longer needs oxygen. What is the correct expectation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Once lit, the generator cannot be extinguished; it produces a steady flow of oxygen until it burns out, typically 10 to 20 minutes"
+   },
+   {
+    "id": "B",
+    "text": "Closing the valve on the mask stops the chemical reaction completely, and the generator can be restarted later when oxygen is needed again on the same flight"
+   },
+   {
+    "id": "C",
+    "text": "The generator can be shut off electrically from the flight deck"
+   },
+   {
+    "id": "D",
+    "text": "The generator stops automatically when cabin pressure recovers"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.4",
+    "locator": "TP 14038E SPE 19.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.4",
+    "locator": "FAA-H-8083-31B, Chapter 16 — Chemical or Solid Oxygen",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Once lit, a sodium chlorate oxygen generator cannot be extinguished. It produces a steady flow of breathable oxygen until it burns out, typically generating 10 to 20 minutes of oxygen. This all-or-nothing behavior limits its use to a standby/backup source, and a used generator must be replaced.",
+   "whyOthersAreWrong": {
+    "B": "The reaction is self-sustaining once ignited; no valve can stop it.",
+    "C": "Ignition may be by a spring-loaded firing pin or an electric hot wire, but there is no electrical shutoff.",
+    "D": "The generator burns to completion regardless of cabin pressure."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A12"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-190-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "19.0",
+  "tcSectionTitle": "Environmental Control Systems",
+  "tcTopicCode": "19.4",
+  "tcTopicTitle": "Oxygen - Theory, application and function testing",
+  "topicPath": [
+   {
+    "code": "19.0",
+    "title": "Environmental Control Systems"
+   },
+   {
+    "code": "19.4",
+    "title": "Oxygen - Theory, application and function testing"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An installed gaseous oxygen cylinder is found with its pressure below 50 psi. The cylinder is considered empty at this point, and an installed tank allowed to fall below this pressure must be removed from service, because",
+  "options": [
+   {
+    "id": "A",
+    "text": "The regulator fitted to the cylinder cannot operate correctly at any outlet pressure below 50 psi, so the remaining oxygen could not be delivered to the masks in service"
+   },
+   {
+    "id": "B",
+    "text": "The cylinder's hydrostatic test expires at 50 psi"
+   },
+   {
+    "id": "C",
+    "text": "Below 50 psi the oxygen turns back into liquid in the cylinder"
+   },
+   {
+    "id": "D",
+    "text": "Air containing water vapor may have entered the cylinder, which could cause internal corrosion and ice that clogs a narrow passageway"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "19.4",
+    "locator": "TP 14038E SPE 19.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "19.4",
+    "locator": "FAA-H-8083-31B, Chapter 16 — Oxygen Storage Cylinders",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Oxygen cylinders are considered empty when the pressure inside drops below 50 psi. This ensures that air containing water vapor has not entered the cylinder; water vapor could cause corrosion inside the tank and present the possibility of ice forming and clogging a narrow passageway in the cylinder valve or oxygen system.",
+   "whyOthersAreWrong": {
+    "A": "The 50 psi limit is about protecting the cylinder's contents and interior, not about regulator operation.",
+    "B": "Hydrostatic testing is a periodic calendar/records requirement, unrelated to the 50 psi empty definition.",
+    "C": "Oxygen in these cylinders is stored as a gas at atmospheric temperature; it does not liquefy at low pressure."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A12"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-001",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.1",
+  "tcTopicTitle": "Assemblies - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.1",
+    "title": "Assemblies - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When more than two wheels are attached to a single landing gear strut, the attaching mechanism is known as a bogie. The number of wheels in the bogie is determined by",
+  "options": [
+   {
+    "id": "A",
+    "text": "The length of the runway and the strength of the pavement at the aircraft's home airport and its usual alternates"
+   },
+   {
+    "id": "B",
+    "text": "The number of brakes the hydraulic system can supply"
+   },
+   {
+    "id": "C",
+    "text": "The gross design weight of the aircraft and the type of surface on which the loaded aircraft must land"
+   },
+   {
+    "id": "D",
+    "text": "The size of the wheel well available for retraction"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.1",
+    "locator": "TP 14038E SPE 20.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.1",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Landing Gear Arrangement",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Multiple wheels spread the weight of the aircraft over a larger area and provide a safety margin should one tire fail. When more than two wheels are attached to a landing gear strut, the attaching mechanism is known as a bogie, and the number of wheels in the bogie is a function of the gross design weight of the aircraft and the surface type on which the loaded aircraft is required to land.",
+   "whyOthersAreWrong": {
+    "A": "Runway length does not determine the wheel count; load spreading does.",
+    "B": "Brake supply capacity follows the gear design, not the other way around.",
+    "D": "Wheel well size is a packaging constraint, not the stated design function for the number of wheels."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-002",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.1",
+  "tcTopicTitle": "Assemblies - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.1",
+    "title": "Assemblies - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A tricycle-type landing gear arrangement prevents ground-looping of the aircraft because",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft center of gravity is forward of the main gear, so forces acting on the center of gravity tend to keep the aircraft moving forward"
+   },
+   {
+    "id": "B",
+    "text": "The nose gear is made heavier than the main gear and anchors the front of the aircraft against any sideways force"
+   },
+   {
+    "id": "C",
+    "text": "The main gear are located forward of the center of gravity"
+   },
+   {
+    "id": "D",
+    "text": "Differential braking is not available with tricycle gear"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.1",
+    "locator": "TP 14038E SPE 20.1",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.1",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Tricycle-Type Landing Gear",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "With tricycle gear, the center of gravity is forward of the main gear, so forces acting on the center of gravity tend to keep the aircraft moving forward rather than looping, as with tail wheel-type gear. The arrangement also allows more forceful braking without nosing over and gives better visibility from the flight deck.",
+   "whyOthersAreWrong": {
+    "B": "The nose gear is the smaller, lighter unit; stability comes from the CG position, not nose gear weight.",
+    "C": "Main gear forward of the CG describes tail wheel (conventional) gear — the arrangement that is prone to ground-looping.",
+    "D": "Differential braking is available and is even used for steering on some tricycle aircraft whose nose gear only casters."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-003",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.2",
+  "tcTopicTitle": "Retraction systems - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.2",
+    "title": "Retraction systems - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a Boeing 737-type aircraft, the emergency gear extension handles in the flight deck are connected by cable to the gear uplocks. Operating a handle",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pressurizes a nitrogen bottle that drives the gear down"
+   },
+   {
+    "id": "B",
+    "text": "Opens a hydraulic bypass so system pressure extends the gear"
+   },
+   {
+    "id": "C",
+    "text": "Starts an electric motor that cranks the gear down"
+   },
+   {
+    "id": "D",
+    "text": "Releases the uplock so the gear can free-fall into the extended position"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.2",
+    "locator": "TP 14038E SPE 20.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.2",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Emergency Extension Systems",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Some aircraft have an emergency release handle in the flight deck connected through a mechanical linkage to the gear uplocks. On the 737, each handle releases the gear uplock via a cable system so the gear can free-fall into the extended position.",
+   "whyOthersAreWrong": {
+    "A": "No nitrogen bottle is involved in this system; the gear falls by gravity once the uplock is released.",
+    "B": "No hydraulic pressure is used; the normal hydraulic system is what has failed in this scenario.",
+    "C": "There is no electric cranking motor in this emergency system."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-004",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.2",
+  "tcTopicTitle": "Retraction systems - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.2",
+    "title": "Retraction systems - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before a retractable nose gear is raised, the nose wheel must be aligned straight ahead. On many aircraft this is accomplished by centering cams inside the shock strut, which work by",
+  "options": [
+   {
+    "id": "A",
+    "text": "Locking the steering tiller in the flight deck at its neutral position whenever the gear selector is moved to UP"
+   },
+   {
+    "id": "B",
+    "text": "Mating an upper cam into a lower cam recess when the strut is fully extended, aligning the gear for retraction"
+   },
+   {
+    "id": "C",
+    "text": "Applying the brakes so the wheel cannot turn during retraction"
+   },
+   {
+    "id": "D",
+    "text": "Centering the rudder pedals automatically at liftoff"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.2",
+    "locator": "TP 14038E SPE 20.2",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.2",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Nose Wheel Centering",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Centering cams built into the shock strut align the nose gear before retraction. An upper cam mates into a lower cam recess when the gear is fully extended, aligning the gear. When weight returns to the wheels after landing, the strut compresses and the cams separate, allowing the lower strut to rotate for steering.",
+   "whyOthersAreWrong": {
+    "A": "The tiller is a steering input device; it does not mechanically center the wheel for retraction.",
+    "C": "Braking stops wheel spin but does not align the wheel fore-and-aft.",
+    "D": "The cams are a mechanical feature of the strut itself, driven by strut extension, not by the rudder pedals."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-005",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.3",
+  "tcTopicTitle": "Indication systems - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.3",
+    "title": "Indication systems - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Proximity sensors are used instead of contact switches for landing gear position sensing on many high-performance aircraft. A key maintenance point for these sensors is that",
+  "options": [
+   {
+    "id": "A",
+    "text": "The sensor must touch its target lightly at all times and be adjusted like a mechanical microswitch, in the same way as the contact switches on older aircraft"
+   },
+   {
+    "id": "B",
+    "text": "The target gap never needs checking because there are no moving parts"
+   },
+   {
+    "id": "C",
+    "text": "The technician must ensure the sensor targets are installed the correct distance from the sensor, often set with go-no go gauges"
+   },
+   {
+    "id": "D",
+    "text": "The sensor return voltage is the same whether the target is near or far"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.3",
+    "locator": "TP 14038E SPE 20.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.3",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Landing Gear Safety Devices",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "A proximity sensor returns a different voltage to a gear logic unit depending on the proximity of a conductive target, with no physical contact made. This is especially useful in the landing gear environment, where switches with moving parts can become contaminated with dirt and moisture. The technician is required to ensure sensor targets are installed the correct distance away from the sensor; go-no go gauges are often used to set the distance.",
+   "whyOthersAreWrong": {
+    "A": "The whole point of the proximity sensor is that no physical contact is made.",
+    "B": "Target distance is critical to correct sensing and must be verified, precisely because the signal depends on it.",
+    "D": "The return voltage changes with target proximity — that change is how the logic unit knows the gear position."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-006",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.3",
+  "tcTopicTitle": "Indication systems - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.3",
+    "title": "Indication systems - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a retractable-gear aircraft, the gear warning horn blows and the red warning light comes on when",
+  "options": [
+   {
+    "id": "A",
+    "text": "One or more throttles are retarded and the landing gear is in any position other than down and locked"
+   },
+   {
+    "id": "B",
+    "text": "The gear selector handle is moved to the UP position in flight while the aircraft is climbing away from the runway"
+   },
+   {
+    "id": "C",
+    "text": "The aircraft is on the ground with the engines shut down"
+   },
+   {
+    "id": "D",
+    "text": "Any single gear is in transit for more than 10 seconds"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.3",
+    "locator": "TP 14038E SPE 20.3",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.3",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Landing Gear Position Indicators",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Gear warning devices are incorporated on all retractable gear aircraft and usually consist of a horn or other aural device and a red warning light. The horn blows and the light comes on when one or more throttles are retarded and the landing gear is in any position other than down and locked — the classic setup for an unsafe landing configuration.",
+   "whyOthersAreWrong": {
+    "B": "Selecting gear up in flight is a normal operation and does not trigger the warning.",
+    "C": "On the ground the warning logic is inhibited by the aircraft's weight-on-wheels state; the warning is a flight (approach) protection.",
+    "D": "The trigger is throttle position combined with gear position, not a transit time limit."
+   }
+  },
+  "difficulty": 1,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-007",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.4",
+  "tcTopicTitle": "Wheels and brakes - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.4",
+    "title": "Wheels and brakes - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Thermal (fusible) plugs are fitted in the inner wheel half of high-performance aircraft wheels. Under heavy braking, their function is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Vent the brake hydraulic fluid back to the reservoir before its temperature rises enough to damage the brake seals"
+   },
+   {
+    "id": "B",
+    "text": "Indicate brake temperature on the flight deck"
+   },
+   {
+    "id": "C",
+    "text": "Lock the wheel if the tire begins to skid"
+   },
+   {
+    "id": "D",
+    "text": "Melt and release the air from the tire before heat and pressure can cause the wheel assembly to explode"
+   }
+  ],
+  "correctOptionId": "D",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.4",
+    "locator": "TP 14038E SPE 20.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.4",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Wheel Inspection",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Heavy use of the brakes can cause tire air temperature and pressure to rise to a level resulting in explosion of the wheel assembly. Thermal plugs mounted in the inner wheel half are made with a fusible core that melts and releases the air from the tire before explosion. A plug that has permitted pressure loss requires the wheel assembly to be removed for inspection.",
+   "whyOthersAreWrong": {
+    "A": "The plugs are in the wheel/tire, not in the brake hydraulic circuit.",
+    "B": "They are a passive safety device with no flight deck indication.",
+    "C": "Preventing a skid is the anti-skid system's function, not the thermal plug's."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-008",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.4",
+  "tcTopicTitle": "Wheels and brakes - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.4",
+    "title": "Wheels and brakes - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with conventional steel brakes, carbon brakes offer a major weight advantage. Carbon brakes are approximately",
+  "options": [
+   {
+    "id": "A",
+    "text": "10 percent lighter than steel brakes, with the same temperature capability"
+   },
+   {
+    "id": "B",
+    "text": "40 percent lighter than steel brakes, and able to withstand temperatures about 50 percent higher"
+   },
+   {
+    "id": "C",
+    "text": "The same weight as steel brakes, but they last twice as long"
+   },
+   {
+    "id": "D",
+    "text": "60 percent heavier than steel brakes, but they dissipate heat faster"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.4",
+    "locator": "TP 14038E SPE 20.4",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.4",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Carbon Brakes",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "Carbon brakes are approximately forty percent lighter than conventional brakes — on a large transport aircraft this alone can save several hundred pounds. The carbon fiber discs are thicker than steel rotors but extremely light, and they are able to withstand temperatures fifty percent higher than steel component brakes, while dissipating heat faster and lasting longer.",
+   "whyOthersAreWrong": {
+    "A": "Both figures understate the documented advantage: about 40 percent lighter and about 50 percent higher temperature capability.",
+    "C": "The weight saving is the headline advantage; they are not the same weight.",
+    "D": "Carbon brakes are lighter, not heavier, than steel brakes."
+   }
+  },
+  "difficulty": 2,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "AV-SP-200-009",
+  "ratingCode": "E",
+  "examCode": "SPE",
+  "tcSectionCode": "20.0",
+  "tcSectionTitle": "Landing Gear Systems",
+  "tcTopicCode": "20.5",
+  "tcTopicTitle": "Steering systems - Theory and application",
+  "topicPath": [
+   {
+    "code": "20.0",
+    "title": "Landing Gear Systems"
+   },
+   {
+    "code": "20.5",
+    "title": "Steering systems - Theory and application"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a large-aircraft hydraulic nose wheel steering system, a follow-up mechanism is fitted. Its purpose is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "Keep steering pressure applied at the actuators until the tiller is returned to neutral by the pilot after every turn, however small the turn may have been"
+   },
+   {
+    "id": "B",
+    "text": "Increase the steering angle beyond the amount selected, for tight turns"
+   },
+   {
+    "id": "C",
+    "text": "Return the metering (control) valve to its neutral position once the selected steering angle has been reached, so the gear stops and holds that angle"
+   },
+   {
+    "id": "D",
+    "text": "Disconnect the steering actuators if hydraulic pressure is lost"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "TP 14038E",
+    "area": "Avionics",
+    "topic": "20.5",
+    "locator": "TP 14038E SPE 20.5",
+    "note": ""
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Standard Practices",
+    "topic": "20.5",
+    "locator": "FAA-H-8083-31B, Chapter 13 — Large Aircraft",
+    "note": ""
+   }
+  ],
+  "explanation": {
+   "correct": "As the nose gear turns toward the selected angle, the follow-up mechanism — gears, cables, rods, drums and/or bell-cranks — returns the metering valve to a neutral position once the steering angle has been reached. This stops the turn at the selected angle and holds it there, instead of the gear driving to its stop.",
+   "whyOthersAreWrong": {
+    "A": "The follow-up acts automatically as the gear turns; it does not wait for the pilot to neutralize the tiller.",
+    "B": "The follow-up limits travel to the selected angle; it never adds angle beyond the selection.",
+    "D": "Relieving pressure on hydraulic failure so the wheel can swivel is the job of safety valves in the system, not the follow-up mechanism."
+   }
+  },
+  "difficulty": 3,
+  "sheetIds": [
+   "A10"
+  ],
+  "tags": [],
+  "status": "draft",
+  "version": 1
+ }
+]
