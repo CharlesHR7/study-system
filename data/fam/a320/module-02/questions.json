@@ -1,1145 +1,1145 @@
 [
- {
-  "id": "FAM-A320-M02-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.1",
-  "tcTopicTitle": "Electrical Power From Zero: Seven Sources, One Priority Logic",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.1",
-    "title": "Electrical Power From Zero: Seven Sources, One Priority Logic"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Each A320 IDG is rated at:",
-  "options": [
-   {
-    "id": "B",
-    "text": "28 V DC, 100 A"
-   },
-   {
-    "id": "C",
-    "text": "115 V, 60 Hz, 5 kVA"
-   },
-   {
-    "id": "A",
-    "text": "115/200 V, 400 Hz, 90 kVA"
-   },
-   {
-    "id": "D",
-    "text": "200 V DC, 90 kVA"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.1",
-    "locator": "Backbone p. 7",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The IDGs are the main source: 115/200 V, 400 Hz, 90 kVA each.",
-   "whyOthersAreWrong": {
-    "B": "28 V DC is battery/TR output territory.",
-    "C": "5 kVA is the RAT emergency generator rating.",
-    "D": "The IDG output is AC, not DC."
-   }
+  {
+    "id": "FAM-A320-M02-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "Electrical Power From Zero: Seven Sources, One Priority Logic",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.1",
+        "title": "Electrical Power From Zero: Seven Sources, One Priority Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Each A320 IDG is rated at:",
+    "options": [
+      {
+        "id": "B",
+        "text": "28 V DC, 100 A"
+      },
+      {
+        "id": "C",
+        "text": "115 V, 60 Hz, 5 kVA"
+      },
+      {
+        "id": "A",
+        "text": "115/200 V, 400 Hz, 90 kVA"
+      },
+      {
+        "id": "D",
+        "text": "200 V DC, 90 kVA"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The IDGs are the main source: 115/200 V, 400 Hz, 90 kVA each.",
+      "whyOthersAreWrong": {
+        "B": "28 V DC is battery/TR output territory.",
+        "C": "5 kVA is the RAT emergency generator rating.",
+        "D": "The IDG output is AC, not DC."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "idg",
+      "ratings"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "idg",
-   "ratings"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.1",
-  "tcTopicTitle": "Electrical Power From Zero: Seven Sources, One Priority Logic",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.1",
-    "title": "Electrical Power From Zero: Seven Sources, One Priority Logic"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On the ground with engines shut down, the priority electrical source is:",
-  "options": [
-   {
-    "id": "A",
-    "text": "IDG 1, driven by engine 1"
-   },
-   {
-    "id": "C",
-    "text": "The RAT, in-flight source"
-   },
-   {
-    "id": "D",
-    "text": "Battery 1, the main source"
-   },
-   {
-    "id": "B",
-    "text": "The GPU (ground power unit)"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.1",
-    "locator": "Backbone p. 7",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Source priority on the ground: engines running - the IDGs; engines off - GPU first, then the APU generator.",
-   "whyOthersAreWrong": {
-    "A": "An IDG needs its engine running.",
-    "C": "The RAT is an in-flight emergency source.",
-    "D": "Batteries are a backup layer, not the ground priority."
-   }
+  {
+    "id": "FAM-A320-M02-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "Electrical Power From Zero: Seven Sources, One Priority Logic",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.1",
+        "title": "Electrical Power From Zero: Seven Sources, One Priority Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the ground with engines shut down, the priority electrical source is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "IDG 1, driven by engine 1"
+      },
+      {
+        "id": "C",
+        "text": "The RAT, in-flight source"
+      },
+      {
+        "id": "D",
+        "text": "Battery 1, the main source"
+      },
+      {
+        "id": "B",
+        "text": "The GPU (ground power unit)"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Source priority on the ground: engines running - the IDGs; engines off - GPU first, then the APU generator.",
+      "whyOthersAreWrong": {
+        "A": "An IDG needs its engine running.",
+        "C": "The RAT is an in-flight emergency source.",
+        "D": "Batteries are a backup layer, not the ground priority."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "priority",
+      "gpu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "priority",
-   "gpu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.1",
-  "tcTopicTitle": "Electrical Power From Zero: Seven Sources, One Priority Logic",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.1",
-    "title": "Electrical Power From Zero: Seven Sources, One Priority Logic"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In normal flight configuration, generator 1 feeds:",
-  "options": [
-   {
-    "id": "C",
-    "text": "AC BUS 1, AC ESS and AC ESS SHED, and via TR1 the DC BUS 1 (the hot buses are fed directly by their batteries, not via a TR)"
-   },
-   {
-    "id": "A",
-    "text": "AC BUS 2 and DC BUS 2 only, fed from generator 2 through TR2 on its own side of the network"
-   },
-   {
-    "id": "B",
-    "text": "Only the ground service bus, supplying the limited loads needed for servicing on the ground"
-   },
-   {
-    "id": "D",
-    "text": "The RAT bus, supplying the whole network from the emergency generator in normal flight"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.1",
-    "locator": "FCOM DSC-24-10 (DC generation / hot buses)",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Gen 1: AC BUS 1 + AC ESS / AC ESS SHED, and TR1 to DC BUS 1. HOT BUS 1 is not fed via TR1 — each hot bus is connected directly and permanently to its own battery (BAT 1 → HOT BUS 1, BAT 2 → HOT BUS 2). Gen 2 feeds AC BUS 2 and TR2 to DC BUS 2.",
-   "whyOthersAreWrong": {
-    "A": "That is generator 2's side.",
-    "B": "Ground service is a separate limited configuration.",
-    "D": "There is no 'RAT bus' in this description."
-   }
+  {
+    "id": "FAM-A320-M02-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "Electrical Power From Zero: Seven Sources, One Priority Logic",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.1",
+        "title": "Electrical Power From Zero: Seven Sources, One Priority Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In normal flight configuration, generator 1 feeds:",
+    "options": [
+      {
+        "id": "C",
+        "text": "AC BUS 1, AC ESS and AC ESS SHED, and via TR1 the DC BUS 1 (the hot buses are fed directly by their batteries, not via a TR)"
+      },
+      {
+        "id": "A",
+        "text": "AC BUS 2 and DC BUS 2 only, fed from generator 2 through TR2 on its own side of the network"
+      },
+      {
+        "id": "B",
+        "text": "Only the ground service bus, supplying the limited loads needed for servicing on the ground"
+      },
+      {
+        "id": "D",
+        "text": "The RAT bus, supplying the whole network from the emergency generator in normal flight"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.1",
+        "locator": "FCOM DSC-24-10 (DC generation / hot buses)",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Gen 1: AC BUS 1 + AC ESS / AC ESS SHED, and TR1 to DC BUS 1. HOT BUS 1 is not fed via TR1 — each hot bus is connected directly and permanently to its own battery (BAT 1 → HOT BUS 1, BAT 2 → HOT BUS 2). Gen 2 feeds AC BUS 2 and TR2 to DC BUS 2.",
+      "whyOthersAreWrong": {
+        "A": "That is generator 2's side.",
+        "B": "Ground service is a separate limited configuration.",
+        "D": "There is no 'RAT bus' in this description."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "buses"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "buses"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.1",
-  "tcTopicTitle": "Electrical Power From Zero: Seven Sources, One Priority Logic",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.1",
-    "title": "Electrical Power From Zero: Seven Sources, One Priority Logic"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many electrical power sources does the source count for the A320?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Three"
-   },
-   {
-    "id": "B",
-    "text": "Five"
-   },
-   {
-    "id": "D",
-    "text": "Seven"
-   },
-   {
-    "id": "C",
-    "text": "Nine"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.1",
-    "locator": "Backbone p. 7",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The refreshment source opens ATA 24 by counting seven power sources (IDGs, APU, GPU, batteries, RAT generator among them).",
-   "whyOthersAreWrong": {
-    "A": "Three is the hydraulic system count.",
-    "B": "Five is the fuel tank count.",
-    "C": "Nine is not the source figure."
-   }
+  {
+    "id": "FAM-A320-M02-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.1",
+    "tcTopicTitle": "Electrical Power From Zero: Seven Sources, One Priority Logic",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.1",
+        "title": "Electrical Power From Zero: Seven Sources, One Priority Logic"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many electrical power sources does the source count for the A320?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Three"
+      },
+      {
+        "id": "B",
+        "text": "Five"
+      },
+      {
+        "id": "D",
+        "text": "Seven"
+      },
+      {
+        "id": "C",
+        "text": "Nine"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The refreshment source opens ATA 24 by counting seven power sources (IDGs, APU, GPU, batteries, RAT generator among them).",
+      "whyOthersAreWrong": {
+        "A": "Three is the hydraulic system count.",
+        "B": "Five is the fuel tank count.",
+        "C": "Nine is not the source figure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "sources"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "sources"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.2",
-  "tcTopicTitle": "The RAT and the Batteries: The Last Layers",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.2",
-    "title": "The RAT and the Batteries: The Last Layers"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The RAT-driven emergency generator supplies:",
-  "options": [
-   {
-    "id": "B",
-    "text": "90 kVA"
-   },
-   {
-    "id": "C",
-    "text": "23 Ah"
-   },
-   {
-    "id": "D",
-    "text": "45 psi"
-   },
-   {
-    "id": "A",
-    "text": "115/200 V, 400 Hz, 5 kVA"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.2",
-    "locator": "Backbone p. 8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The emergency generator is a 5 kVA machine - enough for the essential network and the PFDs, not for the whole aircraft.",
-   "whyOthersAreWrong": {
-    "B": "90 kVA is one IDG.",
-    "C": "23 Ah is a battery capacity.",
-    "D": "45 psi is a bleed pressure figure."
-   }
+  {
+    "id": "FAM-A320-M02-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "The RAT and the Batteries: The Last Layers",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.2",
+        "title": "The RAT and the Batteries: The Last Layers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The RAT-driven emergency generator supplies:",
+    "options": [
+      {
+        "id": "B",
+        "text": "90 kVA"
+      },
+      {
+        "id": "C",
+        "text": "23 Ah"
+      },
+      {
+        "id": "D",
+        "text": "45 psi"
+      },
+      {
+        "id": "A",
+        "text": "115/200 V, 400 Hz, 5 kVA"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The emergency generator is a 5 kVA machine - enough for the essential network and the PFDs, not for the whole aircraft.",
+      "whyOthersAreWrong": {
+        "B": "90 kVA is one IDG.",
+        "C": "23 Ah is a battery capacity.",
+        "D": "45 psi is a bleed pressure figure."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "rat",
+      "ratings"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "rat",
-   "ratings"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.2",
-  "tcTopicTitle": "The RAT and the Batteries: The Last Layers",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.2",
-    "title": "The RAT and the Batteries: The Last Layers"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The emergency generator operates above approximately:",
-  "options": [
-   {
-    "id": "A",
-    "text": "260 knots"
-   },
-   {
-    "id": "B",
-    "text": "100 knots"
-   },
-   {
-    "id": "C",
-    "text": "80 knots"
-   },
-   {
-    "id": "D",
-    "text": "35 knots"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.2",
-    "locator": "Backbone p. 8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Per the source, the RAT generator works above 100 kt and prioritises the PFDs.",
-   "whyOthersAreWrong": {
-    "A": "260 kt is the gear extension safety limit.",
-    "C": "80 kt is a PFR recording threshold.",
-    "D": "35 kt appears in no such limit here."
-   }
+  {
+    "id": "FAM-A320-M02-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "The RAT and the Batteries: The Last Layers",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.2",
+        "title": "The RAT and the Batteries: The Last Layers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The emergency generator operates above approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "260 knots"
+      },
+      {
+        "id": "B",
+        "text": "100 knots"
+      },
+      {
+        "id": "C",
+        "text": "80 knots"
+      },
+      {
+        "id": "D",
+        "text": "35 knots"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Per the source, the RAT generator works above 100 kt and prioritises the PFDs.",
+      "whyOthersAreWrong": {
+        "A": "260 kt is the gear extension safety limit.",
+        "C": "80 kt is a PFR recording threshold.",
+        "D": "35 kt appears in no such limit here."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "rat"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "rat"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.2",
-  "tcTopicTitle": "The RAT and the Batteries: The Last Layers",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.2",
-    "title": "The RAT and the Batteries: The Last Layers"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "When both generators are lost, before the RAT takes over, the essential DC network is fed by:",
-  "options": [
-   {
-    "id": "C",
-    "text": "Batteries 1 and 2, feeding DC ESS, DC ESS SHED and the static inverter"
-   },
-   {
-    "id": "A",
-    "text": "The GPU, connected from outside the aircraft"
-   },
-   {
-    "id": "B",
-    "text": "The APU generator only, started up automatically for this case"
-   },
-   {
-    "id": "D",
-    "text": "TR2 alone, converting the remaining AC power for the DC buses"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.2",
-    "locator": "Backbone p. 8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The batteries bridge the gap, feeding the DC essential buses and the static inverter.",
-   "whyOthersAreWrong": {
-    "A": "A GPU is a ground source.",
-    "B": "The APU generator is not the bridging source in this sequence.",
-    "D": "A TR needs AC input, which is what was lost."
-   }
+  {
+    "id": "FAM-A320-M02-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "The RAT and the Batteries: The Last Layers",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.2",
+        "title": "The RAT and the Batteries: The Last Layers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When both generators are lost, before the RAT takes over, the essential DC network is fed by:",
+    "options": [
+      {
+        "id": "C",
+        "text": "Batteries 1 and 2, feeding DC ESS, DC ESS SHED and the static inverter"
+      },
+      {
+        "id": "A",
+        "text": "The GPU, connected from outside the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "The APU generator only, started up automatically for this case"
+      },
+      {
+        "id": "D",
+        "text": "TR2 alone, converting the remaining AC power for the DC buses"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The batteries bridge the gap, feeding the DC essential buses and the static inverter.",
+      "whyOthersAreWrong": {
+        "A": "A GPU is a ground source.",
+        "B": "The APU generator is not the bridging source in this sequence.",
+        "D": "A TR needs AC input, which is what was lost."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "batteries",
+      "emergency"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "batteries",
-   "emergency"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.2",
-  "tcTopicTitle": "The RAT and the Batteries: The Last Layers",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.2",
-    "title": "The RAT and the Batteries: The Last Layers"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Each A320 battery in the source has a capacity of:",
-  "options": [
-   {
-    "id": "A",
-    "text": "90 Ah"
-   },
-   {
-    "id": "B",
-    "text": "5 Ah"
-   },
-   {
-    "id": "C",
-    "text": "140 Ah"
-   },
-   {
-    "id": "D",
-    "text": "23 ampere-hours"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.2",
-    "locator": "Backbone p. 9",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Each battery is a 23 Ah unit, charged via the DC BAT bus by its BCL.",
-   "whyOthersAreWrong": {
-    "A": "90 is the IDG kVA figure in disguise.",
-    "B": "5 is the RAT kVA figure.",
-    "C": "140 psi is the IDG low-pressure figure, not a capacity."
-   }
+  {
+    "id": "FAM-A320-M02-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.2",
+    "tcTopicTitle": "The RAT and the Batteries: The Last Layers",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.2",
+        "title": "The RAT and the Batteries: The Last Layers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Each A320 battery in the source has a capacity of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "90 Ah"
+      },
+      {
+        "id": "B",
+        "text": "5 Ah"
+      },
+      {
+        "id": "C",
+        "text": "140 Ah"
+      },
+      {
+        "id": "D",
+        "text": "23 ampere-hours"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each battery is a 23 Ah unit, charged via the DC BAT bus by its BCL.",
+      "whyOthersAreWrong": {
+        "A": "90 is the IDG kVA figure in disguise.",
+        "B": "5 is the RAT kVA figure.",
+        "C": "140 psi is the IDG low-pressure figure, not a capacity."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "batteries"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "batteries"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.3",
-  "tcTopicTitle": "Inside the IDG: Speed, Oil and Protection",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.3",
-    "title": "Inside the IDG: Speed, Oil and Protection"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The IDG operating speed range is approximately:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Idle to 1,000 rpm"
-   },
-   {
-    "id": "C",
-    "text": "10,000 to 20,000 rpm"
-   },
-   {
-    "id": "A",
-    "text": "4,500 to 9,200 rpm"
-   },
-   {
-    "id": "D",
-    "text": "Exactly 400 rpm"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.3",
-    "locator": "Backbone p. 8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The constant-speed drive holds the generator in the 4,500-9,200 rpm band.",
-   "whyOthersAreWrong": {
-    "B": "Too slow for a generator drive.",
-    "C": "Too high for this unit per the source.",
-    "D": "400 is the frequency in Hz, not a shaft speed."
-   }
+  {
+    "id": "FAM-A320-M02-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Inside the IDG: Speed, Oil and Protection",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.3",
+        "title": "Inside the IDG: Speed, Oil and Protection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The IDG operating speed range is approximately:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Idle to 1,000 rpm"
+      },
+      {
+        "id": "C",
+        "text": "10,000 to 20,000 rpm"
+      },
+      {
+        "id": "A",
+        "text": "4,500 to 9,200 rpm"
+      },
+      {
+        "id": "D",
+        "text": "Exactly 400 rpm"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The constant-speed drive holds the generator in the 4,500-9,200 rpm band.",
+      "whyOthersAreWrong": {
+        "B": "Too slow for a generator drive.",
+        "C": "Too high for this unit per the source.",
+        "D": "400 is the frequency in Hz, not a shaft speed."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "idg"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "idg"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.3",
-  "tcTopicTitle": "Inside the IDG: Speed, Oil and Protection",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.3",
-    "title": "Inside the IDG: Speed, Oil and Protection"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "IDG oil is cooled by:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Fuel, through the IDG oil cooler"
-   },
-   {
-    "id": "A",
-    "text": "Ram air only, in flight"
-   },
-   {
-    "id": "C",
-    "text": "Hydraulic fluid in the lines"
-   },
-   {
-    "id": "D",
-    "text": "Engine bleed air, when hot"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.3",
-    "locator": "Backbone p. 8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Heat exchange for IDG oil is done with fuel via the IDG oil cooler.",
-   "whyOthersAreWrong": {
-    "A": "Air cooling is not the described method.",
-    "C": "Hydraulic fluid is a different system.",
-    "D": "Bleed air is hot - it cannot cool the oil."
-   }
+  {
+    "id": "FAM-A320-M02-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Inside the IDG: Speed, Oil and Protection",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.3",
+        "title": "Inside the IDG: Speed, Oil and Protection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "IDG oil is cooled by:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Fuel, through the IDG oil cooler"
+      },
+      {
+        "id": "A",
+        "text": "Ram air only, in flight"
+      },
+      {
+        "id": "C",
+        "text": "Hydraulic fluid in the lines"
+      },
+      {
+        "id": "D",
+        "text": "Engine bleed air, when hot"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Heat exchange for IDG oil is done with fuel via the IDG oil cooler.",
+      "whyOthersAreWrong": {
+        "A": "Air cooling is not the described method.",
+        "C": "Hydraulic fluid is a different system.",
+        "D": "Bleed air is hot - it cannot cool the oil."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "idg",
+      "cooling"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "idg",
-   "cooling"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.3",
-  "tcTopicTitle": "Inside the IDG: Speed, Oil and Protection",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.3",
-    "title": "Inside the IDG: Speed, Oil and Protection"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A clogged IDG oil filter is indicated by:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A red ECAM warning only, with no local indication at the IDG itself"
-   },
-   {
-    "id": "C",
-    "text": "The DPI pop-out being triggered, with oil then passing through the bypass"
-   },
-   {
-    "id": "B",
-    "text": "The IDG shutting down immediately when it clogs"
-   },
-   {
-    "id": "D",
-    "text": "A smell in the cabin, noticed by the crew and the passengers"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.3",
-    "locator": "Backbone p. 9",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The differential pressure indicator pops when the filter clogs, and oil bypasses the filter so operation continues with the indication present.",
-   "whyOthersAreWrong": {
-    "A": "The DPI is a local mechanical indication.",
-    "B": "Shutdown occurs on overheat or low pressure, not directly on filter clog.",
-    "D": "No cabin indication is described for this."
-   }
+  {
+    "id": "FAM-A320-M02-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Inside the IDG: Speed, Oil and Protection",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.3",
+        "title": "Inside the IDG: Speed, Oil and Protection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A clogged IDG oil filter is indicated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A red ECAM warning only, with no local indication at the IDG itself"
+      },
+      {
+        "id": "C",
+        "text": "The DPI pop-out being triggered, with oil then passing through the bypass"
+      },
+      {
+        "id": "B",
+        "text": "The IDG shutting down immediately when it clogs"
+      },
+      {
+        "id": "D",
+        "text": "A smell in the cabin, noticed by the crew and the passengers"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The differential pressure indicator pops when the filter clogs, and oil bypasses the filter so operation continues with the indication present.",
+      "whyOthersAreWrong": {
+        "A": "The DPI is a local mechanical indication.",
+        "B": "Shutdown occurs on overheat or low pressure, not directly on filter clog.",
+        "D": "No cabin indication is described for this."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "idg",
+      "dpi"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "idg",
-   "dpi"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.3",
-  "tcTopicTitle": "Inside the IDG: Speed, Oil and Protection",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.3",
-    "title": "Inside the IDG: Speed, Oil and Protection"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The IDG shuts down automatically when:",
-  "options": [
-   {
-    "id": "A",
-    "text": "The GPU is connected, transferring the network to ground power"
-   },
-   {
-    "id": "B",
-    "text": "The DPI pops, showing the filter is clogged"
-   },
-   {
-    "id": "C",
-    "text": "The aircraft lands, at the end of every flight"
-   },
-   {
-    "id": "D",
-    "text": "Oil temperature exceeds about 185 C or oil pressure falls below about 140 psi"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.3",
-    "locator": "Backbone p. 9",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Overheat (>185 C) and low pressure (<140 psi) are the IDG's self-protection shutdown triggers in the source.",
-   "whyOthersAreWrong": {
-    "A": "GPU connection is a normal transfer.",
-    "B": "DPI pop means bypass, not shutdown.",
-    "C": "Landing is not a shutdown trigger."
-   }
+  {
+    "id": "FAM-A320-M02-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.3",
+    "tcTopicTitle": "Inside the IDG: Speed, Oil and Protection",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.3",
+        "title": "Inside the IDG: Speed, Oil and Protection"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The IDG shuts down automatically when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The GPU is connected, transferring the network to ground power"
+      },
+      {
+        "id": "B",
+        "text": "The DPI pops, showing the filter is clogged"
+      },
+      {
+        "id": "C",
+        "text": "The aircraft lands, at the end of every flight"
+      },
+      {
+        "id": "D",
+        "text": "Oil temperature exceeds about 185 C or oil pressure falls below about 140 psi"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Overheat (>185 C) and low pressure (<140 psi) are the IDG's self-protection shutdown triggers in the source.",
+      "whyOthersAreWrong": {
+        "A": "GPU connection is a normal transfer.",
+        "B": "DPI pop means bypass, not shutdown.",
+        "C": "Landing is not a shutdown trigger."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "idg",
+      "protection"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "idg",
-   "protection"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.4",
-  "tcTopicTitle": "Control and Indication: GAPCU, EGIU and the Smoke Configuration",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.4",
-    "title": "Control and Indication: GAPCU, EGIU and the Smoke Configuration"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The GAPCU controls and monitors:",
-  "options": [
-   {
-    "id": "A",
-    "text": "External (ground) power and the APU generator"
-   },
-   {
-    "id": "B",
-    "text": "The IDGs only, on both sides of the aircraft"
-   },
-   {
-    "id": "C",
-    "text": "The batteries only, and their charge limiters"
-   },
-   {
-    "id": "D",
-    "text": "The RAT deployment, in an emergency only"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24-50",
-    "topic": "2.4",
-    "locator": "Backbone p. 9",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "GAPCU = Ground and Auxiliary Power Control Unit: GPU and APU sources, working through contactors such as the GLC and EPC.",
-   "whyOthersAreWrong": {
-    "B": "IDG data goes via the EGIU to the SDAC.",
-    "C": "Battery charging is BCL work.",
-    "D": "RAT control is not a GAPCU function here."
-   }
+  {
+    "id": "FAM-A320-M02-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "Control and Indication: GAPCU, EGIU and the Smoke Configuration",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.4",
+        "title": "Control and Indication: GAPCU, EGIU and the Smoke Configuration"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The GAPCU controls and monitors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "External (ground) power and the APU generator"
+      },
+      {
+        "id": "B",
+        "text": "The IDGs only, on both sides of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "The batteries only, and their charge limiters"
+      },
+      {
+        "id": "D",
+        "text": "The RAT deployment, in an emergency only"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24-50",
+        "topic": "2.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "GAPCU = Ground and Auxiliary Power Control Unit: GPU and APU sources, working through contactors such as the GLC and EPC.",
+      "whyOthersAreWrong": {
+        "B": "IDG data goes via the EGIU to the SDAC.",
+        "C": "Battery charging is BCL work.",
+        "D": "RAT control is not a GAPCU function here."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "gapcu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "gapcu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.4",
-  "tcTopicTitle": "Control and Indication: GAPCU, EGIU and the Smoke Configuration",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.4",
-    "title": "Control and Indication: GAPCU, EGIU and the Smoke Configuration"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "EGIU channel 1 sends data to the SDAC about:",
-  "options": [
-   {
-    "id": "A",
-    "text": "The APU and external power"
-   },
-   {
-    "id": "B",
-    "text": "The IDGs"
-   },
-   {
-    "id": "C",
-    "text": "The batteries"
-   },
-   {
-    "id": "D",
-    "text": "The fuel pumps"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.4",
-    "locator": "Backbone p. 10",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Channel 1: IDGs. Channel 2: APU and external power (GPU).",
-   "whyOthersAreWrong": {
-    "A": "APU/GPU data is channel 2.",
-    "C": "Batteries are not the EGIU channel subject.",
-    "D": "Fuel pump power in smoke config is a separate relay logic."
-   }
+  {
+    "id": "FAM-A320-M02-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "Control and Indication: GAPCU, EGIU and the Smoke Configuration",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.4",
+        "title": "Control and Indication: GAPCU, EGIU and the Smoke Configuration"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "EGIU channel 1 sends data to the SDAC about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The APU and external power"
+      },
+      {
+        "id": "B",
+        "text": "The IDGs"
+      },
+      {
+        "id": "C",
+        "text": "The batteries"
+      },
+      {
+        "id": "D",
+        "text": "The fuel pumps"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Channel 1: IDGs. Channel 2: APU and external power (GPU).",
+      "whyOthersAreWrong": {
+        "A": "APU/GPU data is channel 2.",
+        "C": "Batteries are not the EGIU channel subject.",
+        "D": "Fuel pump power in smoke config is a separate relay logic."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "egiu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "egiu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.4",
-  "tcTopicTitle": "Control and Indication: GAPCU, EGIU and the Smoke Configuration",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.4",
-    "title": "Control and Indication: GAPCU, EGIU and the Smoke Configuration"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Normally the AC ESS bus is fed by AC BUS 1. The alternate feed is:",
-  "options": [
-   {
-    "id": "C",
-    "text": "AC BUS 2"
-   },
-   {
-    "id": "A",
-    "text": "The RAT only"
-   },
-   {
-    "id": "B",
-    "text": "DC BUS 1"
-   },
-   {
-    "id": "D",
-    "text": "The ground service bus"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.4",
-    "locator": "Backbone p. 8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "AC BUS 1 is the normal essential feed; AC BUS 2 is the alternate.",
-   "whyOthersAreWrong": {
-    "A": "The RAT feeds the essential network in emergency configuration, not as this alternate feed.",
-    "B": "DC cannot feed an AC bus directly.",
-    "D": "Ground service is a limited ground configuration."
-   }
+  {
+    "id": "FAM-A320-M02-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "Control and Indication: GAPCU, EGIU and the Smoke Configuration",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.4",
+        "title": "Control and Indication: GAPCU, EGIU and the Smoke Configuration"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Normally the AC ESS bus is fed by AC BUS 1. The alternate feed is:",
+    "options": [
+      {
+        "id": "C",
+        "text": "AC BUS 2"
+      },
+      {
+        "id": "A",
+        "text": "The RAT only"
+      },
+      {
+        "id": "B",
+        "text": "DC BUS 1"
+      },
+      {
+        "id": "D",
+        "text": "The ground service bus"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "AC BUS 1 is the normal essential feed; AC BUS 2 is the alternate.",
+      "whyOthersAreWrong": {
+        "A": "The RAT feeds the essential network in emergency configuration, not as this alternate feed.",
+        "B": "DC cannot feed an AC bus directly.",
+        "D": "Ground service is a limited ground configuration."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "essential-bus"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "essential-bus"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.4",
-  "tcTopicTitle": "Control and Indication: GAPCU, EGIU and the Smoke Configuration",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.4",
-    "title": "Control and Indication: GAPCU, EGIU and the Smoke Configuration"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In the emergency electrical (smoke) configuration, if generator 1's AC BUS 1 contactor fails, what keeps fuel pump 1 powered?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The batteries feed the pump indefinitely"
-   },
-   {
-    "id": "D",
-    "text": "A relay closes so generator 1 feeds fuel pump 1 directly"
-   },
-   {
-    "id": "B",
-    "text": "The PTU transfers power to the pump"
-   },
-   {
-    "id": "C",
-    "text": "Nothing - the pump is lost"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.4",
-    "locator": "Backbone p. 10",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The source describes a direct relay feed: GEN 1 to fuel pump 1 (and GEN 2 to pump 2) in this degraded configuration.",
-   "whyOthersAreWrong": {
-    "A": "Batteries are not the described pump feed.",
-    "B": "The PTU is hydraulic, between Green and Yellow.",
-    "C": "The design deliberately protects the pump feed."
-   }
+  {
+    "id": "FAM-A320-M02-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.4",
+    "tcTopicTitle": "Control and Indication: GAPCU, EGIU and the Smoke Configuration",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.4",
+        "title": "Control and Indication: GAPCU, EGIU and the Smoke Configuration"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the emergency electrical (smoke) configuration, if generator 1's AC BUS 1 contactor fails, what keeps fuel pump 1 powered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The batteries feed the pump indefinitely"
+      },
+      {
+        "id": "D",
+        "text": "A relay closes so generator 1 feeds fuel pump 1 directly"
+      },
+      {
+        "id": "B",
+        "text": "The PTU transfers power to the pump"
+      },
+      {
+        "id": "C",
+        "text": "Nothing - the pump is lost"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The source describes a direct relay feed: GEN 1 to fuel pump 1 (and GEN 2 to pump 2) in this degraded configuration.",
+      "whyOthersAreWrong": {
+        "A": "Batteries are not the described pump feed.",
+        "B": "The PTU is hydraulic, between Green and Yellow.",
+        "C": "The design deliberately protects the pump feed."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "smoke-config",
+      "fuel-pumps"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "smoke-config",
-   "fuel-pumps"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-017",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.5",
-  "tcTopicTitle": "Ground Service Power",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.5",
-    "title": "Ground Service Power"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Ground service power feeds:",
-  "options": [
-   {
-    "id": "B",
-    "text": "The entire aircraft network, including all flight control loads"
-   },
-   {
-    "id": "C",
-    "text": "Only the cargo lights battery, charged up for night stops"
-   },
-   {
-    "id": "A",
-    "text": "The AC ground service bus and, through TR2, the DC ground flight bus"
-   },
-   {
-    "id": "D",
-    "text": "The flight controls, so they can be tested on the ground"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.5",
-    "locator": "Backbone p. 7",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Ground service is a limited network for ground work - AC ground service plus DC ground flight via TR2.",
-   "whyOthersAreWrong": {
-    "B": "Full network power is normal/external power, not ground service mode.",
-    "C": "It is a bus arrangement, not a single battery light.",
-    "D": "Flight controls are not a ground service load."
-   }
+  {
+    "id": "FAM-A320-M02-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.5",
+    "tcTopicTitle": "Ground Service Power",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.5",
+        "title": "Ground Service Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ground service power feeds:",
+    "options": [
+      {
+        "id": "B",
+        "text": "The entire aircraft network, including all flight control loads"
+      },
+      {
+        "id": "C",
+        "text": "Only the cargo lights battery, charged up for night stops"
+      },
+      {
+        "id": "A",
+        "text": "The AC ground service bus and, through TR2, the DC ground flight bus"
+      },
+      {
+        "id": "D",
+        "text": "The flight controls, so they can be tested on the ground"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.5",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Ground service is a limited network for ground work - AC ground service plus DC ground flight via TR2.",
+      "whyOthersAreWrong": {
+        "B": "Full network power is normal/external power, not ground service mode.",
+        "C": "It is a bus arrangement, not a single battery light.",
+        "D": "Flight controls are not a ground service load."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "ground-service"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "ground-service"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M02-018",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "02",
-  "tcSectionTitle": "A320 Familiarization - Electrical Power",
-  "tcTopicCode": "2.5",
-  "tcTopicTitle": "Ground Service Power",
-  "topicPath": [
-   {
-    "code": "02",
-    "title": "A320 Familiarization - Electrical Power"
-   },
-   {
-    "code": "2.5",
-    "title": "Ground Service Power"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Battery charging is managed by:",
-  "options": [
-   {
-    "id": "A",
-    "text": "The GAPCU, working through the ground power contactors"
-   },
-   {
-    "id": "B",
-    "text": "The Battery Charge Limiters, BCL 1 and BCL 2, from the DC BAT bus"
-   },
-   {
-    "id": "C",
-    "text": "The DPI, fitted on each IDG oil filter"
-   },
-   {
-    "id": "D",
-    "text": "The static inverter, converting DC into AC power"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 24",
-    "topic": "2.5",
-    "locator": "Backbone p. 9",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Each battery is charged through the DC BAT bus under its BCL (6PB1/6PB2 in the source's designations).",
-   "whyOthersAreWrong": {
-    "A": "GAPCU manages GPU/APU sources.",
-    "C": "The DPI is an IDG filter indicator.",
-    "D": "The inverter converts DC to AC for essential loads; it does not charge batteries."
-   }
-  },
-  "difficulty": 3,
-  "tags": [
-   "bcl",
-   "batteries"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A320-M02-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "02",
+    "tcSectionTitle": "A320 Familiarization - Electrical Power",
+    "tcTopicCode": "2.5",
+    "tcTopicTitle": "Ground Service Power",
+    "topicPath": [
+      {
+        "code": "02",
+        "title": "A320 Familiarization - Electrical Power"
+      },
+      {
+        "code": "2.5",
+        "title": "Ground Service Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Battery charging is managed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The GAPCU, working through the ground power contactors"
+      },
+      {
+        "id": "B",
+        "text": "The Battery Charge Limiters, BCL 1 and BCL 2, from the DC BAT bus"
+      },
+      {
+        "id": "C",
+        "text": "The DPI, fitted on each IDG oil filter"
+      },
+      {
+        "id": "D",
+        "text": "The static inverter, converting DC into AC power"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 24",
+        "topic": "2.5",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each battery is charged through the DC BAT bus under its BCL (6PB1/6PB2 in the source's designations).",
+      "whyOthersAreWrong": {
+        "A": "GAPCU manages GPU/APU sources.",
+        "C": "The DPI is an IDG filter indicator.",
+        "D": "The inverter converts DC to AC for essential loads; it does not charge batteries."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "bcl",
+      "batteries"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]

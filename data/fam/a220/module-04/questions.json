@@ -1,1154 +1,1154 @@
 [
- {
-  "id": "FAM-A220-M04-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Fly-By-Wire From Zero",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.1",
-    "title": "Fly-By-Wire From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In the A220 fly-by-wire system, how does a pilot command reach a flight control surface?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The inceptor movement becomes electrical signals; flight control computers work out the response and command the surface actuators"
-   },
-   {
-    "id": "A",
-    "text": "By steel cables and push-pull rods connected to the control column"
-   },
-   {
-    "id": "C",
-    "text": "By hydraulic pressure generated directly by the sidestick"
-   },
-   {
-    "id": "D",
-    "text": "By pneumatic lines from the flight deck to each surface"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.1",
-    "locator": "TTM Module 1, ATA 27, p. 27-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Fly-by-wire replaces the cable run: inceptor movement is converted to electronic signals, the flight control computers determine the required surface movement, and the actuators move the surfaces. The aircraft's response is fed back to the computers.",
-   "whyOthersAreWrong": {
-    "A": "Cables, rods and bellcranks describe the conventional system that FBW replaces.",
-    "C": "The sidestick produces electrical signals; hydraulic power works at the surface PCUs, not at the stick.",
-    "D": "No pneumatic command lines are used for the primary controls."
-   }
+  {
+    "id": "FAM-A220-M04-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Fly-By-Wire From Zero",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.1",
+        "title": "Fly-By-Wire From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the A220 fly-by-wire system, how does a pilot command reach a flight control surface?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The inceptor movement becomes electrical signals; flight control computers work out the response and command the surface actuators"
+      },
+      {
+        "id": "A",
+        "text": "By steel cables and push-pull rods connected to the control column"
+      },
+      {
+        "id": "C",
+        "text": "By hydraulic pressure generated directly by the sidestick"
+      },
+      {
+        "id": "D",
+        "text": "By pneumatic lines from the flight deck to each surface"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.1",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Fly-by-wire replaces the cable run: inceptor movement is converted to electronic signals, the flight control computers determine the required surface movement, and the actuators move the surfaces. The aircraft's response is fed back to the computers.",
+      "whyOthersAreWrong": {
+        "A": "Cables, rods and bellcranks describe the conventional system that FBW replaces.",
+        "C": "The sidestick produces electrical signals; hydraulic power works at the surface PCUs, not at the stick.",
+        "D": "No pneumatic command lines are used for the primary controls."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "fly-by-wire",
+      "efcs"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "fly-by-wire",
-   "efcs"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Fly-By-Wire From Zero",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.1",
-    "title": "Fly-By-Wire From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What do the two sidestick controllers on the A220 control?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Yaw only; pitch is controlled by the pedals"
-   },
-   {
-    "id": "C",
-    "text": "Engine thrust and braking"
-   },
-   {
-    "id": "A",
-    "text": "Roll and pitch, one on each pilot's side console"
-   },
-   {
-    "id": "D",
-    "text": "Slats and flaps only"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.1",
-    "locator": "TTM Module 1, ATA 27, p. 27-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Each sidestick controller, on the pilot and copilot side consoles, controls aircraft roll and pitch authority. Yaw is commanded by the rudder pedals.",
-   "whyOthersAreWrong": {
-    "B": "Yaw comes from the rudder pedals; the sidesticks give roll and pitch.",
-    "C": "Thrust and braking have their own controls; the sidestick is a flight control inceptor.",
-    "D": "Slats and flaps are controlled by the slat/flap control lever on the pedestal."
-   }
+  {
+    "id": "FAM-A220-M04-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Fly-By-Wire From Zero",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.1",
+        "title": "Fly-By-Wire From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What do the two sidestick controllers on the A220 control?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Yaw only; pitch is controlled by the pedals"
+      },
+      {
+        "id": "C",
+        "text": "Engine thrust and braking"
+      },
+      {
+        "id": "A",
+        "text": "Roll and pitch, one on each pilot's side console"
+      },
+      {
+        "id": "D",
+        "text": "Slats and flaps only"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.1",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each sidestick controller, on the pilot and copilot side consoles, controls aircraft roll and pitch authority. Yaw is commanded by the rudder pedals.",
+      "whyOthersAreWrong": {
+        "B": "Yaw comes from the rudder pedals; the sidesticks give roll and pitch.",
+        "C": "Thrust and braking have their own controls; the sidestick is a flight control inceptor.",
+        "D": "Slats and flaps are controlled by the slat/flap control lever on the pedestal."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "sidestick",
+      "fly-by-wire"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "sidestick",
-   "fly-by-wire"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.1",
-  "tcTopicTitle": "Fly-By-Wire From Zero",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.1",
-    "title": "Fly-By-Wire From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How do the three primary flight control computers (PFCCs) share the work in normal operation?",
-  "options": [
-   {
-    "id": "A",
-    "text": "All three drive every surface at the same time with equal force"
-   },
-   {
-    "id": "C",
-    "text": "Each PFCC controls one axis permanently: pitch, roll and yaw"
-   },
-   {
-    "id": "D",
-    "text": "The PFCCs are used only on the ground for checks"
-   },
-   {
-    "id": "B",
-    "text": "Only one PFCC is in control at a time; the other two remain in standby"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.1",
-    "locator": "TTM Module 1, ATA 27, p. 27-12",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "In normal mode only one PFCC is in control while the remaining two maintain standby status. If a PFCC is switched off from the PRIM FLT CTRL panel, command passes to one of the remaining computers.",
-   "whyOthersAreWrong": {
-    "A": "Control is single-PFCC at a time, with the others in standby — not shared force.",
-    "C": "The PFCCs are not assigned one axis each; one computer controls, the others stand by.",
-    "D": "The PFCCs are the heart of the in-flight control system, not a ground-check item."
-   }
+  {
+    "id": "FAM-A220-M04-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Fly-By-Wire From Zero",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.1",
+        "title": "Fly-By-Wire From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How do the three primary flight control computers (PFCCs) share the work in normal operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All three drive every surface at the same time with equal force"
+      },
+      {
+        "id": "C",
+        "text": "Each PFCC controls one axis permanently: pitch, roll and yaw"
+      },
+      {
+        "id": "D",
+        "text": "The PFCCs are used only on the ground for checks"
+      },
+      {
+        "id": "B",
+        "text": "Only one PFCC is in control at a time; the other two remain in standby"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.1",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "In normal mode only one PFCC is in control while the remaining two maintain standby status. If a PFCC is switched off from the PRIM FLT CTRL panel, command passes to one of the remaining computers.",
+      "whyOthersAreWrong": {
+        "A": "Control is single-PFCC at a time, with the others in standby — not shared force.",
+        "C": "The PFCCs are not assigned one axis each; one computer controls, the others stand by.",
+        "D": "The PFCCs are the heart of the in-flight control system, not a ground-check item."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "pfcc",
+      "efcs"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "pfcc",
-   "efcs"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.2",
-  "tcTopicTitle": "Primary Surfaces",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.2",
-    "title": "Primary Surfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How do the two ailerons move when the pilot commands a roll?",
-  "options": [
-   {
-    "id": "C",
-    "text": "They move in opposite senses — one up while the other goes down"
-   },
-   {
-    "id": "A",
-    "text": "Both move up together"
-   },
-   {
-    "id": "B",
-    "text": "Both move down together"
-   },
-   {
-    "id": "D",
-    "text": "Only the aileron on the inside of the turn moves"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.2",
-    "locator": "TTM Module 1, ATA 27, p. 27-18",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Roll is produced by asymmetrical aileron movement: one aileron rises and the other lowers, so one wing makes more lift and the other less, and the aircraft banks.",
-   "whyOthersAreWrong": {
-    "A": "Moving together would change lift on both wings equally and produce no roll.",
-    "B": "Same as A — a roll needs opposite, asymmetrical movement.",
-    "D": "Both ailerons move on every roll command, in opposite directions."
-   }
+  {
+    "id": "FAM-A220-M04-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Primary Surfaces",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.2",
+        "title": "Primary Surfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How do the two ailerons move when the pilot commands a roll?",
+    "options": [
+      {
+        "id": "C",
+        "text": "They move in opposite senses — one up while the other goes down"
+      },
+      {
+        "id": "A",
+        "text": "Both move up together"
+      },
+      {
+        "id": "B",
+        "text": "Both move down together"
+      },
+      {
+        "id": "D",
+        "text": "Only the aileron on the inside of the turn moves"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.2",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Roll is produced by asymmetrical aileron movement: one aileron rises and the other lowers, so one wing makes more lift and the other less, and the aircraft banks.",
+      "whyOthersAreWrong": {
+        "A": "Moving together would change lift on both wings equally and produce no roll.",
+        "B": "Same as A — a roll needs opposite, asymmetrical movement.",
+        "D": "Both ailerons move on every roll command, in opposite directions."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ailerons",
+      "primary controls"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "ailerons",
-   "primary controls"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.2",
-  "tcTopicTitle": "Primary Surfaces",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.2",
-    "title": "Primary Surfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which statement about A220 pitch control is correct?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The elevators move in opposite senses and are trimmed by an elevator trim system"
-   },
-   {
-    "id": "B",
-    "text": "The elevators move together in the same direction, and there is no elevator trim — pitch trim comes from the horizontal stabilizer"
-   },
-   {
-    "id": "C",
-    "text": "Pitch is controlled by the rudder pedals"
-   },
-   {
-    "id": "D",
-    "text": "Pitch is controlled only by the spoilers"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.2",
-    "locator": "TTM Module 1, ATA 27, p. 27-22",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Pitch is achieved by symmetrical movement of the left and right elevators, driven by fore-and-aft sidestick movement. The elevator system has no trim function; pitch trimming is provided by the horizontal stabilizer trim system.",
-   "whyOthersAreWrong": {
-    "A": "Elevators move together, not in opposite senses, and no elevator trim exists.",
-    "C": "The pedals command the rudder (yaw) and a small steering input — not pitch.",
-    "D": "Spoilers assist roll and dump lift; they do not control pitch."
-   }
+  {
+    "id": "FAM-A220-M04-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Primary Surfaces",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.2",
+        "title": "Primary Surfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about A220 pitch control is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The elevators move in opposite senses and are trimmed by an elevator trim system"
+      },
+      {
+        "id": "B",
+        "text": "The elevators move together in the same direction, and there is no elevator trim — pitch trim comes from the horizontal stabilizer"
+      },
+      {
+        "id": "C",
+        "text": "Pitch is controlled by the rudder pedals"
+      },
+      {
+        "id": "D",
+        "text": "Pitch is controlled only by the spoilers"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.2",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Pitch is achieved by symmetrical movement of the left and right elevators, driven by fore-and-aft sidestick movement. The elevator system has no trim function; pitch trimming is provided by the horizontal stabilizer trim system.",
+      "whyOthersAreWrong": {
+        "A": "Elevators move together, not in opposite senses, and no elevator trim exists.",
+        "C": "The pedals command the rudder (yaw) and a small steering input — not pitch.",
+        "D": "Spoilers assist roll and dump lift; they do not control pitch."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "elevators",
+      "primary controls"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "elevators",
-   "primary controls"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.2",
-  "tcTopicTitle": "Primary Surfaces",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.2",
-    "title": "Primary Surfaces"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why does the single A220 rudder have three power control units (PCUs)?",
-  "options": [
-   {
-    "id": "A",
-    "text": "One PCU for each pilot and one for the autopilot"
-   },
-   {
-    "id": "C",
-    "text": "Two PCUs are spares that are never powered"
-   },
-   {
-    "id": "B",
-    "text": "Each PCU is supplied by a separate hydraulic system, giving redundancy for the single yaw surface"
-   },
-   {
-    "id": "D",
-    "text": "The rudder needs three PCUs because it is three separate surfaces"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.2",
-    "locator": "TTM Module 1, ATA 27, p. 27-20",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The rudder is one single surface, so redundancy is built into its actuation: three PCUs, each fed by a different hydraulic system. The PCUs also act as gust locks after engine shutdown.",
-   "whyOthersAreWrong": {
-    "A": "The PCUs are not assigned per pilot; they provide hydraulic redundancy.",
-    "C": "The three PCUs are an active redundant arrangement, not unpowered spares.",
-    "D": "There is one rudder surface, not three."
-   }
+  {
+    "id": "FAM-A220-M04-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Primary Surfaces",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.2",
+        "title": "Primary Surfaces"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why does the single A220 rudder have three power control units (PCUs)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One PCU for each pilot and one for the autopilot"
+      },
+      {
+        "id": "C",
+        "text": "Two PCUs are spares that are never powered"
+      },
+      {
+        "id": "B",
+        "text": "Each PCU is supplied by a separate hydraulic system, giving redundancy for the single yaw surface"
+      },
+      {
+        "id": "D",
+        "text": "The rudder needs three PCUs because it is three separate surfaces"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.2",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The rudder is one single surface, so redundancy is built into its actuation: three PCUs, each fed by a different hydraulic system. The PCUs also act as gust locks after engine shutdown.",
+      "whyOthersAreWrong": {
+        "A": "The PCUs are not assigned per pilot; they provide hydraulic redundancy.",
+        "C": "The three PCUs are an active redundant arrangement, not unpowered spares.",
+        "D": "There is one rudder surface, not three."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "rudder",
+      "primary controls"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "rudder",
-   "primary controls"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.3",
-  "tcTopicTitle": "Spoilers and Multifunction Spoilers",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.3",
-    "title": "Spoilers and Multifunction Spoilers"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many multifunction spoilers (MFS) does the A220 have, and where are they?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Two, one on each wing"
-   },
-   {
-    "id": "C",
-    "text": "Eight — four panels on the upper surface of each wing"
-   },
-   {
-    "id": "B",
-    "text": "Four, all on the left wing"
-   },
-   {
-    "id": "D",
-    "text": "Ten, five on each wing including the ground spoilers"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.3",
-    "locator": "TTM Module 1, ATA 27, p. 27-24",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "There are eight multifunction spoilers, four on the upper surface of each wing, each driven by a single PCU. The two ground spoilers are separate, additional panels.",
-   "whyOthersAreWrong": {
-    "A": "Two is the number of ground spoilers, not MFS panels.",
-    "B": "The MFS panels are split evenly: four per wing.",
-    "D": "Eight MFS plus two ground spoilers make ten spoiler panels in total, but only eight are multifunction spoilers."
-   }
+  {
+    "id": "FAM-A220-M04-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "Spoilers and Multifunction Spoilers",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.3",
+        "title": "Spoilers and Multifunction Spoilers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many multifunction spoilers (MFS) does the A220 have, and where are they?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two, one on each wing"
+      },
+      {
+        "id": "C",
+        "text": "Eight — four panels on the upper surface of each wing"
+      },
+      {
+        "id": "B",
+        "text": "Four, all on the left wing"
+      },
+      {
+        "id": "D",
+        "text": "Ten, five on each wing including the ground spoilers"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.3",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "There are eight multifunction spoilers, four on the upper surface of each wing, each driven by a single PCU. The two ground spoilers are separate, additional panels.",
+      "whyOthersAreWrong": {
+        "A": "Two is the number of ground spoilers, not MFS panels.",
+        "B": "The MFS panels are split evenly: four per wing.",
+        "D": "Eight MFS plus two ground spoilers make ten spoiler panels in total, but only eight are multifunction spoilers."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "spoilers",
+      "mfs"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "spoilers",
-   "mfs"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.3",
-  "tcTopicTitle": "Spoilers and Multifunction Spoilers",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.3",
-    "title": "Spoilers and Multifunction Spoilers"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "During a roll in flight, how do the multifunction spoilers help the ailerons?",
-  "options": [
-   {
-    "id": "A",
-    "text": "They deploy on the wing that needs to rise, adding lift to it"
-   },
-   {
-    "id": "B",
-    "text": "They rise on the wing that needs to drop, spoiling its lift so the wing goes down faster"
-   },
-   {
-    "id": "C",
-    "text": "They deploy equally on both wings to slow the aircraft"
-   },
-   {
-    "id": "D",
-    "text": "They do not move in flight; they work only on the ground"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.3",
-    "locator": "TTM Module 1, ATA 27, p. 27-24",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "For roll assist, the MFS panels on the descending wing rise and dump that wing's lift, helping the ailerons roll the aircraft. Spoilers only ever reduce lift — they never add it.",
-   "whyOthersAreWrong": {
-    "A": "A raised spoiler destroys lift; deploying it on the rising wing would oppose the roll.",
-    "C": "Equal deployment on both wings is the speedbrake / lift-dumping function, not roll assist.",
-    "D": "Roll assist is an in-flight function; the ground role is only one of their jobs."
-   }
+  {
+    "id": "FAM-A220-M04-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "Spoilers and Multifunction Spoilers",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.3",
+        "title": "Spoilers and Multifunction Spoilers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a roll in flight, how do the multifunction spoilers help the ailerons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They deploy on the wing that needs to rise, adding lift to it"
+      },
+      {
+        "id": "B",
+        "text": "They rise on the wing that needs to drop, spoiling its lift so the wing goes down faster"
+      },
+      {
+        "id": "C",
+        "text": "They deploy equally on both wings to slow the aircraft"
+      },
+      {
+        "id": "D",
+        "text": "They do not move in flight; they work only on the ground"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.3",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "For roll assist, the MFS panels on the descending wing rise and dump that wing's lift, helping the ailerons roll the aircraft. Spoilers only ever reduce lift — they never add it.",
+      "whyOthersAreWrong": {
+        "A": "A raised spoiler destroys lift; deploying it on the rising wing would oppose the roll.",
+        "C": "Equal deployment on both wings is the speedbrake / lift-dumping function, not roll assist.",
+        "D": "Roll assist is an in-flight function; the ground role is only one of their jobs."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "spoilers",
+      "roll assist"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "spoilers",
-   "roll assist"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.3",
-  "tcTopicTitle": "Spoilers and Multifunction Spoilers",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.3",
-    "title": "Spoilers and Multifunction Spoilers"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why do the spoilers deploy on touchdown to dump lift?",
-  "options": [
-   {
-    "id": "A",
-    "text": "To make the aircraft lighter so it can stop sooner"
-   },
-   {
-    "id": "C",
-    "text": "To cool the brakes with airflow"
-   },
-   {
-    "id": "B",
-    "text": "To put the aircraft's weight firmly on the wheels so the wheel brakes work effectively, while adding drag"
-   },
-   {
-    "id": "D",
-    "text": "To test the spoiler PCUs automatically after every landing"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.3",
-    "locator": "TTM Module 1, ATA 27, p. 27-24",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Ground lift dumping destroys the wing's lift at touchdown so the aircraft settles onto its wheels — weight on the wheels is what makes braking effective — and the raised panels add drag to help the stop.",
-   "whyOthersAreWrong": {
-    "A": "Dumping lift does the opposite of making the aircraft lighter on its wheels; it makes the weight bear down on them.",
-    "C": "Brake cooling is not the purpose of spoiler deployment.",
-    "D": "Deployment on landing is an operational function, not an automatic test."
-   }
+  {
+    "id": "FAM-A220-M04-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "Spoilers and Multifunction Spoilers",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.3",
+        "title": "Spoilers and Multifunction Spoilers"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why do the spoilers deploy on touchdown to dump lift?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To make the aircraft lighter so it can stop sooner"
+      },
+      {
+        "id": "C",
+        "text": "To cool the brakes with airflow"
+      },
+      {
+        "id": "B",
+        "text": "To put the aircraft's weight firmly on the wheels so the wheel brakes work effectively, while adding drag"
+      },
+      {
+        "id": "D",
+        "text": "To test the spoiler PCUs automatically after every landing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.3",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Ground lift dumping destroys the wing's lift at touchdown so the aircraft settles onto its wheels — weight on the wheels is what makes braking effective — and the raised panels add drag to help the stop.",
+      "whyOthersAreWrong": {
+        "A": "Dumping lift does the opposite of making the aircraft lighter on its wheels; it makes the weight bear down on them.",
+        "C": "Brake cooling is not the purpose of spoiler deployment.",
+        "D": "Deployment on landing is an operational function, not an automatic test."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "spoilers",
+      "ground spoilers"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "spoilers",
-   "ground spoilers"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.4",
-  "tcTopicTitle": "High Lift: Slats and Flaps",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.4",
-    "title": "High Lift: Slats and Flaps"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Where are the slats and flaps on an A220 wing?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Slats at the leading edge, flaps at the trailing edge"
-   },
-   {
-    "id": "A",
-    "text": "Slats at the trailing edge, flaps at the leading edge"
-   },
-   {
-    "id": "C",
-    "text": "Both at the trailing edge, one above the other"
-   },
-   {
-    "id": "D",
-    "text": "Both inside the wing, extending downward only"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.4",
-    "locator": "TTM Module 1, ATA 27, p. 27-28",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Slats are leading edge devices that extend forward and down; flaps are trailing edge devices that extend rearward and down. The A220 has four slat surfaces and two flap surfaces per wing.",
-   "whyOthersAreWrong": {
-    "A": "The positions are the reverse: slats lead, flaps trail.",
-    "C": "Only the flaps are at the trailing edge; the slats are at the front of the wing.",
-    "D": "Both are wing-edge surfaces that extend outward from the edges, not downward-only panels."
-   }
+  {
+    "id": "FAM-A220-M04-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "High Lift: Slats and Flaps",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.4",
+        "title": "High Lift: Slats and Flaps"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where are the slats and flaps on an A220 wing?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Slats at the leading edge, flaps at the trailing edge"
+      },
+      {
+        "id": "A",
+        "text": "Slats at the trailing edge, flaps at the leading edge"
+      },
+      {
+        "id": "C",
+        "text": "Both at the trailing edge, one above the other"
+      },
+      {
+        "id": "D",
+        "text": "Both inside the wing, extending downward only"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.4",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Slats are leading edge devices that extend forward and down; flaps are trailing edge devices that extend rearward and down. The A220 has four slat surfaces and two flap surfaces per wing.",
+      "whyOthersAreWrong": {
+        "A": "The positions are the reverse: slats lead, flaps trail.",
+        "C": "Only the flaps are at the trailing edge; the slats are at the front of the wing.",
+        "D": "Both are wing-edge surfaces that extend outward from the edges, not downward-only panels."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "high lift",
+      "slats and flaps"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "high lift",
-   "slats and flaps"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.4",
-  "tcTopicTitle": "High Lift: Slats and Flaps",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.4",
-    "title": "High Lift: Slats and Flaps"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The slat/flap control lever (SFCL) has six detents, 0 to 5. What is special about moving it back from 5 toward 0?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It cannot be moved back in flight at all"
-   },
-   {
-    "id": "C",
-    "text": "It moves back freely in one sweep, faster than it went out"
-   },
-   {
-    "id": "B",
-    "text": "It must stop at two gated positions — 4 and 2 — and the handle has a finger-lift feature"
-   },
-   {
-    "id": "D",
-    "text": "It requires the ALTN FLAP switch to move at all"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.4",
-    "locator": "TTM Module 1, ATA 27, p. 27-30",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The lever moves from 0 to 5 without restriction, but retraction from 5 to 0 requires stopping at the gated positions 4 and 2, with a finger lift to move the handle — protection against retracting the high lift devices in one careless sweep.",
-   "whyOthersAreWrong": {
-    "A": "Retraction is normal in flight; it is simply gated at 4 and 2.",
-    "C": "The free direction is extension (0 to 5); retraction is the gated direction.",
-    "D": "The ALTN FLAP switch is a backup for lever failure, not part of normal lever movement."
-   }
+  {
+    "id": "FAM-A220-M04-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "High Lift: Slats and Flaps",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.4",
+        "title": "High Lift: Slats and Flaps"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The slat/flap control lever (SFCL) has six detents, 0 to 5. What is special about moving it back from 5 toward 0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cannot be moved back in flight at all"
+      },
+      {
+        "id": "C",
+        "text": "It moves back freely in one sweep, faster than it went out"
+      },
+      {
+        "id": "B",
+        "text": "It must stop at two gated positions — 4 and 2 — and the handle has a finger-lift feature"
+      },
+      {
+        "id": "D",
+        "text": "It requires the ALTN FLAP switch to move at all"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.4",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The lever moves from 0 to 5 without restriction, but retraction from 5 to 0 requires stopping at the gated positions 4 and 2, with a finger lift to move the handle — protection against retracting the high lift devices in one careless sweep.",
+      "whyOthersAreWrong": {
+        "A": "Retraction is normal in flight; it is simply gated at 4 and 2.",
+        "C": "The free direction is extension (0 to 5); retraction is the gated direction.",
+        "D": "The ALTN FLAP switch is a backup for lever failure, not part of normal lever movement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "high lift",
+      "sfcl"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "high lift",
-   "sfcl"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.4",
-  "tcTopicTitle": "High Lift: Slats and Flaps",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.4",
-    "title": "High Lift: Slats and Flaps"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The slat/flap control lever has failed. What does the guarded ALTN FLAP switch do?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It retracts the slats and flaps fully to position 0"
-   },
-   {
-    "id": "C",
-    "text": "It extends the flaps only, leaving the slats retracted"
-   },
-   {
-    "id": "D",
-    "text": "It disconnects the SFECUs so the surfaces can be moved by hand"
-   },
-   {
-    "id": "B",
-    "text": "It moves the slats and flaps to the equivalent of SFCL position 3, regardless of the lever position"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.4",
-    "locator": "TTM Module 1, ATA 27, p. 27-30",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The alternate flap switch is the backup for an SFCL failure: it drives both slats and flaps to the position 3 equivalent, whatever the failed lever indicates.",
-   "whyOthersAreWrong": {
-    "A": "Position 0 would leave the aircraft without high lift; the backup selects position 3.",
-    "C": "The switch moves slats and flaps together, not flaps alone.",
-    "D": "The SFECUs remain in control; the switch gives them a fixed command."
-   }
+  {
+    "id": "FAM-A220-M04-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "High Lift: Slats and Flaps",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.4",
+        "title": "High Lift: Slats and Flaps"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The slat/flap control lever has failed. What does the guarded ALTN FLAP switch do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It retracts the slats and flaps fully to position 0"
+      },
+      {
+        "id": "C",
+        "text": "It extends the flaps only, leaving the slats retracted"
+      },
+      {
+        "id": "D",
+        "text": "It disconnects the SFECUs so the surfaces can be moved by hand"
+      },
+      {
+        "id": "B",
+        "text": "It moves the slats and flaps to the equivalent of SFCL position 3, regardless of the lever position"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.4",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The alternate flap switch is the backup for an SFCL failure: it drives both slats and flaps to the position 3 equivalent, whatever the failed lever indicates.",
+      "whyOthersAreWrong": {
+        "A": "Position 0 would leave the aircraft without high lift; the backup selects position 3.",
+        "C": "The switch moves slats and flaps together, not flaps alone.",
+        "D": "The SFECUs remain in control; the switch gives them a fixed command."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "high lift",
+      "alternate flap"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "high lift",
-   "alternate flap"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.5",
-  "tcTopicTitle": "Trims and the Horizontal Stabilizer",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.5",
-    "title": "Trims and the Horizontal Stabilizer"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How is pitch trim achieved on the A220?",
-  "options": [
-   {
-    "id": "A",
-    "text": "By an elevator trim tab driven from the pedestal"
-   },
-   {
-    "id": "C",
-    "text": "By moving the rudder trim to compensate"
-   },
-   {
-    "id": "D",
-    "text": "By the spoilers, trimming one wing against the other"
-   },
-   {
-    "id": "B",
-    "text": "There is no elevator trim: the whole horizontal stabilizer is moved by the HSTA to trim pitch"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.5",
-    "locator": "TTM Module 1, ATA 27, p. 27-26",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Pitch trim on the A220 is stabilizer trim: the electromechanical HSTA re-angles the entire horizontal stabilizer, so the elevator can stay near neutral — which also reduces drag. Aileron and rudder trim exist, but there is no elevator trim function.",
-   "whyOthersAreWrong": {
-    "A": "No elevator trim tab system is used; the stabilizer itself moves.",
-    "C": "Rudder trim corrects yaw balance; it does not trim pitch.",
-    "D": "Spoilers are lift devices, not a pitch trim system."
-   }
+  {
+    "id": "FAM-A220-M04-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.5",
+    "tcTopicTitle": "Trims and the Horizontal Stabilizer",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.5",
+        "title": "Trims and the Horizontal Stabilizer"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How is pitch trim achieved on the A220?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By an elevator trim tab driven from the pedestal"
+      },
+      {
+        "id": "C",
+        "text": "By moving the rudder trim to compensate"
+      },
+      {
+        "id": "D",
+        "text": "By the spoilers, trimming one wing against the other"
+      },
+      {
+        "id": "B",
+        "text": "There is no elevator trim: the whole horizontal stabilizer is moved by the HSTA to trim pitch"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.5",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Pitch trim on the A220 is stabilizer trim: the electromechanical HSTA re-angles the entire horizontal stabilizer, so the elevator can stay near neutral — which also reduces drag. Aileron and rudder trim exist, but there is no elevator trim function.",
+      "whyOthersAreWrong": {
+        "A": "No elevator trim tab system is used; the stabilizer itself moves.",
+        "C": "Rudder trim corrects yaw balance; it does not trim pitch.",
+        "D": "Spoilers are lift devices, not a pitch trim system."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "trim",
+      "hsta"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "trim",
-   "hsta"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.5",
-  "tcTopicTitle": "Trims and the Horizontal Stabilizer",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.5",
-    "title": "Trims and the Horizontal Stabilizer"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What must a pilot do to run the pitch trim using a sidestick trim switch?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Press both halves of the switch simultaneously, then move them fore or aft together"
-   },
-   {
-    "id": "A",
-    "text": "Press the single switch once and the stabilizer trims itself automatically"
-   },
-   {
-    "id": "C",
-    "text": "Turn the switch on the aileron/rudder trim panel"
-   },
-   {
-    "id": "D",
-    "text": "Use the rudder pedals while holding the sidestick priority button"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.5",
-    "locator": "TTM Module 1, ATA 27, p. 27-26",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Each sidestick pitch trim switch is made of two separate switches that must be pushed simultaneously, and then moved fore or aft together — a deliberate two-action design against accidental trim operation.",
-   "whyOthersAreWrong": {
-    "A": "A single press does nothing; both switch halves must be operated together.",
-    "C": "The pedestal trim panel is for aileron and rudder trim; pitch trim switches are on the sidesticks.",
-    "D": "The pedals and priority button play no part in running pitch trim."
-   }
+  {
+    "id": "FAM-A220-M04-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.5",
+    "tcTopicTitle": "Trims and the Horizontal Stabilizer",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.5",
+        "title": "Trims and the Horizontal Stabilizer"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What must a pilot do to run the pitch trim using a sidestick trim switch?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Press both halves of the switch simultaneously, then move them fore or aft together"
+      },
+      {
+        "id": "A",
+        "text": "Press the single switch once and the stabilizer trims itself automatically"
+      },
+      {
+        "id": "C",
+        "text": "Turn the switch on the aileron/rudder trim panel"
+      },
+      {
+        "id": "D",
+        "text": "Use the rudder pedals while holding the sidestick priority button"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.5",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each sidestick pitch trim switch is made of two separate switches that must be pushed simultaneously, and then moved fore or aft together — a deliberate two-action design against accidental trim operation.",
+      "whyOthersAreWrong": {
+        "A": "A single press does nothing; both switch halves must be operated together.",
+        "C": "The pedestal trim panel is for aileron and rudder trim; pitch trim switches are on the sidesticks.",
+        "D": "The pedals and priority button play no part in running pitch trim."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "trim",
+      "sidestick"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "trim",
-   "sidestick"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.5",
-  "tcTopicTitle": "Trims and the Horizontal Stabilizer",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.5",
-    "title": "Trims and the Horizontal Stabilizer"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which features of the horizontal stabilizer trim actuator (HSTA) protect against unwanted stabilizer movement?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Two motors in active-standby on one shaft, plus a no-back assembly and an electric brake that prevent the stabilizer being driven backwards"
-   },
-   {
-    "id": "A",
-    "text": "A single motor with a friction clutch, the clutch slipping to absorb any unwanted movement"
-   },
-   {
-    "id": "C",
-    "text": "Hydraulic locks in all three hydraulic systems, trapping fluid on both sides of the actuator"
-   },
-   {
-    "id": "D",
-    "text": "The gust locks in the elevator PCUs, which also lock the stabilizer whenever they engage"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.5",
-    "locator": "TTM Module 1, ATA 27, p. 27-26",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The HSTA uses two brushless DC motors in active-standby on a single shaft driving a ball screw, and a no-back assembly with an electric brake prevents unintended or back-driven stabilizer movement.",
-   "whyOthersAreWrong": {
-    "A": "The design is twin-motor active-standby, not a single motor and clutch.",
-    "C": "The HSTA is electromechanical, not hydraulically locked.",
-    "D": "Elevator gust locks restrain the elevators after shutdown; stabilizer protection is the no-back and brake in the HSTA."
-   }
+  {
+    "id": "FAM-A220-M04-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.5",
+    "tcTopicTitle": "Trims and the Horizontal Stabilizer",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.5",
+        "title": "Trims and the Horizontal Stabilizer"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which features of the horizontal stabilizer trim actuator (HSTA) protect against unwanted stabilizer movement?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Two motors in active-standby on one shaft, plus a no-back assembly and an electric brake that prevent the stabilizer being driven backwards"
+      },
+      {
+        "id": "A",
+        "text": "A single motor with a friction clutch, the clutch slipping to absorb any unwanted movement"
+      },
+      {
+        "id": "C",
+        "text": "Hydraulic locks in all three hydraulic systems, trapping fluid on both sides of the actuator"
+      },
+      {
+        "id": "D",
+        "text": "The gust locks in the elevator PCUs, which also lock the stabilizer whenever they engage"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.5",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The HSTA uses two brushless DC motors in active-standby on a single shaft driving a ball screw, and a no-back assembly with an electric brake prevents unintended or back-driven stabilizer movement.",
+      "whyOthersAreWrong": {
+        "A": "The design is twin-motor active-standby, not a single motor and clutch.",
+        "C": "The HSTA is electromechanical, not hydraulically locked.",
+        "D": "Elevator gust locks restrain the elevators after shutdown; stabilizer protection is the no-back and brake in the HSTA."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "hsta",
+      "trim"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "hsta",
-   "trim"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.6",
-  "tcTopicTitle": "Control Laws and Ramp Safety",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.6",
-    "title": "Control Laws and Ramp Safety"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "During a powered flight control check, where must you never position yourself?",
-  "options": [
-   {
-    "id": "A",
-    "text": "In the flight deck observing the synoptic page"
-   },
-   {
-    "id": "B",
-    "text": "In the travel path of any powered surface, or between a surface and the structure"
-   },
-   {
-    "id": "C",
-    "text": "Behind the aircraft at a safe distance"
-   },
-   {
-    "id": "D",
-    "text": "At the nose gear with the towing indication box in view"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.6",
-    "locator": "TTM Module 1, ATA 27, p. 27-40",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Powered surfaces move fast and with great force, and fly-by-wire surfaces can move during checks without anyone touching a control. The rule is absolute: never stand in a surface's travel path, and confirm the area is clear before surfaces are moved.",
-   "whyOthersAreWrong": {
-    "A": "Observing from the flight deck is a safe position during a check.",
-    "C": "A safe distance behind the aircraft is not a surface travel path.",
-    "D": "The nose gear area is outside the flight control travel paths; the danger is within a surface's arc of movement."
-   }
+  {
+    "id": "FAM-A220-M04-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.6",
+    "tcTopicTitle": "Control Laws and Ramp Safety",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.6",
+        "title": "Control Laws and Ramp Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a powered flight control check, where must you never position yourself?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the flight deck observing the synoptic page"
+      },
+      {
+        "id": "B",
+        "text": "In the travel path of any powered surface, or between a surface and the structure"
+      },
+      {
+        "id": "C",
+        "text": "Behind the aircraft at a safe distance"
+      },
+      {
+        "id": "D",
+        "text": "At the nose gear with the towing indication box in view"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.6",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Powered surfaces move fast and with great force, and fly-by-wire surfaces can move during checks without anyone touching a control. The rule is absolute: never stand in a surface's travel path, and confirm the area is clear before surfaces are moved.",
+      "whyOthersAreWrong": {
+        "A": "Observing from the flight deck is a safe position during a check.",
+        "C": "A safe distance behind the aircraft is not a surface travel path.",
+        "D": "The nose gear area is outside the flight control travel paths; the danger is within a surface's arc of movement."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "safety",
+      "flight controls"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "safety",
-   "flight controls"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-017",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.6",
-  "tcTopicTitle": "Control Laws and Ramp Safety",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.6",
-    "title": "Control Laws and Ramp Safety"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is lost when the EFCS steps down from normal mode to PFCC direct mode?",
-  "options": [
-   {
-    "id": "A",
-    "text": "All flight control computers, leaving the surfaces without any control input at all"
-   },
-   {
-    "id": "B",
-    "text": "Envelope protection, and the autopilot with it — the aircraft is still controllable through the remaining control path"
-   },
-   {
-    "id": "C",
-    "text": "The rudder only, with every other primary surface keeping full normal-mode control"
-   },
-   {
-    "id": "D",
-    "text": "Hydraulic power to all surfaces, so the actuators can no longer move the controls"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.6",
-    "locator": "TTM Module 1, ATA 27, p. 27-12",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "PFCC direct mode is a degraded mode entered when the data for normal mode is lost: envelope protection is lost, and the autopilot is lost with it. Control continues — with less computer help — and further steps (REU direct, then AFCU direct) exist below it.",
-   "whyOthersAreWrong": {
-    "A": "The PFCCs are still working in PFCC direct mode; losing them leads to REU direct mode.",
-    "C": "No single surface is singled out; the loss is protection and autopilot.",
-    "D": "Hydraulic actuation at the surfaces is unaffected by the mode change."
-   }
+  {
+    "id": "FAM-A220-M04-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.6",
+    "tcTopicTitle": "Control Laws and Ramp Safety",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.6",
+        "title": "Control Laws and Ramp Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is lost when the EFCS steps down from normal mode to PFCC direct mode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All flight control computers, leaving the surfaces without any control input at all"
+      },
+      {
+        "id": "B",
+        "text": "Envelope protection, and the autopilot with it — the aircraft is still controllable through the remaining control path"
+      },
+      {
+        "id": "C",
+        "text": "The rudder only, with every other primary surface keeping full normal-mode control"
+      },
+      {
+        "id": "D",
+        "text": "Hydraulic power to all surfaces, so the actuators can no longer move the controls"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.6",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "PFCC direct mode is a degraded mode entered when the data for normal mode is lost: envelope protection is lost, and the autopilot is lost with it. Control continues — with less computer help — and further steps (REU direct, then AFCU direct) exist below it.",
+      "whyOthersAreWrong": {
+        "A": "The PFCCs are still working in PFCC direct mode; losing them leads to REU direct mode.",
+        "C": "No single surface is singled out; the loss is protection and autopilot.",
+        "D": "Hydraulic actuation at the surfaces is unaffected by the mode change."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "control laws",
+      "efcs"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "control laws",
-   "efcs"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M04-018",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "04",
-  "tcSectionTitle": "A220 Familiarization - Flight Controls",
-  "tcTopicCode": "4.6",
-  "tcTopicTitle": "Control Laws and Ramp Safety",
-  "topicPath": [
-   {
-    "code": "04",
-    "title": "A220 Familiarization - Flight Controls"
-   },
-   {
-    "code": "4.6",
-    "title": "Control Laws and Ramp Safety"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The EFCS has reverted to AFCU direct mode in flight. What should the crew expect and do?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Continue to destination as planned, since AFCU direct is a normal cruise mode approved for the rest of the flight"
-   },
-   {
-    "id": "C",
-    "text": "Shut down the remaining flight control computers in flight to reset the system and restore normal mode operation"
-   },
-   {
-    "id": "D",
-    "text": "Expect full envelope protection to be restored automatically within a few minutes, without any crew action"
-   },
-   {
-    "id": "B",
-    "text": "Land at the nearest suitable airport; automatic ground spoiler and MFS deployment on landing will not be available, though the FSCL still gives proportional lift dumping"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 27 - Flight Controls",
-    "topic": "4.6",
-    "locator": "TTM Module 1, ATA 27, p. 27-14",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "AFCU direct is the deepest backup: an independent path controlling one actuator per primary surface for the failed axis. Reversion to it is abnormal and requires landing at the nearest suitable airport, and automatic spoiler deployment on landing is lost — the crew uses the FSCL for lift dumping instead.",
-   "whyOthersAreWrong": {
-    "A": "AFCU direct is an abnormal event, not a normal mode; nearest suitable airport is the rule.",
-    "C": "Switching off more computers removes control paths; it is not a reset procedure.",
-    "D": "AFCU direct works on direct-mode control laws without normal-mode protection; nothing is automatically restored."
-   }
-  },
-  "difficulty": 3,
-  "tags": [
-   "control laws",
-   "afcu"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A220-M04-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "04",
+    "tcSectionTitle": "A220 Familiarization - Flight Controls",
+    "tcTopicCode": "4.6",
+    "tcTopicTitle": "Control Laws and Ramp Safety",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "A220 Familiarization - Flight Controls"
+      },
+      {
+        "code": "4.6",
+        "title": "Control Laws and Ramp Safety"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The EFCS has reverted to AFCU direct mode in flight. What should the crew expect and do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue to destination as planned, since AFCU direct is a normal cruise mode approved for the rest of the flight"
+      },
+      {
+        "id": "C",
+        "text": "Shut down the remaining flight control computers in flight to reset the system and restore normal mode operation"
+      },
+      {
+        "id": "D",
+        "text": "Expect full envelope protection to be restored automatically within a few minutes, without any crew action"
+      },
+      {
+        "id": "B",
+        "text": "Land at the nearest suitable airport; automatic ground spoiler and MFS deployment on landing will not be available, though the FSCL still gives proportional lift dumping"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 27 - Flight Controls",
+        "topic": "4.6",
+        "locator": "TTM Module 1, ATA 27",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "AFCU direct is the deepest backup: an independent path controlling one actuator per primary surface for the failed axis. Reversion to it is abnormal and requires landing at the nearest suitable airport, and automatic spoiler deployment on landing is lost — the crew uses the FSCL for lift dumping instead.",
+      "whyOthersAreWrong": {
+        "A": "AFCU direct is an abnormal event, not a normal mode; nearest suitable airport is the rule.",
+        "C": "Switching off more computers removes control paths; it is not a reset procedure.",
+        "D": "AFCU direct works on direct-mode control laws without normal-mode protection; nothing is automatically restored."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "control laws",
+      "afcu"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]

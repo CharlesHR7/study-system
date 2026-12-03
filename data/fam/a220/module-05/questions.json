@@ -1,1026 +1,1026 @@
 [
- {
-  "id": "FAM-A220-M05-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Hydraulics From Zero: Three Systems in One Picture",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.1",
-    "title": "Hydraulics From Zero: Three Systems in One Picture"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many independent hydraulic systems does the A220 have?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Three independent systems, numbered No. 1, No. 2 and No. 3"
-   },
-   {
-    "id": "A",
-    "text": "One system with three reservoirs"
-   },
-   {
-    "id": "B",
-    "text": "Two systems, one per engine"
-   },
-   {
-    "id": "D",
-    "text": "Four systems, one per flight control axis"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.1",
-    "locator": "TTM Module 1, ATA 29, p. 29-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The A220 has three fully independent hydraulic systems — No. 1, No. 2 and No. 3 — each with its own reservoir, pumps and users, so the failure of one does not stop the others.",
-   "whyOthersAreWrong": {
-    "A": "Each system has one reservoir, but there are three separate systems, not one.",
-    "B": "Systems No. 1 and 2 are associated with the engines, but system No. 3 is independent and electrically powered — there are three systems in total.",
-    "D": "There are three systems, and they are not divided one per axis; the flight controls are shared across them."
-   }
+  {
+    "id": "FAM-A220-M05-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Hydraulics From Zero: Three Systems in One Picture",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.1",
+        "title": "Hydraulics From Zero: Three Systems in One Picture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many independent hydraulic systems does the A220 have?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Three independent systems, numbered No. 1, No. 2 and No. 3"
+      },
+      {
+        "id": "A",
+        "text": "One system with three reservoirs"
+      },
+      {
+        "id": "B",
+        "text": "Two systems, one per engine"
+      },
+      {
+        "id": "D",
+        "text": "Four systems, one per flight control axis"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.1",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The A220 has three fully independent hydraulic systems — No. 1, No. 2 and No. 3 — each with its own reservoir, pumps and users, so the failure of one does not stop the others.",
+      "whyOthersAreWrong": {
+        "A": "Each system has one reservoir, but there are three separate systems, not one.",
+        "B": "Systems No. 1 and 2 are associated with the engines, but system No. 3 is independent and electrically powered — there are three systems in total.",
+        "D": "There are three systems, and they are not divided one per axis; the flight controls are shared across them."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "hydraulics",
+      "general"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "hydraulics",
-   "general"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Hydraulics From Zero: Three Systems in One Picture",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.1",
-    "title": "Hydraulics From Zero: Three Systems in One Picture"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which of the following is a hydraulic power user on the A220?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The air conditioning packs"
-   },
-   {
-    "id": "B",
-    "text": "Nosewheel steering"
-   },
-   {
-    "id": "C",
-    "text": "The fuel pumps"
-   },
-   {
-    "id": "D",
-    "text": "The passenger oxygen system"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.1",
-    "locator": "TTM Module 1, ATA 29, p. 29-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Nosewheel steering is hydraulically powered. The hydraulic user list also includes the flight controls, landing gear, thrust reversers and the RAT stow actuator.",
-   "whyOthersAreWrong": {
-    "A": "The air conditioning packs are pneumatic (bleed air) users, not hydraulic.",
-    "C": "Fuel pumps belong to the fuel system (ATA 28), not the hydraulic system.",
-    "D": "Passenger oxygen is a separate system and is not hydraulically powered."
-   }
+  {
+    "id": "FAM-A220-M05-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Hydraulics From Zero: Three Systems in One Picture",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.1",
+        "title": "Hydraulics From Zero: Three Systems in One Picture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of the following is a hydraulic power user on the A220?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The air conditioning packs"
+      },
+      {
+        "id": "B",
+        "text": "Nosewheel steering"
+      },
+      {
+        "id": "C",
+        "text": "The fuel pumps"
+      },
+      {
+        "id": "D",
+        "text": "The passenger oxygen system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.1",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Nosewheel steering is hydraulically powered. The hydraulic user list also includes the flight controls, landing gear, thrust reversers and the RAT stow actuator.",
+      "whyOthersAreWrong": {
+        "A": "The air conditioning packs are pneumatic (bleed air) users, not hydraulic.",
+        "C": "Fuel pumps belong to the fuel system (ATA 28), not the hydraulic system.",
+        "D": "Passenger oxygen is a separate system and is not hydraulically powered."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "hydraulics",
+      "users"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "hydraulics",
-   "users"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Hydraulics From Zero: Three Systems in One Picture",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.1",
-    "title": "Hydraulics From Zero: Three Systems in One Picture"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why are the A220 flight controls distributed across all three hydraulic systems?",
-  "options": [
-   {
-    "id": "A",
-    "text": "To reduce the weight of the hydraulic fluid"
-   },
-   {
-    "id": "C",
-    "text": "To allow each system to use a different fluid type"
-   },
-   {
-    "id": "B",
-    "text": "So that any single system can still control all three axes if the other systems fail"
-   },
-   {
-    "id": "D",
-    "text": "To make servicing faster"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.1",
-    "locator": "TTM Module 1, ATA 29, p. 29-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The users are distributed between the three systems to maximize aircraft functionality after a failure. The flight controls are arranged so that all three control axes can still be controlled by a single remaining system.",
-   "whyOthersAreWrong": {
-    "A": "Distribution is about failure protection, not fluid weight.",
-    "C": "The systems are independent, but distribution is not about using different fluids — fluids are never mixed or interchanged casually.",
-    "D": "Servicing convenience is not the design reason; redundancy is."
-   }
+  {
+    "id": "FAM-A220-M05-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Hydraulics From Zero: Three Systems in One Picture",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.1",
+        "title": "Hydraulics From Zero: Three Systems in One Picture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why are the A220 flight controls distributed across all three hydraulic systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To reduce the weight of the hydraulic fluid"
+      },
+      {
+        "id": "C",
+        "text": "To allow each system to use a different fluid type"
+      },
+      {
+        "id": "B",
+        "text": "So that any single system can still control all three axes if the other systems fail"
+      },
+      {
+        "id": "D",
+        "text": "To make servicing faster"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.1",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The users are distributed between the three systems to maximize aircraft functionality after a failure. The flight controls are arranged so that all three control axes can still be controlled by a single remaining system.",
+      "whyOthersAreWrong": {
+        "A": "Distribution is about failure protection, not fluid weight.",
+        "C": "The systems are independent, but distribution is not about using different fluids — fluids are never mixed or interchanged casually.",
+        "D": "Servicing convenience is not the design reason; redundancy is."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "hydraulics",
+      "redundancy"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "hydraulics",
-   "redundancy"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.1",
-  "tcTopicTitle": "Hydraulics From Zero: Three Systems in One Picture",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.1",
-    "title": "Hydraulics From Zero: Three Systems in One Picture"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "During a period of high hydraulic demand, system pressure starts to drop. What does the priority valve do?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It shuts the system down to protect the pumps"
-   },
-   {
-    "id": "B",
-    "text": "It transfers fluid from another system"
-   },
-   {
-    "id": "D",
-    "text": "It starts the RAT hydraulic pump"
-   },
-   {
-    "id": "C",
-    "text": "It limits flow to non-critical users so flight controls are supplied first"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.1",
-    "locator": "TTM Module 1, ATA 29, p. 29-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Each system has a priority valve. When pressure drops during high demand, it limits the flow available to non-critical users, prioritizing the supply of hydraulic pressure to the flight control users.",
-   "whyOthersAreWrong": {
-    "A": "The priority valve does not shut the system down; it rebalances who gets the flow.",
-    "B": "The priority valve does not move fluid between systems; the PTU transfers power (not fluid) between systems 1 and 2.",
-    "D": "The RAT pump is an in-flight emergency source for system No. 3, unrelated to the priority valve's demand management."
-   }
+  {
+    "id": "FAM-A220-M05-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.1",
+    "tcTopicTitle": "Hydraulics From Zero: Three Systems in One Picture",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.1",
+        "title": "Hydraulics From Zero: Three Systems in One Picture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a period of high hydraulic demand, system pressure starts to drop. What does the priority valve do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It shuts the system down to protect the pumps"
+      },
+      {
+        "id": "B",
+        "text": "It transfers fluid from another system"
+      },
+      {
+        "id": "D",
+        "text": "It starts the RAT hydraulic pump"
+      },
+      {
+        "id": "C",
+        "text": "It limits flow to non-critical users so flight controls are supplied first"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.1",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each system has a priority valve. When pressure drops during high demand, it limits the flow available to non-critical users, prioritizing the supply of hydraulic pressure to the flight control users.",
+      "whyOthersAreWrong": {
+        "A": "The priority valve does not shut the system down; it rebalances who gets the flow.",
+        "B": "The priority valve does not move fluid between systems; the PTU transfers power (not fluid) between systems 1 and 2.",
+        "D": "The RAT pump is an in-flight emergency source for system No. 3, unrelated to the priority valve's demand management."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "hydraulics",
+      "priority valve"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "hydraulics",
-   "priority valve"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.2",
-  "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.2",
-    "title": "Pumps, Reservoirs and Accumulators"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What provides the PRIMARY hydraulic pressure for systems No. 1 and No. 2?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Engine-driven pumps (EDPs)"
-   },
-   {
-    "id": "A",
-    "text": "AC motor pumps"
-   },
-   {
-    "id": "C",
-    "text": "The ram air turbine"
-   },
-   {
-    "id": "D",
-    "text": "The hydraulic ground cart"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.2",
-    "locator": "TTM Module 1, ATA 29, p. 29-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Hydraulic systems No. 1 and No. 2 use primary pressure from engine-driven pumps: EDP 1A on the left engine and EDP 2A on the right engine.",
-   "whyOthersAreWrong": {
-    "A": "AC motor pumps provide backup pressure in system No. 2 (ACMP 2B) and all of system No. 3's pressure — they are not the primary source for systems 1 and 2.",
-    "C": "The RAT pump is an emergency in-flight source for system No. 3 only.",
-    "D": "A ground cart can power the systems during ground servicing, but it is ground equipment, not the aircraft's primary pressure source."
-   }
+  {
+    "id": "FAM-A220-M05-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.2",
+        "title": "Pumps, Reservoirs and Accumulators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What provides the PRIMARY hydraulic pressure for systems No. 1 and No. 2?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Engine-driven pumps (EDPs)"
+      },
+      {
+        "id": "A",
+        "text": "AC motor pumps"
+      },
+      {
+        "id": "C",
+        "text": "The ram air turbine"
+      },
+      {
+        "id": "D",
+        "text": "The hydraulic ground cart"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.2",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Hydraulic systems No. 1 and No. 2 use primary pressure from engine-driven pumps: EDP 1A on the left engine and EDP 2A on the right engine.",
+      "whyOthersAreWrong": {
+        "A": "AC motor pumps provide backup pressure in system No. 2 (ACMP 2B) and all of system No. 3's pressure — they are not the primary source for systems 1 and 2.",
+        "C": "The RAT pump is an emergency in-flight source for system No. 3 only.",
+        "D": "A ground cart can power the systems during ground servicing, but it is ground equipment, not the aircraft's primary pressure source."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "hydraulics",
+      "pumps"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "hydraulics",
-   "pumps"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.2",
-  "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.2",
-    "title": "Pumps, Reservoirs and Accumulators"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Hydraulic system No. 3 is different from systems No. 1 and No. 2 because:",
-  "options": [
-   {
-    "id": "A",
-    "text": "It has no reservoir, taking its fluid directly from system No. 2"
-   },
-   {
-    "id": "B",
-    "text": "It is powered only by two AC motor pumps (3A and 3B), with no engine-driven pump"
-   },
-   {
-    "id": "C",
-    "text": "It powers only the thrust reversers on both engines, and no other users"
-   },
-   {
-    "id": "D",
-    "text": "It operates at a much lower pressure than systems No. 1 and No. 2"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.2",
-    "locator": "TTM Module 1, ATA 29, p. 29-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "System No. 3 has no engine-driven pump. Both its primary and backup pressure come from two AC motor pumps, ACMP 3A and ACMP 3B, located with the system No. 3 components in the aft equipment bay.",
-   "whyOthersAreWrong": {
-    "A": "Every system, including No. 3, has its own bootstrap reservoir.",
-    "C": "System No. 3 powers flight controls and other users; the thrust reversers are on systems No. 1 and No. 2.",
-    "D": "The systems work at the same nominal pressure — 3,000 psi as shown on the synoptic page."
-   }
+  {
+    "id": "FAM-A220-M05-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.2",
+        "title": "Pumps, Reservoirs and Accumulators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Hydraulic system No. 3 is different from systems No. 1 and No. 2 because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has no reservoir, taking its fluid directly from system No. 2"
+      },
+      {
+        "id": "B",
+        "text": "It is powered only by two AC motor pumps (3A and 3B), with no engine-driven pump"
+      },
+      {
+        "id": "C",
+        "text": "It powers only the thrust reversers on both engines, and no other users"
+      },
+      {
+        "id": "D",
+        "text": "It operates at a much lower pressure than systems No. 1 and No. 2"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.2",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "System No. 3 has no engine-driven pump. Both its primary and backup pressure come from two AC motor pumps, ACMP 3A and ACMP 3B, located with the system No. 3 components in the aft equipment bay.",
+      "whyOthersAreWrong": {
+        "A": "Every system, including No. 3, has its own bootstrap reservoir.",
+        "C": "System No. 3 powers flight controls and other users; the thrust reversers are on systems No. 1 and No. 2.",
+        "D": "The systems work at the same nominal pressure — 3,000 psi as shown on the synoptic page."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "hydraulics",
+      "pumps"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "hydraulics",
-   "pumps"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.2",
-  "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.2",
-    "title": "Pumps, Reservoirs and Accumulators"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How does the power transfer unit (PTU) back up hydraulic system No. 1?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It pumps fluid from system No. 2 into system No. 1, topping up the No. 1 reservoir in flight"
-   },
-   {
-    "id": "C",
-    "text": "It connects both reservoirs together so the two systems share one common supply of fluid"
-   },
-   {
-    "id": "D",
-    "text": "It uses an electric motor fed by the APU generator to drive the pump in system No. 1"
-   },
-   {
-    "id": "B",
-    "text": "A hydraulic motor in system No. 2 mechanically drives a pump in system No. 1, transferring power without transferring fluid"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.2",
-    "locator": "TTM Module 1, ATA 29, p. 29-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The PTU consists of a hydraulic motor in system No. 2 that mechanically drives a hydraulic pump in system No. 1. System No. 2's power holds system No. 1 up, but the two systems' fluids never mix.",
-   "whyOthersAreWrong": {
-    "A": "No fluid crosses between the systems — only mechanical power is transferred.",
-    "C": "The reservoirs stay separate; joining them would destroy the systems' independence.",
-    "D": "The PTU is hydraulic-mechanical, not electric. The electric backup device is the AC motor pump."
-   }
+  {
+    "id": "FAM-A220-M05-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.2",
+        "title": "Pumps, Reservoirs and Accumulators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How does the power transfer unit (PTU) back up hydraulic system No. 1?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It pumps fluid from system No. 2 into system No. 1, topping up the No. 1 reservoir in flight"
+      },
+      {
+        "id": "C",
+        "text": "It connects both reservoirs together so the two systems share one common supply of fluid"
+      },
+      {
+        "id": "D",
+        "text": "It uses an electric motor fed by the APU generator to drive the pump in system No. 1"
+      },
+      {
+        "id": "B",
+        "text": "A hydraulic motor in system No. 2 mechanically drives a pump in system No. 1, transferring power without transferring fluid"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.2",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The PTU consists of a hydraulic motor in system No. 2 that mechanically drives a hydraulic pump in system No. 1. System No. 2's power holds system No. 1 up, but the two systems' fluids never mix.",
+      "whyOthersAreWrong": {
+        "A": "No fluid crosses between the systems — only mechanical power is transferred.",
+        "C": "The reservoirs stay separate; joining them would destroy the systems' independence.",
+        "D": "The PTU is hydraulic-mechanical, not electric. The electric backup device is the AC motor pump."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "hydraulics",
+      "ptu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "hydraulics",
-   "ptu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.2",
-  "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.2",
-    "title": "Pumps, Reservoirs and Accumulators"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Both engines fail in flight. Before the RAT hydraulic pump can supply system No. 3, what keeps hydraulic flow going to system No. 3?",
-  "options": [
-   {
-    "id": "C",
-    "text": "Two accumulators"
-   },
-   {
-    "id": "A",
-    "text": "The PTU"
-   },
-   {
-    "id": "B",
-    "text": "The hydraulic ground cart"
-   },
-   {
-    "id": "D",
-    "text": "The APU-driven pump"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.2",
-    "locator": "TTM Module 1, ATA 29, p. 29-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Two accumulators provide flow to hydraulic system No. 3 during the time required for the RAT hydraulic pump to start operating after a dual engine failure. In normal operation they also dampen pressure transients from the user systems.",
-   "whyOthersAreWrong": {
-    "A": "The PTU works between systems No. 1 and No. 2 and depends on system No. 2 pressure, which is lost with both engines stopped.",
-    "B": "A ground cart is ground support equipment; it cannot help in flight.",
-    "D": "There is no APU-driven hydraulic pump on this aircraft."
-   }
+  {
+    "id": "FAM-A220-M05-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.2",
+    "tcTopicTitle": "Pumps, Reservoirs and Accumulators",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.2",
+        "title": "Pumps, Reservoirs and Accumulators"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Both engines fail in flight. Before the RAT hydraulic pump can supply system No. 3, what keeps hydraulic flow going to system No. 3?",
+    "options": [
+      {
+        "id": "C",
+        "text": "Two accumulators"
+      },
+      {
+        "id": "A",
+        "text": "The PTU"
+      },
+      {
+        "id": "B",
+        "text": "The hydraulic ground cart"
+      },
+      {
+        "id": "D",
+        "text": "The APU-driven pump"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.2",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Two accumulators provide flow to hydraulic system No. 3 during the time required for the RAT hydraulic pump to start operating after a dual engine failure. In normal operation they also dampen pressure transients from the user systems.",
+      "whyOthersAreWrong": {
+        "A": "The PTU works between systems No. 1 and No. 2 and depends on system No. 2 pressure, which is lost with both engines stopped.",
+        "B": "A ground cart is ground support equipment; it cannot help in flight.",
+        "D": "There is no APU-driven hydraulic pump on this aircraft."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "hydraulics",
+      "accumulators"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "hydraulics",
-   "accumulators"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Hydraulic Servicing",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.3",
-    "title": "Hydraulic Servicing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Where is the hydraulic system No. 1 service panel located?",
-  "options": [
-   {
-    "id": "A",
-    "text": "In the aft equipment bay"
-   },
-   {
-    "id": "C",
-    "text": "At the right mid fuselage fairing"
-   },
-   {
-    "id": "D",
-    "text": "On the nose landing gear"
-   },
-   {
-    "id": "B",
-    "text": "At the left mid fuselage fairing"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.3",
-    "locator": "TTM Module 1, ATA 29, p. 29-8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Each system is serviced at its own panel: system No. 1 at the left mid fuselage fairing, system No. 2 at the right mid fuselage fairing, and system No. 3 in the aft equipment bay.",
-   "whyOthersAreWrong": {
-    "A": "The aft equipment bay holds the system No. 3 service panel.",
-    "C": "The right mid fuselage fairing is the system No. 2 panel location.",
-    "D": "There is no hydraulic service panel on the nose gear."
-   }
+  {
+    "id": "FAM-A220-M05-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Hydraulic Servicing",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.3",
+        "title": "Hydraulic Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where is the hydraulic system No. 1 service panel located?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the aft equipment bay"
+      },
+      {
+        "id": "C",
+        "text": "At the right mid fuselage fairing"
+      },
+      {
+        "id": "D",
+        "text": "On the nose landing gear"
+      },
+      {
+        "id": "B",
+        "text": "At the left mid fuselage fairing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.3",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each system is serviced at its own panel: system No. 1 at the left mid fuselage fairing, system No. 2 at the right mid fuselage fairing, and system No. 3 in the aft equipment bay.",
+      "whyOthersAreWrong": {
+        "A": "The aft equipment bay holds the system No. 3 service panel.",
+        "C": "The right mid fuselage fairing is the system No. 2 panel location.",
+        "D": "There is no hydraulic service panel on the nose gear."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "hydraulics",
+      "servicing"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "hydraulics",
-   "servicing"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Hydraulic Servicing",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.3",
-    "title": "Hydraulic Servicing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What are the pressure and suction quick-disconnect fittings on a hydraulic service panel used for?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Charging the accumulators with nitrogen"
-   },
-   {
-    "id": "C",
-    "text": "Draining the reservoir for a fluid change"
-   },
-   {
-    "id": "D",
-    "text": "Testing the fire extinguishing system"
-   },
-   {
-    "id": "B",
-    "text": "Connecting a hydraulic cart to power the systems on the ground"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.3",
-    "locator": "TTM Module 1, ATA 29, p. 29-8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Each panel has fill, pressure and suction QD fittings. The fill fitting services the reservoir; the pressure and suction fittings connect a hydraulic ground cart so the systems can be powered on the ground without engines or electric pumps.",
-   "whyOthersAreWrong": {
-    "A": "Accumulator charging uses the separate accumulator charging assemblies (on system No. 3), with nitrogen.",
-    "C": "The pressure/suction pair is a power connection for the cart, not a drain arrangement.",
-    "D": "The hydraulic service panel has no role in fire extinguishing tests."
-   }
+  {
+    "id": "FAM-A220-M05-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Hydraulic Servicing",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.3",
+        "title": "Hydraulic Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the pressure and suction quick-disconnect fittings on a hydraulic service panel used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Charging the accumulators with nitrogen"
+      },
+      {
+        "id": "C",
+        "text": "Draining the reservoir for a fluid change"
+      },
+      {
+        "id": "D",
+        "text": "Testing the fire extinguishing system"
+      },
+      {
+        "id": "B",
+        "text": "Connecting a hydraulic cart to power the systems on the ground"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.3",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Each panel has fill, pressure and suction QD fittings. The fill fitting services the reservoir; the pressure and suction fittings connect a hydraulic ground cart so the systems can be powered on the ground without engines or electric pumps.",
+      "whyOthersAreWrong": {
+        "A": "Accumulator charging uses the separate accumulator charging assemblies (on system No. 3), with nitrogen.",
+        "C": "The pressure/suction pair is a power connection for the cart, not a drain arrangement.",
+        "D": "The hydraulic service panel has no role in fire extinguishing tests."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "hydraulics",
+      "servicing"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "hydraulics",
-   "servicing"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.3",
-  "tcTopicTitle": "Hydraulic Servicing",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.3",
-    "title": "Hydraulic Servicing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Before pressurizing any A220 hydraulic system for maintenance, the manual's key safety requirement is to:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Remove all landing gear lock pins from the nose and main gears before applying pressure"
-   },
-   {
-    "id": "C",
-    "text": "Depressurize the accumulators to zero and keep them discharged throughout the task"
-   },
-   {
-    "id": "B",
-    "text": "Ensure moving components of hydraulically powered systems, such as flight controls and landing gear, are clear of obstacles"
-   },
-   {
-    "id": "D",
-    "text": "Open all three service panels and leave them open while the systems are pressurized"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 29 - Hydraulics",
-    "topic": "5.3",
-    "locator": "TTM Module 1, ATA 29, p. 29-10",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The hydraulic safety practice is explicit: when pressurizing any of the hydraulic systems, ensure that moving components of hydraulically powered systems — landing gear and flight controls are the examples given — are clear of obstacles (and people).",
-   "whyOthersAreWrong": {
-    "A": "Lock pins are a gear-safety item for jacking and maintenance states; the pressurization rule is about clear movement paths for powered components.",
-    "C": "Accumulator servicing has its own procedures; it is not the stated pre-pressurization check.",
-    "D": "Panels are opened for servicing connections, not as a general condition before pressurizing."
-   }
+  {
+    "id": "FAM-A220-M05-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.3",
+    "tcTopicTitle": "Hydraulic Servicing",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.3",
+        "title": "Hydraulic Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before pressurizing any A220 hydraulic system for maintenance, the manual's key safety requirement is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remove all landing gear lock pins from the nose and main gears before applying pressure"
+      },
+      {
+        "id": "C",
+        "text": "Depressurize the accumulators to zero and keep them discharged throughout the task"
+      },
+      {
+        "id": "B",
+        "text": "Ensure moving components of hydraulically powered systems, such as flight controls and landing gear, are clear of obstacles"
+      },
+      {
+        "id": "D",
+        "text": "Open all three service panels and leave them open while the systems are pressurized"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 29 - Hydraulics",
+        "topic": "5.3",
+        "locator": "TTM Module 1, ATA 29",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The hydraulic safety practice is explicit: when pressurizing any of the hydraulic systems, ensure that moving components of hydraulically powered systems — landing gear and flight controls are the examples given — are clear of obstacles (and people).",
+      "whyOthersAreWrong": {
+        "A": "Lock pins are a gear-safety item for jacking and maintenance states; the pressurization rule is about clear movement paths for powered components.",
+        "C": "Accumulator servicing has its own procedures; it is not the stated pre-pressurization check.",
+        "D": "Panels are opened for servicing connections, not as a general condition before pressurizing."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "hydraulics",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "hydraulics",
-   "safety"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.4",
-  "tcTopicTitle": "Pneumatics From Zero: Bleed Air Sources",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.4",
-    "title": "Pneumatics From Zero: Bleed Air Sources"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Under normal conditions, from which engine compressor stage is bleed air extracted?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The 8th stage of the high-pressure compressor"
-   },
-   {
-    "id": "B",
-    "text": "The 4th stage of the high-pressure compressor"
-   },
-   {
-    "id": "C",
-    "text": "The low-pressure compressor"
-   },
-   {
-    "id": "D",
-    "text": "The fan"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 36 - Pneumatics",
-    "topic": "5.4",
-    "locator": "TTM Module 1, ATA 36, p. 36-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Engine bleed air comes from the high-pressure compressor. The 4th stage is the normal source; 8th-stage air is added only when 4th-stage supply is low or demand is high.",
-   "whyOthersAreWrong": {
-    "A": "The 8th stage is the supplementary source, admitted by the high-pressure valve when needed — not the normal source.",
-    "C": "Bleed air is taken from the high-pressure compressor, not the low-pressure compressor.",
-    "D": "Fan air is used to cool the bleed air in the precooler; it is not the bleed source."
-   }
+  {
+    "id": "FAM-A220-M05-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "Pneumatics From Zero: Bleed Air Sources",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.4",
+        "title": "Pneumatics From Zero: Bleed Air Sources"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Under normal conditions, from which engine compressor stage is bleed air extracted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 8th stage of the high-pressure compressor"
+      },
+      {
+        "id": "B",
+        "text": "The 4th stage of the high-pressure compressor"
+      },
+      {
+        "id": "C",
+        "text": "The low-pressure compressor"
+      },
+      {
+        "id": "D",
+        "text": "The fan"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 36 - Pneumatics",
+        "topic": "5.4",
+        "locator": "TTM Module 1, ATA 36",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Engine bleed air comes from the high-pressure compressor. The 4th stage is the normal source; 8th-stage air is added only when 4th-stage supply is low or demand is high.",
+      "whyOthersAreWrong": {
+        "A": "The 8th stage is the supplementary source, admitted by the high-pressure valve when needed — not the normal source.",
+        "C": "Bleed air is taken from the high-pressure compressor, not the low-pressure compressor.",
+        "D": "Fan air is used to cool the bleed air in the precooler; it is not the bleed source."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "pneumatics",
+      "bleed air"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "pneumatics",
-   "bleed air"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.4",
-  "tcTopicTitle": "Pneumatics From Zero: Bleed Air Sources",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.4",
-    "title": "Pneumatics From Zero: Bleed Air Sources"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On the ground, with no engines running, what is the DEFAULT source of bleed air for air conditioning and engine starting?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The APU"
-   },
-   {
-    "id": "A",
-    "text": "The high-pressure ground connection"
-   },
-   {
-    "id": "C",
-    "text": "The ram air turbine"
-   },
-   {
-    "id": "D",
-    "text": "The cross-bleed valve"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 36 - Pneumatics",
-    "topic": "5.4",
-    "locator": "TTM Module 1, ATA 36, p. 36-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "During normal ground operation the APU is the default bleed air source. It can start the engines and supply the environmental control system. External air through the ground connection is the alternative when the APU is not available.",
-   "whyOthersAreWrong": {
-    "A": "The ground connection is used to connect an external cart; it is an option, not the default source.",
-    "C": "The RAT is an emergency electrical/hydraulic source and provides no bleed air.",
-    "D": "The cross-bleed valve only joins the left and right systems; it is a path, not a source."
-   }
+  {
+    "id": "FAM-A220-M05-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "Pneumatics From Zero: Bleed Air Sources",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.4",
+        "title": "Pneumatics From Zero: Bleed Air Sources"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the ground, with no engines running, what is the DEFAULT source of bleed air for air conditioning and engine starting?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The APU"
+      },
+      {
+        "id": "A",
+        "text": "The high-pressure ground connection"
+      },
+      {
+        "id": "C",
+        "text": "The ram air turbine"
+      },
+      {
+        "id": "D",
+        "text": "The cross-bleed valve"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 36 - Pneumatics",
+        "topic": "5.4",
+        "locator": "TTM Module 1, ATA 36",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "During normal ground operation the APU is the default bleed air source. It can start the engines and supply the environmental control system. External air through the ground connection is the alternative when the APU is not available.",
+      "whyOthersAreWrong": {
+        "A": "The ground connection is used to connect an external cart; it is an option, not the default source.",
+        "C": "The RAT is an emergency electrical/hydraulic source and provides no bleed air.",
+        "D": "The cross-bleed valve only joins the left and right systems; it is a path, not a source."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "pneumatics",
+      "apu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "pneumatics",
-   "apu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.4",
-  "tcTopicTitle": "Pneumatics From Zero: Bleed Air Sources",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.4",
-    "title": "Pneumatics From Zero: Bleed Air Sources"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What does the pressure-regulating shutoff valve (PRSOV) do?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It cools the bleed air using fan air drawn through the precooler heat exchanger"
-   },
-   {
-    "id": "B",
-    "text": "It regulates the pressure of the air supplied to the bleed air system and can shut off the engine bleed supply"
-   },
-   {
-    "id": "C",
-    "text": "It detects bleed air leaks along the ducts and reports them to the crew alerting system"
-   },
-   {
-    "id": "D",
-    "text": "It joins the left and right bleed systems together through the cross-bleed manifold"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 36 - Pneumatics",
-    "topic": "5.4",
-    "locator": "TTM Module 1, ATA 36, p. 36-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The PRSOV regulates the pressure of the bleed air supplied from the engine and can shut the supply off. Cooling is done by the precooler and fan air valve; leak detection is BALODS; joining the two sides is the cross-bleed valve's job.",
-   "whyOthersAreWrong": {
-    "A": "Cooling is the precooler's job, controlled by the fan air valve.",
-    "C": "Leak and overheat detection belongs to BALODS, not the PRSOV.",
-    "D": "Joining left and right is the function of the cross-bleed valve (CBV)."
-   }
+  {
+    "id": "FAM-A220-M05-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.4",
+    "tcTopicTitle": "Pneumatics From Zero: Bleed Air Sources",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.4",
+        "title": "Pneumatics From Zero: Bleed Air Sources"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the pressure-regulating shutoff valve (PRSOV) do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cools the bleed air using fan air drawn through the precooler heat exchanger"
+      },
+      {
+        "id": "B",
+        "text": "It regulates the pressure of the air supplied to the bleed air system and can shut off the engine bleed supply"
+      },
+      {
+        "id": "C",
+        "text": "It detects bleed air leaks along the ducts and reports them to the crew alerting system"
+      },
+      {
+        "id": "D",
+        "text": "It joins the left and right bleed systems together through the cross-bleed manifold"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 36 - Pneumatics",
+        "topic": "5.4",
+        "locator": "TTM Module 1, ATA 36",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The PRSOV regulates the pressure of the bleed air supplied from the engine and can shut the supply off. Cooling is done by the precooler and fan air valve; leak detection is BALODS; joining the two sides is the cross-bleed valve's job.",
+      "whyOthersAreWrong": {
+        "A": "Cooling is the precooler's job, controlled by the fan air valve.",
+        "C": "Leak and overheat detection belongs to BALODS, not the PRSOV.",
+        "D": "Joining left and right is the function of the cross-bleed valve (CBV)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "pneumatics",
+      "bleed air"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "pneumatics",
-   "bleed air"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.5",
-  "tcTopicTitle": "Pneumatic Users and Ramp Cautions",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.5",
-    "title": "Pneumatic Users and Ramp Cautions"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which of these is NOT a user of bleed air on the A220?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Engine starting"
-   },
-   {
-    "id": "B",
-    "text": "Wing anti-ice system"
-   },
-   {
-    "id": "D",
-    "text": "Nosewheel steering"
-   },
-   {
-    "id": "C",
-    "text": "Fuel tank inerting system"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 36 - Pneumatics",
-    "topic": "5.5",
-    "locator": "TTM Module 1, ATA 36, p. 36-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Bleed air supplies the environmental control system, the wing anti-ice system, the fuel tank inerting system and engine starting. Nosewheel steering is a hydraulic user.",
-   "whyOthersAreWrong": {
-    "A": "Engine starting is a bleed air user — the air turbine starter is driven by bleed air.",
-    "B": "Wing anti-ice is heated by bleed air (engine bleed only).",
-    "C": "The FTIS makes nitrogen-enriched air from bleed air."
-   }
+  {
+    "id": "FAM-A220-M05-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.5",
+    "tcTopicTitle": "Pneumatic Users and Ramp Cautions",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.5",
+        "title": "Pneumatic Users and Ramp Cautions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which of these is NOT a user of bleed air on the A220?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engine starting"
+      },
+      {
+        "id": "B",
+        "text": "Wing anti-ice system"
+      },
+      {
+        "id": "D",
+        "text": "Nosewheel steering"
+      },
+      {
+        "id": "C",
+        "text": "Fuel tank inerting system"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 36 - Pneumatics",
+        "topic": "5.5",
+        "locator": "TTM Module 1, ATA 36",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed air supplies the environmental control system, the wing anti-ice system, the fuel tank inerting system and engine starting. Nosewheel steering is a hydraulic user.",
+      "whyOthersAreWrong": {
+        "A": "Engine starting is a bleed air user — the air turbine starter is driven by bleed air.",
+        "B": "Wing anti-ice is heated by bleed air (engine bleed only).",
+        "C": "The FTIS makes nitrogen-enriched air from bleed air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "pneumatics",
+      "users"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "pneumatics",
-   "users"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M05-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "05",
-  "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
-  "tcTopicCode": "5.5",
-  "tcTopicTitle": "Pneumatic Users and Ramp Cautions",
-  "topicPath": [
-   {
-    "code": "05",
-    "title": "A220 Familiarization - Hydraulics & Pneumatics"
-   },
-   {
-    "code": "5.5",
-    "title": "Pneumatic Users and Ramp Cautions"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A bleed air overheat is detected in one zone. What does the system do automatically?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It increases bleed pressure to clear the leak"
-   },
-   {
-    "id": "C",
-    "text": "It opens the cross-bleed valve to feed the leaking side"
-   },
-   {
-    "id": "B",
-    "text": "The IASCs isolate the affected area by closing the appropriate valves, and wing anti-ice is shut off on both sides"
-   },
-   {
-    "id": "D",
-    "text": "Nothing — the crew must find and isolate every leak manually"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 36 - Pneumatics",
-    "topic": "5.5",
-    "locator": "TTM Module 1, ATA 36, p. 36-8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "BALODS detection loops cover eight zones. On an overheat, the IASCs automatically isolate the affected area: bleed from the affected engine is isolated, cross-bleed is prevented, APU bleed is kept away from the leak, the affected pack is isolated — and wing anti-ice is shut off completely on both sides regardless of where the leak is.",
-   "whyOthersAreWrong": {
-    "A": "Feeding more pressure into a hot leak would make the overheat worse; the system isolates instead.",
-    "C": "The opposite happens: cross-bleed is prevented so good air cannot feed the leaking side.",
-    "D": "Isolation is automatic. The crew gets EICAS messages and the AIR synoptic, and the OMS records the leak location for troubleshooting."
-   }
-  },
-  "difficulty": 2,
-  "tags": [
-   "pneumatics",
-   "balods"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A220-M05-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "05",
+    "tcSectionTitle": "A220 Familiarization - Hydraulics & Pneumatics",
+    "tcTopicCode": "5.5",
+    "tcTopicTitle": "Pneumatic Users and Ramp Cautions",
+    "topicPath": [
+      {
+        "code": "05",
+        "title": "A220 Familiarization - Hydraulics & Pneumatics"
+      },
+      {
+        "code": "5.5",
+        "title": "Pneumatic Users and Ramp Cautions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A bleed air overheat is detected in one zone. What does the system do automatically?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases bleed pressure to clear the leak"
+      },
+      {
+        "id": "C",
+        "text": "It opens the cross-bleed valve to feed the leaking side"
+      },
+      {
+        "id": "B",
+        "text": "The IASCs isolate the affected area by closing the appropriate valves, and wing anti-ice is shut off on both sides"
+      },
+      {
+        "id": "D",
+        "text": "Nothing — the crew must find and isolate every leak manually"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 36 - Pneumatics",
+        "topic": "5.5",
+        "locator": "TTM Module 1, ATA 36",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "BALODS detection loops cover eight zones. On an overheat, the IASCs automatically isolate the affected area: bleed from the affected engine is isolated, cross-bleed is prevented, APU bleed is kept away from the leak, the affected pack is isolated — and wing anti-ice is shut off completely on both sides regardless of where the leak is.",
+      "whyOthersAreWrong": {
+        "A": "Feeding more pressure into a hot leak would make the overheat worse; the system isolates instead.",
+        "C": "The opposite happens: cross-bleed is prevented so good air cannot feed the leaking side.",
+        "D": "Isolation is automatic. The crew gets EICAS messages and the AIR synoptic, and the OMS records the leak location for troubleshooting."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "pneumatics",
+      "balods"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]

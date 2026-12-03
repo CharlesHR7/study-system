@@ -1,1143 +1,1143 @@
 [
- {
-  "id": "FAM-A320-M01-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.1",
-  "tcTopicTitle": "Indicating From Zero: Six Displays, Two Families",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.1",
-    "title": "Indicating From Zero: Six Displays, Two Families"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How many display units make up the A320 EFIS/ECAM display installation described in the source?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Four displays, all EFIS"
-   },
-   {
-    "id": "C",
-    "text": "Two displays, one per pilot"
-   },
-   {
-    "id": "A",
-    "text": "Six displays in two families: EFIS and ECAM"
-   },
-   {
-    "id": "D",
-    "text": "Eight displays including standby screens"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-60",
-    "topic": "1.1",
-    "locator": "Backbone p. 3",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The source structure is six displays grouped as EFIS (flight information) and ECAM (systems and warnings).",
-   "whyOthersAreWrong": {
-    "B": "Four understates the installation.",
-    "C": "Each pilot has EFIS, but ECAM adds the system displays.",
-    "D": "Eight is not the source figure."
-   }
+  {
+    "id": "FAM-A320-M01-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.1",
+    "tcTopicTitle": "Indicating From Zero: Six Displays, Two Families",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.1",
+        "title": "Indicating From Zero: Six Displays, Two Families"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How many display units make up the A320 EFIS/ECAM display installation described in the source?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Four displays, all EFIS"
+      },
+      {
+        "id": "C",
+        "text": "Two displays, one per pilot"
+      },
+      {
+        "id": "A",
+        "text": "Six displays in two families: EFIS and ECAM"
+      },
+      {
+        "id": "D",
+        "text": "Eight displays including standby screens"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-60",
+        "topic": "1.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The source structure is six displays grouped as EFIS (flight information) and ECAM (systems and warnings).",
+      "whyOthersAreWrong": {
+        "B": "Four understates the installation.",
+        "C": "Each pilot has EFIS, but ECAM adds the system displays.",
+        "D": "Eight is not the source figure."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "efis",
+      "ecam"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "efis",
-   "ecam"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.1",
-  "tcTopicTitle": "Indicating From Zero: Six Displays, Two Families",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.1",
-    "title": "Indicating From Zero: Six Displays, Two Families"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which computer normally feeds the captain's EFIS and both ECAM displays?",
-  "options": [
-   {
-    "id": "A",
-    "text": "DMC 2"
-   },
-   {
-    "id": "C",
-    "text": "DMC 3"
-   },
-   {
-    "id": "D",
-    "text": "The SDAC"
-   },
-   {
-    "id": "B",
-    "text": "DMC 1"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-60",
-    "topic": "1.1",
-    "locator": "Backbone p. 3",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "DMC 1 feeds captain EFIS plus both ECAMs; DMC 2 feeds the F/O EFIS; DMC 3 is the spare that can take over from DMC 1.",
-   "whyOthersAreWrong": {
-    "A": "DMC 2 feeds the first officer's EFIS.",
-    "C": "DMC 3 assumes DMC 1's role on failure; it is not the normal feed.",
-    "D": "The SDAC supplies data to the DMCs; it does not drive the displays."
-   }
+  {
+    "id": "FAM-A320-M01-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.1",
+    "tcTopicTitle": "Indicating From Zero: Six Displays, Two Families",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.1",
+        "title": "Indicating From Zero: Six Displays, Two Families"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which computer normally feeds the captain's EFIS and both ECAM displays?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DMC 2"
+      },
+      {
+        "id": "C",
+        "text": "DMC 3"
+      },
+      {
+        "id": "D",
+        "text": "The SDAC"
+      },
+      {
+        "id": "B",
+        "text": "DMC 1"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-60",
+        "topic": "1.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "DMC 1 feeds captain EFIS plus both ECAMs; DMC 2 feeds the F/O EFIS; DMC 3 is the spare that can take over from DMC 1.",
+      "whyOthersAreWrong": {
+        "A": "DMC 2 feeds the first officer's EFIS.",
+        "C": "DMC 3 assumes DMC 1's role on failure; it is not the normal feed.",
+        "D": "The SDAC supplies data to the DMCs; it does not drive the displays."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "dmc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "dmc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.1",
-  "tcTopicTitle": "Indicating From Zero: Six Displays, Two Families",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.1",
-    "title": "Indicating From Zero: Six Displays, Two Families"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is the SDAC's role?",
-  "options": [
-   {
-    "id": "C",
-    "text": "It concentrates system data, generates symbols and sends messages to the DMCs, including amber caution functions"
-   },
-   {
-    "id": "A",
-    "text": "It generates all red warnings, together with the master warning lights and sounds"
-   },
-   {
-    "id": "B",
-    "text": "It prints the post flight report, on paper, as soon as the aircraft lands"
-   },
-   {
-    "id": "D",
-    "text": "It tunes the radios, selecting the active and standby frequencies for the crew"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-60",
-    "topic": "1.1",
-    "locator": "Backbone p. 3",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The SDAC is the data concentrator and symbol generator feeding the DMCs, associated with amber failure functions.",
-   "whyOthersAreWrong": {
-    "A": "Red warning generation belongs to the FWC.",
-    "B": "Printing is a CFDS/PFR function on the ground.",
-    "D": "Radio tuning is RMP/AMU territory (ATA 23)."
-   }
+  {
+    "id": "FAM-A320-M01-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.1",
+    "tcTopicTitle": "Indicating From Zero: Six Displays, Two Families",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.1",
+        "title": "Indicating From Zero: Six Displays, Two Families"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the SDAC's role?",
+    "options": [
+      {
+        "id": "C",
+        "text": "It concentrates system data, generates symbols and sends messages to the DMCs, including amber caution functions"
+      },
+      {
+        "id": "A",
+        "text": "It generates all red warnings, together with the master warning lights and sounds"
+      },
+      {
+        "id": "B",
+        "text": "It prints the post flight report, on paper, as soon as the aircraft lands"
+      },
+      {
+        "id": "D",
+        "text": "It tunes the radios, selecting the active and standby frequencies for the crew"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-60",
+        "topic": "1.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The SDAC is the data concentrator and symbol generator feeding the DMCs, associated with amber failure functions.",
+      "whyOthersAreWrong": {
+        "A": "Red warning generation belongs to the FWC.",
+        "B": "Printing is a CFDS/PFR function on the ground.",
+        "D": "Radio tuning is RMP/AMU territory (ATA 23)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "sdac"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "sdac"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.1",
-  "tcTopicTitle": "Indicating From Zero: Six Displays, Two Families",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.1",
-    "title": "Indicating From Zero: Six Displays, Two Families"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which statement about the FWC is correct?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It handles local alerts only, with no connection to the central warning system"
-   },
-   {
-    "id": "D",
-    "text": "It generates warnings and sends them to the DMCs; local alerts are not part of the FWC"
-   },
-   {
-    "id": "B",
-    "text": "It is the same unit as the CFDIU, sharing its housing and its functions"
-   },
-   {
-    "id": "C",
-    "text": "It concentrates all system data and passes it on to the display units"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-60",
-    "topic": "1.1",
-    "locator": "Backbone p. 3",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Per the source, the FWC generates failures/warnings for the DMCs, and local alerts do not form part of the FWC function.",
-   "whyOthersAreWrong": {
-    "A": "Local alerts are explicitly outside the FWC.",
-    "B": "The CFDIU is the CFDS central unit, a different box.",
-    "C": "Data concentration is the SDAC's job."
-   }
+  {
+    "id": "FAM-A320-M01-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.1",
+    "tcTopicTitle": "Indicating From Zero: Six Displays, Two Families",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.1",
+        "title": "Indicating From Zero: Six Displays, Two Families"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which statement about the FWC is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It handles local alerts only, with no connection to the central warning system"
+      },
+      {
+        "id": "D",
+        "text": "It generates warnings and sends them to the DMCs; local alerts are not part of the FWC"
+      },
+      {
+        "id": "B",
+        "text": "It is the same unit as the CFDIU, sharing its housing and its functions"
+      },
+      {
+        "id": "C",
+        "text": "It concentrates all system data and passes it on to the display units"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-60",
+        "topic": "1.1",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Per the source, the FWC generates failures/warnings for the DMCs, and local alerts do not form part of the FWC function.",
+      "whyOthersAreWrong": {
+        "A": "Local alerts are explicitly outside the FWC.",
+        "B": "The CFDIU is the CFDS central unit, a different box.",
+        "C": "Data concentration is the SDAC's job."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "fwc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "fwc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.2",
-  "tcTopicTitle": "Three Levels of Alert",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.2",
-    "title": "Three Levels of Alert"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A Level 3 alert is presented as:",
-  "options": [
-   {
-    "id": "B",
-    "text": "An amber caution with no attention-getters"
-   },
-   {
-    "id": "A",
-    "text": "A red warning with master warning and aural alert"
-   },
-   {
-    "id": "C",
-    "text": "An amber caution with master caution"
-   },
-   {
-    "id": "D",
-    "text": "A white status message"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.2",
-    "locator": "Backbone p. 4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Level 3 is the highest crew alert level: red, master warning, sound, generated via the FWC.",
-   "whyOthersAreWrong": {
-    "B": "No attention-getters describes Level 1.",
-    "C": "Master caution with sound is Level 2.",
-    "D": "Status messages are not warning levels."
-   }
+  {
+    "id": "FAM-A320-M01-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.2",
+    "tcTopicTitle": "Three Levels of Alert",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.2",
+        "title": "Three Levels of Alert"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A Level 3 alert is presented as:",
+    "options": [
+      {
+        "id": "B",
+        "text": "An amber caution with no attention-getters"
+      },
+      {
+        "id": "A",
+        "text": "A red warning with master warning and aural alert"
+      },
+      {
+        "id": "C",
+        "text": "An amber caution with master caution"
+      },
+      {
+        "id": "D",
+        "text": "A white status message"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Level 3 is the highest crew alert level: red, master warning, sound, generated via the FWC.",
+      "whyOthersAreWrong": {
+        "B": "No attention-getters describes Level 1.",
+        "C": "Master caution with sound is Level 2.",
+        "D": "Status messages are not warning levels."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "alert-levels"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "alert-levels"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.2",
-  "tcTopicTitle": "Three Levels of Alert",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.2",
-    "title": "Three Levels of Alert"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A Level 1 alert differs from Level 2 because Level 1:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Is red, with master warning indications"
-   },
-   {
-    "id": "C",
-    "text": "Always grounds the aircraft before the next flight"
-   },
-   {
-    "id": "B",
-    "text": "Is an amber caution without the master caution indications"
-   },
-   {
-    "id": "D",
-    "text": "Appears only on the PFR after landing"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.2",
-    "locator": "Backbone p. 4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Level 1: amber caution, no master caution. Level 2 adds master caution and audio.",
-   "whyOthersAreWrong": {
-    "A": "Red is Level 3.",
-    "C": "Alert level alone does not ground an aircraft; class and MEL decide.",
-    "D": "Level is a flight deck presentation, not a report."
-   }
+  {
+    "id": "FAM-A320-M01-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.2",
+    "tcTopicTitle": "Three Levels of Alert",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.2",
+        "title": "Three Levels of Alert"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A Level 1 alert differs from Level 2 because Level 1:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is red, with master warning indications"
+      },
+      {
+        "id": "C",
+        "text": "Always grounds the aircraft before the next flight"
+      },
+      {
+        "id": "B",
+        "text": "Is an amber caution without the master caution indications"
+      },
+      {
+        "id": "D",
+        "text": "Appears only on the PFR after landing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Level 1: amber caution, no master caution. Level 2 adds master caution and audio.",
+      "whyOthersAreWrong": {
+        "A": "Red is Level 3.",
+        "C": "Alert level alone does not ground an aircraft; class and MEL decide.",
+        "D": "Level is a flight deck presentation, not a report."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "alert-levels"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "alert-levels"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.2",
-  "tcTopicTitle": "Three Levels of Alert",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.2",
-    "title": "Three Levels of Alert"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On ECAM, a PRIMARY failure is shown:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Underlined, because it affects nothing else"
-   },
-   {
-    "id": "C",
-    "text": "Boxed, because it affects other systems or computers"
-   },
-   {
-    "id": "B",
-    "text": "With an asterisk, as a secondary result"
-   },
-   {
-    "id": "D",
-    "text": "Only after engine shutdown"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.2",
-    "locator": "Backbone p. 4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Primary failures affect other systems/computers and are boxed. Independent failures are underlined; secondary failures carry an asterisk.",
-   "whyOthersAreWrong": {
-    "A": "Underlined marks an independent failure.",
-    "B": "Asterisk marks secondary failures.",
-    "D": "That timing describes class 2 maintenance presentation, not primary failure symbology."
-   }
+  {
+    "id": "FAM-A320-M01-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.2",
+    "tcTopicTitle": "Three Levels of Alert",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.2",
+        "title": "Three Levels of Alert"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On ECAM, a PRIMARY failure is shown:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Underlined, because it affects nothing else"
+      },
+      {
+        "id": "C",
+        "text": "Boxed, because it affects other systems or computers"
+      },
+      {
+        "id": "B",
+        "text": "With an asterisk, as a secondary result"
+      },
+      {
+        "id": "D",
+        "text": "Only after engine shutdown"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Primary failures affect other systems/computers and are boxed. Independent failures are underlined; secondary failures carry an asterisk.",
+      "whyOthersAreWrong": {
+        "A": "Underlined marks an independent failure.",
+        "B": "Asterisk marks secondary failures.",
+        "D": "That timing describes class 2 maintenance presentation, not primary failure symbology."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "failure-types"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "failure-types"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.2",
-  "tcTopicTitle": "Three Levels of Alert",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.2",
-    "title": "Three Levels of Alert"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A failure marked with an asterisk and its system page on ECAM is:",
-  "options": [
-   {
-    "id": "A",
-    "text": "An independent failure"
-   },
-   {
-    "id": "B",
-    "text": "A class 3 failure by definition"
-   },
-   {
-    "id": "C",
-    "text": "A local alert"
-   },
-   {
-    "id": "D",
-    "text": "A secondary failure resulting from a primary failure"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.2",
-    "locator": "Backbone p. 4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The asterisk marks the consequence side of a primary failure - the affected system page shown with the primary.",
-   "whyOthersAreWrong": {
-    "A": "Independent failures are underlined.",
-    "B": "Asterisk symbology is about failure type, not maintenance class.",
-    "C": "Local alerts are outside this ECAM failure symbology."
-   }
+  {
+    "id": "FAM-A320-M01-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.2",
+    "tcTopicTitle": "Three Levels of Alert",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.2",
+        "title": "Three Levels of Alert"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A failure marked with an asterisk and its system page on ECAM is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An independent failure"
+      },
+      {
+        "id": "B",
+        "text": "A class 3 failure by definition"
+      },
+      {
+        "id": "C",
+        "text": "A local alert"
+      },
+      {
+        "id": "D",
+        "text": "A secondary failure resulting from a primary failure"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.2",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The asterisk marks the consequence side of a primary failure - the affected system page shown with the primary.",
+      "whyOthersAreWrong": {
+        "A": "Independent failures are underlined.",
+        "B": "Asterisk symbology is about failure type, not maintenance class.",
+        "C": "Local alerts are outside this ECAM failure symbology."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "failure-types"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "failure-types"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.3",
-  "tcTopicTitle": "CFDS From Zero: The Aircraft Keeps a Diary",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.3",
-    "title": "CFDS From Zero: The Aircraft Keeps a Diary"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The CFDS is accessed by maintenance through:",
-  "options": [
-   {
-    "id": "B",
-    "text": "The FCU"
-   },
-   {
-    "id": "C",
-    "text": "The refuel panel"
-   },
-   {
-    "id": "D",
-    "text": "The RMP"
-   },
-   {
-    "id": "A",
-    "text": "The MCDU, via the CFDIU"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.3",
-    "locator": "Backbone p. 5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The CFDIU centralises fault data and is accessed via the MCDU.",
-   "whyOthersAreWrong": {
-    "B": "The FCU is the autoflight guidance panel.",
-    "C": "The refuel panel is ATA 28 servicing.",
-    "D": "The RMP tunes radios."
-   }
+  {
+    "id": "FAM-A320-M01-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.3",
+    "tcTopicTitle": "CFDS From Zero: The Aircraft Keeps a Diary",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.3",
+        "title": "CFDS From Zero: The Aircraft Keeps a Diary"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The CFDS is accessed by maintenance through:",
+    "options": [
+      {
+        "id": "B",
+        "text": "The FCU"
+      },
+      {
+        "id": "C",
+        "text": "The refuel panel"
+      },
+      {
+        "id": "D",
+        "text": "The RMP"
+      },
+      {
+        "id": "A",
+        "text": "The MCDU, via the CFDIU"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The CFDIU centralises fault data and is accessed via the MCDU.",
+      "whyOthersAreWrong": {
+        "B": "The FCU is the autoflight guidance panel.",
+        "C": "The refuel panel is ATA 28 servicing.",
+        "D": "The RMP tunes radios."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "cfds",
+      "mcdu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "cfds",
-   "mcdu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.3",
-  "tcTopicTitle": "CFDS From Zero: The Aircraft Keeps a Diary",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.3",
-    "title": "CFDS From Zero: The Aircraft Keeps a Diary"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A failure a computer detects within itself is called:",
-  "options": [
-   {
-    "id": "B",
-    "text": "An internal failure"
-   },
-   {
-    "id": "A",
-    "text": "An external failure"
-   },
-   {
-    "id": "C",
-    "text": "A secondary failure"
-   },
-   {
-    "id": "D",
-    "text": "A class 2 failure"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.3",
-    "locator": "Backbone p. 5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Internal = detected by its own BITE. External = reported because another computer/sensor caused it.",
-   "whyOthersAreWrong": {
-    "A": "External is the downstream report.",
-    "C": "Secondary is the ECAM failure-type vocabulary.",
-    "D": "Class is the maintenance action vocabulary."
-   }
+  {
+    "id": "FAM-A320-M01-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.3",
+    "tcTopicTitle": "CFDS From Zero: The Aircraft Keeps a Diary",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.3",
+        "title": "CFDS From Zero: The Aircraft Keeps a Diary"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A failure a computer detects within itself is called:",
+    "options": [
+      {
+        "id": "B",
+        "text": "An internal failure"
+      },
+      {
+        "id": "A",
+        "text": "An external failure"
+      },
+      {
+        "id": "C",
+        "text": "A secondary failure"
+      },
+      {
+        "id": "D",
+        "text": "A class 2 failure"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Internal = detected by its own BITE. External = reported because another computer/sensor caused it.",
+      "whyOthersAreWrong": {
+        "A": "External is the downstream report.",
+        "C": "Secondary is the ECAM failure-type vocabulary.",
+        "D": "Class is the maintenance action vocabulary."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "bite",
+      "cfds"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "bite",
-   "cfds"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.3",
-  "tcTopicTitle": "CFDS From Zero: The Aircraft Keeps a Diary",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.3",
-    "title": "CFDS From Zero: The Aircraft Keeps a Diary"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A Type 1 CFDS computer records failures for:",
-  "options": [
-   {
-    "id": "C",
-    "text": "The last 64 flight legs"
-   },
-   {
-    "id": "A",
-    "text": "Only the last leg"
-   },
-   {
-    "id": "B",
-    "text": "No legs - it records nothing"
-   },
-   {
-    "id": "D",
-    "text": "The last 10 days"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.3",
-    "locator": "Backbone p. 5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Type 1: 64 legs. Type 2: last leg only. Type 3: no recording.",
-   "whyOthersAreWrong": {
-    "A": "Last-leg-only is Type 2.",
-    "B": "No recording is Type 3.",
-    "D": "Ten days is the class 2 rectification interval, not a memory depth."
-   }
+  {
+    "id": "FAM-A320-M01-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.3",
+    "tcTopicTitle": "CFDS From Zero: The Aircraft Keeps a Diary",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.3",
+        "title": "CFDS From Zero: The Aircraft Keeps a Diary"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A Type 1 CFDS computer records failures for:",
+    "options": [
+      {
+        "id": "C",
+        "text": "The last 64 flight legs"
+      },
+      {
+        "id": "A",
+        "text": "Only the last leg"
+      },
+      {
+        "id": "B",
+        "text": "No legs - it records nothing"
+      },
+      {
+        "id": "D",
+        "text": "The last 10 days"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Type 1: 64 legs. Type 2: last leg only. Type 3: no recording.",
+      "whyOthersAreWrong": {
+        "A": "Last-leg-only is Type 2.",
+        "B": "No recording is Type 3.",
+        "D": "Ten days is the class 2 rectification interval, not a memory depth."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "cfds",
+      "types"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "cfds",
-   "types"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.3",
-  "tcTopicTitle": "CFDS From Zero: The Aircraft Keeps a Diary",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.3",
-    "title": "CFDS From Zero: The Aircraft Keeps a Diary"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A Type 3 CFDS computer:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Records 64 legs"
-   },
-   {
-    "id": "D",
-    "text": "Does not record failures"
-   },
-   {
-    "id": "B",
-    "text": "Prints the PFR"
-   },
-   {
-    "id": "C",
-    "text": "Generates ECAM warnings"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.3",
-    "locator": "Backbone p. 5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Type 3 systems have no failure memorisation in the refreshment source's classification.",
-   "whyOthersAreWrong": {
-    "A": "64 legs is Type 1.",
-    "B": "The PFR is a CFDIU product.",
-    "C": "Warning generation is FWC work."
-   }
+  {
+    "id": "FAM-A320-M01-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.3",
+    "tcTopicTitle": "CFDS From Zero: The Aircraft Keeps a Diary",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.3",
+        "title": "CFDS From Zero: The Aircraft Keeps a Diary"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A Type 3 CFDS computer:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Records 64 legs"
+      },
+      {
+        "id": "D",
+        "text": "Does not record failures"
+      },
+      {
+        "id": "B",
+        "text": "Prints the PFR"
+      },
+      {
+        "id": "C",
+        "text": "Generates ECAM warnings"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.3",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Type 3 systems have no failure memorisation in the refreshment source's classification.",
+      "whyOthersAreWrong": {
+        "A": "64 legs is Type 1.",
+        "B": "The PFR is a CFDIU product.",
+        "C": "Warning generation is FWC work."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "cfds",
+      "types"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "cfds",
-   "types"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.4",
-  "tcTopicTitle": "Failure Classes and the Post Flight Report",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.4",
-    "title": "Failure Classes and the Post Flight Report"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which CFDS failure class is the go/no-go class under the MEL?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Class 2"
-   },
-   {
-    "id": "C",
-    "text": "Class 3"
-   },
-   {
-    "id": "D",
-    "text": "All classes"
-   },
-   {
-    "id": "A",
-    "text": "Class 1"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.4",
-    "locator": "Backbone p. 5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Class 1 is the most critical, appears on the PFR and upper ECAM, and dispatch is decided under the MEL.",
-   "whyOthersAreWrong": {
-    "B": "Class 2 is always dispatchable under the MEL.",
-    "C": "Class 3 is monitored and not on the PFR.",
-    "D": "Only class 1 carries the go/no-go decision."
-   }
+  {
+    "id": "FAM-A320-M01-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.4",
+    "tcTopicTitle": "Failure Classes and the Post Flight Report",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.4",
+        "title": "Failure Classes and the Post Flight Report"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which CFDS failure class is the go/no-go class under the MEL?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Class 2"
+      },
+      {
+        "id": "C",
+        "text": "Class 3"
+      },
+      {
+        "id": "D",
+        "text": "All classes"
+      },
+      {
+        "id": "A",
+        "text": "Class 1"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Class 1 is the most critical, appears on the PFR and upper ECAM, and dispatch is decided under the MEL.",
+      "whyOthersAreWrong": {
+        "B": "Class 2 is always dispatchable under the MEL.",
+        "C": "Class 3 is monitored and not on the PFR.",
+        "D": "Only class 1 carries the go/no-go decision."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "failure-classes"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "failure-classes"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.4",
-  "tcTopicTitle": "Failure Classes and the Post Flight Report",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.4",
-    "title": "Failure Classes and the Post Flight Report"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Class 2 failures are presented to maintenance:",
-  "options": [
-   {
-    "id": "A",
-    "text": "In flight on the upper ECAM, as soon as the failure occurs"
-   },
-   {
-    "id": "C",
-    "text": "Nowhere - they are not recorded, reported or shown anywhere"
-   },
-   {
-    "id": "B",
-    "text": "After engine shutdown, in the lower ECAM maintenance status, and on the PFR"
-   },
-   {
-    "id": "D",
-    "text": "Only verbally by the crew, with nothing written down at all"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.4",
-    "locator": "Backbone p. 5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Class 2 appears after shutdown, shows in lower ECAM maintenance status, and is printed on the PFR.",
-   "whyOthersAreWrong": {
-    "A": "Upper ECAM in flight is class 1 territory.",
-    "C": "Class 2 is recorded and reported.",
-    "D": "The PFR, not verbal reports, is the record."
-   }
+  {
+    "id": "FAM-A320-M01-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.4",
+    "tcTopicTitle": "Failure Classes and the Post Flight Report",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.4",
+        "title": "Failure Classes and the Post Flight Report"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Class 2 failures are presented to maintenance:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In flight on the upper ECAM, as soon as the failure occurs"
+      },
+      {
+        "id": "C",
+        "text": "Nowhere - they are not recorded, reported or shown anywhere"
+      },
+      {
+        "id": "B",
+        "text": "After engine shutdown, in the lower ECAM maintenance status, and on the PFR"
+      },
+      {
+        "id": "D",
+        "text": "Only verbally by the crew, with nothing written down at all"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Class 2 appears after shutdown, shows in lower ECAM maintenance status, and is printed on the PFR.",
+      "whyOthersAreWrong": {
+        "A": "Upper ECAM in flight is class 1 territory.",
+        "C": "Class 2 is recorded and reported.",
+        "D": "The PFR, not verbal reports, is the record."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "failure-classes"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "failure-classes"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.4",
-  "tcTopicTitle": "Failure Classes and the Post Flight Report",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.4",
-    "title": "Failure Classes and the Post Flight Report"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Class 3 items differ from class 1 and 2 because they:",
-  "options": [
-   {
-    "id": "C",
-    "text": "Do not appear on the Post Flight Report and must be monitored"
-   },
-   {
-    "id": "A",
-    "text": "Must be fixed before departure, whatever the MEL may allow"
-   },
-   {
-    "id": "B",
-    "text": "Are always red warnings presented to the crew"
-   },
-   {
-    "id": "D",
-    "text": "Appear on the upper ECAM, in flight, like class 1 failures"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.4",
-    "locator": "Backbone p. 5",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Class 3: monitored, may derive from class 1/2 items, and absent from the PFR.",
-   "whyOthersAreWrong": {
-    "A": "Pre-departure rectification is class 1/MEL thinking.",
-    "B": "Colour belongs to alert levels, not classes.",
-    "D": "Upper ECAM presentation is class 1."
-   }
+  {
+    "id": "FAM-A320-M01-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.4",
+    "tcTopicTitle": "Failure Classes and the Post Flight Report",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.4",
+        "title": "Failure Classes and the Post Flight Report"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Class 3 items differ from class 1 and 2 because they:",
+    "options": [
+      {
+        "id": "C",
+        "text": "Do not appear on the Post Flight Report and must be monitored"
+      },
+      {
+        "id": "A",
+        "text": "Must be fixed before departure, whatever the MEL may allow"
+      },
+      {
+        "id": "B",
+        "text": "Are always red warnings presented to the crew"
+      },
+      {
+        "id": "D",
+        "text": "Appear on the upper ECAM, in flight, like class 1 failures"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Class 3: monitored, may derive from class 1/2 items, and absent from the PFR.",
+      "whyOthersAreWrong": {
+        "A": "Pre-departure rectification is class 1/MEL thinking.",
+        "B": "Colour belongs to alert levels, not classes.",
+        "D": "Upper ECAM presentation is class 1."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "failure-classes"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "failure-classes"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.4",
-  "tcTopicTitle": "Failure Classes and the Post Flight Report",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.4",
-    "title": "Failure Classes and the Post Flight Report"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why can the PFR print function only help you on the ground?",
-  "options": [
-   {
-    "id": "D",
-    "text": "The PFR is produced/printed on the ground from the recorded leg reports"
-   },
-   {
-    "id": "A",
-    "text": "The CFDS does not work in flight, so nothing is recorded airborne"
-   },
-   {
-    "id": "B",
-    "text": "The printer is removed in flight and only refitted on the ground"
-   },
-   {
-    "id": "C",
-    "text": "PFR data is deleted at take-off, so nothing remains to be printed"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-32",
-    "topic": "1.4",
-    "locator": "Backbone p. 6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The CFDS records in flight; the Post Flight Report print function is a ground function, which is why the transit starts with reading it.",
-   "whyOthersAreWrong": {
-    "A": "The CFDS operates in normal mode in flight.",
-    "B": "The printer stays installed; the report is a ground product.",
-    "C": "Data is retained - that is the point of the last-leg reports."
-   }
+  {
+    "id": "FAM-A320-M01-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.4",
+    "tcTopicTitle": "Failure Classes and the Post Flight Report",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.4",
+        "title": "Failure Classes and the Post Flight Report"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why can the PFR print function only help you on the ground?",
+    "options": [
+      {
+        "id": "D",
+        "text": "The PFR is produced/printed on the ground from the recorded leg reports"
+      },
+      {
+        "id": "A",
+        "text": "The CFDS does not work in flight, so nothing is recorded airborne"
+      },
+      {
+        "id": "B",
+        "text": "The printer is removed in flight and only refitted on the ground"
+      },
+      {
+        "id": "C",
+        "text": "PFR data is deleted at take-off, so nothing remains to be printed"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-32",
+        "topic": "1.4",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The CFDS records in flight; the Post Flight Report print function is a ground function, which is why the transit starts with reading it.",
+      "whyOthersAreWrong": {
+        "A": "The CFDS operates in normal mode in flight.",
+        "B": "The printer stays installed; the report is a ground product.",
+        "C": "Data is retained - that is the point of the last-leg reports."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "pfr"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "pfr"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-017",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.5",
-  "tcTopicTitle": "Crew Levels Versus Maintenance Classes",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.5",
-    "title": "Crew Levels Versus Maintenance Classes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A pilot says 'we had a Level 2 caution'. For the tech log, you still need:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Nothing else - level 2 is the write-up"
-   },
-   {
-    "id": "A",
-    "text": "The maintenance failure class from the CFDS"
-   },
-   {
-    "id": "C",
-    "text": "The colour of the message only"
-   },
-   {
-    "id": "D",
-    "text": "A new PFR printed in flight"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31",
-    "topic": "1.5",
-    "locator": "Backbone pp. 4-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Level tells you presentation; class tells maintenance what to do. The write-up needs the class (and MEL reference where applicable).",
-   "whyOthersAreWrong": {
-    "B": "Level and class are different systems.",
-    "C": "Colour is part of the level, not the action.",
-    "D": "The PFR is printed on the ground."
-   }
+  {
+    "id": "FAM-A320-M01-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.5",
+    "tcTopicTitle": "Crew Levels Versus Maintenance Classes",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.5",
+        "title": "Crew Levels Versus Maintenance Classes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pilot says 'we had a Level 2 caution'. For the tech log, you still need:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Nothing else - level 2 is the write-up"
+      },
+      {
+        "id": "A",
+        "text": "The maintenance failure class from the CFDS"
+      },
+      {
+        "id": "C",
+        "text": "The colour of the message only"
+      },
+      {
+        "id": "D",
+        "text": "A new PFR printed in flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31",
+        "topic": "1.5",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Level tells you presentation; class tells maintenance what to do. The write-up needs the class (and MEL reference where applicable).",
+      "whyOthersAreWrong": {
+        "B": "Level and class are different systems.",
+        "C": "Colour is part of the level, not the action.",
+        "D": "The PFR is printed on the ground."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "levels",
+      "classes"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "levels",
-   "classes"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A320-M01-018",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A320",
-  "tcSectionCode": "01",
-  "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
-  "tcTopicCode": "1.5",
-  "tcTopicTitle": "Crew Levels Versus Maintenance Classes",
-  "topicPath": [
-   {
-    "code": "01",
-    "title": "A320 Familiarization - Indicating and ECAM"
-   },
-   {
-    "code": "1.5",
-    "title": "Crew Levels Versus Maintenance Classes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "DMC 3's normal value to the operation is that it:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Feeds the F/O displays in normal operation"
-   },
-   {
-    "id": "C",
-    "text": "Generates amber cautions"
-   },
-   {
-    "id": "B",
-    "text": "Takes over the display generation if DMC 1 fails"
-   },
-   {
-    "id": "D",
-    "text": "Concentrates system data"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
-    "area": "ATA 31-60",
-    "topic": "1.5",
-    "locator": "Backbone p. 3",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "DMC 3 is the reversionary DMC for DMC 1's loads (captain EFIS + ECAMs).",
-   "whyOthersAreWrong": {
-    "A": "That is DMC 2's job.",
-    "C": "Amber symbology is associated with the SDAC.",
-    "D": "Concentration is the SDAC."
-   }
-  },
-  "difficulty": 3,
-  "tags": [
-   "dmc",
-   "reversion"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A320-M01-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A320",
+    "tcSectionCode": "01",
+    "tcSectionTitle": "A320 Familiarization - Indicating and ECAM",
+    "tcTopicCode": "1.5",
+    "tcTopicTitle": "Crew Levels Versus Maintenance Classes",
+    "topicPath": [
+      {
+        "code": "01",
+        "title": "A320 Familiarization - Indicating and ECAM"
+      },
+      {
+        "code": "1.5",
+        "title": "Crew Levels Versus Maintenance Classes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "DMC 3's normal value to the operation is that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Feeds the F/O displays in normal operation"
+      },
+      {
+        "id": "C",
+        "text": "Generates amber cautions"
+      },
+      {
+        "id": "B",
+        "text": "Takes over the display generation if DMC 1 fails"
+      },
+      {
+        "id": "D",
+        "text": "Concentrates system data"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Ramp and Transit Refreshment Airbus A320 (UniAzul, Aug 2016)",
+        "area": "ATA 31-60",
+        "topic": "1.5",
+        "locator": "Backbone",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "DMC 3 is the reversionary DMC for DMC 1's loads (captain EFIS + ECAMs).",
+      "whyOthersAreWrong": {
+        "A": "That is DMC 2's job.",
+        "C": "Amber symbology is associated with the SDAC.",
+        "D": "Concentration is the SDAC."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "dmc",
+      "reversion"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]

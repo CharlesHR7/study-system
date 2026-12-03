@@ -1,1413 +1,1413 @@
 [
- {
-  "id": "FAM-A220-M07-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.1",
-  "tcTopicTitle": "The Geared Turbofan From Zero",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.1",
-    "title": "The Geared Turbofan From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On the PW1500G, what does a bypass ratio of 12:1 mean?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The fan turns 12 times for every 1 turn of the core"
-   },
-   {
-    "id": "B",
-    "text": "For every 1 part of air through the core, about 12 parts go around it"
-   },
-   {
-    "id": "C",
-    "text": "Fuel flow is 12 times lower than on older engines"
-   },
-   {
-    "id": "D",
-    "text": "The engine produces 12 times more thrust than it weighs"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 71 - Power Plant",
-    "topic": "7.1",
-    "locator": "TTM Module 1, ATA 71, p. 71-7",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Bypass ratio compares the air that flows around the core with the air that flows through it. At 12:1, about twelve parts of air are pushed back by the fan for every one part that passes through the compressors, combustor and turbines.",
-   "whyOthersAreWrong": {
-    "A": "Fan speed is set by the gearbox ratio (about 3:1), not by the bypass ratio.",
-    "C": "Bypass ratio does not express a fuel-flow comparison between engines.",
-    "D": "That would be a thrust-to-weight idea; bypass ratio is about airflow split, not thrust versus weight."
-   }
+  {
+    "id": "FAM-A220-M07-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "The Geared Turbofan From Zero",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.1",
+        "title": "The Geared Turbofan From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the PW1500G, what does a bypass ratio of 12:1 mean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The fan turns 12 times for every 1 turn of the core"
+      },
+      {
+        "id": "B",
+        "text": "For every 1 part of air through the core, about 12 parts go around it"
+      },
+      {
+        "id": "C",
+        "text": "Fuel flow is 12 times lower than on older engines"
+      },
+      {
+        "id": "D",
+        "text": "The engine produces 12 times more thrust than it weighs"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 71 - Power Plant",
+        "topic": "7.1",
+        "locator": "TTM Module 1, ATA 71",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Bypass ratio compares the air that flows around the core with the air that flows through it. At 12:1, about twelve parts of air are pushed back by the fan for every one part that passes through the compressors, combustor and turbines.",
+      "whyOthersAreWrong": {
+        "A": "Fan speed is set by the gearbox ratio (about 3:1), not by the bypass ratio.",
+        "C": "Bypass ratio does not express a fuel-flow comparison between engines.",
+        "D": "That would be a thrust-to-weight idea; bypass ratio is about airflow split, not thrust versus weight."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "engine",
+      "bypass"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "engine",
-   "bypass"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.1",
-  "tcTopicTitle": "The Geared Turbofan From Zero",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.1",
-    "title": "The Geared Turbofan From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is the job of the fan drive gear system (FDGS) on the PW1500G?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It drives the engine accessories on the main gearbox"
-   },
-   {
-    "id": "B",
-    "text": "It reverses the fan airflow for reverse thrust"
-   },
-   {
-    "id": "D",
-    "text": "It speeds the fan up to match the high-pressure spool"
-   },
-   {
-    "id": "C",
-    "text": "It slows the fan to about one third of the low-pressure spool speed"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 72 - Engine",
-    "topic": "7.1",
-    "locator": "TTM Module 1, ATA 72, p. 72-8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The FDGS is a reduction gearbox between the low-pressure spool and the fan. It lets the fan turn at roughly one third of the spool speed, so a large fan can turn slowly and efficiently while the core machinery turns fast.",
-   "whyOthersAreWrong": {
-    "A": "Accessories are driven by the main gearbox off the high-pressure spool, not by the FDGS.",
-    "B": "Reverse thrust comes from the thrust reverser sleeves and blocker doors, not from the fan gearbox.",
-    "D": "The gearbox reduces fan speed; it never raises the fan to high-pressure spool speed."
-   }
+  {
+    "id": "FAM-A220-M07-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "The Geared Turbofan From Zero",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.1",
+        "title": "The Geared Turbofan From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the job of the fan drive gear system (FDGS) on the PW1500G?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It drives the engine accessories on the main gearbox"
+      },
+      {
+        "id": "B",
+        "text": "It reverses the fan airflow for reverse thrust"
+      },
+      {
+        "id": "D",
+        "text": "It speeds the fan up to match the high-pressure spool"
+      },
+      {
+        "id": "C",
+        "text": "It slows the fan to about one third of the low-pressure spool speed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 72 - Engine",
+        "topic": "7.1",
+        "locator": "TTM Module 1, ATA 72",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The FDGS is a reduction gearbox between the low-pressure spool and the fan. It lets the fan turn at roughly one third of the spool speed, so a large fan can turn slowly and efficiently while the core machinery turns fast.",
+      "whyOthersAreWrong": {
+        "A": "Accessories are driven by the main gearbox off the high-pressure spool, not by the FDGS.",
+        "B": "Reverse thrust comes from the thrust reverser sleeves and blocker doors, not from the fan gearbox.",
+        "D": "The gearbox reduces fan speed; it never raises the fan to high-pressure spool speed."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "engine",
+      "gearbox"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "engine",
-   "gearbox"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.1",
-  "tcTopicTitle": "The Geared Turbofan From Zero",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.1",
-    "title": "The Geared Turbofan From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which pairing of compressor and turbine forms the high-pressure spool (N2)?",
-  "options": [
-   {
-    "id": "A",
-    "text": "HPC and LPT"
-   },
-   {
-    "id": "B",
-    "text": "LPC and LPT"
-   },
-   {
-    "id": "D",
-    "text": "HPC and HPT"
-   },
-   {
-    "id": "C",
-    "text": "Fan and LPT"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 72 - Engine",
-    "topic": "7.1",
-    "locator": "TTM Module 1, ATA 72, p. 72-8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The high-pressure spool joins the high-pressure compressor (HPC) to the high-pressure turbine (HPT) on one shaft. It is the faster, inner spool, and its speed is shown as N2.",
-   "whyOthersAreWrong": {
-    "A": "The HPC belongs with the HPT; the LPT belongs to the low-pressure spool.",
-    "B": "The LPC and LPT form the low-pressure spool, shown as N1.",
-    "C": "The fan is driven through the FDGS from the low-pressure spool; it is not paired with the LPT as a spool."
-   }
+  {
+    "id": "FAM-A220-M07-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.1",
+    "tcTopicTitle": "The Geared Turbofan From Zero",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.1",
+        "title": "The Geared Turbofan From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which pairing of compressor and turbine forms the high-pressure spool (N2)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HPC and LPT"
+      },
+      {
+        "id": "B",
+        "text": "LPC and LPT"
+      },
+      {
+        "id": "D",
+        "text": "HPC and HPT"
+      },
+      {
+        "id": "C",
+        "text": "Fan and LPT"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 72 - Engine",
+        "topic": "7.1",
+        "locator": "TTM Module 1, ATA 72",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The high-pressure spool joins the high-pressure compressor (HPC) to the high-pressure turbine (HPT) on one shaft. It is the faster, inner spool, and its speed is shown as N2.",
+      "whyOthersAreWrong": {
+        "A": "The HPC belongs with the HPT; the LPT belongs to the low-pressure spool.",
+        "B": "The LPC and LPT form the low-pressure spool, shown as N1.",
+        "C": "The fan is driven through the FDGS from the low-pressure spool; it is not paired with the LPT as a spool."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "engine",
+      "spools"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "engine",
-   "spools"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.2",
-  "tcTopicTitle": "Engine Modules and Nacelle",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.2",
-    "title": "Engine Modules and Nacelle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "From front to back, which is the correct order of the main engine sections?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Combustor, fan, HPC, LPC, HPT, LPT"
-   },
-   {
-    "id": "A",
-    "text": "Fan, LPC, HPC, combustor, HPT, LPT"
-   },
-   {
-    "id": "C",
-    "text": "Fan, LPC, combustor, HPC, LPT, HPT"
-   },
-   {
-    "id": "D",
-    "text": "Fan, HPC, LPC, combustor, LPT, HPT"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 72 - Engine",
-    "topic": "7.2",
-    "locator": "TTM Module 1, ATA 72, p. 72-8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Air flows through the fan, is compressed first by the 3-stage LPC and then by the 8-stage HPC, burns in the combustor, then gives up energy first to the 2-stage HPT and finally to the 3-stage LPT before leaving through the exhaust.",
-   "whyOthersAreWrong": {
-    "B": "The combustor sits between the compressors and the turbines, not at the front of the engine.",
-    "C": "The HPC must compress the air before the combustor; combustion cannot happen before compression is complete.",
-    "D": "The LPC comes before the HPC, and the HPT comes before the LPT."
-   }
+  {
+    "id": "FAM-A220-M07-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "Engine Modules and Nacelle",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.2",
+        "title": "Engine Modules and Nacelle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "From front to back, which is the correct order of the main engine sections?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Combustor, fan, HPC, LPC, HPT, LPT"
+      },
+      {
+        "id": "A",
+        "text": "Fan, LPC, HPC, combustor, HPT, LPT"
+      },
+      {
+        "id": "C",
+        "text": "Fan, LPC, combustor, HPC, LPT, HPT"
+      },
+      {
+        "id": "D",
+        "text": "Fan, HPC, LPC, combustor, LPT, HPT"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 72 - Engine",
+        "topic": "7.2",
+        "locator": "TTM Module 1, ATA 72",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Air flows through the fan, is compressed first by the 3-stage LPC and then by the 8-stage HPC, burns in the combustor, then gives up energy first to the 2-stage HPT and finally to the 3-stage LPT before leaving through the exhaust.",
+      "whyOthersAreWrong": {
+        "B": "The combustor sits between the compressors and the turbines, not at the front of the engine.",
+        "C": "The HPC must compress the air before the combustor; combustion cannot happen before compression is complete.",
+        "D": "The LPC comes before the HPC, and the HPT comes before the LPT."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "engine",
+      "modules"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "engine",
-   "modules"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.2",
-  "tcTopicTitle": "Engine Modules and Nacelle",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.2",
-    "title": "Engine Modules and Nacelle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What does the power door operating system (PDOS) do?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It opens the fan cowls during every engine start"
-   },
-   {
-    "id": "B",
-    "text": "It opens the thrust reverser doors for maintenance access"
-   },
-   {
-    "id": "C",
-    "text": "It deploys the thrust reversers in flight for speed control"
-   },
-   {
-    "id": "D",
-    "text": "It powers the passenger doors during a turnaround"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 71 - Power Plant",
-    "topic": "7.2",
-    "locator": "TTM Module 1, ATA 71, p. 71-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The PDOS is a self-contained door opening system used to open the thrust reverser doors so maintenance can access the engine. It is a ground maintenance function.",
-   "whyOthersAreWrong": {
-    "A": "Fan cowls are latched cowls opened by hand procedures; the PDOS works on the reverser doors.",
-    "C": "Thrust reversers deploy only on the ground after touchdown, through the normal reverser actuation system — and never as an in-flight speed brake.",
-    "D": "Passenger doors are unrelated to the powerplant; the PDOS belongs to the nacelle."
-   }
+  {
+    "id": "FAM-A220-M07-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "Engine Modules and Nacelle",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.2",
+        "title": "Engine Modules and Nacelle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the power door operating system (PDOS) do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It opens the fan cowls during every engine start"
+      },
+      {
+        "id": "B",
+        "text": "It opens the thrust reverser doors for maintenance access"
+      },
+      {
+        "id": "C",
+        "text": "It deploys the thrust reversers in flight for speed control"
+      },
+      {
+        "id": "D",
+        "text": "It powers the passenger doors during a turnaround"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 71 - Power Plant",
+        "topic": "7.2",
+        "locator": "TTM Module 1, ATA 71",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The PDOS is a self-contained door opening system used to open the thrust reverser doors so maintenance can access the engine. It is a ground maintenance function.",
+      "whyOthersAreWrong": {
+        "A": "Fan cowls are latched cowls opened by hand procedures; the PDOS works on the reverser doors.",
+        "C": "Thrust reversers deploy only on the ground after touchdown, through the normal reverser actuation system — and never as an in-flight speed brake.",
+        "D": "Passenger doors are unrelated to the powerplant; the PDOS belongs to the nacelle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "nacelle",
+      "access"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "nacelle",
-   "access"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.2",
-  "tcTopicTitle": "Engine Modules and Nacelle",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.2",
-    "title": "Engine Modules and Nacelle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A mechanic must explain why the pylon matters beyond 'holding the engine'. Which answer is complete?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It only transfers loads; all lines run outside the pylon for cooling"
-   },
-   {
-    "id": "B",
-    "text": "It contains the engine oil tank and the FADEC computers"
-   },
-   {
-    "id": "D",
-    "text": "It is mainly an aerodynamic fairing with no structural role"
-   },
-   {
-    "id": "C",
-    "text": "It transfers engine loads into the wing, routes fuel, air, electrical and hydraulic lines, and has fireproofing in critical areas"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 71 - Power Plant",
-    "topic": "7.2",
-    "locator": "TTM Module 1, ATA 71, p. 71-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The pylon is structure and systems bridge at once: the engine mounts attach to it and it passes operational loads to the wing, it provides routing for fluid, electrical and air systems between aircraft and engine, and it incorporates fireproofing in critical areas between wing and engine.",
-   "whyOthersAreWrong": {
-    "A": "The lines do run through the pylon — routing them is one of its stated jobs.",
-    "B": "The oil tank is mounted on the engine itself, and the EEC is an engine-mounted unit; neither lives in the pylon.",
-    "D": "The pylon is primary structure carrying the engine loads into the wing, not just a fairing."
-   }
+  {
+    "id": "FAM-A220-M07-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.2",
+    "tcTopicTitle": "Engine Modules and Nacelle",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.2",
+        "title": "Engine Modules and Nacelle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A mechanic must explain why the pylon matters beyond 'holding the engine'. Which answer is complete?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It only transfers loads; all lines run outside the pylon for cooling"
+      },
+      {
+        "id": "B",
+        "text": "It contains the engine oil tank and the FADEC computers"
+      },
+      {
+        "id": "D",
+        "text": "It is mainly an aerodynamic fairing with no structural role"
+      },
+      {
+        "id": "C",
+        "text": "It transfers engine loads into the wing, routes fuel, air, electrical and hydraulic lines, and has fireproofing in critical areas"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 71 - Power Plant",
+        "topic": "7.2",
+        "locator": "TTM Module 1, ATA 71",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The pylon is structure and systems bridge at once: the engine mounts attach to it and it passes operational loads to the wing, it provides routing for fluid, electrical and air systems between aircraft and engine, and it incorporates fireproofing in critical areas between wing and engine.",
+      "whyOthersAreWrong": {
+        "A": "The lines do run through the pylon — routing them is one of its stated jobs.",
+        "B": "The oil tank is mounted on the engine itself, and the EEC is an engine-mounted unit; neither lives in the pylon.",
+        "D": "The pylon is primary structure carrying the engine loads into the wing, not just a fairing."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "pylon",
+      "structure"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "pylon",
-   "structure"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.3",
-  "tcTopicTitle": "Fuel and Control: FADEC at Fam Level",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.3",
-    "title": "Fuel and Control: FADEC at Fam Level"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What does FADEC stand for, and what is its heart called?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Flight deck engine control; its computer is the TQA"
-   },
-   {
-    "id": "B",
-    "text": "Full automatic dual engine controller; its computer is the DSU"
-   },
-   {
-    "id": "D",
-    "text": "Full authority digital engine control; its computer is the EEC"
-   },
-   {
-    "id": "C",
-    "text": "Fuel and data electronic computer; its computer is the IFPC"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 73 - Engine Fuel and Control",
-    "topic": "7.3",
-    "locator": "TTM Module 1, ATA 73, p. 73-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "FADEC is the full authority digital engine control system. Its heart is the electronic engine control (EEC), a dual-channel computer — either channel alone can control the engine.",
-   "whyOthersAreWrong": {
-    "A": "The TQA is the throttle quadrant — the levers that send commands to the EEC, not the computer itself.",
-    "B": "The DSU is a data storage plug holding engine identity and history, not the control computer.",
-    "C": "The IFPC is the fuel pump and metering unit that FADEC commands; it is not the control computer."
-   }
+  {
+    "id": "FAM-A220-M07-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "Fuel and Control: FADEC at Fam Level",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.3",
+        "title": "Fuel and Control: FADEC at Fam Level"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does FADEC stand for, and what is its heart called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flight deck engine control; its computer is the TQA"
+      },
+      {
+        "id": "B",
+        "text": "Full automatic dual engine controller; its computer is the DSU"
+      },
+      {
+        "id": "D",
+        "text": "Full authority digital engine control; its computer is the EEC"
+      },
+      {
+        "id": "C",
+        "text": "Fuel and data electronic computer; its computer is the IFPC"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 73 - Engine Fuel and Control",
+        "topic": "7.3",
+        "locator": "TTM Module 1, ATA 73",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "FADEC is the full authority digital engine control system. Its heart is the electronic engine control (EEC), a dual-channel computer — either channel alone can control the engine.",
+      "whyOthersAreWrong": {
+        "A": "The TQA is the throttle quadrant — the levers that send commands to the EEC, not the computer itself.",
+        "B": "The DSU is a data storage plug holding engine identity and history, not the control computer.",
+        "C": "The IFPC is the fuel pump and metering unit that FADEC commands; it is not the control computer."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "fadec",
+      "control"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "fadec",
-   "control"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.3",
-  "tcTopicTitle": "Fuel and Control: FADEC at Fam Level",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.3",
-    "title": "Fuel and Control: FADEC at Fam Level"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "How do the thrust levers control the PW1500G?",
-  "options": [
-   {
-    "id": "B",
-    "text": "They only work through the autothrottle; manual lever movement has no effect"
-   },
-   {
-    "id": "C",
-    "text": "They move a hydraulic servo on the fuel pump through pushrods"
-   },
-   {
-    "id": "D",
-    "text": "They pull cables that open the fuel metering valve directly"
-   },
-   {
-    "id": "A",
-    "text": "They send an electrical lever-angle signal to the EEC, which schedules the fuel flow — there is no mechanical linkage"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 76 - Engine Controls",
-    "topic": "7.3",
-    "locator": "TTM Module 1, ATA 76, p. 76-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The throttle quadrant assembly sends thrust commands to the EEC based on thrust lever angle. The EEC then schedules thrust using lever angle and engine sensor data. Control is electronic end to end — no cables or pushrods run to the engine.",
-   "whyOthersAreWrong": {
-    "B": "The levers work manually at all times; the autothrottle is an additional way of moving the same levers, not the only one.",
-    "C": "No pushrods or direct hydraulic link exist; the IFPC meters fuel on EEC commands.",
-    "D": "There is no cable path between the levers and the engine on this aircraft."
-   }
+  {
+    "id": "FAM-A220-M07-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "Fuel and Control: FADEC at Fam Level",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.3",
+        "title": "Fuel and Control: FADEC at Fam Level"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "How do the thrust levers control the PW1500G?",
+    "options": [
+      {
+        "id": "B",
+        "text": "They only work through the autothrottle; manual lever movement has no effect"
+      },
+      {
+        "id": "C",
+        "text": "They move a hydraulic servo on the fuel pump through pushrods"
+      },
+      {
+        "id": "D",
+        "text": "They pull cables that open the fuel metering valve directly"
+      },
+      {
+        "id": "A",
+        "text": "They send an electrical lever-angle signal to the EEC, which schedules the fuel flow — there is no mechanical linkage"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 76 - Engine Controls",
+        "topic": "7.3",
+        "locator": "TTM Module 1, ATA 76",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The throttle quadrant assembly sends thrust commands to the EEC based on thrust lever angle. The EEC then schedules thrust using lever angle and engine sensor data. Control is electronic end to end — no cables or pushrods run to the engine.",
+      "whyOthersAreWrong": {
+        "B": "The levers work manually at all times; the autothrottle is an additional way of moving the same levers, not the only one.",
+        "C": "No pushrods or direct hydraulic link exist; the IFPC meters fuel on EEC commands.",
+        "D": "There is no cable path between the levers and the engine on this aircraft."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "fadec",
+      "thrust-levers"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "fadec",
-   "thrust-levers"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.3",
-  "tcTopicTitle": "Fuel and Control: FADEC at Fam Level",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.3",
-    "title": "Fuel and Control: FADEC at Fam Level"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In the fuel path, what happens inside the fuel/oil heat exchanger?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Fuel is cooled to prevent vapor locks in the metering unit"
-   },
-   {
-    "id": "C",
-    "text": "Fuel pressure is raised to high pressure for the actuators"
-   },
-   {
-    "id": "B",
-    "text": "Hot engine oil warms the fuel so it stays above freezing at the filter, and the fuel cools the oil"
-   },
-   {
-    "id": "D",
-    "text": "Oil is filtered by passing it through the fuel filter"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 73 - Engine Fuel and Control",
-    "topic": "7.3",
-    "locator": "TTM Module 1, ATA 73, p. 73-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Fuel leaving the boost pump passes through the fuel/oil heat exchanger, which keeps the fuel temperature above freezing at the fuel filter inlet. Heat moves from the oil into the fuel, so the oil is cooled in the same exchange.",
-   "whyOthersAreWrong": {
-    "A": "The exchanger warms the fuel, it does not cool it.",
-    "C": "Pressure is raised by the pumps in the IFPC, not by the heat exchanger.",
-    "D": "Oil and fuel never mix or share a filter; they only exchange heat through the exchanger walls."
-   }
+  {
+    "id": "FAM-A220-M07-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.3",
+    "tcTopicTitle": "Fuel and Control: FADEC at Fam Level",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.3",
+        "title": "Fuel and Control: FADEC at Fam Level"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the fuel path, what happens inside the fuel/oil heat exchanger?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fuel is cooled to prevent vapor locks in the metering unit"
+      },
+      {
+        "id": "C",
+        "text": "Fuel pressure is raised to high pressure for the actuators"
+      },
+      {
+        "id": "B",
+        "text": "Hot engine oil warms the fuel so it stays above freezing at the filter, and the fuel cools the oil"
+      },
+      {
+        "id": "D",
+        "text": "Oil is filtered by passing it through the fuel filter"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 73 - Engine Fuel and Control",
+        "topic": "7.3",
+        "locator": "TTM Module 1, ATA 73",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Fuel leaving the boost pump passes through the fuel/oil heat exchanger, which keeps the fuel temperature above freezing at the fuel filter inlet. Heat moves from the oil into the fuel, so the oil is cooled in the same exchange.",
+      "whyOthersAreWrong": {
+        "A": "The exchanger warms the fuel, it does not cool it.",
+        "C": "Pressure is raised by the pumps in the IFPC, not by the heat exchanger.",
+        "D": "Oil and fuel never mix or share a filter; they only exchange heat through the exchanger walls."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "fuel",
+      "heat-exchanger"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "fuel",
-   "heat-exchanger"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.4",
-  "tcTopicTitle": "Oil System and Servicing",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.4",
-    "title": "Oil System and Servicing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Where do you add oil to a PW1500G, and how can the level be checked at the engine?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Into the main gearbox filler; the level shows on a cockpit gauge only"
-   },
-   {
-    "id": "C",
-    "text": "Through the filler cap on top of the engine-mounted oil tank; the level shows on a sight gauge on the side of the tank"
-   },
-   {
-    "id": "B",
-    "text": "Through the fan cowl quick-fill port; there is no visual check"
-   },
-   {
-    "id": "D",
-    "text": "Through a fuselage servicing panel; the level shows only on EICAS"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 79 - Oil",
-    "topic": "7.4",
-    "locator": "TTM Module 1, ATA 79, p. 79-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The engine-mounted oil tank is the servicing point: a cap on top of the tank is used to add oil, and a sight gauge on the side of the tank allows a visual check of the level. Both are reached through an access panel on the right side of the core cowl.",
-   "whyOthersAreWrong": {
-    "A": "Oil is not added at the gearbox, and quantity is also shown on the STATUS page, not only in the cockpit primary display.",
-    "B": "There is no quick-fill port in the fan cowl; filling is at the tank cap.",
-    "D": "Servicing is at the engine's own tank, not through a fuselage panel — and a sight gauge does exist."
-   }
+  {
+    "id": "FAM-A220-M07-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "Oil System and Servicing",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.4",
+        "title": "Oil System and Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where do you add oil to a PW1500G, and how can the level be checked at the engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Into the main gearbox filler; the level shows on a cockpit gauge only"
+      },
+      {
+        "id": "C",
+        "text": "Through the filler cap on top of the engine-mounted oil tank; the level shows on a sight gauge on the side of the tank"
+      },
+      {
+        "id": "B",
+        "text": "Through the fan cowl quick-fill port; there is no visual check"
+      },
+      {
+        "id": "D",
+        "text": "Through a fuselage servicing panel; the level shows only on EICAS"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 79 - Oil",
+        "topic": "7.4",
+        "locator": "TTM Module 1, ATA 79",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The engine-mounted oil tank is the servicing point: a cap on top of the tank is used to add oil, and a sight gauge on the side of the tank allows a visual check of the level. Both are reached through an access panel on the right side of the core cowl.",
+      "whyOthersAreWrong": {
+        "A": "Oil is not added at the gearbox, and quantity is also shown on the STATUS page, not only in the cockpit primary display.",
+        "B": "There is no quick-fill port in the fan cowl; filling is at the tank cap.",
+        "D": "Servicing is at the engine's own tank, not through a fuselage panel — and a sight gauge does exist."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "oil",
+      "servicing"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "oil",
-   "servicing"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.4",
-  "tcTopicTitle": "Oil System and Servicing",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.4",
-    "title": "Oil System and Servicing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On a transit, where can you read the engine oil quantity before opening any cowl?",
-  "options": [
-   {
-    "id": "A",
-    "text": "On the EICAS primary indications, beside N1"
-   },
-   {
-    "id": "B",
-    "text": "Only on the fuel synoptic page"
-   },
-   {
-    "id": "C",
-    "text": "Only from the sight gauge — there is no cockpit quantity indication"
-   },
-   {
-    "id": "D",
-    "text": "On the STATUS synoptic page, which shows OIL QTY in litres for each engine"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 79 - Oil",
-    "topic": "7.4",
-    "locator": "TTM Module 1, ATA 79, p. 79-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "A quantity sensor in the oil tank feeds the indicating system: oil temperature and pressure appear on EICAS, and temperature, pressure and quantity appear on the STATUS synoptic page. So quantity can be checked from the flight deck first.",
-   "whyOthersAreWrong": {
-    "A": "EICAS primary engine indications are N1 and EGT; oil quantity lives on the STATUS page.",
-    "B": "Oil quantity is an engine indication on the STATUS page, not a fuel page item.",
-    "C": "A sight gauge exists, but it is not the only check — the tank has a quantity sensor."
-   }
+  {
+    "id": "FAM-A220-M07-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "Oil System and Servicing",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.4",
+        "title": "Oil System and Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a transit, where can you read the engine oil quantity before opening any cowl?",
+    "options": [
+      {
+        "id": "A",
+        "text": "On the EICAS primary indications, beside N1"
+      },
+      {
+        "id": "B",
+        "text": "Only on the fuel synoptic page"
+      },
+      {
+        "id": "C",
+        "text": "Only from the sight gauge — there is no cockpit quantity indication"
+      },
+      {
+        "id": "D",
+        "text": "On the STATUS synoptic page, which shows OIL QTY in litres for each engine"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 79 - Oil",
+        "topic": "7.4",
+        "locator": "TTM Module 1, ATA 79",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A quantity sensor in the oil tank feeds the indicating system: oil temperature and pressure appear on EICAS, and temperature, pressure and quantity appear on the STATUS synoptic page. So quantity can be checked from the flight deck first.",
+      "whyOthersAreWrong": {
+        "A": "EICAS primary engine indications are N1 and EGT; oil quantity lives on the STATUS page.",
+        "B": "Oil quantity is an engine indication on the STATUS page, not a fuel page item.",
+        "C": "A sight gauge exists, but it is not the only check — the tank has a quantity sensor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "oil",
+      "indicating"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "oil",
-   "indicating"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.4",
-  "tcTopicTitle": "Oil System and Servicing",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.4",
-    "title": "Oil System and Servicing"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "During a transit, the right engine's oil quantity has dropped noticeably more than the left since the last check. What is the correct familiarization-level response?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Swap oil between the two engines to balance the quantities"
-   },
-   {
-    "id": "C",
-    "text": "Ignore it; the oil debris monitor will stop the engine before any damage"
-   },
-   {
-    "id": "D",
-    "text": "Top up with any turbine oil available on the ramp and say nothing — small losses are always normal"
-   },
-   {
-    "id": "A",
-    "text": "Top up with the approved oil, record the amount added and the final quantity, and report the higher consumption for investigation"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 79 - Oil",
-    "topic": "7.4",
-    "locator": "TTM Module 1, ATA 79, p. 79-8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Servicing is only half the job. Oil is added with the approved oil through the tank filler, the addition and final quantity are recorded, and an abnormal consumption trend is reported — the indicating system, including the oil debris monitor feeding engine health monitoring, exists so trends are caught, not ignored.",
-   "whyOthersAreWrong": {
-    "B": "Oil is never transferred between engines; each engine has its own closed system and tank.",
-    "C": "The debris monitor reports debris information for health monitoring; it does not protect the engine by stopping it, and it is no reason to ignore a quantity drop.",
-    "D": "Only the approved oil for this engine may be used, and hiding a consumption change defeats trend monitoring."
-   }
+  {
+    "id": "FAM-A220-M07-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.4",
+    "tcTopicTitle": "Oil System and Servicing",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.4",
+        "title": "Oil System and Servicing"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a transit, the right engine's oil quantity has dropped noticeably more than the left since the last check. What is the correct familiarization-level response?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Swap oil between the two engines to balance the quantities"
+      },
+      {
+        "id": "C",
+        "text": "Ignore it; the oil debris monitor will stop the engine before any damage"
+      },
+      {
+        "id": "D",
+        "text": "Top up with any turbine oil available on the ramp and say nothing — small losses are always normal"
+      },
+      {
+        "id": "A",
+        "text": "Top up with the approved oil, record the amount added and the final quantity, and report the higher consumption for investigation"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 79 - Oil",
+        "topic": "7.4",
+        "locator": "TTM Module 1, ATA 79",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Servicing is only half the job. Oil is added with the approved oil through the tank filler, the addition and final quantity are recorded, and an abnormal consumption trend is reported — the indicating system, including the oil debris monitor feeding engine health monitoring, exists so trends are caught, not ignored.",
+      "whyOthersAreWrong": {
+        "B": "Oil is never transferred between engines; each engine has its own closed system and tank.",
+        "C": "The debris monitor reports debris information for health monitoring; it does not protect the engine by stopping it, and it is no reason to ignore a quantity drop.",
+        "D": "Only the approved oil for this engine may be used, and hiding a consumption change defeats trend monitoring."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "oil",
+      "servicing",
+      "transit"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "oil",
-   "servicing",
-   "transit"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.5",
-  "tcTopicTitle": "Engine Indications",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.5",
-    "title": "Engine Indications"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Which two indications are the primary engine indications on EICAS?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Oil pressure and oil temperature"
-   },
-   {
-    "id": "B",
-    "text": "N1 and EGT"
-   },
-   {
-    "id": "C",
-    "text": "N2 and fuel flow"
-   },
-   {
-    "id": "D",
-    "text": "N1 and fan vibration"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 77 - Engine Indicating",
-    "topic": "7.5",
-    "locator": "TTM Module 1, ATA 77, p. 77-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The primary engine indications are N1 — the thrust-setting reference — and EGT, the exhaust gas temperature. Everything else (N2, fuel flow, oil temperature, oil pressure, fan vibration) is a secondary indication.",
-   "whyOthersAreWrong": {
-    "A": "Oil temperature and pressure are secondary indications.",
-    "C": "N2 and fuel flow are secondary indications.",
-    "D": "Fan vibration is secondary — and it is not even displayed unless vibration is excessive."
-   }
+  {
+    "id": "FAM-A220-M07-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.5",
+    "tcTopicTitle": "Engine Indications",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.5",
+        "title": "Engine Indications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which two indications are the primary engine indications on EICAS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oil pressure and oil temperature"
+      },
+      {
+        "id": "B",
+        "text": "N1 and EGT"
+      },
+      {
+        "id": "C",
+        "text": "N2 and fuel flow"
+      },
+      {
+        "id": "D",
+        "text": "N1 and fan vibration"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 77 - Engine Indicating",
+        "topic": "7.5",
+        "locator": "TTM Module 1, ATA 77",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The primary engine indications are N1 — the thrust-setting reference — and EGT, the exhaust gas temperature. Everything else (N2, fuel flow, oil temperature, oil pressure, fan vibration) is a secondary indication.",
+      "whyOthersAreWrong": {
+        "A": "Oil temperature and pressure are secondary indications.",
+        "C": "N2 and fuel flow are secondary indications.",
+        "D": "Fan vibration is secondary — and it is not even displayed unless vibration is excessive."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "indicating",
+      "eicas"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "indicating",
-   "eicas"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.5",
-  "tcTopicTitle": "Engine Indications",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.5",
-    "title": "Engine Indications"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The FAN VIB readout is not visible on EICAS during a ground run. What does that mean?",
-  "options": [
-   {
-    "id": "C",
-    "text": "That is normal — fan vibration is only displayed when excessive vibration is detected"
-   },
-   {
-    "id": "A",
-    "text": "The vibration system has failed and the run must be stopped"
-   },
-   {
-    "id": "B",
-    "text": "Vibration monitoring only works in flight"
-   },
-   {
-    "id": "D",
-    "text": "The display is in a decluttered mode and must be reset to show vibration"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 77 - Engine Indicating",
-    "topic": "7.5",
-    "locator": "TTM Module 1, ATA 77, p. 77-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "By design, fan vibration is not displayed unless excessive engine vibration is detected. A blank FAN VIB field is the healthy, normal state; the value and vibration flags appear when the system detects a problem.",
-   "whyOthersAreWrong": {
-    "A": "Absence of the readout is the designed normal state, not a failure.",
-    "B": "The vibration sensors and monitoring work on the ground as well; ground runs are exactly where crews watch for the flag.",
-    "D": "There is no declutter to reset — the indication appears automatically when vibration is excessive."
-   }
+  {
+    "id": "FAM-A220-M07-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.5",
+    "tcTopicTitle": "Engine Indications",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.5",
+        "title": "Engine Indications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The FAN VIB readout is not visible on EICAS during a ground run. What does that mean?",
+    "options": [
+      {
+        "id": "C",
+        "text": "That is normal — fan vibration is only displayed when excessive vibration is detected"
+      },
+      {
+        "id": "A",
+        "text": "The vibration system has failed and the run must be stopped"
+      },
+      {
+        "id": "B",
+        "text": "Vibration monitoring only works in flight"
+      },
+      {
+        "id": "D",
+        "text": "The display is in a decluttered mode and must be reset to show vibration"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 77 - Engine Indicating",
+        "topic": "7.5",
+        "locator": "TTM Module 1, ATA 77",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "By design, fan vibration is not displayed unless excessive engine vibration is detected. A blank FAN VIB field is the healthy, normal state; the value and vibration flags appear when the system detects a problem.",
+      "whyOthersAreWrong": {
+        "A": "Absence of the readout is the designed normal state, not a failure.",
+        "B": "The vibration sensors and monitoring work on the ground as well; ground runs are exactly where crews watch for the flag.",
+        "D": "There is no declutter to reset — the indication appears automatically when vibration is excessive."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "indicating",
+      "vibration"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "indicating",
-   "vibration"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.5",
-  "tcTopicTitle": "Engine Indications",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.5",
-    "title": "Engine Indications"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "At the same N1 on both engines, the right engine shows an EGT about 40 °C higher than the left, flight after flight. What is the right line-mechanic action?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Write it up with the exact values — a persistent EGT split at equal N1 is an engine health trend to investigate, not to just watch silently"
-   },
-   {
-    "id": "A",
-    "text": "Swap the EGT probes between engines to see if the reading follows, and close the defect if it does"
-   },
-   {
-    "id": "B",
-    "text": "Reduce the right engine's idle setting by rigging the thrust lever linkage until both EGTs match"
-   },
-   {
-    "id": "C",
-    "text": "Nothing — EGT differences between engines are never significant, so the split can be ignored entirely"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 77 - Engine Indicating",
-    "topic": "7.5",
-    "locator": "TTM Module 1, ATA 77, p. 77-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "EGT is the engine's health thermometer, and indications exist to be compared and reported with numbers. A repeatable EGT split at the same N1 points to a real difference between the engines and belongs in the logbook with exact figures so engineering can trend it.",
-   "whyOthersAreWrong": {
-    "A": "Swapping probes is a troubleshooting step for maintenance to decide and document, not an unrecorded ramp experiment — and it does not replace reporting the trend.",
-    "B": "There is no mechanical rigging between lever and engine; thrust is scheduled electronically by the EEC.",
-    "C": "EGT is a primary indication precisely because differences matter — a growing margin is the classic sign of a tiring engine."
-   }
+  {
+    "id": "FAM-A220-M07-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.5",
+    "tcTopicTitle": "Engine Indications",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.5",
+        "title": "Engine Indications"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the same N1 on both engines, the right engine shows an EGT about 40 °C higher than the left, flight after flight. What is the right line-mechanic action?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Write it up with the exact values — a persistent EGT split at equal N1 is an engine health trend to investigate, not to just watch silently"
+      },
+      {
+        "id": "A",
+        "text": "Swap the EGT probes between engines to see if the reading follows, and close the defect if it does"
+      },
+      {
+        "id": "B",
+        "text": "Reduce the right engine's idle setting by rigging the thrust lever linkage until both EGTs match"
+      },
+      {
+        "id": "C",
+        "text": "Nothing — EGT differences between engines are never significant, so the split can be ignored entirely"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 77 - Engine Indicating",
+        "topic": "7.5",
+        "locator": "TTM Module 1, ATA 77",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "EGT is the engine's health thermometer, and indications exist to be compared and reported with numbers. A repeatable EGT split at the same N1 points to a real difference between the engines and belongs in the logbook with exact figures so engineering can trend it.",
+      "whyOthersAreWrong": {
+        "A": "Swapping probes is a troubleshooting step for maintenance to decide and document, not an unrecorded ramp experiment — and it does not replace reporting the trend.",
+        "B": "There is no mechanical rigging between lever and engine; thrust is scheduled electronically by the EEC.",
+        "C": "EGT is a primary indication precisely because differences matter — a growing margin is the classic sign of a tiring engine."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "indicating",
+      "egt",
+      "reporting"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "indicating",
-   "egt",
-   "reporting"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.6",
-  "tcTopicTitle": "Thrust Reverser",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.6",
-    "title": "Thrust Reverser"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What kind of thrust reverser does the A220's PW1500G use?",
-  "options": [
-   {
-    "id": "A",
-    "text": "A cascade-type reverser with blocker doors and translating sleeves, acting on the fan (bypass) air"
-   },
-   {
-    "id": "B",
-    "text": "Reverse pitch fan blades, like a turboprop"
-   },
-   {
-    "id": "C",
-    "text": "A target-door reverser at the tailpipe"
-   },
-   {
-    "id": "D",
-    "text": "A clamshell reverser that reverses the core exhaust"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 78 - Exhaust",
-    "topic": "7.6",
-    "locator": "TTM Module 1, ATA 78, p. 78-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The reverser is a cascade type: as the translating sleeves move aft, blocker doors close the fan duct and the bypass air is directed out through cascades, which turn it forward to produce reverse thrust.",
-   "whyOthersAreWrong": {
-    "B": "The fan blades do not change pitch — reverse comes from sleeves, blocker doors and cascades.",
-    "C": "There are no tailpipe target doors on this engine; the mechanism is in the nacelle around the fan duct.",
-    "D": "The core exhaust is not reversed; the reverser works on the bypass fan air only."
-   }
+  {
+    "id": "FAM-A220-M07-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.6",
+    "tcTopicTitle": "Thrust Reverser",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.6",
+        "title": "Thrust Reverser"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What kind of thrust reverser does the A220's PW1500G use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A cascade-type reverser with blocker doors and translating sleeves, acting on the fan (bypass) air"
+      },
+      {
+        "id": "B",
+        "text": "Reverse pitch fan blades, like a turboprop"
+      },
+      {
+        "id": "C",
+        "text": "A target-door reverser at the tailpipe"
+      },
+      {
+        "id": "D",
+        "text": "A clamshell reverser that reverses the core exhaust"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 78 - Exhaust",
+        "topic": "7.6",
+        "locator": "TTM Module 1, ATA 78",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The reverser is a cascade type: as the translating sleeves move aft, blocker doors close the fan duct and the bypass air is directed out through cascades, which turn it forward to produce reverse thrust.",
+      "whyOthersAreWrong": {
+        "B": "The fan blades do not change pitch — reverse comes from sleeves, blocker doors and cascades.",
+        "C": "There are no tailpipe target doors on this engine; the mechanism is in the nacelle around the fan duct.",
+        "D": "The core exhaust is not reversed; the reverser works on the bypass fan air only."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "thrust-reverser",
+      "nacelle"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "thrust-reverser",
-   "nacelle"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-017",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.6",
-  "tcTopicTitle": "Thrust Reverser",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.6",
-    "title": "Thrust Reverser"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What prevents the thrust reversers from deploying in flight?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Weight-on-wheels logic in the control chain — deployment is only enabled with the aircraft on the ground, backed by track locks on the stowed sleeves"
-   },
-   {
-    "id": "A",
-    "text": "The reversers can deploy in flight below 10,000 ft for descent control whenever the crew selects reverse"
-   },
-   {
-    "id": "C",
-    "text": "The sleeves are pinned by ground crew before every flight, and the pins are removed again after landing"
-   },
-   {
-    "id": "D",
-    "text": "Only the crew's discipline — there is no system protection of any kind against an in-flight deployment"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 78 - Exhaust",
-    "topic": "7.6",
-    "locator": "TTM Module 1, ATA 78, p. 78-8",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The EEC uses weight-on-wheels (WOW) logic to provide the stow/deploy signals, so reverse is a ground-only function. Track lock units additionally lock the translating sleeves in the stowed position.",
-   "whyOthersAreWrong": {
-    "A": "Reverse thrust is never used in flight on this aircraft; WOW logic blocks the deploy command in the air.",
-    "C": "No pre-flight pinning is involved; the locks are part of the installed actuation system.",
-    "D": "Protection is built into the system logic and locks, not left to discipline alone."
-   }
+  {
+    "id": "FAM-A220-M07-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.6",
+    "tcTopicTitle": "Thrust Reverser",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.6",
+        "title": "Thrust Reverser"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What prevents the thrust reversers from deploying in flight?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Weight-on-wheels logic in the control chain — deployment is only enabled with the aircraft on the ground, backed by track locks on the stowed sleeves"
+      },
+      {
+        "id": "A",
+        "text": "The reversers can deploy in flight below 10,000 ft for descent control whenever the crew selects reverse"
+      },
+      {
+        "id": "C",
+        "text": "The sleeves are pinned by ground crew before every flight, and the pins are removed again after landing"
+      },
+      {
+        "id": "D",
+        "text": "Only the crew's discipline — there is no system protection of any kind against an in-flight deployment"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 78 - Exhaust",
+        "topic": "7.6",
+        "locator": "TTM Module 1, ATA 78",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The EEC uses weight-on-wheels (WOW) logic to provide the stow/deploy signals, so reverse is a ground-only function. Track lock units additionally lock the translating sleeves in the stowed position.",
+      "whyOthersAreWrong": {
+        "A": "Reverse thrust is never used in flight on this aircraft; WOW logic blocks the deploy command in the air.",
+        "C": "No pre-flight pinning is involved; the locks are part of the installed actuation system.",
+        "D": "Protection is built into the system logic and locks, not left to discipline alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "thrust-reverser",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "thrust-reverser",
-   "safety"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-018",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.6",
-  "tcTopicTitle": "Thrust Reverser",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.6",
-    "title": "Thrust Reverser"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On EICAS during landing, the REV icon in the N1 gauge shows white, then green. What is happening?",
-  "options": [
-   {
-    "id": "A",
-    "text": "White means the reversers are stowed; green means they are unlocked only"
-   },
-   {
-    "id": "C",
-    "text": "White means the reversers are in transition; green means they are fully deployed"
-   },
-   {
-    "id": "B",
-    "text": "The colors show hydraulic pressure: white is low, green is normal"
-   },
-   {
-    "id": "D",
-    "text": "White means a reverser fault; green means the fault has cleared"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 78 - Exhaust",
-    "topic": "7.6",
-    "locator": "TTM Module 1, ATA 78, p. 78-10",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The REV icon reports reverser position and health: green when fully deployed, white while in transition between stowed and deployed, and yellow if there is a reverser fault.",
-   "whyOthersAreWrong": {
-    "A": "Stowed is the normal no-icon state in flight; white specifically means the sleeves are moving.",
-    "B": "The icon reports reverser status, not hydraulic pressure.",
-    "D": "A fault is shown by a yellow REV icon, not white."
-   }
+  {
+    "id": "FAM-A220-M07-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.6",
+    "tcTopicTitle": "Thrust Reverser",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.6",
+        "title": "Thrust Reverser"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On EICAS during landing, the REV icon in the N1 gauge shows white, then green. What is happening?",
+    "options": [
+      {
+        "id": "A",
+        "text": "White means the reversers are stowed; green means they are unlocked only"
+      },
+      {
+        "id": "C",
+        "text": "White means the reversers are in transition; green means they are fully deployed"
+      },
+      {
+        "id": "B",
+        "text": "The colors show hydraulic pressure: white is low, green is normal"
+      },
+      {
+        "id": "D",
+        "text": "White means a reverser fault; green means the fault has cleared"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 78 - Exhaust",
+        "topic": "7.6",
+        "locator": "TTM Module 1, ATA 78",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The REV icon reports reverser position and health: green when fully deployed, white while in transition between stowed and deployed, and yellow if there is a reverser fault.",
+      "whyOthersAreWrong": {
+        "A": "Stowed is the normal no-icon state in flight; white specifically means the sleeves are moving.",
+        "B": "The icon reports reverser status, not hydraulic pressure.",
+        "D": "A fault is shown by a yellow REV icon, not white."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "thrust-reverser",
+      "indicating"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "thrust-reverser",
-   "indicating"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-019",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.7",
-  "tcTopicTitle": "Ignition and Starting",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.7",
-    "title": "Ignition and Starting"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What drives the PW1500G's starter, and which spool does it turn?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The APU generator turns the fan through the FDGS"
-   },
-   {
-    "id": "B",
-    "text": "An electric motor turns the fan directly"
-   },
-   {
-    "id": "D",
-    "text": "Bleed air drives an air turbine starter, which turns the high-pressure spool (N2) through the gearboxes"
-   },
-   {
-    "id": "C",
-    "text": "Hydraulic pressure turns the low-pressure spool (N1)"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 74-80 - Ignition and Starting",
-    "topic": "7.7",
-    "locator": "TTM Module 1, ATA 74-80, p. 74-80-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The starting system is an air turbine starter fed by bleed air through the starter air valve. Mounted on the main gearbox, it spins the high-pressure compressor — the N2 spool — to the speed where fuel can be introduced and combustion sustained.",
-   "whyOthersAreWrong": {
-    "A": "The APU supplies bleed air for starting, but the starter itself is the air turbine on the engine gearbox — the APU generator does not turn the engine.",
-    "B": "The starter is air-driven, not electric, and it turns the core spool, not the fan.",
-    "C": "Hydraulics actuate the thrust reversers; starting is pneumatic, and it turns N2, not N1."
-   }
+  {
+    "id": "FAM-A220-M07-019",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.7",
+    "tcTopicTitle": "Ignition and Starting",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.7",
+        "title": "Ignition and Starting"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What drives the PW1500G's starter, and which spool does it turn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The APU generator turns the fan through the FDGS"
+      },
+      {
+        "id": "B",
+        "text": "An electric motor turns the fan directly"
+      },
+      {
+        "id": "D",
+        "text": "Bleed air drives an air turbine starter, which turns the high-pressure spool (N2) through the gearboxes"
+      },
+      {
+        "id": "C",
+        "text": "Hydraulic pressure turns the low-pressure spool (N1)"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 74-80 - Ignition and Starting",
+        "topic": "7.7",
+        "locator": "TTM Module 1, ATA 74-80",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The starting system is an air turbine starter fed by bleed air through the starter air valve. Mounted on the main gearbox, it spins the high-pressure compressor — the N2 spool — to the speed where fuel can be introduced and combustion sustained.",
+      "whyOthersAreWrong": {
+        "A": "The APU supplies bleed air for starting, but the starter itself is the air turbine on the engine gearbox — the APU generator does not turn the engine.",
+        "B": "The starter is air-driven, not electric, and it turns the core spool, not the fan.",
+        "C": "Hydraulics actuate the thrust reversers; starting is pneumatic, and it turns N2, not N1."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "starting",
+      "starter"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "starting",
-   "starter"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-020",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.7",
-  "tcTopicTitle": "Ignition and Starting",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.7",
-    "title": "Ignition and Starting"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why does every automatic start begin with a short period of motoring (dry crank)?",
-  "options": [
-   {
-    "id": "B",
-    "text": "To charge the EEC batteries before ignition, so the control has full power for the start"
-   },
-   {
-    "id": "C",
-    "text": "To test the thrust reversers before engine start, cycling each sleeve once on the ground"
-   },
-   {
-    "id": "A",
-    "text": "To even out a bowed rotor — a shaft left slightly bent by uneven cooling — before the real start"
-   },
-   {
-    "id": "D",
-    "text": "To pump oil out of the bearing compartments and return it to the oil tank before start"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 74-80 - Ignition and Starting",
-    "topic": "7.7",
-    "locator": "TTM Module 1, ATA 74-80, p. 74-80-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "A motor-to-start dry crank is built into every start sequence to minimize the effects of a bowed rotor: turning the engine slowly first lets the shaft straighten before the start proceeds to ignition and fuel.",
-   "whyOthersAreWrong": {
-    "B": "The EEC is powered by the PMAG and aircraft power; there is no battery to charge before start.",
-    "C": "Reversers are not tested during engine start; the motoring phase is purely for the rotor.",
-    "D": "Motoring is about the rotor's shape, not about moving oil out of the compartments."
-   }
+  {
+    "id": "FAM-A220-M07-020",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.7",
+    "tcTopicTitle": "Ignition and Starting",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.7",
+        "title": "Ignition and Starting"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why does every automatic start begin with a short period of motoring (dry crank)?",
+    "options": [
+      {
+        "id": "B",
+        "text": "To charge the EEC batteries before ignition, so the control has full power for the start"
+      },
+      {
+        "id": "C",
+        "text": "To test the thrust reversers before engine start, cycling each sleeve once on the ground"
+      },
+      {
+        "id": "A",
+        "text": "To even out a bowed rotor — a shaft left slightly bent by uneven cooling — before the real start"
+      },
+      {
+        "id": "D",
+        "text": "To pump oil out of the bearing compartments and return it to the oil tank before start"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 74-80 - Ignition and Starting",
+        "topic": "7.7",
+        "locator": "TTM Module 1, ATA 74-80",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "A motor-to-start dry crank is built into every start sequence to minimize the effects of a bowed rotor: turning the engine slowly first lets the shaft straighten before the start proceeds to ignition and fuel.",
+      "whyOthersAreWrong": {
+        "B": "The EEC is powered by the PMAG and aircraft power; there is no battery to charge before start.",
+        "C": "Reversers are not tested during engine start; the motoring phase is purely for the rotor.",
+        "D": "Motoring is about the rotor's shape, not about moving oil out of the compartments."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "starting",
+      "motoring"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "starting",
-   "motoring"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-021",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.8",
-  "tcTopicTitle": "The APU",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.8",
-    "title": "The APU"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What does the APU provide to the aircraft?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Bleed air for air conditioning and main engine starting, and a backup source of electrical power"
-   },
-   {
-    "id": "A",
-    "text": "Fuel pressure for the engines and oxygen for the crew"
-   },
-   {
-    "id": "C",
-    "text": "Hydraulic power for the flight controls and thrust for taxiing"
-   },
-   {
-    "id": "D",
-    "text": "Only electrical power — the APU has no air output"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 49 - Airborne Auxiliary Power",
-    "topic": "7.8",
-    "locator": "TTM Module 1, ATA 49, p. 49-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The Honeywell 131-9C APU supplies auxiliary electrical and pneumatic power: bleed air to the environmental control system and for main engine starts (up to 23,000 ft), and backup electrical power up to 41,000 ft.",
-   "whyOthersAreWrong": {
-    "A": "The APU burns fuel but does not pressurize the engine fuel system, and it has no oxygen role.",
-    "C": "The APU provides no hydraulic power and no thrust; its outputs are air and electricity.",
-    "D": "The APU's load compressor exists precisely to supply bleed air — air is one of its two outputs."
-   }
+  {
+    "id": "FAM-A220-M07-021",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.8",
+    "tcTopicTitle": "The APU",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.8",
+        "title": "The APU"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the APU provide to the aircraft?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Bleed air for air conditioning and main engine starting, and a backup source of electrical power"
+      },
+      {
+        "id": "A",
+        "text": "Fuel pressure for the engines and oxygen for the crew"
+      },
+      {
+        "id": "C",
+        "text": "Hydraulic power for the flight controls and thrust for taxiing"
+      },
+      {
+        "id": "D",
+        "text": "Only electrical power — the APU has no air output"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 49 - Airborne Auxiliary Power",
+        "topic": "7.8",
+        "locator": "TTM Module 1, ATA 49",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The Honeywell 131-9C APU supplies auxiliary electrical and pneumatic power: bleed air to the environmental control system and for main engine starts (up to 23,000 ft), and backup electrical power up to 41,000 ft.",
+      "whyOthersAreWrong": {
+        "A": "The APU burns fuel but does not pressurize the engine fuel system, and it has no oxygen role.",
+        "C": "The APU provides no hydraulic power and no thrust; its outputs are air and electricity.",
+        "D": "The APU's load compressor exists precisely to supply bleed air — air is one of its two outputs."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "apu",
+      "general"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "apu",
-   "general"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M07-022",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "07",
-  "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
-  "tcTopicCode": "7.8",
-  "tcTopicTitle": "The APU",
-  "topicPath": [
-   {
-    "code": "07",
-    "title": "A220 Familiarization - Powerplant & APU"
-   },
-   {
-    "code": "7.8",
-    "title": "The APU"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "An APU fire is detected on the ground. What happens automatically, and what can ground crew do without entering the flight deck?",
-  "options": [
-   {
-    "id": "C",
-    "text": "FIDEX shuts the APU down immediately and discharges the extinguisher after 10 seconds; crew can also use the external APU SHUTOFF switch on the electrical/towing service panel"
-   },
-   {
-    "id": "A",
-    "text": "The APU keeps running until the crew shuts it down from the overhead panel; there is no external shutoff"
-   },
-   {
-    "id": "B",
-    "text": "Only the APU fuel pump stops; the APU continues to windmill until it cools"
-   },
-   {
-    "id": "D",
-    "text": "The extinguisher discharges first, then the APU shuts down after 10 seconds"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 49 - Airborne Auxiliary Power",
-    "topic": "7.8",
-    "locator": "TTM Module 1, ATA 49, p. 49-16",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "On fire detection, the FIDEX control unit initiates an immediate APU shutdown and discharges the APU fire extinguisher after 10 seconds. Two external APU SHUTOFF switches — one in the APU compartment and one on the electrical/towing service panel — let ground crew stop the APU without entering the flight deck.",
-   "whyOthersAreWrong": {
-    "A": "Shutdown on fire is automatic, and external shutoff switches do exist — one of them is on the service panel at the nose.",
-    "B": "The shutdown is complete — feed shutoff valve and fuel shutoff close; the APU does not keep running or windmill as a fire response.",
-    "D": "The order is reversed: shutdown is immediate, the extinguisher discharge follows after 10 seconds."
-   }
-  },
-  "difficulty": 3,
-  "tags": [
-   "apu",
-   "fire-protection",
-   "safety"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A220-M07-022",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "07",
+    "tcSectionTitle": "A220 Familiarization - Powerplant & APU",
+    "tcTopicCode": "7.8",
+    "tcTopicTitle": "The APU",
+    "topicPath": [
+      {
+        "code": "07",
+        "title": "A220 Familiarization - Powerplant & APU"
+      },
+      {
+        "code": "7.8",
+        "title": "The APU"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An APU fire is detected on the ground. What happens automatically, and what can ground crew do without entering the flight deck?",
+    "options": [
+      {
+        "id": "C",
+        "text": "FIDEX shuts the APU down immediately and discharges the extinguisher after 10 seconds; crew can also use the external APU SHUTOFF switch on the electrical/towing service panel"
+      },
+      {
+        "id": "A",
+        "text": "The APU keeps running until the crew shuts it down from the overhead panel; there is no external shutoff"
+      },
+      {
+        "id": "B",
+        "text": "Only the APU fuel pump stops; the APU continues to windmill until it cools"
+      },
+      {
+        "id": "D",
+        "text": "The extinguisher discharges first, then the APU shuts down after 10 seconds"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 49 - Airborne Auxiliary Power",
+        "topic": "7.8",
+        "locator": "TTM Module 1, ATA 49",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "On fire detection, the FIDEX control unit initiates an immediate APU shutdown and discharges the APU fire extinguisher after 10 seconds. Two external APU SHUTOFF switches — one in the APU compartment and one on the electrical/towing service panel — let ground crew stop the APU without entering the flight deck.",
+      "whyOthersAreWrong": {
+        "A": "Shutdown on fire is automatic, and external shutoff switches do exist — one of them is on the service panel at the nose.",
+        "B": "The shutdown is complete — feed shutoff valve and fuel shutoff close; the APU does not keep running or windmill as a fire response.",
+        "D": "The order is reversed: shutdown is immediate, the extinguisher discharge follows after 10 seconds."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "apu",
+      "fire-protection",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]

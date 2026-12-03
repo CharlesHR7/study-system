@@ -1,1157 +1,1157 @@
 [
- {
-  "id": "FAM-A220-M08-001",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "Electrical Power From Zero",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.1",
-    "title": "Electrical Power From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What are the A220's two standard electrical supplies?",
-  "options": [
-   {
-    "id": "A",
-    "text": "400 V AC for main power and 12 V DC for electronics"
-   },
-   {
-    "id": "C",
-    "text": "Only AC — the aircraft has no DC system"
-   },
-   {
-    "id": "D",
-    "text": "28 V AC for main power and 115 V DC for control"
-   },
-   {
-    "id": "B",
-    "text": "115/200 V AC for main power and 28 V DC for electronics and control"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.1",
-    "locator": "TTM Module 1, ATA 24, p. 24-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The aircraft generates and distributes 115/200 V AC, three-phase, as its main power form, and uses 28 V DC for electronics, control and battery-backed loads. Both systems are always present in normal operation.",
-   "whyOthersAreWrong": {
-    "A": "400 V and 12 V are not aircraft standards on this type; the figures are 115/200 V AC and 28 V DC.",
-    "C": "There is a full DC system — batteries, TRUs and DC buses are core parts of the design.",
-    "D": "The values are swapped and the forms are wrong: AC is 115/200 V, DC is 28 V."
-   }
+  {
+    "id": "FAM-A220-M08-001",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "Electrical Power From Zero",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.1",
+        "title": "Electrical Power From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the A220's two standard electrical supplies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "400 V AC for main power and 12 V DC for electronics"
+      },
+      {
+        "id": "C",
+        "text": "Only AC — the aircraft has no DC system"
+      },
+      {
+        "id": "D",
+        "text": "28 V AC for main power and 115 V DC for control"
+      },
+      {
+        "id": "B",
+        "text": "115/200 V AC for main power and 28 V DC for electronics and control"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.1",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The aircraft generates and distributes 115/200 V AC, three-phase, as its main power form, and uses 28 V DC for electronics, control and battery-backed loads. Both systems are always present in normal operation.",
+      "whyOthersAreWrong": {
+        "A": "400 V and 12 V are not aircraft standards on this type; the figures are 115/200 V AC and 28 V DC.",
+        "C": "There is a full DC system — batteries, TRUs and DC buses are core parts of the design.",
+        "D": "The values are swapped and the forms are wrong: AC is 115/200 V, DC is 28 V."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "ac-dc",
+      "basics"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "ac-dc",
-   "basics"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-002",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "Electrical Power From Zero",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.1",
-    "title": "Electrical Power From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why does an airliner carry batteries and a DC system at all, if its generators make AC?",
-  "options": [
-   {
-    "id": "C",
-    "text": "DC from batteries keeps electronics and control loads alive when no generator is running, and gives steady power for avionics"
-   },
-   {
-    "id": "A",
-    "text": "DC is a backup form of AC used to power the cabin lights only"
-   },
-   {
-    "id": "B",
-    "text": "Regulations require batteries, but they are never used in normal operation"
-   },
-   {
-    "id": "D",
-    "text": "Batteries are carried only to start the APU, and DC is used for nothing else"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.1",
-    "locator": "TTM Module 1, ATA 24, p. 24-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Batteries provide 24 V DC for initial power-up, no-break power transfer, emergency power and the electric brakes when other DC sources are unavailable. DC is the natural supply for electronics and control systems, and only a battery can supply it with every generator stopped.",
-   "whyOthersAreWrong": {
-    "A": "DC is a different form of power, not a backup form of AC, and it feeds far more than cabin lights.",
-    "B": "The batteries work routinely: every power transfer and every unpowered ground task uses them.",
-    "D": "APU starting is one battery job among several — power-up, transfer backup, brakes and emergency power are equally real."
-   }
+  {
+    "id": "FAM-A220-M08-002",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "Electrical Power From Zero",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.1",
+        "title": "Electrical Power From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why does an airliner carry batteries and a DC system at all, if its generators make AC?",
+    "options": [
+      {
+        "id": "C",
+        "text": "DC from batteries keeps electronics and control loads alive when no generator is running, and gives steady power for avionics"
+      },
+      {
+        "id": "A",
+        "text": "DC is a backup form of AC used to power the cabin lights only"
+      },
+      {
+        "id": "B",
+        "text": "Regulations require batteries, but they are never used in normal operation"
+      },
+      {
+        "id": "D",
+        "text": "Batteries are carried only to start the APU, and DC is used for nothing else"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.1",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Batteries provide 24 V DC for initial power-up, no-break power transfer, emergency power and the electric brakes when other DC sources are unavailable. DC is the natural supply for electronics and control systems, and only a battery can supply it with every generator stopped.",
+      "whyOthersAreWrong": {
+        "A": "DC is a different form of power, not a backup form of AC, and it feeds far more than cabin lights.",
+        "B": "The batteries work routinely: every power transfer and every unpowered ground task uses them.",
+        "D": "APU starting is one battery job among several — power-up, transfer backup, brakes and emergency power are equally real."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "batteries",
+      "dc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "batteries",
-   "dc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-003",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.1",
-  "tcTopicTitle": "Electrical Power From Zero",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.1",
-    "title": "Electrical Power From Zero"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The EPGDS is made of three parts. Which set is correct?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Electrical power generation system, power distribution system, emergency electrical generation system"
-   },
-   {
-    "id": "A",
-    "text": "Generation system, battery system, towing system"
-   },
-   {
-    "id": "B",
-    "text": "Engine generation system, passenger distribution system, external ground system"
-   },
-   {
-    "id": "C",
-    "text": "AC generation system, DC generation system, lighting system"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.1",
-    "locator": "TTM Module 1, ATA 24, p. 24-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The electrical power generation and distribution system (EPGDS) is structured as the generation system (EPGS), the power distribution system (PDS), and the emergency electrical generation system (EEGS), which uses the batteries and the RAT.",
-   "whyOthersAreWrong": {
-    "A": "Batteries belong to generation and emergency generation; towing is a user of electrical power, not a part of the EPGDS.",
-    "B": "Those names mix real words but are not the system's structure — and there is no separate 'external ground system' part.",
-    "C": "AC and DC generation are subdivisions inside the generation system, and lighting is a user, not a part of the EPGDS."
-   }
+  {
+    "id": "FAM-A220-M08-003",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.1",
+    "tcTopicTitle": "Electrical Power From Zero",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.1",
+        "title": "Electrical Power From Zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The EPGDS is made of three parts. Which set is correct?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Electrical power generation system, power distribution system, emergency electrical generation system"
+      },
+      {
+        "id": "A",
+        "text": "Generation system, battery system, towing system"
+      },
+      {
+        "id": "B",
+        "text": "Engine generation system, passenger distribution system, external ground system"
+      },
+      {
+        "id": "C",
+        "text": "AC generation system, DC generation system, lighting system"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.1",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The electrical power generation and distribution system (EPGDS) is structured as the generation system (EPGS), the power distribution system (PDS), and the emergency electrical generation system (EEGS), which uses the batteries and the RAT.",
+      "whyOthersAreWrong": {
+        "A": "Batteries belong to generation and emergency generation; towing is a user of electrical power, not a part of the EPGDS.",
+        "B": "Those names mix real words but are not the system's structure — and there is no separate 'external ground system' part.",
+        "C": "AC and DC generation are subdivisions inside the generation system, and lighting is a user, not a part of the EPGDS."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "epgds",
+      "structure"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "epgds",
-   "structure"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-004",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.2",
-  "tcTopicTitle": "Generation",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.2",
-    "title": "Generation"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What are the primary sources of AC power on the A220 in normal operation?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The two NiCad batteries"
-   },
-   {
-    "id": "C",
-    "text": "The ram air turbine generator"
-   },
-   {
-    "id": "D",
-    "text": "The APU generator and external power"
-   },
-   {
-    "id": "A",
-    "text": "The two engine-driven variable frequency generators (VFGs)"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.2",
-    "locator": "TTM Module 1, ATA 24, p. 24-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The two VFGs, mounted on the engine main gearboxes, are the primary sources of AC power. Each provides 115/200 V AC at 75 kVA. The APU generator and external power are ground and backup sources.",
-   "whyOthersAreWrong": {
-    "B": "Batteries supply DC, not AC, and are never a primary power source for the aircraft.",
-    "C": "The RAT generator is an emergency-only source that is stowed in normal operation.",
-    "D": "The APU generator and external power support ground operation and backup; with engines running, the VFGs are primary."
-   }
+  {
+    "id": "FAM-A220-M08-004",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.2",
+    "tcTopicTitle": "Generation",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.2",
+        "title": "Generation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What are the primary sources of AC power on the A220 in normal operation?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The two NiCad batteries"
+      },
+      {
+        "id": "C",
+        "text": "The ram air turbine generator"
+      },
+      {
+        "id": "D",
+        "text": "The APU generator and external power"
+      },
+      {
+        "id": "A",
+        "text": "The two engine-driven variable frequency generators (VFGs)"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.2",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The two VFGs, mounted on the engine main gearboxes, are the primary sources of AC power. Each provides 115/200 V AC at 75 kVA. The APU generator and external power are ground and backup sources.",
+      "whyOthersAreWrong": {
+        "B": "Batteries supply DC, not AC, and are never a primary power source for the aircraft.",
+        "C": "The RAT generator is an emergency-only source that is stowed in normal operation.",
+        "D": "The APU generator and external power support ground operation and backup; with engines running, the VFGs are primary."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "generation",
+      "vfg"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "generation",
-   "vfg"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-005",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.2",
-  "tcTopicTitle": "Generation",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.2",
-    "title": "Generation"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Why is the engine generator called a 'variable frequency' generator?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Because it alternates between AC and DC output"
-   },
-   {
-    "id": "B",
-    "text": "Because it turns with the engine, so its output frequency varies with engine speed (about 380–760 Hz)"
-   },
-   {
-    "id": "C",
-    "text": "Because the crew can select any frequency they want from the ELECTRICAL panel"
-   },
-   {
-    "id": "D",
-    "text": "Because its voltage varies between 28 V and 200 V"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.2",
-    "locator": "TTM Module 1, ATA 24, p. 24-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The VFG is driven directly by the engine gearbox, so when engine speed changes, generator frequency changes with it — 380 to 760 Hz at the point of regulation. The aircraft's AC equipment is designed to work across that whole range.",
-   "whyOthersAreWrong": {
-    "A": "The VFG produces AC only; DC comes from the TRUs and batteries.",
-    "C": "The frequency is a result of engine speed, not a crew selection.",
-    "D": "Its voltage is a steady 115/200 V AC standard; it is the frequency that varies, not the voltage."
-   }
+  {
+    "id": "FAM-A220-M08-005",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.2",
+    "tcTopicTitle": "Generation",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.2",
+        "title": "Generation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Why is the engine generator called a 'variable frequency' generator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because it alternates between AC and DC output"
+      },
+      {
+        "id": "B",
+        "text": "Because it turns with the engine, so its output frequency varies with engine speed (about 380–760 Hz)"
+      },
+      {
+        "id": "C",
+        "text": "Because the crew can select any frequency they want from the ELECTRICAL panel"
+      },
+      {
+        "id": "D",
+        "text": "Because its voltage varies between 28 V and 200 V"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.2",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The VFG is driven directly by the engine gearbox, so when engine speed changes, generator frequency changes with it — 380 to 760 Hz at the point of regulation. The aircraft's AC equipment is designed to work across that whole range.",
+      "whyOthersAreWrong": {
+        "A": "The VFG produces AC only; DC comes from the TRUs and batteries.",
+        "C": "The frequency is a result of engine speed, not a crew selection.",
+        "D": "Its voltage is a steady 115/200 V AC standard; it is the frequency that varies, not the voltage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "generation",
+      "vfg"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "generation",
-   "vfg"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-006",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.2",
-  "tcTopicTitle": "Generation",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.2",
-    "title": "Generation"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "On the ground with both engines shut down and no GPU connected, what normally powers the aircraft — and what is that source's rating?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The batteries alone, rated 75 kVA"
-   },
-   {
-    "id": "B",
-    "text": "Nothing can power the aircraft without a GPU"
-   },
-   {
-    "id": "C",
-    "text": "The APU generator, rated 75 kVA — the same as one VFG"
-   },
-   {
-    "id": "D",
-    "text": "The RAT, which deploys automatically on the ground"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.2",
-    "locator": "TTM Module 1, ATA 24, p. 24-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The APU generator (115/200 V AC, 400–442 Hz) is rated 75 kVA for continuous operation — equal to a VFG — so with the APU running, the aircraft is fully powered on the ground with engines off and no GPU. It can even replace a failed VFG in flight.",
-   "whyOthersAreWrong": {
-    "A": "Batteries give limited 24 V DC only — no AC, and nothing like 75 kVA of aircraft power.",
-    "B": "The APU exists precisely so the aircraft can operate independently of ground support equipment.",
-    "D": "The RAT is an in-flight emergency source; it does not deploy on the ground as a power supply."
-   }
+  {
+    "id": "FAM-A220-M08-006",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.2",
+    "tcTopicTitle": "Generation",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.2",
+        "title": "Generation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On the ground with both engines shut down and no GPU connected, what normally powers the aircraft — and what is that source's rating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The batteries alone, rated 75 kVA"
+      },
+      {
+        "id": "B",
+        "text": "Nothing can power the aircraft without a GPU"
+      },
+      {
+        "id": "C",
+        "text": "The APU generator, rated 75 kVA — the same as one VFG"
+      },
+      {
+        "id": "D",
+        "text": "The RAT, which deploys automatically on the ground"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.2",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The APU generator (115/200 V AC, 400–442 Hz) is rated 75 kVA for continuous operation — equal to a VFG — so with the APU running, the aircraft is fully powered on the ground with engines off and no GPU. It can even replace a failed VFG in flight.",
+      "whyOthersAreWrong": {
+        "A": "Batteries give limited 24 V DC only — no AC, and nothing like 75 kVA of aircraft power.",
+        "B": "The APU exists precisely so the aircraft can operate independently of ground support equipment.",
+        "D": "The RAT is an in-flight emergency source; it does not deploy on the ground as a power supply."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "generation",
+      "apu-generator"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "generation",
-   "apu-generator"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-007",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.3",
-  "tcTopicTitle": "Batteries and Emergency Power",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.3",
-    "title": "Batteries and Emergency Power"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Where are the aircraft's two NiCad batteries installed?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Under the flight deck floor, one on each side"
-   },
-   {
-    "id": "D",
-    "text": "In the right wing-to-body fairing, aft of the wing"
-   },
-   {
-    "id": "B",
-    "text": "In the APU compartment in the tailcone"
-   },
-   {
-    "id": "C",
-    "text": "In the nose equipment bay, beside the external power receptacle"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.3",
-    "locator": "TTM Module 1, ATA 24, p. 24-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The two identical 24 V DC, 42 Ah NiCad batteries are located in the right wing-to-body fairing (WTBF), aft of the wing. Their chargers are in the mid equipment bay.",
-   "whyOthersAreWrong": {
-    "A": "Neither battery is under the flight deck floor; both are together in the right WTBF.",
-    "B": "The tailcone holds the APU; the batteries are at the wing-to-body fairing.",
-    "C": "The nose area holds the electrical service panel and receptacle, not the batteries."
-   }
+  {
+    "id": "FAM-A220-M08-007",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.3",
+    "tcTopicTitle": "Batteries and Emergency Power",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.3",
+        "title": "Batteries and Emergency Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where are the aircraft's two NiCad batteries installed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Under the flight deck floor, one on each side"
+      },
+      {
+        "id": "D",
+        "text": "In the right wing-to-body fairing, aft of the wing"
+      },
+      {
+        "id": "B",
+        "text": "In the APU compartment in the tailcone"
+      },
+      {
+        "id": "C",
+        "text": "In the nose equipment bay, beside the external power receptacle"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.3",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The two identical 24 V DC, 42 Ah NiCad batteries are located in the right wing-to-body fairing (WTBF), aft of the wing. Their chargers are in the mid equipment bay.",
+      "whyOthersAreWrong": {
+        "A": "Neither battery is under the flight deck floor; both are together in the right WTBF.",
+        "B": "The tailcone holds the APU; the batteries are at the wing-to-body fairing.",
+        "C": "The nose area holds the electrical service panel and receptacle, not the batteries."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "batteries",
+      "location"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "batteries",
-   "location"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-008",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.3",
-  "tcTopicTitle": "Batteries and Emergency Power",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.3",
-    "title": "Batteries and Emergency Power"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "During a change of power source — for example, GPU to APU generator — why don't the DC loads flicker or drop out?",
-  "options": [
-   {
-    "id": "B",
-    "text": "The VFGs keep running during every transfer"
-   },
-   {
-    "id": "C",
-    "text": "DC loads are all switched off automatically during transfers"
-   },
-   {
-    "id": "D",
-    "text": "The TRUs store enough energy to run the DC buses for several minutes"
-   },
-   {
-    "id": "A",
-    "text": "The batteries back up the DC buses, giving a no-break power transfer"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.3",
-    "locator": "TTM Module 1, ATA 24, p. 24-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "One of the batteries' standing jobs is to provide backup power to the DC buses so transfers between sources are no-break: the battery carries the DC loads across the switching instant, and the new source then takes over seamlessly.",
-   "whyOthersAreWrong": {
-    "B": "Transfers routinely happen with engines stopped (GPU to APU on the ground), when no VFG is turning at all.",
-    "C": "Loads are not shed for a routine source transfer — the no-break design exists to avoid exactly that.",
-    "D": "TRUs convert AC to DC but store no meaningful energy; they stop when their AC input stops."
-   }
+  {
+    "id": "FAM-A220-M08-008",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.3",
+    "tcTopicTitle": "Batteries and Emergency Power",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.3",
+        "title": "Batteries and Emergency Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a change of power source — for example, GPU to APU generator — why don't the DC loads flicker or drop out?",
+    "options": [
+      {
+        "id": "B",
+        "text": "The VFGs keep running during every transfer"
+      },
+      {
+        "id": "C",
+        "text": "DC loads are all switched off automatically during transfers"
+      },
+      {
+        "id": "D",
+        "text": "The TRUs store enough energy to run the DC buses for several minutes"
+      },
+      {
+        "id": "A",
+        "text": "The batteries back up the DC buses, giving a no-break power transfer"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.3",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "One of the batteries' standing jobs is to provide backup power to the DC buses so transfers between sources are no-break: the battery carries the DC loads across the switching instant, and the new source then takes over seamlessly.",
+      "whyOthersAreWrong": {
+        "B": "Transfers routinely happen with engines stopped (GPU to APU on the ground), when no VFG is turning at all.",
+        "C": "Loads are not shed for a routine source transfer — the no-break design exists to avoid exactly that.",
+        "D": "TRUs convert AC to DC but store no meaningful energy; they stop when their AC input stops."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "batteries",
+      "transfer"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "batteries",
-   "transfer"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-009",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.3",
-  "tcTopicTitle": "Batteries and Emergency Power",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.3",
-    "title": "Batteries and Emergency Power"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "In flight, both VFGs and the APU generator are lost. Describe the emergency power sequence.",
-  "options": [
-   {
-    "id": "A",
-    "text": "The aircraft is without power until the crew restarts an engine, because no emergency electrical source is fitted to take over in flight at all"
-   },
-   {
-    "id": "B",
-    "text": "The batteries immediately power the flight-critical DC loads while the RAT deploys automatically; once up to speed, the RAT generator supplies the essential AC and DC loads, and its pump pressurizes hydraulic system No. 3"
-   },
-   {
-    "id": "C",
-    "text": "External power is connected in flight through the receptacle, a ground power unit being brought alongside to supply the aircraft until landing"
-   },
-   {
-    "id": "D",
-    "text": "The RAT deploys first and the batteries are only used after the RAT fails, the batteries playing no part while the RAT is deploying and spinning up"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.3",
-    "locator": "TTM Module 1, ATA 24, p. 24-12",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The emergency electrical generation system works as a relay: batteries carry the critical loads during the gap, the RAT deploys automatically into the airflow, and its 10 kVA generator then powers the essential primary and secondary loads. The same RAT drives a hydraulic pump for hydraulic system No. 3.",
-   "whyOthersAreWrong": {
-    "A": "The EEGS exists so the aircraft is never left without essential power — batteries and RAT respond without an engine restart.",
-    "C": "External power is a ground-only source; there is no way to connect a GPU in flight.",
-    "D": "The order is the reverse: batteries first (instant), RAT second (it needs time to deploy and spin up)."
-   }
+  {
+    "id": "FAM-A220-M08-009",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.3",
+    "tcTopicTitle": "Batteries and Emergency Power",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.3",
+        "title": "Batteries and Emergency Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In flight, both VFGs and the APU generator are lost. Describe the emergency power sequence.",
+    "options": [
+      {
+        "id": "A",
+        "text": "The aircraft is without power until the crew restarts an engine, because no emergency electrical source is fitted to take over in flight at all"
+      },
+      {
+        "id": "B",
+        "text": "The batteries immediately power the flight-critical DC loads while the RAT deploys automatically; once up to speed, the RAT generator supplies the essential AC and DC loads, and its pump pressurizes hydraulic system No. 3"
+      },
+      {
+        "id": "C",
+        "text": "External power is connected in flight through the receptacle, a ground power unit being brought alongside to supply the aircraft until landing"
+      },
+      {
+        "id": "D",
+        "text": "The RAT deploys first and the batteries are only used after the RAT fails, the batteries playing no part while the RAT is deploying and spinning up"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.3",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The emergency electrical generation system works as a relay: batteries carry the critical loads during the gap, the RAT deploys automatically into the airflow, and its 10 kVA generator then powers the essential primary and secondary loads. The same RAT drives a hydraulic pump for hydraulic system No. 3.",
+      "whyOthersAreWrong": {
+        "A": "The EEGS exists so the aircraft is never left without essential power — batteries and RAT respond without an engine restart.",
+        "C": "External power is a ground-only source; there is no way to connect a GPU in flight.",
+        "D": "The order is the reverse: batteries first (instant), RAT second (it needs time to deploy and spin up)."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "emergency",
+      "rat",
+      "batteries"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "emergency",
-   "rat",
-   "batteries"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-010",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.4",
-  "tcTopicTitle": "Distribution in One Picture",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.4",
-    "title": "Distribution in One Picture"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What does a transformer rectifier unit (TRU) do?",
-  "options": [
-   {
-    "id": "A",
-    "text": "It charges the APU battery during engine starts"
-   },
-   {
-    "id": "C",
-    "text": "It converts 115 V AC into 28 V DC for the DC buses"
-   },
-   {
-    "id": "B",
-    "text": "It regulates the VFG frequency to a constant 400 Hz"
-   },
-   {
-    "id": "D",
-    "text": "It converts 28 V DC into 115 V AC for the AC buses"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.4",
-    "locator": "TTM Module 1, ATA 24, p. 24-6",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "TRUs are the normal source of DC power: each of the three identical units takes AC in and delivers 28 V DC (rated 350 A) for primary and secondary DC distribution. One TRU sits in each electrical power center.",
-   "whyOthersAreWrong": {
-    "A": "Batteries are kept charged by their dedicated battery chargers, not by the TRUs.",
-    "B": "Nothing regulates the VFG to 400 Hz — variable frequency is accepted by design (380–760 Hz).",
-    "D": "The conversion runs AC to DC, not the other way — the AC buses are fed by the generators."
-   }
+  {
+    "id": "FAM-A220-M08-010",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.4",
+    "tcTopicTitle": "Distribution in One Picture",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.4",
+        "title": "Distribution in One Picture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does a transformer rectifier unit (TRU) do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It charges the APU battery during engine starts"
+      },
+      {
+        "id": "C",
+        "text": "It converts 115 V AC into 28 V DC for the DC buses"
+      },
+      {
+        "id": "B",
+        "text": "It regulates the VFG frequency to a constant 400 Hz"
+      },
+      {
+        "id": "D",
+        "text": "It converts 28 V DC into 115 V AC for the AC buses"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.4",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "TRUs are the normal source of DC power: each of the three identical units takes AC in and delivers 28 V DC (rated 350 A) for primary and secondary DC distribution. One TRU sits in each electrical power center.",
+      "whyOthersAreWrong": {
+        "A": "Batteries are kept charged by their dedicated battery chargers, not by the TRUs.",
+        "B": "Nothing regulates the VFG to 400 Hz — variable frequency is accepted by design (380–760 Hz).",
+        "D": "The conversion runs AC to DC, not the other way — the AC buses are fed by the generators."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "distribution",
+      "tru"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "distribution",
-   "tru"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-011",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.4",
-  "tcTopicTitle": "Distribution in One Picture",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.4",
-    "title": "Distribution in One Picture"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is the dividing line between primary and secondary power distribution?",
-  "options": [
-   {
-    "id": "D",
-    "text": "Primary distribution supplies loads greater than 15 A; secondary supplies loads less than 15 A"
-   },
-   {
-    "id": "A",
-    "text": "Primary feeds the left side of the aircraft; secondary feeds the right side"
-   },
-   {
-    "id": "B",
-    "text": "Primary is AC only; secondary is DC only"
-   },
-   {
-    "id": "C",
-    "text": "Primary works in flight; secondary works only on the ground"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.4",
-    "locator": "TTM Module 1, ATA 24, p. 24-2",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The split is by load size. The primary system — centralized in the three EPCs with their contactors and TRUs — supplies the large loads over 15 A. The secondary system, in the CDCs and flight deck CB panels, distributes to the many smaller loads under 15 A through SSPCs and thermal CBs.",
-   "whyOthersAreWrong": {
-    "A": "Distribution is organized by load size and function, not by aircraft side.",
-    "B": "Both primary and secondary distribution carry AC and DC power.",
-    "C": "Both systems work on the ground and in flight; the split is by load current, not by phase of operation."
-   }
+  {
+    "id": "FAM-A220-M08-011",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.4",
+    "tcTopicTitle": "Distribution in One Picture",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.4",
+        "title": "Distribution in One Picture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the dividing line between primary and secondary power distribution?",
+    "options": [
+      {
+        "id": "D",
+        "text": "Primary distribution supplies loads greater than 15 A; secondary supplies loads less than 15 A"
+      },
+      {
+        "id": "A",
+        "text": "Primary feeds the left side of the aircraft; secondary feeds the right side"
+      },
+      {
+        "id": "B",
+        "text": "Primary is AC only; secondary is DC only"
+      },
+      {
+        "id": "C",
+        "text": "Primary works in flight; secondary works only on the ground"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.4",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The split is by load size. The primary system — centralized in the three EPCs with their contactors and TRUs — supplies the large loads over 15 A. The secondary system, in the CDCs and flight deck CB panels, distributes to the many smaller loads under 15 A through SSPCs and thermal CBs.",
+      "whyOthersAreWrong": {
+        "A": "Distribution is organized by load size and function, not by aircraft side.",
+        "B": "Both primary and secondary distribution carry AC and DC power.",
+        "C": "Both systems work on the ground and in flight; the split is by load current, not by phase of operation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "distribution",
+      "epc",
+      "cdc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "distribution",
-   "epc",
-   "cdc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-012",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.4",
-  "tcTopicTitle": "Distribution in One Picture",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.4",
-    "title": "Distribution in One Picture"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A system on the aircraft has no power during a transit. In which order should familiarization-level thinking run?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Reset every circuit breaker on both flight deck panels, then see whether the system comes back to life"
-   },
-   {
-    "id": "C",
-    "text": "Start the APU — all electrical faults are generation faults, so restoring generation restores the system"
-   },
-   {
-    "id": "A",
-    "text": "Check the source is on, check the bus is powered on the electrical synoptic page, then check the protection (SSPC or CB) for that load"
-   },
-   {
-    "id": "D",
-    "text": "Replace the system's LRU first with a serviceable unit, then check the wiring if the fault is still there"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.4",
-    "locator": "TTM Module 1, ATA 24, p. 24-18",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "Distribution is a chain: source, bus, protection, load. The electrical synoptic page shows source and bus status with colored flow lines, and the CB application shows the protective devices. Working the chain in order finds the break without disturbing healthy systems.",
-   "whyOthersAreWrong": {
-    "B": "Mass-resetting breakers destroys the evidence of what tripped and can re-energize a faulty circuit.",
-    "C": "Many 'no power' findings are a single open SSPC or CB with generation perfectly healthy; the synoptic page tells you in seconds.",
-    "D": "Swapping LRUs before checking power condemns good units and can introduce new faults; power comes first."
-   }
+  {
+    "id": "FAM-A220-M08-012",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.4",
+    "tcTopicTitle": "Distribution in One Picture",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.4",
+        "title": "Distribution in One Picture"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A system on the aircraft has no power during a transit. In which order should familiarization-level thinking run?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Reset every circuit breaker on both flight deck panels, then see whether the system comes back to life"
+      },
+      {
+        "id": "C",
+        "text": "Start the APU — all electrical faults are generation faults, so restoring generation restores the system"
+      },
+      {
+        "id": "A",
+        "text": "Check the source is on, check the bus is powered on the electrical synoptic page, then check the protection (SSPC or CB) for that load"
+      },
+      {
+        "id": "D",
+        "text": "Replace the system's LRU first with a serviceable unit, then check the wiring if the fault is still there"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.4",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "Distribution is a chain: source, bus, protection, load. The electrical synoptic page shows source and bus status with colored flow lines, and the CB application shows the protective devices. Working the chain in order finds the break without disturbing healthy systems.",
+      "whyOthersAreWrong": {
+        "B": "Mass-resetting breakers destroys the evidence of what tripped and can re-energize a faulty circuit.",
+        "C": "Many 'no power' findings are a single open SSPC or CB with generation perfectly healthy; the synoptic page tells you in seconds.",
+        "D": "Swapping LRUs before checking power condemns good units and can introduce new faults; power comes first."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "distribution",
+      "troubleshooting"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "distribution",
-   "troubleshooting"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-013",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.5",
-  "tcTopicTitle": "External Power",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.5",
-    "title": "External Power"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Where is the external power receptacle, and what does it accept?",
-  "options": [
-   {
-    "id": "B",
-    "text": "On the left forward fuselage; a standard six-pin connection for 115/200 V AC, 400 Hz ground power, rated 75 kVA"
-   },
-   {
-    "id": "A",
-    "text": "In the nose gear bay; a 28 V DC connection rated 10 kVA"
-   },
-   {
-    "id": "C",
-    "text": "On the right aft fuselage; a DC-only connection for battery carts"
-   },
-   {
-    "id": "D",
-    "text": "On the electrical/towing panel inside the flight deck; any voltage the GPU provides"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.5",
-    "locator": "TTM Module 1, ATA 24, p. 24-4",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "External power is supplied through a standard six-pin AC receptacle on the left forward fuselage, compatible with standard ground support equipment: 115/200 V AC, three-phase, 400 Hz, rated 75 kVA.",
-   "whyOthersAreWrong": {
-    "A": "It is not in the gear bay, and it accepts 115/200 V AC — not 28 V DC.",
-    "C": "The receptacle is forward and on the left, and it is an AC connection, not a DC battery-cart port.",
-    "D": "The receptacle is external, on the nose area service panel — and the aircraft accepts only standard, in-limits power (see the AVAIL indication)."
-   }
+  {
+    "id": "FAM-A220-M08-013",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.5",
+    "tcTopicTitle": "External Power",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.5",
+        "title": "External Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Where is the external power receptacle, and what does it accept?",
+    "options": [
+      {
+        "id": "B",
+        "text": "On the left forward fuselage; a standard six-pin connection for 115/200 V AC, 400 Hz ground power, rated 75 kVA"
+      },
+      {
+        "id": "A",
+        "text": "In the nose gear bay; a 28 V DC connection rated 10 kVA"
+      },
+      {
+        "id": "C",
+        "text": "On the right aft fuselage; a DC-only connection for battery carts"
+      },
+      {
+        "id": "D",
+        "text": "On the electrical/towing panel inside the flight deck; any voltage the GPU provides"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.5",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "External power is supplied through a standard six-pin AC receptacle on the left forward fuselage, compatible with standard ground support equipment: 115/200 V AC, three-phase, 400 Hz, rated 75 kVA.",
+      "whyOthersAreWrong": {
+        "A": "It is not in the gear bay, and it accepts 115/200 V AC — not 28 V DC.",
+        "C": "The receptacle is forward and on the left, and it is an AC connection, not a DC battery-cart port.",
+        "D": "The receptacle is external, on the nose area service panel — and the aircraft accepts only standard, in-limits power (see the AVAIL indication)."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "external-power",
+      "gpu"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "external-power",
-   "gpu"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-014",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.5",
-  "tcTopicTitle": "External Power",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.5",
-    "title": "External Power"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What does the EXT PWR AVAIL indication actually tell you?",
-  "options": [
-   {
-    "id": "A",
-    "text": "External power is already powering the aircraft, with its contactors closed and buses fed"
-   },
-   {
-    "id": "B",
-    "text": "The APU generator is available as a backup and ready to take over the electrical network"
-   },
-   {
-    "id": "C",
-    "text": "External power is connected and its quality is acceptable — the aircraft is offering to let you select it"
-   },
-   {
-    "id": "D",
-    "text": "The GPU battery is fully charged and the unit is ready to be towed to the aircraft"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.5",
-    "locator": "TTM Module 1, ATA 24, p. 24-17",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "AVAIL means power is present at the receptacle and within acceptable limits, ready to be taken. Only after the crew selects external power does the indication become IN USE — that is when the contactors have closed and the GPU is feeding the buses.",
-   "whyOthersAreWrong": {
-    "A": "'Powering the aircraft' is the IN USE state; AVAIL comes before selection.",
-    "B": "The indication belongs to external power only; APU generator status is shown separately on the ELECTRICAL panel.",
-    "D": "AVAIL reports on the power arriving at the aircraft receptacle, not on the GPU's internal state."
-   }
+  {
+    "id": "FAM-A220-M08-014",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.5",
+    "tcTopicTitle": "External Power",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.5",
+        "title": "External Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What does the EXT PWR AVAIL indication actually tell you?",
+    "options": [
+      {
+        "id": "A",
+        "text": "External power is already powering the aircraft, with its contactors closed and buses fed"
+      },
+      {
+        "id": "B",
+        "text": "The APU generator is available as a backup and ready to take over the electrical network"
+      },
+      {
+        "id": "C",
+        "text": "External power is connected and its quality is acceptable — the aircraft is offering to let you select it"
+      },
+      {
+        "id": "D",
+        "text": "The GPU battery is fully charged and the unit is ready to be towed to the aircraft"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.5",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "AVAIL means power is present at the receptacle and within acceptable limits, ready to be taken. Only after the crew selects external power does the indication become IN USE — that is when the contactors have closed and the GPU is feeding the buses.",
+      "whyOthersAreWrong": {
+        "A": "'Powering the aircraft' is the IN USE state; AVAIL comes before selection.",
+        "B": "The indication belongs to external power only; APU generator status is shown separately on the ELECTRICAL panel.",
+        "D": "AVAIL reports on the power arriving at the aircraft receptacle, not on the GPU's internal state."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "external-power",
+      "indications"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "external-power",
-   "indications"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-015",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.5",
-  "tcTopicTitle": "External Power",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.5",
-    "title": "External Power"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "The GPU is plugged in but EXT PWR AVAIL does not light. What is the correct action?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Hold the EXT PWR pushbutton in for 30 seconds to force the contactors closed and connect the supply anyway"
-   },
-   {
-    "id": "B",
-    "text": "Start the engines to charge the receptacle from the engine generators, then try selecting external power again"
-   },
-   {
-    "id": "D",
-    "text": "Do not select external power onto the buses; report the GPU/power problem — AVAIL is the aircraft's quality check, and no AVAIL means the power is absent or unacceptable"
-   },
-   {
-    "id": "C",
-    "text": "Select EXT PWR anyway and use the power; the AVAIL light is only advisory and can safely be disregarded in service"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.5",
-    "locator": "TTM Module 1, ATA 24, p. 24-16",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The aircraft only offers AVAIL when the external power at the receptacle is present and within limits. Without it, selecting the GPU could connect out-of-limits power to the buses. The fault is with the supply — GPU, cable or connection — and it gets reported, not overridden.",
-   "whyOthersAreWrong": {
-    "A": "There is no hold-to-force procedure; contactors respond to a valid selection with valid power.",
-    "B": "Engines have nothing to do with the receptacle's input quality, and starting them is not a GPU repair.",
-    "C": "AVAIL is a protection gate, not an advisory; forcing a selection defeats the quality check."
-   }
+  {
+    "id": "FAM-A220-M08-015",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.5",
+    "tcTopicTitle": "External Power",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.5",
+        "title": "External Power"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The GPU is plugged in but EXT PWR AVAIL does not light. What is the correct action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hold the EXT PWR pushbutton in for 30 seconds to force the contactors closed and connect the supply anyway"
+      },
+      {
+        "id": "B",
+        "text": "Start the engines to charge the receptacle from the engine generators, then try selecting external power again"
+      },
+      {
+        "id": "D",
+        "text": "Do not select external power onto the buses; report the GPU/power problem — AVAIL is the aircraft's quality check, and no AVAIL means the power is absent or unacceptable"
+      },
+      {
+        "id": "C",
+        "text": "Select EXT PWR anyway and use the power; the AVAIL light is only advisory and can safely be disregarded in service"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.5",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The aircraft only offers AVAIL when the external power at the receptacle is present and within limits. Without it, selecting the GPU could connect out-of-limits power to the buses. The fault is with the supply — GPU, cable or connection — and it gets reported, not overridden.",
+      "whyOthersAreWrong": {
+        "A": "There is no hold-to-force procedure; contactors respond to a valid selection with valid power.",
+        "B": "Engines have nothing to do with the receptacle's input quality, and starting them is not a GPU repair.",
+        "C": "AVAIL is a protection gate, not an advisory; forcing a selection defeats the quality check."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "external-power",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [
-   "external-power",
-   "safety"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-016",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.6",
-  "tcTopicTitle": "The Electrical/Towing Service Panel in Daily Use",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.6",
-    "title": "The Electrical/Towing Service Panel in Daily Use"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "For an unpowered tow, what does selecting TOW PWR on the electrical/towing service panel give you?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Hydraulic power to retract the landing gear while the aircraft is being positioned on the stand"
-   },
-   {
-    "id": "A",
-    "text": "Towing power for the panel functions, including the navigation and beacon lights, so the parking brake can be released and the tow lights logic works"
-   },
-   {
-    "id": "C",
-    "text": "Power to start the APU from the nose panel, using the panel's own APU start switch and controls"
-   },
-   {
-    "id": "D",
-    "text": "Full aircraft power, identical to having the APU running, with every bus and system fully powered"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.6",
-    "locator": "TTM Module 1, ATA 24, p. 24-16",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The electrical/towing service panel is the ground power point for towing an otherwise unpowered aircraft: TOW PWR on powers the panel's functions and the navigation and beacon lights, and its PRK BRK switch releases the parking brake — with the green TOW light confirming steering off and brake off.",
-   "whyOthersAreWrong": {
-    "B": "The panel is electrical; it provides no hydraulic power and cannot retract the gear.",
-    "C": "The APU is started from the flight deck APU panel; the service panel only has an APU shutoff switch.",
-    "D": "TOW PWR is a limited ground function, not full aircraft power — the APU or a GPU is needed for that."
-   }
+  {
+    "id": "FAM-A220-M08-016",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.6",
+    "tcTopicTitle": "The Electrical/Towing Service Panel in Daily Use",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.6",
+        "title": "The Electrical/Towing Service Panel in Daily Use"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For an unpowered tow, what does selecting TOW PWR on the electrical/towing service panel give you?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Hydraulic power to retract the landing gear while the aircraft is being positioned on the stand"
+      },
+      {
+        "id": "A",
+        "text": "Towing power for the panel functions, including the navigation and beacon lights, so the parking brake can be released and the tow lights logic works"
+      },
+      {
+        "id": "C",
+        "text": "Power to start the APU from the nose panel, using the panel's own APU start switch and controls"
+      },
+      {
+        "id": "D",
+        "text": "Full aircraft power, identical to having the APU running, with every bus and system fully powered"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.6",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The electrical/towing service panel is the ground power point for towing an otherwise unpowered aircraft: TOW PWR on powers the panel's functions and the navigation and beacon lights, and its PRK BRK switch releases the parking brake — with the green TOW light confirming steering off and brake off.",
+      "whyOthersAreWrong": {
+        "B": "The panel is electrical; it provides no hydraulic power and cannot retract the gear.",
+        "C": "The APU is started from the flight deck APU panel; the service panel only has an APU shutoff switch.",
+        "D": "TOW PWR is a limited ground function, not full aircraft power — the APU or a GPU is needed for that."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "service-panel",
+      "towing"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [
-   "service-panel",
-   "towing"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-017",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.6",
-  "tcTopicTitle": "The Electrical/Towing Service Panel in Daily Use",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.6",
-    "title": "The Electrical/Towing Service Panel in Daily Use"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "What is the difference between an SSPC and a thermal circuit breaker when you use the circuit breaker application?",
-  "options": [
-   {
-    "id": "B",
-    "text": "SSPCs can be monitored, opened and reset from the application; thermal CBs can be monitored there but can only be reset manually on the panel"
-   },
-   {
-    "id": "A",
-    "text": "Both can be reset from the application; the difference is only the current rating"
-   },
-   {
-    "id": "C",
-    "text": "Neither can be monitored from the application — it is a paper list only"
-   },
-   {
-    "id": "D",
-    "text": "Thermal CBs can be reset from the application; SSPCs must be reset by hand"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.6",
-    "locator": "TTM Module 1, ATA 24, p. 24-18",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The CB application gives control and monitoring of circuit protective devices. An SSPC's virtual circuit breaking function can be monitored and controlled from the application. Thermal CBs appear in the application for monitoring, but a tripped thermal CB can only be reset manually at the CB panel.",
-   "whyOthersAreWrong": {
-    "A": "Reset control is exactly the dividing line — thermal CBs are excluded from application reset.",
-    "C": "The application is live: it monitors CPDs and controls SSPCs, with sort and filter functions for the list.",
-    "D": "It is the other way around: SSPCs are the application-controllable ones."
-   }
+  {
+    "id": "FAM-A220-M08-017",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.6",
+    "tcTopicTitle": "The Electrical/Towing Service Panel in Daily Use",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.6",
+        "title": "The Electrical/Towing Service Panel in Daily Use"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "What is the difference between an SSPC and a thermal circuit breaker when you use the circuit breaker application?",
+    "options": [
+      {
+        "id": "B",
+        "text": "SSPCs can be monitored, opened and reset from the application; thermal CBs can be monitored there but can only be reset manually on the panel"
+      },
+      {
+        "id": "A",
+        "text": "Both can be reset from the application; the difference is only the current rating"
+      },
+      {
+        "id": "C",
+        "text": "Neither can be monitored from the application — it is a paper list only"
+      },
+      {
+        "id": "D",
+        "text": "Thermal CBs can be reset from the application; SSPCs must be reset by hand"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.6",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The CB application gives control and monitoring of circuit protective devices. An SSPC's virtual circuit breaking function can be monitored and controlled from the application. Thermal CBs appear in the application for monitoring, but a tripped thermal CB can only be reset manually at the CB panel.",
+      "whyOthersAreWrong": {
+        "A": "Reset control is exactly the dividing line — thermal CBs are excluded from application reset.",
+        "C": "The application is live: it monitors CPDs and controls SSPCs, with sort and filter functions for the list.",
+        "D": "It is the other way around: SSPCs are the application-controllable ones."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "circuit-breakers",
+      "sspc"
+    ],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [
-   "circuit-breakers",
-   "sspc"
-  ],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "FAM-A220-M08-018",
-  "ratingCode": "FAM",
-  "examCode": "FAM-A220",
-  "tcSectionCode": "08",
-  "tcSectionTitle": "A220 Familiarization - Electrical Power",
-  "tcTopicCode": "8.6",
-  "tcTopicTitle": "The Electrical/Towing Service Panel in Daily Use",
-  "topicPath": [
-   {
-    "code": "08",
-    "title": "A220 Familiarization - Electrical Power"
-   },
-   {
-    "code": "8.6",
-    "title": "The Electrical/Towing Service Panel in Daily Use"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "During a turnaround, a fire is suspected at the APU while the flight deck is empty. Which panel, where, gives the ground crew an APU emergency stop — and what else lives on that same panel?",
-  "options": [
-   {
-    "id": "A",
-    "text": "The APU compartment door itself: opening it automatically shuts the APU down, and the door carries the external power controls as well"
-   },
-   {
-    "id": "B",
-    "text": "The refuel panel on the right side of the fuselage: its emergency stop also kills the APU and stops the fuel pumps during servicing"
-   },
-   {
-    "id": "D",
-    "text": "The ELECTRICAL panel on the overhead — the ground crew must enter the flight deck to use it, since no external APU stop is provided"
-   },
-   {
-    "id": "C",
-    "text": "The electrical/towing service panel at the lower left nose: it carries an APU SHUTOFF switch, plus external power indications and switches, towing power and parking brake controls, and headset/OMS connections"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "A220 TTM Module 1 - General Familiarization",
-    "area": "ATA 24 - Electrical Power",
-    "topic": "8.6",
-    "locator": "TTM Module 1, ATA 24, p. 24-16",
-    "note": ""
-   }
-  ],
-  "explanation": {
-   "correct": "The electrical service panel on the lower left side of the nose is the ground crew's electrical control point. Its electrical/towing service panel provides an emergency APU shutoff switch for a fire, battery and external AC switches and indications (EXT PWR AVAIL / IN USE), the TOW PWR and parking brake functions for towing, and OMS/HMU and headset connections.",
-   "whyOthersAreWrong": {
-    "A": "Opening the APU compartment door does not shut the APU down — the shutoff is a switch (one is in the compartment, one on the service panel).",
-    "B": "The refuel panel controls fuel, not the APU; the APU emergency stop for ground crew is on the electrical/towing service panel.",
-    "D": "The overhead ELECTRICAL panel is a flight deck panel; the whole point of the service panel is acting without entering the flight deck."
-   }
-  },
-  "difficulty": 3,
-  "tags": [
-   "service-panel",
-   "apu-shutoff",
-   "safety"
-  ],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "FAM-A220-M08-018",
+    "ratingCode": "FAM",
+    "examCode": "FAM-A220",
+    "tcSectionCode": "08",
+    "tcSectionTitle": "A220 Familiarization - Electrical Power",
+    "tcTopicCode": "8.6",
+    "tcTopicTitle": "The Electrical/Towing Service Panel in Daily Use",
+    "topicPath": [
+      {
+        "code": "08",
+        "title": "A220 Familiarization - Electrical Power"
+      },
+      {
+        "code": "8.6",
+        "title": "The Electrical/Towing Service Panel in Daily Use"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a turnaround, a fire is suspected at the APU while the flight deck is empty. Which panel, where, gives the ground crew an APU emergency stop — and what else lives on that same panel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The APU compartment door itself: opening it automatically shuts the APU down, and the door carries the external power controls as well"
+      },
+      {
+        "id": "B",
+        "text": "The refuel panel on the right side of the fuselage: its emergency stop also kills the APU and stops the fuel pumps during servicing"
+      },
+      {
+        "id": "D",
+        "text": "The ELECTRICAL panel on the overhead — the ground crew must enter the flight deck to use it, since no external APU stop is provided"
+      },
+      {
+        "id": "C",
+        "text": "The electrical/towing service panel at the lower left nose: it carries an APU SHUTOFF switch, plus external power indications and switches, towing power and parking brake controls, and headset/OMS connections"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "A220 TTM Module 1 - General Familiarization",
+        "area": "ATA 24 - Electrical Power",
+        "topic": "8.6",
+        "locator": "TTM Module 1, ATA 24",
+        "note": ""
+      }
+    ],
+    "explanation": {
+      "correct": "The electrical service panel on the lower left side of the nose is the ground crew's electrical control point. Its electrical/towing service panel provides an emergency APU shutoff switch for a fire, battery and external AC switches and indications (EXT PWR AVAIL / IN USE), the TOW PWR and parking brake functions for towing, and OMS/HMU and headset connections.",
+      "whyOthersAreWrong": {
+        "A": "Opening the APU compartment door does not shut the APU down — the shutoff is a switch (one is in the compartment, one on the service panel).",
+        "B": "The refuel panel controls fuel, not the APU; the APU emergency stop for ground crew is on the electrical/towing service panel.",
+        "D": "The overhead ELECTRICAL panel is a flight deck panel; the whole point of the service panel is acting without entering the flight deck."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "service-panel",
+      "apu-shutoff",
+      "safety"
+    ],
+    "status": "draft",
+    "version": 1
+  }
 ]
