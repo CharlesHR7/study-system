@@ -28,6 +28,10 @@ export type NotificationItem = {
 // livres de humanos NÃO ganham params e nunca são traduzidos: o título
 // de um post do Hub / tópico do fórum (hub_queue / forum_reply é
 // conteúdo do autor) e a novidade composta no painel admin (release).
+// O aviso de PERGUNTA NOVA à moderação (forum_new, 3/dez/2026) é o
+// híbrido deliberado: a MOLDURA é texto da casa e lê-se na língua do
+// leitor, mas carrega dentro dos params o título do tópico — texto do
+// autor, reproduzido tal e qual, nunca traduzido.
 export type NotificationParams =
   | { tpl: 'welcome' }
   | {
@@ -36,7 +40,8 @@ export type NotificationParams =
       mk: 'exam' | 'question' | 'exam_result';
       first: boolean;
       pos: number | null;
-    };
+    }
+  | { tpl: 'forum_new'; board: string; title: string; topicId: string };
 
 export function serializeNotificationParams(p: NotificationParams): string {
   return JSON.stringify(p);
@@ -61,6 +66,14 @@ export function parseNotificationParams(raw: string | null | undefined): Notific
         first: v.first === true,
         pos: typeof v.pos === 'number' && Number.isFinite(v.pos) ? v.pos : null,
       };
+    }
+    if (
+      v.tpl === 'forum_new' &&
+      typeof v.board === 'string' &&
+      typeof v.title === 'string' &&
+      typeof v.topicId === 'string'
+    ) {
+      return { tpl: 'forum_new', board: v.board, title: v.title, topicId: v.topicId };
     }
     return null;
   } catch {
@@ -210,8 +223,10 @@ export function notificationTarget(n: {
   if (n.kind === 'release') return '/app/hub-one';
   // Fórum da comunidade: postId guarda o id do TÓPICO do fórum (não é
   // um post do Hub — a aeronave vem nula, por isso esta regra corre
-  // antes do ramo do Hub).
-  if (n.kind === 'forum_reply' && n.postId) return `/app/forum/topic/${n.postId}`;
+  // antes do ramo do Hub). Vale pra resposta nova (forum_reply) e pra
+  // pergunta nova avisada à moderação (forum_new_topic).
+  if ((n.kind === 'forum_reply' || n.kind === 'forum_new_topic') && n.postId)
+    return `/app/forum/topic/${n.postId}`;
   if (n.postId && n.aircraft) return `/app/hub-one/${n.aircraft}/${n.postId}`;
   return '/app/hub-one/queue';
 }

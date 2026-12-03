@@ -1,6 +1,8 @@
 import 'server-only';
 
 import { prisma } from '@/lib/prisma';
+import { parseAdminEmails } from '@/lib/adminAuth';
+import { createAppNotification } from '@/lib/notifications';
 import { hubDisplayName, type HubUser } from '@/lib/hub/server';
 import { getEditedAtMap } from '@/lib/editedAt';
 import { hubAircraftNameTokens } from '@/lib/hub/constants';
@@ -9,6 +11,7 @@ import {
   FORUM_LIMITS_ESTABLISHED,
   FORUM_LIMITS_NEW,
   FORUM_NEW_ACCOUNT_DAYS,
+  forumBoardBySlug,
   forumTextHasLink,
   type ForumBoard,
   type ForumWriteLimits,
@@ -389,6 +392,102 @@ export async function notifyForumReply(
     });
   } catch {
     /* notificações nunca quebram o fluxo do fórum */
+  }
+}
+
+// ─── Aviso de PERGUNTA NOVA à moderação (dono, 3/dez/2026) ────────
+// Tópico novo → AppNotification kind 'forum_new_topic' na caixa de
+// TODOS os moderadores da casa, pra nenhuma pergunta ficar sem
+// resposta no próprio dia. Destinatários = exactamente o conjunto
+// que getHubProfile marca isModerator: admins (ADMIN_EMAILS ou
+// AdminGrant ativo) + fundadores (ReviewerGrant PLENO ativo) +
+// moderadores nomeados (HubModerator ativo) — a mesma recolha que
+// queueRecipientIds faz pra fila do Hub, sem a parte dos
+// especialistas. O autor nunca se avisa a si mesmo (nem quando é
+// moderador) e o quadro Avisos (só a casa posta) não gera aviso.
+// Modelo híbrido: a moldura lê-se na língua do leitor (params
+// tpl 'forum_new' → ntForumModNew) e o título do tópico viaja nos
+// params como texto do autor, tal e qual. Idempotência pelo id
+// determinístico forummod_<topicId>_<userId>; fail-soft por
+// destinatário e no todo — criar o tópico nunca falha por isto.
+async function forumModeratorIds(): Promise<string[]> {
+  try {
+    const now = new Date();
+    const emails = new Set<string>(parseAdminEmails(process.env.ADMIN_EMAILS));
+    // Fundadores: concessão PLENA ativa (products NULL). Se a coluna
+    // products ainda não existir em produção, cai no legado de
+    // grants.ts: qualquer concessão ativa é plena.
+    try {
+      const grants = await prisma.reviewerGrant.findMany({
+        where: { products: null, revokedAt: null, expiresAt: { gt: now } },
+        select: { email: true },
+      });
+      for (const g of grants) emails.add(g.email.toLowerCase());
+    } catch {
+      const grants = await prisma.reviewerGrant.findMany({
+        where: { revokedAt: null, expiresAt: { gt: now } },
+        select: { email: true },
+      });
+      for (const g of grants) emails.add(g.email.toLowerCase());
+    }
+    // Admins nomeados (AdminGrant ativo) — a tabela pode não existir.
+    try {
+      const adminGrants = await prisma.adminGrant.findMany({
+        where: { revokedAt: null },
+        select: { email: true },
+      });
+      for (const g of adminGrants) emails.add(g.email.toLowerCase());
+    } catch {
+      /* tabela de grants de admin pode não existir ainda */
+    }
+    const [usersByEmail, appointed] = await Promise.all([
+      emails.size
+        ? prisma.user.findMany({
+            where: { email: { in: [...emails] } },
+            select: { id: true },
+          })
+        : Promise.resolve([] as { id: string }[]),
+      prisma.hubModerator
+        .findMany({ where: { revokedAt: null }, select: { userId: true } })
+        .catch(() => [] as { userId: string }[]),
+    ]);
+    return [...new Set([...usersByEmail.map((u) => u.id), ...appointed.map((m) => m.userId)])];
+  } catch {
+    return [];
+  }
+}
+
+export async function notifyForumModeratorsNewTopic(topic: {
+  id: string;
+  board: string;
+  title: string;
+  authorId: string;
+}): Promise<void> {
+  try {
+    if (forumBoardBySlug(topic.board)?.houseOnly) return;
+    const moderators = await forumModeratorIds();
+    const recipients = moderators.filter((id) => id !== topic.authorId);
+    if (!recipients.length) return;
+    const snapshot = `New question in the forum: ${topic.title}`;
+    await Promise.all(
+      recipients.map(async (userId) => {
+        try {
+          await createAppNotification({
+            id: `forummod_${topic.id}_${userId}`,
+            userId,
+            kind: 'forum_new_topic',
+            postId: topic.id,
+            aircraft: null,
+            title: snapshot,
+            params: { tpl: 'forum_new', board: topic.board, title: topic.title, topicId: topic.id },
+          });
+        } catch {
+          /* id determinístico: um redisparo bate na PK e é engolido */
+        }
+      }),
+    );
+  } catch {
+    /* avisos à moderação nunca quebram a criação do tópico */
   }
 }
 

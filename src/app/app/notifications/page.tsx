@@ -41,7 +41,11 @@ export default async function NotificationsPage() {
     params: n.params,
     url: notificationTarget(n),
     aircraftLabel:
-      n.kind === 'merit_badge' || n.kind === 'welcome' || n.kind === 'release' || n.kind === 'forum_reply'
+      n.kind === 'merit_badge' ||
+      n.kind === 'welcome' ||
+      n.kind === 'release' ||
+      n.kind === 'forum_reply' ||
+      n.kind === 'forum_new_topic'
         ? 'Hangar 101'
         : n.aircraft
           ? (labels[n.aircraft] ?? n.aircraft)

@@ -4,7 +4,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getHubProfile, getHubUser } from '@/lib/hub/server';
 import { getHubAircraftList } from '@/lib/hub/aircraft';
 import { FORUM_WORLD_TAGS, forumBoardBySlug } from '@/lib/forum/constants';
-import { checkForumWrite } from '@/lib/forum/server';
+import { checkForumWrite, notifyForumModeratorsNewTopic } from '@/lib/forum/server';
 
 function clean(v: unknown, max: number): string {
   return String(v ?? '').trim().slice(0, max);
@@ -69,6 +69,18 @@ export async function POST(req: NextRequest) {
     await prisma.forumSubscription.create({
       data: { userId: user.id, topicId: topic.id },
     }).catch(() => undefined);
+    // A casa é avisada de cada pergunta nova (caixa dos moderadores),
+    // pra nenhuma ficar sem resposta no próprio dia. O quadro Avisos
+    // é da própria casa e não gera aviso. Fail-soft: nunca quebra a
+    // criação do tópico (dono, 3/dez/2026).
+    if (!board.houseOnly) {
+      await notifyForumModeratorsNewTopic({
+        id: topic.id,
+        board: board.slug,
+        title,
+        authorId: user.id,
+      });
+    }
     return NextResponse.json({ ok: true, id: topic.id });
   } catch {
     return NextResponse.json(

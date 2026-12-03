@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ArrowRight, Bell, Mail, Megaphone, MessageCircle, Trash2, Trophy } from 'lucide-react';
 
 import { useLang, type DictKey } from '@/lib/i18n';
+import { forumBoardBySlug } from '@/lib/forum/constants';
 import { MERIT_WORLD_NAME_KEYS } from '@/lib/merit';
 import type { NotificationParams } from '@/lib/notifications';
 
@@ -68,6 +69,16 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
       }
       return s;
     }
+    if (p.tpl === 'forum_new') {
+      // Moldura da casa no idioma do leitor; o título do tópico é
+      // texto do autor e entra tal e qual. Quadro desconhecido → cai
+      // no snapshot, nunca inventa.
+      const board = forumBoardBySlug(p.board);
+      if (!board) return n.title;
+      return t('ntForumModNew')
+        .replace('{board}', t(board.nameKey))
+        .replace('{title}', p.title);
+    }
     return n.title;
   }
 
@@ -110,6 +121,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return t('ntLinkHub');
       case 'forum_reply':
         return t('ntLinkDiscussion');
+      case 'forum_new_topic':
+        return t('ntLinkDiscussion');
       default:
         return n.url.endsWith('/queue') ? t('ntLinkQueue') : t('ntLinkDiscussion');
     }
@@ -121,6 +134,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
       case 'merit_badge':
         return <Trophy className={cls} />;
       case 'forum_reply':
+        return <MessageCircle className={cls} />;
+      case 'forum_new_topic':
         return <MessageCircle className={cls} />;
       case 'release':
         return <Megaphone className={cls} />;
@@ -137,6 +152,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return `${n.aircraftLabel} · ${t('rkNotifKind')} · ${n.dateLabel}`;
       case 'forum_reply':
         return `${n.aircraftLabel} · ${t('ntForumKind')} · ${n.dateLabel}`;
+      case 'forum_new_topic':
+        return `${n.aircraftLabel} · ${t('ntForumModKind')} · ${n.dateLabel}`;
       case 'release':
         return `${n.aircraftLabel} · ${t('ntReleaseKind')} · ${n.dateLabel}`;
       case 'welcome':
