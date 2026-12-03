@@ -881,6 +881,11 @@ model AppNotification {
   title     String // snapshot do título do tópico
   createdAt DateTime  @default(now())
   readAt    DateTime?
+  // Exclusão SUAVE (dono, 3/dez/2026): apagar marca deletedAt e a
+  // mensagem some da lista/contagens do usuário, mas a linha FICA —
+  // a existência dela é o que impede a boas-vindas apagada de voltar a
+  // ser semeada e a novidade apagada de ser re-entregue no mesmo slug.
+  deletedAt DateTime?
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 

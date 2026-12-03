@@ -8,15 +8,17 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { NotificationList, type NotificationRow } from '@/components/notifications/NotificationList';
 import { getHubUser } from '@/lib/hub/server';
-import { ensureWelcomeNotification, listNotifications } from '@/lib/notifications';
+import { ensureWelcomeNotification, listNotifications, notificationTarget } from '@/lib/notifications';
 import { getHubAircraftLabels } from '@/lib/hub/aircraft';
 
 export const dynamic = 'force-dynamic';
 
 // Caixa de notificações (Charles, 2026-11-29): os avisos do sistema —
 // nasce com os eventos da fila de validação do Hub. Não é mensageria
-// entre usuários. Mais novos primeiro; abrir marca como lido e leva
-// direto ao tópico.
+// entre usuários. Mais novos primeiro; abrir mostra a mensagem na
+// íntegra e marca como lido (o destino é um link no fim da mensagem,
+// não um redireccionamento — Charles, 3/dez/2026) e cada mensagem lida
+// pode ser excluída (exclusão suave).
 export default async function NotificationsPage() {
   const user = await getHubUser();
   if (!user) redirect(ROUTES.login);
@@ -34,6 +36,7 @@ export default async function NotificationsPage() {
     id: n.id,
     kind: n.kind,
     title: n.title,
+    url: notificationTarget(n),
     aircraftLabel:
       n.kind === 'merit_badge' || n.kind === 'welcome' || n.kind === 'release' || n.kind === 'forum_reply'
         ? 'Hangar 101'

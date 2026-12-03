@@ -25,12 +25,14 @@ export type NotificationItem = {
 // do usuário vive só no aparelho, em localStorage — não chega ao
 // servidor).
 const WELCOME_TITLE =
-  'Welcome to Hangar 101! This is your mailbox — house notices, Hub validation updates and your merit badges will arrive here. Tap this message to see how the site works.';
+  'Welcome to Hangar 101! This is your mailbox — house notices, Hub validation updates and your merit badges will arrive here. At the end of this message you will find a link to see how the site works.';
 
 /**
  * Semeia a boas-vindas se — e só se — a linha de boas-vindas daquele
  * usuário ainda não existe (verificação direta pela chave primária
- * determinística `welcome_<userId>`). Uma única vez por usuário, à
+ * determinística `welcome_<userId>`). A verificação NÃO exclui linhas
+ * apagadas (exclusão suave): quem apagou a boas-vindas não a volta a
+ * receber. Uma única vez por usuário, à
  * prova de corridas: duas chamadas simultâneas podem passar as duas
  * na verificação, mas só uma grava — a outra bate na PK e é engolida.
  * Fail-soft: nunca quebra o fluxo (e enquanto a tabela não existe em
@@ -57,8 +59,8 @@ export async function getNotificationSummary(
 ): Promise<{ total: number; unread: number }> {
   try {
     const [total, unread] = await Promise.all([
-      prisma.appNotification.count({ where: { userId } }),
-      prisma.appNotification.count({ where: { userId, readAt: null } }),
+      prisma.appNotification.count({ where: { userId, deletedAt: null } }),
+      prisma.appNotification.count({ where: { userId, readAt: null, deletedAt: null } }),
     ]);
     return { total, unread };
   } catch {
@@ -69,7 +71,7 @@ export async function getNotificationSummary(
 export async function listNotifications(userId: string): Promise<NotificationItem[]> {
   try {
     return await prisma.appNotification.findMany({
-      where: { userId },
+      where: { userId, deletedAt: null },
       orderBy: { createdAt: 'desc' },
       take: 50,
       select: {
@@ -87,11 +89,13 @@ export async function listNotifications(userId: string): Promise<NotificationIte
   }
 }
 
-/** Pra onde o toque na notificação leva: direto ao tópico (Hub), à
- *  placa do ranking (badge de mérito), à página que explica como o
- *  site funciona (boas-vindas → ROUTES.instructions, /instructions —
- *  "How to use Hangar 101"; Charles, 2/dez/2026) ou ao Hub One
- *  (novidades da casa, kind 'release'). */
+/** Destino do LINK no fim da mensagem aberta (desde 3/dez/2026 o
+ *  toque na notificação ABRE a leitura; já não redirecciona): direto
+ *  ao tópico (Hub), à placa do ranking (badge de mérito), à página
+ *  que explica como o site funciona (boas-vindas →
+ *  ROUTES.instructions, /instructions — "How to use Hangar 101";
+ *  Charles, 2/dez/2026) ou ao Hub One (novidades da casa, kind
+ *  'release'). A rota de leitura continua a devolver este destino. */
 export function notificationTarget(n: {
   kind?: string | null;
   postId: string | null;
@@ -164,6 +168,9 @@ export async function broadcastReleaseNotice(args: {
 }): Promise<ReleaseBroadcastResult> {
   const users = await prisma.user.findMany({ select: { id: true } });
   const ids = users.map((u) => releaseNotificationId(args.slug, u.id));
+  // Sem filtro de deletedAt de propósito: uma cópia APAGADA pelo
+  // usuário (exclusão suave) conta como existente — redisparar o slug
+  // nunca a re-entrega a quem a apagou.
   const already = new Set(
     (
       await prisma.appNotification.findMany({
