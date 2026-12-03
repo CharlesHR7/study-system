@@ -1,2133 +1,1923 @@
 [
- {
-  "id": "ANAC-BAS-05-001",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.A",
-  "anacTopicTitle": "Aerodinâmica",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.A",
-    "title": "Aerodinâmica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Quais são as quatro forças que atuam em uma aeronave em voo?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Sustentação, peso, empuxo lateral e atrito"
-   },
-   {
-    "id": "C",
-    "text": "Tração, torque, peso e pressão"
-   },
-   {
-    "id": "D",
-    "text": "Arrasto, sustentação, gravidade centrífuga e inércia"
-   },
-   {
-    "id": "A",
-    "text": "Sustentação, peso, tração e arrasto"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aerodinâmica",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "São as quatro forças clássicas: lift, weight, thrust e drag, estudadas em aerodinâmica básica.",
-   "whyOthersAreWrong": {
-    "B": "Não existe 'empuxo lateral' entre as quatro forças; atrito é componente do arrasto.",
-    "C": "Torque é efeito de rotação, não uma das quatro forças do voo.",
-    "D": "Força centrífuga e inércia não compõem o conjunto clássico."
-   }
+  {
+    "id": "ANAC-BAS-05-001",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.A",
+    "anacTopicTitle": "Aerodinâmica",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.A",
+        "title": "Aerodinâmica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Quais são as quatro forças que atuam em uma aeronave em voo?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Sustentação, peso, empuxo lateral e atrito"
+      },
+      {
+        "id": "C",
+        "text": "Tração, torque, peso e pressão"
+      },
+      {
+        "id": "D",
+        "text": "Arrasto, sustentação, gravidade centrífuga e inércia"
+      },
+      {
+        "id": "A",
+        "text": "Sustentação, peso, tração e arrasto"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
+      }
+    ],
+    "explanation": {
+      "correct": "São as quatro forças clássicas: lift, weight, thrust e drag, estudadas em aerodinâmica básica.",
+      "whyOthersAreWrong": {
+        "B": "Não existe 'empuxo lateral' entre as quatro forças; atrito é componente do arrasto.",
+        "C": "Torque é efeito de rotação, não uma das quatro forças do voo.",
+        "D": "Força centrífuga e inércia não compõem o conjunto clássico."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-002",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.A",
-  "anacTopicTitle": "Aerodinâmica",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.A",
-    "title": "Aerodinâmica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A sustentação (lift) atua, de forma simplificada, em oposição a qual força?",
-  "options": [
-   {
-    "id": "A",
-    "text": "À tração do motor"
-   },
-   {
-    "id": "B",
-    "text": "Ao peso da aeronave"
-   },
-   {
-    "id": "C",
-    "text": "Ao arrasto aerodinâmico"
-   },
-   {
-    "id": "D",
-    "text": "À força centrífuga em curva"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aerodinâmica",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Em voo reto e nivelado, a sustentação equilibra o peso.",
-   "whyOthersAreWrong": {
-    "A": "A tração se opõe ao arrasto, não à sustentação.",
-    "C": "O arrasto é equilibrado pela tração.",
-    "D": "A centrífuga aparece em curvas e não é o par clássico da sustentação."
-   }
+  {
+    "id": "ANAC-BAS-05-002",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.A",
+    "anacTopicTitle": "Aerodinâmica",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.A",
+        "title": "Aerodinâmica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A sustentação (lift) atua, de forma simplificada, em oposição a qual força?",
+    "options": [
+      {
+        "id": "A",
+        "text": "À tração do motor"
+      },
+      {
+        "id": "B",
+        "text": "Ao peso da aeronave"
+      },
+      {
+        "id": "C",
+        "text": "Ao arrasto aerodinâmico"
+      },
+      {
+        "id": "D",
+        "text": "À força centrífuga em curva"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
+      }
+    ],
+    "explanation": {
+      "correct": "Em voo reto e nivelado, a sustentação equilibra o peso.",
+      "whyOthersAreWrong": {
+        "A": "A tração se opõe ao arrasto, não à sustentação.",
+        "C": "O arrasto é equilibrado pela tração.",
+        "D": "A centrífuga aparece em curvas e não é o par clássico da sustentação."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-003",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.A",
-  "anacTopicTitle": "Aerodinâmica",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.A",
-    "title": "Aerodinâmica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O arrasto (drag) é a força que:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Impulsiona a aeronave para a frente"
-   },
-   {
-    "id": "B",
-    "text": "Puxa a aeronave para baixo"
-   },
-   {
-    "id": "C",
-    "text": "Se opõe ao movimento da aeronave através do ar"
-   },
-   {
-    "id": "D",
-    "text": "Mantém a aeronave em curva"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aerodinâmica",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O arrasto é a resistência aerodinâmica ao avanço, equilibrada pela tração.",
-   "whyOthersAreWrong": {
-    "A": "Quem impulsiona para a frente é a tração.",
-    "B": "Quem puxa para baixo é o peso.",
-    "D": "A curva depende da componente horizontal da sustentação, não do arrasto."
-   }
+  {
+    "id": "ANAC-BAS-05-003",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.A",
+    "anacTopicTitle": "Aerodinâmica",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.A",
+        "title": "Aerodinâmica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O arrasto (drag) é a força que:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Impulsiona a aeronave para a frente"
+      },
+      {
+        "id": "B",
+        "text": "Puxa a aeronave para baixo"
+      },
+      {
+        "id": "C",
+        "text": "Se opõe ao movimento da aeronave através do ar"
+      },
+      {
+        "id": "D",
+        "text": "Mantém a aeronave em curva"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
+      }
+    ],
+    "explanation": {
+      "correct": "O arrasto é a resistência aerodinâmica ao avanço, equilibrada pela tração.",
+      "whyOthersAreWrong": {
+        "A": "Quem impulsiona para a frente é a tração.",
+        "B": "Quem puxa para baixo é o peso.",
+        "D": "A curva depende da componente horizontal da sustentação, não do arrasto."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-004",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.A",
-  "anacTopicTitle": "Aerodinâmica",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.A",
-    "title": "Aerodinâmica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um perfil aerofólio, o extradorso é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A superfície inferior do perfil"
-   },
-   {
-    "id": "B",
-    "text": "A linha que une bordo de ataque e bordo de fuga"
-   },
-   {
-    "id": "C",
-    "text": "A espessura máxima do perfil"
-   },
-   {
-    "id": "D",
-    "text": "A superfície superior, curva, do perfil"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aerodinâmica",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Extradorso é a face superior; a inferior é o intradorso.",
-   "whyOthersAreWrong": {
-    "A": "A face inferior é o intradorso.",
-    "B": "A linha descrita é a corda do perfil.",
-    "C": "Espessura é uma medida, não uma superfície."
-   }
+  {
+    "id": "ANAC-BAS-05-004",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.A",
+    "anacTopicTitle": "Aerodinâmica",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.A",
+        "title": "Aerodinâmica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um perfil aerofólio, o extradorso é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A superfície inferior do perfil"
+      },
+      {
+        "id": "B",
+        "text": "A linha que une bordo de ataque e bordo de fuga"
+      },
+      {
+        "id": "C",
+        "text": "A espessura máxima do perfil"
+      },
+      {
+        "id": "D",
+        "text": "A superfície superior, curva, do perfil"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
+      }
+    ],
+    "explanation": {
+      "correct": "Extradorso é a face superior; a inferior é o intradorso.",
+      "whyOthersAreWrong": {
+        "A": "A face inferior é o intradorso.",
+        "B": "A linha descrita é a corda do perfil.",
+        "C": "Espessura é uma medida, não uma superfície."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-005",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.A",
-  "anacTopicTitle": "Aerodinâmica",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.A",
-    "title": "Aerodinâmica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A corda de um perfil aerofólio é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A linha reta imaginária entre o bordo de ataque e o bordo de fuga"
-   },
-   {
-    "id": "B",
-    "text": "A distância entre as pontas das asas"
-   },
-   {
-    "id": "C",
-    "text": "A curvatura máxima do extradorso"
-   },
-   {
-    "id": "D",
-    "text": "O comprimento total da fuselagem"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aerodinâmica",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "A corda é a referência para ângulo de ataque e medidas do perfil.",
-   "whyOthersAreWrong": {
-    "B": "Distância entre pontas é a envergadura.",
-    "C": "Curvatura máxima relaciona-se ao arqueamento (camber).",
-    "D": "Fuselagem não define a corda do perfil."
-   }
+  {
+    "id": "ANAC-BAS-05-005",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.A",
+    "anacTopicTitle": "Aerodinâmica",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.A",
+        "title": "Aerodinâmica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A corda de um perfil aerofólio é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A linha reta imaginária entre o bordo de ataque e o bordo de fuga"
+      },
+      {
+        "id": "B",
+        "text": "A distância entre as pontas das asas"
+      },
+      {
+        "id": "C",
+        "text": "A curvatura máxima do extradorso"
+      },
+      {
+        "id": "D",
+        "text": "O comprimento total da fuselagem"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
+      }
+    ],
+    "explanation": {
+      "correct": "A corda é a referência para ângulo de ataque e medidas do perfil.",
+      "whyOthersAreWrong": {
+        "B": "Distância entre pontas é a envergadura.",
+        "C": "Curvatura máxima relaciona-se ao arqueamento (camber).",
+        "D": "Fuselagem não define a corda do perfil."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-006",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.A",
-  "anacTopicTitle": "Aerodinâmica",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.A",
-    "title": "Aerodinâmica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O ângulo de ataque é o ângulo formado entre:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A asa e o horizonte, sempre"
-   },
-   {
-    "id": "C",
-    "text": "O eixo longitudinal e o solo na decolagem"
-   },
-   {
-    "id": "D",
-    "text": "As duas asas de um biplano"
-   },
-   {
-    "id": "B",
-    "text": "A corda do perfil e a direção do vento relativo"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aerodinâmica",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Ângulo de ataque é medido em relação ao vento relativo, não ao horizonte.",
-   "whyOthersAreWrong": {
-    "A": "Ângulo com o horizonte é o ângulo de arfagem (pitch), que pode diferir do de ataque.",
-    "C": "Na decolagem, o que importa continua sendo o vento relativo.",
-    "D": "Entre asas de biplano fala-se de decalagem/escalonamento, não de ângulo de ataque."
-   }
+  {
+    "id": "ANAC-BAS-05-006",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.A",
+    "anacTopicTitle": "Aerodinâmica",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.A",
+        "title": "Aerodinâmica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O ângulo de ataque é o ângulo formado entre:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A asa e o horizonte, sempre"
+      },
+      {
+        "id": "C",
+        "text": "O eixo longitudinal e o solo na decolagem"
+      },
+      {
+        "id": "D",
+        "text": "As duas asas de um biplano"
+      },
+      {
+        "id": "B",
+        "text": "A corda do perfil e a direção do vento relativo"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
+      }
+    ],
+    "explanation": {
+      "correct": "Ângulo de ataque é medido em relação ao vento relativo, não ao horizonte.",
+      "whyOthersAreWrong": {
+        "A": "Ângulo com o horizonte é o ângulo de arfagem (pitch), que pode diferir do de ataque.",
+        "C": "Na decolagem, o que importa continua sendo o vento relativo.",
+        "D": "Entre asas de biplano fala-se de decalagem/escalonamento, não de ângulo de ataque."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-007",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.A",
-  "anacTopicTitle": "Aerodinâmica",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.A",
-    "title": "Aerodinâmica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Quando o ângulo de ataque aumenta além do ângulo crítico, ocorre:",
-  "options": [
-   {
-    "id": "C",
-    "text": "O estol (stall), com perda brusca de sustentação"
-   },
-   {
-    "id": "A",
-    "text": "Aumento ilimitado da sustentação"
-   },
-   {
-    "id": "B",
-    "text": "Redução do arrasto a zero"
-   },
-   {
-    "id": "D",
-    "text": "Inversão dos comandos de voo"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aerodinâmica",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Passado o ângulo crítico, o escoamento se descola do extradorso e a sustentação cai.",
-   "whyOthersAreWrong": {
-    "A": "A sustentação cresce só até o ângulo crítico.",
-    "B": "O arrasto aumenta muito no estol, não some.",
-    "D": "O estol não inverte comandos; reduz a eficácia e a sustentação."
-   }
+  {
+    "id": "ANAC-BAS-05-007",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.A",
+    "anacTopicTitle": "Aerodinâmica",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.A",
+        "title": "Aerodinâmica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Quando o ângulo de ataque aumenta além do ângulo crítico, ocorre:",
+    "options": [
+      {
+        "id": "C",
+        "text": "O estol (stall), com perda brusca de sustentação"
+      },
+      {
+        "id": "A",
+        "text": "Aumento ilimitado da sustentação"
+      },
+      {
+        "id": "B",
+        "text": "Redução do arrasto a zero"
+      },
+      {
+        "id": "D",
+        "text": "Inversão dos comandos de voo"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aerodinâmica."
+      }
+    ],
+    "explanation": {
+      "correct": "Passado o ângulo crítico, o escoamento se descola do extradorso e a sustentação cai.",
+      "whyOthersAreWrong": {
+        "A": "A sustentação cresce só até o ângulo crítico.",
+        "B": "O arrasto aumenta muito no estol, não some.",
+        "D": "O estol não inverte comandos; reduz a eficácia e a sustentação."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-008",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.B",
-  "anacTopicTitle": "Estrutura básica de asa fixa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.B",
-    "title": "Estrutura básica de asa fixa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A longarina (spar) de uma asa tem como função principal:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Servir de tanque de combustível vedado"
-   },
-   {
-    "id": "B",
-    "text": "Alojar os cabos de comando do leme"
-   },
-   {
-    "id": "D",
-    "text": "Suportar as principais cargas de flexão da asa"
-   },
-   {
-    "id": "C",
-    "text": "Proteger a asa contra raios"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estrutura básica de asa fixa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "A longarina é o elemento estrutural principal da asa no sentido da envergadura.",
-   "whyOthersAreWrong": {
-    "A": "Tanques integrais usam a estrutura, mas a função primária da longarina é estrutural.",
-    "B": "Cabos do leme correm pela fuselagem, não pela longarina.",
-    "C": "Proteção contra raios é feita por malhas/tiras condutoras, não pela longarina."
-   }
+  {
+    "id": "ANAC-BAS-05-008",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.B",
+    "anacTopicTitle": "Estrutura básica de asa fixa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.B",
+        "title": "Estrutura básica de asa fixa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A longarina (spar) de uma asa tem como função principal:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Servir de tanque de combustível vedado"
+      },
+      {
+        "id": "B",
+        "text": "Alojar os cabos de comando do leme"
+      },
+      {
+        "id": "D",
+        "text": "Suportar as principais cargas de flexão da asa"
+      },
+      {
+        "id": "C",
+        "text": "Proteger a asa contra raios"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
+      }
+    ],
+    "explanation": {
+      "correct": "A longarina é o elemento estrutural principal da asa no sentido da envergadura.",
+      "whyOthersAreWrong": {
+        "A": "Tanques integrais usam a estrutura, mas a função primária da longarina é estrutural.",
+        "B": "Cabos do leme correm pela fuselagem, não pela longarina.",
+        "C": "Proteção contra raios é feita por malhas/tiras condutoras, não pela longarina."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "A01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "A01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-009",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.B",
-  "anacTopicTitle": "Estrutura básica de asa fixa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.B",
-    "title": "Estrutura básica de asa fixa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "As nervuras (ribs) de uma asa servem para:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Gerar sustentação isoladamente, sem a participação do revestimento"
-   },
-   {
-    "id": "C",
-    "text": "Servir como reservatório de óleo do motor, instalado no interior da asa"
-   },
-   {
-    "id": "A",
-    "text": "Dar forma ao perfil aerodinâmico e transferir cargas ao revestimento e às longarinas"
-   },
-   {
-    "id": "D",
-    "text": "Fixar o trem de pouso ao solo durante o estacionamento"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estrutura básica de asa fixa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "As nervuras mantêm o contorno do perfil e distribuem as cargas aerodinâmicas.",
-   "whyOthersAreWrong": {
-    "B": "A sustentação vem do conjunto da asa, não de nervuras isoladas.",
-    "C": "Reservatório de óleo fica no motor/cárter ou tanque próprio.",
-    "D": "O trem de pouso se fixa à estrutura, não por meio das nervuras."
-   }
+  {
+    "id": "ANAC-BAS-05-009",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.B",
+    "anacTopicTitle": "Estrutura básica de asa fixa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.B",
+        "title": "Estrutura básica de asa fixa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "As nervuras (ribs) de uma asa servem para:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Gerar sustentação isoladamente, sem a participação do revestimento"
+      },
+      {
+        "id": "C",
+        "text": "Servir como reservatório de óleo do motor, instalado no interior da asa"
+      },
+      {
+        "id": "A",
+        "text": "Dar forma ao perfil aerodinâmico e transferir cargas ao revestimento e às longarinas"
+      },
+      {
+        "id": "D",
+        "text": "Fixar o trem de pouso ao solo durante o estacionamento"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
+      }
+    ],
+    "explanation": {
+      "correct": "As nervuras mantêm o contorno do perfil e distribuem as cargas aerodinâmicas.",
+      "whyOthersAreWrong": {
+        "B": "A sustentação vem do conjunto da asa, não de nervuras isoladas.",
+        "C": "Reservatório de óleo fica no motor/cárter ou tanque próprio.",
+        "D": "O trem de pouso se fixa à estrutura, não por meio das nervuras."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "A01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "A01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-010",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.B",
-  "anacTopicTitle": "Estrutura básica de asa fixa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.B",
-    "title": "Estrutura básica de asa fixa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em uma fuselagem semimonocoque, as cargas são suportadas principalmente por:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Por tubos de aço soldados em treliça, cobertos por entelagem"
-   },
-   {
-    "id": "B",
-    "text": "Pelo revestimento reforçado por cavernas, longerons e stringers (reforçadores longitudinais da fuselagem), em conjunto"
-   },
-   {
-    "id": "C",
-    "text": "Pelo piso da cabine e pelas suas vigas de suporte"
-   },
-   {
-    "id": "D",
-    "text": "Pelos painéis reforçados ao redor das janelas"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estrutura básica de asa fixa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Na semimonocoque, o revestimento trabalha em conjunto com cavernas, longerons e stringers, que lhe dão reforço longitudinal. Nota de terminologia: o longeron é o reforçador longitudinal da fuselagem; não confundir com o spar, a viga principal da asa — em português, ambos aparecem por vezes como 'longarina', pelo que este banco usa os termos ingleses para os distinguir.",
-   "whyOthersAreWrong": {
-    "A": "Tubos soldados caracterizam a estrutura tubular treliçada.",
-    "C": "O piso ajuda localmente, mas não é o caminho principal de cargas.",
-    "D": "Janelas são aberturas; exigem reforço ao redor, não suportam a estrutura."
-   }
+  {
+    "id": "ANAC-BAS-05-010",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.B",
+    "anacTopicTitle": "Estrutura básica de asa fixa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.B",
+        "title": "Estrutura básica de asa fixa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em uma fuselagem semimonocoque, as cargas são suportadas principalmente por:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Por tubos de aço soldados em treliça, cobertos por entelagem"
+      },
+      {
+        "id": "B",
+        "text": "Pelo revestimento reforçado por cavernas, longerons e stringers (reforçadores longitudinais da fuselagem), em conjunto"
+      },
+      {
+        "id": "C",
+        "text": "Pelo piso da cabine e pelas suas vigas de suporte"
+      },
+      {
+        "id": "D",
+        "text": "Pelos painéis reforçados ao redor das janelas"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
+      }
+    ],
+    "explanation": {
+      "correct": "Na semimonocoque, o revestimento trabalha em conjunto com cavernas, longerons e stringers, que lhe dão reforço longitudinal. Nota de terminologia: o longeron é o reforçador longitudinal da fuselagem; não confundir com o spar, a viga principal da asa — em português, ambos aparecem por vezes como 'longarina', pelo que este banco usa os termos ingleses para os distinguir.",
+      "whyOthersAreWrong": {
+        "A": "Tubos soldados caracterizam a estrutura tubular treliçada.",
+        "C": "O piso ajuda localmente, mas não é o caminho principal de cargas.",
+        "D": "Janelas são aberturas; exigem reforço ao redor, não suportam a estrutura."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "A01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "A01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-011",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.B",
-  "anacTopicTitle": "Estrutura básica de asa fixa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.B",
-    "title": "Estrutura básica de asa fixa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O conjunto formado por estabilizadores e superfícies traseiras chama-se:",
-  "options": [
-   {
-    "id": "C",
-    "text": "Empenagem"
-   },
-   {
-    "id": "A",
-    "text": "Nacele"
-   },
-   {
-    "id": "B",
-    "text": "Célula de combustível"
-   },
-   {
-    "id": "D",
-    "text": "Bequilha"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estrutura básica de asa fixa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "A empenagem reúne estabilizador horizontal, profundor, estabilizador vertical e leme.",
-   "whyOthersAreWrong": {
-    "A": "Nacele é o alojamento do motor.",
-    "B": "Célula de combustível é parte do tanque/sistema.",
-    "D": "Bequilha é a roda do trem de pouso convencional (traseira)."
-   }
+  {
+    "id": "ANAC-BAS-05-011",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.B",
+    "anacTopicTitle": "Estrutura básica de asa fixa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.B",
+        "title": "Estrutura básica de asa fixa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O conjunto formado por estabilizadores e superfícies traseiras chama-se:",
+    "options": [
+      {
+        "id": "C",
+        "text": "Empenagem"
+      },
+      {
+        "id": "A",
+        "text": "Nacele"
+      },
+      {
+        "id": "B",
+        "text": "Célula de combustível"
+      },
+      {
+        "id": "D",
+        "text": "Bequilha"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
+      }
+    ],
+    "explanation": {
+      "correct": "A empenagem reúne estabilizador horizontal, profundor, estabilizador vertical e leme.",
+      "whyOthersAreWrong": {
+        "A": "Nacele é o alojamento do motor.",
+        "B": "Célula de combustível é parte do tanque/sistema.",
+        "D": "Bequilha é a roda do trem de pouso convencional (traseira)."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13",
+      "A07"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13",
-   "A07"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-012",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.B",
-  "anacTopicTitle": "Estrutura básica de asa fixa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.B",
-    "title": "Estrutura básica de asa fixa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Uma aeronave com trem de pouso formado por duas rodas principais e uma roda de nariz é chamada de:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Convencional (com bequilha)"
-   },
-   {
-    "id": "D",
-    "text": "Triciclo"
-   },
-   {
-    "id": "B",
-    "text": "Tandem"
-   },
-   {
-    "id": "C",
-    "text": "Anfíbia"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estrutura básica de asa fixa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O trem triciclo tem roda de nariz e oferece melhor visibilidade e frenagem em solo.",
-   "whyOthersAreWrong": {
-    "A": "Convencional tem bequilha traseira.",
-    "B": "Tandem tem rodas em linha, como em alguns planadores.",
-    "C": "Anfíbia refere-se à operação em terra e água."
-   }
+  {
+    "id": "ANAC-BAS-05-012",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.B",
+    "anacTopicTitle": "Estrutura básica de asa fixa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.B",
+        "title": "Estrutura básica de asa fixa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Uma aeronave com trem de pouso formado por duas rodas principais e uma roda de nariz é chamada de:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Convencional (com bequilha)"
+      },
+      {
+        "id": "D",
+        "text": "Triciclo"
+      },
+      {
+        "id": "B",
+        "text": "Tandem"
+      },
+      {
+        "id": "C",
+        "text": "Anfíbia"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
+      }
+    ],
+    "explanation": {
+      "correct": "O trem triciclo tem roda de nariz e oferece melhor visibilidade e frenagem em solo.",
+      "whyOthersAreWrong": {
+        "A": "Convencional tem bequilha traseira.",
+        "B": "Tandem tem rodas em linha, como em alguns planadores.",
+        "C": "Anfíbia refere-se à operação em terra e água."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "A01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "A01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-013",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.B",
-  "anacTopicTitle": "Estrutura básica de asa fixa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.B",
-    "title": "Estrutura básica de asa fixa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O montante (strut) em uma asa alta reforçada serve para:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Comandar os flaps por meio de cabos e hastes ligados diretamente à alavanca"
-   },
-   {
-    "id": "C",
-    "text": "Alojar o farol de pouso e de táxi da aeronave"
-   },
-   {
-    "id": "D",
-    "text": "Drenar o combustível da asa para o solo, por meio de válvulas instaladas"
-   },
-   {
-    "id": "A",
-    "text": "Transmitir parte das cargas da asa para a fuselagem, reduzindo a flexão na raiz"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estrutura básica de asa fixa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Montantes externos aliviam a estrutura da raiz da asa em aeronaves de asa alta.",
-   "whyOthersAreWrong": {
-    "B": "Flaps são comandados por cabos/atuadores internos.",
-    "C": "Farol pode até ser instalado em montante em alguns modelos, mas não é sua função estrutural.",
-    "D": "Drenagem é feita por drenos próprios nas partes baixas do tanque."
-   }
+  {
+    "id": "ANAC-BAS-05-013",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.B",
+    "anacTopicTitle": "Estrutura básica de asa fixa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.B",
+        "title": "Estrutura básica de asa fixa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O montante (strut) em uma asa alta reforçada serve para:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Comandar os flaps por meio de cabos e hastes ligados diretamente à alavanca"
+      },
+      {
+        "id": "C",
+        "text": "Alojar o farol de pouso e de táxi da aeronave"
+      },
+      {
+        "id": "D",
+        "text": "Drenar o combustível da asa para o solo, por meio de válvulas instaladas"
+      },
+      {
+        "id": "A",
+        "text": "Transmitir parte das cargas da asa para a fuselagem, reduzindo a flexão na raiz"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estrutura básica de asa fixa."
+      }
+    ],
+    "explanation": {
+      "correct": "Montantes externos aliviam a estrutura da raiz da asa em aeronaves de asa alta.",
+      "whyOthersAreWrong": {
+        "B": "Flaps são comandados por cabos/atuadores internos.",
+        "C": "Farol pode até ser instalado em montante em alguns modelos, mas não é sua função estrutural.",
+        "D": "Drenagem é feita por drenos próprios nas partes baixas do tanque."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "A01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "A01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-014",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.C",
-  "anacTopicTitle": "Superfícies de comando",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.C",
-    "title": "Superfícies de comando"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Os ailerons comandam o movimento da aeronave em torno de qual eixo?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Eixo longitudinal (rolamento/bancagem)"
-   },
-   {
-    "id": "A",
-    "text": "Eixo vertical (guinada)"
-   },
-   {
-    "id": "C",
-    "text": "Eixo lateral (arfagem)"
-   },
-   {
-    "id": "D",
-    "text": "Eixo do motor"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Superfícies de comando",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Ailerons opostos criam sustentação desigual e produzem o rolamento.",
-   "whyOthersAreWrong": {
-    "A": "Guinada é função do leme.",
-    "C": "Arfagem é função do profundor.",
-    "D": "O eixo do motor não é eixo de movimento da aeronave."
-   }
+  {
+    "id": "ANAC-BAS-05-014",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.C",
+    "anacTopicTitle": "Superfícies de comando",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.C",
+        "title": "Superfícies de comando"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Os ailerons comandam o movimento da aeronave em torno de qual eixo?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Eixo longitudinal (rolamento/bancagem)"
+      },
+      {
+        "id": "A",
+        "text": "Eixo vertical (guinada)"
+      },
+      {
+        "id": "C",
+        "text": "Eixo lateral (arfagem)"
+      },
+      {
+        "id": "D",
+        "text": "Eixo do motor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
+      }
+    ],
+    "explanation": {
+      "correct": "Ailerons opostos criam sustentação desigual e produzem o rolamento.",
+      "whyOthersAreWrong": {
+        "A": "Guinada é função do leme.",
+        "C": "Arfagem é função do profundor.",
+        "D": "O eixo do motor não é eixo de movimento da aeronave."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-015",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.C",
-  "anacTopicTitle": "Superfícies de comando",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.C",
-    "title": "Superfícies de comando"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O profundor (elevator) comanda o movimento de:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Rolamento (roll)"
-   },
-   {
-    "id": "C",
-    "text": "Arfagem (pitch) — subir e descer o nariz"
-   },
-   {
-    "id": "B",
-    "text": "Guinada (yaw)"
-   },
-   {
-    "id": "D",
-    "text": "Avanço e recuo em solo"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Superfícies de comando",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O profundor, no estabilizador horizontal, controla a arfagem.",
-   "whyOthersAreWrong": {
-    "A": "Rolamento é dos ailerons.",
-    "B": "Guinada é do leme.",
-    "D": "Movimento em solo não é comando de voo."
-   }
+  {
+    "id": "ANAC-BAS-05-015",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.C",
+    "anacTopicTitle": "Superfícies de comando",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.C",
+        "title": "Superfícies de comando"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O profundor (elevator) comanda o movimento de:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rolamento (roll)"
+      },
+      {
+        "id": "C",
+        "text": "Arfagem (pitch) — subir e descer o nariz"
+      },
+      {
+        "id": "B",
+        "text": "Guinada (yaw)"
+      },
+      {
+        "id": "D",
+        "text": "Avanço e recuo em solo"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
+      }
+    ],
+    "explanation": {
+      "correct": "O profundor, no estabilizador horizontal, controla a arfagem.",
+      "whyOthersAreWrong": {
+        "A": "Rolamento é dos ailerons.",
+        "B": "Guinada é do leme.",
+        "D": "Movimento em solo não é comando de voo."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-016",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.C",
-  "anacTopicTitle": "Superfícies de comando",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.C",
-    "title": "Superfícies de comando"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O leme de direção (rudder) comanda o movimento de:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Arfagem (pitch), com o nariz da aeronave subindo"
-   },
-   {
-    "id": "B",
-    "text": "Rolamento (roll), com inclinação das asas"
-   },
-   {
-    "id": "D",
-    "text": "Guinada (yaw) — nariz para a esquerda ou direita"
-   },
-   {
-    "id": "C",
-    "text": "Extensão dos flaps dos flaps"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Superfícies de comando",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O leme, na empenagem vertical, produz a guinada e coordena curvas.",
-   "whyOthersAreWrong": {
-    "A": "Arfagem é do profundor.",
-    "B": "Rolamento é dos ailerons.",
-    "C": "Flaps têm comando próprio na cabine."
-   }
+  {
+    "id": "ANAC-BAS-05-016",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.C",
+    "anacTopicTitle": "Superfícies de comando",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.C",
+        "title": "Superfícies de comando"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O leme de direção (rudder) comanda o movimento de:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arfagem (pitch), com o nariz da aeronave subindo"
+      },
+      {
+        "id": "B",
+        "text": "Rolamento (roll), com inclinação das asas"
+      },
+      {
+        "id": "D",
+        "text": "Guinada (yaw) — nariz para a esquerda ou direita"
+      },
+      {
+        "id": "C",
+        "text": "Extensão dos flaps dos flaps"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
+      }
+    ],
+    "explanation": {
+      "correct": "O leme, na empenagem vertical, produz a guinada e coordena curvas.",
+      "whyOthersAreWrong": {
+        "A": "Arfagem é do profundor.",
+        "B": "Rolamento é dos ailerons.",
+        "C": "Flaps têm comando próprio na cabine."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-017",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.C",
-  "anacTopicTitle": "Superfícies de comando",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.C",
-    "title": "Superfícies de comando"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Os flaps têm como função principal:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Aumentar a velocidade máxima em cruzeiro, permitindo voar mais rápido com os flaps"
-   },
-   {
-    "id": "A",
-    "text": "Aumentar a sustentação (e o arrasto) em baixas velocidades, como pouso e decolagem"
-   },
-   {
-    "id": "C",
-    "text": "Comandar a guinada em voo em voo, substituindo o leme no controle do nariz"
-   },
-   {
-    "id": "D",
-    "text": "Frear as rodas no pouso, com pastilhas e discos próprios"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Superfícies de comando",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Flaps aumentam o arqueamento/área efetiva, permitindo voar mais devagar com segurança.",
-   "whyOthersAreWrong": {
-    "B": "Em cruzeiro os flaps ficam recolhidos; estendidos, limitam a velocidade.",
-    "C": "Guinada é do leme.",
-    "D": "Freio de roda é sistema hidráulico próprio, não o flap."
-   }
+  {
+    "id": "ANAC-BAS-05-017",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.C",
+    "anacTopicTitle": "Superfícies de comando",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.C",
+        "title": "Superfícies de comando"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Os flaps têm como função principal:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Aumentar a velocidade máxima em cruzeiro, permitindo voar mais rápido com os flaps"
+      },
+      {
+        "id": "A",
+        "text": "Aumentar a sustentação (e o arrasto) em baixas velocidades, como pouso e decolagem"
+      },
+      {
+        "id": "C",
+        "text": "Comandar a guinada em voo em voo, substituindo o leme no controle do nariz"
+      },
+      {
+        "id": "D",
+        "text": "Frear as rodas no pouso, com pastilhas e discos próprios"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
+      }
+    ],
+    "explanation": {
+      "correct": "Flaps aumentam o arqueamento/área efetiva, permitindo voar mais devagar com segurança.",
+      "whyOthersAreWrong": {
+        "B": "Em cruzeiro os flaps ficam recolhidos; estendidos, limitam a velocidade.",
+        "C": "Guinada é do leme.",
+        "D": "Freio de roda é sistema hidráulico próprio, não o flap."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-018",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.C",
-  "anacTopicTitle": "Superfícies de comando",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.C",
-    "title": "Superfícies de comando"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Os spoilers, quando acionados em voo, atuam principalmente:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Aumentando a sustentação da asa, ao melhorar o escoamento do ar sobre o extradorso durante o voo"
-   },
-   {
-    "id": "C",
-    "text": "Estendendo o trem de pouso, baixando as pernas e as rodas para a aproximação final e para o pouso"
-   },
-   {
-    "id": "B",
-    "text": "Quebrando a sustentação ('spoiling' o escoamento) e aumentando o arrasto, auxiliando descida e rolamento"
-   },
-   {
-    "id": "D",
-    "text": "Acionando o reverso do motor, invertendo o sentido do fluxo dos gases de escapamento para ajudar"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Superfícies de comando",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Spoilers reduzem sustentação e ajudam no controle de rolamento e na perda de altitude.",
-   "whyOthersAreWrong": {
-    "A": "Quem aumenta sustentação são flaps/slats.",
-    "C": "Trem de pouso tem alavanca e sistema próprios.",
-    "D": "Reverso é dispositivo do motor, não da asa."
-   }
+  {
+    "id": "ANAC-BAS-05-018",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.C",
+    "anacTopicTitle": "Superfícies de comando",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.C",
+        "title": "Superfícies de comando"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Os spoilers, quando acionados em voo, atuam principalmente:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aumentando a sustentação da asa, ao melhorar o escoamento do ar sobre o extradorso durante o voo"
+      },
+      {
+        "id": "C",
+        "text": "Estendendo o trem de pouso, baixando as pernas e as rodas para a aproximação final e para o pouso"
+      },
+      {
+        "id": "B",
+        "text": "Quebrando a sustentação ('spoiling' o escoamento) e aumentando o arrasto, auxiliando descida e rolamento"
+      },
+      {
+        "id": "D",
+        "text": "Acionando o reverso do motor, invertendo o sentido do fluxo dos gases de escapamento para ajudar"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
+      }
+    ],
+    "explanation": {
+      "correct": "Spoilers reduzem sustentação e ajudam no controle de rolamento e na perda de altitude.",
+      "whyOthersAreWrong": {
+        "A": "Quem aumenta sustentação são flaps/slats.",
+        "C": "Trem de pouso tem alavanca e sistema próprios.",
+        "D": "Reverso é dispositivo do motor, não da asa."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-019",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.C",
-  "anacTopicTitle": "Superfícies de comando",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.C",
-    "title": "Superfícies de comando"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O compensador (trim tab) serve para:",
-  "options": [
-   {
-    "id": "C",
-    "text": "Aliviar o esforço do piloto, mantendo a superfície de comando na posição desejada sem força contínua"
-   },
-   {
-    "id": "A",
-    "text": "Aumentar a potência do motor, por meio de uma ligação mecânica direta com a manete de potência"
-   },
-   {
-    "id": "B",
-    "text": "Travar o trem de pouso em sua posição baixada e travada"
-   },
-   {
-    "id": "D",
-    "text": "Medir a velocidade do ar, por meio de um tubo de Pitot instalado na asa e ligado aos instrumentos"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Superfícies de comando",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O trim ajusta a posição neutra da superfície, eliminando força sustentada no comando.",
-   "whyOthersAreWrong": {
-    "A": "Potência é controlada pela manete do motor.",
-    "B": "Travamento do trem é mecânico/hidráulico próprio.",
-    "D": "Velocidade é medida pelo sistema pitot-estático."
-   }
+  {
+    "id": "ANAC-BAS-05-019",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.C",
+    "anacTopicTitle": "Superfícies de comando",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.C",
+        "title": "Superfícies de comando"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O compensador (trim tab) serve para:",
+    "options": [
+      {
+        "id": "C",
+        "text": "Aliviar o esforço do piloto, mantendo a superfície de comando na posição desejada sem força contínua"
+      },
+      {
+        "id": "A",
+        "text": "Aumentar a potência do motor, por meio de uma ligação mecânica direta com a manete de potência"
+      },
+      {
+        "id": "B",
+        "text": "Travar o trem de pouso em sua posição baixada e travada"
+      },
+      {
+        "id": "D",
+        "text": "Medir a velocidade do ar, por meio de um tubo de Pitot instalado na asa e ligado aos instrumentos"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre superfícies de comando."
+      }
+    ],
+    "explanation": {
+      "correct": "O trim ajusta a posição neutra da superfície, eliminando força sustentada no comando.",
+      "whyOthersAreWrong": {
+        "A": "Potência é controlada pela manete do motor.",
+        "B": "Travamento do trem é mecânico/hidráulico próprio.",
+        "D": "Velocidade é medida pelo sistema pitot-estático."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-020",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.D",
-  "anacTopicTitle": "Aeronaves de asa rotativa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.D",
-    "title": "Aeronaves de asa rotativa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um helicóptero, o rotor principal é responsável por gerar:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apenas o torque de reação sobre a fuselagem do helicóptero"
-   },
-   {
-    "id": "B",
-    "text": "Somente a estabilização da cauda, mantendo o nariz do helicóptero"
-   },
-   {
-    "id": "C",
-    "text": "A tração dos motores a pistão, como se fosse uma hélice comum instalada"
-   },
-   {
-    "id": "D",
-    "text": "Sustentação e, ao inclinar o plano de rotação, o deslocamento horizontal"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aeronaves de asa rotativa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O rotor principal sustenta e, inclinado, produz a componente que move o helicóptero.",
-   "whyOthersAreWrong": {
-    "A": "O torque de reação é efeito a compensar, não a função do rotor.",
-    "B": "Quem estabiliza a cauda é o rotor de cauda (ou sistema equivalente).",
-    "C": "A tração descrita é de hélice em asa fixa."
-   }
+  {
+    "id": "ANAC-BAS-05-020",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.D",
+    "anacTopicTitle": "Aeronaves de asa rotativa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.D",
+        "title": "Aeronaves de asa rotativa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um helicóptero, o rotor principal é responsável por gerar:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apenas o torque de reação sobre a fuselagem do helicóptero"
+      },
+      {
+        "id": "B",
+        "text": "Somente a estabilização da cauda, mantendo o nariz do helicóptero"
+      },
+      {
+        "id": "C",
+        "text": "A tração dos motores a pistão, como se fosse uma hélice comum instalada"
+      },
+      {
+        "id": "D",
+        "text": "Sustentação e, ao inclinar o plano de rotação, o deslocamento horizontal"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
+      }
+    ],
+    "explanation": {
+      "correct": "O rotor principal sustenta e, inclinado, produz a componente que move o helicóptero.",
+      "whyOthersAreWrong": {
+        "A": "O torque de reação é efeito a compensar, não a função do rotor.",
+        "B": "Quem estabiliza a cauda é o rotor de cauda (ou sistema equivalente).",
+        "C": "A tração descrita é de hélice em asa fixa."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-021",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.D",
-  "anacTopicTitle": "Aeronaves de asa rotativa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.D",
-    "title": "Aeronaves de asa rotativa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A função do rotor de cauda em um helicóptero convencional é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Compensar o torque de reação do rotor principal e comandar a guinada"
-   },
-   {
-    "id": "B",
-    "text": "Gerar a sustentação principal do helicóptero"
-   },
-   {
-    "id": "C",
-    "text": "Acionar a bomba hidráulica do sistema"
-   },
-   {
-    "id": "D",
-    "text": "Refrigerar o motor, por meio do fluxo de ar que o rotor de cauda"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aeronaves de asa rotativa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Sem antitorque, a fuselagem giraria em sentido oposto ao do rotor principal.",
-   "whyOthersAreWrong": {
-    "B": "Sustentação principal é do rotor principal.",
-    "C": "Bombas são acionadas pelo motor/transmissão.",
-    "D": "Refrigeração é por fluxo de ar e sistemas próprios do motor."
-   }
+  {
+    "id": "ANAC-BAS-05-021",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.D",
+    "anacTopicTitle": "Aeronaves de asa rotativa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.D",
+        "title": "Aeronaves de asa rotativa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A função do rotor de cauda em um helicóptero convencional é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compensar o torque de reação do rotor principal e comandar a guinada"
+      },
+      {
+        "id": "B",
+        "text": "Gerar a sustentação principal do helicóptero"
+      },
+      {
+        "id": "C",
+        "text": "Acionar a bomba hidráulica do sistema"
+      },
+      {
+        "id": "D",
+        "text": "Refrigerar o motor, por meio do fluxo de ar que o rotor de cauda"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
+      }
+    ],
+    "explanation": {
+      "correct": "Sem antitorque, a fuselagem giraria em sentido oposto ao do rotor principal.",
+      "whyOthersAreWrong": {
+        "B": "Sustentação principal é do rotor principal.",
+        "C": "Bombas são acionadas pelo motor/transmissão.",
+        "D": "Refrigeração é por fluxo de ar e sistemas próprios do motor."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-022",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.D",
-  "anacTopicTitle": "Aeronaves de asa rotativa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.D",
-    "title": "Aeronaves de asa rotativa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O comando coletivo em um helicóptero altera:",
-  "options": [
-   {
-    "id": "B",
-    "text": "O passo de todas as pás do rotor principal ao mesmo tempo, controlando a sustentação"
-   },
-   {
-    "id": "A",
-    "text": "Apenas o passo de uma pá por vez, variando o passo de forma diferente para cada pá"
-   },
-   {
-    "id": "C",
-    "text": "O ângulo do rotor de cauda isoladamente, sem qualquer efeito sobre o passo das pás"
-   },
-   {
-    "id": "D",
-    "text": "A mistura do motor, ajustando a proporção entre combustível e ar admitida"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aeronaves de asa rotativa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O coletivo aumenta ou reduz o passo de todas as pás simultaneamente.",
-   "whyOthersAreWrong": {
-    "A": "Alterar pás individualmente ao longo da volta é função do cíclico.",
-    "C": "O rotor de cauda é comandado pelos pedais.",
-    "D": "Mistura é comando do motor, não do rotor."
-   }
+  {
+    "id": "ANAC-BAS-05-022",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.D",
+    "anacTopicTitle": "Aeronaves de asa rotativa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.D",
+        "title": "Aeronaves de asa rotativa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O comando coletivo em um helicóptero altera:",
+    "options": [
+      {
+        "id": "B",
+        "text": "O passo de todas as pás do rotor principal ao mesmo tempo, controlando a sustentação"
+      },
+      {
+        "id": "A",
+        "text": "Apenas o passo de uma pá por vez, variando o passo de forma diferente para cada pá"
+      },
+      {
+        "id": "C",
+        "text": "O ângulo do rotor de cauda isoladamente, sem qualquer efeito sobre o passo das pás"
+      },
+      {
+        "id": "D",
+        "text": "A mistura do motor, ajustando a proporção entre combustível e ar admitida"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
+      }
+    ],
+    "explanation": {
+      "correct": "O coletivo aumenta ou reduz o passo de todas as pás simultaneamente.",
+      "whyOthersAreWrong": {
+        "A": "Alterar pás individualmente ao longo da volta é função do cíclico.",
+        "C": "O rotor de cauda é comandado pelos pedais.",
+        "D": "Mistura é comando do motor, não do rotor."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-023",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.D",
-  "anacTopicTitle": "Aeronaves de asa rotativa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.D",
-    "title": "Aeronaves de asa rotativa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O comando cíclico em um helicóptero serve para:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Aumentar o passo coletivo de todas as pás"
-   },
-   {
-    "id": "B",
-    "text": "Acionar o rotor de cauda"
-   },
-   {
-    "id": "C",
-    "text": "Inclinar o plano do rotor, controlando arfagem e rolamento (deslocamento)"
-   },
-   {
-    "id": "D",
-    "text": "Ligar o motor de partida"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aeronaves de asa rotativa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O cíclico varia o passo de cada pá ao longo da rotação, inclinando o disco do rotor.",
-   "whyOthersAreWrong": {
-    "A": "Passo de todas as pás ao mesmo tempo é o coletivo.",
-    "B": "Rotor de cauda é comandado pelos pedais.",
-    "D": "Partida é sistema elétrico/próprio do motor."
-   }
+  {
+    "id": "ANAC-BAS-05-023",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.D",
+    "anacTopicTitle": "Aeronaves de asa rotativa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.D",
+        "title": "Aeronaves de asa rotativa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O comando cíclico em um helicóptero serve para:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aumentar o passo coletivo de todas as pás"
+      },
+      {
+        "id": "B",
+        "text": "Acionar o rotor de cauda"
+      },
+      {
+        "id": "C",
+        "text": "Inclinar o plano do rotor, controlando arfagem e rolamento (deslocamento)"
+      },
+      {
+        "id": "D",
+        "text": "Ligar o motor de partida"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
+      }
+    ],
+    "explanation": {
+      "correct": "O cíclico varia o passo de cada pá ao longo da rotação, inclinando o disco do rotor.",
+      "whyOthersAreWrong": {
+        "A": "Passo de todas as pás ao mesmo tempo é o coletivo.",
+        "B": "Rotor de cauda é comandado pelos pedais.",
+        "D": "Partida é sistema elétrico/próprio do motor."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-024",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.D",
-  "anacTopicTitle": "Aeronaves de asa rotativa",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.D",
-    "title": "Aeronaves de asa rotativa"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O fenômeno de autorrotação permite ao helicóptero:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Voar sem rotor de cauda, dispensando qualquer controle de guinada durante a descida"
-   },
-   {
-    "id": "D",
-    "text": "Descer de forma controlada com o rotor girando pelo fluxo de ar, em caso de perda de potência"
-   },
-   {
-    "id": "B",
-    "text": "Decolar verticalmente com o motor desligado, apenas com o ar passando pelo rotor"
-   },
-   {
-    "id": "C",
-    "text": "Pousar com o rotor parado, descendo em direção ao solo como uma aeronave de asa fixa"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Aeronaves de asa rotativa",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Na autorrotação, o fluxo ascendente mantém o rotor girando e permite um pouso controlado.",
-   "whyOthersAreWrong": {
-    "A": "O rotor de cauda continua necessário para a guinada.",
-    "B": "Sem potência não há decolagem vertical sustentada.",
-    "C": "O rotor precisa estar girando; parado, não há sustentação."
-   }
+  {
+    "id": "ANAC-BAS-05-024",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.D",
+    "anacTopicTitle": "Aeronaves de asa rotativa",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.D",
+        "title": "Aeronaves de asa rotativa"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O fenômeno de autorrotação permite ao helicóptero:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voar sem rotor de cauda, dispensando qualquer controle de guinada durante a descida"
+      },
+      {
+        "id": "D",
+        "text": "Descer de forma controlada com o rotor girando pelo fluxo de ar, em caso de perda de potência"
+      },
+      {
+        "id": "B",
+        "text": "Decolar verticalmente com o motor desligado, apenas com o ar passando pelo rotor"
+      },
+      {
+        "id": "C",
+        "text": "Pousar com o rotor parado, descendo em direção ao solo como uma aeronave de asa fixa"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre aeronaves de asa rotativa."
+      }
+    ],
+    "explanation": {
+      "correct": "Na autorrotação, o fluxo ascendente mantém o rotor girando e permite um pouso controlado.",
+      "whyOthersAreWrong": {
+        "A": "O rotor de cauda continua necessário para a guinada.",
+        "B": "Sem potência não há decolagem vertical sustentada.",
+        "C": "O rotor precisa estar girando; parado, não há sustentação."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-025",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.E",
-  "anacTopicTitle": "Estabilidade e controle",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.E",
-    "title": "Estabilidade e controle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Estabilidade estática positiva significa que a aeronave tende a:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Afastar-se cada vez mais do equilíbrio"
-   },
-   {
-    "id": "A",
-    "text": "Retornar à condição de equilíbrio após uma pequena perturbação"
-   },
-   {
-    "id": "C",
-    "text": "Permanecer indiferente a qualquer perturbação"
-   },
-   {
-    "id": "D",
-    "text": "Entrar em estol automaticamente"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estabilidade e controle",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Tendência inicial de retorno ao equilíbrio é a definição de estabilidade estática positiva.",
-   "whyOthersAreWrong": {
-    "B": "Afastar-se é estabilidade negativa (instável).",
-    "C": "Indiferença é estabilidade neutra.",
-    "D": "Estol é fenômeno aerodinâmico de ângulo de ataque, não definição de estabilidade."
-   }
+  {
+    "id": "ANAC-BAS-05-025",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.E",
+    "anacTopicTitle": "Estabilidade e controle",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.E",
+        "title": "Estabilidade e controle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Estabilidade estática positiva significa que a aeronave tende a:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Afastar-se cada vez mais do equilíbrio"
+      },
+      {
+        "id": "A",
+        "text": "Retornar à condição de equilíbrio após uma pequena perturbação"
+      },
+      {
+        "id": "C",
+        "text": "Permanecer indiferente a qualquer perturbação"
+      },
+      {
+        "id": "D",
+        "text": "Entrar em estol automaticamente"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
+      }
+    ],
+    "explanation": {
+      "correct": "Tendência inicial de retorno ao equilíbrio é a definição de estabilidade estática positiva.",
+      "whyOthersAreWrong": {
+        "B": "Afastar-se é estabilidade negativa (instável).",
+        "C": "Indiferença é estabilidade neutra.",
+        "D": "Estol é fenômeno aerodinâmico de ângulo de ataque, não definição de estabilidade."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-026",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.E",
-  "anacTopicTitle": "Estabilidade e controle",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.E",
-    "title": "Estabilidade e controle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O diedro das asas contribui principalmente para a estabilidade:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Longitudinal (arfagem)"
-   },
-   {
-    "id": "C",
-    "text": "Direcional (guinada) apenas"
-   },
-   {
-    "id": "D",
-    "text": "De velocidade do motor"
-   },
-   {
-    "id": "B",
-    "text": "Lateral (em torno do eixo longitudinal)"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estabilidade e controle",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O diedro faz a asa mais baixa gerar mais sustentação, nivelando a aeronave após uma inclinação.",
-   "whyOthersAreWrong": {
-    "A": "Arfagem depende do estabilizador horizontal e do CG.",
-    "C": "Guinada depende sobretudo da empenagem vertical.",
-    "D": "Motor não tem 'estabilidade de velocidade' nesse sentido estrutural."
-   }
+  {
+    "id": "ANAC-BAS-05-026",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.E",
+    "anacTopicTitle": "Estabilidade e controle",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.E",
+        "title": "Estabilidade e controle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O diedro das asas contribui principalmente para a estabilidade:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Longitudinal (arfagem)"
+      },
+      {
+        "id": "C",
+        "text": "Direcional (guinada) apenas"
+      },
+      {
+        "id": "D",
+        "text": "De velocidade do motor"
+      },
+      {
+        "id": "B",
+        "text": "Lateral (em torno do eixo longitudinal)"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
+      }
+    ],
+    "explanation": {
+      "correct": "O diedro faz a asa mais baixa gerar mais sustentação, nivelando a aeronave após uma inclinação.",
+      "whyOthersAreWrong": {
+        "A": "Arfagem depende do estabilizador horizontal e do CG.",
+        "C": "Guinada depende sobretudo da empenagem vertical.",
+        "D": "Motor não tem 'estabilidade de velocidade' nesse sentido estrutural."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-027",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.E",
-  "anacTopicTitle": "Estabilidade e controle",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.E",
-    "title": "Estabilidade e controle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Se o centro de gravidade (CG) ficar atrás do limite traseiro previsto, a aeronave tende a ficar:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Mais estável e econômica"
-   },
-   {
-    "id": "B",
-    "text": "Sem qualquer alteração de comportamento"
-   },
-   {
-    "id": "D",
-    "text": "Mais lenta apenas em solo"
-   },
-   {
-    "id": "C",
-    "text": "Instável em arfagem e difícil de controlar/recuperar"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estabilidade e controle",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "CG muito traseiro reduz a estabilidade longitudinal e pode impedir a recuperação de um estol.",
-   "whyOthersAreWrong": {
-    "A": "Estabilidade diminui, não aumenta, com CG traseiro excessivo.",
-    "B": "Há alteração grave de comportamento, sim.",
-    "D": "O efeito é em voo, no controle de arfagem, não 'apenas em solo'."
-   }
+  {
+    "id": "ANAC-BAS-05-027",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.E",
+    "anacTopicTitle": "Estabilidade e controle",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.E",
+        "title": "Estabilidade e controle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Se o centro de gravidade (CG) ficar atrás do limite traseiro previsto, a aeronave tende a ficar:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mais estável e econômica"
+      },
+      {
+        "id": "B",
+        "text": "Sem qualquer alteração de comportamento"
+      },
+      {
+        "id": "D",
+        "text": "Mais lenta apenas em solo"
+      },
+      {
+        "id": "C",
+        "text": "Instável em arfagem e difícil de controlar/recuperar"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
+      }
+    ],
+    "explanation": {
+      "correct": "CG muito traseiro reduz a estabilidade longitudinal e pode impedir a recuperação de um estol.",
+      "whyOthersAreWrong": {
+        "A": "Estabilidade diminui, não aumenta, com CG traseiro excessivo.",
+        "B": "Há alteração grave de comportamento, sim.",
+        "D": "O efeito é em voo, no controle de arfagem, não 'apenas em solo'."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-028",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.E",
-  "anacTopicTitle": "Estabilidade e controle",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.E",
-    "title": "Estabilidade e controle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A estabilidade direcional (guinada) é proporcionada principalmente por:",
-  "options": [
-   {
-    "id": "D",
-    "text": "Estabilizador vertical (deriva) e área da fuselagem atrás do CG"
-   },
-   {
-    "id": "A",
-    "text": "Ailerons diferenciais, que atuariam diretamente sobre o eixo"
-   },
-   {
-    "id": "B",
-    "text": "Flaps estendidos, que aumentariam a área lateral atrás"
-   },
-   {
-    "id": "C",
-    "text": "Trem de pouso triciclo, cuja roda de nariz manteria a aeronave"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estabilidade e controle",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "A deriva funciona como uma 'pena de flecha', alinhando o nariz com o vento relativo.",
-   "whyOthersAreWrong": {
-    "A": "Ailerons comandam rolamento.",
-    "B": "Flaps atuam em sustentação/arrasto.",
-    "C": "Trem de pouso não estabiliza a guinada em voo."
-   }
+  {
+    "id": "ANAC-BAS-05-028",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.E",
+    "anacTopicTitle": "Estabilidade e controle",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.E",
+        "title": "Estabilidade e controle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A estabilidade direcional (guinada) é proporcionada principalmente por:",
+    "options": [
+      {
+        "id": "D",
+        "text": "Estabilizador vertical (deriva) e área da fuselagem atrás do CG"
+      },
+      {
+        "id": "A",
+        "text": "Ailerons diferenciais, que atuariam diretamente sobre o eixo"
+      },
+      {
+        "id": "B",
+        "text": "Flaps estendidos, que aumentariam a área lateral atrás"
+      },
+      {
+        "id": "C",
+        "text": "Trem de pouso triciclo, cuja roda de nariz manteria a aeronave"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
+      }
+    ],
+    "explanation": {
+      "correct": "A deriva funciona como uma 'pena de flecha', alinhando o nariz com o vento relativo.",
+      "whyOthersAreWrong": {
+        "A": "Ailerons comandam rolamento.",
+        "B": "Flaps atuam em sustentação/arrasto.",
+        "C": "Trem de pouso não estabiliza a guinada em voo."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-029",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.E",
-  "anacTopicTitle": "Estabilidade e controle",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.E",
-    "title": "Estabilidade e controle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O centro de gravidade (CG) é definido como:",
-  "options": [
-   {
-    "id": "B",
-    "text": "O centro geométrico da fuselagem"
-   },
-   {
-    "id": "A",
-    "text": "O ponto onde se considera concentrado todo o peso da aeronave"
-   },
-   {
-    "id": "C",
-    "text": "O ponto médio exato entre as asas"
-   },
-   {
-    "id": "D",
-    "text": "O local do tanque principal, sempre"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estabilidade e controle",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "O CG é o ponto de aplicação resultante do peso, essencial a peso e balanceamento.",
-   "whyOthersAreWrong": {
-    "B": "Centro geométrico não considera a distribuição de massas.",
-    "C": "O CG varia com a carga; não é um ponto fixo entre asas.",
-    "D": "O tanque pode estar perto do CG, mas não o define."
-   }
+  {
+    "id": "ANAC-BAS-05-029",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.E",
+    "anacTopicTitle": "Estabilidade e controle",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.E",
+        "title": "Estabilidade e controle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O centro de gravidade (CG) é definido como:",
+    "options": [
+      {
+        "id": "B",
+        "text": "O centro geométrico da fuselagem"
+      },
+      {
+        "id": "A",
+        "text": "O ponto onde se considera concentrado todo o peso da aeronave"
+      },
+      {
+        "id": "C",
+        "text": "O ponto médio exato entre as asas"
+      },
+      {
+        "id": "D",
+        "text": "O local do tanque principal, sempre"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
+      }
+    ],
+    "explanation": {
+      "correct": "O CG é o ponto de aplicação resultante do peso, essencial a peso e balanceamento.",
+      "whyOthersAreWrong": {
+        "B": "Centro geométrico não considera a distribuição de massas.",
+        "C": "O CG varia com a carga; não é um ponto fixo entre asas.",
+        "D": "O tanque pode estar perto do CG, mas não o define."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-05-030",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.05",
-  "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
-  "anacTopicCode": "BAS.05.E",
-  "anacTopicTitle": "Estabilidade e controle",
-  "topicPath": [
-   {
-    "code": "BAS.05",
-    "title": "Conhecimentos Básicos sobre Aeronaves"
-   },
-   {
-    "code": "BAS.05.E",
-    "title": "Estabilidade e controle"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em relação aos eixos da aeronave, o eixo lateral (transversal) passa:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Do nariz à cauda"
-   },
-   {
-    "id": "C",
-    "text": "Verticalmente pelo centro da aeronave"
-   },
-   {
-    "id": "B",
-    "text": "De uma ponta de asa à outra, e em torno dele ocorre a arfagem"
-   },
-   {
-    "id": "D",
-    "text": "Pelo eixo do motor apenas"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Módulo Básico — MMA",
-    "topic": "Conhecimentos Básicos sobre Aeronaves",
-    "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
-    "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Publicações e conhecimentos aeronáuticos",
-    "topic": "Estabilidade e controle",
-    "locator": "Conhecimentos básicos de aeronaves — aerodinâmica, estruturas e comandos",
-    "note": "Referência complementar oficial da ANAC para conceitos aeronáuticos básicos aplicáveis à formação do MMA."
-   }
-  ],
-  "explanation": {
-   "correct": "Eixo lateral: ponta a ponta das asas; movimento associado é o pitch.",
-   "whyOthersAreWrong": {
-    "A": "Nariz à cauda é o eixo longitudinal (rolamento).",
-    "C": "Vertical é o eixo de guinada.",
-    "D": "O eixo do motor é apenas uma referência mecânica local."
-   }
-  },
-  "difficulty": 3,
-  "sheetIds": [
-   "C13"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "ANAC-BAS-05-030",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.05",
+    "anacSectionTitle": "Conhecimentos Básicos sobre Aeronaves",
+    "anacTopicCode": "BAS.05.E",
+    "anacTopicTitle": "Estabilidade e controle",
+    "topicPath": [
+      {
+        "code": "BAS.05",
+        "title": "Conhecimentos Básicos sobre Aeronaves"
+      },
+      {
+        "code": "BAS.05.E",
+        "title": "Estabilidade e controle"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em relação aos eixos da aeronave, o eixo lateral (transversal) passa:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do nariz à cauda"
+      },
+      {
+        "id": "C",
+        "text": "Verticalmente pelo centro da aeronave"
+      },
+      {
+        "id": "B",
+        "text": "De uma ponta de asa à outra, e em torno dele ocorre a arfagem"
+      },
+      {
+        "id": "D",
+        "text": "Pelo eixo do motor apenas"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Módulo Básico — MMA",
+        "topic": "Conhecimentos Básicos sobre Aeronaves",
+        "locator": "Conteúdo programático — BAS.05 Conhecimentos Básicos sobre Aeronaves",
+        "note": "A IS nº 141-007 estabelece o conteúdo do módulo básico; este item cobre estabilidade e controle."
+      }
+    ],
+    "explanation": {
+      "correct": "Eixo lateral: ponta a ponta das asas; movimento associado é o pitch.",
+      "whyOthersAreWrong": {
+        "A": "Nariz à cauda é o eixo longitudinal (rolamento).",
+        "C": "Vertical é o eixo de guinada.",
+        "D": "O eixo do motor é apenas uma referência mecânica local."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "C13"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
 ]

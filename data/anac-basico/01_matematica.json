@@ -1,2132 +1,1922 @@
 [
- {
-  "id": "ANAC-BAS-01-001",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.A",
-  "anacTopicTitle": "Operações e frações",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.A",
-    "title": "Operações e frações"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é o resultado da soma 3/8 + 1/4?",
-  "options": [
-   {
-    "id": "B",
-    "text": "4/12"
-   },
-   {
-    "id": "C",
-    "text": "1/2"
-   },
-   {
-    "id": "D",
-    "text": "7/8"
-   },
-   {
-    "id": "A",
-    "text": "5/8"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Operações e frações",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Convertendo 1/4 para 2/8, tem-se 3/8 + 2/8 = 5/8.",
-   "whyOthersAreWrong": {
-    "B": "Somar numeradores e denominadores separadamente é incorreto; é preciso igualar os denominadores.",
-    "C": "1/2 corresponde a 4/8, resultado de uma conversão equivocada de 1/4.",
-    "D": "7/8 resultaria de somar 3/8 + 4/8, ou seja, converter 1/4 errado para 4/8."
-   }
+  {
+    "id": "ANAC-BAS-01-001",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.A",
+    "anacTopicTitle": "Operações e frações",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.A",
+        "title": "Operações e frações"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é o resultado da soma 3/8 + 1/4?",
+    "options": [
+      {
+        "id": "B",
+        "text": "4/12"
+      },
+      {
+        "id": "C",
+        "text": "1/2"
+      },
+      {
+        "id": "D",
+        "text": "7/8"
+      },
+      {
+        "id": "A",
+        "text": "5/8"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Operações e frações",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Convertendo 1/4 para 2/8, tem-se 3/8 + 2/8 = 5/8.",
+      "whyOthersAreWrong": {
+        "B": "Somar numeradores e denominadores separadamente é incorreto; é preciso igualar os denominadores.",
+        "C": "1/2 corresponde a 4/8, resultado de uma conversão equivocada de 1/4.",
+        "D": "7/8 resultaria de somar 3/8 + 4/8, ou seja, converter 1/4 errado para 4/8."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-002",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.A",
-  "anacTopicTitle": "Operações e frações",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.A",
-    "title": "Operações e frações"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é o resultado de 5/6 − 1/3?",
-  "options": [
-   {
-    "id": "B",
-    "text": "1/2"
-   },
-   {
-    "id": "A",
-    "text": "2/3"
-   },
-   {
-    "id": "C",
-    "text": "1/3"
-   },
-   {
-    "id": "D",
-    "text": "4/3"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Operações e frações",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Convertendo 1/3 para 2/6, tem-se 5/6 − 2/6 = 3/6 = 1/2.",
-   "whyOthersAreWrong": {
-    "A": "2/3 é o valor de 1/3 convertido, não o resultado da subtração.",
-    "C": "1/3 é o próprio subtraendo, não a diferença.",
-    "D": "4/3 é maior que o minuendo, impossível nesta subtração de frações positivas menores que 1."
-   }
+  {
+    "id": "ANAC-BAS-01-002",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.A",
+    "anacTopicTitle": "Operações e frações",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.A",
+        "title": "Operações e frações"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é o resultado de 5/6 − 1/3?",
+    "options": [
+      {
+        "id": "B",
+        "text": "1/2"
+      },
+      {
+        "id": "A",
+        "text": "2/3"
+      },
+      {
+        "id": "C",
+        "text": "1/3"
+      },
+      {
+        "id": "D",
+        "text": "4/3"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Operações e frações",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Convertendo 1/3 para 2/6, tem-se 5/6 − 2/6 = 3/6 = 1/2.",
+      "whyOthersAreWrong": {
+        "A": "2/3 é o valor de 1/3 convertido, não o resultado da subtração.",
+        "C": "1/3 é o próprio subtraendo, não a diferença.",
+        "D": "4/3 é maior que o minuendo, impossível nesta subtração de frações positivas menores que 1."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-003",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.A",
-  "anacTopicTitle": "Operações e frações",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.A",
-    "title": "Operações e frações"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é o resultado da multiplicação 2/3 × 9/4?",
-  "options": [
-   {
-    "id": "A",
-    "text": "11/7"
-   },
-   {
-    "id": "B",
-    "text": "8/27"
-   },
-   {
-    "id": "C",
-    "text": "3/2"
-   },
-   {
-    "id": "D",
-    "text": "6/12"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Operações e frações",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Multiplicam-se numeradores e denominadores: (2×9)/(3×4) = 18/12 = 3/2.",
-   "whyOthersAreWrong": {
-    "A": "11/7 resultaria de somar numeradores e denominadores, operação que não se aplica à multiplicação.",
-    "B": "8/27 inverte a ordem dos fatores na multiplicação dos termos.",
-    "D": "6/12 = 1/2 decorre de multiplicar apenas parte dos termos corretamente."
-   }
+  {
+    "id": "ANAC-BAS-01-003",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.A",
+    "anacTopicTitle": "Operações e frações",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.A",
+        "title": "Operações e frações"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é o resultado da multiplicação 2/3 × 9/4?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11/7"
+      },
+      {
+        "id": "B",
+        "text": "8/27"
+      },
+      {
+        "id": "C",
+        "text": "3/2"
+      },
+      {
+        "id": "D",
+        "text": "6/12"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Operações e frações",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Multiplicam-se numeradores e denominadores: (2×9)/(3×4) = 18/12 = 3/2.",
+      "whyOthersAreWrong": {
+        "A": "11/7 resultaria de somar numeradores e denominadores, operação que não se aplica à multiplicação.",
+        "B": "8/27 inverte a ordem dos fatores na multiplicação dos termos.",
+        "D": "6/12 = 1/2 decorre de multiplicar apenas parte dos termos corretamente."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-004",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.A",
-  "anacTopicTitle": "Operações e frações",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.A",
-    "title": "Operações e frações"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é o resultado da divisão 7/8 ÷ 7/4?",
-  "options": [
-   {
-    "id": "D",
-    "text": "1/2"
-   },
-   {
-    "id": "A",
-    "text": "49/32"
-   },
-   {
-    "id": "B",
-    "text": "2"
-   },
-   {
-    "id": "C",
-    "text": "7/8"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Operações e frações",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Dividir por 7/4 é multiplicar pelo inverso: 7/8 × 4/7 = 28/56 = 1/2.",
-   "whyOthersAreWrong": {
-    "A": "49/32 é o produto 7/8 × 7/4, sem inverter a segunda fração.",
-    "B": "2 é o inverso do resultado correto.",
-    "C": "7/8 é o dividendo, não o quociente."
-   }
+  {
+    "id": "ANAC-BAS-01-004",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.A",
+    "anacTopicTitle": "Operações e frações",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.A",
+        "title": "Operações e frações"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é o resultado da divisão 7/8 ÷ 7/4?",
+    "options": [
+      {
+        "id": "D",
+        "text": "1/2"
+      },
+      {
+        "id": "A",
+        "text": "49/32"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "7/8"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Operações e frações",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Dividir por 7/4 é multiplicar pelo inverso: 7/8 × 4/7 = 28/56 = 1/2.",
+      "whyOthersAreWrong": {
+        "A": "49/32 é o produto 7/8 × 7/4, sem inverter a segunda fração.",
+        "B": "2 é o inverso do resultado correto.",
+        "C": "7/8 é o dividendo, não o quociente."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-005",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.A",
-  "anacTopicTitle": "Operações e frações",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.A",
-    "title": "Operações e frações"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A fração equivalente ao número decimal 0,375 é:",
-  "options": [
-   {
-    "id": "B",
-    "text": "3/7"
-   },
-   {
-    "id": "A",
-    "text": "3/8"
-   },
-   {
-    "id": "C",
-    "text": "5/8"
-   },
-   {
-    "id": "D",
-    "text": "37/100"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Operações e frações",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "0,375 = 375/1000; simplificando por 125, obtém-se 3/8.",
-   "whyOthersAreWrong": {
-    "B": "3/7 ≈ 0,428, valor diferente de 0,375.",
-    "C": "5/8 = 0,625, bem maior que 0,375.",
-    "D": "37/100 = 0,37, que é uma aproximação, não o valor exato de 0,375."
-   }
+  {
+    "id": "ANAC-BAS-01-005",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.A",
+    "anacTopicTitle": "Operações e frações",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.A",
+        "title": "Operações e frações"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fração equivalente ao número decimal 0,375 é:",
+    "options": [
+      {
+        "id": "B",
+        "text": "3/7"
+      },
+      {
+        "id": "A",
+        "text": "3/8"
+      },
+      {
+        "id": "C",
+        "text": "5/8"
+      },
+      {
+        "id": "D",
+        "text": "37/100"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Operações e frações",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "0,375 = 375/1000; simplificando por 125, obtém-se 3/8.",
+      "whyOthersAreWrong": {
+        "B": "3/7 ≈ 0,428, valor diferente de 0,375.",
+        "C": "5/8 = 0,625, bem maior que 0,375.",
+        "D": "37/100 = 0,37, que é uma aproximação, não o valor exato de 0,375."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-006",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.A",
-  "anacTopicTitle": "Operações e frações",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.A",
-    "title": "Operações e frações"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Resolvendo a expressão 8 + 6 × 2 − 4, respeitando a ordem das operações, obtém-se:",
-  "options": [
-   {
-    "id": "A",
-    "text": "24"
-   },
-   {
-    "id": "C",
-    "text": "12"
-   },
-   {
-    "id": "D",
-    "text": "20"
-   },
-   {
-    "id": "B",
-    "text": "16"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Operações e frações",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Primeiro a multiplicação: 6 × 2 = 12. Depois, da esquerda para a direita: 8 + 12 − 4 = 16.",
-   "whyOthersAreWrong": {
-    "A": "24 resulta de somar 8 + 6 antes de multiplicar, desrespeitando a precedência.",
-    "C": "12 ignora a parcela inicial 8 no cálculo.",
-    "D": "20 resulta de esquecer a subtração final de 4."
-   }
+  {
+    "id": "ANAC-BAS-01-006",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.A",
+    "anacTopicTitle": "Operações e frações",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.A",
+        "title": "Operações e frações"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Resolvendo a expressão 8 + 6 × 2 − 4, respeitando a ordem das operações, obtém-se:",
+    "options": [
+      {
+        "id": "A",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "20"
+      },
+      {
+        "id": "B",
+        "text": "16"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Operações e frações",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Operações e frações previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Primeiro a multiplicação: 6 × 2 = 12. Depois, da esquerda para a direita: 8 + 12 − 4 = 16.",
+      "whyOthersAreWrong": {
+        "A": "24 resulta de somar 8 + 6 antes de multiplicar, desrespeitando a precedência.",
+        "C": "12 ignora a parcela inicial 8 no cálculo.",
+        "D": "20 resulta de esquecer a subtração final de 4."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-007",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.B",
-  "anacTopicTitle": "Razão, proporção e porcentagem",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.B",
-    "title": "Razão, proporção e porcentagem"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A razão 12:18, escrita na forma mais simples, é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "3:2"
-   },
-   {
-    "id": "B",
-    "text": "6:9"
-   },
-   {
-    "id": "D",
-    "text": "12:18"
-   },
-   {
-    "id": "C",
-    "text": "2:3"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Razão, proporção e porcentagem",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Dividindo ambos os termos por 6, 12:18 reduz-se a 2:3.",
-   "whyOthersAreWrong": {
-    "A": "3:2 é a razão inversa da pedida.",
-    "B": "6:9 é uma redução parcial (por 2), não a forma mais simples.",
-    "D": "12:18 é a razão original, sem simplificação."
-   }
+  {
+    "id": "ANAC-BAS-01-007",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.B",
+    "anacTopicTitle": "Razão, proporção e porcentagem",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.B",
+        "title": "Razão, proporção e porcentagem"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A razão 12:18, escrita na forma mais simples, é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3:2"
+      },
+      {
+        "id": "B",
+        "text": "6:9"
+      },
+      {
+        "id": "D",
+        "text": "12:18"
+      },
+      {
+        "id": "C",
+        "text": "2:3"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Razão, proporção e porcentagem",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Dividindo ambos os termos por 6, 12:18 reduz-se a 2:3.",
+      "whyOthersAreWrong": {
+        "A": "3:2 é a razão inversa da pedida.",
+        "B": "6:9 é uma redução parcial (por 2), não a forma mais simples.",
+        "D": "12:18 é a razão original, sem simplificação."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-008",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.B",
-  "anacTopicTitle": "Razão, proporção e porcentagem",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.B",
-    "title": "Razão, proporção e porcentagem"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Se x/5 = 12/15, o valor de x é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "3"
-   },
-   {
-    "id": "D",
-    "text": "4"
-   },
-   {
-    "id": "B",
-    "text": "5"
-   },
-   {
-    "id": "C",
-    "text": "6"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Razão, proporção e porcentagem",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Simplificando 12/15 para 4/5, tem-se x/5 = 4/5, logo x = 4. Também pela regra de três: x = (5 × 12)/15 = 4.",
-   "whyOthersAreWrong": {
-    "A": "3 resultaria de dividir 15 por 5 sem considerar o numerador 12.",
-    "B": "5 é o denominador da primeira fração, não o valor de x.",
-    "C": "6 decorre de uma proporção montada de forma incorreta."
-   }
+  {
+    "id": "ANAC-BAS-01-008",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.B",
+    "anacTopicTitle": "Razão, proporção e porcentagem",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.B",
+        "title": "Razão, proporção e porcentagem"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Se x/5 = 12/15, o valor de x é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "5"
+      },
+      {
+        "id": "C",
+        "text": "6"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Razão, proporção e porcentagem",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Simplificando 12/15 para 4/5, tem-se x/5 = 4/5, logo x = 4. Também pela regra de três: x = (5 × 12)/15 = 4.",
+      "whyOthersAreWrong": {
+        "A": "3 resultaria de dividir 15 por 5 sem considerar o numerador 12.",
+        "B": "5 é o denominador da primeira fração, não o valor de x.",
+        "C": "6 decorre de uma proporção montada de forma incorreta."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-009",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.B",
-  "anacTopicTitle": "Razão, proporção e porcentagem",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.B",
-    "title": "Razão, proporção e porcentagem"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Quanto vale 15% de 200?",
-  "options": [
-   {
-    "id": "B",
-    "text": "15"
-   },
-   {
-    "id": "C",
-    "text": "45"
-   },
-   {
-    "id": "D",
-    "text": "20"
-   },
-   {
-    "id": "A",
-    "text": "30"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Razão, proporção e porcentagem",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "15% de 200 = 0,15 × 200 = 30.",
-   "whyOthersAreWrong": {
-    "B": "15 é o valor da taxa percentual, não o resultado do cálculo.",
-    "C": "45 corresponderia a 22,5% de 200.",
-    "D": "20 corresponderia a 10% de 200."
-   }
+  {
+    "id": "ANAC-BAS-01-009",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.B",
+    "anacTopicTitle": "Razão, proporção e porcentagem",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.B",
+        "title": "Razão, proporção e porcentagem"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Quanto vale 15% de 200?",
+    "options": [
+      {
+        "id": "B",
+        "text": "15"
+      },
+      {
+        "id": "C",
+        "text": "45"
+      },
+      {
+        "id": "D",
+        "text": "20"
+      },
+      {
+        "id": "A",
+        "text": "30"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Razão, proporção e porcentagem",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "15% de 200 = 0,15 × 200 = 30.",
+      "whyOthersAreWrong": {
+        "B": "15 é o valor da taxa percentual, não o resultado do cálculo.",
+        "C": "45 corresponderia a 22,5% de 200.",
+        "D": "20 corresponderia a 10% de 200."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-010",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.B",
-  "anacTopicTitle": "Razão, proporção e porcentagem",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.B",
-    "title": "Razão, proporção e porcentagem"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um componente custava R$ 80,00 e sofreu aumento de 25%. O novo preço é:",
-  "options": [
-   {
-    "id": "B",
-    "text": "R$ 100,00"
-   },
-   {
-    "id": "A",
-    "text": "R$ 105,00"
-   },
-   {
-    "id": "C",
-    "text": "R$ 95,00"
-   },
-   {
-    "id": "D",
-    "text": "R$ 120,00"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Razão, proporção e porcentagem",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "O aumento é 25% de 80 = R$ 20,00; novo preço = 80 + 20 = R$ 100,00.",
-   "whyOthersAreWrong": {
-    "A": "R$ 105,00 corresponderia a um aumento de R$ 25,00, confundindo a taxa com o valor absoluto.",
-    "C": "R$ 95,00 corresponderia a um aumento de apenas 18,75%.",
-    "D": "R$ 120,00 corresponderia a um aumento de 50%."
-   }
+  {
+    "id": "ANAC-BAS-01-010",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.B",
+    "anacTopicTitle": "Razão, proporção e porcentagem",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.B",
+        "title": "Razão, proporção e porcentagem"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um componente custava R$ 80,00 e sofreu aumento de 25%. O novo preço é:",
+    "options": [
+      {
+        "id": "B",
+        "text": "R$ 100,00"
+      },
+      {
+        "id": "A",
+        "text": "R$ 105,00"
+      },
+      {
+        "id": "C",
+        "text": "R$ 95,00"
+      },
+      {
+        "id": "D",
+        "text": "R$ 120,00"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Razão, proporção e porcentagem",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "O aumento é 25% de 80 = R$ 20,00; novo preço = 80 + 20 = R$ 100,00.",
+      "whyOthersAreWrong": {
+        "A": "R$ 105,00 corresponderia a um aumento de R$ 25,00, confundindo a taxa com o valor absoluto.",
+        "C": "R$ 95,00 corresponderia a um aumento de apenas 18,75%.",
+        "D": "R$ 120,00 corresponderia a um aumento de 50%."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-011",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.B",
-  "anacTopicTitle": "Razão, proporção e porcentagem",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.B",
-    "title": "Razão, proporção e porcentagem"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Num desenho em escala 1:50, uma peça mede 3 cm no papel. Seu comprimento real é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "15 cm"
-   },
-   {
-    "id": "B",
-    "text": "5 m"
-   },
-   {
-    "id": "D",
-    "text": "0,6 m"
-   },
-   {
-    "id": "C",
-    "text": "1,5 m"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Razão, proporção e porcentagem",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Na escala 1:50, cada 1 cm no desenho vale 50 cm reais; 3 cm × 50 = 150 cm = 1,5 m.",
-   "whyOthersAreWrong": {
-    "A": "15 cm resultaria de multiplicar por 5, e não por 50.",
-    "B": "5 m superestima a escala aplicada.",
-    "D": "0,6 m resultaria de dividir em vez de multiplicar pela escala."
-   }
+  {
+    "id": "ANAC-BAS-01-011",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.B",
+    "anacTopicTitle": "Razão, proporção e porcentagem",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.B",
+        "title": "Razão, proporção e porcentagem"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Num desenho em escala 1:50, uma peça mede 3 cm no papel. Seu comprimento real é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 cm"
+      },
+      {
+        "id": "B",
+        "text": "5 m"
+      },
+      {
+        "id": "D",
+        "text": "0,6 m"
+      },
+      {
+        "id": "C",
+        "text": "1,5 m"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Razão, proporção e porcentagem",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Na escala 1:50, cada 1 cm no desenho vale 50 cm reais; 3 cm × 50 = 150 cm = 1,5 m.",
+      "whyOthersAreWrong": {
+        "A": "15 cm resultaria de multiplicar por 5, e não por 50.",
+        "B": "5 m superestima a escala aplicada.",
+        "D": "0,6 m resultaria de dividir em vez de multiplicar pela escala."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-012",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.B",
-  "anacTopicTitle": "Razão, proporção e porcentagem",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.B",
-    "title": "Razão, proporção e porcentagem"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O número 40 corresponde a que porcentagem de 160?",
-  "options": [
-   {
-    "id": "A",
-    "text": "40%"
-   },
-   {
-    "id": "D",
-    "text": "25%"
-   },
-   {
-    "id": "B",
-    "text": "20%"
-   },
-   {
-    "id": "C",
-    "text": "30%"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Razão, proporção e porcentagem",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "40/160 = 0,25, ou seja, 25%.",
-   "whyOthersAreWrong": {
-    "A": "40% de 160 seria 64, não 40.",
-    "B": "20% de 160 seria 32, não 40.",
-    "C": "30% de 160 seria 48, não 40."
-   }
+  {
+    "id": "ANAC-BAS-01-012",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.B",
+    "anacTopicTitle": "Razão, proporção e porcentagem",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.B",
+        "title": "Razão, proporção e porcentagem"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O número 40 corresponde a que porcentagem de 160?",
+    "options": [
+      {
+        "id": "A",
+        "text": "40%"
+      },
+      {
+        "id": "D",
+        "text": "25%"
+      },
+      {
+        "id": "B",
+        "text": "20%"
+      },
+      {
+        "id": "C",
+        "text": "30%"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Razão, proporção e porcentagem",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Razão, proporção e porcentagem previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "40/160 = 0,25, ou seja, 25%.",
+      "whyOthersAreWrong": {
+        "A": "40% de 160 seria 64, não 40.",
+        "B": "20% de 160 seria 32, não 40.",
+        "C": "30% de 160 seria 48, não 40."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-013",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.C",
-  "anacTopicTitle": "Potências, raízes e notação científica",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.C",
-    "title": "Potências, raízes e notação científica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O valor da potência 2⁵ é:",
-  "options": [
-   {
-    "id": "B",
-    "text": "10"
-   },
-   {
-    "id": "C",
-    "text": "16"
-   },
-   {
-    "id": "A",
-    "text": "32"
-   },
-   {
-    "id": "D",
-    "text": "64"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Potências, raízes e notação científica",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
-   "whyOthersAreWrong": {
-    "B": "10 resulta de multiplicar a base pelo expoente (2 × 5), o que é incorreto.",
-    "C": "16 é 2⁴, uma multiplicação a menos.",
-    "D": "64 é 2⁶, uma multiplicação a mais."
-   }
+  {
+    "id": "ANAC-BAS-01-013",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.C",
+    "anacTopicTitle": "Potências, raízes e notação científica",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.C",
+        "title": "Potências, raízes e notação científica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O valor da potência 2⁵ é:",
+    "options": [
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "A",
+        "text": "32"
+      },
+      {
+        "id": "D",
+        "text": "64"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Potências, raízes e notação científica",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+      "whyOthersAreWrong": {
+        "B": "10 resulta de multiplicar a base pelo expoente (2 × 5), o que é incorreto.",
+        "C": "16 é 2⁴, uma multiplicação a menos.",
+        "D": "64 é 2⁶, uma multiplicação a mais."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-014",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.C",
-  "anacTopicTitle": "Potências, raízes e notação científica",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.C",
-    "title": "Potências, raízes e notação científica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A raiz quadrada de 144 é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "14"
-   },
-   {
-    "id": "C",
-    "text": "72"
-   },
-   {
-    "id": "B",
-    "text": "12"
-   },
-   {
-    "id": "D",
-    "text": "24"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Potências, raízes e notação científica",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "12 × 12 = 144, logo √144 = 12.",
-   "whyOthersAreWrong": {
-    "A": "14 × 14 = 196, não 144.",
-    "C": "72 é a metade de 144, não sua raiz quadrada.",
-    "D": "24 × 24 = 576, não 144."
-   }
+  {
+    "id": "ANAC-BAS-01-014",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.C",
+    "anacTopicTitle": "Potências, raízes e notação científica",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.C",
+        "title": "Potências, raízes e notação científica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A raiz quadrada de 144 é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "14"
+      },
+      {
+        "id": "C",
+        "text": "72"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "24"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Potências, raízes e notação científica",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "12 × 12 = 144, logo √144 = 12.",
+      "whyOthersAreWrong": {
+        "A": "14 × 14 = 196, não 144.",
+        "C": "72 é a metade de 144, não sua raiz quadrada.",
+        "D": "24 × 24 = 576, não 144."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-015",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.C",
-  "anacTopicTitle": "Potências, raízes e notação científica",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.C",
-    "title": "Potências, raízes e notação científica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O produto 10³ × 10² é igual a:",
-  "options": [
-   {
-    "id": "A",
-    "text": "10⁶"
-   },
-   {
-    "id": "C",
-    "text": "10⁵"
-   },
-   {
-    "id": "B",
-    "text": "10¹"
-   },
-   {
-    "id": "D",
-    "text": "100⁵"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Potências, raízes e notação científica",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Na multiplicação de potências de mesma base, somam-se os expoentes: 3 + 2 = 5, logo 10⁵.",
-   "whyOthersAreWrong": {
-    "A": "10⁶ resultaria de multiplicar os expoentes, regra que não se aplica aqui.",
-    "B": "10¹ resultaria de subtrair os expoentes, regra da divisão.",
-    "D": "100⁵ altera a base e não equivale ao produto dado."
-   }
+  {
+    "id": "ANAC-BAS-01-015",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.C",
+    "anacTopicTitle": "Potências, raízes e notação científica",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.C",
+        "title": "Potências, raízes e notação científica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O produto 10³ × 10² é igual a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "10⁶"
+      },
+      {
+        "id": "C",
+        "text": "10⁵"
+      },
+      {
+        "id": "B",
+        "text": "10¹"
+      },
+      {
+        "id": "D",
+        "text": "100⁵"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Potências, raízes e notação científica",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Na multiplicação de potências de mesma base, somam-se os expoentes: 3 + 2 = 5, logo 10⁵.",
+      "whyOthersAreWrong": {
+        "A": "10⁶ resultaria de multiplicar os expoentes, regra que não se aplica aqui.",
+        "B": "10¹ resultaria de subtrair os expoentes, regra da divisão.",
+        "D": "100⁵ altera a base e não equivale ao produto dado."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-016",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.C",
-  "anacTopicTitle": "Potências, raízes e notação científica",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.C",
-    "title": "Potências, raízes e notação científica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O número 45.000 escrito em notação científica é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "45 × 10³"
-   },
-   {
-    "id": "D",
-    "text": "4,5 × 10⁴"
-   },
-   {
-    "id": "B",
-    "text": "4,5 × 10³"
-   },
-   {
-    "id": "C",
-    "text": "0,45 × 10⁵"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Potências, raízes e notação científica",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Em notação científica o coeficiente fica entre 1 e 10: 45.000 = 4,5 × 10⁴.",
-   "whyOthersAreWrong": {
-    "A": "45 × 10³ tem o valor certo, mas o coeficiente 45 foge ao padrão da notação científica.",
-    "B": "4,5 × 10³ = 4.500, dez vezes menor que o número dado.",
-    "C": "0,45 × 10⁵ tem coeficiente menor que 1, fora do padrão da notação."
-   }
+  {
+    "id": "ANAC-BAS-01-016",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.C",
+    "anacTopicTitle": "Potências, raízes e notação científica",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.C",
+        "title": "Potências, raízes e notação científica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O número 45.000 escrito em notação científica é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "45 × 10³"
+      },
+      {
+        "id": "D",
+        "text": "4,5 × 10⁴"
+      },
+      {
+        "id": "B",
+        "text": "4,5 × 10³"
+      },
+      {
+        "id": "C",
+        "text": "0,45 × 10⁵"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Potências, raízes e notação científica",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Em notação científica o coeficiente fica entre 1 e 10: 45.000 = 4,5 × 10⁴.",
+      "whyOthersAreWrong": {
+        "A": "45 × 10³ tem o valor certo, mas o coeficiente 45 foge ao padrão da notação científica.",
+        "B": "4,5 × 10³ = 4.500, dez vezes menor que o número dado.",
+        "C": "0,45 × 10⁵ tem coeficiente menor que 1, fora do padrão da notação."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-017",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.C",
-  "anacTopicTitle": "Potências, raízes e notação científica",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.C",
-    "title": "Potências, raízes e notação científica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O resultado de (3 × 10³) × (2 × 10²) é:",
-  "options": [
-   {
-    "id": "B",
-    "text": "5 × 10⁵"
-   },
-   {
-    "id": "C",
-    "text": "6 × 10⁶"
-   },
-   {
-    "id": "A",
-    "text": "6 × 10⁵"
-   },
-   {
-    "id": "D",
-    "text": "6 × 10¹"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Potências, raízes e notação científica",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Multiplicam-se os coeficientes (3 × 2 = 6) e somam-se os expoentes (3 + 2 = 5): 6 × 10⁵.",
-   "whyOthersAreWrong": {
-    "B": "5 × 10⁵ soma os coeficientes em vez de multiplicá-los.",
-    "C": "6 × 10⁶ multiplica os expoentes em vez de somá-los.",
-    "D": "6 × 10¹ = 60, muito menor que o produto real (600.000)."
-   }
+  {
+    "id": "ANAC-BAS-01-017",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.C",
+    "anacTopicTitle": "Potências, raízes e notação científica",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.C",
+        "title": "Potências, raízes e notação científica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O resultado de (3 × 10³) × (2 × 10²) é:",
+    "options": [
+      {
+        "id": "B",
+        "text": "5 × 10⁵"
+      },
+      {
+        "id": "C",
+        "text": "6 × 10⁶"
+      },
+      {
+        "id": "A",
+        "text": "6 × 10⁵"
+      },
+      {
+        "id": "D",
+        "text": "6 × 10¹"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Potências, raízes e notação científica",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Multiplicam-se os coeficientes (3 × 2 = 6) e somam-se os expoentes (3 + 2 = 5): 6 × 10⁵.",
+      "whyOthersAreWrong": {
+        "B": "5 × 10⁵ soma os coeficientes em vez de multiplicá-los.",
+        "C": "6 × 10⁶ multiplica os expoentes em vez de somá-los.",
+        "D": "6 × 10¹ = 60, muito menor que o produto real (600.000)."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-018",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.C",
-  "anacTopicTitle": "Potências, raízes e notação científica",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.C",
-    "title": "Potências, raízes e notação científica"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A raiz cúbica de 27 é:",
-  "options": [
-   {
-    "id": "B",
-    "text": "3"
-   },
-   {
-    "id": "A",
-    "text": "9"
-   },
-   {
-    "id": "C",
-    "text": "13,5"
-   },
-   {
-    "id": "D",
-    "text": "6"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática básica",
-    "topic": "Potências, raízes e notação científica",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "3 × 3 × 3 = 27, logo ∛27 = 3.",
-   "whyOthersAreWrong": {
-    "A": "9 é a raiz quadrada de 81 e também 27 ÷ 3, não a raiz cúbica.",
-    "C": "13,5 é a metade de 27, sem relação com radiciação.",
-    "D": "6 × 6 × 6 = 216, não 27."
-   }
+  {
+    "id": "ANAC-BAS-01-018",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.C",
+    "anacTopicTitle": "Potências, raízes e notação científica",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.C",
+        "title": "Potências, raízes e notação científica"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A raiz cúbica de 27 é:",
+    "options": [
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "A",
+        "text": "9"
+      },
+      {
+        "id": "C",
+        "text": "13,5"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática básica",
+        "topic": "Potências, raízes e notação científica",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Potências, raízes e notação científica previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "3 × 3 × 3 = 27, logo ∛27 = 3.",
+      "whyOthersAreWrong": {
+        "A": "9 é a raiz quadrada de 81 e também 27 ÷ 3, não a raiz cúbica.",
+        "C": "13,5 é a metade de 27, sem relação com radiciação.",
+        "D": "6 × 6 × 6 = 216, não 27."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-019",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.D",
-  "anacTopicTitle": "Geometria e áreas/volumes",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.D",
-    "title": "Geometria e áreas/volumes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A área de um retângulo de 12 m de comprimento por 5 m de largura é:",
-  "options": [
-   {
-    "id": "C",
-    "text": "60 m²"
-   },
-   {
-    "id": "A",
-    "text": "34 m²"
-   },
-   {
-    "id": "B",
-    "text": "17 m²"
-   },
-   {
-    "id": "D",
-    "text": "120 m²"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada",
-    "topic": "Geometria e áreas/volumes",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Área do retângulo = comprimento × largura = 12 × 5 = 60 m².",
-   "whyOthersAreWrong": {
-    "A": "34 m² é o perímetro (2 × (12 + 5)), não a área.",
-    "B": "17 m² é a soma dos lados, sem significado geométrico aqui.",
-    "D": "120 m² é o dobro da área correta."
-   }
+  {
+    "id": "ANAC-BAS-01-019",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.D",
+    "anacTopicTitle": "Geometria e áreas/volumes",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.D",
+        "title": "Geometria e áreas/volumes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A área de um retângulo de 12 m de comprimento por 5 m de largura é:",
+    "options": [
+      {
+        "id": "C",
+        "text": "60 m²"
+      },
+      {
+        "id": "A",
+        "text": "34 m²"
+      },
+      {
+        "id": "B",
+        "text": "17 m²"
+      },
+      {
+        "id": "D",
+        "text": "120 m²"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada",
+        "topic": "Geometria e áreas/volumes",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Área do retângulo = comprimento × largura = 12 × 5 = 60 m².",
+      "whyOthersAreWrong": {
+        "A": "34 m² é o perímetro (2 × (12 + 5)), não a área.",
+        "B": "17 m² é a soma dos lados, sem significado geométrico aqui.",
+        "D": "120 m² é o dobro da área correta."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-020",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.D",
-  "anacTopicTitle": "Geometria e áreas/volumes",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.D",
-    "title": "Geometria e áreas/volumes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A área de um triângulo de base 10 cm e altura 6 cm é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "60 cm²"
-   },
-   {
-    "id": "D",
-    "text": "30 cm²"
-   },
-   {
-    "id": "B",
-    "text": "16 cm²"
-   },
-   {
-    "id": "C",
-    "text": "36 cm²"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada",
-    "topic": "Geometria e áreas/volumes",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Área do triângulo = (base × altura) ÷ 2 = (10 × 6) ÷ 2 = 30 cm².",
-   "whyOthersAreWrong": {
-    "A": "60 cm² esquece a divisão por 2 da fórmula.",
-    "B": "16 cm² é a soma de base e altura, não a área.",
-    "C": "36 cm² não corresponde a nenhuma aplicação correta da fórmula."
-   }
+  {
+    "id": "ANAC-BAS-01-020",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.D",
+    "anacTopicTitle": "Geometria e áreas/volumes",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.D",
+        "title": "Geometria e áreas/volumes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A área de um triângulo de base 10 cm e altura 6 cm é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "60 cm²"
+      },
+      {
+        "id": "D",
+        "text": "30 cm²"
+      },
+      {
+        "id": "B",
+        "text": "16 cm²"
+      },
+      {
+        "id": "C",
+        "text": "36 cm²"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada",
+        "topic": "Geometria e áreas/volumes",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Área do triângulo = (base × altura) ÷ 2 = (10 × 6) ÷ 2 = 30 cm².",
+      "whyOthersAreWrong": {
+        "A": "60 cm² esquece a divisão por 2 da fórmula.",
+        "B": "16 cm² é a soma de base e altura, não a área.",
+        "C": "36 cm² não corresponde a nenhuma aplicação correta da fórmula."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-021",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.D",
-  "anacTopicTitle": "Geometria e áreas/volumes",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.D",
-    "title": "Geometria e áreas/volumes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O volume de uma caixa de 2 m × 3 m × 4 m é:",
-  "options": [
-   {
-    "id": "B",
-    "text": "9 m³"
-   },
-   {
-    "id": "C",
-    "text": "26 m³"
-   },
-   {
-    "id": "A",
-    "text": "24 m³"
-   },
-   {
-    "id": "D",
-    "text": "12 m³"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada",
-    "topic": "Geometria e áreas/volumes",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "Volume = 2 × 3 × 4 = 24 m³.",
-   "whyOthersAreWrong": {
-    "B": "9 m³ é a soma das três dimensões, não o produto.",
-    "C": "26 m³ não resulta do produto das dimensões dadas.",
-    "D": "12 m³ considera apenas duas das três dimensões (3 × 4)."
-   }
+  {
+    "id": "ANAC-BAS-01-021",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.D",
+    "anacTopicTitle": "Geometria e áreas/volumes",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.D",
+        "title": "Geometria e áreas/volumes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O volume de uma caixa de 2 m × 3 m × 4 m é:",
+    "options": [
+      {
+        "id": "B",
+        "text": "9 m³"
+      },
+      {
+        "id": "C",
+        "text": "26 m³"
+      },
+      {
+        "id": "A",
+        "text": "24 m³"
+      },
+      {
+        "id": "D",
+        "text": "12 m³"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada",
+        "topic": "Geometria e áreas/volumes",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Volume = 2 × 3 × 4 = 24 m³.",
+      "whyOthersAreWrong": {
+        "B": "9 m³ é a soma das três dimensões, não o produto.",
+        "C": "26 m³ não resulta do produto das dimensões dadas.",
+        "D": "12 m³ considera apenas duas das três dimensões (3 × 4)."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-022",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.D",
-  "anacTopicTitle": "Geometria e áreas/volumes",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.D",
-    "title": "Geometria e áreas/volumes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Usando π = 3,14, a circunferência de um círculo de raio 7 cm mede aproximadamente:",
-  "options": [
-   {
-    "id": "B",
-    "text": "43,96 cm"
-   },
-   {
-    "id": "A",
-    "text": "21,98 cm"
-   },
-   {
-    "id": "C",
-    "text": "153,86 cm"
-   },
-   {
-    "id": "D",
-    "text": "43,96 cm²"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada",
-    "topic": "Geometria e áreas/volumes",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "C = 2 × π × r = 2 × 3,14 × 7 = 43,96 cm.",
-   "whyOthersAreWrong": {
-    "A": "21,98 cm é apenas π × r, metade do valor correto.",
-    "C": "153,86 cm² é a área do círculo (π × r²), não o comprimento da circunferência.",
-    "D": "43,96 cm² traz o número certo com unidade de área, incorreta para um comprimento."
-   }
+  {
+    "id": "ANAC-BAS-01-022",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.D",
+    "anacTopicTitle": "Geometria e áreas/volumes",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.D",
+        "title": "Geometria e áreas/volumes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Usando π = 3,14, a circunferência de um círculo de raio 7 cm mede aproximadamente:",
+    "options": [
+      {
+        "id": "B",
+        "text": "43,96 cm"
+      },
+      {
+        "id": "A",
+        "text": "21,98 cm"
+      },
+      {
+        "id": "C",
+        "text": "153,86 cm"
+      },
+      {
+        "id": "D",
+        "text": "43,96 cm²"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada",
+        "topic": "Geometria e áreas/volumes",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "C = 2 × π × r = 2 × 3,14 × 7 = 43,96 cm.",
+      "whyOthersAreWrong": {
+        "A": "21,98 cm é apenas π × r, metade do valor correto.",
+        "C": "153,86 cm² é a área do círculo (π × r²), não o comprimento da circunferência.",
+        "D": "43,96 cm² traz o número certo com unidade de área, incorreta para um comprimento."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-023",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.D",
-  "anacTopicTitle": "Geometria e áreas/volumes",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.D",
-    "title": "Geometria e áreas/volumes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Usando π = 3,14, a área de um círculo de raio 10 cm é:",
-  "options": [
-   {
-    "id": "C",
-    "text": "314 cm²"
-   },
-   {
-    "id": "A",
-    "text": "62,8 cm²"
-   },
-   {
-    "id": "B",
-    "text": "31,4 cm²"
-   },
-   {
-    "id": "D",
-    "text": "314 cm"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada",
-    "topic": "Geometria e áreas/volumes",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "A = π × r² = 3,14 × 10² = 3,14 × 100 = 314 cm².",
-   "whyOthersAreWrong": {
-    "A": "62,8 cm é a circunferência (2 × π × r), não a área.",
-    "B": "31,4 cm² resulta de usar π × r sem elevar o raio ao quadrado.",
-    "D": "314 cm traz unidade de comprimento, incorreta para área."
-   }
+  {
+    "id": "ANAC-BAS-01-023",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.D",
+    "anacTopicTitle": "Geometria e áreas/volumes",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.D",
+        "title": "Geometria e áreas/volumes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Usando π = 3,14, a área de um círculo de raio 10 cm é:",
+    "options": [
+      {
+        "id": "C",
+        "text": "314 cm²"
+      },
+      {
+        "id": "A",
+        "text": "62,8 cm²"
+      },
+      {
+        "id": "B",
+        "text": "31,4 cm²"
+      },
+      {
+        "id": "D",
+        "text": "314 cm"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada",
+        "topic": "Geometria e áreas/volumes",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "A = π × r² = 3,14 × 10² = 3,14 × 100 = 314 cm².",
+      "whyOthersAreWrong": {
+        "A": "62,8 cm é a circunferência (2 × π × r), não a área.",
+        "B": "31,4 cm² resulta de usar π × r sem elevar o raio ao quadrado.",
+        "D": "314 cm traz unidade de comprimento, incorreta para área."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-024",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.D",
-  "anacTopicTitle": "Geometria e áreas/volumes",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.D",
-    "title": "Geometria e áreas/volumes"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Usando π = 3,14, o volume de um cilindro de raio 2 m e altura 5 m é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "31,4 m³"
-   },
-   {
-    "id": "D",
-    "text": "62,8 m³"
-   },
-   {
-    "id": "B",
-    "text": "314 m³"
-   },
-   {
-    "id": "C",
-    "text": "12,56 m³"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada",
-    "topic": "Geometria e áreas/volumes",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Exames de conhecimento teórico",
-    "topic": "Conteúdo e formato de exame MMA",
-    "locator": "IS nº 00-003, conteúdo programático dos exames teóricos",
-    "note": "Fonte oficial sobre a abrangência dos conhecimentos cobrados em exame."
-   }
-  ],
-  "explanation": {
-   "correct": "V = π × r² × h = 3,14 × 2² × 5 = 3,14 × 4 × 5 = 62,8 m³.",
-   "whyOthersAreWrong": {
-    "A": "31,4 m³ é a metade do volume correto.",
-    "B": "314 m³ resultaria de usar raio 10 m em vez de 2 m no cálculo da base.",
-    "C": "12,56 m³ é apenas a área da base (π × r²), sem multiplicar pela altura."
-   }
+  {
+    "id": "ANAC-BAS-01-024",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.D",
+    "anacTopicTitle": "Geometria e áreas/volumes",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.D",
+        "title": "Geometria e áreas/volumes"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Usando π = 3,14, o volume de um cilindro de raio 2 m e altura 5 m é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "31,4 m³"
+      },
+      {
+        "id": "D",
+        "text": "62,8 m³"
+      },
+      {
+        "id": "B",
+        "text": "314 m³"
+      },
+      {
+        "id": "C",
+        "text": "12,56 m³"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada",
+        "topic": "Geometria e áreas/volumes",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Geometria e áreas/volumes previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "V = π × r² × h = 3,14 × 2² × 5 = 3,14 × 4 × 5 = 62,8 m³.",
+      "whyOthersAreWrong": {
+        "A": "31,4 m³ é a metade do volume correto.",
+        "B": "314 m³ resultaria de usar raio 10 m em vez de 2 m no cálculo da base.",
+        "C": "12,56 m³ é apenas a área da base (π × r²), sem multiplicar pela altura."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-025",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.E",
-  "anacTopicTitle": "Conversão de unidades",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.E",
-    "title": "Conversão de unidades"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Sabendo que 1 polegada equivale a 25,4 mm, 2 polegadas equivalem a:",
-  "options": [
-   {
-    "id": "A",
-    "text": "50,8 mm"
-   },
-   {
-    "id": "B",
-    "text": "25,4 mm"
-   },
-   {
-    "id": "C",
-    "text": "5,08 mm"
-   },
-   {
-    "id": "D",
-    "text": "52,4 mm"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada a medidas",
-    "topic": "Conversão de unidades",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução de manutenção",
-    "locator": "RBAC nº 43, disposições sobre execução e registro de manutenção",
-    "note": "Conecta o fundamento teórico à prática de manutenção regulamentada."
-   }
-  ],
-  "explanation": {
-   "correct": "2 × 25,4 mm = 50,8 mm.",
-   "whyOthersAreWrong": {
-    "B": "25,4 mm é o valor de apenas 1 polegada.",
-    "C": "5,08 mm resulta de deslocar a vírgula uma casa a mais na multiplicação.",
-    "D": "52,4 mm decorre de somar 25,4 + 27, erro de cálculo."
-   }
+  {
+    "id": "ANAC-BAS-01-025",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.E",
+    "anacTopicTitle": "Conversão de unidades",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.E",
+        "title": "Conversão de unidades"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Sabendo que 1 polegada equivale a 25,4 mm, 2 polegadas equivalem a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "50,8 mm"
+      },
+      {
+        "id": "B",
+        "text": "25,4 mm"
+      },
+      {
+        "id": "C",
+        "text": "5,08 mm"
+      },
+      {
+        "id": "D",
+        "text": "52,4 mm"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada a medidas",
+        "topic": "Conversão de unidades",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "2 × 25,4 mm = 50,8 mm.",
+      "whyOthersAreWrong": {
+        "B": "25,4 mm é o valor de apenas 1 polegada.",
+        "C": "5,08 mm resulta de deslocar a vírgula uma casa a mais na multiplicação.",
+        "D": "52,4 mm decorre de somar 25,4 + 27, erro de cálculo."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-026",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.E",
-  "anacTopicTitle": "Conversão de unidades",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.E",
-    "title": "Conversão de unidades"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um comprimento de 5 pés, sabendo que 1 pé = 12 polegadas, equivale a:",
-  "options": [
-   {
-    "id": "A",
-    "text": "17 polegadas"
-   },
-   {
-    "id": "C",
-    "text": "50 polegadas"
-   },
-   {
-    "id": "D",
-    "text": "0,42 polegada"
-   },
-   {
-    "id": "B",
-    "text": "60 polegadas"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada a medidas",
-    "topic": "Conversão de unidades",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução de manutenção",
-    "locator": "RBAC nº 43, disposições sobre execução e registro de manutenção",
-    "note": "Conecta o fundamento teórico à prática de manutenção regulamentada."
-   }
-  ],
-  "explanation": {
-   "correct": "5 × 12 = 60 polegadas.",
-   "whyOthersAreWrong": {
-    "A": "17 polegadas soma 5 + 12 em vez de multiplicar.",
-    "C": "50 polegadas usa fator 10 em vez de 12.",
-    "D": "0,42 polegada é a divisão 5 ÷ 12, operação inversa da conversão pedida."
-   }
+  {
+    "id": "ANAC-BAS-01-026",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.E",
+    "anacTopicTitle": "Conversão de unidades",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.E",
+        "title": "Conversão de unidades"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um comprimento de 5 pés, sabendo que 1 pé = 12 polegadas, equivale a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "17 polegadas"
+      },
+      {
+        "id": "C",
+        "text": "50 polegadas"
+      },
+      {
+        "id": "D",
+        "text": "0,42 polegada"
+      },
+      {
+        "id": "B",
+        "text": "60 polegadas"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada a medidas",
+        "topic": "Conversão de unidades",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "5 × 12 = 60 polegadas.",
+      "whyOthersAreWrong": {
+        "A": "17 polegadas soma 5 + 12 em vez de multiplicar.",
+        "C": "50 polegadas usa fator 10 em vez de 12.",
+        "D": "0,42 polegada é a divisão 5 ÷ 12, operação inversa da conversão pedida."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-027",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.E",
-  "anacTopicTitle": "Conversão de unidades",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.E",
-    "title": "Conversão de unidades"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Sabendo que 1 galão americano equivale a aproximadamente 3,785 litros, 10 galões equivalem a aproximadamente:",
-  "options": [
-   {
-    "id": "A",
-    "text": "3,785 litros"
-   },
-   {
-    "id": "B",
-    "text": "378,5 litros"
-   },
-   {
-    "id": "C",
-    "text": "37,85 litros"
-   },
-   {
-    "id": "D",
-    "text": "13,785 litros"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada a medidas",
-    "topic": "Conversão de unidades",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução de manutenção",
-    "locator": "RBAC nº 43, disposições sobre execução e registro de manutenção",
-    "note": "Conecta o fundamento teórico à prática de manutenção regulamentada."
-   }
-  ],
-  "explanation": {
-   "correct": "10 × 3,785 L = 37,85 L.",
-   "whyOthersAreWrong": {
-    "A": "3,785 litros é o valor de apenas 1 galão.",
-    "B": "378,5 litros resulta de multiplicar por 100 em vez de 10.",
-    "D": "13,785 litros soma 10 + 3,785 em vez de multiplicar."
-   }
+  {
+    "id": "ANAC-BAS-01-027",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.E",
+    "anacTopicTitle": "Conversão de unidades",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.E",
+        "title": "Conversão de unidades"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Sabendo que 1 galão americano equivale a aproximadamente 3,785 litros, 10 galões equivalem a aproximadamente:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3,785 litros"
+      },
+      {
+        "id": "B",
+        "text": "378,5 litros"
+      },
+      {
+        "id": "C",
+        "text": "37,85 litros"
+      },
+      {
+        "id": "D",
+        "text": "13,785 litros"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada a medidas",
+        "topic": "Conversão de unidades",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "10 × 3,785 L = 37,85 L.",
+      "whyOthersAreWrong": {
+        "A": "3,785 litros é o valor de apenas 1 galão.",
+        "B": "378,5 litros resulta de multiplicar por 100 em vez de 10.",
+        "D": "13,785 litros soma 10 + 3,785 em vez de multiplicar."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-028",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.E",
-  "anacTopicTitle": "Conversão de unidades",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.E",
-    "title": "Conversão de unidades"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Sabendo que 1 libra equivale a aproximadamente 0,4536 kg, uma massa de 100 libras equivale a aproximadamente:",
-  "options": [
-   {
-    "id": "A",
-    "text": "453,6 kg"
-   },
-   {
-    "id": "D",
-    "text": "45,36 kg"
-   },
-   {
-    "id": "B",
-    "text": "4,536 kg"
-   },
-   {
-    "id": "C",
-    "text": "220 kg"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada a medidas",
-    "topic": "Conversão de unidades",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução de manutenção",
-    "locator": "RBAC nº 43, disposições sobre execução e registro de manutenção",
-    "note": "Conecta o fundamento teórico à prática de manutenção regulamentada."
-   }
-  ],
-  "explanation": {
-   "correct": "100 × 0,4536 kg = 45,36 kg.",
-   "whyOthersAreWrong": {
-    "A": "453,6 kg resulta de multiplicar por 1.000 em vez de 100.",
-    "B": "4,536 kg resulta de multiplicar por 10 em vez de 100.",
-    "C": "220 kg é aproximadamente o caminho inverso: 100 kg em libras, não 100 libras em kg."
-   }
+  {
+    "id": "ANAC-BAS-01-028",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.E",
+    "anacTopicTitle": "Conversão de unidades",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.E",
+        "title": "Conversão de unidades"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Sabendo que 1 libra equivale a aproximadamente 0,4536 kg, uma massa de 100 libras equivale a aproximadamente:",
+    "options": [
+      {
+        "id": "A",
+        "text": "453,6 kg"
+      },
+      {
+        "id": "D",
+        "text": "45,36 kg"
+      },
+      {
+        "id": "B",
+        "text": "4,536 kg"
+      },
+      {
+        "id": "C",
+        "text": "220 kg"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada a medidas",
+        "topic": "Conversão de unidades",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "100 × 0,4536 kg = 45,36 kg.",
+      "whyOthersAreWrong": {
+        "A": "453,6 kg resulta de multiplicar por 1.000 em vez de 100.",
+        "B": "4,536 kg resulta de multiplicar por 10 em vez de 100.",
+        "C": "220 kg é aproximadamente o caminho inverso: 100 kg em libras, não 100 libras em kg."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-029",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.E",
-  "anacTopicTitle": "Conversão de unidades",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.E",
-    "title": "Conversão de unidades"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A fração de polegada 1/16 corresponde, em decimal, a:",
-  "options": [
-   {
-    "id": "B",
-    "text": "0,16 pol"
-   },
-   {
-    "id": "C",
-    "text": "0,625 pol"
-   },
-   {
-    "id": "D",
-    "text": "0,016 pol"
-   },
-   {
-    "id": "A",
-    "text": "0,0625 pol"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada a medidas",
-    "topic": "Conversão de unidades",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução de manutenção",
-    "locator": "RBAC nº 43, disposições sobre execução e registro de manutenção",
-    "note": "Conecta o fundamento teórico à prática de manutenção regulamentada."
-   }
-  ],
-  "explanation": {
-   "correct": "1 ÷ 16 = 0,0625 pol.",
-   "whyOthersAreWrong": {
-    "B": "0,16 pol inverte a leitura da fração como se fosse 16 centésimos.",
-    "C": "0,625 pol corresponde a 5/8 de polegada, não a 1/16.",
-    "D": "0,016 pol confunde o denominador com o valor decimal."
-   }
+  {
+    "id": "ANAC-BAS-01-029",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.E",
+    "anacTopicTitle": "Conversão de unidades",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.E",
+        "title": "Conversão de unidades"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fração de polegada 1/16 corresponde, em decimal, a:",
+    "options": [
+      {
+        "id": "B",
+        "text": "0,16 pol"
+      },
+      {
+        "id": "C",
+        "text": "0,625 pol"
+      },
+      {
+        "id": "D",
+        "text": "0,016 pol"
+      },
+      {
+        "id": "A",
+        "text": "0,0625 pol"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada a medidas",
+        "topic": "Conversão de unidades",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "1 ÷ 16 = 0,0625 pol.",
+      "whyOthersAreWrong": {
+        "B": "0,16 pol inverte a leitura da fração como se fosse 16 centésimos.",
+        "C": "0,625 pol corresponde a 5/8 de polegada, não a 1/16.",
+        "D": "0,016 pol confunde o denominador com o valor decimal."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-BAS-01-030",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-BAS",
-  "anacSectionCode": "BAS.01",
-  "anacSectionTitle": "Matemática",
-  "anacTopicCode": "BAS.01.E",
-  "anacTopicTitle": "Conversão de unidades",
-  "topicPath": [
-   {
-    "code": "BAS.01",
-    "title": "Matemática"
-   },
-   {
-    "code": "BAS.01.E",
-    "title": "Conversão de unidades"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um comprimento de 2.500 mm, expresso em metros, é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "25 m"
-   },
-   {
-    "id": "C",
-    "text": "0,25 m"
-   },
-   {
-    "id": "B",
-    "text": "2,5 m"
-   },
-   {
-    "id": "D",
-    "text": "250 m"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Matemática aplicada a medidas",
-    "topic": "Conversão de unidades",
-    "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
-    "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução de manutenção",
-    "locator": "RBAC nº 43, disposições sobre execução e registro de manutenção",
-    "note": "Conecta o fundamento teórico à prática de manutenção regulamentada."
-   }
-  ],
-  "explanation": {
-   "correct": "Como 1 m = 1.000 mm, divide-se por 1.000: 2.500 ÷ 1.000 = 2,5 m.",
-   "whyOthersAreWrong": {
-    "A": "25 m resulta de dividir por 100, fator errado para mm → m.",
-    "C": "0,25 m resulta de dividir por 10.000.",
-    "D": "250 m resulta de multiplicar em vez de dividir."
-   }
-  },
-  "difficulty": 3,
-  "sheetIds": [
-   "D-ANAC02"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "ANAC-BAS-01-030",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-BAS",
+    "anacSectionCode": "BAS.01",
+    "anacSectionTitle": "Matemática",
+    "anacTopicCode": "BAS.01.E",
+    "anacTopicTitle": "Conversão de unidades",
+    "topicPath": [
+      {
+        "code": "BAS.01",
+        "title": "Matemática"
+      },
+      {
+        "code": "BAS.01.E",
+        "title": "Conversão de unidades"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um comprimento de 2.500 mm, expresso em metros, é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "25 m"
+      },
+      {
+        "id": "C",
+        "text": "0,25 m"
+      },
+      {
+        "id": "B",
+        "text": "2,5 m"
+      },
+      {
+        "id": "D",
+        "text": "250 m"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Matemática aplicada a medidas",
+        "topic": "Conversão de unidades",
+        "locator": "Programa de instrução do curso MMA, disciplina correspondente à seção BAS.01",
+        "note": "Questão alinhada ao conteúdo programático de Conversão de unidades previsto para o módulo Básico."
+      }
+    ],
+    "explanation": {
+      "correct": "Como 1 m = 1.000 mm, divide-se por 1.000: 2.500 ÷ 1.000 = 2,5 m.",
+      "whyOthersAreWrong": {
+        "A": "25 m resulta de dividir por 100, fator errado para mm → m.",
+        "C": "0,25 m resulta de dividir por 10.000.",
+        "D": "250 m resulta de multiplicar em vez de dividir."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "D-ANAC02"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
 ]

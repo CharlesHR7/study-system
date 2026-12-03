@@ -1,2794 +1,2521 @@
 [
- {
-  "id": "ANAC-CEL-11-001",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual instrumento utiliza as pressões do tubo de Pitot e das tomadas estáticas para indicar a velocidade da aeronave em relação ao ar?",
-  "options": [
-   {
-    "id": "B",
-    "text": "O altímetro"
-   },
-   {
-    "id": "C",
-    "text": "O variômetro"
-   },
-   {
-    "id": "A",
-    "text": "O velocímetro (indicador de velocidade aerodinâmica)"
-   },
-   {
-    "id": "D",
-    "text": "O horizonte artificial"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Instrumentos e marcações",
-    "locator": "RBAC 25, subparte F — instrumentos e marcações de limites",
-    "note": "Define requisitos de projeto e de marcação de instrumentos e limites operacionais."
-   }
-  ],
-  "explanation": {
-   "correct": "O velocímetro compara a pressão total (Pitot) com a estática; a diferença é a pressão dinâmica, convertida em velocidade indicada.",
-   "whyOthersAreWrong": {
-    "B": "O altímetro usa apenas a pressão estática para indicar altitude.",
-    "C": "O variômetro mede a razão de variação da pressão estática (subida/descida).",
-    "D": "O horizonte artificial é giroscópico e indica atitude, não velocidade."
-   }
+  {
+    "id": "ANAC-CEL-11-001",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual instrumento utiliza as pressões do tubo de Pitot e das tomadas estáticas para indicar a velocidade da aeronave em relação ao ar?",
+    "options": [
+      {
+        "id": "B",
+        "text": "O altímetro"
+      },
+      {
+        "id": "C",
+        "text": "O variômetro"
+      },
+      {
+        "id": "A",
+        "text": "O velocímetro (indicador de velocidade aerodinâmica)"
+      },
+      {
+        "id": "D",
+        "text": "O horizonte artificial"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "O velocímetro compara a pressão total (Pitot) com a estática; a diferença é a pressão dinâmica, convertida em velocidade indicada.",
+      "whyOthersAreWrong": {
+        "B": "O altímetro usa apenas a pressão estática para indicar altitude.",
+        "C": "O variômetro mede a razão de variação da pressão estática (subida/descida).",
+        "D": "O horizonte artificial é giroscópico e indica atitude, não velocidade."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-002",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O altímetro barométrico de uma aeronave indica altitude a partir de:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A pressão total do tubo de Pitot, em todos os casos"
-   },
-   {
-    "id": "C",
-    "text": "O sinal de GPS da aeronave, em qualquer situação"
-   },
-   {
-    "id": "B",
-    "text": "A pressão estática do ar, comparada ao ajuste (QNH/QNE) selecionado pelo piloto"
-   },
-   {
-    "id": "D",
-    "text": "A temperatura do ar externo, sem providência alguma"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Inspeções e testes após manutenção",
-    "locator": "RBAC 43, inspeções e verificações funcionais",
-    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
-   }
-  ],
-  "explanation": {
-   "correct": "Cápsulas aneroides medem a pressão estática; o ajuste na janela (Kollsman) define a referência de altitude indicada.",
-   "whyOthersAreWrong": {
-    "A": "Pressão total é usada pelo velocímetro, não pelo altímetro.",
-    "C": "Altímetro barométrico clássico não usa GPS; pode haver altitude GPS em outros sistemas.",
-    "D": "A temperatura afeta a altitude verdadeira, mas não é a entrada do instrumento."
-   }
+  {
+    "id": "ANAC-CEL-11-002",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O altímetro barométrico de uma aeronave indica altitude a partir de:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pressão total do tubo de Pitot, em todos os casos"
+      },
+      {
+        "id": "C",
+        "text": "O sinal de GPS da aeronave, em qualquer situação"
+      },
+      {
+        "id": "B",
+        "text": "A pressão estática do ar, comparada ao ajuste (QNH/QNE) selecionado pelo piloto"
+      },
+      {
+        "id": "D",
+        "text": "A temperatura do ar externo, sem providência alguma"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "Cápsulas aneroides medem a pressão estática; o ajuste na janela (Kollsman) define a referência de altitude indicada.",
+      "whyOthersAreWrong": {
+        "A": "Pressão total é usada pelo velocímetro, não pelo altímetro.",
+        "C": "Altímetro barométrico clássico não usa GPS; pode haver altitude GPS em outros sistemas.",
+        "D": "A temperatura afeta a altitude verdadeira, mas não é a entrada do instrumento."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-003",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O variômetro (VSI) indica:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A velocidade horizontal da aeronave"
-   },
-   {
-    "id": "B",
-    "text": "A altitude em relação ao nível do mar"
-   },
-   {
-    "id": "D",
-    "text": "A inclinação lateral (bank) da aeronave"
-   },
-   {
-    "id": "C",
-    "text": "A razão de subida ou de descida da aeronave, normalmente em pés por minuto"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Processos de certificação e aeronavegabilidade",
-    "topic": "Manutenção e aeronavegabilidade continuada",
-    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
-    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
-   }
-  ],
-  "explanation": {
-   "correct": "O VSI compara a pressão estática atual com a pressão retida em câmara com vazamento calibrado, indicando a taxa vertical.",
-   "whyOthersAreWrong": {
-    "A": "Velocidade horizontal é do velocímetro/groundspeed, não do VSI.",
-    "B": "Altitude é indicação do altímetro.",
-    "D": "Inclinação lateral é mostrada no horizonte artificial e no coordenador de curva."
-   }
+  {
+    "id": "ANAC-CEL-11-003",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O variômetro (VSI) indica:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A velocidade horizontal da aeronave"
+      },
+      {
+        "id": "B",
+        "text": "A altitude em relação ao nível do mar"
+      },
+      {
+        "id": "D",
+        "text": "A inclinação lateral (bank) da aeronave"
+      },
+      {
+        "id": "C",
+        "text": "A razão de subida ou de descida da aeronave, normalmente em pés por minuto"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "O VSI compara a pressão estática atual com a pressão retida em câmara com vazamento calibrado, indicando a taxa vertical.",
+      "whyOthersAreWrong": {
+        "A": "Velocidade horizontal é do velocímetro/groundspeed, não do VSI.",
+        "B": "Altitude é indicação do altímetro.",
+        "D": "Inclinação lateral é mostrada no horizonte artificial e no coordenador de curva."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-004",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual instrumento giroscópico apresenta ao piloto a atitude da aeronave em arfagem e rolamento por meio de um horizonte de referência?",
-  "options": [
-   {
-    "id": "D",
-    "text": "O horizonte artificial (indicador de atitude)"
-   },
-   {
-    "id": "A",
-    "text": "O giro direcional"
-   },
-   {
-    "id": "B",
-    "text": "O coordenador de curva e derrapagem"
-   },
-   {
-    "id": "C",
-    "text": "A bússola magnética"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução e registro de manutenção",
-    "locator": "RBAC 43, requisitos de execução de manutenção",
-    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
-   }
-  ],
-  "explanation": {
-   "correct": "O indicador de atitude usa a rigidez giroscópica para manter o horizonte de referência estável em relação ao espaço.",
-   "whyOthersAreWrong": {
-    "A": "O giro direcional indica proa, não atitude.",
-    "B": "O coordenador indica razão de curva e coordenação (bolinha), não o horizonte.",
-    "C": "A bússola indica direção magnética, sem referência de atitude."
-   }
+  {
+    "id": "ANAC-CEL-11-004",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual instrumento giroscópico apresenta ao piloto a atitude da aeronave em arfagem e rolamento por meio de um horizonte de referência?",
+    "options": [
+      {
+        "id": "D",
+        "text": "O horizonte artificial (indicador de atitude)"
+      },
+      {
+        "id": "A",
+        "text": "O giro direcional"
+      },
+      {
+        "id": "B",
+        "text": "O coordenador de curva e derrapagem"
+      },
+      {
+        "id": "C",
+        "text": "A bússola magnética"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "O indicador de atitude usa a rigidez giroscópica para manter o horizonte de referência estável em relação ao espaço.",
+      "whyOthersAreWrong": {
+        "A": "O giro direcional indica proa, não atitude.",
+        "B": "O coordenador indica razão de curva e coordenação (bolinha), não o horizonte.",
+        "C": "A bússola indica direção magnética, sem referência de atitude."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-005",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O giro direcional (heading indicator) precisa ser realinhado periodicamente com a bússola porque:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A precessão aparente e os atritos fazem sua indicação derivar com o tempo"
-   },
-   {
-    "id": "B",
-    "text": "Sua bateria interna se descarrega em voo"
-   },
-   {
-    "id": "C",
-    "text": "Ele perde a referência do tubo de Pitot"
-   },
-   {
-    "id": "D",
-    "text": "A bússola altera o campo magnético do giroscópio"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Organizações de manutenção de produto aeronáutico",
-    "topic": "Capacitação e procedimentos de organizações de manutenção",
-    "locator": "RBAC 145, requisitos de organização e registros",
-    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
-   }
-  ],
-  "explanation": {
-   "correct": "Giroscópios reais derivam por precessão aparente (rotação da Terra) e imperfeições mecânicas; o realinhamento em voo reto e nivelado corrige o erro.",
-   "whyOthersAreWrong": {
-    "B": "O instrumento é pneumático ou elétrico, sem 'bateria interna' de referência.",
-    "C": "O giro direcional não usa pressão de Pitot.",
-    "D": "A bússola não interfere magneticamente; ela é apenas a referência de comparação."
-   }
+  {
+    "id": "ANAC-CEL-11-005",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O giro direcional (heading indicator) precisa ser realinhado periodicamente com a bússola porque:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A precessão aparente e os atritos fazem sua indicação derivar com o tempo"
+      },
+      {
+        "id": "B",
+        "text": "Sua bateria interna se descarrega em voo"
+      },
+      {
+        "id": "C",
+        "text": "Ele perde a referência do tubo de Pitot"
+      },
+      {
+        "id": "D",
+        "text": "A bússola altera o campo magnético do giroscópio"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "Giroscópios reais derivam por precessão aparente (rotação da Terra) e imperfeições mecânicas; o realinhamento em voo reto e nivelado corrige o erro.",
+      "whyOthersAreWrong": {
+        "B": "O instrumento é pneumático ou elétrico, sem 'bateria interna' de referência.",
+        "C": "O giro direcional não usa pressão de Pitot.",
+        "D": "A bússola não interfere magneticamente; ela é apenas a referência de comparação."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-006",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "No coordenador de curva, a 'bolinha' (inclinômetro) deslocada para fora da curva indica:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Curva perfeitamente coordenada, sem maiores consequências"
-   },
-   {
-    "id": "B",
-    "text": "Derrapagem (skid): curva com inclinação insuficiente para a razão de curva, exigindo correção com o leme"
-   },
-   {
-    "id": "C",
-    "text": "Aeronave em voo reto e nivelado, sem providência alguma"
-   },
-   {
-    "id": "D",
-    "text": "Falha obrigatória do giroscópio do instrumento, em todos os casos"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Instrumentos e marcações",
-    "locator": "RBAC 25, subparte F — instrumentos e marcações de limites",
-    "note": "Define requisitos de projeto e de marcação de instrumentos e limites operacionais."
-   }
-  ],
-  "explanation": {
-   "correct": "A bolinha segue a gravidade aparente: fora da curva = derrapagem; dentro = escorregamento (slip). Corrige-se com o pedal do lado da bolinha.",
-   "whyOthersAreWrong": {
-    "A": "Curva coordenada mantém a bolinha centrada.",
-    "C": "Em voo nivelado e reto, a bolinha fica centrada.",
-    "D": "Bolinha deslocada em curva é indicação normal de descoordenação, não falha do giro."
-   }
+  {
+    "id": "ANAC-CEL-11-006",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "No coordenador de curva, a 'bolinha' (inclinômetro) deslocada para fora da curva indica:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Curva perfeitamente coordenada, sem maiores consequências"
+      },
+      {
+        "id": "B",
+        "text": "Derrapagem (skid): curva com inclinação insuficiente para a razão de curva, exigindo correção com o leme"
+      },
+      {
+        "id": "C",
+        "text": "Aeronave em voo reto e nivelado, sem providência alguma"
+      },
+      {
+        "id": "D",
+        "text": "Falha obrigatória do giroscópio do instrumento, em todos os casos"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "A bolinha segue a gravidade aparente: fora da curva = derrapagem; dentro = escorregamento (slip). Corrige-se com o pedal do lado da bolinha.",
+      "whyOthersAreWrong": {
+        "A": "Curva coordenada mantém a bolinha centrada.",
+        "C": "Em voo nivelado e reto, a bolinha fica centrada.",
+        "D": "Bolinha deslocada em curva é indicação normal de descoordenação, não falha do giro."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-007",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual é a finalidade do aquecimento do tubo de Pitot (pitot heat)?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Aquecer o ar que entra no motor, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "Descongelar o para-brisa da cabine, em qualquer situação"
-   },
-   {
-    "id": "D",
-    "text": "Aumentar a pressão dinâmica em altitude, sem providência alguma"
-   },
-   {
-    "id": "C",
-    "text": "Evitar a obstrução do tubo por gelo, que causaria indicações erradas de velocidade"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Inspeções e testes após manutenção",
-    "locator": "RBAC 43, inspeções e verificações funcionais",
-    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
-   }
-  ],
-  "explanation": {
-   "correct": "Gelo no Pitot bloqueia a pressão total e corrompe velocímetro (e sistemas dependentes); o aquecimento é ligado em condições de formação de gelo.",
-   "whyOthersAreWrong": {
-    "A": "Admissão do motor tem sistema anti-gelo próprio, distinto.",
-    "B": "Para-brisa tem seu próprio sistema de aquecimento/desgelo.",
-    "D": "O aquecimento não altera a pressão; apenas impede a obstrução."
-   }
+  {
+    "id": "ANAC-CEL-11-007",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual é a finalidade do aquecimento do tubo de Pitot (pitot heat)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aquecer o ar que entra no motor, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "Descongelar o para-brisa da cabine, em qualquer situação"
+      },
+      {
+        "id": "D",
+        "text": "Aumentar a pressão dinâmica em altitude, sem providência alguma"
+      },
+      {
+        "id": "C",
+        "text": "Evitar a obstrução do tubo por gelo, que causaria indicações erradas de velocidade"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "Gelo no Pitot bloqueia a pressão total e corrompe velocímetro (e sistemas dependentes); o aquecimento é ligado em condições de formação de gelo.",
+      "whyOthersAreWrong": {
+        "A": "Admissão do motor tem sistema anti-gelo próprio, distinto.",
+        "B": "Para-brisa tem seu próprio sistema de aquecimento/desgelo.",
+        "D": "O aquecimento não altera a pressão; apenas impede a obstrução."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-008",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Se o piloto esquece de ajustar o altímetro de um QNH baixo para um QNH mais alto ao chegar ao destino, a altitude indicada será:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Maior que a real, com a aeronave mais baixa do que indica"
-   },
-   {
-    "id": "D",
-    "text": "Menor que a real: o altímetro 'atrasará', indicando que a aeronave está mais baixa do que está"
-   },
-   {
-    "id": "B",
-    "text": "Exatamente igual à real, pois o ajuste não afeta a leitura"
-   },
-   {
-    "id": "C",
-    "text": "Sempre igual à altitude GPS"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Processos de certificação e aeronavegabilidade",
-    "topic": "Manutenção e aeronavegabilidade continuada",
-    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
-    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
-   }
-  ],
-  "explanation": {
-   "correct": "Regra prática: voar de alta para baixa pressão sem reajustar faz o altímetro superestimar; no caso inverso (baixa para alta sem reajuste), ele indica menos que a altitude real, situação que também exige correção imediata pelo QNH local.",
-   "whyOthersAreWrong": {
-    "A": "A descrição corresponde ao erro oposto (de alta para baixa pressão).",
-    "B": "O ajuste define a referência barométrica; ele afeta diretamente a leitura.",
-    "C": "Altitude barométrica e GPS são grandezas distintas e nem sempre coincidem."
-   }
+  {
+    "id": "ANAC-CEL-11-008",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Se o piloto esquece de ajustar o altímetro de um QNH baixo para um QNH mais alto ao chegar ao destino, a altitude indicada será:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maior que a real, com a aeronave mais baixa do que indica"
+      },
+      {
+        "id": "D",
+        "text": "Menor que a real: o altímetro 'atrasará', indicando que a aeronave está mais baixa do que está"
+      },
+      {
+        "id": "B",
+        "text": "Exatamente igual à real, pois o ajuste não afeta a leitura"
+      },
+      {
+        "id": "C",
+        "text": "Sempre igual à altitude GPS"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "Regra prática: voar de alta para baixa pressão sem reajustar faz o altímetro superestimar; no caso inverso (baixa para alta sem reajuste), ele indica menos que a altitude real, situação que também exige correção imediata pelo QNH local.",
+      "whyOthersAreWrong": {
+        "A": "A descrição corresponde ao erro oposto (de alta para baixa pressão).",
+        "B": "O ajuste define a referência barométrica; ele afeta diretamente a leitura.",
+        "C": "Altitude barométrica e GPS são grandezas distintas e nem sempre coincidem."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-009",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Com o tubo de Pitot totalmente obstruído (e o dreno também) durante a subida, mantida a tomada estática livre, o velocímetro tende a se comportar como:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Um variômetro preciso, sem que isso exija qualquer providência do mecânico"
-   },
-   {
-    "id": "A",
-    "text": "Um altímetro: a velocidade indicada aumenta na subida e diminui na descida, sem relação com a velocidade real"
-   },
-   {
-    "id": "C",
-    "text": "Um instrumento travado em zero em qualquer altitude, em todos os casos"
-   },
-   {
-    "id": "D",
-    "text": "Um indicador de atitude, sem qualquer consequência prática"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução e registro de manutenção",
-    "locator": "RBAC 43, requisitos de execução de manutenção",
-    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
-   }
-  ],
-  "explanation": {
-   "correct": "Com a pressão total aprisionada, a diferença para a estática (que cai na subida) cresce, e a velocidade indicada sobe como se fosse efeito de altitude.",
-   "whyOthersAreWrong": {
-    "B": "Ele não mede razão vertical; apenas reage à pressão estática como um altímetro defeituoso.",
-    "C": "A leitura varia com a altitude, não fica em zero.",
-    "D": "Não há função giroscópica no velocímetro."
-   }
+  {
+    "id": "ANAC-CEL-11-009",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Com o tubo de Pitot totalmente obstruído (e o dreno também) durante a subida, mantida a tomada estática livre, o velocímetro tende a se comportar como:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Um variômetro preciso, sem que isso exija qualquer providência do mecânico"
+      },
+      {
+        "id": "A",
+        "text": "Um altímetro: a velocidade indicada aumenta na subida e diminui na descida, sem relação com a velocidade real"
+      },
+      {
+        "id": "C",
+        "text": "Um instrumento travado em zero em qualquer altitude, em todos os casos"
+      },
+      {
+        "id": "D",
+        "text": "Um indicador de atitude, sem qualquer consequência prática"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "Com a pressão total aprisionada, a diferença para a estática (que cai na subida) cresce, e a velocidade indicada sobe como se fosse efeito de altitude.",
+      "whyOthersAreWrong": {
+        "B": "Ele não mede razão vertical; apenas reage à pressão estática como um altímetro defeituoso.",
+        "C": "A leitura varia com a altitude, não fica em zero.",
+        "D": "Não há função giroscópica no velocímetro."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-010",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.A",
-  "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.A",
-    "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A propriedade giroscópica que permite ao horizonte artificial manter sua referência é a:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Precessão aparente da Terra, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "Rigidez no espaço: o eixo do giroscópio tende a manter sua orientação"
-   },
-   {
-    "id": "C",
-    "text": "Inércia térmica do instrumento, em qualquer situação"
-   },
-   {
-    "id": "D",
-    "text": "Pressão dinâmica do Pitot, sem providência alguma"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Organizações de manutenção de produto aeronáutico",
-    "topic": "Capacitação e procedimentos de organizações de manutenção",
-    "locator": "RBAC 145, requisitos de organização e registros",
-    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
-   }
-  ],
-  "explanation": {
-   "correct": "Um giroscópio girando em alta rotação resiste a mudanças de orientação do seu eixo — é a base dos instrumentos de atitude e de proa.",
-   "whyOthersAreWrong": {
-    "A": "A precessão é o efeito que causa deriva e erro, não a propriedade útil de referência.",
-    "C": "Não existe 'inércia térmica' como princípio giroscópico.",
-    "D": "Instrumentos giroscópicos não dependem do Pitot."
-   }
+  {
+    "id": "ANAC-CEL-11-010",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.A",
+    "anacTopicTitle": "Instrumentos de voo (pitot-estáticos e giroscópicos)",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.A",
+        "title": "Instrumentos de voo (pitot-estáticos e giroscópicos)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A propriedade giroscópica que permite ao horizonte artificial manter sua referência é a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Precessão aparente da Terra, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "Rigidez no espaço: o eixo do giroscópio tende a manter sua orientação"
+      },
+      {
+        "id": "C",
+        "text": "Inércia térmica do instrumento, em qualquer situação"
+      },
+      {
+        "id": "D",
+        "text": "Pressão dinâmica do Pitot, sem providência alguma"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de voo (pitot-estáticos e giroscópicos)",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.A",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de voo (pitot-estáticos e giroscópicos)."
+      }
+    ],
+    "explanation": {
+      "correct": "Um giroscópio girando em alta rotação resiste a mudanças de orientação do seu eixo — é a base dos instrumentos de atitude e de proa.",
+      "whyOthersAreWrong": {
+        "A": "A precessão é o efeito que causa deriva e erro, não a propriedade útil de referência.",
+        "C": "Não existe 'inércia térmica' como princípio giroscópico.",
+        "D": "Instrumentos giroscópicos não dependem do Pitot."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-011",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O tacômetro (conta-giros) de um motor a pistão indica:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A temperatura dos gases de escapamento, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "A pressão do óleo lubrificante, em qualquer situação"
-   },
-   {
-    "id": "D",
-    "text": "O fluxo de combustível por hora, sem providência alguma"
-   },
-   {
-    "id": "C",
-    "text": "A rotação do motor, normalmente em RPM (e, em alguns painéis, em porcentagem)"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Instrumentos e marcações",
-    "locator": "RBAC 25, subparte F — instrumentos e marcações de limites",
-    "note": "Define requisitos de projeto e de marcação de instrumentos e limites operacionais."
-   }
-  ],
-  "explanation": {
-   "correct": "O tacômetro é o instrumento básico de controle de potência e de limites de rotação do motor.",
-   "whyOthersAreWrong": {
-    "A": "Temperatura de escapamento é o EGT.",
-    "B": "Pressão de óleo tem manômetro próprio.",
-    "D": "Fluxo de combustível é indicado pelo fluxômetro (fuel flow)."
-   }
+  {
+    "id": "ANAC-CEL-11-011",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O tacômetro (conta-giros) de um motor a pistão indica:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A temperatura dos gases de escapamento, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "A pressão do óleo lubrificante, em qualquer situação"
+      },
+      {
+        "id": "D",
+        "text": "O fluxo de combustível por hora, sem providência alguma"
+      },
+      {
+        "id": "C",
+        "text": "A rotação do motor, normalmente em RPM (e, em alguns painéis, em porcentagem)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "O tacômetro é o instrumento básico de controle de potência e de limites de rotação do motor.",
+      "whyOthersAreWrong": {
+        "A": "Temperatura de escapamento é o EGT.",
+        "B": "Pressão de óleo tem manômetro próprio.",
+        "D": "Fluxo de combustível é indicado pelo fluxômetro (fuel flow)."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-012",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O instrumento EGT (Exhaust Gas Temperature) mede:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A temperatura do óleo do cárter"
-   },
-   {
-    "id": "B",
-    "text": "A temperatura das cabeças dos cilindros apenas em motores a turbina"
-   },
-   {
-    "id": "C",
-    "text": "A temperatura do ar de admissão do carburador"
-   },
-   {
-    "id": "D",
-    "text": "A temperatura dos gases de escapamento, usada para ajuste de mistura e monitoramento do motor"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Inspeções e testes após manutenção",
-    "locator": "RBAC 43, inspeções e verificações funcionais",
-    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
-   }
-  ],
-  "explanation": {
-   "correct": "O EGT, com termopar no escapamento, é referência para empobrecimento da mistura e para detectar anomalias de combustão.",
-   "whyOthersAreWrong": {
-    "A": "Óleo tem seu próprio sensor e indicador de temperatura.",
-    "B": "Temperatura de cabeça de cilindro é o CHT, instrumento distinto do EGT.",
-    "C": "Temperatura do ar do carburador é outra indicação (CAT), com sensor na admissão."
-   }
+  {
+    "id": "ANAC-CEL-11-012",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O instrumento EGT (Exhaust Gas Temperature) mede:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A temperatura do óleo do cárter"
+      },
+      {
+        "id": "B",
+        "text": "A temperatura das cabeças dos cilindros apenas em motores a turbina"
+      },
+      {
+        "id": "C",
+        "text": "A temperatura do ar de admissão do carburador"
+      },
+      {
+        "id": "D",
+        "text": "A temperatura dos gases de escapamento, usada para ajuste de mistura e monitoramento do motor"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "O EGT, com termopar no escapamento, é referência para empobrecimento da mistura e para detectar anomalias de combustão.",
+      "whyOthersAreWrong": {
+        "A": "Óleo tem seu próprio sensor e indicador de temperatura.",
+        "B": "Temperatura de cabeça de cilindro é o CHT, instrumento distinto do EGT.",
+        "C": "Temperatura do ar do carburador é outra indicação (CAT), com sensor na admissão."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-013",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Pressão de óleo do motor caindo para zero em voo, com temperatura do óleo subindo rapidamente, indica mais provavelmente:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Perda de lubrificação (falha de bomba, vazamento ou falta de óleo), exigindo redução de potência e pouso o quanto antes"
-   },
-   {
-    "id": "B",
-    "text": "Operação normal em marcha lenta"
-   },
-   {
-    "id": "C",
-    "text": "Apenas um defeito no ponteiro do manômetro, sem risco ao motor"
-   },
-   {
-    "id": "D",
-    "text": "Excesso de óleo no cárter"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Processos de certificação e aeronavegabilidade",
-    "topic": "Manutenção e aeronavegabilidade continuada",
-    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
-    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
-   }
-  ],
-  "explanation": {
-   "correct": "Sem pressão, os mancais perdem o filme de óleo e o atrito eleva a temperatura: é emergência mecânica clássica de motor a pistão.",
-   "whyOthersAreWrong": {
-    "B": "Em marcha lenta a pressão cai, mas não a zero com temperatura disparando.",
-    "C": "Assumir defeito de instrumento sem verificar é conduta insegura; o conjunto dos sintomas indica falha real.",
-    "D": "Excesso de óleo não zera a pressão; tende a causar outros problemas (espuma, vazamentos)."
-   }
+  {
+    "id": "ANAC-CEL-11-013",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Pressão de óleo do motor caindo para zero em voo, com temperatura do óleo subindo rapidamente, indica mais provavelmente:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perda de lubrificação (falha de bomba, vazamento ou falta de óleo), exigindo redução de potência e pouso o quanto antes"
+      },
+      {
+        "id": "B",
+        "text": "Operação normal em marcha lenta"
+      },
+      {
+        "id": "C",
+        "text": "Apenas um defeito no ponteiro do manômetro, sem risco ao motor"
+      },
+      {
+        "id": "D",
+        "text": "Excesso de óleo no cárter"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "Sem pressão, os mancais perdem o filme de óleo e o atrito eleva a temperatura: é emergência mecânica clássica de motor a pistão.",
+      "whyOthersAreWrong": {
+        "B": "Em marcha lenta a pressão cai, mas não a zero com temperatura disparando.",
+        "C": "Assumir defeito de instrumento sem verificar é conduta insegura; o conjunto dos sintomas indica falha real.",
+        "D": "Excesso de óleo não zera a pressão; tende a causar outros problemas (espuma, vazamentos)."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-014",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O fluxômetro (fuel flow) de uma aeronave com motor a pistão indica tipicamente:",
-  "options": [
-   {
-    "id": "B",
-    "text": "O consumo instantâneo de combustível, em galões ou litros por hora (ou pressão de combustível em sistemas simples)"
-   },
-   {
-    "id": "A",
-    "text": "A quantidade total de combustível nos tanques, em todos os casos"
-   },
-   {
-    "id": "C",
-    "text": "A pressão dos pneus do trem de pouso, sem providência alguma"
-   },
-   {
-    "id": "D",
-    "text": "A rotação da hélice em porcentagem, sem maiores consequências"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução e registro de manutenção",
-    "locator": "RBAC 43, requisitos de execução de manutenção",
-    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
-   }
-  ],
-  "explanation": {
-   "correct": "O fuel flow mostra a taxa de consumo, essencial ao gerenciamento de potência, mistura e autonomia.",
-   "whyOthersAreWrong": {
-    "A": "Quantidade nos tanques é dos indicadores de quantidade (fuel quantity).",
-    "C": "Pressão de pneus não é indicada nesse instrumento.",
-    "D": "Rotação é do tacômetro."
-   }
+  {
+    "id": "ANAC-CEL-11-014",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O fluxômetro (fuel flow) de uma aeronave com motor a pistão indica tipicamente:",
+    "options": [
+      {
+        "id": "B",
+        "text": "O consumo instantâneo de combustível, em galões ou litros por hora (ou pressão de combustível em sistemas simples)"
+      },
+      {
+        "id": "A",
+        "text": "A quantidade total de combustível nos tanques, em todos os casos"
+      },
+      {
+        "id": "C",
+        "text": "A pressão dos pneus do trem de pouso, sem providência alguma"
+      },
+      {
+        "id": "D",
+        "text": "A rotação da hélice em porcentagem, sem maiores consequências"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "O fuel flow mostra a taxa de consumo, essencial ao gerenciamento de potência, mistura e autonomia.",
+      "whyOthersAreWrong": {
+        "A": "Quantidade nos tanques é dos indicadores de quantidade (fuel quantity).",
+        "C": "Pressão de pneus não é indicada nesse instrumento.",
+        "D": "Rotação é do tacômetro."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-015",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um motor a pistão com hélice de passo variável, o manômetro de pressão de admissão (manifold pressure) indica:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A pressão do óleo do regulador da hélice apenas, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "A pressão atmosférica do aeródromo, em qualquer situação"
-   },
-   {
-    "id": "D",
-    "text": "A pressão de combustível na linha do carburador, sem providência alguma"
-   },
-   {
-    "id": "C",
-    "text": "A pressão absoluta no coletor de admissão, usada junto com o tacômetro para ajustar a potência"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Organizações de manutenção de produto aeronáutico",
-    "topic": "Capacitação e procedimentos de organizações de manutenção",
-    "locator": "RBAC 145, requisitos de organização e registros",
-    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
-   }
-  ],
-  "explanation": {
-   "correct": "O MAP (em polegadas de mercúrio) reflete a carga do motor; combinado às RPM, define o regime de potência.",
-   "whyOthersAreWrong": {
-    "A": "O regulador da hélice usa pressão de óleo, mas o instrumento de admissão mede o coletor de ar.",
-    "B": "Pressão do aeródromo é dado meteorológico (QNH), não indicação de motor.",
-    "D": "Pressão de combustível tem instrumento próprio, quando instalado."
-   }
+  {
+    "id": "ANAC-CEL-11-015",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um motor a pistão com hélice de passo variável, o manômetro de pressão de admissão (manifold pressure) indica:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pressão do óleo do regulador da hélice apenas, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "A pressão atmosférica do aeródromo, em qualquer situação"
+      },
+      {
+        "id": "D",
+        "text": "A pressão de combustível na linha do carburador, sem providência alguma"
+      },
+      {
+        "id": "C",
+        "text": "A pressão absoluta no coletor de admissão, usada junto com o tacômetro para ajustar a potência"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "O MAP (em polegadas de mercúrio) reflete a carga do motor; combinado às RPM, define o regime de potência.",
+      "whyOthersAreWrong": {
+        "A": "O regulador da hélice usa pressão de óleo, mas o instrumento de admissão mede o coletor de ar.",
+        "B": "Pressão do aeródromo é dado meteorológico (QNH), não indicação de motor.",
+        "D": "Pressão de combustível tem instrumento próprio, quando instalado."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-016",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em motores a turbina, o parâmetro N1 representa:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A temperatura de entrada da turbina"
-   },
-   {
-    "id": "D",
-    "text": "A rotação do eixo/fan de baixa pressão, expressa em porcentagem da rotação de referência"
-   },
-   {
-    "id": "B",
-    "text": "O número de estágios do compressor"
-   },
-   {
-    "id": "C",
-    "text": "A pressão de descarga da bomba de combustível"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Instrumentos e marcações",
-    "locator": "RBAC 25, subparte F — instrumentos e marcações de limites",
-    "note": "Define requisitos de projeto e de marcação de instrumentos e limites operacionais."
-   }
-  ],
-  "explanation": {
-   "correct": "N1 (%) é o parâmetro primário de empuxo em muitos turbofans; N2 refere-se ao eixo de alta pressão.",
-   "whyOthersAreWrong": {
-    "A": "Temperatura de turbina é EGT/ITT/TIT, conforme o motor.",
-    "B": "N1 não é contagem de estágios; é rotação percentual.",
-    "C": "Pressão de bomba é parâmetro do sistema de combustível, não N1."
-   }
+  {
+    "id": "ANAC-CEL-11-016",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em motores a turbina, o parâmetro N1 representa:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A temperatura de entrada da turbina"
+      },
+      {
+        "id": "D",
+        "text": "A rotação do eixo/fan de baixa pressão, expressa em porcentagem da rotação de referência"
+      },
+      {
+        "id": "B",
+        "text": "O número de estágios do compressor"
+      },
+      {
+        "id": "C",
+        "text": "A pressão de descarga da bomba de combustível"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "N1 (%) é o parâmetro primário de empuxo em muitos turbofans; N2 refere-se ao eixo de alta pressão.",
+      "whyOthersAreWrong": {
+        "A": "Temperatura de turbina é EGT/ITT/TIT, conforme o motor.",
+        "B": "N1 não é contagem de estágios; é rotação percentual.",
+        "C": "Pressão de bomba é parâmetro do sistema de combustível, não N1."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-017",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O torquímetro (torque) em um turboélice indica:",
-  "options": [
-   {
-    "id": "B",
-    "text": "O torque de aperto dos parafusos do cubo da hélice"
-   },
-   {
-    "id": "A",
-    "text": "A potência efetivamente entregue à hélice, em porcentagem de torque ou em unidades de torque"
-   },
-   {
-    "id": "C",
-    "text": "A rotação do eixo de saída em RPM apenas"
-   },
-   {
-    "id": "D",
-    "text": "A pressão do óleo da caixa de redução em PSI"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Inspeções e testes após manutenção",
-    "locator": "RBAC 43, inspeções e verificações funcionais",
-    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
-   }
-  ],
-  "explanation": {
-   "correct": "Em turboélices, o torque é o parâmetro primário de potência: quanto maior o torque, maior a potência no eixo da hélice.",
-   "whyOthersAreWrong": {
-    "B": "Torque de aperto é valor de manutenção, não indicação de voo.",
-    "C": "Rotação da hélice é indicada separadamente (Np/RPM).",
-    "D": "Pressão de óleo da redução é outro instrumento de monitoramento."
-   }
+  {
+    "id": "ANAC-CEL-11-017",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O torquímetro (torque) em um turboélice indica:",
+    "options": [
+      {
+        "id": "B",
+        "text": "O torque de aperto dos parafusos do cubo da hélice"
+      },
+      {
+        "id": "A",
+        "text": "A potência efetivamente entregue à hélice, em porcentagem de torque ou em unidades de torque"
+      },
+      {
+        "id": "C",
+        "text": "A rotação do eixo de saída em RPM apenas"
+      },
+      {
+        "id": "D",
+        "text": "A pressão do óleo da caixa de redução em PSI"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "Em turboélices, o torque é o parâmetro primário de potência: quanto maior o torque, maior a potência no eixo da hélice.",
+      "whyOthersAreWrong": {
+        "B": "Torque de aperto é valor de manutenção, não indicação de voo.",
+        "C": "Rotação da hélice é indicada separadamente (Np/RPM).",
+        "D": "Pressão de óleo da redução é outro instrumento de monitoramento."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-018",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O amperímetro do sistema elétrico, quando indica descarga contínua em voo com o alternador operando, sugere:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Operação perfeitamente normal em cruzeiro, sem maiores consequências"
-   },
-   {
-    "id": "C",
-    "text": "Que a bateria está sendo sobrecarregada, e isso seria normal em serviço"
-   },
-   {
-    "id": "D",
-    "text": "Que o motor está com excesso de potência, sem qualquer consequência prática"
-   },
-   {
-    "id": "B",
-    "text": "Que a geração não está suprindo as cargas e a bateria está sendo consumida — possível falha do alternador ou de seu regulador"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Processos de certificação e aeronavegabilidade",
-    "topic": "Manutenção e aeronavegabilidade continuada",
-    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
-    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
-   }
-  ],
-  "explanation": {
-   "correct": "Em operação normal, o amperímetro fica próximo de zero ou em carga leve após a partida; descarga sustentada é sinal de falha de geração.",
-   "whyOthersAreWrong": {
-    "A": "Descarga contínua em voo é anormalidade, não condição de cruzeiro.",
-    "C": "Sobrecarga apareceria como corrente de carga excessiva e sustentada, não descarga.",
-    "D": "O amperímetro mede o sistema elétrico, não a potência do motor."
-   }
+  {
+    "id": "ANAC-CEL-11-018",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O amperímetro do sistema elétrico, quando indica descarga contínua em voo com o alternador operando, sugere:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Operação perfeitamente normal em cruzeiro, sem maiores consequências"
+      },
+      {
+        "id": "C",
+        "text": "Que a bateria está sendo sobrecarregada, e isso seria normal em serviço"
+      },
+      {
+        "id": "D",
+        "text": "Que o motor está com excesso de potência, sem qualquer consequência prática"
+      },
+      {
+        "id": "B",
+        "text": "Que a geração não está suprindo as cargas e a bateria está sendo consumida — possível falha do alternador ou de seu regulador"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "Em operação normal, o amperímetro fica próximo de zero ou em carga leve após a partida; descarga sustentada é sinal de falha de geração.",
+      "whyOthersAreWrong": {
+        "A": "Descarga contínua em voo é anormalidade, não condição de cruzeiro.",
+        "C": "Sobrecarga apareceria como corrente de carga excessiva e sustentada, não descarga.",
+        "D": "O amperímetro mede o sistema elétrico, não a potência do motor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-019",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Por que a temperatura do óleo é monitorada junto com sua pressão?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Porque os dois instrumentos compartilham o mesmo ponteiro"
-   },
-   {
-    "id": "B",
-    "text": "Apenas para preencher espaço no painel"
-   },
-   {
-    "id": "C",
-    "text": "Porque óleo muito quente perde viscosidade e capacidade de lubrificação, e a combinação pressão/temperatura revela a saúde real do sistema"
-   },
-   {
-    "id": "D",
-    "text": "Porque a temperatura substitui a pressão em caso de falha do manômetro"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução e registro de manutenção",
-    "locator": "RBAC 43, requisitos de execução de manutenção",
-    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
-   }
-  ],
-  "explanation": {
-   "correct": "Pressão normal com temperatura excessiva ainda significa lubrificação deficiente; os dois parâmetros se complementam no diagnóstico.",
-   "whyOthersAreWrong": {
-    "A": "São instrumentos e sensores independentes.",
-    "B": "A disposição do painel segue lógica funcional, não estética.",
-    "D": "Um parâmetro não substitui o outro; ambos são necessários."
-   }
+  {
+    "id": "ANAC-CEL-11-019",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Por que a temperatura do óleo é monitorada junto com sua pressão?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Porque os dois instrumentos compartilham o mesmo ponteiro"
+      },
+      {
+        "id": "B",
+        "text": "Apenas para preencher espaço no painel"
+      },
+      {
+        "id": "C",
+        "text": "Porque óleo muito quente perde viscosidade e capacidade de lubrificação, e a combinação pressão/temperatura revela a saúde real do sistema"
+      },
+      {
+        "id": "D",
+        "text": "Porque a temperatura substitui a pressão em caso de falha do manômetro"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "Pressão normal com temperatura excessiva ainda significa lubrificação deficiente; os dois parâmetros se complementam no diagnóstico.",
+      "whyOthersAreWrong": {
+        "A": "São instrumentos e sensores independentes.",
+        "B": "A disposição do painel segue lógica funcional, não estética.",
+        "D": "Um parâmetro não substitui o outro; ambos são necessários."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-020",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.B",
-  "anacTopicTitle": "Instrumentos de motor",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.B",
-    "title": "Instrumentos de motor"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um motor apresenta EGT de um cilindro muito acima dos demais, com funcionamento áspero. A interpretação técnica mais provável é:",
-  "options": [
-   {
-    "id": "D",
-    "text": "Problema localizado naquele cilindro (injeção/bico, ignição ou válvula), e não um ajuste geral de mistura"
-   },
-   {
-    "id": "A",
-    "text": "Mistura geral excessivamente pobre para todos os cilindros"
-   },
-   {
-    "id": "B",
-    "text": "Falha do tacômetro do motor"
-   },
-   {
-    "id": "C",
-    "text": "Indicação normal em qualquer regime de potência"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Organizações de manutenção de produto aeronáutico",
-    "topic": "Capacitação e procedimentos de organizações de manutenção",
-    "locator": "RBAC 145, requisitos de organização e registros",
-    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
-   }
-  ],
-  "explanation": {
-   "correct": "EGT por cilindro permite diagnóstico individual: um único cilindro fora do padrão aponta para seu injetor, vela/magneto ou válvula.",
-   "whyOthersAreWrong": {
-    "A": "Mistura geral afetaria todos os cilindros de forma semelhante.",
-    "B": "O tacômetro mede rotação e não explica EGT isolado nem aspereza localizada.",
-    "C": "Disparidade grande entre cilindros nunca é condição normal."
-   }
+  {
+    "id": "ANAC-CEL-11-020",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.B",
+    "anacTopicTitle": "Instrumentos de motor",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.B",
+        "title": "Instrumentos de motor"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um motor apresenta EGT de um cilindro muito acima dos demais, com funcionamento áspero. A interpretação técnica mais provável é:",
+    "options": [
+      {
+        "id": "D",
+        "text": "Problema localizado naquele cilindro (injeção/bico, ignição ou válvula), e não um ajuste geral de mistura"
+      },
+      {
+        "id": "A",
+        "text": "Mistura geral excessivamente pobre para todos os cilindros"
+      },
+      {
+        "id": "B",
+        "text": "Falha do tacômetro do motor"
+      },
+      {
+        "id": "C",
+        "text": "Indicação normal em qualquer regime de potência"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Instrumentos de motor",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.B",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Instrumentos de motor."
+      }
+    ],
+    "explanation": {
+      "correct": "EGT por cilindro permite diagnóstico individual: um único cilindro fora do padrão aponta para seu injetor, vela/magneto ou válvula.",
+      "whyOthersAreWrong": {
+        "A": "Mistura geral afetaria todos os cilindros de forma semelhante.",
+        "B": "O tacômetro mede rotação e não explica EGT isolado nem aspereza localizada.",
+        "C": "Disparidade grande entre cilindros nunca é condição normal."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-021",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A bússola magnética da aeronave indica direção em relação a:",
-  "options": [
-   {
-    "id": "B",
-    "text": "O norte verdadeiro (geográfico)"
-   },
-   {
-    "id": "C",
-    "text": "A proa verdadeira corrigida pelo GPS"
-   },
-   {
-    "id": "A",
-    "text": "O norte magnético da Terra"
-   },
-   {
-    "id": "D",
-    "text": "O eixo longitudinal da pista"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Instrumentos e marcações",
-    "locator": "RBAC 25, subparte F — instrumentos e marcações de limites",
-    "note": "Define requisitos de projeto e de marcação de instrumentos e limites operacionais."
-   }
-  ],
-  "explanation": {
-   "correct": "A agulha/cartão da bússola alinha-se ao campo magnético terrestre; correções de variação e desvio convertem para outras referências.",
-   "whyOthersAreWrong": {
-    "B": "Norte verdadeiro exige correção da variação magnética.",
-    "C": "A bússola clássica não recebe sinal de GPS.",
-    "D": "Ela não tem relação com o alinhamento de pistas."
-   }
+  {
+    "id": "ANAC-CEL-11-021",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A bússola magnética da aeronave indica direção em relação a:",
+    "options": [
+      {
+        "id": "B",
+        "text": "O norte verdadeiro (geográfico)"
+      },
+      {
+        "id": "C",
+        "text": "A proa verdadeira corrigida pelo GPS"
+      },
+      {
+        "id": "A",
+        "text": "O norte magnético da Terra"
+      },
+      {
+        "id": "D",
+        "text": "O eixo longitudinal da pista"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "A agulha/cartão da bússola alinha-se ao campo magnético terrestre; correções de variação e desvio convertem para outras referências.",
+      "whyOthersAreWrong": {
+        "B": "Norte verdadeiro exige correção da variação magnética.",
+        "C": "A bússola clássica não recebe sinal de GPS.",
+        "D": "Ela não tem relação com o alinhamento de pistas."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-022",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O erro de desvio (deviation) da bússola é causado por:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Campos magnéticos da própria aeronave (equipamentos elétricos, massas ferrosas), corrigido pela compensação e pela tabela de desvios"
-   },
-   {
-    "id": "A",
-    "text": "A inclinação do eixo da Terra, sem que isso exija qualquer providência do mecânico"
-   },
-   {
-    "id": "C",
-    "text": "A altitude de voo da aeronave, e isso bastaria para considerar o conjunto aprovado"
-   },
-   {
-    "id": "D",
-    "text": "A velocidade do vento em rota, sem que isso represente problema algum para o conjunto"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Inspeções e testes após manutenção",
-    "locator": "RBAC 43, inspeções e verificações funcionais",
-    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
-   }
-  ],
-  "explanation": {
-   "correct": "A compensação com ímãs corretores e o cartão de desvios tratam das interferências internas da aeronave.",
-   "whyOthersAreWrong": {
-    "A": "A inclinação do eixo relaciona-se à variação magnética, não ao desvio.",
-    "C": "Altitude não é causa do desvio da bússola.",
-    "D": "Vento afeta a proa a voar (deriva), não o desvio magnético do instrumento."
-   }
+  {
+    "id": "ANAC-CEL-11-022",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O erro de desvio (deviation) da bússola é causado por:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Campos magnéticos da própria aeronave (equipamentos elétricos, massas ferrosas), corrigido pela compensação e pela tabela de desvios"
+      },
+      {
+        "id": "A",
+        "text": "A inclinação do eixo da Terra, sem que isso exija qualquer providência do mecânico"
+      },
+      {
+        "id": "C",
+        "text": "A altitude de voo da aeronave, e isso bastaria para considerar o conjunto aprovado"
+      },
+      {
+        "id": "D",
+        "text": "A velocidade do vento em rota, sem que isso represente problema algum para o conjunto"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "A compensação com ímãs corretores e o cartão de desvios tratam das interferências internas da aeronave.",
+      "whyOthersAreWrong": {
+        "A": "A inclinação do eixo relaciona-se à variação magnética, não ao desvio.",
+        "C": "Altitude não é causa do desvio da bússola.",
+        "D": "Vento afeta a proa a voar (deriva), não o desvio magnético do instrumento."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-023",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Durante uma aceleração em proa leste ou oeste, a bússola magnética apresenta erro conhecido: ela tende a:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Travar o cartão até o fim da aceleração, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "Indicar sempre o sul verdadeiro, em qualquer situação"
-   },
-   {
-    "id": "D",
-    "text": "Perder totalmente o magnetismo, sem providência alguma"
-   },
-   {
-    "id": "C",
-    "text": "Indicar uma curva para o norte ao acelerar e para o sul ao desacelerar (no hemisfério norte)"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Processos de certificação e aeronavegabilidade",
-    "topic": "Manutenção e aeronavegabilidade continuada",
-    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
-    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
-   }
-  ],
-  "explanation": {
-   "correct": "É o erro de aceleração (regra ANDS no hemisfério norte), decorrente da inclinação do campo magnético e da montagem pendular do cartão.",
-   "whyOthersAreWrong": {
-    "A": "O cartão não trava; ele oscila e indica erroneamente durante a aceleração.",
-    "B": "Ela continua referenciada ao campo magnético, com erro transitório.",
-    "D": "Não há perda de magnetismo; o erro é geométrico e temporário."
-   }
+  {
+    "id": "ANAC-CEL-11-023",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Durante uma aceleração em proa leste ou oeste, a bússola magnética apresenta erro conhecido: ela tende a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Travar o cartão até o fim da aceleração, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "Indicar sempre o sul verdadeiro, em qualquer situação"
+      },
+      {
+        "id": "D",
+        "text": "Perder totalmente o magnetismo, sem providência alguma"
+      },
+      {
+        "id": "C",
+        "text": "Indicar uma curva para o norte ao acelerar e para o sul ao desacelerar (no hemisfério norte)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "É o erro de aceleração (regra ANDS no hemisfério norte), decorrente da inclinação do campo magnético e da montagem pendular do cartão.",
+      "whyOthersAreWrong": {
+        "A": "O cartão não trava; ele oscila e indica erroneamente durante a aceleração.",
+        "B": "Ela continua referenciada ao campo magnético, com erro transitório.",
+        "D": "Não há perda de magnetismo; o erro é geométrico e temporário."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-024",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um HSI (Horizontal Situation Indicator), o piloto visualiza combinados:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apenas a velocidade e a altitude, sem qualquer consequência prática"
-   },
-   {
-    "id": "D",
-    "text": "Proa (giro direcional), desvio de curso VOR/LOC, barra de planeio (glide slope) e informações de rumo em um único instrumento"
-   },
-   {
-    "id": "B",
-    "text": "Somente a temperatura e a pressão do óleo, sem maiores consequências"
-   },
-   {
-    "id": "C",
-    "text": "A quantidade de combustível e o fluxo, e isso seria normal em serviço"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução e registro de manutenção",
-    "locator": "RBAC 43, requisitos de execução de manutenção",
-    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
-   }
-  ],
-  "explanation": {
-   "correct": "O HSI integra direção e navegação, reduzindo a carga de interpretação em relação aos instrumentos separados.",
-   "whyOthersAreWrong": {
-    "A": "Velocidade e altitude são instrumentos pitot-estáticos à parte.",
-    "B": "Parâmetros de óleo pertencem aos instrumentos de motor.",
-    "C": "Combustível tem seus próprios indicadores."
-   }
+  {
+    "id": "ANAC-CEL-11-024",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um HSI (Horizontal Situation Indicator), o piloto visualiza combinados:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apenas a velocidade e a altitude, sem qualquer consequência prática"
+      },
+      {
+        "id": "D",
+        "text": "Proa (giro direcional), desvio de curso VOR/LOC, barra de planeio (glide slope) e informações de rumo em um único instrumento"
+      },
+      {
+        "id": "B",
+        "text": "Somente a temperatura e a pressão do óleo, sem maiores consequências"
+      },
+      {
+        "id": "C",
+        "text": "A quantidade de combustível e o fluxo, e isso seria normal em serviço"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "O HSI integra direção e navegação, reduzindo a carga de interpretação em relação aos instrumentos separados.",
+      "whyOthersAreWrong": {
+        "A": "Velocidade e altitude são instrumentos pitot-estáticos à parte.",
+        "B": "Parâmetros de óleo pertencem aos instrumentos de motor.",
+        "C": "Combustível tem seus próprios indicadores."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-025",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O RMI (Radio Magnetic Indicator) combina bússola com ponteiros que apontam para:",
-  "options": [
-   {
-    "id": "B",
-    "text": "A posição do sol e da lua, em todos os casos"
-   },
-   {
-    "id": "A",
-    "text": "Estações VOR e NDB (ADF) selecionadas, mostrando marcações magnéticas diretamente"
-   },
-   {
-    "id": "C",
-    "text": "As pistas dos aeródromos próximos, em qualquer situação"
-   },
-   {
-    "id": "D",
-    "text": "O centro de gravidade da aeronave, sem providência alguma"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Organizações de manutenção de produto aeronáutico",
-    "topic": "Capacitação e procedimentos de organizações de manutenção",
-    "locator": "RBAC 145, requisitos de organização e registros",
-    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
-   }
-  ],
-  "explanation": {
-   "correct": "Os ponteiros do RMI giram sobre o cartão da bússola e indicam a marcação (bearing) para as estações sintonizadas.",
-   "whyOthersAreWrong": {
-    "B": "Não há função astronômica no RMI.",
-    "C": "Ele indica estações de radionavegação, não pistas.",
-    "D": "Centro de gravidade não é indicado por instrumento de navegação."
-   }
+  {
+    "id": "ANAC-CEL-11-025",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O RMI (Radio Magnetic Indicator) combina bússola com ponteiros que apontam para:",
+    "options": [
+      {
+        "id": "B",
+        "text": "A posição do sol e da lua, em todos os casos"
+      },
+      {
+        "id": "A",
+        "text": "Estações VOR e NDB (ADF) selecionadas, mostrando marcações magnéticas diretamente"
+      },
+      {
+        "id": "C",
+        "text": "As pistas dos aeródromos próximos, em qualquer situação"
+      },
+      {
+        "id": "D",
+        "text": "O centro de gravidade da aeronave, sem providência alguma"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "Os ponteiros do RMI giram sobre o cartão da bússola e indicam a marcação (bearing) para as estações sintonizadas.",
+      "whyOthersAreWrong": {
+        "B": "Não há função astronômica no RMI.",
+        "C": "Ele indica estações de radionavegação, não pistas.",
+        "D": "Centro de gravidade não é indicado por instrumento de navegação."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-026",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em painéis modernos (glass cockpit/EFIS), qual é a vantagem de segurança ao se manter instrumentos standby (reserva)?",
-  "options": [
-   {
-    "id": "B",
-    "text": "Manter atitude, velocidade e altitude disponíveis mesmo com falha dos displays principais ou de sua alimentação"
-   },
-   {
-    "id": "A",
-    "text": "Eliminar a necessidade de bússola magnética, em todos os casos"
-   },
-   {
-    "id": "C",
-    "text": "Aumentar a velocidade máxima da aeronave, em qualquer situação"
-   },
-   {
-    "id": "D",
-    "text": "Substituir o checklist de pré-voo, sem maiores consequências"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Instrumentos e marcações",
-    "locator": "RBAC 25, subparte F — instrumentos e marcações de limites",
-    "note": "Define requisitos de projeto e de marcação de instrumentos e limites operacionais."
-   }
-  ],
-  "explanation": {
-   "correct": "Os standby (hoje muitas vezes um display integrado a bateria) garantem as informações mínimas de voo em emergência elétrica/eletrônica.",
-   "whyOthersAreWrong": {
-    "A": "A bússola magnética continua exigida como referência independente.",
-    "C": "Instrumentos não alteram o desempenho da aeronave.",
-    "D": "Nenhum equipamento substitui procedimentos e checklists."
-   }
+  {
+    "id": "ANAC-CEL-11-026",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em painéis modernos (glass cockpit/EFIS), qual é a vantagem de segurança ao se manter instrumentos standby (reserva)?",
+    "options": [
+      {
+        "id": "B",
+        "text": "Manter atitude, velocidade e altitude disponíveis mesmo com falha dos displays principais ou de sua alimentação"
+      },
+      {
+        "id": "A",
+        "text": "Eliminar a necessidade de bússola magnética, em todos os casos"
+      },
+      {
+        "id": "C",
+        "text": "Aumentar a velocidade máxima da aeronave, em qualquer situação"
+      },
+      {
+        "id": "D",
+        "text": "Substituir o checklist de pré-voo, sem maiores consequências"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "Os standby (hoje muitas vezes um display integrado a bateria) garantem as informações mínimas de voo em emergência elétrica/eletrônica.",
+      "whyOthersAreWrong": {
+        "A": "A bússola magnética continua exigida como referência independente.",
+        "C": "Instrumentos não alteram o desempenho da aeronave.",
+        "D": "Nenhum equipamento substitui procedimentos e checklists."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-027",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O medidor de fator de carga (acelerômetro, 'g-meter') indica:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A aceleração no solo durante a corrida de decolagem apenas"
-   },
-   {
-    "id": "B",
-    "text": "A velocidade de subida em pés por minuto"
-   },
-   {
-    "id": "D",
-    "text": "A carga elétrica total do barramento"
-   },
-   {
-    "id": "C",
-    "text": "A aceleração da aeronave em múltiplos da gravidade (g), relevante em manobras e turbulência"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Inspeções e testes após manutenção",
-    "locator": "RBAC 43, inspeções e verificações funcionais",
-    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
-   }
-  ],
-  "explanation": {
-   "correct": "O g-meter mostra o fator de carga instantâneo e, em alguns modelos, registra os picos para inspeção estrutural após sobrecarga.",
-   "whyOthersAreWrong": {
-    "A": "Ele opera em voo, em manobras, e não só na decolagem.",
-    "B": "Razão de subida é do variômetro.",
-    "D": "'Carga' aqui é fator de carga estrutural, não carga elétrica."
-   }
+  {
+    "id": "ANAC-CEL-11-027",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O medidor de fator de carga (acelerômetro, 'g-meter') indica:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A aceleração no solo durante a corrida de decolagem apenas"
+      },
+      {
+        "id": "B",
+        "text": "A velocidade de subida em pés por minuto"
+      },
+      {
+        "id": "D",
+        "text": "A carga elétrica total do barramento"
+      },
+      {
+        "id": "C",
+        "text": "A aceleração da aeronave em múltiplos da gravidade (g), relevante em manobras e turbulência"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "O g-meter mostra o fator de carga instantâneo e, em alguns modelos, registra os picos para inspeção estrutural após sobrecarga.",
+      "whyOthersAreWrong": {
+        "A": "Ele opera em voo, em manobras, e não só na decolagem.",
+        "B": "Razão de subida é do variômetro.",
+        "D": "'Carga' aqui é fator de carga estrutural, não carga elétrica."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-028",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Qual informação o indicador de temperatura do ar externo (OAT) fornece ao voo e à manutenção?",
-  "options": [
-   {
-    "id": "D",
-    "text": "A temperatura do ar fora da aeronave, usada em cálculos de desempenho, densidade e risco de gelo"
-   },
-   {
-    "id": "A",
-    "text": "A temperatura da cabine de passageiros, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "A temperatura do óleo do motor, em qualquer situação"
-   },
-   {
-    "id": "C",
-    "text": "A temperatura dos gases de escapamento, sem providência alguma"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Processos de certificação e aeronavegabilidade",
-    "topic": "Manutenção e aeronavegabilidade continuada",
-    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
-    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
-   }
-  ],
-  "explanation": {
-   "correct": "O OAT entra nos cálculos de altitude-densidade, desempenho e na avaliação de condições de formação de gelo.",
-   "whyOthersAreWrong": {
-    "A": "Cabine tem sensor e indicação próprios de conforto.",
-    "B": "Óleo tem seu indicador específico.",
-    "C": "Escapamento é o EGT, muito mais quente e com outra função."
-   }
+  {
+    "id": "ANAC-CEL-11-028",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Qual informação o indicador de temperatura do ar externo (OAT) fornece ao voo e à manutenção?",
+    "options": [
+      {
+        "id": "D",
+        "text": "A temperatura do ar fora da aeronave, usada em cálculos de desempenho, densidade e risco de gelo"
+      },
+      {
+        "id": "A",
+        "text": "A temperatura da cabine de passageiros, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "A temperatura do óleo do motor, em qualquer situação"
+      },
+      {
+        "id": "C",
+        "text": "A temperatura dos gases de escapamento, sem providência alguma"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "O OAT entra nos cálculos de altitude-densidade, desempenho e na avaliação de condições de formação de gelo.",
+      "whyOthersAreWrong": {
+        "A": "Cabine tem sensor e indicação próprios de conforto.",
+        "B": "Óleo tem seu indicador específico.",
+        "C": "Escapamento é o EGT, muito mais quente e com outra função."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-029",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Após um pouso brusco com suspeita de fator de carga excessivo, qual registro de instrumento orienta a inspeção estrutural?",
-  "options": [
-   {
-    "id": "B",
-    "text": "A leitura máxima do fluxômetro, sem maiores consequências"
-   },
-   {
-    "id": "C",
-    "text": "O totalizador do horímetro, e isso seria normal em serviço"
-   },
-   {
-    "id": "A",
-    "text": "Os ponteiros de máxima/mínima do acelerômetro (g-meter), quando instalado, comparados aos limites do manual"
-   },
-   {
-    "id": "D",
-    "text": "A posição final da bússola magnética, em qualquer situação"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução e registro de manutenção",
-    "locator": "RBAC 43, requisitos de execução de manutenção",
-    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
-   }
-  ],
-  "explanation": {
-   "correct": "Picos de g registrados indicam se os limites estruturais foram excedidos e qual inspeção o manual de manutenção exige.",
-   "whyOthersAreWrong": {
-    "B": "Fluxo de combustível não mede esforço estrutural.",
-    "C": "Horímetro registra tempo de operação, não cargas.",
-    "D": "Bússola não registra eventos de carga."
-   }
+  {
+    "id": "ANAC-CEL-11-029",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Após um pouso brusco com suspeita de fator de carga excessivo, qual registro de instrumento orienta a inspeção estrutural?",
+    "options": [
+      {
+        "id": "B",
+        "text": "A leitura máxima do fluxômetro, sem maiores consequências"
+      },
+      {
+        "id": "C",
+        "text": "O totalizador do horímetro, e isso seria normal em serviço"
+      },
+      {
+        "id": "A",
+        "text": "Os ponteiros de máxima/mínima do acelerômetro (g-meter), quando instalado, comparados aos limites do manual"
+      },
+      {
+        "id": "D",
+        "text": "A posição final da bússola magnética, em qualquer situação"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "Picos de g registrados indicam se os limites estruturais foram excedidos e qual inspeção o manual de manutenção exige.",
+      "whyOthersAreWrong": {
+        "B": "Fluxo de combustível não mede esforço estrutural.",
+        "C": "Horímetro registra tempo de operação, não cargas.",
+        "D": "Bússola não registra eventos de carga."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-030",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.C",
-  "anacTopicTitle": "Bússola e sistemas de indicação",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.C",
-    "title": "Bússola e sistemas de indicação"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um piloto relata que o RMI aponta corretamente para o VOR, mas o ponteiro do ADF oscila e não estabiliza em nenhuma estação. A área mais provável da falha está:",
-  "options": [
-   {
-    "id": "A",
-    "text": "No tubo de Pitot da aeronave"
-   },
-   {
-    "id": "B",
-    "text": "No receptor ADF, em sua antena (loop/sense) ou na sintonia da estação NDB"
-   },
-   {
-    "id": "C",
-    "text": "No regulador de tensão do alternador apenas"
-   },
-   {
-    "id": "D",
-    "text": "Na bússola, que deveria ser removida"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Organizações de manutenção de produto aeronáutico",
-    "topic": "Capacitação e procedimentos de organizações de manutenção",
-    "locator": "RBAC 145, requisitos de organização e registros",
-    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
-   }
-  ],
-  "explanation": {
-   "correct": "VOR e ADF são receptores e antenas independentes; falha isolada do ADF localiza a pesquisa nesse sistema.",
-   "whyOthersAreWrong": {
-    "A": "Pitot alimenta instrumentos de velocidade/altitude, não o ADF.",
-    "C": "Falha geral de alimentação afetaria outros sistemas, não só o ADF.",
-    "D": "O cartão do RMI depende da bússola/giro e está funcionando, já que o VOR aponta certo."
-   }
+  {
+    "id": "ANAC-CEL-11-030",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.C",
+    "anacTopicTitle": "Bússola e sistemas de indicação",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.C",
+        "title": "Bússola e sistemas de indicação"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um piloto relata que o RMI aponta corretamente para o VOR, mas o ponteiro do ADF oscila e não estabiliza em nenhuma estação. A área mais provável da falha está:",
+    "options": [
+      {
+        "id": "A",
+        "text": "No tubo de Pitot da aeronave"
+      },
+      {
+        "id": "B",
+        "text": "No receptor ADF, em sua antena (loop/sense) ou na sintonia da estação NDB"
+      },
+      {
+        "id": "C",
+        "text": "No regulador de tensão do alternador apenas"
+      },
+      {
+        "id": "D",
+        "text": "Na bússola, que deveria ser removida"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Bússola e sistemas de indicação",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.C",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Bússola e sistemas de indicação."
+      }
+    ],
+    "explanation": {
+      "correct": "VOR e ADF são receptores e antenas independentes; falha isolada do ADF localiza a pesquisa nesse sistema.",
+      "whyOthersAreWrong": {
+        "A": "Pitot alimenta instrumentos de velocidade/altitude, não o ADF.",
+        "C": "Falha geral de alimentação afetaria outros sistemas, não só o ADF.",
+        "D": "O cartão do RMI depende da bússola/giro e está funcionando, já que o VOR aponta certo."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-031",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "No mostrador de um instrumento de motor, o arco verde representa:",
-  "options": [
-   {
-    "id": "C",
-    "text": "A faixa normal de operação do parâmetro"
-   },
-   {
-    "id": "A",
-    "text": "A faixa de operação proibida"
-   },
-   {
-    "id": "B",
-    "text": "A faixa de precaução temporária"
-   },
-   {
-    "id": "D",
-    "text": "O limite que nunca pode ser atingido nem momentaneamente"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Instrumentos e marcações",
-    "locator": "RBAC 25, subparte F — instrumentos e marcações de limites",
-    "note": "Define requisitos de projeto e de marcação de instrumentos e limites operacionais."
-   }
-  ],
-  "explanation": {
-   "correct": "Código de cores padronizado: verde = normal; amarelo = precaução; linha/arco vermelho = limite máximo ou mínimo.",
-   "whyOthersAreWrong": {
-    "A": "Faixa proibida é associada ao vermelho.",
-    "B": "Precaução é o arco amarelo.",
-    "D": "Limite absoluto é a linha vermelha; o verde é a operação normal."
-   }
+  {
+    "id": "ANAC-CEL-11-031",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "No mostrador de um instrumento de motor, o arco verde representa:",
+    "options": [
+      {
+        "id": "C",
+        "text": "A faixa normal de operação do parâmetro"
+      },
+      {
+        "id": "A",
+        "text": "A faixa de operação proibida"
+      },
+      {
+        "id": "B",
+        "text": "A faixa de precaução temporária"
+      },
+      {
+        "id": "D",
+        "text": "O limite que nunca pode ser atingido nem momentaneamente"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "Código de cores padronizado: verde = normal; amarelo = precaução; linha/arco vermelho = limite máximo ou mínimo.",
+      "whyOthersAreWrong": {
+        "A": "Faixa proibida é associada ao vermelho.",
+        "B": "Precaução é o arco amarelo.",
+        "D": "Limite absoluto é a linha vermelha; o verde é a operação normal."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-032",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A linha radial vermelha no velocímetro de uma aeronave a pistão indica tipicamente:",
-  "options": [
-   {
-    "id": "A",
-    "text": "A velocidade de estol com flaps recolhidos"
-   },
-   {
-    "id": "B",
-    "text": "A velocidade normal de cruzeiro econômico"
-   },
-   {
-    "id": "D",
-    "text": "A velocidade que nunca deve ser excedida (VNE)"
-   },
-   {
-    "id": "C",
-    "text": "A velocidade mínima de controle com um motor inoperante"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Inspeções e testes após manutenção",
-    "locator": "RBAC 43, inspeções e verificações funcionais",
-    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
-   }
-  ],
-  "explanation": {
-   "correct": "A linha vermelha marca o limite estrutural de velocidade; acima dela há risco de dano/flutuação (flutter).",
-   "whyOthersAreWrong": {
-    "A": "Velocidade de estol é marcada no início do arco verde/branco, não por linha vermelha final.",
-    "B": "Cruzeiro econômico fica dentro do arco verde.",
-    "C": "VMC é marcação específica em multimotores (linha radial vermelha pequena no início da escala), distinta da VNE no fim da escala."
-   }
+  {
+    "id": "ANAC-CEL-11-032",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A linha radial vermelha no velocímetro de uma aeronave a pistão indica tipicamente:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A velocidade de estol com flaps recolhidos"
+      },
+      {
+        "id": "B",
+        "text": "A velocidade normal de cruzeiro econômico"
+      },
+      {
+        "id": "D",
+        "text": "A velocidade que nunca deve ser excedida (VNE)"
+      },
+      {
+        "id": "C",
+        "text": "A velocidade mínima de controle com um motor inoperante"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "A linha vermelha marca o limite estrutural de velocidade; acima dela há risco de dano/flutuação (flutter).",
+      "whyOthersAreWrong": {
+        "A": "Velocidade de estol é marcada no início do arco verde/branco, não por linha vermelha final.",
+        "B": "Cruzeiro econômico fica dentro do arco verde.",
+        "C": "VMC é marcação específica em multimotores (linha radial vermelha pequena no início da escala), distinta da VNE no fim da escala."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-033",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O arco amarelo em um instrumento indica:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Faixa normal de operação contínua, sem maiores consequências"
-   },
-   {
-    "id": "C",
-    "text": "Faixa proibida em qualquer circunstância, em todos os casos"
-   },
-   {
-    "id": "A",
-    "text": "Faixa de precaução: operação permitida apenas com cautela e, em alguns casos, por tempo limitado ou em ar calmo"
-   },
-   {
-    "id": "D",
-    "text": "Faixa reservada apenas para testes em solo, em qualquer situação"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Processos de certificação e aeronavegabilidade",
-    "topic": "Manutenção e aeronavegabilidade continuada",
-    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
-    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
-   }
-  ],
-  "explanation": {
-   "correct": "No velocímetro, por exemplo, o amarelo vai da velocidade máxima estrutural de cruzeiro até a VNE: só em ar calmo e com cautela.",
-   "whyOthersAreWrong": {
-    "B": "Operação normal contínua é o arco verde.",
-    "C": "Proibição absoluta é representada pelo vermelho.",
-    "D": "O amarelo vale em voo, com as restrições do manual de voo."
-   }
+  {
+    "id": "ANAC-CEL-11-033",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O arco amarelo em um instrumento indica:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Faixa normal de operação contínua, sem maiores consequências"
+      },
+      {
+        "id": "C",
+        "text": "Faixa proibida em qualquer circunstância, em todos os casos"
+      },
+      {
+        "id": "A",
+        "text": "Faixa de precaução: operação permitida apenas com cautela e, em alguns casos, por tempo limitado ou em ar calmo"
+      },
+      {
+        "id": "D",
+        "text": "Faixa reservada apenas para testes em solo, em qualquer situação"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "No velocímetro, por exemplo, o amarelo vai da velocidade máxima estrutural de cruzeiro até a VNE: só em ar calmo e com cautela.",
+      "whyOthersAreWrong": {
+        "B": "Operação normal contínua é o arco verde.",
+        "C": "Proibição absoluta é representada pelo vermelho.",
+        "D": "O amarelo vale em voo, com as restrições do manual de voo."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-034",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Para que serve o teste de vazamento do sistema pitot-estático após manutenção em instrumentos ou linhas?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Calibrar a bússola magnética, sem maiores consequências"
-   },
-   {
-    "id": "C",
-    "text": "Testar a pressão dos pneus do trem, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "Verificar se não há vazamentos que causem erros de indicação em altímetro, velocímetro e variômetro"
-   },
-   {
-    "id": "D",
-    "text": "Medir a resistência de isolação da fiação, em qualquer situação"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução e registro de manutenção",
-    "locator": "RBAC 43, requisitos de execução de manutenção",
-    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
-   }
-  ],
-  "explanation": {
-   "correct": "Vazamento na linha estática ou de Pitot corrompe todos os instrumentos pneumáticos; o teste com equipamento apropriado e limites do manual é obrigatório após intervenções.",
-   "whyOthersAreWrong": {
-    "A": "Bússola compensa-se com procedimento próprio, sem relação com pressão.",
-    "C": "Pneus são verificados com manômetro de pneus.",
-    "D": "Isolação elétrica mede-se com megômetro, não com teste pneumático."
-   }
+  {
+    "id": "ANAC-CEL-11-034",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Para que serve o teste de vazamento do sistema pitot-estático após manutenção em instrumentos ou linhas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calibrar a bússola magnética, sem maiores consequências"
+      },
+      {
+        "id": "C",
+        "text": "Testar a pressão dos pneus do trem, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "Verificar se não há vazamentos que causem erros de indicação em altímetro, velocímetro e variômetro"
+      },
+      {
+        "id": "D",
+        "text": "Medir a resistência de isolação da fiação, em qualquer situação"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "Vazamento na linha estática ou de Pitot corrompe todos os instrumentos pneumáticos; o teste com equipamento apropriado e limites do manual é obrigatório após intervenções.",
+      "whyOthersAreWrong": {
+        "A": "Bússola compensa-se com procedimento próprio, sem relação com pressão.",
+        "C": "Pneus são verificados com manômetro de pneus.",
+        "D": "Isolação elétrica mede-se com megômetro, não com teste pneumático."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-035",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Ao substituir um altímetro, além da instalação mecânica e pneumática correta, é necessário:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apenas ligar o instrumento e liberar a aeronave, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "Pintar a nova escala com as cores do instrumento antigo, em qualquer situação"
-   },
-   {
-    "id": "D",
-    "text": "Dispensar registros por se tratar de peça nova, sem providência alguma"
-   },
-   {
-    "id": "C",
-    "text": "Executar teste de vazamento do sistema estático e verificação funcional/calibração conforme o manual, registrando o serviço"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Organizações de manutenção de produto aeronáutico",
-    "topic": "Capacitação e procedimentos de organizações de manutenção",
-    "locator": "RBAC 145, requisitos de organização e registros",
-    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
-   }
-  ],
-  "explanation": {
-   "correct": "Instrumento de voo é item crítico: instalação, teste e registro seguem o manual e o RBAC nº 43.",
-   "whyOthersAreWrong": {
-    "A": "Liberação sem teste é inaceitável em sistema pitot-estático.",
-    "B": "Escalas são certificadas de fábrica; não se pintam marcações.",
-    "D": "Peça nova não dispensa registro nem teste."
-   }
+  {
+    "id": "ANAC-CEL-11-035",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ao substituir um altímetro, além da instalação mecânica e pneumática correta, é necessário:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apenas ligar o instrumento e liberar a aeronave, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "Pintar a nova escala com as cores do instrumento antigo, em qualquer situação"
+      },
+      {
+        "id": "D",
+        "text": "Dispensar registros por se tratar de peça nova, sem providência alguma"
+      },
+      {
+        "id": "C",
+        "text": "Executar teste de vazamento do sistema estático e verificação funcional/calibração conforme o manual, registrando o serviço"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      },
+      {
+        "doc": "RBAC nº 145",
+        "area": "Organizações de manutenção de produto aeronáutico",
+        "topic": "Capacitação e procedimentos de organizações de manutenção",
+        "locator": "RBAC 145, requisitos de organização e registros",
+        "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
+      }
+    ],
+    "explanation": {
+      "correct": "Instrumento de voo é item crítico: instalação, teste e registro seguem o manual e o RBAC nº 43.",
+      "whyOthersAreWrong": {
+        "A": "Liberação sem teste é inaceitável em sistema pitot-estático.",
+        "B": "Escalas são certificadas de fábrica; não se pintam marcações.",
+        "D": "Peça nova não dispensa registro nem teste."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-036",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O erro de paralaxe na leitura de um instrumento analógico ocorre quando:",
-  "options": [
-   {
-    "id": "A",
-    "text": "O ponteiro está descalibrado internamente"
-   },
-   {
-    "id": "D",
-    "text": "O observador lê o ponteiro de um ângulo lateral, deslocando a leitura aparente"
-   },
-   {
-    "id": "B",
-    "text": "A iluminação do painel está apagada"
-   },
-   {
-    "id": "C",
-    "text": "O instrumento está instalado de cabeça para baixo"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Padrões de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Instrumentos e marcações",
-    "locator": "RBAC 25, subparte F — instrumentos e marcações de limites",
-    "note": "Define requisitos de projeto e de marcação de instrumentos e limites operacionais."
-   }
-  ],
-  "explanation": {
-   "correct": "Ler de frente elimina a paralaxe; ponteiros e escalas são projetados para leitura perpendicular ao mostrador.",
-   "whyOthersAreWrong": {
-    "A": "Descalibração é erro de instrumento, não de posição do observador.",
-    "B": "Iluminação ruim dificulta a leitura, mas não é paralaxe.",
-    "C": "Instalação invertida é erro de montagem, distinto da paralaxe."
-   }
+  {
+    "id": "ANAC-CEL-11-036",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O erro de paralaxe na leitura de um instrumento analógico ocorre quando:",
+    "options": [
+      {
+        "id": "A",
+        "text": "O ponteiro está descalibrado internamente"
+      },
+      {
+        "id": "D",
+        "text": "O observador lê o ponteiro de um ângulo lateral, deslocando a leitura aparente"
+      },
+      {
+        "id": "B",
+        "text": "A iluminação do painel está apagada"
+      },
+      {
+        "id": "C",
+        "text": "O instrumento está instalado de cabeça para baixo"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "Ler de frente elimina a paralaxe; ponteiros e escalas são projetados para leitura perpendicular ao mostrador.",
+      "whyOthersAreWrong": {
+        "A": "Descalibração é erro de instrumento, não de posição do observador.",
+        "B": "Iluminação ruim dificulta a leitura, mas não é paralaxe.",
+        "C": "Instalação invertida é erro de montagem, distinto da paralaxe."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-037",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Por que a limpeza do vidro de instrumentos deve ser feita com material macio e produto adequado, evitando solventes agressivos?",
-  "options": [
-   {
-    "id": "A",
-    "text": "Porque solventes podem atacar o vidro/plástico e as marcações, e panos abrasivos riscam a superfície, prejudicando a leitura"
-   },
-   {
-    "id": "B",
-    "text": "Apenas por questão estética do painel, e isso seria normal em serviço"
-   },
-   {
-    "id": "C",
-    "text": "Porque o vidro do instrumento é sempre de cristal blindado, em todos os casos"
-   },
-   {
-    "id": "D",
-    "text": "Porque qualquer limpeza apaga a calibração interna, em qualquer situação"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Inspeções e testes após manutenção",
-    "locator": "RBAC 43, inspeções e verificações funcionais",
-    "note": "Exige inspeção e teste operacional após serviços que possam afetar a aeronavegabilidade."
-   }
-  ],
-  "explanation": {
-   "correct": "Mostradores e coberturas são sensíveis; dano à transparência compromete a leitura precisa, que é item de segurança.",
-   "whyOthersAreWrong": {
-    "B": "A leitura confiável é questão de segurança, não de estética.",
-    "C": "Muitas coberturas são de acrílico/plástico, sensíveis a solventes.",
-    "D": "Limpeza externa correta não afeta a calibração interna."
-   }
+  {
+    "id": "ANAC-CEL-11-037",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Por que a limpeza do vidro de instrumentos deve ser feita com material macio e produto adequado, evitando solventes agressivos?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Porque solventes podem atacar o vidro/plástico e as marcações, e panos abrasivos riscam a superfície, prejudicando a leitura"
+      },
+      {
+        "id": "B",
+        "text": "Apenas por questão estética do painel, e isso seria normal em serviço"
+      },
+      {
+        "id": "C",
+        "text": "Porque o vidro do instrumento é sempre de cristal blindado, em todos os casos"
+      },
+      {
+        "id": "D",
+        "text": "Porque qualquer limpeza apaga a calibração interna, em qualquer situação"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "Mostradores e coberturas são sensíveis; dano à transparência compromete a leitura precisa, que é item de segurança.",
+      "whyOthersAreWrong": {
+        "B": "A leitura confiável é questão de segurança, não de estética.",
+        "C": "Muitas coberturas são de acrílico/plástico, sensíveis a solventes.",
+        "D": "Limpeza externa correta não afeta a calibração interna."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-038",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A compensação da bússola (compass swing) é realizada para:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Aumentar o magnetismo da agulha"
-   },
-   {
-    "id": "C",
-    "text": "Alinhar a bússola com o norte verdadeiro sem correções"
-   },
-   {
-    "id": "B",
-    "text": "Medir e minimizar os desvios magnéticos, gerando/atualizando o cartão de correções da bússola"
-   },
-   {
-    "id": "D",
-    "text": "Testar a iluminação do painel de instrumentos"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "ANAC IS nº 00-003",
-    "area": "Processos de certificação e aeronavegabilidade",
-    "topic": "Manutenção e aeronavegabilidade continuada",
-    "locator": "IS nº 00-003, orientações de manutenção e aeronavegabilidade",
-    "note": "Orienta práticas de manutenção e preservação da aeronavegabilidade continuada."
-   }
-  ],
-  "explanation": {
-   "correct": "Em área de compensação (compass rose), gira-se a aeronave para proas conhecidas e ajustam-se os compensadores; os desvios residuais vão para o cartão.",
-   "whyOthersAreWrong": {
-    "A": "Não se altera o magnetismo da agulha; corrigem-se as interferências.",
-    "C": "Restam desvios residuais tabelados; não há alinhamento 'sem correções'.",
-    "D": "Iluminação não é objeto da compensação."
-   }
+  {
+    "id": "ANAC-CEL-11-038",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A compensação da bússola (compass swing) é realizada para:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aumentar o magnetismo da agulha"
+      },
+      {
+        "id": "C",
+        "text": "Alinhar a bússola com o norte verdadeiro sem correções"
+      },
+      {
+        "id": "B",
+        "text": "Medir e minimizar os desvios magnéticos, gerando/atualizando o cartão de correções da bússola"
+      },
+      {
+        "id": "D",
+        "text": "Testar a iluminação do painel de instrumentos"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "Em área de compensação (compass rose), gira-se a aeronave para proas conhecidas e ajustam-se os compensadores; os desvios residuais vão para o cartão.",
+      "whyOthersAreWrong": {
+        "A": "Não se altera o magnetismo da agulha; corrigem-se as interferências.",
+        "C": "Restam desvios residuais tabelados; não há alinhamento 'sem correções'.",
+        "D": "Iluminação não é objeto da compensação."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "V01"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "V01"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-039",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um instrumento removido para reparo retorna de uma organização certificada. Antes da instalação, o mecânico deve verificar:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apenas se o vidro está limpo, sem providência alguma"
-   },
-   {
-    "id": "B",
-    "text": "Somente o peso da peça para o balanceamento, em todos os casos"
-   },
-   {
-    "id": "C",
-    "text": "A documentação de liberação/rastreabilidade da peça e sua aplicabilidade (part number) à aeronave"
-   },
-   {
-    "id": "D",
-    "text": "Se a peça é mais nova que a aeronave, em qualquer situação"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "RBAC nº 43",
-    "area": "Manutenção, manutenção preventiva, reconstrução e alteração",
-    "topic": "Execução e registro de manutenção",
-    "locator": "RBAC 43, requisitos de execução de manutenção",
-    "note": "Estabelece como a manutenção deve ser executada e registrada por pessoal habilitado."
-   }
-  ],
-  "explanation": {
-   "correct": "Peça aeronáutica só é instalada com documentação que comprove aeronavegabilidade e aplicabilidade ao modelo/posição.",
-   "whyOthersAreWrong": {
-    "A": "Limpeza é irrelevante frente à rastreabilidade obrigatória.",
-    "B": "Peso de instrumento não entra no balanceamento nesse sentido.",
-    "D": "Idade da peça não é critério; condição e documentação, sim."
-   }
+  {
+    "id": "ANAC-CEL-11-039",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um instrumento removido para reparo retorna de uma organização certificada. Antes da instalação, o mecânico deve verificar:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apenas se o vidro está limpo, sem providência alguma"
+      },
+      {
+        "id": "B",
+        "text": "Somente o peso da peça para o balanceamento, em todos os casos"
+      },
+      {
+        "id": "C",
+        "text": "A documentação de liberação/rastreabilidade da peça e sua aplicabilidade (part number) à aeronave"
+      },
+      {
+        "id": "D",
+        "text": "Se a peça é mais nova que a aeronave, em qualquer situação"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "Peça aeronáutica só é instalada com documentação que comprove aeronavegabilidade e aplicabilidade ao modelo/posição.",
+      "whyOthersAreWrong": {
+        "A": "Limpeza é irrelevante frente à rastreabilidade obrigatória.",
+        "B": "Peso de instrumento não entra no balanceamento nesse sentido.",
+        "D": "Idade da peça não é critério; condição e documentação, sim."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-CEL-11-040",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-CEL",
-  "anacSectionCode": "CEL.11",
-  "anacSectionTitle": "Instrumentos de Aeronaves",
-  "anacTopicCode": "CEL.11.D",
-  "anacTopicTitle": "Marcação de instrumentos e manutenção",
-  "topicPath": [
-   {
-    "code": "CEL.11",
-    "title": "Instrumentos de Aeronaves"
-   },
-   {
-    "code": "CEL.11.D",
-    "title": "Marcação de instrumentos e manutenção"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Durante a inspeção de 100 horas, nota-se o ponteiro do indicador de pressão de óleo oscilando fortemente (flutuação) com o motor em marcha lenta estável. A conduta técnica adequada é:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Ignorar, pois oscilação de ponteiro é sempre normal em marcha lenta, em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "Aumentar a marcha lenta até o ponteiro parar de oscilar e liberar, em qualquer situação"
-   },
-   {
-    "id": "C",
-    "text": "Remover o instrumento e voar sem indicação de pressão de óleo, sem providência alguma"
-   },
-   {
-    "id": "D",
-    "text": "Investigar a causa (sensor/linha de pressão, ar na linha, conexão ou o próprio instrumento) com os testes do manual antes de liberar a aeronave"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Célula (CEL)",
-    "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
-    "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
-    "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
-   },
-   {
-    "doc": "RBAC nº 145",
-    "area": "Organizações de manutenção de produto aeronáutico",
-    "topic": "Capacitação e procedimentos de organizações de manutenção",
-    "locator": "RBAC 145, requisitos de organização e registros",
-    "note": "Aplica-se aos serviços executados em organizações de manutenção certificadas."
-   }
-  ],
-  "explanation": {
-   "correct": "Indicação instável de parâmetro crítico de motor é discrepância: pode ser o instrumento, a linha ou sintoma real do sistema de lubrificação.",
-   "whyOthersAreWrong": {
-    "A": "Oscilação forte não é característica normal aceitável sem investigação.",
-    "B": "Mascarar o sintoma alterando o regime não corrige a causa.",
-    "C": "Pressão de óleo é instrumento requerido; voar sem ele é proibido."
-   }
-  },
-  "difficulty": 3,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "ANAC-CEL-11-040",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-CEL",
+    "anacSectionCode": "CEL.11",
+    "anacSectionTitle": "Instrumentos de Aeronaves",
+    "anacTopicCode": "CEL.11.D",
+    "anacTopicTitle": "Marcação de instrumentos e manutenção",
+    "topicPath": [
+      {
+        "code": "CEL.11",
+        "title": "Instrumentos de Aeronaves"
+      },
+      {
+        "code": "CEL.11.D",
+        "title": "Marcação de instrumentos e manutenção"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Durante a inspeção de 100 horas, nota-se o ponteiro do indicador de pressão de óleo oscilando fortemente (flutuação) com o motor em marcha lenta estável. A conduta técnica adequada é:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ignorar, pois oscilação de ponteiro é sempre normal em marcha lenta, em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "Aumentar a marcha lenta até o ponteiro parar de oscilar e liberar, em qualquer situação"
+      },
+      {
+        "id": "C",
+        "text": "Remover o instrumento e voar sem indicação de pressão de óleo, sem providência alguma"
+      },
+      {
+        "id": "D",
+        "text": "Investigar a causa (sensor/linha de pressão, ar na linha, conexão ou o próprio instrumento) com os testes do manual antes de liberar a aeronave"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Célula (CEL)",
+        "topic": "CEL.11 Instrumentos de Aeronaves — Marcação de instrumentos e manutenção",
+        "locator": "Currículo CEL, seção CEL.11, tópico CEL.11.D",
+        "note": "Conteúdo programático exigido para a disciplina de célula no tópico Marcação de instrumentos e manutenção."
+      }
+    ],
+    "explanation": {
+      "correct": "Indicação instável de parâmetro crítico de motor é discrepância: pode ser o instrumento, a linha ou sintoma real do sistema de lubrificação.",
+      "whyOthersAreWrong": {
+        "A": "Oscilação forte não é característica normal aceitável sem investigação.",
+        "B": "Mascarar o sintoma alterando o regime não corrige a causa.",
+        "C": "Pressão de óleo é instrumento requerido; voar sem ele é proibido."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
 ]

@@ -1,1401 +1,1261 @@
 [
- {
-  "id": "ANAC-AVI-08-001",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um motor a pistão com partida elétrica, o solenoide/contator de partida tem a função de:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Gerar a centelha nas velas de ignição, sem interrupção em serviço"
-   },
-   {
-    "id": "A",
-    "text": "Chavear a alta corrente do motor de partida a partir de um comando de baixa corrente da chave de partida"
-   },
-   {
-    "id": "C",
-    "text": "Regular a tensão do alternador, nas condições previstas de operação"
-   },
-   {
-    "id": "D",
-    "text": "Carregar a bateria durante a partida, em condições normais de uso"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "A corrente do starter é elevada demais para a chave do painel; o contator faz o chaveamento pesado sob comando leve.",
-   "whyOthersAreWrong": {
-    "B": "Não é correto: “Gerar a centelha nas velas de ignição” não corresponde ao que o enunciado pede. A corrente do starter é elevada demais para a chave do painel; o contator faz o chaveamento pesado sob comando leve.",
-    "C": "Não é correto: “Regular a tensão do alternador” não corresponde ao que o enunciado pede. A corrente do starter é elevada demais para a chave do painel; o contator faz o chaveamento pesado sob comando leve.",
-    "D": "Não é correto: “Carregar a bateria durante a partida” não corresponde ao que o enunciado pede. A corrente do starter é elevada demais para a chave do painel; o contator faz o chaveamento pesado sob comando leve."
-   }
+  {
+    "id": "ANAC-AVI-08-001",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um motor a pistão com partida elétrica, o solenoide/contator de partida tem a função de:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Gerar a centelha nas velas de ignição, sem interrupção em serviço"
+      },
+      {
+        "id": "A",
+        "text": "Chavear a alta corrente do motor de partida a partir de um comando de baixa corrente da chave de partida"
+      },
+      {
+        "id": "C",
+        "text": "Regular a tensão do alternador, nas condições previstas de operação"
+      },
+      {
+        "id": "D",
+        "text": "Carregar a bateria durante a partida, em condições normais de uso"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "A corrente do starter é elevada demais para a chave do painel; o contator faz o chaveamento pesado sob comando leve.",
+      "whyOthersAreWrong": {
+        "B": "Não é correto: “Gerar a centelha nas velas de ignição” não corresponde ao que o enunciado pede. A corrente do starter é elevada demais para a chave do painel; o contator faz o chaveamento pesado sob comando leve.",
+        "C": "Não é correto: “Regular a tensão do alternador” não corresponde ao que o enunciado pede. A corrente do starter é elevada demais para a chave do painel; o contator faz o chaveamento pesado sob comando leve.",
+        "D": "Não é correto: “Carregar a bateria durante a partida” não corresponde ao que o enunciado pede. A corrente do starter é elevada demais para a chave do painel; o contator faz o chaveamento pesado sob comando leve."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-002",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Os magnetos de um motor a pistão aeronáutico são usados como fonte de ignição porque:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Dependem diretamente da bateria para funcionar"
-   },
-   {
-    "id": "C",
-    "text": "Substituem o motor de partida na rotação do motor"
-   },
-   {
-    "id": "D",
-    "text": "Alimentam os barramentos de aviônicos"
-   },
-   {
-    "id": "B",
-    "text": "Geram a alta tensão das velas de forma independente do sistema elétrico da aeronave"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "O magneto é um gerador próprio acionado pelo motor: mesmo com falha elétrica total da aeronave, a ignição continua — razão da sua permanência em motores a pistão.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Dependem diretamente da bateria para funcionar” não corresponde ao que o enunciado pede. O magneto é um gerador próprio acionado pelo motor: mesmo com falha elétrica total da aeronave, a ignição continua — razão da sua permanência em motores a pistão.",
-    "C": "Não é correto: “Substituem o motor de partida na rotação do motor” não corresponde ao que o enunciado pede. O magneto é um gerador próprio acionado pelo motor: mesmo com falha elétrica total da aeronave, a ignição continua — razão da sua permanência em motores a pistão.",
-    "D": "Não é correto: “Alimentam os barramentos de aviônicos” não corresponde ao que o enunciado pede. O magneto é um gerador próprio acionado pelo motor: mesmo com falha elétrica total da aeronave, a ignição continua — razão da sua permanência em motores a pistão."
-   }
+  {
+    "id": "ANAC-AVI-08-002",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Os magnetos de um motor a pistão aeronáutico são usados como fonte de ignição porque:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dependem diretamente da bateria para funcionar"
+      },
+      {
+        "id": "C",
+        "text": "Substituem o motor de partida na rotação do motor"
+      },
+      {
+        "id": "D",
+        "text": "Alimentam os barramentos de aviônicos"
+      },
+      {
+        "id": "B",
+        "text": "Geram a alta tensão das velas de forma independente do sistema elétrico da aeronave"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "O magneto é um gerador próprio acionado pelo motor: mesmo com falha elétrica total da aeronave, a ignição continua — razão da sua permanência em motores a pistão.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Dependem diretamente da bateria para funcionar” não corresponde ao que o enunciado pede. O magneto é um gerador próprio acionado pelo motor: mesmo com falha elétrica total da aeronave, a ignição continua — razão da sua permanência em motores a pistão.",
+        "C": "Não é correto: “Substituem o motor de partida na rotação do motor” não corresponde ao que o enunciado pede. O magneto é um gerador próprio acionado pelo motor: mesmo com falha elétrica total da aeronave, a ignição continua — razão da sua permanência em motores a pistão.",
+        "D": "Não é correto: “Alimentam os barramentos de aviônicos” não corresponde ao que o enunciado pede. O magneto é um gerador próprio acionado pelo motor: mesmo com falha elétrica total da aeronave, a ignição continua — razão da sua permanência em motores a pistão."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-003",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A verificação 'mag check' durante o run-up avalia:",
-  "options": [
-   {
-    "id": "C",
-    "text": "A queda de rotação ao operar com cada magneto isoladamente, evidenciando o estado de cada circuito de ignição"
-   },
-   {
-    "id": "A",
-    "text": "A pressão do óleo em marcha lenta, nas condições previstas de operação"
-   },
-   {
-    "id": "B",
-    "text": "A capacidade total da bateria, durante o funcionamento do equipamento"
-   },
-   {
-    "id": "D",
-    "text": "A estanqueidade do sistema estático, conforme a indicação no painel, durante o voo"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Quedas excessivas ou ausência de queda ao isolar um magneto indicam problemas (velas, magneto, fiação de alta tensão ou chave de ignição).",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “A pressão do óleo em marcha lenta” não corresponde ao que o enunciado pede. Quedas excessivas ou ausência de queda ao isolar um magneto indicam problemas (velas, magneto, fiação de alta tensão ou chave de ignição).",
-    "B": "Não é correto: “A capacidade total da bateria” não corresponde ao que o enunciado pede. Quedas excessivas ou ausência de queda ao isolar um magneto indicam problemas (velas, magneto, fiação de alta tensão ou chave de ignição).",
-    "D": "Não é correto: “A estanqueidade do sistema estático” não corresponde ao que o enunciado pede. Quedas excessivas ou ausência de queda ao isolar um magneto indicam problemas (velas, magneto, fiação de alta tensão ou chave de ignição)."
-   }
+  {
+    "id": "ANAC-AVI-08-003",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A verificação 'mag check' durante o run-up avalia:",
+    "options": [
+      {
+        "id": "C",
+        "text": "A queda de rotação ao operar com cada magneto isoladamente, evidenciando o estado de cada circuito de ignição"
+      },
+      {
+        "id": "A",
+        "text": "A pressão do óleo em marcha lenta, nas condições previstas de operação"
+      },
+      {
+        "id": "B",
+        "text": "A capacidade total da bateria, durante o funcionamento do equipamento"
+      },
+      {
+        "id": "D",
+        "text": "A estanqueidade do sistema estático, conforme a indicação no painel, durante o voo"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Quedas excessivas ou ausência de queda ao isolar um magneto indicam problemas (velas, magneto, fiação de alta tensão ou chave de ignição).",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “A pressão do óleo em marcha lenta” não corresponde ao que o enunciado pede. Quedas excessivas ou ausência de queda ao isolar um magneto indicam problemas (velas, magneto, fiação de alta tensão ou chave de ignição).",
+        "B": "Não é correto: “A capacidade total da bateria” não corresponde ao que o enunciado pede. Quedas excessivas ou ausência de queda ao isolar um magneto indicam problemas (velas, magneto, fiação de alta tensão ou chave de ignição).",
+        "D": "Não é correto: “A estanqueidade do sistema estático” não corresponde ao que o enunciado pede. Quedas excessivas ou ausência de queda ao isolar um magneto indicam problemas (velas, magneto, fiação de alta tensão ou chave de ignição)."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-004",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Em um motor a turbina, os ignitores (igniter plugs) operam, em geral:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Continuamente durante todo o voo em todos os modelos, em operação normal"
-   },
-   {
-    "id": "B",
-    "text": "Somente com a aeronave em solo e motores cortados, no painel da aeronave"
-   },
-   {
-    "id": "C",
-    "text": "Como fonte principal de empuxo, durante o funcionamento do equipamento, durante o voo"
-   },
-   {
-    "id": "D",
-    "text": "Durante a partida (e em condições selecionadas, como ignição contínua), alimentados por excitadores de alta energia"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "A ignição a turbina é de alta energia e uso intermitente: partida, relight e situações previstas (gelo, chuva intensa, turbulência) conforme o projeto.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Continuamente durante todo o voo em todos os modelos” não corresponde ao que o enunciado pede. A ignição a turbina é de alta energia e uso intermitente: partida, relight e situações previstas (gelo, chuva intensa, turbulência) conforme o projeto.",
-    "B": "Não é correto: “Somente com a aeronave em solo e motores cortados” não corresponde ao que o enunciado pede. A ignição a turbina é de alta energia e uso intermitente: partida, relight e situações previstas (gelo, chuva intensa, turbulência) conforme o projeto.",
-    "C": "Não é correto: “Como fonte principal de empuxo” não corresponde ao que o enunciado pede. A ignição a turbina é de alta energia e uso intermitente: partida, relight e situações previstas (gelo, chuva intensa, turbulência) conforme o projeto."
-   }
+  {
+    "id": "ANAC-AVI-08-004",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Em um motor a turbina, os ignitores (igniter plugs) operam, em geral:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuamente durante todo o voo em todos os modelos, em operação normal"
+      },
+      {
+        "id": "B",
+        "text": "Somente com a aeronave em solo e motores cortados, no painel da aeronave"
+      },
+      {
+        "id": "C",
+        "text": "Como fonte principal de empuxo, durante o funcionamento do equipamento, durante o voo"
+      },
+      {
+        "id": "D",
+        "text": "Durante a partida (e em condições selecionadas, como ignição contínua), alimentados por excitadores de alta energia"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "A ignição a turbina é de alta energia e uso intermitente: partida, relight e situações previstas (gelo, chuva intensa, turbulência) conforme o projeto.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Continuamente durante todo o voo em todos os modelos” não corresponde ao que o enunciado pede. A ignição a turbina é de alta energia e uso intermitente: partida, relight e situações previstas (gelo, chuva intensa, turbulência) conforme o projeto.",
+        "B": "Não é correto: “Somente com a aeronave em solo e motores cortados” não corresponde ao que o enunciado pede. A ignição a turbina é de alta energia e uso intermitente: partida, relight e situações previstas (gelo, chuva intensa, turbulência) conforme o projeto.",
+        "C": "Não é correto: “Como fonte principal de empuxo” não corresponde ao que o enunciado pede. A ignição a turbina é de alta energia e uso intermitente: partida, relight e situações previstas (gelo, chuva intensa, turbulência) conforme o projeto."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-005",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O motor de partida de um motor a turbina (starter) pode ser, conforme o projeto:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Exclusivamente manual, por manivela, durante o voo"
-   },
-   {
-    "id": "A",
-    "text": "Elétrico ou pneumático (a ar), acoplado à caixa de acessórios do motor"
-   },
-   {
-    "id": "C",
-    "text": "Movido pela bateria apenas em voo, durante o voo"
-   },
-   {
-    "id": "D",
-    "text": "Um magneto de alta tensão, em solo e em voo, em operação normal"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Turbinas usam starters pneumáticos (air turbine) ou elétricos (starter-generator em muitos turboélices e jatos leves), com limites de ciclo bem definidos.",
-   "whyOthersAreWrong": {
-    "B": "Não é correto: “Exclusivamente manual, por manivela” não corresponde ao que o enunciado pede. Turbinas usam starters pneumáticos (air turbine) ou elétricos (starter-generator em muitos turboélices e jatos leves), com limites de ciclo bem definidos.",
-    "C": "Não é correto: “Movido pela bateria apenas em voo” não corresponde ao que o enunciado pede. Turbinas usam starters pneumáticos (air turbine) ou elétricos (starter-generator em muitos turboélices e jatos leves), com limites de ciclo bem definidos.",
-    "D": "Não é correto: “Um magneto de alta tensão” não corresponde ao que o enunciado pede. Turbinas usam starters pneumáticos (air turbine) ou elétricos (starter-generator em muitos turboélices e jatos leves), com limites de ciclo bem definidos."
-   }
+  {
+    "id": "ANAC-AVI-08-005",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O motor de partida de um motor a turbina (starter) pode ser, conforme o projeto:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Exclusivamente manual, por manivela, durante o voo"
+      },
+      {
+        "id": "A",
+        "text": "Elétrico ou pneumático (a ar), acoplado à caixa de acessórios do motor"
+      },
+      {
+        "id": "C",
+        "text": "Movido pela bateria apenas em voo, durante o voo"
+      },
+      {
+        "id": "D",
+        "text": "Um magneto de alta tensão, em solo e em voo, em operação normal"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbinas usam starters pneumáticos (air turbine) ou elétricos (starter-generator em muitos turboélices e jatos leves), com limites de ciclo bem definidos.",
+      "whyOthersAreWrong": {
+        "B": "Não é correto: “Exclusivamente manual, por manivela” não corresponde ao que o enunciado pede. Turbinas usam starters pneumáticos (air turbine) ou elétricos (starter-generator em muitos turboélices e jatos leves), com limites de ciclo bem definidos.",
+        "C": "Não é correto: “Movido pela bateria apenas em voo” não corresponde ao que o enunciado pede. Turbinas usam starters pneumáticos (air turbine) ou elétricos (starter-generator em muitos turboélices e jatos leves), com limites de ciclo bem definidos.",
+        "D": "Não é correto: “Um magneto de alta tensão” não corresponde ao que o enunciado pede. Turbinas usam starters pneumáticos (air turbine) ou elétricos (starter-generator em muitos turboélices e jatos leves), com limites de ciclo bem definidos."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-006",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um starter-generator, presente em diversas aeronaves a turbina, acumula as funções de:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Gerador CA e bomba de combustível, durante o voo, em operação normal"
-   },
-   {
-    "id": "B",
-    "text": "Motor de partida na fase de arranque e gerador CC após o motor em funcionamento"
-   },
-   {
-    "id": "C",
-    "text": "Ignitor e detector de fogo, no painel da aeronave"
-   },
-   {
-    "id": "D",
-    "text": "Atuador de flap e gerador de emergência, durante o voo"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "A mesma máquina CC gira o motor na partida e, comutado o circuito de controle, passa a gerar energia para o sistema de 28 V.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Gerador CA e bomba de combustível” não corresponde ao que o enunciado pede. A mesma máquina CC gira o motor na partida e, comutado o circuito de controle, passa a gerar energia para o sistema de 28 V.",
-    "C": "Não é correto: “Ignitor e detector de fogo” não corresponde ao que o enunciado pede. A mesma máquina CC gira o motor na partida e, comutado o circuito de controle, passa a gerar energia para o sistema de 28 V.",
-    "D": "Não é correto: “Atuador de flap e gerador de emergência” não corresponde ao que o enunciado pede. A mesma máquina CC gira o motor na partida e, comutado o circuito de controle, passa a gerar energia para o sistema de 28 V."
-   }
+  {
+    "id": "ANAC-AVI-08-006",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um starter-generator, presente em diversas aeronaves a turbina, acumula as funções de:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gerador CA e bomba de combustível, durante o voo, em operação normal"
+      },
+      {
+        "id": "B",
+        "text": "Motor de partida na fase de arranque e gerador CC após o motor em funcionamento"
+      },
+      {
+        "id": "C",
+        "text": "Ignitor e detector de fogo, no painel da aeronave"
+      },
+      {
+        "id": "D",
+        "text": "Atuador de flap e gerador de emergência, durante o voo"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "A mesma máquina CC gira o motor na partida e, comutado o circuito de controle, passa a gerar energia para o sistema de 28 V.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Gerador CA e bomba de combustível” não corresponde ao que o enunciado pede. A mesma máquina CC gira o motor na partida e, comutado o circuito de controle, passa a gerar energia para o sistema de 28 V.",
+        "C": "Não é correto: “Ignitor e detector de fogo” não corresponde ao que o enunciado pede. A mesma máquina CC gira o motor na partida e, comutado o circuito de controle, passa a gerar energia para o sistema de 28 V.",
+        "D": "Não é correto: “Atuador de flap e gerador de emergência” não corresponde ao que o enunciado pede. A mesma máquina CC gira o motor na partida e, comutado o circuito de controle, passa a gerar energia para o sistema de 28 V."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-007",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Exceder o ciclo de trabalho (duty cycle) de um motor de partida pode causar:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Melhora progressiva do desempenho a cada tentativa"
-   },
-   {
-    "id": "B",
-    "text": "Aumento permanente da capacidade da bateria"
-   },
-   {
-    "id": "C",
-    "text": "Superaquecimento e dano ao motor de partida e à fiação, além de descarga profunda da bateria"
-   },
-   {
-    "id": "D",
-    "text": "Desmagnetização dos magnetos"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Tentativas repetidas sem resfriamento acumulam calor; os manuais impõem tempos máximos de acionamento e intervalos entre tentativas.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Melhora progressiva do desempenho a cada tentativa” não corresponde ao que o enunciado pede. Tentativas repetidas sem resfriamento acumulam calor; os manuais impõem tempos máximos de acionamento e intervalos entre tentativas.",
-    "B": "Não é correto: “Aumento permanente da capacidade da bateria” não corresponde ao que o enunciado pede. Tentativas repetidas sem resfriamento acumulam calor; os manuais impõem tempos máximos de acionamento e intervalos entre tentativas.",
-    "D": "Não é correto: “Desmagnetização dos magnetos” não corresponde ao que o enunciado pede. Tentativas repetidas sem resfriamento acumulam calor; os manuais impõem tempos máximos de acionamento e intervalos entre tentativas."
-   }
+  {
+    "id": "ANAC-AVI-08-007",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Exceder o ciclo de trabalho (duty cycle) de um motor de partida pode causar:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Melhora progressiva do desempenho a cada tentativa"
+      },
+      {
+        "id": "B",
+        "text": "Aumento permanente da capacidade da bateria"
+      },
+      {
+        "id": "C",
+        "text": "Superaquecimento e dano ao motor de partida e à fiação, além de descarga profunda da bateria"
+      },
+      {
+        "id": "D",
+        "text": "Desmagnetização dos magnetos"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Tentativas repetidas sem resfriamento acumulam calor; os manuais impõem tempos máximos de acionamento e intervalos entre tentativas.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Melhora progressiva do desempenho a cada tentativa” não corresponde ao que o enunciado pede. Tentativas repetidas sem resfriamento acumulam calor; os manuais impõem tempos máximos de acionamento e intervalos entre tentativas.",
+        "B": "Não é correto: “Aumento permanente da capacidade da bateria” não corresponde ao que o enunciado pede. Tentativas repetidas sem resfriamento acumulam calor; os manuais impõem tempos máximos de acionamento e intervalos entre tentativas.",
+        "D": "Não é correto: “Desmagnetização dos magnetos” não corresponde ao que o enunciado pede. Tentativas repetidas sem resfriamento acumulam calor; os manuais impõem tempos máximos de acionamento e intervalos entre tentativas."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-008",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A chave de ignição/partida com posição 'BOTH' em motor a pistão significa que:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apenas o magneto esquerdo está ativo, em solo e em voo"
-   },
-   {
-    "id": "B",
-    "text": "A bateria e o alternador estão desligados, durante o voo"
-   },
-   {
-    "id": "D",
-    "text": "Os dois magnetos estão ativos, alimentando os dois conjuntos de velas de cada cilindro"
-   },
-   {
-    "id": "C",
-    "text": "O motor de partida gira continuamente, em solo e em voo"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "BOTH é a posição normal de operação: redundância de ignição e queima mais completa; L/R isolam cada magneto para teste e diagnóstico.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Apenas o magneto esquerdo está ativo” não corresponde ao que o enunciado pede. BOTH é a posição normal de operação: redundância de ignição e queima mais completa; L/R isolam cada magneto para teste e diagnóstico.",
-    "B": "Não é correto: “A bateria e o alternador estão desligados” não corresponde ao que o enunciado pede. BOTH é a posição normal de operação: redundância de ignição e queima mais completa; L/R isolam cada magneto para teste e diagnóstico.",
-    "C": "Não é correto: “O motor de partida gira continuamente” não corresponde ao que o enunciado pede. BOTH é a posição normal de operação: redundância de ignição e queima mais completa; L/R isolam cada magneto para teste e diagnóstico."
-   }
+  {
+    "id": "ANAC-AVI-08-008",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A chave de ignição/partida com posição 'BOTH' em motor a pistão significa que:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apenas o magneto esquerdo está ativo, em solo e em voo"
+      },
+      {
+        "id": "B",
+        "text": "A bateria e o alternador estão desligados, durante o voo"
+      },
+      {
+        "id": "D",
+        "text": "Os dois magnetos estão ativos, alimentando os dois conjuntos de velas de cada cilindro"
+      },
+      {
+        "id": "C",
+        "text": "O motor de partida gira continuamente, em solo e em voo"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "BOTH é a posição normal de operação: redundância de ignição e queima mais completa; L/R isolam cada magneto para teste e diagnóstico.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Apenas o magneto esquerdo está ativo” não corresponde ao que o enunciado pede. BOTH é a posição normal de operação: redundância de ignição e queima mais completa; L/R isolam cada magneto para teste e diagnóstico.",
+        "B": "Não é correto: “A bateria e o alternador estão desligados” não corresponde ao que o enunciado pede. BOTH é a posição normal de operação: redundância de ignição e queima mais completa; L/R isolam cada magneto para teste e diagnóstico.",
+        "C": "Não é correto: “O motor de partida gira continuamente” não corresponde ao que o enunciado pede. BOTH é a posição normal de operação: redundância de ignição e queima mais completa; L/R isolam cada magneto para teste e diagnóstico."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-009",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um sintoma clássico de vela de ignição suja (fouled) em motor a pistão é:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Aumento da tensão do barramento de aviônicos"
-   },
-   {
-    "id": "C",
-    "text": "Falha do transponder em Modo C"
-   },
-   {
-    "id": "A",
-    "text": "Aspereza do motor e queda de rotação anormal no teste de um dos magnetos"
-   },
-   {
-    "id": "D",
-    "text": "Vazamento no sistema estático"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Vela suja falha sob determinadas condições e aparece no mag check do circuito correspondente; limpeza/teste ou substituição resolve conforme o manual.",
-   "whyOthersAreWrong": {
-    "B": "Não é correto: “Aumento da tensão do barramento de aviônicos” não corresponde ao que o enunciado pede. Vela suja falha sob determinadas condições e aparece no mag check do circuito correspondente; limpeza/teste ou substituição resolve conforme o manual.",
-    "C": "Não é correto: “Falha do transponder em Modo C” não corresponde ao que o enunciado pede. Vela suja falha sob determinadas condições e aparece no mag check do circuito correspondente; limpeza/teste ou substituição resolve conforme o manual.",
-    "D": "Não é correto: “Vazamento no sistema estático” não corresponde ao que o enunciado pede. Vela suja falha sob determinadas condições e aparece no mag check do circuito correspondente; limpeza/teste ou substituição resolve conforme o manual."
-   }
+  {
+    "id": "ANAC-AVI-08-009",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um sintoma clássico de vela de ignição suja (fouled) em motor a pistão é:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Aumento da tensão do barramento de aviônicos"
+      },
+      {
+        "id": "C",
+        "text": "Falha do transponder em Modo C"
+      },
+      {
+        "id": "A",
+        "text": "Aspereza do motor e queda de rotação anormal no teste de um dos magnetos"
+      },
+      {
+        "id": "D",
+        "text": "Vazamento no sistema estático"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Vela suja falha sob determinadas condições e aparece no mag check do circuito correspondente; limpeza/teste ou substituição resolve conforme o manual.",
+      "whyOthersAreWrong": {
+        "B": "Não é correto: “Aumento da tensão do barramento de aviônicos” não corresponde ao que o enunciado pede. Vela suja falha sob determinadas condições e aparece no mag check do circuito correspondente; limpeza/teste ou substituição resolve conforme o manual.",
+        "C": "Não é correto: “Falha do transponder em Modo C” não corresponde ao que o enunciado pede. Vela suja falha sob determinadas condições e aparece no mag check do circuito correspondente; limpeza/teste ou substituição resolve conforme o manual.",
+        "D": "Não é correto: “Vazamento no sistema estático” não corresponde ao que o enunciado pede. Vela suja falha sob determinadas condições e aparece no mag check do circuito correspondente; limpeza/teste ou substituição resolve conforme o manual."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-010",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.A",
-  "anacTopicTitle": "Partida e ignição elétrica de motores",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.A",
-    "title": "Partida e ignição elétrica de motores"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Durante uma partida a turbina, a sequência elétrica típica monitorada pela tripulação/manutenção inclui:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apenas a indicação de combustível, nas condições previstas de operação"
-   },
-   {
-    "id": "C",
-    "text": "O teste completo do transponder antes de cada partida, durante o voo"
-   },
-   {
-    "id": "B",
-    "text": "Acionamento do starter, ignição no momento previsto, indicação de rotação e de temperatura dentro dos limites"
-   },
-   {
-    "id": "D",
-    "text": "A compensação da bússola magnética, conforme a indicação no painel, durante o voo"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Partida e ignição elétrica de motores",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
-    "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Partida e ignição elétrica de motores",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Partida anormal (hung start, hot start) exige corte imediato; a sequência starter → ignição → combustível é controlada e monitorada por parâmetros.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Apenas a indicação de combustível” não corresponde ao que o enunciado pede. Partida anormal (hung start, hot start) exige corte imediato; a sequência starter → ignição → combustível é controlada e monitorada por parâmetros.",
-    "C": "Não é correto: “O teste completo do transponder antes de cada partida” não corresponde ao que o enunciado pede. Partida anormal (hung start, hot start) exige corte imediato; a sequência starter → ignição → combustível é controlada e monitorada por parâmetros.",
-    "D": "Não é correto: “A compensação da bússola magnética” não corresponde ao que o enunciado pede. Partida anormal (hung start, hot start) exige corte imediato; a sequência starter → ignição → combustível é controlada e monitorada por parâmetros."
-   }
+  {
+    "id": "ANAC-AVI-08-010",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.A",
+    "anacTopicTitle": "Partida e ignição elétrica de motores",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.A",
+        "title": "Partida e ignição elétrica de motores"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Durante uma partida a turbina, a sequência elétrica típica monitorada pela tripulação/manutenção inclui:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apenas a indicação de combustível, nas condições previstas de operação"
+      },
+      {
+        "id": "C",
+        "text": "O teste completo do transponder antes de cada partida, durante o voo"
+      },
+      {
+        "id": "B",
+        "text": "Acionamento do starter, ignição no momento previsto, indicação de rotação e de temperatura dentro dos limites"
+      },
+      {
+        "id": "D",
+        "text": "A compensação da bússola magnética, conforme a indicação no painel, durante o voo"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Partida e ignição elétrica de motores",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.A",
+        "note": "Conteúdo programático de Partida e ignição elétrica de motores da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Partida anormal (hung start, hot start) exige corte imediato; a sequência starter → ignição → combustível é controlada e monitorada por parâmetros.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Apenas a indicação de combustível” não corresponde ao que o enunciado pede. Partida anormal (hung start, hot start) exige corte imediato; a sequência starter → ignição → combustível é controlada e monitorada por parâmetros.",
+        "C": "Não é correto: “O teste completo do transponder antes de cada partida” não corresponde ao que o enunciado pede. Partida anormal (hung start, hot start) exige corte imediato; a sequência starter → ignição → combustível é controlada e monitorada por parâmetros.",
+        "D": "Não é correto: “A compensação da bússola magnética” não corresponde ao que o enunciado pede. Partida anormal (hung start, hot start) exige corte imediato; a sequência starter → ignição → combustível é controlada e monitorada por parâmetros."
+      }
+    },
+    "difficulty": 3,
+    "sheetIds": [
+      "P05"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "sheetIds": [
-   "P05"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-011",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O aquecimento elétrico do tubo de Pitot (pitot heat) tem a finalidade de:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Aquecer o combustível antes da admissão, em solo e em voo, em operação normal"
-   },
-   {
-    "id": "C",
-    "text": "Impedir que gelo bloqueie a tomada de pressão total, preservando as indicações de velocidade"
-   },
-   {
-    "id": "B",
-    "text": "Degelar as pás da hélice, conforme a indicação no painel, durante o voo"
-   },
-   {
-    "id": "D",
-    "text": "Evitar condensação no para-brisa, com o sistema energizado"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Gelo no Pitot falseia ou anula a velocidade indicada; o elemento elétrico mantém a tomada desobstruída em condições de formação de gelo.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Aquecer o combustível antes da admissão” não corresponde ao que o enunciado pede. Gelo no Pitot falseia ou anula a velocidade indicada; o elemento elétrico mantém a tomada desobstruída em condições de formação de gelo.",
-    "B": "Não é correto: “Degelar as pás da hélice” não corresponde ao que o enunciado pede. Gelo no Pitot falseia ou anula a velocidade indicada; o elemento elétrico mantém a tomada desobstruída em condições de formação de gelo.",
-    "D": "Não é correto: “Evitar condensação no para-brisa” não corresponde ao que o enunciado pede. Gelo no Pitot falseia ou anula a velocidade indicada; o elemento elétrico mantém a tomada desobstruída em condições de formação de gelo."
-   }
+  {
+    "id": "ANAC-AVI-08-011",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O aquecimento elétrico do tubo de Pitot (pitot heat) tem a finalidade de:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aquecer o combustível antes da admissão, em solo e em voo, em operação normal"
+      },
+      {
+        "id": "C",
+        "text": "Impedir que gelo bloqueie a tomada de pressão total, preservando as indicações de velocidade"
+      },
+      {
+        "id": "B",
+        "text": "Degelar as pás da hélice, conforme a indicação no painel, durante o voo"
+      },
+      {
+        "id": "D",
+        "text": "Evitar condensação no para-brisa, com o sistema energizado"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Gelo no Pitot falseia ou anula a velocidade indicada; o elemento elétrico mantém a tomada desobstruída em condições de formação de gelo.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Aquecer o combustível antes da admissão” não corresponde ao que o enunciado pede. Gelo no Pitot falseia ou anula a velocidade indicada; o elemento elétrico mantém a tomada desobstruída em condições de formação de gelo.",
+        "B": "Não é correto: “Degelar as pás da hélice” não corresponde ao que o enunciado pede. Gelo no Pitot falseia ou anula a velocidade indicada; o elemento elétrico mantém a tomada desobstruída em condições de formação de gelo.",
+        "D": "Não é correto: “Evitar condensação no para-brisa” não corresponde ao que o enunciado pede. Gelo no Pitot falseia ou anula a velocidade indicada; o elemento elétrico mantém a tomada desobstruída em condições de formação de gelo."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-012",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "O sistema de aquecimento do para-brisa (windshield heat) em aeronaves pressurizadas serve também para:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Substituir os limpadores de para-brisa em todos os casos"
-   },
-   {
-    "id": "B",
-    "text": "Aumentar a velocidade máxima da aeronave"
-   },
-   {
-    "id": "C",
-    "text": "Alimentar as antenas de comunicação"
-   },
-   {
-    "id": "D",
-    "text": "Manter a transparência livre de gelo/embaçamento e preservar características estruturais do para-brisa aquecido"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Além do efeito antigelo/antiemboaçante, em muitos projetos o aquecimento mantém a flexibilidade/resistência do material do para-brisa.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Substituir os limpadores de para-brisa em todos os casos” não corresponde ao que o enunciado pede. Além do efeito antigelo/antiemboaçante, em muitos projetos o aquecimento mantém a flexibilidade/resistência do material do para-brisa.",
-    "B": "Não é correto: “Aumentar a velocidade máxima da aeronave” não corresponde ao que o enunciado pede. Além do efeito antigelo/antiemboaçante, em muitos projetos o aquecimento mantém a flexibilidade/resistência do material do para-brisa.",
-    "C": "Não é correto: “Alimentar as antenas de comunicação” não corresponde ao que o enunciado pede. Além do efeito antigelo/antiemboaçante, em muitos projetos o aquecimento mantém a flexibilidade/resistência do material do para-brisa."
-   }
+  {
+    "id": "ANAC-AVI-08-012",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "O sistema de aquecimento do para-brisa (windshield heat) em aeronaves pressurizadas serve também para:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Substituir os limpadores de para-brisa em todos os casos"
+      },
+      {
+        "id": "B",
+        "text": "Aumentar a velocidade máxima da aeronave"
+      },
+      {
+        "id": "C",
+        "text": "Alimentar as antenas de comunicação"
+      },
+      {
+        "id": "D",
+        "text": "Manter a transparência livre de gelo/embaçamento e preservar características estruturais do para-brisa aquecido"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Além do efeito antigelo/antiemboaçante, em muitos projetos o aquecimento mantém a flexibilidade/resistência do material do para-brisa.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Substituir os limpadores de para-brisa em todos os casos” não corresponde ao que o enunciado pede. Além do efeito antigelo/antiemboaçante, em muitos projetos o aquecimento mantém a flexibilidade/resistência do material do para-brisa.",
+        "B": "Não é correto: “Aumentar a velocidade máxima da aeronave” não corresponde ao que o enunciado pede. Além do efeito antigelo/antiemboaçante, em muitos projetos o aquecimento mantém a flexibilidade/resistência do material do para-brisa.",
+        "C": "Não é correto: “Alimentar as antenas de comunicação” não corresponde ao que o enunciado pede. Além do efeito antigelo/antiemboaçante, em muitos projetos o aquecimento mantém a flexibilidade/resistência do material do para-brisa."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-013",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Limpadores de para-brisa (wipers) e sistemas repelentes de chuva atuam para:",
-  "options": [
-   {
-    "id": "B",
-    "text": "Substituir o sistema antigelo das asas, em solo e em voo"
-   },
-   {
-    "id": "C",
-    "text": "Limpar as antenas de radar meteorológico, durante o voo"
-   },
-   {
-    "id": "D",
-    "text": "Remover gelo acumulado no bordo de ataque, durante o voo"
-   },
-   {
-    "id": "A",
-    "text": "Manter visibilidade adequada da tripulação durante precipitação em fases críticas do voo"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "A visibilidade em chuva é requisito operacional; wipers têm limites de uso (velocidade e não operar a seco, conforme o manual).",
-   "whyOthersAreWrong": {
-    "B": "Não é correto: “Substituir o sistema antigelo das asas” não corresponde ao que o enunciado pede. A visibilidade em chuva é requisito operacional; wipers têm limites de uso (velocidade e não operar a seco, conforme o manual).",
-    "C": "Não é correto: “Limpar as antenas de radar meteorológico” não corresponde ao que o enunciado pede. A visibilidade em chuva é requisito operacional; wipers têm limites de uso (velocidade e não operar a seco, conforme o manual).",
-    "D": "Não é correto: “Remover gelo acumulado no bordo de ataque” não corresponde ao que o enunciado pede. A visibilidade em chuva é requisito operacional; wipers têm limites de uso (velocidade e não operar a seco, conforme o manual)."
-   }
+  {
+    "id": "ANAC-AVI-08-013",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Limpadores de para-brisa (wipers) e sistemas repelentes de chuva atuam para:",
+    "options": [
+      {
+        "id": "B",
+        "text": "Substituir o sistema antigelo das asas, em solo e em voo"
+      },
+      {
+        "id": "C",
+        "text": "Limpar as antenas de radar meteorológico, durante o voo"
+      },
+      {
+        "id": "D",
+        "text": "Remover gelo acumulado no bordo de ataque, durante o voo"
+      },
+      {
+        "id": "A",
+        "text": "Manter visibilidade adequada da tripulação durante precipitação em fases críticas do voo"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "A visibilidade em chuva é requisito operacional; wipers têm limites de uso (velocidade e não operar a seco, conforme o manual).",
+      "whyOthersAreWrong": {
+        "B": "Não é correto: “Substituir o sistema antigelo das asas” não corresponde ao que o enunciado pede. A visibilidade em chuva é requisito operacional; wipers têm limites de uso (velocidade e não operar a seco, conforme o manual).",
+        "C": "Não é correto: “Limpar as antenas de radar meteorológico” não corresponde ao que o enunciado pede. A visibilidade em chuva é requisito operacional; wipers têm limites de uso (velocidade e não operar a seco, conforme o manual).",
+        "D": "Não é correto: “Remover gelo acumulado no bordo de ataque” não corresponde ao que o enunciado pede. A visibilidade em chuva é requisito operacional; wipers têm limites de uso (velocidade e não operar a seco, conforme o manual)."
+      }
+    },
+    "difficulty": 1,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-014",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Detectores de fogo do tipo laço (loop) contínuo em compartimentos de motor detectam:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Apenas fumaça dentro da cabine de passageiros"
-   },
-   {
-    "id": "C",
-    "text": "A presença de combustível no tanque"
-   },
-   {
-    "id": "B",
-    "text": "Elevação de temperatura ao longo do laço sensor instalado ao redor da área protegida"
-   },
-   {
-    "id": "D",
-    "text": "A rotação do compressor"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "O laço detector (ex.: elemento resistivo/termoelétrico contínuo) percebe sobretemperatura/fogo em qualquer ponto do seu percurso e aciona o alarme.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Apenas fumaça dentro da cabine de passageiros” não corresponde ao que o enunciado pede. O laço detector (ex.: elemento resistivo/termoelétrico contínuo) percebe sobretemperatura/fogo em qualquer ponto do seu percurso e aciona o alarme.",
-    "C": "Não é correto: “A presença de combustível no tanque” não corresponde ao que o enunciado pede. O laço detector (ex.: elemento resistivo/termoelétrico contínuo) percebe sobretemperatura/fogo em qualquer ponto do seu percurso e aciona o alarme.",
-    "D": "Não é correto: “A rotação do compressor” não corresponde ao que o enunciado pede. O laço detector (ex.: elemento resistivo/termoelétrico contínuo) percebe sobretemperatura/fogo em qualquer ponto do seu percurso e aciona o alarme."
-   }
+  {
+    "id": "ANAC-AVI-08-014",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Detectores de fogo do tipo laço (loop) contínuo em compartimentos de motor detectam:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apenas fumaça dentro da cabine de passageiros"
+      },
+      {
+        "id": "C",
+        "text": "A presença de combustível no tanque"
+      },
+      {
+        "id": "B",
+        "text": "Elevação de temperatura ao longo do laço sensor instalado ao redor da área protegida"
+      },
+      {
+        "id": "D",
+        "text": "A rotação do compressor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "O laço detector (ex.: elemento resistivo/termoelétrico contínuo) percebe sobretemperatura/fogo em qualquer ponto do seu percurso e aciona o alarme.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Apenas fumaça dentro da cabine de passageiros” não corresponde ao que o enunciado pede. O laço detector (ex.: elemento resistivo/termoelétrico contínuo) percebe sobretemperatura/fogo em qualquer ponto do seu percurso e aciona o alarme.",
+        "C": "Não é correto: “A presença de combustível no tanque” não corresponde ao que o enunciado pede. O laço detector (ex.: elemento resistivo/termoelétrico contínuo) percebe sobretemperatura/fogo em qualquer ponto do seu percurso e aciona o alarme.",
+        "D": "Não é correto: “A rotação do compressor” não corresponde ao que o enunciado pede. O laço detector (ex.: elemento resistivo/termoelétrico contínuo) percebe sobretemperatura/fogo em qualquer ponto do seu percurso e aciona o alarme."
+      }
+    },
+    "difficulty": 1,
+    "sheetIds": [
+      "P10"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 1,
-  "sheetIds": [
-   "P10"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-015",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um teste do sistema de detecção de fogo verifica, em geral:",
-  "options": [
-   {
-    "id": "C",
-    "text": "A continuidade/integridade do laço detector e o acionamento dos avisos luminosos/sonoros correspondentes"
-   },
-   {
-    "id": "A",
-    "text": "A extinção real com descarga de agente em cada teste rotineiro"
-   },
-   {
-    "id": "B",
-    "text": "A pressão dos pneus"
-   },
-   {
-    "id": "D",
-    "text": "A calibração do altímetro"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "O teste simula a condição de falha/fogo no circuito detector e confirma avisos e lógica, sem descarregar extintores em manutenção rotineira.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “A extinção real com descarga de agente em cada teste rotineiro” não corresponde ao que o enunciado pede. O teste simula a condição de falha/fogo no circuito detector e confirma avisos e lógica, sem descarregar extintores em manutenção rotineira.",
-    "B": "Não é correto: “A pressão dos pneus” não corresponde ao que o enunciado pede. O teste simula a condição de falha/fogo no circuito detector e confirma avisos e lógica, sem descarregar extintores em manutenção rotineira.",
-    "D": "Não é correto: “A calibração do altímetro” não corresponde ao que o enunciado pede. O teste simula a condição de falha/fogo no circuito detector e confirma avisos e lógica, sem descarregar extintores em manutenção rotineira."
-   }
+  {
+    "id": "ANAC-AVI-08-015",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um teste do sistema de detecção de fogo verifica, em geral:",
+    "options": [
+      {
+        "id": "C",
+        "text": "A continuidade/integridade do laço detector e o acionamento dos avisos luminosos/sonoros correspondentes"
+      },
+      {
+        "id": "A",
+        "text": "A extinção real com descarga de agente em cada teste rotineiro"
+      },
+      {
+        "id": "B",
+        "text": "A pressão dos pneus"
+      },
+      {
+        "id": "D",
+        "text": "A calibração do altímetro"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "O teste simula a condição de falha/fogo no circuito detector e confirma avisos e lógica, sem descarregar extintores em manutenção rotineira.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “A extinção real com descarga de agente em cada teste rotineiro” não corresponde ao que o enunciado pede. O teste simula a condição de falha/fogo no circuito detector e confirma avisos e lógica, sem descarregar extintores em manutenção rotineira.",
+        "B": "Não é correto: “A pressão dos pneus” não corresponde ao que o enunciado pede. O teste simula a condição de falha/fogo no circuito detector e confirma avisos e lógica, sem descarregar extintores em manutenção rotineira.",
+        "D": "Não é correto: “A calibração do altímetro” não corresponde ao que o enunciado pede. O teste simula a condição de falha/fogo no circuito detector e confirma avisos e lógica, sem descarregar extintores em manutenção rotineira."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "P10"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-016",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "As garrafas extintoras dos motores são disparadas eletricamente por:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Pressão direta dos pedais do leme, durante o voo"
-   },
-   {
-    "id": "B",
-    "text": "Um motor elétrico de rosca, em operação normal"
-   },
-   {
-    "id": "C",
-    "text": "Válvulas manuais externas apenas, durante o voo"
-   },
-   {
-    "id": "D",
-    "text": "Cartuchos explosivos (squibs) acionados pelos comandos de fogo da cabine"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Ao acionar o comando de fogo, o squib rompe o disco da garrafa e o agente é dirigido ao compartimento do motor; o circuito é supervisionado e testável.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Pressão direta dos pedais do leme” não corresponde ao que o enunciado pede. Ao acionar o comando de fogo, o squib rompe o disco da garrafa e o agente é dirigido ao compartimento do motor; o circuito é supervisionado e testável.",
-    "B": "Não é correto: “Um motor elétrico de rosca” não corresponde ao que o enunciado pede. Ao acionar o comando de fogo, o squib rompe o disco da garrafa e o agente é dirigido ao compartimento do motor; o circuito é supervisionado e testável.",
-    "C": "Não é correto: “Válvulas manuais externas apenas” não corresponde ao que o enunciado pede. Ao acionar o comando de fogo, o squib rompe o disco da garrafa e o agente é dirigido ao compartimento do motor; o circuito é supervisionado e testável."
-   }
+  {
+    "id": "ANAC-AVI-08-016",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "As garrafas extintoras dos motores são disparadas eletricamente por:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pressão direta dos pedais do leme, durante o voo"
+      },
+      {
+        "id": "B",
+        "text": "Um motor elétrico de rosca, em operação normal"
+      },
+      {
+        "id": "C",
+        "text": "Válvulas manuais externas apenas, durante o voo"
+      },
+      {
+        "id": "D",
+        "text": "Cartuchos explosivos (squibs) acionados pelos comandos de fogo da cabine"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Ao acionar o comando de fogo, o squib rompe o disco da garrafa e o agente é dirigido ao compartimento do motor; o circuito é supervisionado e testável.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Pressão direta dos pedais do leme” não corresponde ao que o enunciado pede. Ao acionar o comando de fogo, o squib rompe o disco da garrafa e o agente é dirigido ao compartimento do motor; o circuito é supervisionado e testável.",
+        "B": "Não é correto: “Um motor elétrico de rosca” não corresponde ao que o enunciado pede. Ao acionar o comando de fogo, o squib rompe o disco da garrafa e o agente é dirigido ao compartimento do motor; o circuito é supervisionado e testável.",
+        "C": "Não é correto: “Válvulas manuais externas apenas” não corresponde ao que o enunciado pede. Ao acionar o comando de fogo, o squib rompe o disco da garrafa e o agente é dirigido ao compartimento do motor; o circuito é supervisionado e testável."
+      }
+    },
+    "difficulty": 2,
+    "sheetIds": [
+      "P10"
+    ],
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "sheetIds": [
-   "P10"
-  ],
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-017",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Detectores de fumaça em compartimentos de carga/lavatórios funcionam, tipicamente, por:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Princípio fotoelétrico ou de ionização que percebe partículas de fumaça no ar amostrado"
-   },
-   {
-    "id": "B",
-    "text": "Medição da temperatura do ar de ar-condicionado"
-   },
-   {
-    "id": "C",
-    "text": "Pressão diferencial da fuselagem"
-   },
-   {
-    "id": "D",
-    "text": "Contagem de passageiros a bordo"
-   }
-  ],
-  "correctOptionId": "A",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Sensores ópticos percebem a dispersão de luz pelas partículas; o alarme é apresentado à tripulação com a identificação da área.",
-   "whyOthersAreWrong": {
-    "B": "Não é correto: “Medição da temperatura do ar de ar-condicionado” não corresponde ao que o enunciado pede. Sensores ópticos percebem a dispersão de luz pelas partículas; o alarme é apresentado à tripulação com a identificação da área.",
-    "C": "Não é correto: “Pressão diferencial da fuselagem” não corresponde ao que o enunciado pede. Sensores ópticos percebem a dispersão de luz pelas partículas; o alarme é apresentado à tripulação com a identificação da área.",
-    "D": "Não é correto: “Contagem de passageiros a bordo” não corresponde ao que o enunciado pede. Sensores ópticos percebem a dispersão de luz pelas partículas; o alarme é apresentado à tripulação com a identificação da área."
-   }
+  {
+    "id": "ANAC-AVI-08-017",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Detectores de fumaça em compartimentos de carga/lavatórios funcionam, tipicamente, por:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Princípio fotoelétrico ou de ionização que percebe partículas de fumaça no ar amostrado"
+      },
+      {
+        "id": "B",
+        "text": "Medição da temperatura do ar de ar-condicionado"
+      },
+      {
+        "id": "C",
+        "text": "Pressão diferencial da fuselagem"
+      },
+      {
+        "id": "D",
+        "text": "Contagem de passageiros a bordo"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Sensores ópticos percebem a dispersão de luz pelas partículas; o alarme é apresentado à tripulação com a identificação da área.",
+      "whyOthersAreWrong": {
+        "B": "Não é correto: “Medição da temperatura do ar de ar-condicionado” não corresponde ao que o enunciado pede. Sensores ópticos percebem a dispersão de luz pelas partículas; o alarme é apresentado à tripulação com a identificação da área.",
+        "C": "Não é correto: “Pressão diferencial da fuselagem” não corresponde ao que o enunciado pede. Sensores ópticos percebem a dispersão de luz pelas partículas; o alarme é apresentado à tripulação com a identificação da área.",
+        "D": "Não é correto: “Contagem de passageiros a bordo” não corresponde ao que o enunciado pede. Sensores ópticos percebem a dispersão de luz pelas partículas; o alarme é apresentado à tripulação com a identificação da área."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-018",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Botas de degelo pneumáticas e sistemas elétricos de antigelo de hélice diferem porque:",
-  "options": [
-   {
-    "id": "B",
-    "text": "As botas quebram o gelo já formado nas bordas de ataque, enquanto o antigelo elétrico de hélice impede/reduz a formação nas pás"
-   },
-   {
-    "id": "A",
-    "text": "Ambos funcionam apenas com a aeronave em solo, conforme a indicação no painel, durante o voo"
-   },
-   {
-    "id": "C",
-    "text": "As botas são alimentadas pela bateria de 12 V do carro de apoio, durante o voo, em operação normal"
-   },
-   {
-    "id": "D",
-    "text": "O antigelo de hélice usa ar de sangria do motor, conforme a indicação no painel"
-   }
-  ],
-  "correctOptionId": "B",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "De-ice remove gelo acumulado (botas, por ciclos de inflação); anti-ice previne a formação (superfícies aquecidas, incluindo pás de hélice com elementos elétricos).",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Ambos funcionam apenas com a aeronave em solo” não corresponde ao que o enunciado pede. De-ice remove gelo acumulado (botas, por ciclos de inflação); anti-ice previne a formação (superfícies aquecidas, incluindo pás de hélice com elementos elétricos).",
-    "C": "Não é correto: “As botas são alimentadas pela bateria de 12 V do carro de apoio” não corresponde ao que o enunciado pede. De-ice remove gelo acumulado (botas, por ciclos de inflação); anti-ice previne a formação (superfícies aquecidas, incluindo pás de hélice com elementos elétricos).",
-    "D": "Não é correto: “O antigelo de hélice usa ar de sangria do motor” não corresponde ao que o enunciado pede. De-ice remove gelo acumulado (botas, por ciclos de inflação); anti-ice previne a formação (superfícies aquecidas, incluindo pás de hélice com elementos elétricos)."
-   }
+  {
+    "id": "ANAC-AVI-08-018",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Botas de degelo pneumáticas e sistemas elétricos de antigelo de hélice diferem porque:",
+    "options": [
+      {
+        "id": "B",
+        "text": "As botas quebram o gelo já formado nas bordas de ataque, enquanto o antigelo elétrico de hélice impede/reduz a formação nas pás"
+      },
+      {
+        "id": "A",
+        "text": "Ambos funcionam apenas com a aeronave em solo, conforme a indicação no painel, durante o voo"
+      },
+      {
+        "id": "C",
+        "text": "As botas são alimentadas pela bateria de 12 V do carro de apoio, durante o voo, em operação normal"
+      },
+      {
+        "id": "D",
+        "text": "O antigelo de hélice usa ar de sangria do motor, conforme a indicação no painel"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "De-ice remove gelo acumulado (botas, por ciclos de inflação); anti-ice previne a formação (superfícies aquecidas, incluindo pás de hélice com elementos elétricos).",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Ambos funcionam apenas com a aeronave em solo” não corresponde ao que o enunciado pede. De-ice remove gelo acumulado (botas, por ciclos de inflação); anti-ice previne a formação (superfícies aquecidas, incluindo pás de hélice com elementos elétricos).",
+        "C": "Não é correto: “As botas são alimentadas pela bateria de 12 V do carro de apoio” não corresponde ao que o enunciado pede. De-ice remove gelo acumulado (botas, por ciclos de inflação); anti-ice previne a formação (superfícies aquecidas, incluindo pás de hélice com elementos elétricos).",
+        "D": "Não é correto: “O antigelo de hélice usa ar de sangria do motor” não corresponde ao que o enunciado pede. De-ice remove gelo acumulado (botas, por ciclos de inflação); anti-ice previne a formação (superfícies aquecidas, incluindo pás de hélice com elementos elétricos)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 2,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-019",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "Um elemento de aquecimento de para-brisa com falha (circuito aberto) pode ser detectado por:",
-  "options": [
-   {
-    "id": "C",
-    "text": "Ausência de consumo de corrente do circuito e/ou falha indicada pelo controlador/BITE"
-   },
-   {
-    "id": "A",
-    "text": "Aumento da potência do radar meteorológico, durante o voo"
-   },
-   {
-    "id": "B",
-    "text": "Queda da pressão de óleo do motor, em operação normal"
-   },
-   {
-    "id": "D",
-    "text": "Ruído no intercomunicador, sem interrupção em serviço"
-   }
-  ],
-  "correctOptionId": "C",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Controladores monitoram corrente do elemento; circuito aberto significa área sem aquecimento, com risco de gelo localizado e de trinca por choque térmico em alguns projetos.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Aumento da potência do radar meteorológico” não corresponde ao que o enunciado pede. Controladores monitoram corrente do elemento; circuito aberto significa área sem aquecimento, com risco de gelo localizado e de trinca por choque térmico em alguns projetos.",
-    "B": "Não é correto: “Queda da pressão de óleo do motor” não corresponde ao que o enunciado pede. Controladores monitoram corrente do elemento; circuito aberto significa área sem aquecimento, com risco de gelo localizado e de trinca por choque térmico em alguns projetos.",
-    "D": "Não é correto: “Ruído no intercomunicador” não corresponde ao que o enunciado pede. Controladores monitoram corrente do elemento; circuito aberto significa área sem aquecimento, com risco de gelo localizado e de trinca por choque térmico em alguns projetos."
-   }
+  {
+    "id": "ANAC-AVI-08-019",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Um elemento de aquecimento de para-brisa com falha (circuito aberto) pode ser detectado por:",
+    "options": [
+      {
+        "id": "C",
+        "text": "Ausência de consumo de corrente do circuito e/ou falha indicada pelo controlador/BITE"
+      },
+      {
+        "id": "A",
+        "text": "Aumento da potência do radar meteorológico, durante o voo"
+      },
+      {
+        "id": "B",
+        "text": "Queda da pressão de óleo do motor, em operação normal"
+      },
+      {
+        "id": "D",
+        "text": "Ruído no intercomunicador, sem interrupção em serviço"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Controladores monitoram corrente do elemento; circuito aberto significa área sem aquecimento, com risco de gelo localizado e de trinca por choque térmico em alguns projetos.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Aumento da potência do radar meteorológico” não corresponde ao que o enunciado pede. Controladores monitoram corrente do elemento; circuito aberto significa área sem aquecimento, com risco de gelo localizado e de trinca por choque térmico em alguns projetos.",
+        "B": "Não é correto: “Queda da pressão de óleo do motor” não corresponde ao que o enunciado pede. Controladores monitoram corrente do elemento; circuito aberto significa área sem aquecimento, com risco de gelo localizado e de trinca por choque térmico em alguns projetos.",
+        "D": "Não é correto: “Ruído no intercomunicador” não corresponde ao que o enunciado pede. Controladores monitoram corrente do elemento; circuito aberto significa área sem aquecimento, com risco de gelo localizado e de trinca por choque térmico em alguns projetos."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
   },
-  "difficulty": 3,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- },
- {
-  "id": "ANAC-AVI-08-020",
-  "ratingCode": "MMA",
-  "examCode": "ANAC-AVI",
-  "anacSectionCode": "AVI.08",
-  "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
-  "anacTopicCode": "AVI.08.B",
-  "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-  "topicPath": [
-   {
-    "code": "AVI.08",
-    "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
-   },
-   {
-    "code": "AVI.08.B",
-    "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
-   }
-  ],
-  "questionType": "single_choice",
-  "stem": "A alimentação elétrica dos sistemas de proteção contra gelo é significativa porque:",
-  "options": [
-   {
-    "id": "A",
-    "text": "Esses sistemas não consomem energia elétrica em nenhum projeto, no painel da aeronave"
-   },
-   {
-    "id": "D",
-    "text": "Aquecedores (Pitot, para-brisa, hélices, sondas) representam cargas elevadas que entram no balanço de carga (load analysis) da aeronave"
-   },
-   {
-    "id": "B",
-    "text": "Eles são alimentados exclusivamente pela bateria com o motor parado, em solo e em voo"
-   },
-   {
-    "id": "C",
-    "text": "Sua carga é desprezível em qualquer aeronave, durante o funcionamento do equipamento"
-   }
-  ],
-  "correctOptionId": "D",
-  "references": [
-   {
-    "doc": "ANAC IS nº 141-007",
-    "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
-    "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
-    "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
-   },
-   {
-    "doc": "RBAC nº 25",
-    "area": "Requisitos de aeronavegabilidade — aviões categoria transporte",
-    "topic": "Sistemas de partida/ignição, proteção contra gelo e detecção de fogo",
-    "locator": "RBAC nº 25 — Requisitos de aeronavegabilidade — aviões categoria transporte; aplicação ao tema de Proteção elétrica contra gelo/chuva e detecção de fogo",
-    "note": "Requisitos de projeto tratam de proteção contra gelo, detecção/extinção de fogo e sistemas elétricos associados, em nível conceitual."
-   }
-  ],
-  "explanation": {
-   "correct": "Em condições de gelo, várias cargas de aquecimento operam simultaneamente; o dimensionamento dos geradores considera esse cenário.",
-   "whyOthersAreWrong": {
-    "A": "Não é correto: “Esses sistemas não consomem energia elétrica em nenhum projeto” não corresponde ao que o enunciado pede. Em condições de gelo, várias cargas de aquecimento operam simultaneamente; o dimensionamento dos geradores considera esse cenário.",
-    "B": "Não é correto: “Eles são alimentados exclusivamente pela bateria com o motor parado” não corresponde ao que o enunciado pede. Em condições de gelo, várias cargas de aquecimento operam simultaneamente; o dimensionamento dos geradores considera esse cenário.",
-    "C": "Não é correto: “Sua carga é desprezível em qualquer aeronave” não corresponde ao que o enunciado pede. Em condições de gelo, várias cargas de aquecimento operam simultaneamente; o dimensionamento dos geradores considera esse cenário."
-   }
-  },
-  "difficulty": 3,
-  "tags": [],
-  "status": "draft",
-  "version": 1
- }
+  {
+    "id": "ANAC-AVI-08-020",
+    "ratingCode": "MMA",
+    "examCode": "ANAC-AVI",
+    "anacSectionCode": "AVI.08",
+    "anacSectionTitle": "Sistemas Elétricos de Partida, Ignição e Proteção",
+    "anacTopicCode": "AVI.08.B",
+    "anacTopicTitle": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+    "topicPath": [
+      {
+        "code": "AVI.08",
+        "title": "Sistemas Elétricos de Partida, Ignição e Proteção"
+      },
+      {
+        "code": "AVI.08.B",
+        "title": "Proteção elétrica contra gelo/chuva e detecção de fogo"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A alimentação elétrica dos sistemas de proteção contra gelo é significativa porque:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Esses sistemas não consomem energia elétrica em nenhum projeto, no painel da aeronave"
+      },
+      {
+        "id": "D",
+        "text": "Aquecedores (Pitot, para-brisa, hélices, sondas) representam cargas elevadas que entram no balanço de carga (load analysis) da aeronave"
+      },
+      {
+        "id": "B",
+        "text": "Eles são alimentados exclusivamente pela bateria com o motor parado, em solo e em voo"
+      },
+      {
+        "id": "C",
+        "text": "Sua carga é desprezível em qualquer aeronave, durante o funcionamento do equipamento"
+      }
+    ],
+    "correctOptionId": "D",
+    "references": [
+      {
+        "doc": "ANAC IS nº 141-007",
+        "area": "Sistemas Elétricos de Partida, Ignição e Proteção",
+        "topic": "Proteção elétrica contra gelo/chuva e detecção de fogo",
+        "locator": "IS nº 141-007, disciplina Aviônicos (AVI), seção AVI.08, tópico AVI.08.B",
+        "note": "Conteúdo programático de Proteção elétrica contra gelo/chuva e detecção de fogo da seção Sistemas Elétricos de Partida, Ignição e Proteção, exigido do mecânico de manutenção aeronáutica — aviônicos."
+      }
+    ],
+    "explanation": {
+      "correct": "Em condições de gelo, várias cargas de aquecimento operam simultaneamente; o dimensionamento dos geradores considera esse cenário.",
+      "whyOthersAreWrong": {
+        "A": "Não é correto: “Esses sistemas não consomem energia elétrica em nenhum projeto” não corresponde ao que o enunciado pede. Em condições de gelo, várias cargas de aquecimento operam simultaneamente; o dimensionamento dos geradores considera esse cenário.",
+        "B": "Não é correto: “Eles são alimentados exclusivamente pela bateria com o motor parado” não corresponde ao que o enunciado pede. Em condições de gelo, várias cargas de aquecimento operam simultaneamente; o dimensionamento dos geradores considera esse cenário.",
+        "C": "Não é correto: “Sua carga é desprezível em qualquer aeronave” não corresponde ao que o enunciado pede. Em condições de gelo, várias cargas de aquecimento operam simultaneamente; o dimensionamento dos geradores considera esse cenário."
+      }
+    },
+    "difficulty": 3,
+    "tags": [],
+    "status": "draft",
+    "version": 1
+  }
 ]
