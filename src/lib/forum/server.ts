@@ -2,6 +2,7 @@ import 'server-only';
 
 import { prisma } from '@/lib/prisma';
 import { hubDisplayName, type HubUser } from '@/lib/hub/server';
+import { getEditedAtMap } from '@/lib/editedAt';
 import { hubAircraftNameTokens } from '@/lib/hub/constants';
 import {
   FORUM_BOARDS,
@@ -134,12 +135,14 @@ export type ForumTopicDetail = {
   authorId: string;
   authorName: string;
   createdAt: Date;
+  editedAt: Date | null;
   replies: {
     id: string;
     body: string;
     authorId: string;
     authorName: string;
     createdAt: Date;
+    editedAt: Date | null;
   }[];
   following: boolean;
 };
@@ -160,6 +163,15 @@ export async function getForumTopicDetail(
       },
     });
     if (!topic) return null;
+    // Marca "(editado)": SQL cru fail-soft (coluna pode ainda não
+    // existir em produção — ver lib/editedAt).
+    const [topicEdited, replyEdited] = await Promise.all([
+      getEditedAtMap('ForumTopic', [topic.id]),
+      getEditedAtMap(
+        'ForumReply',
+        topic.replies.map((r) => r.id),
+      ),
+    ]);
     const sub = await prisma.forumSubscription.findUnique({
       where: { userId_topicId: { userId, topicId: id } },
       select: { id: true },
@@ -175,12 +187,14 @@ export async function getForumTopicDetail(
       authorId: topic.authorId,
       authorName: hubDisplayName(topic.author),
       createdAt: topic.createdAt,
+      editedAt: topicEdited.get(topic.id) ?? null,
       replies: topic.replies.map((r) => ({
         id: r.id,
         body: r.body,
         authorId: r.authorId,
         authorName: hubDisplayName(r.author),
         createdAt: r.createdAt,
+        editedAt: replyEdited.get(r.id) ?? null,
       })),
       following: !!sub,
     };

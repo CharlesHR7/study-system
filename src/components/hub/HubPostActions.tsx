@@ -2,11 +2,18 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { CheckCircle2, X } from 'lucide-react';
+import { CheckCircle2, Pencil, X } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
+
+const hubPillBtn =
+  'inline-flex items-center gap-1.5 rounded-full border border-[#d7dee8] bg-white px-3 py-1 text-[11px] font-semibold text-[#475569] transition hover:bg-[#f1f5f9] disabled:opacity-50';
+const hubFieldCls =
+  'w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f] placeholder:text-[#94a3b8]';
+const hubLabelCls = 'text-xs font-semibold text-[#475569]';
 
 export function WorkedButton({
   postId,
@@ -354,5 +361,190 @@ export function FlagPostButton({ postId }: { postId: string }) {
         </button>
       </div>
     </div>
+  );
+}
+
+/** Editar o próprio post do Hub — só o autor vê o botão (a página só o
+ * renderiza para ele; a API confirma a autoria no servidor, 403).
+ * Campos = os do formulário de criação, conforme o tipo do post. */
+export function HubEditPostButton({
+  postId,
+  kind,
+  initial,
+}: {
+  postId: string;
+  kind: string;
+  initial: {
+    title: string;
+    ataChapter: string;
+    symptom: string;
+    investigation: string;
+    rootCause: string;
+    fix: string;
+    reference: string;
+  };
+}) {
+  const { t } = useLang();
+  const router = useRouter();
+  const [open, setOpen] = useState(false);
+  const [form, setForm] = useState(initial);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState('');
+  const isQuestion = kind === 'question';
+  const set =
+    (k: keyof typeof form) =>
+    (
+      e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+    ) =>
+      setForm((f) => ({ ...f, [k]: e.target.value }));
+
+  async function save() {
+    setBusy(true);
+    setMsg('');
+    try {
+      const r = await fetch(`/api/hub-one/posts/${postId}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (j.ok) {
+        setOpen(false);
+        router.refresh();
+      } else {
+        setMsg(j.error ?? t('hbSomethingWrong'));
+      }
+    } catch {
+      setMsg(t('hbSomethingWrong'));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className={hubPillBtn}>
+        <Pencil className="h-3.5 w-3.5" />
+        {t('hbEdit')}
+      </button>
+    );
+  }
+
+  return (
+    <div className="w-full space-y-3 rounded-[24px] border border-[#d7dee8] bg-white p-4 shadow-sm">
+      <div className="space-y-1">
+        <label className={hubLabelCls}>{t('hbTitle')}</label>
+        <Input value={form.title} onChange={set('title')} maxLength={160} className={hubFieldCls} />
+      </div>
+      <div className="space-y-1">
+        <label className={hubLabelCls}>{t('hbAtaOptional')}</label>
+        <Input value={form.ataChapter} onChange={set('ataChapter')} maxLength={20} className={hubFieldCls} />
+      </div>
+      <div className="space-y-1">
+        <label className={hubLabelCls}>{t('hbSymptomLabel')}</label>
+        <Textarea value={form.symptom} onChange={set('symptom')} rows={3} maxLength={4000} className={hubFieldCls} />
+      </div>
+      <div className="space-y-1">
+        <label className={hubLabelCls}>{isQuestion ? t('hbTriedLabel') : t('hbInvestigationLabel')}</label>
+        <Textarea value={form.investigation} onChange={set('investigation')} rows={4} maxLength={6000} className={hubFieldCls} />
+      </div>
+      {!isQuestion && (
+        <>
+          <div className="space-y-1">
+            <label className={hubLabelCls}>{t('hbRootCauseLabel')}</label>
+            <Textarea value={form.rootCause} onChange={set('rootCause')} rows={3} maxLength={4000} className={hubFieldCls} />
+          </div>
+          <div className="space-y-1">
+            <label className={hubLabelCls}>{t('hbFixLabel')}</label>
+            <Textarea value={form.fix} onChange={set('fix')} rows={4} maxLength={6000} className={hubFieldCls} />
+          </div>
+        </>
+      )}
+      <div className="space-y-1">
+        <label className={hubLabelCls}>{t('hbReferenceLabel')}</label>
+        <Input value={form.reference} onChange={set('reference')} maxLength={200} className={hubFieldCls} />
+      </div>
+      <div className="flex items-center gap-2">
+        <button type="button" disabled={busy} onClick={save} className={hubPillBtn}>
+          {t('hbSave')}
+        </button>
+        <button type="button" disabled={busy} onClick={() => setOpen(false)} className={hubPillBtn}>
+          {t('hbCancel')}
+        </button>
+        {msg && <span className="text-[11px] text-red-700">{msg}</span>}
+      </div>
+    </div>
+  );
+}
+
+/** Editar a própria resposta do Hub — só o autor vê; a API confirma. */
+export function HubEditReplyButton({
+  postId,
+  replyId,
+  initialBody,
+}: {
+  postId: string;
+  replyId: string;
+  initialBody: string;
+}) {
+  const { t } = useLang();
+  const router = useRouter();
+  const [open, setOpen] = useState(false);
+  const [body, setBody] = useState(initialBody);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState('');
+
+  async function save() {
+    if (!body.trim()) return;
+    setBusy(true);
+    setMsg('');
+    try {
+      const r = await fetch(`/api/hub-one/posts/${postId}/replies/${replyId}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ body }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (j.ok) {
+        setOpen(false);
+        router.refresh();
+      } else {
+        setMsg(j.error ?? t('hbSomethingWrong'));
+      }
+    } catch {
+      setMsg(t('hbSomethingWrong'));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className={hubPillBtn}>
+        <Pencil className="h-3.5 w-3.5" />
+        {t('hbEdit')}
+      </button>
+    );
+  }
+
+  return (
+    <span className="block w-full space-y-2">
+      <Textarea
+        value={body}
+        onChange={(e) => setBody(e.target.value)}
+        rows={4}
+        maxLength={4000}
+        className={hubFieldCls}
+      />
+      <span className="flex items-center gap-2">
+        <button type="button" disabled={busy} onClick={save} className={hubPillBtn}>
+          {t('hbSave')}
+        </button>
+        <button type="button" disabled={busy} onClick={() => setOpen(false)} className={hubPillBtn}>
+          {t('hbCancel')}
+        </button>
+        {msg && <span className="text-[11px] text-red-700">{msg}</span>}
+      </span>
+    </span>
   );
 }

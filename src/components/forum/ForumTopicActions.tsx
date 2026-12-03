@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Bell, BellOff, CheckCircle2, Flag } from 'lucide-react';
+import { Bell, BellOff, CheckCircle2, Flag, Pencil } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import { Button } from '@/components/ui/button';
@@ -148,6 +148,164 @@ export function ForumAcceptButton({
       <CheckCircle2 className="h-3.5 w-3.5" />
       {accepted ? t('fmUnaccept') : t('fmAccept')}
     </button>
+  );
+}
+
+/** Editar o próprio tópico — botão só aparece ao autor (a página só o
+ * renderiza para ele; a API confirma a autoria no servidor, 403). */
+export function ForumEditTopicButton({
+  topicId,
+  initialTitle,
+  initialBody,
+}: {
+  topicId: string;
+  initialTitle: string;
+  initialBody: string;
+}) {
+  const { t } = useLang();
+  const router = useRouter();
+  const [open, setOpen] = useState(false);
+  const [title, setTitle] = useState(initialTitle);
+  const [body, setBody] = useState(initialBody);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState('');
+
+  async function save() {
+    if (title.trim().length < 3 || !body.trim()) return;
+    setBusy(true);
+    setMsg('');
+    try {
+      const r = await fetch(`/api/forum/topics/${topicId}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ title, body }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (j.ok) {
+        setOpen(false);
+        router.refresh();
+      } else {
+        setMsg(writeError(t, j));
+      }
+    } catch {
+      setMsg(t('hbSomethingWrong'));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className={pillBtn}>
+        <Pencil className="h-3.5 w-3.5" />
+        {t('fmEdit')}
+      </button>
+    );
+  }
+
+  return (
+    <div className="w-full space-y-3">
+      <div className="space-y-1">
+        <label className="text-xs font-semibold text-[#475569]">{t('fmTopicTitle')}</label>
+        <Input
+          value={title}
+          onChange={(e) => setTitle(e.target.value)}
+          maxLength={160}
+          className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f]"
+        />
+      </div>
+      <div className="space-y-1">
+        <label className="text-xs font-semibold text-[#475569]">{t('fmTopicBody')}</label>
+        <Textarea
+          value={body}
+          onChange={(e) => setBody(e.target.value)}
+          rows={6}
+          maxLength={8000}
+          className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f]"
+        />
+      </div>
+      <div className="flex items-center gap-2">
+        <button type="button" disabled={busy} onClick={save} className={pillBtn}>
+          {t('hbSave')}
+        </button>
+        <button type="button" disabled={busy} onClick={() => setOpen(false)} className={pillBtn}>
+          {t('hbCancel')}
+        </button>
+        {msg && <span className="text-[11px] text-red-700">{msg}</span>}
+      </div>
+    </div>
+  );
+}
+
+/** Editar a própria resposta — idem: só o autor vê, a API confirma. */
+export function ForumEditReplyButton({
+  topicId,
+  replyId,
+  initialBody,
+}: {
+  topicId: string;
+  replyId: string;
+  initialBody: string;
+}) {
+  const { t } = useLang();
+  const router = useRouter();
+  const [open, setOpen] = useState(false);
+  const [body, setBody] = useState(initialBody);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState('');
+
+  async function save() {
+    if (!body.trim()) return;
+    setBusy(true);
+    setMsg('');
+    try {
+      const r = await fetch(`/api/forum/topics/${topicId}/replies/${replyId}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ body }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (j.ok) {
+        setOpen(false);
+        router.refresh();
+      } else {
+        setMsg(writeError(t, j));
+      }
+    } catch {
+      setMsg(t('hbSomethingWrong'));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className={pillBtn}>
+        <Pencil className="h-3.5 w-3.5" />
+        {t('fmEdit')}
+      </button>
+    );
+  }
+
+  return (
+    <span className="block w-full space-y-2">
+      <Textarea
+        value={body}
+        onChange={(e) => setBody(e.target.value)}
+        rows={4}
+        maxLength={4000}
+        className="w-full rounded-xl bg-white border border-[#d7dee8] px-3 py-2 text-sm text-[#0d213f]"
+      />
+      <span className="flex items-center gap-2">
+        <button type="button" disabled={busy} onClick={save} className={pillBtn}>
+          {t('hbSave')}
+        </button>
+        <button type="button" disabled={busy} onClick={() => setOpen(false)} className={pillBtn}>
+          {t('hbCancel')}
+        </button>
+        {msg && <span className="text-[11px] text-red-700">{msg}</span>}
+      </span>
+    </span>
   );
 }
 

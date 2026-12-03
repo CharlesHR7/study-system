@@ -27,12 +27,15 @@ import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import {
   FlagPostButton,
+  HubEditPostButton,
+  HubEditReplyButton,
   MarkWorkedButton,
   QuestionStateButtons,
   ReplyForm,
   ValidatePanel,
   WorkedButton,
 } from '@/components/hub/HubPostActions';
+import { getEditedAtMap } from '@/lib/editedAt';
 
 export const dynamic = 'force-dynamic';
 
@@ -87,6 +90,16 @@ export default async function HubPostPage({
     },
   });
   if (!post || post.aircraft !== aircraft) notFound();
+
+  // Marca "(editado)": SQL cru fail-soft (ver lib/editedAt).
+  const [postEditedMap, replyEditedMap] = await Promise.all([
+    getEditedAtMap('HubPost', [post.id]),
+    getEditedAtMap(
+      'HubReply',
+      post.replies.map((r) => r.id),
+    ),
+  ]);
+  const postEdited = postEditedMap.has(post.id);
 
   const isQuestion = post.kind === 'question';
   const isResolved = isQuestion && post.status === 'resolved';
@@ -238,7 +251,30 @@ export default async function HubPostPage({
           <T k="hbBy" /> {hubDisplayName(post.author)}{' '}
           <LevelPins pins={pinsByUser.get(post.author.id) ?? []} /> ·{' '}
           {post.createdAt.toLocaleDateString('en-CA')}
+          {postEdited && (
+            <>
+              {' '}
+              · <T k="hbEdited" />
+            </>
+          )}
         </p>
+        {post.authorId === user.id && (
+          <div className="pt-1">
+            <HubEditPostButton
+              postId={post.id}
+              kind={post.kind}
+              initial={{
+                title: post.title,
+                ataChapter: post.ataChapter ?? '',
+                symptom: post.symptom,
+                investigation: post.investigation ?? '',
+                rootCause: post.rootCause ?? '',
+                fix: post.fix ?? '',
+                reference: post.reference ?? '',
+              }}
+            />
+          </div>
+        )}
         {!isQuestion && post.reporter && (
           <p className="text-xs text-[#64748b]">
             <T k="hbCaseReporter" /> {hubDisplayName(post.reporter)}{' '}
@@ -371,7 +407,16 @@ export default async function HubPostPage({
               <span className="font-semibold text-[#0d213f]">{hubDisplayName(winningReply.author)}</span>{' '}
               <LevelPins pins={pinsByUser.get(winningReply.authorId) ?? []} /> ·{' '}
               {winningReply.createdAt.toLocaleDateString('en-CA')}
+              {replyEditedMap.has(winningReply.id) && (
+                <>
+                  {' '}
+                  · <T k="hbEdited" />
+                </>
+              )}
             </div>
+            {winningReply.authorId === user.id && (
+              <HubEditReplyButton postId={post.id} replyId={winningReply.id} initialBody={winningReply.body} />
+            )}
             <p className="whitespace-pre-wrap text-sm leading-relaxed text-[#334155]">{winningReply.body}</p>
           </CardContent>
         </Card>
@@ -414,19 +459,30 @@ export default async function HubPostPage({
                   <span className="font-semibold text-[#0d213f]">{hubDisplayName(r.author)}</span>{' '}
                   <LevelPins pins={pinsByUser.get(r.authorId) ?? []} /> ·{' '}
                   {r.createdAt.toLocaleDateString('en-CA')}
+                  {replyEditedMap.has(r.id) && (
+                    <>
+                      {' '}
+                      · <T k="hbEdited" />
+                    </>
+                  )}
                   {isWinning && (
                     <span className="ml-2 font-semibold text-[#15803d]">
                       · <T k="hbWinningAnswer" />
                     </span>
                   )}
                 </div>
-                {isQuestion && canResolveQ && (
-                  <MarkWorkedButton
-                    postId={post.id}
-                    replyId={r.id}
-                    isWinning={post.winningReplyId === r.id}
-                  />
-                )}
+                <span className="inline-flex flex-wrap items-center gap-2">
+                  {r.authorId === user.id && (
+                    <HubEditReplyButton postId={post.id} replyId={r.id} initialBody={r.body} />
+                  )}
+                  {isQuestion && canResolveQ && (
+                    <MarkWorkedButton
+                      postId={post.id}
+                      replyId={r.id}
+                      isWinning={post.winningReplyId === r.id}
+                    />
+                  )}
+                </span>
               </div>
               <p className="mt-1 whitespace-pre-wrap text-sm text-[#334155]">{r.body}</p>
             </div>

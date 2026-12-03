@@ -10,6 +10,8 @@ import { forumBoardBySlug, forumTagLabel } from '@/lib/forum/constants';
 import { getForumTopicDetail } from '@/lib/forum/server';
 import {
   ForumAcceptButton,
+  ForumEditReplyButton,
+  ForumEditTopicButton,
   ForumFlagButton,
   ForumFollowButton,
   ForumReplyForm,
@@ -74,6 +76,12 @@ export default async function ForumTopicPage({
         <h1 className="text-2xl font-bold tracking-tight text-[#0d213f]">{topic.title}</h1>
         <p className="text-xs text-[#64748b]">
           {topic.authorName} · {topic.createdAt.toLocaleDateString('en-CA')}
+          {topic.editedAt && (
+            <>
+              {' '}
+              · <T k="fmEdited" />
+            </>
+          )}
         </p>
       </div>
 
@@ -82,6 +90,9 @@ export default async function ForumTopicPage({
           <p className="whitespace-pre-wrap text-sm leading-relaxed text-[#334155]">{topic.body}</p>
           <div className="flex flex-wrap items-center gap-2 border-t border-[#eef1f5] pt-3">
             <ForumFollowButton topicId={topic.id} initial={topic.following} />
+            {isAuthor && (
+              <ForumEditTopicButton topicId={topic.id} initialTitle={topic.title} initialBody={topic.body} />
+            )}
             {!isAuthor && <ForumFlagButton topicId={topic.id} />}
           </div>
         </CardContent>
@@ -103,7 +114,16 @@ export default async function ForumTopicPage({
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs text-[#64748b]">
                 {accepted.authorName} · {accepted.createdAt.toLocaleDateString('en-CA')}
+                {accepted.editedAt && (
+                  <>
+                    {' '}
+                    · <T k="fmEdited" />
+                  </>
+                )}
               </span>
+              {accepted.authorId === user.id && (
+                <ForumEditReplyButton topicId={topic.id} replyId={accepted.id} initialBody={accepted.body} />
+              )}
               {canAccept && (
                 <ForumAcceptButton topicId={topic.id} replyId={accepted.id} accepted />
               )}
@@ -120,8 +140,17 @@ export default async function ForumTopicPage({
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs text-[#64748b]">
                   {r.authorName} · {r.createdAt.toLocaleDateString('en-CA')}
+                  {r.editedAt && (
+                    <>
+                      {' '}
+                      · <T k="fmEdited" />
+                    </>
+                  )}
                 </span>
                 <span className="ml-auto inline-flex flex-wrap items-center gap-2">
+                  {r.authorId === user.id && (
+                    <ForumEditReplyButton topicId={topic.id} replyId={r.id} initialBody={r.body} />
+                  )}
                   {canAccept && (
                     <ForumAcceptButton topicId={topic.id} replyId={r.id} accepted={false} />
                   )}
