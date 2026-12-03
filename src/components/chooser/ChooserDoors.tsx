@@ -300,8 +300,11 @@ export default function ChooserDoors({
           a porta acendeu nesta mesma posição no lançamento. */}
       {ANAC.status === 'coming' ? (
         <div aria-disabled="true">
-          <DoorShell muted>
-            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} />} name={ANAC.name} badge={t('fmComingSoon')} />
+          {/* AD-04 (Missão 4): tratamento "coming" ÚNICO da casa —
+              o da landing (DoorCard ramo `coming`): casca tracejada,
+              medalhão dessaturado, selo tracejado. Sem opacity-75. */}
+          <DoorShell dashed>
+            <DoorHead emblem={<Medallion src={ANAC.emblem} alt={ANAC.name} dimmed />} name={ANAC.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]" />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chAnacDesc')}</p>
             {/* AD-03/AD-20: reserva da linha de estado (cartão sem
                 estado) — a grelha não muda de altura entre cartões. */}
@@ -330,8 +333,11 @@ export default function ChooserDoors({
       {/* EASA One — idem, o último da fila */}
       {EASA.status === 'coming' ? (
         <div aria-disabled="true">
-          <DoorShell muted>
-            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} />} name={EASA.name} badge={t('fmComingSoon')} />
+          {/* AD-04 (Missão 4): tratamento "coming" ÚNICO da casa —
+              o da landing (DoorCard ramo `coming`): casca tracejada,
+              medalhão dessaturado, selo tracejado. Sem opacity-75. */}
+          <DoorShell dashed>
+            <DoorHead emblem={<Medallion src={EASA.emblem} alt={EASA.name} dimmed />} name={EASA.name} badge={t('fmComingSoon')} badgeClassName="rounded-full border border-dashed border-[#cbd5e1] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#64748b]" />
             <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t('chEasaDesc')}</p>
             {/* AD-03/AD-20: reserva da linha de estado (cartão sem
                 estado) — a grelha não muda de altura entre cartões. */}
