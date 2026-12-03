@@ -40,12 +40,12 @@ export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => ({} as any));
   const manufacturer = clean(body?.manufacturer, 60);
   const name = clean(body?.name, 80);
-  const shortLabel = clean(body?.shortLabel, 12).toUpperCase();
+  const givenShortLabel = clean(body?.shortLabel, 12).toUpperCase();
   const note = clean(body?.note, 300);
   const force = body?.force === true;
-  if (!name || !shortLabel) {
+  if (!name) {
     return NextResponse.json(
-      { ok: false, error: 'Name and short code are required.' },
+      { ok: false, error: 'Name is required.' },
       { status: 400 },
     );
   }
@@ -54,6 +54,18 @@ export async function POST(req: NextRequest) {
     : name;
 
   const existing = await getHubAircraftList();
+  // Código curto OPCIONAL (direção do dono, 2/dez/2026 — abertura de
+  // aeronave mais aberta): vazio → gerado do nome do modelo, único
+  // contra os espaços vivos, sem travar quem abre o espaço.
+  let shortLabel = givenShortLabel;
+  if (!shortLabel) {
+    const base =
+      (name.replace(/[^A-Za-z0-9]/g, ' ').trim().split(/\s+/)[0] ?? '').toUpperCase().slice(0, 8) || 'AC';
+    shortLabel = base;
+    for (let n = 2; existing.some((a) => (a.shortLabel ?? '').toUpperCase() === shortLabel); n++) {
+      shortLabel = `${base}${n}`.slice(0, 12);
+    }
+  }
   const similars = existing.filter(
     (a) => hubAircraftNamesSimilar(fullName, a.name) || hubAircraftNamesSimilar(name, a.name),
   );

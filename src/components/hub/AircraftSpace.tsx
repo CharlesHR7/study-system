@@ -72,7 +72,8 @@ export function NewAircraftForm() {
       </div>
       <div>
         <label className={labelCls}>{t('hbShortCode')}</label>
-        <Input value={form.shortLabel} onChange={set('shortLabel')} required placeholder="e.g. E195" className={inputCls} />
+        <Input value={form.shortLabel} onChange={set('shortLabel')} placeholder="e.g. E195" className={inputCls} />
+        <p className="mt-1 text-xs text-[#64748b]">{t('hbShortCodeHint')}</p>
       </div>
       <div>
         <label className={labelCls}>{t('hbSpaceNote')}</label>
