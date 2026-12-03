@@ -100,6 +100,10 @@ export function notificationTarget(n: {
   if (n.kind === 'welcome') return '/instructions';
   if (n.kind === 'merit_badge') return '/app/ranking';
   if (n.kind === 'release') return '/app/hub-one';
+  // Fórum da comunidade: postId guarda o id do TÓPICO do fórum (não é
+  // um post do Hub — a aeronave vem nula, por isso esta regra corre
+  // antes do ramo do Hub).
+  if (n.kind === 'forum_reply' && n.postId) return `/app/forum/topic/${n.postId}`;
   if (n.postId && n.aircraft) return `/app/hub-one/${n.aircraft}/${n.postId}`;
   return '/app/hub-one/queue';
 }

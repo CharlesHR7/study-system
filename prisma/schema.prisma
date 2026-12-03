@@ -31,6 +31,10 @@ model User {
   hubModeratorAppointment HubModerator? @relation("HubModeratorUser")
   hubModeratorAppointmentsMade HubModerator[] @relation("HubModeratorAppointedBy")
   hubReplies HubReply[]
+  forumTopics ForumTopic[]
+  forumReplies ForumReply[]
+  forumSubscriptions ForumSubscription[]
+  forumFlagsMade ForumFlag[] @relation("ForumFlagReporter")
   hubWorkedMarks HubWorkedMark[]
   hubValidationsGiven HubValidation[] @relation("HubValidationValidator")
   hubPointsLedger HubPointsLedger[]
@@ -783,6 +787,91 @@ model HubQueueDismissal {
 // pelos eventos da fila de validação do Hub (kind "hub_queue": um item
 // entrou na fila DESTE especialista/moderador). NÃO é mensageria entre
 // usuários — é aviso do sistema pro trabalho que espera a pessoa.
+// =====================================================================
+// FÓRUM DA COMUNIDADE — "Dúvidas & Respostas" (Charles, 2026-12-02:
+// "botar pra rodar"). Quadros gerais ao lado do Hub One (que continua
+// técnico, por aeronave): qualquer conta com sessão pergunta, o próprio
+// utilizador classifica (quadro + tag opcional), quem responde e quem
+// segue o tópico é avisado na caixa de correspondência (kind
+// forum_reply). Resposta aceite = mecanismo gémeo do winningReplyId do
+// Hub, MAS sem pontos/vouches: no fórum, ajudar vale reconhecimento
+// (contador de respostas aceites), nunca pontos — vouches são só das
+// panes validadas do Hub (regra do dono, 2026-12-02).
+// =====================================================================
+model ForumTopic {
+  id              String   @id @default(cuid())
+  board           String   // slug do quadro (lib/forum/constants)
+  title           String
+  body            String
+  // Classificação de quem pergunta: slug de aeronave do Hub ou mundo
+  // ("ame" | "faa" | "anac" | "fam") — opcional.
+  tag             String?
+  status          String   @default("open") // open | resolved
+  acceptedReplyId String?  @unique
+  authorId        String
+  lastReplyAt     DateTime @default(now())
+  lastReplyById   String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  author        User                @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  acceptedReply ForumReply?         @relation("ForumAcceptedReply", fields: [acceptedReplyId], references: [id], onDelete: SetNull)
+  replies       ForumReply[]        @relation("ForumTopicReplies")
+  subscriptions ForumSubscription[]
+  flags         ForumFlag[]
+
+  @@index([board, lastReplyAt])
+  @@index([authorId])
+}
+
+model ForumReply {
+  id        String   @id @default(cuid())
+  topicId   String
+  authorId  String
+  body      String
+  createdAt DateTime @default(now())
+
+  topic      ForumTopic  @relation("ForumTopicReplies", fields: [topicId], references: [id], onDelete: Cascade)
+  author     User        @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  acceptedIn ForumTopic? @relation("ForumAcceptedReply")
+  flags      ForumFlag[]
+
+  @@index([topicId, createdAt])
+  @@index([authorId])
+}
+
+model ForumSubscription {
+  id        String   @id @default(cuid())
+  userId    String
+  topicId   String
+  createdAt DateTime @default(now())
+
+  user  User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic ForumTopic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, topicId])
+  @@index([topicId])
+}
+
+model ForumFlag {
+  id         String    @id @default(cuid())
+  topicId    String?
+  replyId    String?
+  reporterId String
+  reason     String
+  status     String    @default("open") // open | resolved
+  createdAt  DateTime  @default(now())
+  resolvedBy String?
+  resolvedAt DateTime?
+
+  topic    ForumTopic? @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  reply    ForumReply? @relation(fields: [replyId], references: [id], onDelete: Cascade)
+  reporter User        @relation("ForumFlagReporter", fields: [reporterId], references: [id], onDelete: Cascade)
+
+  @@index([status, createdAt])
+  @@index([topicId])
+}
+
 model AppNotification {
   id        String    @id @default(cuid())
   userId    String
