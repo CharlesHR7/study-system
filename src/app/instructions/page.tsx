@@ -5,6 +5,8 @@ import {
   BookOpen,
   ClipboardList,
   Coins,
+  Compass,
+  Trophy,
   HelpCircle,
   Navigation,
   ArrowLeft,
@@ -138,8 +140,7 @@ export default async function InstructionsPage() {
                   <T k="insMayCredits" />
                 </div>
                 <p className="mt-2 text-sm text-[#334155]">
-                  <T k="insMayA" /> <b><T k="insMayTest" /></b>
-                  <T k="insMayB" />
+                  <T k="insMayP" />
                 </p>
               </div>
             </CardContent>
@@ -184,6 +185,35 @@ export default async function InstructionsPage() {
                 <T k="insTestP" />
               </p>
             </div>
+          </CardContent>
+        </Card>
+
+        {/* COMPASS */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <Compass className="h-5 w-5" />
+              <T k="insCompassT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insCompassD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insCompass1" />
+              </Bullet>
+              <Bullet>
+                <T k="insCompass2" />
+              </Bullet>
+              <Bullet>
+                <T k="insCompass3" />
+              </Bullet>
+              <Bullet>
+                <T k="insCompass4" />
+              </Bullet>
+            </ul>
           </CardContent>
         </Card>
 
@@ -305,6 +335,35 @@ export default async function InstructionsPage() {
           </CardContent>
         </Card>
 
+        {/* MERIT + RANKINGS */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <Trophy className="h-5 w-5" />
+              <T k="insMeritT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insMeritD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insMerit1" />
+              </Bullet>
+              <Bullet>
+                <T k="insMerit2" />
+              </Bullet>
+              <Bullet>
+                <T k="insMerit3" />
+              </Bullet>
+              <Bullet>
+                <T k="insMerit4" />
+              </Bullet>
+            </ul>
+          </CardContent>
+        </Card>
+
         {/* NAVIGATION + START */}
         <div className="grid gap-4 md:grid-cols-2 items-start">
           <Card className="card-std">
@@ -320,15 +379,16 @@ export default async function InstructionsPage() {
             <CardContent>
               <ul className="space-y-2">
                 <Bullet>
-                  <T k="insNavUse" /> <b><T k="insNav1Btn" /></b>{' '}
-                  <T k="insNav1B" />
+                  <T k="insNav1" />
                 </Bullet>
                 <Bullet>
-                  <T k="insNavUse" /> <b><T k="insNav2Btn" /></b>{' '}
-                  <T k="insNav2B" />
+                  <T k="insNav2" />
                 </Bullet>
                 <Bullet>
                   <T k="insNav3" />
+                </Bullet>
+                <Bullet>
+                  <T k="insNav4" />
                 </Bullet>
               </ul>
             </CardContent>
