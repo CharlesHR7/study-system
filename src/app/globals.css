@@ -480,6 +480,27 @@
   font-weight: 600;
 }
 
+/* Compass sheet reader typography (AD-19, Missão 4) — moved here
+   from the inline <style> block that CompassSheetClient used to
+   inject: ONE typography system, next to .lesson-prose. The sheet
+   body uses the house body font; code stays IBM Plex Mono. */
+.sheet-reader .lesson-prose,
+.sheet-reader .lesson-prose p,
+.sheet-reader .lesson-prose li,
+.sheet-reader .lesson-prose h1,
+.sheet-reader .lesson-prose h2,
+.sheet-reader .lesson-prose h3,
+.sheet-reader .lesson-prose h4,
+.sheet-reader .lesson-prose td,
+.sheet-reader .lesson-prose th,
+.sheet-reader .lesson-prose blockquote {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+.sheet-reader .lesson-prose code {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
 .print-only {
   display: none;
 }
