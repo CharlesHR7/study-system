@@ -12,6 +12,7 @@ import {
   ArrowLeft,
   CheckCircle2,
   Mail,
+  MessagesSquare,
 } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -212,6 +213,35 @@ export default async function InstructionsPage() {
               </Bullet>
               <Bullet>
                 <T k="insCompass4" />
+              </Bullet>
+            </ul>
+          </CardContent>
+        </Card>
+
+        {/* FORUM — DÚVIDAS & RESPOSTAS */}
+        <Card className="card-std">
+          <CardHeader>
+            <CardTitle className="text-[#0d213f] flex items-center gap-2">
+              <MessagesSquare className="h-5 w-5" />
+              <T k="insForumT" />
+            </CardTitle>
+            <CardDescription className="text-[#64748b]">
+              <T k="insForumD" />
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-2">
+              <Bullet>
+                <T k="insForum1" />
+              </Bullet>
+              <Bullet>
+                <T k="insForum2" />
+              </Bullet>
+              <Bullet>
+                <T k="insForum3" />
+              </Bullet>
+              <Bullet>
+                <T k="insForum4" />
               </Bullet>
             </ul>
           </CardContent>
